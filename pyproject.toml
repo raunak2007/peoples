@@ -1,0 +1,24 @@
+[project]
+name = "worlddots"
+version = "0.0.1"
+description = "World ethnicity dot map: taxonomy, country adapters and dot pipeline"
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6"]
+
+[project.optional-dependencies]
+# Needed from milestone 1 onward; versions pinned once the first country builds.
+geo = ["numpy", "pandas", "geopandas", "pyogrio", "shapely", "rasterio", "pyarrow", "duckdb"]
+dev = ["pytest"]
+
+[project.scripts]
+dots = "pipeline.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pipeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

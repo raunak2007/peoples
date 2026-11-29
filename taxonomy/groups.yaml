@@ -1,0 +1,2165 @@
+# World Ethnicity Dot Map taxonomy (brief section 4).
+# DRAFT for milestone 0: L1 and L2 only. L3/L4 are seeded at milestone 2.
+# Rules: ids are stable slugs, never renamed or reused. gid is frozen once assigned:
+#   1-23 = L1, 101-999 = L2, 1000+ = L3/L4. New nodes take the next free gid in range.
+# Notes beginning CONTESTED need the owner's confirmation.
+- id: nwe
+  gid: 1
+  name: Northern and Western European
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu
+  gid: 2
+  name: Southern European
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu
+  gid: 3
+  name: Eastern European
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: edn
+  gid: 4
+  name: European-descended new nations
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups formed by European settlement after ~1500, and people reporting a new-nation identity (American, Canadian,
+    Australian) or 'white' with no origin.
+- id: mena
+  gid: 5
+  name: Middle Eastern and North African
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac
+  gid: 6
+  name: Iranian, Anatolian and Caucasus peoples
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: tms
+  gid: 7
+  name: Turkic, Mongolic and Siberian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: sas
+  gid: 8
+  name: Indo-Aryan South Asian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: dsa
+  gid: 9
+  name: Dravidian and Adivasi South Asian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: tbu
+  gid: 10
+  name: Tibeto-Burman
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eas
+  gid: 11
+  name: East Asian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: msea
+  gid: 12
+  name: Mainland Southeast Asian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun
+  gid: 13
+  name: Austronesian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma
+  gid: 14
+  name: Papuan, Melanesian and Aboriginal Australian
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf
+  gid: 15
+  name: West African
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt
+  gid: 16
+  name: Bantu
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa
+  gid: 17
+  name: Nilotic and Saharan
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: horn
+  gid: 18
+  name: Horn of Africa
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ksf
+  gid: 19
+  name: Khoe-San and Central African forest peoples
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Two unrelated lineages sharing one colour because each is small.
+- id: ind
+  gid: 20
+  name: Indigenous American
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: afd
+  gid: 21
+  name: African diaspora of the Americas
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mix
+  gid: 22
+  name: Mestizo and other mixed peoples
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: unk
+  gid: 23
+  name: Unknown or not stated
+  level: 1
+  parent: null
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.britain_ireland
+  gid: 101
+  name: Britain and Ireland
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: English, Scottish, Welsh, Irish, Cornish, Manx.'
+- id: nwe.french
+  gid: 102
+  name: French and Walloon
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: French, Walloon, Romand, Monegasque.'
+- id: nwe.german
+  gid: 103
+  name: German-speaking
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: German, Austrian, Swiss German, Luxembourgish, Liechtensteiner.'
+- id: nwe.dutch
+  gid: 104
+  name: Dutch, Flemish and Frisian
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Dutch, Flemish, Frisian.'
+- id: nwe.nordic
+  gid: 105
+  name: Nordic
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Swedish, Danish, Norwegian, Icelandic, Faroese.'
+- id: nwe.finnic
+  gid: 106
+  name: Finnic
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Finnish, Estonian, Karelian, Kven, Veps, Võro, Livonian. CONTESTED: Estonians placed with Finns; the alternative
+    is eeu.baltic with Latvians and Lithuanians.'
+- id: nwe.sami
+  gid: 107
+  name: Sámi
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Northern, Lule, Southern, Inari and Skolt Sámi.'
+- id: seu.iberian
+  gid: 108
+  name: Iberian
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Spanish, Portuguese, Catalan, Galician, Andorran, Gibraltarian.'
+- id: seu.basque
+  gid: 109
+  name: Basque
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Basque.'
+- id: seu.italian
+  gid: 110
+  name: Italian, Sardinian and Maltese
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Italian, Sardinian, Corsican, Sammarinese, Maltese.'
+- id: seu.greek
+  gid: 111
+  name: Greek
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Greek, Cypriot Greek, Pontic Greek.'
+- id: seu.albanian
+  gid: 112
+  name: Albanian
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Albanian, Arbëreshë, Arvanite.'
+- id: eeu.east_slavic
+  gid: 113
+  name: East Slavic
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Russian, Ukrainian, Belarusian, Rusyn.'
+- id: eeu.west_slavic
+  gid: 114
+  name: West Slavic
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Polish, Czech, Slovak, Silesian, Kashubian, Sorbian.'
+- id: eeu.south_slavic
+  gid: 115
+  name: South Slavic
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Serb, Croat, Bosniak, Montenegrin, Slovene, Macedonian, Bulgarian, Pomak. Rival labels kept as separate
+    leaves under one L2 (brief section 5).'
+- id: eeu.baltic
+  gid: 116
+  name: Baltic
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Lithuanian, Latvian, Latgalian.'
+- id: eeu.eastern_romance
+  gid: 117
+  name: Eastern Romance
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Romanian, Moldovan, Aromanian, Megleno-Romanian.'
+- id: eeu.hungarian
+  gid: 118
+  name: Hungarian
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Hungarian, Székely, Csángó.'
+- id: eeu.volga_uralic
+  gid: 119
+  name: Volga and Permic Uralic
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mordvin (Erzya, Moksha), Mari, Udmurt, Komi.'
+- id: eeu.romani
+  gid: 120
+  name: Romani peoples
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Roma, Sinti, Kale, Romanichal; Dom and Lom. CONTESTED: Dom (Middle East) and Lom (Caucasus) share Romani
+    descent but live outside Europe.'
+- id: edn.north_america
+  gid: 121
+  name: North American
+  level: 2
+  parent: edn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: American, Canadian, white unspecified (US, Canada); Québécois, Acadian, Cajun. CONTESTED: Québécois, Acadian
+    and Cajun placed here as colonial-era formations rather than under French.'
+- id: edn.latin_america
+  gid: 122
+  name: Latin American white
+  level: 2
+  parent: edn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Branco (Brazil), blanco/white unspecified per country, Criollo.'
+- id: edn.oceania
+  gid: 123
+  name: Australian and New Zealander
+  level: 2
+  parent: edn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Australian, New Zealander, New Zealand European / Pākehā.'
+- id: edn.africa
+  gid: 124
+  name: African settler-descended
+  level: 2
+  parent: edn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Afrikaner, white South African unspecified, white Zimbabwean, white Namibian.'
+- id: mena.arab_mashriq
+  gid: 125
+  name: Levantine and Iraqi Arab
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Syrian, Lebanese, Palestinian, Jordanian, Iraqi Arab, Druze.'
+- id: mena.arab_peninsula
+  gid: 126
+  name: Arabian Peninsula Arab
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Saudi, Yemeni, Omani, Emirati, Kuwaiti, Qatari, Bahraini.'
+- id: mena.nile_valley
+  gid: 127
+  name: Nile valley
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Egyptian, Sudanese Arab, Nubian. CONTESTED: Nubians (Nilo-Saharan language) placed with Nile valley neighbours
+    by descent.'
+- id: mena.arab_maghreb
+  gid: 128
+  name: Maghrebi Arab
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Maghrebi Arab, Libyan Arab, Hassaniya / Sahrawi / Bidhan.'
+- id: mena.amazigh
+  gid: 129
+  name: Amazigh
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kabyle, Shilha, Riffian, Chaoui, Mozabite, Tuareg, Siwi.'
+- id: mena.jewish
+  gid: 130
+  name: Jewish
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Ashkenazi, Sephardi, Mizrahi, Beta Israel, Bene Israel. CONTESTED (brief): Jews under MENA. Also CONTESTED:
+    Beta Israel kept under Jewish rather than Horn of Africa.'
+- id: mena.aramaic_other
+  gid: 131
+  name: Assyrian and other minorities
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Assyrian / Chaldean / Syriac, Mandaean, Samaritan.'
+- id: iac.persian
+  gid: 132
+  name: Persian and western Iranian
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Persian, Tajik, Lur, Bakhtiari, Gilaki, Mazandarani, Talysh, Aimaq.'
+- id: iac.kurdish
+  gid: 133
+  name: Kurdish and related
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kurd, Zaza, Yazidi, Shabak. Yazidi is its own leaf, not a Kurdish sub-group (rule 9 / section 5).'
+- id: iac.eastern_iranian
+  gid: 134
+  name: Pashtun, Baloch and eastern Iranian
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Pashtun, Baloch, Pamiri, Brahui. CONTESTED: Brahui (Dravidian language) placed with Baloch by homeland.'
+- id: iac.oghuz
+  gid: 135
+  name: Turkish and Azerbaijani
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Turkish, Azerbaijani, Qashqai, Gagauz. CONTESTED (brief): Anatolian Turks, Azeris. Also CONTESTED: Gagauz.'
+- id: iac.armenian
+  gid: 136
+  name: Armenian
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Armenian, Hemshin.'
+- id: iac.kartvelian
+  gid: 137
+  name: Georgian and Kartvelian
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Georgian, Mingrelian, Svan, Laz.'
+- id: iac.north_caucasian
+  gid: 138
+  name: North Caucasian
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Chechen, Ingush, Avar, Dargin, Lezgin, Lak, Kabardian, Circassian, Abkhaz, Ossetian, Karachay, Balkar,
+    Kumyk. CONTESTED: Ossetian (Iranian language) and Karachay, Balkar, Kumyk (Turkic) placed here by homeland.'
+- id: tms.central_asian_turkic
+  gid: 139
+  name: Central Asian Turkic
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kazakh, Kyrgyz, Uzbek, Turkmen, Karakalpak, Uyghur.'
+- id: tms.volga_kipchak
+  gid: 140
+  name: Volga and Crimean Turkic
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Tatar, Bashkir, Chuvash, Crimean Tatar, Nogai. CONTESTED: Crimean Tatars.'
+- id: tms.siberian_turkic
+  gid: 141
+  name: Siberian Turkic
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Sakha (Yakut), Tuvan, Altai, Khakas, Dolgan, Shor.'
+- id: tms.mongolic
+  gid: 142
+  name: Mongolic
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mongol, Buryat, Kalmyk, Daur, Monguor, Dongxiang, Hazara. CONTESTED (brief): Hazara.'
+- id: tms.tungusic
+  gid: 143
+  name: Tungusic
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Evenk, Even, Nanai, Manchu, Xibe. CONTESTED: Manchu and Xibe placed by Tungusic descent rather than with
+    East Asian.'
+- id: tms.siberian_other
+  gid: 144
+  name: Uralic and Paleo-Siberian of Siberia
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Nenets, Khanty, Mansi, Selkup, Chukchi, Koryak, Nivkh, Ket, Yukaghir.'
+- id: sas.central
+  gid: 145
+  name: Hindi belt
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Hindi-belt groups by detailed mother tongue: Awadhi, Bhojpuri, Bundeli, Chhattisgarhi, Haryanvi, Rajasthani,
+    Magahi, Maithili; Urdu-speaking / Muhajir.'
+- id: sas.northwest
+  gid: 146
+  name: Punjab and Sindh
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Punjabi, Saraiki, Hindko, Sindhi, Dogri.'
+- id: sas.dardic
+  gid: 147
+  name: Kashmiri and Dardic
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kashmiri, Shina, Khowar, Kohistani, Kalash.'
+- id: sas.western
+  gid: 148
+  name: Western Indo-Aryan
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Gujarati, Marathi, Konkani, Kutchi.'
+- id: sas.eastern
+  gid: 149
+  name: Eastern Indo-Aryan
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bengali, Assamese, Odia, Sylheti, Chittagonian, Rohingya.'
+- id: sas.pahari
+  gid: 150
+  name: Nepali and Pahari
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Nepali (Khas), Garhwali, Kumaoni, Himachali.'
+- id: sas.insular
+  gid: 151
+  name: Sinhalese and Dhivehi
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Sinhalese, Dhivehi.'
+- id: sas.indentured_diaspora
+  gid: 152
+  name: Indo-Caribbean and indentured diaspora
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Indo-Caribbean, Indo-Fijian, Indo-Mauritian, South African Indian. CONTESTED: these formed by colonial-era
+    migration but not by mixing, so rule 1 of section 4 does not send them to groups 4, 21 or 22.'
+- id: dsa.dravidian
+  gid: 153
+  name: Dravidian
+  level: 2
+  parent: dsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Tamil, Telugu, Kannadiga, Malayali, Tulu, Kodava.'
+- id: dsa.dravidian_adivasi
+  gid: 154
+  name: Dravidian-speaking Adivasi
+  level: 2
+  parent: dsa
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Gond, Oraon (Kurukh), Khond, Koya, Toda, Irula.'
+- id: dsa.munda
+  gid: 155
+  name: Munda
+  level: 2
+  parent: dsa
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Santhal, Munda, Ho, Kharia, Bhumij, Savara, Korku. CONTESTED (brief): Munda peoples.'
+- id: dsa.adivasi_other
+  gid: 156
+  name: Other Adivasi
+  level: 2
+  parent: dsa
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bhil, Bhilala, Kol, Warli, Gamit, Tharu; Andamanese. CONTESTED: Indo-Aryan-speaking Adivasi (Bhil etc.)
+    placed here by descent rather than with sas; Andamanese peoples placed here by homeland.'
+- id: tbu.tibetic
+  gid: 157
+  name: Tibetic
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Tibetan, Sherpa, Ladakhi, Balti, Bhutia, Ngalop, Monpa.'
+- id: tbu.himalayan
+  gid: 158
+  name: Himalayan
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Magar, Tamang, Gurung, Rai, Limbu, Newar, Lepcha, Adi, Nyishi.'
+- id: tbu.burmish
+  gid: 159
+  name: Burmish
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Burman (Bamar), Rakhine / Marma, Achang. CONTESTED (brief): Burmans.'
+- id: tbu.lolo
+  gid: 160
+  name: Loloish and Yunnan
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Yi, Hani / Akha, Lisu, Lahu, Naxi, Bai, Jino. CONTESTED: Bai (language classification disputed).'
+- id: tbu.karenic
+  gid: 161
+  name: Karenic
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Karen (S''gaw, Pwo), Kayah, Pa-O.'
+- id: tbu.kuki_chin_naga
+  gid: 162
+  name: Kuki-Chin, Naga and Meitei
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mizo, Kuki, Chin, Zomi, Naga groups, Meitei.'
+- id: tbu.sal
+  gid: 163
+  name: Bodo-Garo and Jingpho
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bodo, Garo, Tripuri, Dimasa, Rabha, Kachin (Jingpho), Chakma. CONTESTED: Chakma (Indo-Aryan language)
+    placed by descent.'
+- id: tbu.qiangic
+  gid: 164
+  name: Qiangic and Tujia
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Qiang, Pumi, Tujia.'
+- id: eas.sinitic
+  gid: 165
+  name: Sinitic
+  level: 2
+  parent: eas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Han (L4 where counted: Hakka, Hokkien, Cantonese, Teochew…), Hui / Dungan.'
+- id: eas.japonic
+  gid: 166
+  name: Japonic and Ainu
+  level: 2
+  parent: eas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Japanese, Ryukyuan, Ainu. Ainu tagged indigenous at L3.'
+- id: eas.korean
+  gid: 167
+  name: Korean
+  level: 2
+  parent: eas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Korean (incl. Koryo-saram, Chaoxianzu).'
+- id: msea.vietic
+  gid: 168
+  name: Vietic
+  level: 2
+  parent: msea
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Viet (Kinh), Mường.'
+- id: msea.austroasiatic
+  gid: 169
+  name: Khmer, Mon and other Austroasiatic
+  level: 2
+  parent: msea
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Khmer, Mon, Khmu, Wa, Palaung, Bahnar, Sedang, Kuy, Khasi, Nicobarese. CONTESTED: Khasi and Nicobarese
+    (Austroasiatic, live in India) placed with the language family.'
+- id: msea.tai
+  gid: 170
+  name: Tai-Kadai
+  level: 2
+  parent: msea
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Thai, Isan, Lao, Shan, Zhuang, Dai, Bouyei, Dong, Li, Tày, Nùng. CONTESTED (brief): Zhuang and other Tai
+    peoples of China.'
+- id: msea.hmong_mien
+  gid: 171
+  name: Hmong-Mien
+  level: 2
+  parent: msea
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Hmong / Miao, Yao / Mien, She. Miao (China''s official nationality) and Hmong share one L3 node (rule
+    5).'
+- id: aun.formosan
+  gid: 172
+  name: Taiwanese Indigenous peoples
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Amis, Atayal, Paiwan, Bunun, Truku, Puyuma.'
+- id: aun.philippine_lowland
+  gid: 173
+  name: Lowland Filipino
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Tagalog, Cebuano, Ilocano, Hiligaynon, Bikol, Waray, Kapampangan, Pangasinan.'
+- id: aun.moro
+  gid: 174
+  name: Bangsamoro
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Maranao, Maguindanao, Tausug, Yakan, Sama-Bajau.'
+- id: aun.philippine_highland
+  gid: 175
+  name: Igorot, Lumad and Aeta
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Igorot peoples, Lumad peoples, Aeta and other Philippine Negrito groups. CONTESTED: Philippine Negrito
+    peoples placed here, not with group 14 or 19.'
+- id: aun.malayic
+  gid: 176
+  name: Malayic
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Malay, Minangkabau, Banjar, Betawi, Palembang, Orang Asli. CONTESTED: Malaysia counts Orang Asli as one
+    category spanning Negrito, Senoi and Proto-Malay peoples.'
+- id: aun.java_bali
+  gid: 177
+  name: Javanese, Sundanese and Balinese
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Javanese, Sundanese, Madurese, Balinese, Sasak.'
+- id: aun.sumatra
+  gid: 178
+  name: Sumatran
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Batak, Acehnese, Nias, Lampung, Rejang, Mentawai.'
+- id: aun.borneo
+  gid: 179
+  name: Bornean
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Dayak groups, Iban, Kadazan-Dusun, Bidayuh, Melanau, Murut.'
+- id: aun.sulawesi
+  gid: 180
+  name: Sulawesi
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bugis, Makassarese, Toraja, Mandar, Minahasa, Gorontalo.'
+- id: aun.eastern_indonesia
+  gid: 181
+  name: Nusa Tenggara and Maluku
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bimanese, Sumbanese, Manggarai, Atoni, Tetum, Ambonese.'
+- id: aun.chamic
+  gid: 182
+  name: Chamic and Moken
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Cham, Jarai, Rade, Moken.'
+- id: aun.malagasy
+  gid: 183
+  name: Malagasy
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Malagasy (L4 where counted: Merina, Betsimisaraka, Betsileo…). CONTESTED (brief): Malagasy.'
+- id: aun.polynesian
+  gid: 184
+  name: Polynesian
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Māori, Samoan, Tongan, Native Hawaiian, Tahitian, Cook Islands Māori, Tuvaluan, Niuean.'
+- id: aun.micronesian
+  gid: 185
+  name: Micronesian
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Chamorro, Chuukese, Pohnpeian, Marshallese, Palauan, I-Kiribati, Nauruan.'
+- id: pma.papuan
+  gid: 186
+  name: Papuan
+  level: 2
+  parent: pma
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Highland and lowland Papuan groups of New Guinea; Papuan-speaking peoples of Timor, Alor and Halmahera.'
+- id: pma.island_melanesian
+  gid: 187
+  name: Island Melanesian
+  level: 2
+  parent: pma
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Solomon Islanders, ni-Vanuatu, Kanak, iTaukei (Fijian), Bougainvilleans, Tolai. CONTESTED (brief): Fijians
+    and other island Melanesians.'
+- id: pma.aboriginal_australian
+  gid: 188
+  name: Aboriginal Australian
+  level: 2
+  parent: pma
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Aboriginal Australian.'
+- id: pma.torres_strait
+  gid: 189
+  name: Torres Strait Islander
+  level: 2
+  parent: pma
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Torres Strait Islander.'
+- id: waf.atlantic
+  gid: 190
+  name: Atlantic and Fula
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Wolof, Serer, Fula (Fulani, Peul, Toucouleur), Jola, Temne, Balanta. CONTESTED (brief): Fulani.'
+- id: waf.mande
+  gid: 191
+  name: Mande
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bambara, Mandinka, Malinke, Soninke, Dyula, Mende, Kpelle, Susu, Dan.'
+- id: waf.gur
+  gid: 192
+  name: Gur (Voltaic)
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mossi, Dagomba, Gurunsi, Senufo, Lobi, Bariba, Dagara, Konkomba.'
+- id: waf.kwa
+  gid: 193
+  name: Kwa and Kru
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Akan, Ewe, Fon, Ga-Adangbe, Baoulé, Anyi, Gun, Kru, Bété.'
+- id: waf.lower_niger
+  gid: 194
+  name: Lower Niger and Cross River
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Yoruba, Igbo, Edo, Ijaw, Ibibio, Efik, Urhobo, Igala, Idoma, Nupe, Ebira.'
+- id: waf.middle_belt
+  gid: 195
+  name: Nigerian Middle Belt and Plateau
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Tiv, Jukun, Berom, Tarok, Atyap, Gbagyi. CONTESTED: Tiv and other Bantoid / Plateau peoples placed with
+    West African rather than Bantu.'
+- id: waf.chadic
+  gid: 196
+  name: Chadic
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Hausa, Ngas, Bura, Masa, Kotoko, Mafa. CONTESTED (brief): Hausa.'
+- id: waf.songhai
+  gid: 197
+  name: Songhai and Zarma
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Songhai, Zarma, Dendi. CONTESTED: Nilo-Saharan language, West African descent.'
+- id: waf.adamawa_ubangi
+  gid: 198
+  name: Adamawa-Ubangi
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Gbaya, Banda, Zande, Mbum, Ngbaka, Mundang, Sango-speaking peoples. CONTESTED: Central African peoples
+    with no obvious L1; placed with West African as non-Bantu Niger-Congo.'
+- id: bnt.northwest
+  gid: 199
+  name: Northwest Bantu
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Fang, Beti, Duala, Bassa, Myene, Punu.'
+- id: bnt.grassfields
+  gid: 200
+  name: Grassfields
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Bamileke, Bamum, Tikar. CONTESTED: Grassfields (Bantoid, not narrow Bantu) placed under Bantu by common
+    usage in Cameroon.'
+- id: bnt.kongo_mbundu
+  gid: 201
+  name: Kongo and Mbundu
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kongo, Mbundu, Ovimbundu, Yaka, Teke.'
+- id: bnt.congo_basin
+  gid: 202
+  name: Congo basin
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mongo, Ngombe, Tetela, Lokele.'
+- id: bnt.luba_lunda
+  gid: 203
+  name: Luba, Lunda and Bemba
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Luba, Lunda, Chokwe, Songye, Kuba, Bemba, Kaonde, Lozi.'
+- id: bnt.great_lakes
+  gid: 204
+  name: Great Lakes
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags:
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Baganda, Banyankole, Basoga, Bakiga, Banyarwanda, Barundi, Bashi, Nande, Haya, Sukuma, Nyamwezi, Luhya,
+    Gusii. Rwanda and Burundi publish no Hutu / Tutsi / Twa breakdown; do not model one.'
+- id: bnt.northeast_coast
+  gid: 205
+  name: Northeast Bantu and Swahili
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kikuyu, Kamba, Meru, Embu, Chaga, Mijikenda, Taita, Pare, Shambaa, Swahili. CONTESTED: Swahili people
+    (Bantu with Arab and Persian admixture) kept here.'
+- id: bnt.east_central
+  gid: 206
+  name: East-Central Bantu
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Chewa, Tumbuka, Yao, Makua, Makonde, Sena, Hehe, Gogo, Nyakyusa.'
+- id: bnt.southwest
+  gid: 207
+  name: Southwest Bantu
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Ovambo, Herero, Kavango, Nyaneka.'
+- id: bnt.shona_tsonga
+  gid: 208
+  name: Shona, Venda and Tsonga
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Shona, Venda, Tsonga / Shangaan, Chopi.'
+- id: bnt.nguni_sotho
+  gid: 209
+  name: Nguni and Sotho-Tswana
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Zulu, Xhosa, Swazi, Ndebele, Ngoni, Sotho, Pedi, Tswana.'
+- id: nsa.nilotic_west
+  gid: 210
+  name: Western Nilotic
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Dinka, Nuer, Luo, Acholi, Lango, Alur, Shilluk, Anuak.'
+- id: nsa.nilotic_east
+  gid: 211
+  name: Eastern Nilotic
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Maasai, Turkana, Teso, Karamojong, Samburu, Toposa, Bari.'
+- id: nsa.nilotic_south
+  gid: 212
+  name: Southern Nilotic
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kalenjin (Nandi, Kipsigis, Pokot…), Datooga.'
+- id: nsa.central_sudanic
+  gid: 213
+  name: Central Sudanic
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Sara, Lugbara, Madi, Mangbetu, Lendu, Bagirmi, Moru.'
+- id: nsa.saharan
+  gid: 214
+  name: Saharan
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Kanuri, Kanembu, Teda / Toubou, Daza, Zaghawa.'
+- id: nsa.sudanic_other
+  gid: 215
+  name: Fur, Nuba and other Nilo-Saharan
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Fur, Masalit, Nuba peoples, Maba, Surmic peoples, Gumuz, Berta, Kunama, Nara.'
+- id: horn.somali_afar
+  gid: 216
+  name: Somali and Afar
+  level: 2
+  parent: horn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Somali, Afar, Saho, Rendille.'
+- id: horn.oromo
+  gid: 217
+  name: Oromo
+  level: 2
+  parent: horn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Oromo.'
+- id: horn.cushitic_other
+  gid: 218
+  name: Other Cushitic
+  level: 2
+  parent: horn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Sidama, Hadiya, Kambaata, Gedeo, Agaw, Beja, Konso, Iraqw.'
+- id: horn.ethiosemitic
+  gid: 219
+  name: Ethiosemitic
+  level: 2
+  parent: horn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Amhara, Tigrayan, Tigre, Gurage, Harari, Silte, Argobba.'
+- id: horn.omotic
+  gid: 220
+  name: Omotic
+  level: 2
+  parent: horn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Wolaita, Gamo, Gofa, Kafficho, Dawro, Hamer, Aari, Bench.'
+- id: ksf.khoe_san
+  gid: 221
+  name: Khoe-San and East African click-speakers
+  level: 2
+  parent: ksf
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: San (Ju|''hoan, !Xun, Khwe…), Nama, Damara, Hadza, Sandawe. CONTESTED: Damara (Khoekhoe-speaking, distinct
+    descent), Hadza and Sandawe.'
+- id: ksf.forest
+  gid: 222
+  name: Central African forest peoples
+  level: 2
+  parent: ksf
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mbuti, Efe, Twa (Batwa), Baka, Aka, Bakola, Bongo. Use these names, not the outside label ''Pygmy'' (rule
+    9).'
+- id: ind.arctic
+  gid: 223
+  name: Arctic
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Inuit (incl. Kalaallit), Yupik (incl. Siberian Yupik), Iñupiat, Unangan.'
+- id: ind.north_america
+  gid: 224
+  name: First Nations and Native American
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Navajo, Cherokee, Lakota / Dakota, Ojibwe / Anishinaabe, Cree, Apache, Lumbee.'
+- id: ind.mesoamerica
+  gid: 225
+  name: Mesoamerican
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Nahua, Maya peoples (Yucatec, K''iche'', Q''eqchi'', Kaqchikel, Mam, Tzeltal, Tzotzil), Zapotec, Mixtec,
+    Otomí, Totonac, Purépecha.'
+- id: ind.isthmo_caribbean
+  gid: 226
+  name: Isthmo-Colombian and Caribbean
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Lenca, Miskito, Ngäbe, Guna, Bribri, Emberá, Wayuu, Kalinago.'
+- id: ind.andean
+  gid: 227
+  name: Andean
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Quechua (incl. Kichwa), Aymara, Uru, Kolla.'
+- id: ind.amazonian
+  gid: 228
+  name: Amazonian
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Asháninka, Shipibo, Tikuna, Shuar, Yanomami, Tukano, Kayapó.'
+- id: ind.southern_cone
+  gid: 229
+  name: Chaco and Southern Cone
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Guaraní, Wichí, Qom, Mapuche, Tehuelche.'
+- id: afd.north_america
+  gid: 230
+  name: African American and Black Canadian
+  level: 2
+  parent: afd
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: African American, Black Canadian unspecified.'
+- id: afd.caribbean
+  gid: 231
+  name: Afro-Caribbean
+  level: 2
+  parent: afd
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Jamaican, Haitian, Trinidadian, Barbadian, Bahamian, Afro-Cuban, Afro-Dominican.'
+- id: afd.latin_america
+  gid: 232
+  name: Afro-Latin American
+  level: 2
+  parent: afd
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Afro-Brazilian (preto), Afro-Colombian, Raizal, Palenquero, Afro-Ecuadorian, Afro-Peruvian, Afro-Mexican.
+    Quilombola treated as a tag, not a leaf, because Brazil counts it across colour categories (rule 3).'
+- id: afd.creole_maroon
+  gid: 233
+  name: Garifuna, Maroon and Atlantic return
+  level: 2
+  parent: afd
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Garifuna, Ndyuka, Saramaka, Belizean Kriol, Americo-Liberian, Krio. CONTESTED: Americo-Liberians and Sierra
+    Leone Krio placed with the African diaspora of the Americas by descent, although they live in Africa.'
+- id: mix.latin_america
+  gid: 234
+  name: Latin American mestizo and pardo
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Mestizo by country, Pardo (Brazil), Ladino (Guatemala).'
+- id: mix.africa
+  gid: 235
+  name: African and Indian Ocean mixed
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Cape Coloured, Griqua, Rehoboth Baster, Cape Verdean, Mauritian Creole, Seychellois, Réunion Creole. CONTESTED
+    (brief): Cape Coloured.'
+- id: mix.north_america
+  gid: 236
+  name: Métis
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Métis.'
+- id: mix.asia
+  gid: 237
+  name: Asian mixed
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Anglo-Indian, Burgher, Eurasian, Kristang, Macanese, Indo (Dutch-Indonesian).'
+- id: unk.not_stated
+  gid: 238
+  name: Not stated
+  level: 2
+  parent: unk
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Not stated, refused, not asked.'
+- id: unk.unclassifiable
+  gid: 239
+  name: Unclassifiable
+  level: 2
+  parent: unk
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Examples: Answers no source or crosswalk can place.'

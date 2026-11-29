@@ -1,0 +1,99 @@
+# Decisions
+
+Every departure from the build plan, and every call the plan left open, with the reason.
+Newest last. Status: **settled** (agent's call, within the plan's delegation), **proposed**
+(needs the owner), **approved** (owner said yes).
+
+## D-001 Taxonomy identifiers and gid ranges (settled)
+
+L1 ids are short codes (`nwe`, `seu`, … `unk`); every lower node's id starts with its L1 code
+(`sas.northwest`), which the validator enforces. Integer `gid`s are frozen on creation in fixed
+ranges: L1 = 1–23 (in the brief's table order), L2 = 101–999, L3/L4 = 1000–65535 so a gid fits
+in an unsigned 16-bit tile attribute.
+
+## D-002 139 L2 clusters instead of 80–120 (proposed)
+
+The draft has 139 L2 nodes. The overshoot is mostly Austronesian (14) and Bantu (11), where
+common usage has many regional clusters. They can be merged later without breaking anything,
+because dots carry only the leaf gid and L1. Merging after release would change drill-down
+colours, so the owner should approve the L2 list before milestone 2.
+
+## D-003 Palette specified in OKLCH with an automated contrast check (settled)
+
+`taxonomy/colours.yaml` stores each L1 colour as OKLCH; hex values are generated. `dots palette`
+checks (a) lightness gap ≥ 0.40 to the dark basemap, (b) OKLab distance ≥ 0.10 between L1s that
+share territory, (c) ≥ 0.05 under simulated protanopia and deuteranopia and ≥ 0.03 under
+tritanopia (about 100 times rarer, and the brief's hue families make a higher bar unreachable),
+and (d) ≥ 0.035 between any two L1s so the legend still separates them. The list of
+neighbouring L1 pairs lives in the same file and is part of the test. The hue families follow the
+brief, with one adjustment: Horn of Africa is an olive green, because a fifth mid-green next to
+turquoise (group 14) and teal (group 21) failed check (d).
+
+## D-004 Additional tag `undercounted` (settled)
+
+Added to the allowed tags (`indigenous`, `ethnoreligious`, `at_risk`, `undercounted`) for groups such as
+Roma whose census counts are known to be low and are rescaled (brief section 5).
+
+## D-005 Quilombola is a tag, not a leaf (proposed)
+
+Brazil counts quilombolas as a separate population that cuts across the colour/race question.
+Making it a leaf would count those people twice, which breaks rule 3. Shown as a filterable tag instead.
+
+## D-006 Placements beyond the brief's contested list (proposed)
+
+The draft taxonomy places about 25 groups the brief does not mention, each marked `CONTESTED` in
+`taxonomy/groups.yaml`. The main ones are Estonians (with Finns), Manchu and Xibe (Tungusic),
+Québécois/Acadian/Cajun (European-descended new nations), Bhil and other Indo-Aryan-speaking
+Adivasi (Dravidian and Adivasi), Indo-Caribbean and other indentured diasporas (Indo-Aryan
+South Asian), Tiv and Middle Belt peoples (West African), Adamawa-Ubangi peoples (West African),
+Americo-Liberians and Krio (African diaspora of the Americas), Philippine Negrito peoples
+(Austronesian) and Nubians (Nile valley, under MENA).
+
+## D-007 Milestone 1 country is the United Kingdom, not Canada (settled)
+
+The brief allows either. From this environment Statistics Canada's hosts return 403, and Canada's
+data is reachable only through a 5 GB academic mirror. Canada's multiple-response, randomly rounded
+counts also make the "within 1%" check poorly defined. Every UK source is
+downloadable directly (Nomis API, Scotland's Census, NISRA, all OGL v3). Each person has one
+ethnic group, and TS022 (288 categories at MSOA) supports splits. Order: England and Wales, then
+Scotland, then Northern Ireland.
+
+## D-008 Add `citizenship` to the crosswalk `basis` values (settled)
+
+Japan, Korea, Italy, Germany's grid and the Gulf statistics count citizenship, not birthplace.
+Labelling these `birthplace` would misdescribe the proxy (rule 6).
+
+## D-009 Extra `source.yaml` fields (settled)
+
+`mirror_url`, `manual_fetch`, `account_required`, `licence_risk`, `licence_status`, `sha256`,
+`mix_level`, `boundary_vintage` and `sample_fraction` (see `sources/TEMPLATE.source.yaml`). These
+record what verification found: bot walls, mirrors, licence limits, sample-based counts and
+boundary changes.
+"Obtainable" now includes a faithful mirror with a checksum and a one-off manual download.
+A country drops a tier only when neither works.
+
+## D-010 Tier 2 split into 2a and 2b (settled)
+
+2a = official full-count tables at district level. 2b = district estimates from census
+microdata samples (IPUMS 1–10%). The source panel shows the difference. Counts under about 1,000
+people from 2b sources are low confidence.
+
+## D-011 Two-level proxy method for Tier 3 (settled)
+
+Where the foreign-origin total is published for small units but the origin mix only for larger
+ones (France: IRIS vs areas of 50,000+; Germany: grid vs Gemeinde), the small unit sets the
+total and the smallest enclosing unit with detail sets the mix. Both levels are recorded.
+
+## D-012 Group-blind random thinning via per-dot minzoom (settled)
+
+tippecanoe's `-r` drop rate keeps every k-th point along a space-filling curve. That is group-blind
+but not random. Each dot instead gets a seeded `tippecanoe.minzoom` drawn so that each lower zoom
+keeps 1/2.5 of the dots; tiles are built with `-r1`. Any non-zero tippecanoe exit fails the build,
+because tippecanoe exits with code 100 and leaves a partial file when a tile overflows. Details and
+test results are in `docs/verification/global.md`.
+
+## D-013 Factbook replacement for cross-checks (settled)
+
+The CIA World Factbook was discontinued on 2026-02-04. National-share checks use EPR 2021 and the
+census national totals collected during verification. An archived 2025 Factbook edition is used
+only if one can be obtained with a checksum.

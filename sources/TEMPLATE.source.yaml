@@ -1,0 +1,22 @@
+# Copy to sources/<iso3>/source.yaml. Fields from brief section 9, plus the
+# additions in DECISIONS.md D-009 (marked "added").
+tier: null              # 1-4: what is measured (see D-010 for 2a/2b)
+publisher: ""           # original publisher, even when fetched from a mirror
+title: ""
+url: ""
+mirror_url: null        # added: faithful copy actually fetched (World Bank, IHSN, DataFirst, Borealis…)
+manual_fetch: false     # added: true when a person must download in a browser (bot walls)
+account_required: false # added: registration or API key needed
+licence: ""             # exact licence name + URL; "not found" if none
+licence_risk: null      # added: null | non_commercial | share_alike | no_derivatives | no_redistribution | unknown
+licence_status: ok      # added: ok | pending (e.g. awaiting IPUMS permission) | blocked
+year: null              # reference year of the counts
+retrieved: null         # YYYY-MM-DD
+sha256: {}              # added: file name -> checksum of each raw download
+unit_level: ""          # finest unit with the proxy/total, e.g. "IRIS (~48,000)"
+mix_level: null         # added: unit at which the group mix is known, if coarser (two-level proxy, D-011)
+boundary_vintage: null  # added: year/version of the unit boundaries matching the source
+sample_fraction: null   # added: e.g. 0.10 for an IPUMS 10% sample; null for full count
+category_basis: []      # values from the crosswalk basis list
+known_problems: []
+stale: false            # true after recent mass displacement (brief section 5)

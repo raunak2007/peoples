@@ -1,0 +1,106 @@
+# L1 hues (brief section 4, "Colour rules"). DRAFT for owner approval at milestone 0.
+# Colours are specified in OKLCH (perceptual lightness L 0-1, chroma C, hue h in degrees);
+# `hex` is derived by `python -m pipeline.palette --write` and must not be edited by hand.
+# L2 shades are derived from the L1 colour at render time (lightness steps), not stored here.
+basemap_background: "#0d1117"
+
+l1:
+  nwe:  {family: blue,      oklch: [0.70, 0.13, 255], hex: "#64a1ee"}
+  seu:  {family: blue,      oklch: [0.78, 0.12, 210], hex: "#3ecce2"}
+  eeu:  {family: blue,      oklch: [0.62, 0.17, 275], hex: "#6b79ea"}
+  edn:  {family: blue-grey, oklch: [0.90, 0.025, 250], hex: "#d2e0ee"}
+  mena: {family: purple,    oklch: [0.58, 0.18, 315], hex: "#a151c2"}
+  iac:  {family: purple,    oklch: [0.84, 0.08, 300], hex: "#d2bff8"}
+  tms:  {family: magenta,   oklch: [0.66, 0.22, 340], hex: "#e34cbb"}
+  sas:  {family: pink,      oklch: [0.80, 0.11, 0],   hex: "#f89fbb"}
+  dsa:  {family: pink,      oklch: [0.62, 0.18, 12],  hex: "#dc4b69"}
+  tbu:  {family: warm,      oklch: [0.74, 0.15, 80],  hex: "#dc9e12"}
+  eas:  {family: warm,      oklch: [0.66, 0.19, 30],  hex: "#f05846"}
+  msea: {family: warm,      oklch: [0.86, 0.08, 50],  hex: "#fdc2a2"}
+  aun:  {family: lime,      oklch: [0.80, 0.19, 128], hex: "#9ad335"}
+  pma:  {family: turquoise, oklch: [0.66, 0.12, 182], hex: "#02a998"}
+  waf:  {family: green,     oklch: [0.70, 0.17, 145], hex: "#4db956"}
+  bnt:  {family: green,     oklch: [0.58, 0.13, 160], hex: "#06915f"}
+  nsa:  {family: green,     oklch: [0.84, 0.13, 130], hex: "#aedc7f"}
+  horn: {family: green,     oklch: [0.66, 0.12, 118], hex: "#8c9c3f"}
+  ksf:  {family: green,     oklch: [0.92, 0.06, 150], hex: "#c9f1d0"}
+  ind:  {family: orange,    oklch: [0.72, 0.17, 55],  hex: "#f3821d"}
+  afd:  {family: teal,      oklch: [0.60, 0.11, 200], hex: "#009298"}
+  mix:  {family: yellow,    oklch: [0.90, 0.16, 100], hex: "#f7e04f"}
+  unk:  {family: grey,      oklch: [0.62, 0.00, 0],   hex: "#868686"}
+
+# L1 pairs that share territory somewhere (homeland or large diaspora) and so need the most
+# contrast. Used by the palette check; extend when a new overlap shows up on the map.
+neighbours:
+  - [nwe, seu]
+  - [nwe, eeu]
+  - [seu, eeu]
+  - [nwe, edn]
+  - [seu, edn]
+  - [eeu, edn]
+  - [edn, ind]
+  - [edn, afd]
+  - [edn, mix]
+  - [ind, afd]
+  - [ind, mix]
+  - [afd, mix]
+  - [seu, mix]
+  - [mena, iac]
+  - [mena, nwe]
+  - [mena, seu]
+  - [iac, eeu]
+  - [iac, tms]
+  - [iac, sas]
+  - [tms, eeu]
+  - [tms, eas]
+  - [sas, dsa]
+  - [sas, tbu]
+  - [sas, mena]
+  - [dsa, mena]
+  - [sas, nwe]
+  - [dsa, tbu]
+  - [tbu, eas]
+  - [tbu, msea]
+  - [eas, msea]
+  - [msea, aun]
+  - [eas, aun]
+  - [dsa, aun]
+  - [sas, pma]
+  - [aun, pma]
+  - [pma, edn]
+  - [aun, edn]
+  - [waf, bnt]
+  - [waf, nsa]
+  - [waf, mena]
+  - [bnt, nsa]
+  - [bnt, horn]
+  - [nsa, horn]
+  - [nsa, mena]
+  - [horn, mena]
+  - [bnt, ksf]
+  - [bnt, mix]
+  - [bnt, edn]
+  - [mix, edn]
+  - [aun, bnt]
+  - [eas, edn]
+  - [sas, edn]
+  # Diaspora overlaps in US, Canadian, UK and Gulf cities
+  - [nwe, afd]
+  - [seu, afd]
+  - [eeu, afd]
+  - [nwe, mix]
+  - [nwe, ind]
+  - [seu, ind]
+  - [eas, afd]
+  - [eas, mix]
+  - [sas, afd]
+  - [aun, afd]
+  - [aun, mix]
+  - [eeu, mena]
+  - [iac, nwe]
+  - [waf, nwe]
+  - [waf, afd]
+  - [horn, nwe]
+  - [sas, msea]
+  - [mena, msea]
+  - [aun, mena]
