@@ -1,0 +1,307 @@
+<title>Dot Map Milestone 0</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; the map basemap colour is the page ground so the palette is judged where it will live. */
+:root {
+  --bg: #0d1117;          /* = basemap_background in colours.yaml */
+  --surface: #141a22;
+  --line: #27313d;
+  --fg: #e4e8ee;
+  --muted: #8d98a6;
+  --mark: #f2d58a;        /* change / attention marker, used sparingly */
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+header { padding-block: 40px 0; display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font-family: var(--font-data); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--font-head); font-weight: 600; font-size: clamp(30px, 5vw, 46px); line-height: 1.05; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--font-head); font-weight: 600; font-size: 24px; margin: 0; text-wrap: balance; }
+h3 { font-family: var(--font-head); font-weight: 500; font-size: 16px; margin: 0; }
+p { margin: 0; max-width: 68ch; }
+.lede { color: var(--muted); font-size: 16px; }
+section { display: flex; flex-direction: column; gap: 18px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--line); padding-top: 22px; }
+code, .mono { font-family: var(--font-data); font-size: 13px; }
+a { color: var(--fg); }
+:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+
+/* Decisions */
+.decisions { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: d; }
+.decisions li { counter-increment: d; display: grid; grid-template-columns: 2.2em 1fr; gap: 4px 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.decisions li::before { content: counter(d); font-family: var(--font-data); color: var(--mark); font-size: 14px; padding-top: 2px; }
+.decisions .q { font-weight: 600; }
+.decisions .why, .decisions .def { grid-column: 2; color: var(--muted); font-size: 14px; max-width: 80ch; }
+.decisions .def b { color: var(--fg); font-weight: 500; }
+
+/* Palette */
+.controls { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 500 13px var(--font-body); background: transparent; color: var(--muted); border: 0; padding: 7px 12px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--fg); }
+label.inline { display: inline-flex; gap: 8px; align-items: center; color: var(--muted); font-size: 13px; }
+.legend { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 18px; }
+.sw { display: grid; grid-template-columns: 14px 2.2em 1fr; gap: 10px; align-items: center; min-width: 0; font-size: 13.5px; }
+.sw i { width: 14px; height: 14px; border-radius: 50%; display: block; }
+.sw .n { font-family: var(--font-data); color: var(--muted); font-size: 12px; }
+.sw span:last-child { min-width: 0; }
+.scenes { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+figure { margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+canvas { width: 100%; aspect-ratio: 4 / 3; max-width: 100%; display: block; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); }
+figcaption { font-size: 13px; display: flex; flex-direction: column; gap: 2px; }
+figcaption .mix { color: var(--muted); font-size: 12px; font-family: var(--font-data); }
+.note { color: var(--muted); font-size: 13px; }
+
+/* Taxonomy */
+.tax-tools { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.tax { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+details.l1 { border-bottom: 1px solid var(--line); }
+details.l1 > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 14px 2.2em 1fr auto; gap: 12px; align-items: center; padding: 11px 0; }
+details.l1 > summary::-webkit-details-marker { display: none; }
+details.l1 > summary i { width: 14px; height: 14px; border-radius: 50%; }
+details.l1 > summary .n { font-family: var(--font-data); color: var(--muted); font-size: 12px; }
+details.l1 > summary .cnt { font-family: var(--font-data); color: var(--muted); font-size: 12px; white-space: nowrap; }
+details.l1 > summary .cnt b { color: var(--mark); font-weight: 500; }
+details.l1[open] > summary { padding-bottom: 6px; }
+.l2s { list-style: none; margin: 0; padding: 0 0 14px calc(14px + 2.2em + 24px); display: flex; flex-direction: column; gap: 10px; }
+.l2s li { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.l2s .nm { font-weight: 500; }
+.l2s .nm .id { font-family: var(--font-data); font-size: 12px; color: var(--muted); font-weight: 400; margin-left: 6px; }
+.l2s .ex { color: var(--muted); font-size: 13.5px; }
+.l2s .ct { font-size: 13px; color: var(--fg); border-left: 2px solid var(--mark); padding-left: 10px; }
+.tag { font-family: var(--font-data); font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 0 5px; margin-left: 6px; }
+.l1note { color: var(--muted); font-size: 13px; padding: 0 0 10px calc(14px + 2.2em + 24px); }
+.only-contested .l2s li:not(.has-ct) { display: none; }
+.only-contested details.l1:not(.any-ct) { display: none; }
+
+/* Table */
+.tbl { overflow-x: auto; border-top: 1px solid var(--line); }
+table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 13.5px; }
+th, td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+td.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; text-align: right; padding-right: 16px; white-space: nowrap; }
+td.tier { white-space: nowrap; font-family: var(--font-data); }
+.chip { display: inline-block; min-width: 2.2em; text-align: center; border-radius: 3px; padding: 0 5px; font-size: 12px; border: 1px solid var(--line); }
+.chip.changed { border-color: var(--mark); color: var(--mark); }
+.arrow { color: var(--muted); padding: 0 4px; }
+td.fetch { white-space: nowrap; color: var(--muted); }
+td.fetch.ok { color: var(--fg); }
+.sum { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13.5px; color: var(--muted); }
+.sum b { color: var(--fg); font-weight: 500; font-family: var(--font-data); }
+footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; display: flex; flex-direction: column; gap: 6px; }
+
+@media (max-width: 560px) {
+  .l2s, .l1note { padding-left: 0; }
+  details.l1 > summary { grid-template-columns: 14px 1fr auto; }
+  details.l1 > summary .n { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">World ethnicity dot map · milestone 0 · 29 Nov 2026</div>
+    <h1>What to approve before the first map</h1>
+    <p class="lede">The draft top-level groups, their clusters and colours, and what the source checks found for the 30 most populous countries. Everything here comes from the repository: <code>taxonomy/groups.yaml</code>, <code>taxonomy/colours.yaml</code> and <code>docs/MILESTONE_0.md</code>.</p>
+  </header>
+
+  <section aria-labelledby="dec-h">
+    <div class="sec-head"><h2 id="dec-h">Decisions for you</h2><p class="note">Ordered by how much depends on them. Each has a default, so work continues if you say nothing.</p></div>
+    <ol class="decisions">
+      <li><span class="q">Can the map be used commercially?</span><span class="why">DHS, IPUMS, SIDE, GeoEPR, Joshua Project and GADM forbid commercial use or impose share-alike. Most countries without census data depend on them.</span><span class="def"><b>Default:</b> non-commercial; keep GeoEPR out because of its share-alike term.</span></li>
+      <li><span class="q">May I register with IPUMS and ask for written permission to publish?</span><span class="why">It is the only sub-national source for Indonesia, the Philippines, Vietnam (district), Ethiopia (woreda) and Uganda. Registration would be in your name.</span><span class="def"><b>Default:</b> nothing from IPUMS is published until they answer.</span></li>
+      <li><span class="q">Buy China's provincial census yearbooks?</span><span class="why">County counts for all 56 nationalities exist only in about 31 print volumes. Online data stop at province.</span><span class="def"><b>Default:</b> province totals, minorities placed by homeland polygons, labelled “estimated”.</span></li>
+      <li><span class="q">Approve the top-level groups, clusters and contested placements below.</span><span class="why">Blocks seeding the full group list at milestone 2.</span><span class="def"><b>Default:</b> the draft as shown.</span></li>
+      <li><span class="q">Approve the palette below.</span><span class="why">Blocks the first map.</span><span class="def"><b>Default:</b> the palette as shown. It passes every automated check.</span></li>
+      <li><span class="q">Russia's 16.6 million “not stated” (11%)</span><span class="why">The rules make them grey dots, which leaves grey patches across Moscow and St Petersburg.</span><span class="def"><b>Default:</b> keep them visible as “Not stated”, rather than imputing from the local mix.</span></li>
+      <li><span class="q">Sixteen rule changes the data force</span><span class="why">For example: the majority-as-residual rule fails for Iran, Turkey and Thailand, and the leaf threshold would give several thousand leaves.</span><span class="def"><b>Default:</b> the proposals in section 4 of <code>docs/MILESTONE_0.md</code>.</span></li>
+      <li><span class="q">One-off manual downloads</span><span class="why">Bot walls or broken certificates block automated download from 11 statistics offices.</span><span class="def"><b>Default:</b> mirrors where they exist; otherwise someone downloads named files once in a browser.</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="pal-h">
+    <div class="sec-head"><h2 id="pal-h">Palette</h2>
+      <p class="note">Each dot will be one of these 23 colours on this background. The dot fields below use illustrative mixes of groups that share territory. They are not data. Switch the vision mode to check how the fields look with red-green or blue-yellow colour blindness.</p></div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Vision simulation" id="cvd">
+        <button type="button" data-k="normal" aria-pressed="true">Normal vision</button>
+        <button type="button" data-k="protan" aria-pressed="false">Protanopia</button>
+        <button type="button" data-k="deutan" aria-pressed="false">Deuteranopia</button>
+        <button type="button" data-k="tritan" aria-pressed="false">Tritanopia</button>
+      </div>
+      <label class="inline" for="dotsize">Dot size <input type="range" id="dotsize" min="0.8" max="3" step="0.1" value="1.6"></label>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="scenes" id="scenes"></div>
+  </section>
+
+  <section aria-labelledby="tax-h">
+    <div class="sec-head"><h2 id="tax-h">Groups and clusters</h2>
+      <p class="note">23 top-level groups (colour) and their clusters (shade in drill-down). Examples are the ethnic groups that will sit inside each cluster at milestone 2. Marked notes are placements to confirm.</p></div>
+    <div class="tax-tools">
+      <label class="inline" for="onlyct"><input type="checkbox" id="onlyct"> Show only contested placements</label>
+      <span class="note" id="taxsum"></span>
+    </div>
+    <div class="tax" id="tax"></div>
+  </section>
+
+  <section aria-labelledby="src-h">
+    <div class="sec-head"><h2 id="src-h">Sources found</h2>
+      <p class="note">The 30 most populous countries, plus Uganda (#31) and Canada. Tier: 1 small-area ethnicity · 2 district (2b = from a census sample) · 3 proxy such as language or citizenship · 4 modelled. A marked tier differs from the brief. “Fetch” says whether downloads work automatically from the build machine.</p></div>
+    <div class="sum" id="tiersum"></div>
+    <div class="tbl"><table>
+      <thead><tr><th>#</th><th>Country</th><th>Pop. (M)</th><th>Tier</th><th>Best source</th><th>Year</th><th>Finest unit</th><th>Fetch</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <p class="note">* China is Tier 2 only if the print yearbooks are bought. Populations are approximate 2025 figures.</p>
+  </section>
+
+  <footer>
+    <span>Full evidence with URLs: <code>docs/verification/</code>. Rule changes and corrected claims: <code>docs/MILESTONE_0.md</code>. Departures from the brief: <code>DECISIONS.md</code>.</span>
+    <span>Colour checks: <code>dots palette</code>. Taxonomy checks: <code>dots validate</code>.</span>
+  </footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const byId = Object.fromEntries(DATA.l1.map(g => [g.id, g]));
+const SHORT = {nwe:"N/W European", seu:"S European", eeu:"E European", edn:"Euro-descended", mena:"MENA", iac:"Iranian/Anatolian/Caucasus",
+  tms:"Turkic/Mongolic", sas:"Indo-Aryan", dsa:"Dravidian/Adivasi", tbu:"Tibeto-Burman", eas:"East Asian", msea:"Mainland SE Asian",
+  aun:"Austronesian", pma:"Papuan/Melanesian", waf:"West African", bnt:"Bantu", nsa:"Nilotic/Saharan", horn:"Horn", ksf:"Khoe-San/forest",
+  ind:"Indigenous American", afd:"African diaspora", mix:"Mestizo/mixed", unk:"Unknown"};
+
+// --- colour-vision simulation (Machado et al. 2009, full severity, linear sRGB) ---
+const M = {
+  protan: [[0.152286,1.052583,-0.204868],[0.114503,0.786281,0.099216],[-0.003882,-0.048116,1.051998]],
+  deutan: [[0.367322,0.860646,-0.227968],[0.280085,0.672501,0.047413],[-0.011820,0.042940,0.968881]],
+  tritan: [[1.255528,-0.076749,-0.178779],[-0.078411,0.930809,0.147602],[0.004733,0.691367,0.303900]],
+};
+const toLin = c => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+const toSrgb = c => c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055;
+function sim(hex, k) {
+  if (k === "normal") return hex;
+  const v = [1, 3, 5].map(i => toLin(parseInt(hex.slice(i, i + 2), 16) / 255));
+  const o = M[k].map(r => Math.min(1, Math.max(0, r[0] * v[0] + r[1] * v[1] + r[2] * v[2])));
+  return "#" + o.map(c => Math.round(255 * toSrgb(c)).toString(16).padStart(2, "0")).join("");
+}
+
+let mode = "normal", dot = 1.6;
+
+// --- legend ---
+function drawLegend() {
+  document.getElementById("legend").innerHTML = DATA.l1.map(g =>
+    `<div class="sw"><i style="background:${sim(g.hex, mode)}"></i><span class="n">${g.gid}</span><span>${g.name}</span></div>`).join("");
+}
+
+// --- dot scenes (illustrative mixes; seeded so every render is identical) ---
+const SCENES = [
+  ["A US metro", {edn:28, afd:18, mix:14, nwe:12, seu:6, eeu:5, eas:6, sas:4, aun:3, mena:2, ind:1, unk:1}],
+  ["London", {nwe:55, sas:13, eeu:7, waf:5, afd:5, seu:4, mena:3, eas:3, iac:2, horn:1, unk:2}],
+  ["Andean highlands", {mix:50, ind:35, edn:10, afd:5}],
+  ["Cape Town", {mix:40, bnt:38, edn:17, sas:2, ksf:1, unk:2}],
+  ["Rift Valley, Kenya", {bnt:55, nsa:35, horn:8, unk:2}],
+  ["Sudan–Ethiopia border", {horn:45, nsa:30, mena:25}],
+  ["Sahel, Nigeria–Chad", {waf:65, nsa:20, mena:12, unk:3}],
+  ["Pakistan–Afghanistan", {iac:55, sas:38, tms:7}],
+  ["Yunnan–Myanmar", {eas:45, tbu:35, msea:20}],
+  ["Kuala Lumpur", {aun:50, eas:30, dsa:12, sas:3, unk:5}],
+  ["Fiji", {pma:55, sas:38, aun:3, eas:2, edn:2}],
+  ["Volga region", {eeu:60, tms:35, iac:3, unk:2}],
+];
+function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+function gauss(r) { return Math.sqrt(-2 * Math.log(r() + 1e-9)) * Math.cos(2 * Math.PI * r()); }
+
+function buildScenes() {
+  const host = document.getElementById("scenes");
+  host.innerHTML = SCENES.map(([name, mix], i) => {
+    const total = Object.values(mix).reduce((a, b) => a + b, 0);
+    const desc = Object.entries(mix).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${SHORT[k]} ${Math.round(100 * v / total)}%`).join(" · ");
+    return `<figure><canvas id="sc${i}" width="480" height="360" role="img" aria-label="${name}: illustrative dot mix"></canvas><figcaption><span>${name}</span><span class="mix">${desc}</span></figcaption></figure>`;
+  }).join("");
+}
+function drawScenes() {
+  SCENES.forEach(([name, mix], i) => {
+    const cv = document.getElementById("sc" + i), ctx = cv.getContext("2d");
+    const W = cv.width, H = cv.height, r = rng(1000 + i * 7919);
+    ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue("--bg");
+    ctx.fillRect(0, 0, W, H);
+    const total = Object.values(mix).reduce((a, b) => a + b, 0);
+    const keys = Object.keys(mix);
+    const centres = Object.fromEntries(keys.map(k => [k, [W * (0.15 + 0.7 * r()), H * (0.15 + 0.7 * r())]]));
+    const pts = [];
+    for (const k of keys) {
+      const n = Math.round(4200 * mix[k] / total);
+      for (let j = 0; j < n; j++) {
+        let x, y;
+        if (r() < 0.45) { x = W * r(); y = H * r(); }
+        else { x = centres[k][0] + gauss(r) * W * 0.16; y = centres[k][1] + gauss(r) * H * 0.16; }
+        if (x < 0 || y < 0 || x > W || y > H) { j--; continue; }
+        pts.push([x, y, k]);
+      }
+    }
+    for (let j = pts.length - 1; j > 0; j--) { const t = Math.floor(r() * (j + 1)); [pts[j], pts[t]] = [pts[t], pts[j]]; }
+    const col = Object.fromEntries(keys.map(k => [k, sim(byId[k].hex, mode)]));
+    const rad = dot * (W / cv.clientWidth || 1) * 0.9;
+    for (const [x, y, k] of pts) { ctx.fillStyle = col[k]; ctx.beginPath(); ctx.arc(x, y, rad, 0, 6.2832); ctx.fill(); }
+  });
+}
+
+// --- taxonomy ---
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function buildTax() {
+  let nCt = 0, nL2 = 0;
+  document.getElementById("tax").innerHTML = DATA.l1.map(g => {
+    const ct = g.l2.filter(x => x.contested).length; nCt += ct; nL2 += g.l2.length;
+    const items = g.l2.map(x => `<li class="${x.contested ? "has-ct" : ""}"><span class="nm">${esc(x.name)}<span class="id">${esc(x.id)}</span>${x.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</span><span class="ex">${esc(x.ex)}</span>${x.contested ? `<span class="ct">${esc(x.contested.replace(/CONTESTED( \(brief\))?:/g, m => m.includes("brief") ? "In the brief's list:" : "To confirm:"))}</span>` : ""}${x.note ? `<span class="ex">${esc(x.note)}</span>` : ""}</li>`).join("");
+    return `<details class="l1 ${ct ? "any-ct" : ""}"><summary><i style="background:${g.hex}" data-hex="${g.hex}"></i><span class="n">${g.gid}</span><span>${esc(g.name)}</span><span class="cnt">${g.l2.length} clusters${ct ? ` · <b>${ct} to confirm</b>` : ""}</span></summary>${g.note ? `<p class="l1note">${esc(g.note)}</p>` : ""}<ul class="l2s">${items}</ul></details>`;
+  }).join("");
+  document.getElementById("taxsum").textContent = `${DATA.l1.length} groups · ${nL2} clusters · ${nCt} clusters with a placement to confirm`;
+}
+
+// --- sources table ---
+function buildRows() {
+  const tierOf = c => c.tier.replace(/[^0-9]/g, "")[0];
+  const pops = {}; let all = 0;
+  for (const c of DATA.countries) { pops[tierOf(c)] = (pops[tierOf(c)] || 0) + c.pop; all += c.pop; }
+  document.getElementById("tiersum").innerHTML =
+    `<span>These countries: <b>${(all / 1000).toFixed(1)}</b> bn people, about <b>${Math.round(100 * all / 8232)}%</b> of the world</span>` +
+    ["1", "2", "3", "4"].map(t => `<span>Tier ${t}: <b>${Math.round(100 * pops[t] / 8232)}%</b> of world</span>`).join("");
+  document.getElementById("rows").innerHTML = DATA.countries.map(c => {
+    const changed = c.brief.replace("*", "") !== c.tier.replace("*", "");
+    const ok = c.fetch.startsWith("✓");
+    return `<tr><td class="num">${c.iso3 === "CAN" ? "—" : c.rank}</td><td>${esc(c.name)}</td><td class="num">${c.pop.toLocaleString("en")}</td>` +
+      `<td class="tier"><span class="chip">${esc(c.brief)}</span><span class="arrow">→</span><span class="chip ${changed ? "changed" : ""}">${esc(c.tier)}</span></td>` +
+      `<td>${esc(c.src)}</td><td class="num">${esc(c.year)}</td><td>${esc(c.unit)}</td><td class="fetch ${ok ? "ok" : ""}">${esc(c.fetch)}</td></tr>`;
+  }).join("");
+}
+
+function recolour() {
+  drawLegend(); drawScenes();
+  document.querySelectorAll("#tax summary i").forEach(el => el.style.background = sim(el.dataset.hex, mode));
+}
+document.getElementById("cvd").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  mode = b.dataset.k;
+  document.querySelectorAll("#cvd button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  recolour();
+});
+document.getElementById("dotsize").addEventListener("input", e => { dot = +e.target.value; drawScenes(); });
+document.getElementById("onlyct").addEventListener("change", e => {
+  document.getElementById("tax").classList.toggle("only-contested", e.target.checked);
+  document.querySelectorAll("#tax details.any-ct").forEach(d => d.open = e.target.checked);
+});
+window.addEventListener("resize", () => { clearTimeout(window._rt); window._rt = setTimeout(drawScenes, 150); });
+
+buildScenes(); buildTax(); buildRows(); recolour();
+</script>
