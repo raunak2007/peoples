@@ -22,3 +22,27 @@ Confidence: high (main groups), low (sub-splits). Rows marked 'estimate' in `sou
 | aun.ilocano | 2.18 | aun.palauan | 3.78 |
 | aun.cebuano | 2.14 | eas.korean_people | 3.16 |
 | aun.hiligaynon | 2.10 | edn.white_usa | 2.52 |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: the 3,453 multiracial persons are kept as `mix.unspecified`; the other 142 of 'Others' stay `unk.other_unspecified`.
+
+Confidence: high. Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- US Census Bureau, 2020 Census for the CNMI, CNMI Title V MCH narrative 2022, Table 3; 2020 Island Areas press release: https://www.census.gov/newsroom/press-releases/2022/2020-island-areas-northern-mariana.html
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.chamorro | 29.74 | aun.filipino_unspecified | 32.66 |
+| eas.han.unspecified | 8.27 | aun.chamorro | 25.36 |
+| aun.tagalog | 7.74 | mix.unspecified | 7.30 |
+| aun.carolinian | 5.55 | eas.han.unspecified | 6.91 |
+| aun.chuukese | 5.40 | aun.chuukese | 5.40 |
+| aun.bisaya | 4.55 | aun.carolinian | 4.80 |
+| aun.palauan | 4.01 | aun.palauan | 3.78 |
+| eas.korean_people | 3.85 | eas.korean_people | 3.16 |

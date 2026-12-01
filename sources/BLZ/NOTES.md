@@ -22,3 +22,26 @@ Confidence: high. Rows marked 'estimate' in `source` are not from a published ta
 | ind.mopan | 2.95 | afd.garifuna | 3.99 |
 | seu.spanish | 1.99 | nwe.german_people | 3.84 |
 | mix.mestizo_slv | 1.74 | mix.mestizo_slv | 2.79 |
+
+## Audit 5 (americas, 1 Dec 2026)
+
+Mennonites (a census ethnic group, 3.84%) move from German to the proposed leaf `nwe.mennonite`. East Indian stays at the 2022 census 1.5% (the 3.9% quoted by audit 5 is the 2010 census).
+
+Confidence: high.
+
+### Sources
+
+- Statistical Institute of Belize, 2022 Population and Housing Census, Key Findings Report, ethnicity table
+
+### Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
+
+| Before | % | After | % |
+|---|---|---|---|
+| mix.mestizo_blz | 41.12 | mix.mestizo_blz | 40.63 |
+| afd.belizean_kriol | 25.50 | afd.belizean_kriol | 25.19 |
+| ind.qeqchi | 6.72 | ind.qeqchi | 6.60 |
+| mix.ladino_gtm | 4.51 | mix.ladino_gtm | 4.47 |
+| ind.mopan | 4.08 | ind.mopan | 4.01 |
+| nwe.german_people | 4.03 | afd.garifuna | 3.99 |
+| afd.garifuna | 4.01 | nwe.mennonite | 3.84 |
+| mix.mestizo_slv | 2.78 | mix.mestizo_slv | 2.79 |

@@ -1,497 +1,561 @@
 source_code,source_label,group_id,share,basis,confidence,note
 ES|Española,Española,seu.spanish,1.0,residual,medium,brief section 5: majority residual
-ES|Alemania,Alemania,nwe.german_people,0.91041303,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,iac.turkish,0.01304709,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,mena.syrian,0.00992604,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.polish,0.0089566,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.romanian,0.00854781,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,seu.italian_people,0.00689772,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.ukrainian,0.00665781,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.croat,0.00519623,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.serb,0.00490895,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.russian,0.00436063,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,iac.kurd,0.00420748,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.bulgarian,0.004036,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,seu.greek_people,0.00391043,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,seu.albanian_people,0.00326918,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,eeu.hungarian_people,0.00298933,citizenship,medium,origin_mix(DEU)
-ES|Alemania,Alemania,mena.iraqi_arab,0.00267567,citizenship,medium,origin_mix(DEU)
-ES|Bulgaria,Bulgaria,eeu.bulgarian,0.86872097,citizenship,medium,origin_mix(BGR)
-ES|Bulgaria,Bulgaria,iac.turkish,0.08612209,citizenship,medium,origin_mix(BGR)
-ES|Bulgaria,Bulgaria,eeu.roma,0.04515694,citizenship,medium,origin_mix(BGR)
-ES|Francia,Francia,nwe.french_people,0.95152681,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,mena.algerian_arab,0.01091796,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,mena.moroccan_arab,0.00853186,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,seu.portuguese,0.00836931,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,mena.tunisian_arab,0.00543236,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,seu.italian_people,0.00400763,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,iac.turkish,0.00312664,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,mena.amazigh_unspecified,0.00309596,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,eeu.unspecified,0.00256732,citizenship,medium,origin_mix(FRA)
-ES|Francia,Francia,seu.spanish,0.00242415,citizenship,medium,origin_mix(FRA)
-ES|Italia,Italia,seu.italian_people,0.95336048,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,eeu.romanian,0.01705679,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,seu.albanian_people,0.00681939,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,eas.han.unspecified,0.00517843,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,mena.moroccan_arab,0.00435494,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,eeu.ukrainian,0.00423589,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,sas.bengali,0.00401539,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,mena.egyptian.unspecified,0.00281587,citizenship,medium,origin_mix(ITA)
-ES|Italia,Italia,mena.tunisian_arab,0.00216282,citizenship,medium,origin_mix(ITA)
-ES|Polonia,Polonia,eeu.polish,0.97659867,citizenship,medium,origin_mix(POL)
-ES|Polonia,Polonia,eeu.silesian,0.01380711,citizenship,medium,origin_mix(POL)
-ES|Polonia,Polonia,eeu.kashubian,0.00391959,citizenship,medium,origin_mix(POL)
-ES|Polonia,Polonia,nwe.german_people,0.00352377,citizenship,medium,origin_mix(POL)
-ES|Polonia,Polonia,eeu.ukrainian,0.00215086,citizenship,medium,origin_mix(POL)
-ES|Portugal,Portugal,seu.portuguese,0.92673487,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,mix.pardo_bra,0.01588448,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,edn.branco_bra,0.01534474,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,nwe.british_unspecified,0.00703774,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,mix.cape_verdean,0.00643763,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,eeu.ukrainian,0.00421239,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,eas.han.unspecified,0.00386665,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,seu.italian_people,0.00372254,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,afd.afro_brazilian,0.00354762,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,eeu.romanian,0.00354726,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,nwe.french_people,0.00316322,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,sas.bengali,0.00224365,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,nwe.german_people,0.00214724,citizenship,medium,origin_mix(PRT)
-ES|Portugal,Portugal,seu.spanish,0.00210997,citizenship,medium,origin_mix(PRT)
-ES|Reino Unido,Reino Unido,nwe.british_unspecified,0.73191513,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,nwe.scottish,0.06574817,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,sas.indian_unspecified,0.0315693,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,nwe.white_nir,0.0290907,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,sas.pakistani_unspecified,0.02702028,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,nwe.european_unspecified,0.01785287,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,afd.afro_caribbean,0.01433799,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,eeu.polish,0.01148701,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,sas.bangladeshi_unspecified,0.01071255,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,nwe.irish,0.00924367,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,eas.han.unspecified,0.00837254,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,mena.arab_unspecified,0.00618485,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,eeu.romanian,0.00592279,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,sas.unspecified,0.00482876,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,waf.nigerian_unspecified,0.0045521,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,mix.mixed_gbr,0.00422392,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,horn.somali,0.00320429,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,edn.unspecified,0.00295727,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,aun.filipino_unspecified,0.0029059,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,eeu.unspecified,0.00280286,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,sas.sri_lankan_unspecified,0.00256511,citizenship,medium,origin_mix(GBR)
-ES|Reino Unido,Reino Unido,seu.italian_people,0.00250194,citizenship,medium,origin_mix(GBR)
-ES|Rumanía,Rumanía,eeu.romanian,0.90102813,citizenship,medium,origin_mix(ROU)
-ES|Rumanía,Rumanía,eeu.hungarian_people,0.06134679,citizenship,medium,origin_mix(ROU)
-ES|Rumanía,Rumanía,eeu.roma,0.03480766,citizenship,medium,origin_mix(ROU)
-ES|Rumanía,Rumanía,eeu.ukrainian,0.00281742,citizenship,medium,origin_mix(ROU)
-ES|Rusia,Rusia,eeu.russian,0.84337068,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.tatar.unspecified,0.03812705,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.chechen,0.01448069,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.bashkir,0.0127662,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.chuvash,0.00844992,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.avar,0.00840964,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.armenian_people,0.00772017,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,eeu.ukrainian,0.00579028,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.dargin,0.00524567,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.kumyk,0.00475531,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.kazakh,0.00467936,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.ingush,0.00457982,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.kabardian,0.0043782,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.lezgin,0.00409829,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.ossetian,0.003929,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.sakha,0.00389586,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.azerbaijani,0.00387926,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.buryat,0.00368003,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,eeu.mari,0.00337373,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,eeu.mordvin.unspecified,0.00332249,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,eeu.udmurt,0.00309248,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,iac.tajik,0.00286228,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.uzbek,0.00262954,citizenship,medium,origin_mix(RUS)
-ES|Rusia,Rusia,tms.tuvan,0.00248405,citizenship,medium,origin_mix(RUS)
-ES|Ucrania,Ucrania,eeu.ukrainian,0.78786227,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.russian,0.17622197,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.belarusian,0.00584196,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.moldovan,0.00564814,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,tms.crimean_tatar,0.00561054,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.bulgarian,0.0044436,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.hungarian_people,0.00360179,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.romanian,0.00341366,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,eeu.polish,0.00300977,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,mena.jewish_unspecified,0.00225677,citizenship,medium,origin_mix(UKR)
-ES|Ucrania,Ucrania,iac.armenian_people,0.00208953,citizenship,medium,origin_mix(UKR)
-ES|Argelia,Argelia,mena.algerian_arab,0.72100941,citizenship,medium,origin_mix(DZA)
-ES|Argelia,Argelia,mena.kabyle,0.14019628,citizenship,medium,origin_mix(DZA)
-ES|Argelia,Argelia,mena.amazigh_unspecified,0.07850991,citizenship,medium,origin_mix(DZA)
-ES|Argelia,Argelia,mena.chaoui,0.05607851,citizenship,medium,origin_mix(DZA)
-ES|Argelia,Argelia,mena.mozabite,0.00420589,citizenship,medium,origin_mix(DZA)
-ES|Marruecos,Marruecos,mena.moroccan_arab,0.592,citizenship,medium,origin_mix(MAR)
-ES|Marruecos,Marruecos,mena.shilha,0.14112,citizenship,medium,origin_mix(MAR)
-ES|Marruecos,Marruecos,mena.amazigh_unspecified,0.13328,citizenship,medium,origin_mix(MAR)
-ES|Marruecos,Marruecos,mena.central_atlas_amazigh,0.0784,citizenship,medium,origin_mix(MAR)
-ES|Marruecos,Marruecos,mena.riffian,0.0392,citizenship,medium,origin_mix(MAR)
-ES|Marruecos,Marruecos,mena.sahrawi,0.016,citizenship,medium,origin_mix(MAR)
-ES|Nigeria,Nigeria,waf.yoruba,0.21404333,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.hausa,0.1950852,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.igbo,0.18346571,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.ijaw,0.10192539,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.fula,0.05911673,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.edo,0.03658546,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.tiv,0.02548135,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.ibibio,0.02456936,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.idoma,0.01773863,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.jukun,0.01773863,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,nsa.kanuri,0.01477918,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.other_middle_belt,0.01477918,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.nupe,0.01182335,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.kambari,0.01084811,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.annang,0.01023723,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,mena.chadian_arab,0.00745076,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.berom,0.00682152,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.boki,0.00648416,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.ekoi,0.00648416,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.oron,0.00614234,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.ogoni,0.00509627,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.gun,0.00487901,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.afizere,0.00454768,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.atyap,0.00388008,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.chamba,0.00261853,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.bajju,0.00258672,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.bura,0.00247225,citizenship,medium,origin_mix(NGA)
-ES|Nigeria,Nigeria,waf.dendi,0.00231968,citizenship,medium,origin_mix(NGA)
-ES|Senegal,Senegal,waf.wolof,0.43571164,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.serer,0.15024539,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.fula,0.13822576,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.toucouleur,0.0921505,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.jola,0.05508997,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.mandinka,0.04807853,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,mena.bidhan,0.02996572,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.soninke,0.02003272,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.balanta,0.01096813,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.manjak,0.00751202,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.bambara,0.00400654,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.other_mande,0.00400654,citizenship,medium,origin_mix(SEN)
-ES|Senegal,Senegal,waf.tenda,0.00400654,citizenship,medium,origin_mix(SEN)
-ES|Argentina,Argentina,edn.argentine,0.9817137,citizenship,medium,origin_mix(ARG)
-ES|Argentina,Argentina,seu.italian_people,0.01509826,citizenship,medium,origin_mix(ARG)
-ES|Argentina,Argentina,ind.mapuche,0.00318804,citizenship,medium,origin_mix(ARG)
-ES|Bolivia,Bolivia,mix.mestizo_bol,0.41334812,citizenship,medium,origin_mix(BOL)
-ES|Bolivia,Bolivia,ind.quechua,0.31253151,citizenship,medium,origin_mix(BOL)
-ES|Bolivia,Bolivia,ind.aymara,0.25204153,citizenship,medium,origin_mix(BOL)
-ES|Bolivia,Bolivia,ind.chiquitano,0.01361024,citizenship,medium,origin_mix(BOL)
-ES|Bolivia,Bolivia,ind.guarani.chiriguano,0.0054441,citizenship,medium,origin_mix(BOL)
-ES|Bolivia,Bolivia,ind.mojeno,0.0030245,citizenship,medium,origin_mix(BOL)
-ES|Brasil,Brasil,mix.pardo_bra,0.45380613,citizenship,medium,origin_mix(BRA)
-ES|Brasil,Brasil,edn.branco_bra,0.43838579,citizenship,medium,origin_mix(BRA)
-ES|Brasil,Brasil,afd.afro_brazilian,0.10135379,citizenship,medium,origin_mix(BRA)
-ES|Brasil,Brasil,eas.amarelo_bra,0.00425706,citizenship,medium,origin_mix(BRA)
-ES|Brasil,Brasil,ind.bra_unspecified,0.00219723,citizenship,medium,origin_mix(BRA)
-ES|Colombia,Colombia,mix.mestizo_col,0.88328814,citizenship,medium,origin_mix(COL)
-ES|Colombia,Colombia,afd.afro_colombian,0.08780334,citizenship,medium,origin_mix(COL)
-ES|Colombia,Colombia,ind.wayuu,0.00854002,citizenship,medium,origin_mix(COL)
-ES|Colombia,Colombia,ind.zenu,0.00658912,citizenship,medium,origin_mix(COL)
-ES|Colombia,Colombia,ind.nasa,0.00553823,citizenship,medium,origin_mix(COL)
-ES|Colombia,Colombia,ind.embera,0.00449743,citizenship,medium,origin_mix(COL)
-ES|Colombia,Colombia,ind.pastos,0.00374372,citizenship,medium,origin_mix(COL)
-ES|Cuba,Cuba,edn.blanco_cub,0.641,citizenship,medium,origin_mix(CUB)
-ES|Cuba,Cuba,mix.mulato_cub,0.26566,citizenship,medium,origin_mix(CUB)
-ES|Cuba,Cuba,afd.afro_cuban,0.09334,citizenship,medium,origin_mix(CUB)
-ES|Chile,Chile,mix.mestizo_chl,0.87453616,citizenship,medium,origin_mix(CHL)
-ES|Chile,Chile,ind.mapuche,0.09928794,citizenship,medium,origin_mix(CHL)
-ES|Chile,Chile,ind.aymara,0.01308795,citizenship,medium,origin_mix(CHL)
-ES|Chile,Chile,ind.diaguita,0.00756193,citizenship,medium,origin_mix(CHL)
-ES|Chile,Chile,ind.quechua,0.00290843,citizenship,medium,origin_mix(CHL)
-ES|Chile,Chile,ind.atacameno,0.00261759,citizenship,medium,origin_mix(CHL)
-ES|Ecuador,Ecuador,mix.mestizo_ecu,0.70363635,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,mix.montubio,0.07363637,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,afd.afro_ecuadorian,0.05050505,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.unspecified,0.04727273,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,edn.blanco_ecu,0.02454546,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.kayambi,0.0169697,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.puruha,0.0169697,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,mix.mulato_ecu,0.01636364,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.shuar,0.00909091,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.otavalo,0.00848485,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.panzaleo,0.00727272,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.amazonian,0.00707071,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.saraguro,0.00484848,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.kanari,0.00363637,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.chibuleo,0.00242424,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.kisapincha,0.00242424,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.kitu_kara,0.00242424,citizenship,medium,origin_mix(ECU)
-ES|Ecuador,Ecuador,ind.kichwa.waranka,0.00242424,citizenship,medium,origin_mix(ECU)
-ES|Paraguay,Paraguay,mix.mestizo_pry,0.95431128,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,nwe.german_people,0.01204477,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,mix.pardo_bra,0.00731809,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,edn.argentine,0.00716175,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,edn.branco_bra,0.00704587,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,ind.guarani.mbya,0.00363547,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,ind.guarani.ava,0.00302956,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,ind.nivacle,0.00282759,citizenship,medium,origin_mix(PRY)
-ES|Paraguay,Paraguay,ind.guarani.kaiowa,0.00262562,citizenship,medium,origin_mix(PRY)
-ES|Perú,Perú,mix.mestizo_per,0.60844669,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,ind.quechua,0.22486359,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,edn.blanco_per,0.06017604,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,afd.afro_peruvian,0.03641516,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,ind.aymara,0.02498484,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,ind.matses,0.02113488,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,ind.uitoto,0.01210026,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,ind.bora,0.00679264,citizenship,medium,origin_mix(PER)
-ES|Perú,Perú,ind.siona_secoya,0.0050859,citizenship,medium,origin_mix(PER)
-ES|República Dominicana,República Dominicana,mix.mestizo_dom,0.68310599,citizenship,medium,origin_mix(DOM)
-ES|República Dominicana,República Dominicana,afd.afro_dominican,0.15613851,citizenship,medium,origin_mix(DOM)
-ES|República Dominicana,República Dominicana,edn.blanco_dom,0.13662119,citizenship,medium,origin_mix(DOM)
-ES|República Dominicana,República Dominicana,afd.haitian,0.02413431,citizenship,medium,origin_mix(DOM)
-ES|Uruguay,Uruguay,edn.blanco_ury,0.90830587,citizenship,medium,origin_mix(URY)
-ES|Uruguay,Uruguay,afd.afro_uruguayan,0.07802628,citizenship,medium,origin_mix(URY)
-ES|Uruguay,Uruguay,seu.italian_people,0.01366785,citizenship,medium,origin_mix(URY)
-ES|Venezuela,Venezuela,mix.moreno_ven,0.46197383,citizenship,medium,origin_mix(VEN)
-ES|Venezuela,Venezuela,edn.blanco_ven,0.39353325,citizenship,medium,origin_mix(VEN)
-ES|Venezuela,Venezuela,afd.afro_venezuelan,0.12610658,citizenship,medium,origin_mix(VEN)
-ES|Venezuela,Venezuela,ind.wayuu,0.01552624,citizenship,medium,origin_mix(VEN)
-ES|Venezuela,Venezuela,ind.other_amazonian,0.0028601,citizenship,medium,origin_mix(VEN)
-ES|China,China,eas.han.unspecified,0.92264934,citizenship,medium,origin_mix(CHN)
-ES|China,China,msea.zhuang,0.01410257,citizenship,medium,origin_mix(CHN)
-ES|China,China,tms.uyghur,0.00852198,citizenship,medium,origin_mix(CHN)
-ES|China,China,eas.hui,0.00820207,citizenship,medium,origin_mix(CHN)
-ES|China,China,msea.hmong,0.00797798,citizenship,medium,origin_mix(CHN)
-ES|China,China,tms.manchu,0.00744442,citizenship,medium,origin_mix(CHN)
-ES|China,China,tbu.yi,0.00708488,citizenship,medium,origin_mix(CHN)
-ES|China,China,tbu.tujia,0.0068839,citizenship,medium,origin_mix(CHN)
-ES|China,China,tbu.tibetan,0.00511681,citizenship,medium,origin_mix(CHN)
-ES|China,China,tms.mongol.unspecified,0.00452823,citizenship,medium,origin_mix(CHN)
-ES|China,China,msea.bouyei,0.00258526,citizenship,medium,origin_mix(CHN)
-ES|China,China,msea.dong,0.00251952,citizenship,medium,origin_mix(CHN)
-ES|China,China,msea.yao,0.00238304,citizenship,medium,origin_mix(CHN)
-ES|Pakistán,Pakistán,sas.punjabi,0.36953756,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,iac.pashtun,0.18037343,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.sindhi,0.14624823,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.saraiki,0.11977754,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.urdu,0.09154678,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,iac.baloch,0.03207091,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.hindko,0.02533928,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.unspecified,0.01298316,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,iac.brahui,0.01115788,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.mewati,0.00442099,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.kohistani,0.0043555,citizenship,medium,origin_mix(PAK)
-ES|Pakistán,Pakistán,sas.gujjar,0.00218874,citizenship,medium,origin_mix(PAK)
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.dutch_people,0.19539213,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.belgian,0.16323085,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swedish,0.09095607,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.irish,0.08040779,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.lithuanian,0.06692144,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.moldovan,0.06357783,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swiss,0.05074552,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finnish,0.05021634,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.norwegian,0.04911245,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.danish,0.04052021,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.polish,0.01551618,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.german_people,0.01086782,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.romanian,0.01045979,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.russian,0.00992578,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.turkish,0.00905223,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.ukrainian,0.00696453,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.moroccan_arab,0.00681287,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.syrian,0.00592276,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.italian_people,0.00577065,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.french_people,0.0054648,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.unspecified,0.00446064,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.indo,0.00439084,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eas.han.unspecified,0.00404567,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.european_unspecified,0.00392033,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.gagauz,0.00324433,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.kurd,0.00322348,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.iraqi_arab,0.00290621,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.british_unspecified,0.00288739,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.bulgarian,0.00281979,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finland_swede,0.00266474,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.portuguese,0.00256805,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.slavic_unspecified,0.00254991,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,horn.somali,0.00238524,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.curacaoan,0.00225472,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.spanish,0.00198794,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.latvian,0.00186661,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.surinamese_creole,0.00161794,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.shilha,0.00160923,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.amazigh_unspecified,0.00157842,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.serb,0.00155069,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,sas.indo_caribbean,0.00152657,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.albanian_people,0.00151065,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.flemish,0.00121635,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.maroon_unspecified,0.001209,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.unspecified,0.00114112,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.belarusian,0.0010261,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.fula,0.13290212,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.mandinka,0.10180815,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,bnt.fang,0.09940689,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.bambara,0.0923573,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.malinke,0.05513547,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.wolof,0.03983727,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,mena.bidhan,0.03353072,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.soninke,0.03289412,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,mena.haratin,0.03286206,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.asante,0.02876387,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.jola,0.02706293,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.ewe,0.02492869,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.dogon,0.02372075,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.susu,0.0207477,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,mena.tuareg,0.02072974,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.fante,0.01653922,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.senufo,0.01636465,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.songhai_people,0.01609812,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.minyanka,0.00980813,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.dagomba,0.00901268,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.toucouleur,0.00862629,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.bono,0.00793883,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.unspecified,0.00793708,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.other_gur,0.00767553,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.dangme,0.00767037,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.ga,0.00767037,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,bnt.bubi,0.00753961,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.akyem,0.00727726,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.other_mande,0.00546377,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.konkomba,0.00540761,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.kwahu,0.00463098,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.wassa,0.00463098,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.dagaba,0.00450634,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.frafra,0.00450634,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.bozo,0.00437101,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,bnt.ndowe,0.00417578,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.khassonke,0.00410449,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.akuapem,0.00396941,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.kusasi,0.00360507,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.nzema,0.00330785,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.sefwi,0.00330785,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,bnt.duala,0.00320636,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.bwa,0.00301174,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.kissi,0.00299277,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.jalonke,0.00272982,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.bobo,0.00271856,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.mamprusi,0.0027038,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.assin,0.00264628,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.other,0.00264628,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.lobi,0.00248396,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.agona,0.00198471,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.ahafo,0.00198471,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.ahanta,0.00198471,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.denkyira,0.00198471,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.kpelle,0.00190868,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.gurunsi,0.00180254,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.builsa,0.0013519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.moba,0.0013519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.nanumba,0.0013519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.sisaala,0.0013519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.wala,0.0013519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.akan.aowin,0.00132314,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,waf.loma,0.00125039,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De Africa|rest,De Africa: other nationalities,afd.fernandino,0.00104394,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
-ES|De América|rest,De América: other nationalities,mix.mestizo_hnd,0.47543183,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,mix.mestizo_nic,0.20140643,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,mix.mestizo_mex,0.10698208,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.lenca,0.02666759,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.english,0.02119224,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.german_people,0.01853475,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,afd.nicaraguan_creole,0.0179158,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.irish,0.01479276,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.miskitu,0.01391126,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,afd.african_american,0.01196464,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,afd.garifuna,0.0104678,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,edn.white_usa,0.01022162,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,afd.unspecified,0.0072997,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,seu.italian_people,0.00709676,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.mexican_indigenous_unspecified,0.00596455,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.nahua,0.00363279,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,eeu.polish,0.00336576,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,mix.puerto_rican,0.00286567,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,edn.american,0.00282484,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.french_people,0.00281749,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.scottish,0.0028044,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,sas.indian_unspecified,0.0024452,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,eas.han.unspecified,0.00241692,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,mix.latino_unspecified,0.00230159,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.chorti,0.00228579,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,aun.filipino_unspecified,0.00200245,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.cacaopera_matagalpa,0.00199774,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.yucatec_maya,0.00184516,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.european_unspecified,0.00178688,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,afd.afro_mexican,0.0017354,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.norwegian,0.00140696,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.dutch_people,0.0013159,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,nwe.swedish,0.00129852,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,edn.blanco_cub,0.00120577,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,mix.mestizo_slv,0.00119822,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.pipil,0.0011429,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.tolupan,0.0011429,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,msea.viet,0.00109881,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.mixtec,0.00108821,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,mix.mestizo_dom,0.00108485,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De América|rest,De América: other nationalities,ind.zapotec,0.00103907,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
-ES|De Asia|rest,De Asia: other nationalities,sas.bengali,0.21023601,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.hindi,0.13232773,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.tagalog,0.09270729,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.bisaya,0.04944389,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.marathi,0.03435458,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.telugu,0.03139519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.cebuano,0.02781219,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.ilocano,0.02781219,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.tamil,0.02655303,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.hiligaynon,0.02472194,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.bikol,0.0216317,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.bhojpuri,0.02158163,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.gujarati,0.02129754,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.urdu,0.01920085,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.kannadiga,0.01772873,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.filipino_unspecified,0.01545121,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.malayali,0.01348511,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.punjabi,0.01299338,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.waray,0.01236097,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.rajasthani,0.01228391,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.odia,0.01132683,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.kapampangan,0.00927073,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.other_philippine_highland,0.00800801,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.bhil,0.00736352,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.other,0.0072486,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.maithili,0.00641308,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.assamese,0.0063652,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.pangasinan,0.00618049,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.gond,0.00610505,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.maguindanao,0.00550416,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.maranao,0.00550416,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.chhattisgarhi,0.00544967,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.magahi,0.00542912,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,eas.han.unspecified,0.00539623,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.boholano,0.00463536,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.tausug,0.0045868,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.haryanvi,0.00434497,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.khortha,0.00344161,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.santal,0.00334572,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.manobo,0.00323774,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.marwari,0.00320979,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.karay_a,0.00309024,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.masbateno,0.00309024,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.aklanon,0.00247219,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.malvi,0.00230787,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.kashmiri,0.00229514,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.bundeli,0.0022365,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.surigaonon,0.00216317,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.lambadi,0.00207672,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.other_adivasi_other,0.00204978,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.himachali,0.00190233,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.kankanaey,0.00188868,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.subanen,0.00188868,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.oraon,0.00182972,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.awadhi,0.00175901,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.mina,0.00167665,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.blaan,0.00161887,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.capiznon,0.00154512,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.ibanag,0.00154512,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.sambal,0.00154512,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.zamboangueno,0.00154512,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.nagpuri,0.00154027,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,aun.sama_bajau,0.00146778,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.dogri,0.00146186,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.mewari,0.00135448,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.tulu,0.00127067,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,dsa.munda_people,0.00120842,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.surjapuri,0.00117065,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.bagheli,0.00114607,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
-ES|De Asia|rest,De Asia: other nationalities,sas.nepali,0.00110762,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|Alemania,Alemania,nwe.german_people,0.81479026,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,iac.turkish,0.03005682,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.polish,0.01887609,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,mena.syrian,0.01487748,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.ukrainian,0.01456074,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.russian,0.01085696,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.romanian,0.01034966,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,seu.italian_people,0.01001596,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,iac.kurd,0.00863219,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,seu.albanian_people,0.00785159,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.serb,0.00716472,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.croat,0.00537616,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,seu.greek_people,0.0047676,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.bulgarian,0.00428272,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.bosniak,0.00393103,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,mena.iraqi_arab,0.003773,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.hungarian_people,0.00373309,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,nwe.austrian,0.00317336,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,iac.pashtun,0.00314534,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eas.han.unspecified,0.00288929,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,seu.spanish,0.00271997,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,msea.viet,0.00258981,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,nwe.french_people,0.00243333,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,iac.persian_people,0.00233993,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,seu.portuguese,0.00231042,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,eeu.czech,0.00226286,citizenship,medium,origin_mix(DEU)
+ES|Alemania,Alemania,mena.moroccan_arab,0.00223962,citizenship,medium,origin_mix(DEU)
+ES|Bulgaria,Bulgaria,eeu.bulgarian,0.86220915,citizenship,medium,origin_mix(BGR)
+ES|Bulgaria,Bulgaria,iac.turkish,0.08620105,citizenship,medium,origin_mix(BGR)
+ES|Bulgaria,Bulgaria,eeu.roma,0.04479256,citizenship,medium,origin_mix(BGR)
+ES|Bulgaria,Bulgaria,eeu.ukrainian,0.00679724,citizenship,medium,origin_mix(BGR)
+ES|Francia,Francia,nwe.french_people,0.85924597,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.algerian_arab,0.02607711,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.moroccan_arab,0.0183824,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,seu.portuguese,0.01796332,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,seu.italian_people,0.01500071,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.tunisian_arab,0.01156055,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,seu.spanish,0.01007304,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,iac.turkish,0.00716136,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.amazigh_unspecified,0.00695167,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.kabyle,0.00500259,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.sephardi,0.00491178,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.shilha,0.00425447,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,eas.han.unspecified,0.00355759,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,waf.fula,0.00253868,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,eeu.romanian,0.00251515,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,msea.viet,0.00242454,citizenship,medium,origin_mix(FRA)
+ES|Francia,Francia,mena.central_atlas_amazigh,0.00237907,citizenship,medium,origin_mix(FRA)
+ES|Italia,Italia,seu.italian_people,0.93948809,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,eeu.romanian,0.01676017,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,seu.albanian_people,0.01404238,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,mena.moroccan_arab,0.00757853,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,eas.han.unspecified,0.0055096,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,eeu.ukrainian,0.00543102,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,sas.bengali,0.00496052,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,mena.egyptian.unspecified,0.00410594,citizenship,medium,origin_mix(ITA)
+ES|Italia,Italia,mena.tunisian_arab,0.00212375,citizenship,medium,origin_mix(ITA)
+ES|Polonia,Polonia,eeu.polish,0.95158511,citizenship,medium,origin_mix(POL)
+ES|Polonia,Polonia,eeu.ukrainian,0.02241332,citizenship,medium,origin_mix(POL)
+ES|Polonia,Polonia,eeu.silesian,0.01359686,citizenship,medium,origin_mix(POL)
+ES|Polonia,Polonia,eeu.russian,0.00513386,citizenship,medium,origin_mix(POL)
+ES|Polonia,Polonia,eeu.kashubian,0.00383816,citizenship,medium,origin_mix(POL)
+ES|Polonia,Polonia,nwe.german_people,0.00343269,citizenship,medium,origin_mix(POL)
+ES|Portugal,Portugal,seu.portuguese,0.92537082,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,seu.spanish,0.01813145,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,mix.pardo_bra,0.01584145,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,nwe.british_unspecified,0.00701782,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,mix.cape_verdean,0.00641934,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,eeu.ukrainian,0.00467588,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,eas.han.unspecified,0.00387052,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,seu.italian_people,0.00374395,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,eeu.romanian,0.0035547,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,afd.afro_brazilian,0.00353745,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,nwe.french_people,0.00322021,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,sas.bengali,0.00244506,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,nwe.german_people,0.00217135,citizenship,medium,origin_mix(PRT)
+ES|Reino Unido,Reino Unido,nwe.english,0.65526543,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,nwe.scottish,0.07000367,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,nwe.welsh,0.04251092,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,nwe.white_nir,0.02879342,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,nwe.british_unspecified,0.02003693,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.punjabi,0.01851387,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,afd.afro_caribbean,0.01847296,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,nwe.european_unspecified,0.01771169,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.pahari_pothwari,0.01692292,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,horn.somali,0.0146078,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,eeu.polish,0.0113436,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.sylheti,0.00970774,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,nwe.irish,0.0091727,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.gujarati,0.00899608,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,eas.han.unspecified,0.00895085,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,eeu.romanian,0.00586734,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.unspecified,0.0050395,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,mena.ashkenazi,0.004318,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,mix.mixed_gbr,0.00419572,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,mena.iraqi_arab,0.00417005,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,dsa.tamil,0.00392538,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,eeu.ukrainian,0.00326059,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,dsa.malayali,0.00313661,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,eeu.unspecified,0.00276622,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.urdu,0.00254104,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,sas.hindi,0.00252878,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,seu.italian_people,0.00247335,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,bnt.black_south_african_unspecified,0.00247171,citizenship,medium,origin_mix(GBR)
+ES|Reino Unido,Reino Unido,iac.pashtun,0.00229513,citizenship,medium,origin_mix(GBR)
+ES|Rumanía,Rumanía,eeu.romanian,0.90026508,citizenship,medium,origin_mix(ROU)
+ES|Rumanía,Rumanía,eeu.hungarian_people,0.05865696,citizenship,medium,origin_mix(ROU)
+ES|Rumanía,Rumanía,eeu.roma,0.03368385,citizenship,medium,origin_mix(ROU)
+ES|Rumanía,Rumanía,eeu.ukrainian,0.00739411,citizenship,medium,origin_mix(ROU)
+ES|Rusia,Rusia,eeu.russian,0.84714551,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.tatar.unspecified,0.03697271,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.chechen,0.01289514,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.bashkir,0.01197048,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.chuvash,0.00844838,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.armenian_people,0.0082668,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.avar,0.00759773,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,eeu.ukrainian,0.00683108,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.kazakh,0.00498454,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.dargin,0.00480722,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.kumyk,0.00437201,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.azerbaijani,0.00425222,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.ingush,0.00419795,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.kabardian,0.00394286,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.lezgin,0.00386161,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.sakha,0.00371689,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.ossetian,0.00367865,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.buryat,0.00365805,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,iac.tajik,0.00334073,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,eeu.mari,0.00326654,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,eeu.udmurt,0.0032033,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,eeu.mordvin.unspecified,0.00318462,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.uzbek,0.00304127,citizenship,medium,origin_mix(RUS)
+ES|Rusia,Rusia,tms.tuvan,0.00236371,citizenship,medium,origin_mix(RUS)
+ES|Ucrania,Ucrania,eeu.ukrainian,0.9201,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.russian,0.06,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.belarusian,0.0035,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.moldovan,0.0034,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,tms.crimean_tatar,0.0033,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.bulgarian,0.0026,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.hungarian_people,0.0021,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.romanian,0.002,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,eeu.polish,0.0018,citizenship,medium,origin_mix(UKR)
+ES|Ucrania,Ucrania,iac.armenian_people,0.0012,citizenship,medium,origin_mix(UKR)
+ES|Argelia,Argelia,mena.algerian_arab,0.71841845,citizenship,medium,origin_mix(DZA)
+ES|Argelia,Argelia,mena.kabyle,0.13969128,citizenship,medium,origin_mix(DZA)
+ES|Argelia,Argelia,mena.amazigh_unspecified,0.07822902,citizenship,medium,origin_mix(DZA)
+ES|Argelia,Argelia,mena.chaoui,0.05587658,citizenship,medium,origin_mix(DZA)
+ES|Argelia,Argelia,mena.mozabite,0.00419074,citizenship,medium,origin_mix(DZA)
+ES|Argelia,Argelia,mena.bidhan,0.00359393,citizenship,medium,origin_mix(DZA)
+ES|Marruecos,Marruecos,mena.moroccan_arab,0.59201118,citizenship,medium,origin_mix(MAR)
+ES|Marruecos,Marruecos,mena.shilha,0.14110278,citizenship,medium,origin_mix(MAR)
+ES|Marruecos,Marruecos,mena.amazigh_unspecified,0.1333018,citizenship,medium,origin_mix(MAR)
+ES|Marruecos,Marruecos,mena.central_atlas_amazigh,0.07838782,citizenship,medium,origin_mix(MAR)
+ES|Marruecos,Marruecos,mena.riffian,0.03919688,citizenship,medium,origin_mix(MAR)
+ES|Marruecos,Marruecos,mena.sahrawi,0.01599954,citizenship,medium,origin_mix(MAR)
+ES|Nigeria,Nigeria,waf.hausa,0.26762548,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.yoruba,0.18757383,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.igbo,0.15766433,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.fula,0.06201691,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ibibio,0.02896237,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.tiv,0.02627936,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,nsa.kanuri,0.02390994,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.igala,0.01676406,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ijaw,0.01570051,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.nupe,0.01569629,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.urhobo,0.01442391,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ekoi,0.01264139,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.idoma,0.01103497,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.other_chadic,0.01015466,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ebira,0.00956309,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ogoni,0.00943639,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.annang,0.00936315,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.gbagyi,0.00853279,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.other_middle_belt,0.00848032,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.bura,0.00826332,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.esan,0.00747786,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.afemai,0.00727062,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.edo,0.00706598,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.other_lower_niger,0.00612897,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.efik,0.00559291,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.other_adamawa_ubangi,0.00558211,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ikwerre,0.00487283,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.isoko,0.00457406,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.karekare,0.00453136,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.berom,0.00421116,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.marghi,0.0042022,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ngas,0.00410718,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.eggon,0.00371286,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.higi,0.00324785,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.ukwuani,0.00318304,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.chamba,0.00284701,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.jukun,0.00268372,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.mandara,0.00264034,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.mumuye,0.00256805,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.lelna,0.00249054,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.tarok,0.00246139,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.oron,0.00228849,citizenship,medium,origin_mix(NGA)
+ES|Nigeria,Nigeria,waf.igede,0.0021724,citizenship,medium,origin_mix(NGA)
+ES|Senegal,Senegal,waf.wolof,0.41364579,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.fula,0.190524,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.serer,0.13914517,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.toucouleur,0.12843243,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.mandinka,0.05118258,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.jola,0.03768803,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.soninke,0.0115121,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.manjak,0.01005602,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.balanta,0.00509831,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,mena.bidhan,0.00503881,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.mancanha,0.00403025,citizenship,medium,origin_mix(SEN)
+ES|Senegal,Senegal,waf.tenda,0.00364651,citizenship,medium,origin_mix(SEN)
+ES|Argentina,Argentina,mix.mestizo_arg,0.41715034,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,seu.italian_people,0.27586235,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,seu.spanish,0.200145,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,eeu.unspecified,0.0296294,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,nwe.french_people,0.02594601,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,nwe.german_people,0.00849316,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,nwe.british_unspecified,0.00704942,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,mix.mestizo_pry,0.00566798,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,ind.kawesqar,0.00409693,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,nwe.swiss,0.00401495,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,ind.quechua,0.00399853,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,seu.portuguese,0.00387962,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,ind.mapuche,0.00339201,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,mena.ashkenazi,0.00323024,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,nwe.belgian,0.00269976,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,mix.mestizo_bol,0.002432,citizenship,medium,origin_mix(ARG)
+ES|Argentina,Argentina,ind.aymara,0.0023123,citizenship,medium,origin_mix(ARG)
+ES|Bolivia,Bolivia,mix.mestizo_bol,0.56514188,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.quechua,0.14869054,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.aymara,0.14405396,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,seu.spanish,0.05019022,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.chiquitano,0.02581986,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.mojeno,0.0190231,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.guarani.chiriguano,0.01728049,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.other_amazonian,0.00856948,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.guarayo,0.00760884,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.movima,0.00570663,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,ind.tacana,0.00570663,citizenship,medium,origin_mix(BOL)
+ES|Bolivia,Bolivia,afd.afro_bolivian,0.00220837,citizenship,medium,origin_mix(BOL)
+ES|Brasil,Brasil,mix.pardo_bra,0.45399154,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,seu.portuguese,0.27126827,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,afd.afro_brazilian,0.1014134,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,seu.italian_people,0.07914107,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,nwe.european_unspecified,0.04271332,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,seu.spanish,0.03445553,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,nwe.german_people,0.0105744,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,eas.amarelo_bra,0.0042596,citizenship,medium,origin_mix(BRA)
+ES|Brasil,Brasil,ind.bra_unspecified,0.00218287,citizenship,medium,origin_mix(BRA)
+ES|Colombia,Colombia,mix.mestizo_col,0.5841323,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,seu.spanish,0.28383747,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,afd.afro_colombian,0.08277808,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,mix.moreno_ven,0.01942466,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,ind.wayuu,0.00823258,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,ind.zenu,0.0063008,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,ind.nasa,0.00534861,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,ind.embera,0.00426384,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,ind.pastos,0.00357708,citizenship,medium,origin_mix(COL)
+ES|Colombia,Colombia,afd.afro_venezuelan,0.00210458,citizenship,medium,origin_mix(COL)
+ES|Cuba,Cuba,seu.spanish,0.641009,citizenship,medium,origin_mix(CUB)
+ES|Cuba,Cuba,mix.mulato_cub,0.26565074,citizenship,medium,origin_mix(CUB)
+ES|Cuba,Cuba,afd.afro_cuban,0.09334026,citizenship,medium,origin_mix(CUB)
+ES|Chile,Chile,seu.spanish,0.47820132,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,mix.mestizo_chl,0.3744278,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,ind.mapuche,0.09302908,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,ind.aymara,0.01452188,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,afd.haitian,0.00891894,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,ind.quechua,0.00800417,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,ind.diaguita,0.00708423,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,mix.moreno_ven,0.0042173,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,mix.mestizo_per,0.00354347,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,afd.afro_venezuelan,0.00284084,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,mix.mestizo_col,0.00275874,citizenship,medium,origin_mix(CHL)
+ES|Chile,Chile,ind.atacameno,0.00245223,citizenship,medium,origin_mix(CHL)
+ES|Ecuador,Ecuador,mix.mestizo_ecu,0.78548451,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,mix.montubio,0.07820667,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,afd.afro_ecuadorian,0.035885,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.unspecified,0.02619508,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,seu.spanish,0.02226277,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,mix.mulato_ecu,0.01287706,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.puruha,0.00938635,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.kayambi,0.00937523,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.shuar,0.0050275,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.otavalo,0.00469318,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.panzaleo,0.00401998,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.amazonian,0.00390297,citizenship,medium,origin_mix(ECU)
+ES|Ecuador,Ecuador,ind.kichwa.saraguro,0.0026837,citizenship,medium,origin_mix(ECU)
+ES|Paraguay,Paraguay,mix.mestizo_pry,0.78433408,citizenship,medium,origin_mix(PRY)
+ES|Paraguay,Paraguay,seu.spanish,0.20186728,citizenship,medium,origin_mix(PRY)
+ES|Paraguay,Paraguay,ind.guarani.mbya,0.00459853,citizenship,medium,origin_mix(PRY)
+ES|Paraguay,Paraguay,ind.guarani.ava,0.00367297,citizenship,medium,origin_mix(PRY)
+ES|Paraguay,Paraguay,ind.nivacle,0.00294828,citizenship,medium,origin_mix(PRY)
+ES|Paraguay,Paraguay,ind.guarani.kaiowa,0.00257886,citizenship,medium,origin_mix(PRY)
+ES|Perú,Perú,mix.mestizo_per,0.59794083,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,ind.quechua,0.22966027,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,seu.spanish,0.07841422,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,afd.afro_peruvian,0.03613751,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,ind.aymara,0.02475749,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,mix.moreno_ven,0.01868567,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,ind.other_amazonian,0.00628238,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,afd.afro_venezuelan,0.00564558,citizenship,medium,origin_mix(PER)
+ES|Perú,Perú,ind.ashaninka,0.00247605,citizenship,medium,origin_mix(PER)
+ES|República Dominicana,República Dominicana,mix.mestizo_dom,0.59133566,citizenship,medium,origin_mix(DOM)
+ES|República Dominicana,República Dominicana,seu.spanish,0.18583868,citizenship,medium,origin_mix(DOM)
+ES|República Dominicana,República Dominicana,afd.afro_dominican,0.14679228,citizenship,medium,origin_mix(DOM)
+ES|República Dominicana,República Dominicana,afd.haitian,0.07181896,citizenship,medium,origin_mix(DOM)
+ES|República Dominicana,República Dominicana,mix.moreno_ven,0.00421442,citizenship,medium,origin_mix(DOM)
+ES|Uruguay,Uruguay,seu.italian_people,0.48170188,citizenship,medium,origin_mix(URY)
+ES|Uruguay,Uruguay,seu.spanish,0.42615782,citizenship,medium,origin_mix(URY)
+ES|Uruguay,Uruguay,afd.afro_uruguayan,0.07531487,citizenship,medium,origin_mix(URY)
+ES|Uruguay,Uruguay,mix.mestizo_arg,0.00530034,citizenship,medium,origin_mix(URY)
+ES|Uruguay,Uruguay,mix.moreno_ven,0.00476228,citizenship,medium,origin_mix(URY)
+ES|Uruguay,Uruguay,mena.ashkenazi,0.00417906,citizenship,medium,origin_mix(URY)
+ES|Uruguay,Uruguay,mix.pardo_bra,0.00258375,citizenship,medium,origin_mix(URY)
+ES|Venezuela,Venezuela,mix.moreno_ven,0.50303643,citizenship,medium,origin_mix(VEN)
+ES|Venezuela,Venezuela,seu.spanish,0.43894705,citizenship,medium,origin_mix(VEN)
+ES|Venezuela,Venezuela,afd.afro_venezuelan,0.03608748,citizenship,medium,origin_mix(VEN)
+ES|Venezuela,Venezuela,ind.wayuu,0.01614875,citizenship,medium,origin_mix(VEN)
+ES|Venezuela,Venezuela,ind.other_amazonian,0.00349809,citizenship,medium,origin_mix(VEN)
+ES|Venezuela,Venezuela,ind.warao,0.0022822,citizenship,medium,origin_mix(VEN)
+ES|China,China,eas.han.unspecified,0.92265161,citizenship,medium,origin_mix(CHN)
+ES|China,China,msea.zhuang,0.0141027,citizenship,medium,origin_mix(CHN)
+ES|China,China,tms.uyghur,0.00852214,citizenship,medium,origin_mix(CHN)
+ES|China,China,eas.hui,0.00820213,citizenship,medium,origin_mix(CHN)
+ES|China,China,msea.hmong,0.00797624,citizenship,medium,origin_mix(CHN)
+ES|China,China,tms.manchu,0.00744445,citizenship,medium,origin_mix(CHN)
+ES|China,China,tbu.yi,0.00708466,citizenship,medium,origin_mix(CHN)
+ES|China,China,tbu.tujia,0.0068834,citizenship,medium,origin_mix(CHN)
+ES|China,China,tbu.tibetan,0.00511684,citizenship,medium,origin_mix(CHN)
+ES|China,China,tms.mongol.unspecified,0.00452833,citizenship,medium,origin_mix(CHN)
+ES|China,China,msea.bouyei,0.00258516,citizenship,medium,origin_mix(CHN)
+ES|China,China,msea.dong,0.00251928,citizenship,medium,origin_mix(CHN)
+ES|China,China,msea.yao,0.00238306,citizenship,medium,origin_mix(CHN)
+ES|Pakistán,Pakistán,sas.punjabi,0.36985928,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,iac.pashtun,0.18136736,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.sindhi,0.14638161,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.saraiki,0.12014424,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.urdu,0.08899672,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,iac.baloch,0.03225899,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.hindko,0.02554702,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.unspecified,0.01297503,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,iac.brahui,0.01140371,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.mewati,0.00442228,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.kohistani,0.00436476,citizenship,medium,origin_mix(PAK)
+ES|Pakistán,Pakistán,sas.gujjar,0.002279,citizenship,medium,origin_mix(PAK)
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.dutch_people,0.19262967,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.flemish,0.0971666,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swedish,0.08413442,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.irish,0.07813542,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.lithuanian,0.06622497,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.moldovan,0.06409441,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.walloon,0.05673508,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finnish,0.05057092,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.norwegian,0.04909225,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.danish,0.04053593,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swiss_german,0.03404398,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.polish,0.01597472,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.russian,0.01257364,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.ukrainian,0.01222772,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.german_people,0.0120709,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.turkish,0.01043039,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.romanian,0.0103822,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.romand,0.00976825,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.italian_people,0.00921037,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.moroccan_arab,0.00797824,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.syrian,0.00702,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.french_people,0.00616842,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eas.han.unspecified,0.0051078,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.indo,0.00455152,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.spanish,0.00451209,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.unspecified,0.00439932,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.european_unspecified,0.00384076,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.kurd,0.00380139,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.iraqi_arab,0.00366984,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.gagauz,0.00326875,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,horn.somali,0.0030756,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.bulgarian,0.0029816,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.portuguese,0.00291517,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.serb,0.00291515,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.british_unspecified,0.0027815,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finland_swede,0.00265495,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.slavic_unspecified,0.00242028,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.curacaoan,0.00224097,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.albanian_people,0.00221272,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,sas.indo_caribbean,0.00202599,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.shilha,0.0018328,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.swiss_italian,0.0017982,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.belgian,0.00179122,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.amazigh_unspecified,0.00177261,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.surinamese_creole,0.00161985,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.maroon_unspecified,0.00125014,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,sas.unspecified,0.00121323,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.unspecified,0.00114471,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,aun.javanese,0.00103334,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.fula,0.13451556,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,bnt.fang,0.10184869,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.bambara,0.09129587,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.akan.unspecified,0.08540284,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.mandinka,0.07015896,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.malinke,0.05969175,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.soninke,0.0461413,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.wolof,0.03370373,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,mena.haratin,0.0320187,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,mena.bidhan,0.02782971,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.jola,0.02688303,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.ewe,0.02478372,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.songhai_people,0.0205005,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.susu,0.01916928,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.senufo,0.01694072,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,mena.tuareg,0.01670262,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.minyanka,0.01668406,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.dogon,0.01426586,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.bozo,0.01255755,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.dagomba,0.01158201,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.toucouleur,0.01037675,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.serer,0.00928534,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.ga,0.0083187,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.marka,0.00789886,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,bnt.bubi,0.00771531,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.konkomba,0.00751692,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.dangme,0.00678919,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.guan,0.00634638,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.dagaba,0.00597118,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.frafra,0.00491161,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.kpelle,0.00479186,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,bnt.ndowe,0.00427309,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.gurunsi,0.00404087,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.kissi,0.00403286,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.kusasi,0.00386085,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.bwa,0.00348186,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.khassonke,0.00306052,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.bissa,0.00291162,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.manjak,0.00282531,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.mamprusi,0.00280569,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.sisaala,0.00269134,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.moba,0.00250509,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.other_gur,0.00247893,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.other_mande,0.00213723,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.loma,0.00173226,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.bobo,0.00148417,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.jalonke,0.00143096,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.builsa,0.00140119,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.dyula,0.00132772,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.gurma,0.00126466,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.bassar,0.0012597,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.baga,0.00107322,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.mano,0.00107322,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.other_atlantic,0.00107322,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,afd.fernandino,0.00106828,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.wala,0.00105737,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De Africa|rest,De Africa: other nationalities,waf.nanumba,0.00105021,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
+ES|De América|rest,De América: other nationalities,mix.mestizo_hnd,0.43588223,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,mix.mestizo_nic,0.16203728,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,seu.spanish,0.10061643,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,mix.mestizo_mex,0.0925389,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.lenca,0.02877782,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.english,0.02503347,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.german_people,0.02113073,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,afd.african_american,0.01908644,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,afd.nicaraguan_creole,0.01795981,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.irish,0.01687301,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.miskitu,0.01132502,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,seu.italian_people,0.00768579,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.mexican_indigenous_unspecified,0.00598187,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,afd.garifuna,0.00591461,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,afd.bay_islander,0.00458635,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.nahua,0.00364615,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,eeu.polish,0.00364167,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.scottish,0.00321054,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.french_people,0.00318532,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,mena.ashkenazi,0.00284384,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,eas.han.unspecified,0.00257401,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.chorotega,0.00237678,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,mix.puerto_rican,0.00233535,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.chorti,0.00210518,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.european_unspecified,0.00202719,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.yucatec_maya,0.00185091,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,mix.latino_unspecified,0.00181592,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,afd.afro_mexican,0.00174063,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.norwegian,0.00155739,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.dutch_people,0.00149287,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,nwe.swedish,0.0014366,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.tolupan,0.00136958,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,msea.viet,0.00115718,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.mixtec,0.00109168,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.zapotec,0.00104338,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,mix.mestizo_slv,0.00103455,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De América|rest,De América: other nationalities,ind.sutiava,0.00103352,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: HND 0.51, NIC 0.23, USA 0.15, MEX 0.11"
+ES|De Asia|rest,De Asia: other nationalities,sas.bengali,0.20899775,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.hindi,0.13221828,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.tagalog,0.0926848,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.bisaya,0.04943185,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.marathi,0.03434213,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.telugu,0.03136927,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.cebuano,0.02780541,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.ilocano,0.02780541,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.tamil,0.02653205,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.hiligaynon,0.02471592,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.bikol,0.02162643,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.bhojpuri,0.02156159,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.gujarati,0.02128263,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.urdu,0.01919336,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.kannadiga,0.01774817,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.filipino_unspecified,0.01544745,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.malayali,0.01350201,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.punjabi,0.0129846,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.waray,0.01235796,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.rajasthani,0.01227361,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.odia,0.01134013,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.kapampangan,0.00926847,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.other_philippine_highland,0.00800606,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.bhil,0.00736994,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.other,0.00724463,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.maithili,0.00640791,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.assamese,0.00639138,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.pangasinan,0.00617898,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.gond,0.00610315,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.maguindanao,0.00550282,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.maranao,0.00550282,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,eas.han.unspecified,0.00547488,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.chhattisgarhi,0.00544459,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.magahi,0.00542861,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.boholano,0.00463424,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.tausug,0.00458568,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.haryanvi,0.00434095,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.khortha,0.00343914,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.santal,0.00335048,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.manobo,0.00323695,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.marwari,0.00320762,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.karay_a,0.00308949,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.masbateno,0.00308949,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.aklanon,0.00247159,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.malvi,0.00230576,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.kashmiri,0.0022942,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.bundeli,0.0022342,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.surigaonon,0.00216264,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.lambadi,0.00207544,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.other_adivasi_other,0.00205056,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.himachali,0.00190447,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.kankanaey,0.00188822,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.subanen,0.00188822,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.oraon,0.00183183,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.awadhi,0.00175716,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.mina,0.00167574,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.blaan,0.00161848,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.nagpuri,0.00154747,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.capiznon,0.00154475,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.ibanag,0.00154475,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.sambal,0.00154475,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.zamboangueno,0.00154475,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,aun.sama_bajau,0.00146742,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.dogri,0.00146314,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.tulu,0.00142467,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.mewari,0.00135366,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.rohingya,0.00124594,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,dsa.munda_people,0.00121092,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.surjapuri,0.00117087,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.bagheli,0.0011451,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
+ES|De Asia|rest,De Asia: other nationalities,sas.nepali,0.00111421,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: IND 0.48, PHL 0.35, BGD 0.17"
 ES|Oceanía y Apátridas,Oceanía y apátridas,unk.foreign_unspecified,1.0,citizenship,low,rule 7

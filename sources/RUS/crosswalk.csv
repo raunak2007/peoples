@@ -152,7 +152,8 @@ source_code,source_label,group_id,share,basis,confidence,note
 Тофалары,Tofalar,tms.other,1.0,self_id,high,
 Тувинцы,Tuvan,tms.tuvan,1.0,self_id,high,
 Тувинцы-тоджинцы,Todzhin Tuvans,tms.tuvan,1.0,self_id,high,census sub-group of Tuvans
-Турки,Turks,iac.turkish,1.0,self_id,high,
+Турки,Turks,iac.meskhetian_turk,0.974,self_id,medium,"audit 5: 97.4% of census Turks live outside Moscow, Moscow Oblast and St Petersburg, in the Meskhetian (Ahiska) Turk settlement areas (Rostov 40,450, Kabardino-Balkaria 16,860, Stavropol 12,724, Krasnodar 8,070 …; Rosstat 2021 vol. 5 table 1 by subject); the metro share is kept as Turkish"
+Турки,Turks,iac.turkish,0.026,self_id,medium,"audit 5: Moscow, Moscow Oblast and St Petersburg (3,034 of 115,654), mostly Turkish citizens"
 Турки-месхетинцы,Meskhetian Turks,iac.meskhetian_turk,1.0,self_id,high,
 Туркмены,Turkmen,tms.turkmen,1.0,self_id,high,
 Удины,Udi,iac.udi,1.0,self_id,high,

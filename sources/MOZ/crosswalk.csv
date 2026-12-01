@@ -1,6 +1,11 @@
 source_code,source_label,group_id,share,basis,confidence,note
 1,emakhuwa,bnt.makhuwa,1,language,medium,first language learned
-2,português,unk.national_identity_only,1,residual,low,Portuguese as first language: no ethnic language; resolved to the unit's composition
+2,português,mix.mestico_moz,0.053133,self_id,medium,"INE Mozambique, IV RGPH 2017, population by race/origin (UN Demographic Yearbook table 26: total 26,899,105; Mixed 212,540, White 22,258, Indian 15,492, Pakistani 4,423, Chinese 1,746): Mixed (mestiço) 212,540; share of the Portuguese-first-language code (14.9% of DHS respondents); within: Maputo|Sofala|Zambézia|Nampula"
+2,português,seu.portuguese,0.005564,self_id,medium,"INE Mozambique, IV RGPH 2017, population by race/origin (UN Demographic Yearbook table 26: total 26,899,105; Mixed 212,540, White 22,258, Indian 15,492, Pakistani 4,423, Chinese 1,746): White 22,258 (mostly Portuguese); share of the Portuguese-first-language code (14.9% of DHS respondents); within: Maputo|Sofala"
+2,português,sas.gujarati,0.003873,self_id,medium,"INE Mozambique, IV RGPH 2017, population by race/origin (UN Demographic Yearbook table 26: total 26,899,105; Mixed 212,540, White 22,258, Indian 15,492, Pakistani 4,423, Chinese 1,746): Indian 15,492 (mostly Gujarati-origin, judgement); share of the Portuguese-first-language code (14.9% of DHS respondents); within: Nampula|Sofala"
+2,português,sas.pakistani_unspecified,0.001106,self_id,medium,"INE Mozambique, IV RGPH 2017, population by race/origin (UN Demographic Yearbook table 26: total 26,899,105; Mixed 212,540, White 22,258, Indian 15,492, Pakistani 4,423, Chinese 1,746): Pakistani 4,423; share of the Portuguese-first-language code (14.9% of DHS respondents); within: Nampula"
+2,português,eas.han.unspecified,0.000436,self_id,medium,"INE Mozambique, IV RGPH 2017, population by race/origin (UN Demographic Yearbook table 26: total 26,899,105; Mixed 212,540, White 22,258, Indian 15,492, Pakistani 4,423, Chinese 1,746): Chinese 1,746; share of the Portuguese-first-language code (14.9% of DHS respondents); within: Maputo"
+2,português,unk.national_identity_only,0.935888,residual,low,Portuguese as first language: no ethnic language; resolved to the unit's composition
 3,xichangana,bnt.tsonga,1,language,medium,Changana = Tsonga
 4,cisena,bnt.sena,1,language,medium,
 5,elomwe,bnt.lomwe,1,language,medium,
@@ -11,11 +16,11 @@ source_code,source_label,group_id,share,basis,confidence,note
 10,cinyungwe,bnt.nyungwe,1,language,medium,
 11,ciyao,bnt.yao,1,language,medium,
 12,shona,bnt.shona,1,language,medium,
-96,other,bnt.chewa,0.48,language,low,"split of ""other"" with the 2011 DHS shares of languages not listed in 2022 (Cicewa 7.9%, Cichopi 1.6, Bitonga 1.5, Chitewe 1.5, Shimakonde 1.2, Cibalke 0.7, Xirhonga 0.5, Kimwani 0.4, other 1.0), localised by homelands"
-96,other,bnt.chopi,0.1,language,low,split of other (2011 DHS shares); by homeland
-96,other,bnt.gitonga,0.095,language,low,split of other (2011 DHS shares); within: Inhambane
-96,other,bnt.other_shona_tsonga,0.133,language,low,"split of other: Chitewe and Cibalke (Shona-related, Manica); within: Manica|Sofala"
-96,other,bnt.makonde,0.074,language,low,split of other (2011 DHS shares); by homeland
-96,other,bnt.ronga,0.028,language,low,split of other (2011 DHS shares); by homeland
-96,other,bnt.mwani,0.024,language,low,split of other (2011 DHS shares); within: Cabo Delgado
-96,other,unk.other_unspecified,0.066,residual,low,"split of other: ""outra"" in 2011"
+96,other,bnt.chewa,0.369222,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Chichewa; by homeland"
+96,other,bnt.chopi,0.148418,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Chope; by homeland"
+96,other,bnt.gitonga,0.118917,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Bitonga; within: Inhambane"
+96,other,bnt.ronga,0.098540,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Xironga; by homeland"
+96,other,bnt.makonde,0.093370,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Makonde; by homeland"
+96,other,bnt.other_shona_tsonga,0.079684,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Matewe (Tewe); within: Manica|Sofala"
+96,other,bnt.makhuwa,0.075730,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Ekoti (Koti) and Manhaua, Makhuwa-group; within: Nampula|Zambézia"
+96,other,bnt.mwani,0.016119,language,low,"Afrobarometer Mozambique R9 (2022) and R10 (2025), mean shares of groups whose languages the DHS 2022 does not list (Chichewa 6.1, Chope 2.4, Bitonga 2.0, Xironga 1.6, Makonde 1.5, Matewe 1.3, Ekoti 0.9, Manhaua 0.4, Kimwani 0.3), used as proportions inside the DHS 'other' code: Kimwani; within: Cabo Delgado"

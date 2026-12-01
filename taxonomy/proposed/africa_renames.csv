@@ -1,0 +1,5 @@
+id,new_name,reason
+bnt.yao,Yao (East Africa),"Audit 5: the label 'Yao (Malawi)' is shown for 1.0M Yao in Tanzania and 0.95M in Mozambique, where the Yao homeland (Niassa) lies; 'East Africa' still separates them from Yao (Mien) msea.yao"
+waf.krahn,"Krahn and Wè (Guéré, Wobé)","Audit 5: 1.0M Ivorian Wè (Guéré, Wobé), coded Guere/Wobe in EDS Côte d'Ivoire 2021, are labelled with the Liberian name Krahn; alt names already list Guéré, Wè, Wobé (sources/CIV/NOTES.md)"
+bnt.black_south_african_unspecified,"Black South African, ancestry unspecified","Audit 5: the group holds Black South Africans whose stated first language was English, Afrikaans, sign language or 'other' as well as not stated (Census 2011 table 2.8; sources/ZAF/crosswalk.csv), so 'language not stated' is wrong; a split by ward language mix is proposed in africa_notes.md"
+waf,West and Central African,"Audit 5: the family holds Adamawa-Ubangi (Gbaya, Banda, Manza, Ngbaka, Ngbandi, Zande ...) and Chadic peoples of CAR, Cameroon, Chad, DR Congo and South Sudan, so 88% of the Central African Republic is drawn as 'West African'. Alternative: a new family for Ubangian peoples (see africa_notes.md)"

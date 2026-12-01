@@ -1,0 +1,16 @@
+group_id,share,source,year
+afd.dominica,0.788350,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, remainder after immigrants",2011
+mix.mixed_caribbean,0.087000,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: mixed",2011
+afd.haitian,0.037429,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+ind.kalinago,0.037000,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: kalinago",2011
+unk.no_response,0.015000,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: other",2011
+edn.white_west_indian,0.013000,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: white",2011
+afd.antiguan,0.006069,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.saint_lucian,0.003759,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.barbadian,0.002407,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.montserratian,0.002180,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.martinican,0.001905,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.jamaican,0.001841,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.afro_trinidadian,0.001647,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.vincentian,0.001537,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.afro_guyanese,0.000874,"Dominica Central Statistics Office, 2011 Population and Housing Census, table 5.1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011

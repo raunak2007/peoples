@@ -390,3 +390,49 @@ Jews" moved from Mizrahi to Sephardi alt names (North African, Turkish, Balkan �
   keep the 1-in-10 sample.
 - **Dark map by default** on every device; light only when chosen in Settings. Switching style
   reloads it in full so the dot layers are re-added.
+
+## D-041 White Latin Americans by nationality, under Iberian (2026-12-01)
+
+Owner: label white Hispanics in the US and Latin America as "White Mexican", "White Colombian"
+… rather than "Spanish", still under Iberian. The `edn.blanco_*` / `edn.branco_bra` /
+`edn.white_pri` / `edn.argentine` leaves move under `seu.iberian` and are renamed (White Cuban,
+White Brazilian, White Argentine …); new leaves `seu.white_<iso3>` for Mexico, Guatemala,
+Honduras, Nicaragua, Costa Rica, Panama, Colombia, Bolivia, Chile, Paraguay, and
+`seu.white_hispanic_us` for US Hispanics of unstated origin. The Latin American white overlay
+adds to the country's own White leaf; census white categories are no longer converted to an
+origin mix (settler rule removed); White-alone US Hispanics go to the leaf of their stated
+origin (sources/USA/crosswalk.csv `WHITE|<origin>`). Spaniards stay Spanish.
+
+## D-042 Iranian, Anatolian and Caucasian peoples as their own top-level group (2026-12-01)
+
+The `iac` family (Persians, Kurds, Pashtuns, Tajiks, Baloch, Turks, Armenians, Georgians …) left
+the "Middle Eastern and North African" top-level group for one of its own, so Afghanistan,
+Tajikistan and the Caucasus no longer read as MENA. Legend only (taxonomy/macro.yaml).
+
+## D-043 Where people live in 2026: neighbourhoods, war displacement, camps, minorities (2026-12-01)
+
+Owner: place every group where it actually lives in 2026, to city or neighbourhood level, including
+refugees and the displaced.
+- **Israel and Palestine** (pipeline/isr_pse.py; sources/ISR, sources/PSE): CBS Census 2022
+  statistical areas (religion fitted to locality totals, 2025 populations) replace locality
+  Voronoi cells; settlements and East Jerusalem neighbourhoods (which WorldPop puts in the
+  Palestine grid) get their CBS populations, adding grid cells where WorldPop has none; Palestinian
+  West Bank communities from OCHA/PCBS (2026 estimates); Gaza 2026 from the Site Management
+  Cluster/IOM site list (1.82M in 1,718 sites, Aug 2026) plus a modelled remainder, nobody east of
+  the Yellow Line (UNRWA, May 2026). Jewish totals for Israel and Palestine follow the CBS counts
+  (6.68M and 0.72M) rather than DellaPergola. New leaf `mena.bedouin_israel`.
+- **War displacement** (taxonomy/overlays/displacement/region_population_2026.csv; cells.py
+  `adjust_population`): the WorldPop 2025 grid is the pre-war layout everywhere; Ukraine, Sudan,
+  Syria, Lebanon, Haiti, Yemen, South Sudan and Myanmar are rescaled region by region to 2026
+  estimates (UN humanitarian baselines, IOM DTM, national figures).
+- **Camps** (camps.csv; 248 sites): camp cells are raised to the camp count (cells added where the
+  grid has none, the rest of the country scaled down), and camp units get their refugee groups,
+  relocated from elsewhere in the country rather than duplicated.
+- **Refugee stocks 2026** (refugees_by_country_2026.csv; UNHCR mid-2026, Eurostat temporary
+  protection): raise-only origin targets for every host; refugees from an origin with camps listed
+  take those camps' group mix.
+- **National minorities and descent communities** (minorities.csv; 48 group-country pairs, 11.3M):
+  Sorbs, Frisians, Sámi, South Tyroleans, Roma (Council of Europe estimates), Pomaks, Japanese and
+  Lebanese Brazilians, Mennonites, Palestinians in Chile and Honduras …, placed by region or city and
+  taken from named majority groups.
+- Grid labelling now burns overlapping polygons in input order (later polygons win).

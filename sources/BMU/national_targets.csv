@@ -1,0 +1,10 @@
+group_id,share,source,year
+afd.bermudian,0.497411,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: Black/African, remainder after immigrants",2016
+edn.white_west_indian,0.305000,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: white",2016
+mix.mixed_caribbean,0.090630,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: mixed",2016
+unk.no_response,0.040640,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: other and not stated",2016
+aun.filipino_unspecified,0.028169,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: Asian 4.1%, Philippines-born (UN DESA 2024)",2016
+afd.jamaican,0.024134,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2016
+sas.indian_unspecified,0.009049,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: Asian 4.1%, India-born (UN DESA 2024)",2016
+eas.han.unspecified,0.003782,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: Asian 4.1%, remainder",2016
+afd.afro_trinidadian,0.001185,"Bermuda Department of Statistics, 2016 Population and Housing Census, race table 1: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2016

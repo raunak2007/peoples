@@ -1,0 +1,11 @@
+group_id,share,source,year
+afd.montserratian,0.736997,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): Black/African, remainder after immigrants",2011
+afd.dominica,0.060391,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+mix.mixed_caribbean,0.048000,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): mixed",2011
+mix.mestizo_dom,0.030000,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): Hispanic, split by UN DESA 2024 stock of Hispanic origins",2011
+edn.white_west_indian,0.027000,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): white",2011
+afd.kittitian,0.024383,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.antiguan,0.023589,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+unk.no_response,0.017000,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): other",2011
+afd.afro_guyanese,0.016639,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+sas.indo_caribbean,0.016000,"Montserrat Statistics Department, 2011 Census (as given in CIA World Factbook): east_indian",2011

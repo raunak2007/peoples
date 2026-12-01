@@ -27,7 +27,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 51,nyanja,bnt.nyanja,1,self_id,medium,
 21,soli,bnt.soli,1,self_id,medium,
 23,toka-leya,bnt.toka_leya,1,self_id,medium,
-17,bwile,bnt.other_luba_lunda,1,self_id,low,
+17,bwile,bnt.bwile,1,self_id,low,"Bwile 105,417 in the 2022 census (Table C3.0); proposed leaf"
 32,chokwe,bnt.chokwe,1,self_id,medium,
 7,ngumbo,bnt.other_luba_lunda,1,self_id,low,
 46,nkoya,bnt.nkoya,1,self_id,medium,
@@ -37,7 +37,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 53,chikunda,bnt.other_east_central,1,self_id,low,
 11,swaka,bnt.other_luba_lunda,1,self_id,low,
 9,kabende,bnt.other_luba_lunda,1,self_id,low,
-6,chishinga,bnt.other_luba_lunda,1,self_id,low,
+6,chishinga,bnt.chishinga,1,self_id,low,"Chishinga 62,533 in the 2022 census (Table C3.0); proposed leaf"
 42,mashi,bnt.other_southwest,1,self_id,low,
 25,gowa,bnt.tonga_zambezi,1,self_id,medium,
 24,sala,bnt.lenje,1,self_id,medium,

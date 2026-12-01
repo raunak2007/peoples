@@ -49,3 +49,19 @@ Gurma 20%, Konkomba 15%, Bassar 12%, Akan 8%, Betammaribe 5%, other Gur 5%; Akpo
 
 Built shares match the grid-weighted survey within 0.9 points (leaf level) and the survey's own weights within 1.7 points (Ewe -1.7, Moba +1.3).
 
+
+
+## Audit 5 (1 Dec 2026): survey groupings split by the 2010 census
+
+The fixed (approximate) splits of the DHS groupings are replaced by the 2010 census ethnic table (RGPH 2010,
+5,949,943 Togolese; reproduced in Togo's report CERD/C/TGO/18-19, pp. 43-44, downloaded and read):
+- Adja-Ewe/Mina: Ewe (+Anlo, Peda, Kpessi) 54%, Ouatchi 23%, Mina 11%, Adja 9%, Fon 2%.
+- Kabye/Tem: Kabye 51.5%, Tem (Kotokoli) 21.2%, Losso (Lamba, Nawdum, Taoula) 27.3% split 50/50 Lamba/Nawdm
+  (judgement). Kabye was 75% of this code (map 19.9% vs census 14.3%); Tem was 15% (map 4.0% vs census 5.9%).
+- Ana-Ife: proposed leaf `waf.ana_ife` (165,079) + Nago/Yoruba 21,379.
+- Para-Gourma/Akan: Moba, Gourma, Konkomba, Bassar, Tchokossi + Anyanga (-> `waf.akan.other`, not Akan
+  unspecified), Tchamba and Ngam-gam (proposed leaves `waf.tchamba`, `waf.ngamgam`), Tamberma, Mossi, Yanga.
+- Akposso/Akebou stays `waf.ghana_togo_mountain` (Akposso 122,369 and Akebu 63,135 qualify for leaves, but
+  their parent `waf.kwa` holds the branch `waf.akan`; see taxonomy/proposed/africa_notes.md).
+National totals per survey code are unchanged (no census fit); the census also shows Peul 1.84% and Hausa
+0.25% among Togolese, which the survey codes fold into 'other'.

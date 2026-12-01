@@ -1,8 +1,3 @@
-# World Ethnicity Dot Map taxonomy (brief section 4).
-# DRAFT for milestone 0: L1 and L2 only. L3/L4 are seeded at milestone 2.
-# Rules: ids are stable slugs, never renamed or reused. gid is frozen once assigned:
-#   1-23 = L1, 101-999 = L2, 1000+ = L3/L4. New nodes take the next free gid in range.
-# Notes beginning CONTESTED need the owner's confirmation.
 - id: nwe
   gid: 1
   name: Northern and Western European
@@ -174,11 +169,12 @@
   notes: ''
 - id: waf
   gid: 15
-  name: West African
+  name: West and Central African
   level: 1
   parent: null
   endonym: null
-  alt_names: []
+  alt_names:
+  - West African
   tags: []
   external:
     wikidata: null
@@ -528,11 +524,12 @@
   notes: 'Examples: Mordvin (Erzya, Moksha), Mari, Udmurt, Komi.'
 - id: eeu.romani
   gid: 120
-  name: Romani peoples
+  name: Romani, Dom and Lom peoples
   level: 2
   parent: eeu
   endonym: null
-  alt_names: []
+  alt_names:
+  - Romani peoples
   tags:
   - undercounted
   external:
@@ -2071,7 +2068,8 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'Owner decision (audit 4): Ashkenazi Jews are grouped with Europeans; Sephardi, Mizrahi and other Jewish groups stay under Middle Eastern and North African (mena.jewish).'
+  notes: 'Owner decision (audit 4): Ashkenazi Jews are grouped with Europeans; Sephardi, Mizrahi and other Jewish groups stay
+    under Middle Eastern and North African (mena.jewish).'
 - id: eeu.nfs
   gid: 242
   name: Eastern European, not further specified
@@ -3048,6 +3046,160 @@
     glottolog: null
     epr: null
   notes: National-majority leaf for Spain.
+- id: seu.white_mex
+  gid: 3299
+  name: White Mexican
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_gtm
+  gid: 3300
+  name: White Guatemalan
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_hnd
+  gid: 3301
+  name: White Honduran
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_nic
+  gid: 3302
+  name: White Nicaraguan
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_cri
+  gid: 3303
+  name: White Costa Rican
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_pan
+  gid: 3304
+  name: White Panamanian
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_col
+  gid: 3305
+  name: White Colombian
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_bol
+  gid: 3306
+  name: White Bolivian
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_chl
+  gid: 3307
+  name: White Chilean
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_pry
+  gid: 3308
+  name: White Paraguayan
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
+- id: seu.white_hispanic_us
+  gid: 3309
+  name: White Hispanic, origin not stated (US)
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (D-040/D-041): white Latin Americans and White-alone US Hispanics are shown by nationality of origin,
+    under Iberian.'
 - id: seu.portuguese
   gid: 1046
   name: Portuguese
@@ -5378,12 +5530,13 @@
   notes: CONTESTED (brief).
 - id: iac.brahui
   gid: 1196
-  name: Brahui
+  name: Brahui (Dravidian-speaking)
   level: 3
   parent: iac.eastern_iranian
   endonym: براہوئی
   alt_names:
   - Brahvi
+  - Brahui
   tags: []
   external:
     wikidata: null
@@ -6279,7 +6432,7 @@
   notes: Modelled for Egypt (MILESTONE_0 table, Egypt row).
 - id: mena.egyptian.unspecified
   gid: 1256
-  name: Egyptian, not further specified
+  name: Egyptian
   level: 4
   parent: mena.egyptian
   endonym: null
@@ -6287,6 +6440,7 @@
   - Arabs of UAR (Egyptians)
   - Egyptian Arab
   - Arab Muslims (Egypt)
+  - Egyptian, not further specified
   tags: []
   external:
     wikidata: null
@@ -6704,7 +6858,7 @@
   notes: ''
 - id: tms.monguor
   gid: 1281
-  name: Monguor
+  name: Tu (Monguor)
   level: 3
   parent: tms.mongolic
   endonym: Mongghul
@@ -6714,6 +6868,7 @@
   - Mangghuer
   - Tujen
   - Tujen (Monguor)
+  - Monguor
   tags: []
   external:
     wikidata: null
@@ -8294,7 +8449,7 @@
   notes: ''
 - id: sas.other
   gid: 1383
-  name: Other Indo-Aryan mother tongues
+  name: Other Indo-Aryan mother tongues (mostly Bihar)
   level: 3
   parent: sas.nfs
   endonym: null
@@ -8305,6 +8460,7 @@
   - Pawari
   - Kanauji
   - Other Indo-Aryan South Asian
+  - Other Indo-Aryan mother tongues
   tags: []
   external:
     wikidata: null
@@ -11444,7 +11600,7 @@
   notes: Koch ST of Meghalaya and Bangladesh's Koch; Rajbanshi (Koch-Rajbongshi) speakers are sas.rajbanshi.
 - id: tbu.kachin
   gid: 1581
-  name: Kachin
+  name: Kachin (Jingpo)
   level: 3
   parent: tbu.sal
   endonym: Jinghpaw
@@ -11458,6 +11614,7 @@
   - Zaiwa
   - Lhaovo
   - Lacid
+  - Kachin
   tags:
   - indigenous
   external:
@@ -11614,7 +11771,7 @@
     Ngái); everyone else goes to ''Han, sub-group not reported''.'
 - id: eas.hui
   gid: 1591
-  name: Hui
+  name: Hui (Dungan)
   level: 3
   parent: eas.sinitic
   endonym: 回族
@@ -11624,6 +11781,7 @@
   - Hui (Dungans)
   - Panthay
   - Chin Haw (Muslim)
+  - Hui
   tags:
   - ethnoreligious
   external:
@@ -11914,7 +12072,7 @@
   notes: ''
 - id: msea.palaung
   gid: 1609
-  name: Ta'ang
+  name: Ta'ang (Palaung, De'ang)
   level: 3
   parent: msea.austroasiatic
   endonym: null
@@ -11923,6 +12081,7 @@
   - De'ang
   - Deang
   - Benglong
+  - Ta'ang
   tags:
   - indigenous
   external:
@@ -12743,7 +12902,7 @@
   notes: Vietnam's Bố Y are the same node.
 - id: msea.dong
   gid: 1656
-  name: Kam
+  name: Dong (Kam)
   level: 3
   parent: msea.tai
   endonym: Gaeml
@@ -12751,6 +12910,7 @@
   - Dong
   - Tung
   - Kam (Dong)
+  - Kam
   tags: []
   external:
     wikidata: null
@@ -12848,13 +13008,14 @@
   notes: ''
 - id: msea.li
   gid: 1663
-  name: Hlai
+  name: Li (Hlai)
   level: 3
   parent: msea.tai
   endonym: null
   alt_names:
   - Li
   - Loi
+  - Hlai
   tags: []
   external:
     wikidata: null
@@ -13087,11 +13248,12 @@
   notes: People of Laos known only by citizenship or birthplace.
 - id: tms.tatar.unspecified
   gid: 1678
-  name: Tatar, sub-group not reported
+  name: Volga-Ural Tatar
   level: 4
   parent: tms.tatar
   endonym: null
-  alt_names: []
+  alt_names:
+  - Tatar, sub-group not reported
   tags: []
   external:
     wikidata: null
@@ -15724,7 +15886,7 @@
   notes: Liberia census category; Sierra Leone 'Kroo'.
 - id: waf.krahn
   gid: 1841
-  name: Krahn
+  name: Krahn and Wè (Guéré, Wobé)
   level: 3
   parent: waf.kwa
   endonym: Wee
@@ -15734,6 +15896,7 @@
   - Wè
   - Wobé
   - Wenyon
+  - Krahn
   tags: []
   external:
     wikidata: null
@@ -20888,7 +21051,7 @@
   notes: Tanzania, Mozambique; Kenya census category (since 2017). EPR 'Makonde-Yao'.
 - id: bnt.yao
   gid: 2161
-  name: Yao (Malawi)
+  name: Yao (East Africa)
   level: 3
   parent: bnt.east_central
   endonym: Wayao
@@ -20898,6 +21061,7 @@
   - Ajawa
   - Chiyao-speakers
   - Yao
+  - Yao (Malawi)
   tags: []
   external:
     wikidata: null
@@ -21666,12 +21830,13 @@
   notes: ''
 - id: bnt.black_south_african_unspecified
   gid: 2206
-  name: Black South African, language not stated
+  name: Black South African, ancestry unspecified
   level: 3
   parent: bnt.nfs
   endonym: null
   alt_names:
   - Black African (South Africa)
+  - Black South African, language not stated
   tags: []
   external:
     wikidata: null
@@ -25988,11 +26153,12 @@
     (D-031).
 - id: edn.branco_bra
   gid: 2477
-  name: White, no origin reported (Brazil)
+  name: White Brazilian
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Branco
   alt_names:
+  - White, no origin reported (Brazil)
   - Branco
   - White Brazilian
   - brancos
@@ -26005,11 +26171,12 @@
     to seu.latin_american (D-031).'
 - id: edn.blanco_cub
   gid: 2478
-  name: White, no origin reported (Cuba)
+  name: White Cuban
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Cuba)
   - Blanco (Cuba)
   - White Cuban
   tags: []
@@ -26020,11 +26187,12 @@
   notes: Cuban census color de la piel 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_dom
   gid: 2479
-  name: White, no origin reported (Dominican Republic)
+  name: White Dominican
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Dominican Republic)
   - Blanco (República Dominicana)
   - White Dominican
   tags: []
@@ -26035,11 +26203,12 @@
   notes: Dominican survey/census self-identified 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.white_pri
   gid: 2480
-  name: White, no origin reported (Puerto Rico)
+  name: White Puerto Rican
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Puerto Rico)
   - White (Puerto Rico)
   - Blanco (Puerto Rico)
   tags: []
@@ -26050,11 +26219,12 @@
   notes: US census race 'White' in Puerto Rico. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_ven
   gid: 2481
-  name: White, no origin reported (Venezuela)
+  name: White Venezuelan
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Venezuela)
   - Blanco (Venezuela)
   - White Venezuelan
   tags: []
@@ -26065,11 +26235,12 @@
   notes: Venezuela 2011 census 'blanca/blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_ecu
   gid: 2482
-  name: White, no origin reported (Ecuador)
+  name: White Ecuadorian
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Ecuador)
   - Blanco (Ecuador)
   - White Ecuadorian
   tags: []
@@ -26080,11 +26251,12 @@
   notes: Ecuador census autoidentificación 'blanco/a'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_per
   gid: 2483
-  name: White, no origin reported (Peru)
+  name: White Peruvian
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Peru)
   - Blanco (Perú)
   - White Peruvian
   tags: []
@@ -26095,11 +26267,12 @@
   notes: Peru 2017 census autoidentificación étnica 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_slv
   gid: 2484
-  name: White, no origin reported (El Salvador)
+  name: White Salvadoran
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (El Salvador)
   - Blanco (El Salvador)
   - White Salvadoran
   tags: []
@@ -26110,11 +26283,12 @@
   notes: El Salvador 2007 census 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_ury
   gid: 2485
-  name: White, no origin reported (Uruguay)
+  name: White Uruguayan
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Blanco
   alt_names:
+  - White, no origin reported (Uruguay)
   - Blanca (Uruguay)
   - White Uruguayan
   - Uruguayans
@@ -26126,11 +26300,12 @@
   notes: Uruguay 2011 census ascendencia 'blanca'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.argentine
   gid: 2486
-  name: Argentine (no Indigenous or Afro-descendant identity)
+  name: White Argentine
   level: 3
-  parent: seu.latin_american
+  parent: seu.iberian
   endonym: Argentino
   alt_names:
+  - Argentine (no Indigenous or Afro-descendant identity)
   - Argentino
   - Argentinians
   - Argentines
@@ -30942,7 +31117,7 @@
   notes: Vanuatu census 'Ni-Vanuatu'; also a New Caledonia census community.
 - id: pma.solomon_islander
   gid: 2797
-  name: Solomon Islander
+  name: Solomon Islander (Melanesian)
   level: 3
   parent: pma.island_melanesian
   endonym: null
@@ -30952,6 +31127,7 @@
   - Melanesians of Solomon Isls.
   - Melanesians of Santa Cruz Isls.
   - Papuans of Solomon Isls.
+  - Solomon Islander
   tags:
   - indigenous
   external:
@@ -36464,13 +36640,14 @@
   notes: Black majority of Curaçao and Bonaire (birthplace proxy only). Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.sint_maartener
   gid: 3138
-  name: Sint Maartener
+  name: Sint Maartener and Saint-Martinois
   level: 3
   parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - St. Martiner
   - Saint-Martinois
+  - Sint Maartener
   tags: []
   external:
     wikidata: null
@@ -37205,7 +37382,7 @@
   notes: Counted separately in Nicaragua's 2005 census list of peoples and ethnic communities.
 - id: mix.mestizo_cri
   gid: 3186
-  name: White or mestizo (Costa Rica)
+  name: Mestizo (Costa Rica)
   level: 3
   parent: mix.latin_america
   endonym: Blanco(a) o mestizo(a)
@@ -37213,6 +37390,7 @@
   - Blanco o mestizo
   - Costa Ricans
   - Costa Rican (Hispanic origin)
+  - White or mestizo (Costa Rica)
   tags: []
   external:
     wikidata: null
@@ -37492,7 +37670,7 @@
   notes: Mixed Amerindian-European-African people of Aruba.
 - id: mix.latino_unspecified
   gid: 3203
-  name: Hispanic or Latino, unspecified
+  name: Latin American, unspecified
   level: 3
   parent: mix.latin_america
   endonym: null
@@ -37501,6 +37679,7 @@
   - Spanish (US Hispanic origin)
   - Latino
   - Hispanic
+  - Hispanic or Latino, unspecified
   tags: []
   external:
     wikidata: null
@@ -39039,3 +39218,1949 @@
     glottolog: null
     epr: null
   notes: Garifuna, Maroon peoples, Belizean and Nicaraguan Creoles, and the Krio and Americo-Liberians of West Africa (D-031).
+- id: waf.mansoanca
+  gid: 3310
+  name: Mansoanca
+  level: 3
+  parent: waf.atlantic
+  endonym: Kunante
+  alt_names:
+  - Mansoanka
+  - Kunant
+  - Sua
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Distinct Atlantic-language people of Oio (Mansaba); 20,456 Guinean nationals in the 2009 census
+    (1.4%), counted separately Source: INE Guinea-Bissau, RGPH 2009, Caracteristicas Socioculturais, Quadro 2 (https://www.stat-guinebissau.com/Menu_principal/IV_RGPH/rgph1/caracteristicas_socio_cultural.pdf)'
+- id: bnt.bisio
+  gid: 3311
+  name: Bisio
+  level: 3
+  parent: bnt.northwest
+  endonym: Bisio
+  alt_names:
+  - Bujeba
+  - Kwasio
+  - Ngumba
+  - Gyele
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Distinct Makaa-Njem (A80) Bantu people of mainland Equatorial Guinea (Rio Muni coast) and southern
+    Cameroon; 0.9% of Equatorial Guinea (2011, about 17,000), counted separately by the 1994 census (1.14%) and EDSGE 2011
+    Source: CIA World Factbook, Equatorial Guinea (2011 est.); EDSGE-I 2011 table 3.1 as cited by audit 5'
+- id: aun.masikoro
+  gid: 3312
+  name: Masikoro
+  level: 3
+  parent: aun.malagasy
+  endonym: Masikoro
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Malagasy people of the Onilahy/Fiherenana hinterland (Toliara), often listed under Sakalava but
+    identifying separately; 2.97% (R9, 33 respondents) and 2.05% (R10, 27) of adult citizens in Afrobarometer, above the 0.5%
+    threshold Source: Afrobarometer Madagascar R9 (2022) Q84A and R10 (2024) Q83A, household weights, computed from the merged
+    data'
+- id: aun.vezo
+  gid: 3313
+  name: Vezo
+  level: 3
+  parent: aun.malagasy
+  endonym: Vezo
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Fishing people of the southwest coast (Toliara to Morondava), often listed under Sakalava but
+    identifying separately; 0.34% (R9, 5 respondents) and 1.61% (R10, 10) in Afrobarometer, mean 0.97% (thin evidence) Source:
+    Afrobarometer Madagascar R9 (2022) Q84A and R10 (2024) Q83A, household weights, computed from the merged data'
+- id: mix.saint_helenian
+  gid: 3314
+  name: Saint Helenian
+  level: 3
+  parent: mix.africa
+  endonym: Saint
+  alt_names:
+  - St Helenian
+  - Saints
+  - Saint Helenian Creole
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Native population of St Helena ("Saints"), of mixed African, European and Asian (Malagasy, Indian,
+    Chinese) descent; 82.1% of residents were St Helena-born in the 2021 census (plus Ascension-born 2.8%); currently drawn
+    as English Source: St Helena Government Statistics, 2021 census, population by country of birth (via CIA World Factbook,
+    final edition)'
+- id: horn.benadiri
+  gid: 3315
+  name: Benadiri
+  level: 3
+  parent: horn.somali_afar
+  endonym: Reer Benadir
+  alt_names:
+  - Benadir
+  - Reer Hamar
+  - Reer Xamar
+  - Barawani
+  - Bravanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Urban coastal minority of Mogadishu, Merca and Barawa of mixed Somali, Arab and Persian descent,
+    speaking Benadir Somali (Barawani speak Chimiini); a recognised minority distinct from the Somali clans; about 500,000
+    (MEDA 2025), 2.6% of Somalia Source: EUAA, Somalia Country Focus 2025, 1.4.3 Minority clans, citing Minority Empowerment
+    and Development Agency (MEDA), Assessment Report on Minority Groups in Somalia, 27 Feb 2025, p. 13 (https://www.euaa.europa.eu/coi/somalia/2025/country-focus/14-minorities/143-minority-clans)'
+- id: mix.angolar
+  gid: 3316
+  name: Angolar
+  level: 3
+  parent: mix.africa
+  endonym: Angolar
+  alt_names:
+  - Angolares
+  - Ngola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Creole-speaking people of southern Sao Tome island (Cauê, Sao Joao dos Angolares), traditionally
+    descended from maroons, with their own Portuguese-based creole (Angolar/Ngola); distinct from Forros; 6.6% speak Angolar
+    (2012 census), about 10,000 by researchers (4%), above 0.5% Source: INE Sao Tome e Principe, Recenseamento 2012, languages
+    (via CIA World Factbook); Almeida et al., The Genes of Freedom, Genes 12(6):833, 2021 (https://www.mdpi.com/2073-4425/12/6/833)'
+- id: bnt.ndendeule
+  gid: 3317
+  name: Ndendeule
+  level: 3
+  parent: bnt.east_central
+  endonym: Ndendeule
+  alt_names:
+  - Wandendeule
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Bantu people of Namtumbo and Songea (Ruvuma), with their own language (N101); 0.62% (R9) and 0.53%
+    (R10) of adult citizens in Afrobarometer, above 0.5% (about 400,000) Source: Afrobarometer Tanzania R9 (2022) Q84A and
+    R10 (2024) Q83A, household weights, computed from the merged data'
+- id: nsa.kalenjin.arror
+  gid: 3318
+  name: Arror
+  level: 4
+  parent: nsa.kalenjin
+  endonym: Arror
+  alt_names:
+  - Aror
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Kalenjin sub-group of the Elgeyo-Marakwet escarpment counted separately in the 2019 census: 92,470
+    (0.19%), above 50,000 Source: KNBS 2019 Kenya Population and Housing Census Vol. IV Table 2.31 (as reproduced in Kenya
+    Accreditation Service, list of unrepresented communities, https://www.kenas.go.ke/policies/Kenya-Accreditation-service-list-of-unrepresented-communities.pdf;
+    counts already in sources/KEN/census_detail.csv)'
+- id: nsa.kalenjin.lembus
+  gid: 3319
+  name: Lembus
+  level: 4
+  parent: nsa.kalenjin
+  endonym: Lembus
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Kalenjin sub-group of Baringo (Koibatek/Eldama Ravine) counted separately in the 2019 census:
+    71,600 (0.15%), above 50,000 Source: KNBS 2019 Kenya Population and Housing Census Vol. IV Table 2.31 (as reproduced in
+    Kenya Accreditation Service, list of unrepresented communities, https://www.kenas.go.ke/policies/Kenya-Accreditation-service-list-of-unrepresented-communities.pdf;
+    counts already in sources/KEN/census_detail.csv)'
+- id: horn.wardei
+  gid: 3320
+  name: Wardei
+  level: 3
+  parent: horn.oromo
+  endonym: Wardei
+  alt_names:
+  - Warday
+  - Warra Daaya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Oromo-speaking pastoralists of Tana River, Garissa and Isiolo, distinct from the Orma; counted
+    separately in the 2019 census: 65,975 (0.14%), above 50,000 (KNBS lists them inside the Orma total of 158,993) Source:
+    KNBS 2019 Kenya Population and Housing Census Vol. IV Table 2.31 (as reproduced in Kenya Accreditation Service, list of
+    unrepresented communities, https://www.kenas.go.ke/policies/Kenya-Accreditation-service-list-of-unrepresented-communities.pdf;
+    counts already in sources/KEN/census_detail.csv)'
+- id: bnt.kwanyama
+  gid: 3321
+  name: Kwanyama
+  level: 3
+  parent: bnt.southwest
+  endonym: Aakwanyama
+  alt_names:
+  - Oukwanyama
+  - Kuanyama
+  - Ovakwanyama
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    712,165 (23.56% of 3,022,401), home area Ohangwena (and Cunene in Angola). Sibling of bnt.ovambo, which keeps Ovambo n.e.c.
+    and Angola''s Ovambo; making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics
+    Agency, 2023 Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.ndonga
+  gid: 3322
+  name: Ndonga
+  level: 3
+  parent: bnt.southwest
+  endonym: Aandonga
+  alt_names:
+  - Ondonga
+  - Ovandonga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    311,211 (10.30% of 3,022,401), home area Oshikoto and Oshana. Sibling of bnt.ovambo, which keeps Ovambo n.e.c. and Angola''s
+    Ovambo; making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics Agency,
+    2023 Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.kwambi
+  gid: 3323
+  name: Kwambi
+  level: 3
+  parent: bnt.southwest
+  endonym: Aakwambi
+  alt_names:
+  - Uukwambi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    159,692 (5.28% of 3,022,401), home area Oshana and Omusati. Sibling of bnt.ovambo, which keeps Ovambo n.e.c. and Angola''s
+    Ovambo; making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics Agency,
+    2023 Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.mbalantu
+  gid: 3324
+  name: Mbalantu
+  level: 3
+  parent: bnt.southwest
+  endonym: Aambalantu
+  alt_names:
+  - Ombalantu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    83,935 (2.78% of 3,022,401), home area Omusati. Sibling of bnt.ovambo, which keeps Ovambo n.e.c. and Angola''s Ovambo;
+    making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics Agency, 2023
+    Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.ngandjera
+  gid: 3325
+  name: Ngandjera
+  level: 3
+  parent: bnt.southwest
+  endonym: Aangandjera
+  alt_names:
+  - Ongandjera
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    76,847 (2.54% of 3,022,401), home area Omusati. Sibling of bnt.ovambo, which keeps Ovambo n.e.c. and Angola''s Ovambo;
+    making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics Agency, 2023
+    Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.mbadja
+  gid: 3326
+  name: Mbadja
+  level: 3
+  parent: bnt.southwest
+  endonym: Aambadja
+  alt_names:
+  - Ombadja
+  - Evale
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    59,243 (1.96% of 3,022,401), home area Omusati/Ohangwena border and southern Angola. Sibling of bnt.ovambo, which keeps
+    Ovambo n.e.c. and Angola''s Ovambo; making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source:
+    Namibia Statistics Agency, 2023 Population and Housing Census, population by ethnic group (UN Demographic Yearbook table
+    26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.kwaluudhi
+  gid: 3327
+  name: Kwaluudhi
+  level: 3
+  parent: bnt.southwest
+  endonym: Aakwaluudhi
+  alt_names:
+  - Uukwaluudhi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    47,447 (1.57% of 3,022,401), home area Omusati. Sibling of bnt.ovambo, which keeps Ovambo n.e.c. and Angola''s Ovambo;
+    making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics Agency, 2023
+    Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.kolonkadhi
+  gid: 3328
+  name: Kolonkadhi
+  level: 3
+  parent: bnt.southwest
+  endonym: Aakolonkadhi
+  alt_names:
+  - Uukolonkadhi
+  - Eunda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Ovambo kingdom/community counted separately in Namibia''s 2023 census (first census with ethnicity):
+    29,963 (0.99% of 3,022,401), home area Omusati. Sibling of bnt.ovambo, which keeps Ovambo n.e.c. and Angola''s Ovambo;
+    making bnt.ovambo an L3 with these as children is suggested in africa_notes.md Source: Namibia Statistics Agency, 2023
+    Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.kwangali
+  gid: 3329
+  name: Kwangali
+  level: 3
+  parent: bnt.southwest
+  endonym: Vakwangali
+  alt_names:
+  - Rukwangali-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Kavango people of western Kavango counted separately in the 2023 census: 147,631 (4.88%); now
+    an alt name of bnt.kavango, which would keep Mbunza, Shambyu and Kavango n.e.c. Source: Namibia Statistics Agency, 2023
+    Population and Housing Census, population by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.gciriku
+  gid: 3330
+  name: Gciriku
+  level: 3
+  parent: bnt.southwest
+  endonym: Vagciriku
+  alt_names:
+  - Diriku
+  - Dciriku
+  - Rumanyo-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Kavango people of eastern Kavango (Rumanyo language) counted separately in the 2023 census: 50,529
+    (1.67%); now an alt name of bnt.kavango Source: Namibia Statistics Agency, 2023 Population and Housing Census, population
+    by ethnic group (UN Demographic Yearbook table 26, https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A516%3BrefYear%3A2023)'
+- id: bnt.bwile
+  gid: 3331
+  name: Bwile
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Bwile
+  alt_names:
+  - Abwile
+  - Ichibwile
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Bemba-group people of Chienge (Luapula) and Pweto (DR Congo), counted separately by the 2022 census:
+    105,417 (0.57% of 18,340,343) Source: Zambia Statistics Agency, 2022 Census of Population and Housing, Ethnicity Descriptive
+    Tables, Table C3.0 (https://www.zamstats.gov.zm/wp-content/uploads/2026/05/Ethnicity-Descriptive-Tables.pdf#page=7)'
+- id: bnt.chishinga
+  gid: 3332
+  name: Chishinga
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Chishinga
+  alt_names:
+  - Bachishinga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Bemba-group people of Kawambwa and Mwansabombwe (Luapula), counted separately by the 2022 census:
+    62,533 (0.34%), above 50,000 Source: Zambia Statistics Agency, 2022 Census of Population and Housing, Ethnicity Descriptive
+    Tables, Table C3.0 (https://www.zamstats.gov.zm/wp-content/uploads/2026/05/Ethnicity-Descriptive-Tables.pdf#page=7)'
+- id: waf.ana_ife
+  gid: 3333
+  name: Ana-Ifè
+  level: 3
+  parent: waf.lower_niger
+  endonym: Ana
+  alt_names:
+  - Ana-Ife
+  - Ife (Togo)
+  - Baate
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Yoruboid people of central Togo (Atakpamé, Ogou) and Benin, counted separately from Nago/Yoruba
+    by the 2010 census: 165,079 (2.77% of Togolese) Source: Republic of Togo, RGPH 2010, distribution of the Togolese population
+    by ethnic group, reproduced in CERD/C/TGO/18-19 (2015), para. 234, pp. 43-44 (https://digitallibrary.un.org/record/833549/files/CERD_C_TGO_18-19-FR.pdf)'
+- id: waf.tchamba
+  gid: 3334
+  name: Tchamba
+  level: 3
+  parent: waf.gur
+  endonym: Tchamba
+  alt_names:
+  - Chamba (Togo)
+  - Kasele
+  - Akasele
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Gur people of Tchamba prefecture (Centrale), counted separately by the 2010 census: 66,108 (1.11%);
+    now an alt name of waf.other_gur Source: Republic of Togo, RGPH 2010, distribution of the Togolese population by ethnic
+    group, reproduced in CERD/C/TGO/18-19 (2015), para. 234, pp. 43-44 (https://digitallibrary.un.org/record/833549/files/CERD_C_TGO_18-19-FR.pdf)'
+- id: waf.ngamgam
+  gid: 3335
+  name: Ngam-gam
+  level: 3
+  parent: waf.gur
+  endonym: Ngangam
+  alt_names:
+  - Ngangan
+  - Migangam
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Gurma-group people of Dapaong/Mango area (Savanes), counted separately by the 2010 census: 60,970
+    (1.02%); now an alt name of waf.other_gur Source: Republic of Togo, RGPH 2010, distribution of the Togolese population
+    by ethnic group, reproduced in CERD/C/TGO/18-19 (2015), para. 234, pp. 43-44 (https://digitallibrary.un.org/record/833549/files/CERD_C_TGO_18-19-FR.pdf)'
+- id: waf.koyaka
+  gid: 3336
+  name: Koyaka
+  level: 3
+  parent: waf.mande
+  endonym: Koyaga
+  alt_names:
+  - Koyara
+  - Koyaga
+  - Koyaka-Mandinka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Manding-speaking people of the Mankono/Béoumi area (Béré region) of Côte d''Ivoire; 2.36% of the
+    EDS Côte d''Ivoire 2021 respondents (code 143 "koyaka ou koyara"), 1.13% of adult citizens in Afrobarometer R10 Source:
+    EDS Côte d''Ivoire 2021 (DHS) weighted national share recorded in data/stats/CIV.json meta; Afrobarometer R10 (2024) Q83A,
+    computed from the merged data'
+- id: bnt.tsogho
+  gid: 3337
+  name: Tsogho
+  level: 3
+  parent: bnt.northwest
+  endonym: Mitsogo
+  alt_names:
+  - Mitsogho
+  - Tsogo
+  - Okande-Tsogho
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): B30 Bantu people of central Gabon (Ngounié, Ogooué-Lolo; Bwiti); the EDS Gabon 2019-21 code Okande-Tsogho
+    is 1.7% of respondents, and 4.1-5.1% of adult citizens identify as Tsogho in Afrobarometer R9/R10 Source: EDS Gabon 2019-21
+    (DHS) code 6 share in data/stats/GAB.json meta; Afrobarometer R9 (2021) Q84A and R10 (2024) Q83A, computed from the merged
+    data'
+- id: bnt.mbo
+  gid: 3338
+  name: Mbo
+  level: 3
+  parent: bnt.northwest
+  endonym: Mbo
+  alt_names:
+  - Mboo
+  - Bambo
+  - Mbo-Manenguba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): A15 Bantu people of the Moungo/Nkongsamba and Santchou area (Littoral, West) of Cameroon; 0.95%
+    of EDS Cameroun 2018 respondents (code 216) and 0.79-0.97% of adult citizens in Afrobarometer R9/R10 Source: EDS Cameroun
+    2018 (DHS) code 216 share in data/stats/CMR.json meta; Afrobarometer R9 (2022) and R10 (2024), computed from the merged
+    data'
+- id: waf.marba
+  gid: 3339
+  name: Marba, Lélé and Mesmé
+  level: 3
+  parent: waf.chadic
+  endonym: Marba
+  alt_names:
+  - Lélé
+  - Lele
+  - Mesmé
+  - Mesme
+  - Kulung
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Chadic peoples of Tandjilé and Mayo-Kebbi Est grouped as one answer by Chad''s census and DHS:
+    3.5% of EDS-MICS 2014-15 respondents (code 17); RGPH2 2009 321,381 (3.0%) Source: EDS-MICS Tchad 2014-15 (DHS) code share
+    in data/stats/TCD.json meta; INSEED, RGPH2 2009, named census response (as cited by audit 5)'
+- id: waf.nancere
+  gid: 3340
+  name: Nangtchéré, Gabri and Kabalaye
+  level: 3
+  parent: waf.chadic
+  endonym: Nancere
+  alt_names:
+  - Nangtchéré
+  - Gabri
+  - Kabalaye
+  - Soumraye
+  - Somrai
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): East Chadic peoples of Tandjilé grouped as one answer: 2.0% of EDS-MICS 2014-15 respondents (code
+    16); RGPH2 2009 258,751 (2.4%) Source: EDS-MICS Tchad 2014-15 (DHS) code share in data/stats/TCD.json meta; INSEED, RGPH2
+    2009, named census response (as cited by audit 5)'
+- id: waf.zime
+  gid: 3341
+  name: Zimé, Karo and Pévé
+  level: 3
+  parent: waf.chadic
+  endonym: Zimé
+  alt_names:
+  - Karo
+  - Pévé
+  - Peve
+  - Lamé
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Chadic peoples of Mayo-Kebbi Ouest grouped as one answer: 1.3% of EDS-MICS 2014-15 respondents
+    (code 19); RGPH2 2009 146,304 (1.4%) Source: EDS-MICS Tchad 2014-15 (DHS) code share in data/stats/TCD.json meta; INSEED,
+    RGPH2 2009, named census response (as cited by audit 5)'
+- id: nsa.mesmedje
+  gid: 3342
+  name: Mesmedjé, Massalat and Kadjaksé
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Mesmedjé
+  alt_names:
+  - Massalat
+  - Kadjaksé
+  - Kadjakse
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (africa): Peoples of Batha and Ouaddaï grouped as one answer: 0.8% of EDS-MICS 2014-15 respondents (code
+    18); RGPH2 2009 107,529 (1.0%) Source: EDS-MICS Tchad 2014-15 (DHS) code share in data/stats/TCD.json meta; INSEED, RGPH2
+    2009, named census response (as cited by audit 5)'
+- id: mix.moreno_dom
+  gid: 3343
+  name: Moreno or mulato (Dominican Republic)
+  level: 3
+  parent: mix.latin_america
+  endonym: Moreno
+  alt_names:
+  - Mulato (Dominican Republic)
+  - Moreno (Dominican Republic)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): Census colour category of 29.9% of Dominicans (moreno 26.1% + mulato 3.8%, population 12+) with
+    no leaf: it was folded into ''Indio or mestizo'' or Afro-Dominican (audit 5 DOM rows) Source: ONE, X Censo Nacional de
+    Poblacion y Vivienda 2022, vol. III cuadro 12'
+- id: mix.mulatto_hti
+  gid: 3344
+  name: Mulatto (Haiti)
+  level: 3
+  parent: mix.latin_america
+  endonym: Milat
+  alt_names:
+  - Mulâtre
+  - Mixed Haitian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): Haiti''s mixed (mulâtre) population, about 2-4.5% (535k shown as ''Spanish'' by the white overlay);
+    no census asks race Source: LAPOP AmericasBarometer 2026 Haiti ETID (mulata 2.0%, white 1.8%); CIA World Factbook Haiti
+    (Black 95%, mixed and white 5%)'
+- id: mix.dougla
+  gid: 3345
+  name: Dougla (mixed African and East Indian)
+  level: 3
+  parent: mix.nfs
+  endonym: Dougla
+  alt_names:
+  - Mixed African/East Indian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): Census category of 7.66% of Trinidad and Tobago (about 101,000), tabulated separately from other
+    mixed Source: CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report, chart 1.10'
+- id: mix.caymanian
+  gid: 3346
+  name: Caymanian (mixed)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Caymanian
+  - Mixed Caymanian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): Native Caymanians (Caymanian nationals 53.6%; ethnic ''mixed'' 41.3%) had no leaf and were shown
+    as ''Afro-Caribbean, unspecified'' and ''Mixed, unspecified (other Caribbean)'' Source: Cayman Islands Economics and Statistics
+    Office, Labour Force Survey Fall 2020 (nationality and ethnic group)'
+- id: afd.caribbean_netherlands
+  gid: 3347
+  name: Bonairean, Statian and Saban
+  level: 3
+  parent: waf.afro_caribbean
+  endonym: null
+  alt_names:
+  - Bonairean
+  - Statian
+  - Saban
+  - Caribbean Netherlands
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): 9,811 residents born in Bonaire, Sint Eustatius or Saba (29.5% of the Caribbean Netherlands)
+    were all shown as Afro-Curaçaoan Source: Statistics Netherlands (CBS), table 85902ENG, population by country of birth,
+    1 January 2026'
+- id: nwe.mennonite
+  gid: 3348
+  name: Mennonite (Low German)
+  level: 3
+  parent: nwe.german
+  endonym: Plautdietsch
+  alt_names:
+  - Russian Mennonite
+  - Low German Mennonite
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): Counted as an ethnic group in Belize (15,249 = 3.84%, census 2022) and as an ethnic origin in
+    Canada (70,420 single, 155,095 total responses, census 2021); both crosswalks sent them to German Source: Statistical
+    Institute of Belize, 2022 Census key findings, ethnicity table; Statistics Canada, Census 2021 table 98-10-0356-01'
+- id: ind.maya_unspecified
+  gid: 3349
+  name: Maya, people not specified
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Maya
+  alt_names:
+  - Mayan
+  - Maya (subgroup unspecified)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): US census: 180,359 Maya alone and 300,519 alone or in combination (2020 DHC-A); Canada 3,925-11,710
+    Mayan origin; both were put in ''Central American Indigenous, unspecified'' Source: US Census Bureau, 2020 Detailed DHC-A
+    table T01001 (iterations 2558, 3760); Statistics Canada Census 2021 table 98-10-0356-01'
+- id: ind.embera_chami
+  gid: 3350
+  name: Emberá Chamí
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Emberá Chamí
+  alt_names:
+  - Chamí
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): Tabulated separately by DANE (77,714 people, above the 50,000 threshold); merged into Emberá
+    by the crosswalk Source: DANE Colombia, CNPV 2018, Población por pueblo indígena, p. 4'
+- id: afd.quilombola
+  gid: 3351
+  name: Quilombola
+  level: 3
+  parent: waf.creole_maroon
+  endonym: Quilombola
+  alt_names:
+  - Quilombo community member
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (americas): IBGE counted 1,330,186 self-identified Quilombolas (0.66%) in the 2022 census; needs an adapter
+    change to read the quilombola variable (see americas_notes.md) Source: IBGE, Censo Demográfico 2022, O Brasil Quilombola'
+- id: aun.itawes
+  gid: 3352
+  name: Itawes
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Itawit
+  alt_names:
+  - Itawis
+  - Itavis
+  - Tawit
+  - Malaueg
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Distinct Cagayan Valley people counted by the census: Itawes 289,716 plus Malaueg
+    24,350 (0.29% of PHL, >50,000); now inside the EPR remainder Source: PSA 2020 Census of Population and Housing, household
+    population by ethnicity, via World Bank (2024) No Data No Story: Indigenous Peoples in the Philippines, Fig. 5 and Appendix
+    Table A1'
+- id: aun.bago
+  gid: 3353
+  name: Bago
+  level: 3
+  parent: aun.philippine_highland
+  endonym: null
+  alt_names:
+  - Bago Igorot
+  - Bago-Igorot
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of La Union, Ilocos Sur and Pangasinan uplands: 101,965 (>50,000)
+    Source: PSA 2020 CPH via World Bank (2024) No Data No Story, Appendix Table A1 (1.242% of 8.21M IP non-Muslim)'
+- id: aun.bantoanon
+  gid: 3354
+  name: Bantoanon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Bantoanon
+  alt_names:
+  - Asi
+  - Banton
+  - Bantoanon (Asi)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Distinct ethnolinguistic group of Banton, Simara and Sibuyan (Romblon), counted
+    by the census: 59,366 (>50,000) Source: PSA 2020 CPH via World Bank (2024) No Data No Story, Appendix Table A1 (0.723%
+    of IP non-Muslim)'
+- id: aun.cagayanen
+  gid: 3355
+  name: Cagayanen
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Kagayanen
+  alt_names:
+  - Kagayanen
+  - Cagayancillo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Distinct people of Cagayancillo (Palawan) counted by the census: 51,729 (>50,000)
+    Source: PSA 2020 CPH via World Bank (2024) No Data No Story, Appendix Table A1 (0.630% of IP non-Muslim)'
+- id: aun.davaweno
+  gid: 3356
+  name: Davaweño
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Davawenyo
+  alt_names:
+  - Davawenyo
+  - Davaoeño
+  - Davao (Bisayan)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Distinct Davao Gulf ethnolinguistic group (Davawenyo language) counted by the census:
+    142,430 (>50,000) Source: PSA 2020 CPH via World Bank (2024) No Data No Story, Appendix Table A4 (0.153% of 93.09M non-IP
+    non-Muslim)'
+- id: aun.panay_bukidnon
+  gid: 3357
+  name: Panay Bukidnon
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Sulodnon
+  alt_names:
+  - Sulod
+  - Tumandok
+  - Panay Bukidnon
+  - Bukidnon-Akeanon
+  - Bukidnon-Iraynon
+  - Pan-Ayanon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Highland people of central Panay, distinct from the Mindanao Bukidnon (aun.bukidnon);
+    census Panay Bukidnon 97,916 plus Bukidnon-Akeanon, -Iraynon, -Halowodnon, Pan-Anayon, Pan-Ayanon = 148,537 (>50,000)
+    Source: PSA 2020 CPH via World Bank (2024) No Data No Story, Appendix Table A1'
+- id: msea.laven
+  gid: 3358
+  name: Laven
+  level: 3
+  parent: msea.austroasiatic
+  endonym: Jru'
+  alt_names:
+  - Yrou
+  - Jru'
+  - Loven
+  - Boloven
+  - Laven (Yrou)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Bolaven plateau people (West Bahnaric), counted by the census: 40,478 citizens =
+    0.60% of Laos (>0.5%); now merged into other Austroasiatic Source: Lao Statistics Bureau, 2025 Population and Housing
+    Census, Annex Table 2.05 (https://www.lsb.gov.la/phc/wp-content/uploads/2026/10/PHC2025_Report_ENG.pdf)'
+- id: aun.mortlockese
+  gid: 3359
+  name: Mortlockese
+  level: 3
+  parent: aun.micronesian
+  endonym: null
+  alt_names:
+  - Mortlock Islander
+  - Mortlocks
+  - Nomoi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of the Mortlock Islands (Chuuk): 2,753 of 52,776 in the table
+    = 5.2% of FSM (>0.5%); now in Other Micronesian Source: FSM Division of Statistics, 2010 Census, Table 2 ''Ethnicity by
+    state and educational attainment'' (https://pacificweb.org/DOCS/fsm/census/html/FSM2010Education_files/sheet003.htm)'
+- id: aun.midiki
+  gid: 3360
+  name: Midiki
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Midiki
+  alt_names:
+  - Kairui-Midiki (Midiki)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census mother tongue of Viqueque/Manatuto: 14,616 = 1.24% of Timor-Leste (>0.5%);
+    now in Other Nusa Tenggara and Maluku Source: Timor-Leste General Directorate of Statistics, Census 2015, mother tongue
+    (Table 1 in Henderson et al. 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9411783/)'
+- id: mix.part_cook_islands_maori
+  gid: 3361
+  name: Part Cook Islands Māori
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Part Cook Island Maori
+  - Part-Cook Islands Maori
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census category: 1,246 of 14,987 residents = 8.3% of the Cook Islands (Kiribati,
+    Fiji, New Caledonia have equivalent mixed leaves) Source: Cook Islands Statistics Office, Census 2021 report, Table 1.08
+    (https://stats.gov.ck/download/83/census-2021/1497/2021-census-report-with-tables-and-questionnaire.pdf)'
+- id: mix.part_niuean
+  gid: 3362
+  name: Part Niuean
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Part-Niuean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census category: 83 of 1,564 residents = 5.3% of Niue Source: Niue Statistics Office,
+    2022 Census report, Table 3.1 (https://niuestatistics.nu/download/35/census/2793/2022-niue-census-of-population-and-housing-report.pdf)'
+- id: mix.part_tongan
+  gid: 3363
+  name: Part Tongan
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Part-Tongan
+  - Part European (Tonga)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census category: Part-Tongan 1,756 plus Part European 553 of 100,179 = 2.3% of Tonga
+    Source: Tonga 2021 census, national and/or ethnic group, UNSD Demographic Yearbook table 26 (https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A776%3BrefYear%3A2021)'
+- id: mix.part_tokelauan
+  gid: 3364
+  name: Part Tokelauan
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Part Tokelauan/Samoan
+  - Part Tokelauan/Tuvaluan
+  - Part Tokelauan/Other Pacific Islander
+  - Part Tokelauan/European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census categories: 160 of 1,197 residents = 13.4% of Tokelau Source: Tokelau 2016
+    census, UNSD Demographic Yearbook table 26 (https://data.un.org/Data.aspx?d=POP&f=tableCode%3A26%3BsexCode%3A0%3BareaCode%3A0%3BcountryCode%3A772%3BrefYear%3A2016)'
+- id: mix.tuvaluan_i_kiribati
+  gid: 3365
+  name: Tuvaluan/I-Kiribati
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Tuvaluan/I-Kiribati (mixed)
+  - Part Tuvaluan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census category: 4% of Tuvalu residents in 2022 (now split half to Tuvaluan, half
+    to I-Kiribati) Source: Tuvalu Central Statistics Division, 2022 Census report, section 3.2 and Figure 6 (https://stats.gov.tv/download/85/population-and-housing-census/1836/tuvalu_2022_census_report)'
+- id: aun.ogan
+  gid: 3366
+  name: Ogan
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Ogan Komering Ulu Malay
+  - Ogan Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of South Sumatra: 721,613 (0.30% of IDN, >50,000); now in aun.other_sumatra
+    (alt name there should move here) Source: BPS Census 2010, new classification: Ananta et al. (2015) Demography of Indonesia''s
+    Ethnicity, ISEAS/BPS, pp. 119-122 (as used for sources/IDN)'
+- id: aun.rawas
+  gid: 3367
+  name: Rawas
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Rawas Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of South Sumatra: 192,705 (>50,000); now in aun.other_sumatra
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.enim
+  gid: 3368
+  name: Enim
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Enim Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of South Sumatra: 163,628 (>50,000); now in aun.other_sumatra
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.lembak
+  gid: 3369
+  name: Lembak
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Lembak Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of Bengkulu and South Sumatra: 163,262 (>50,000); now in aun.other_sumatra
+    (alt name there should move here) Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.rambang
+  gid: 3370
+  name: Rambang
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of South Sumatra: 144,986 (>50,000); now in aun.other_sumatra
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.daya
+  gid: 3371
+  name: Daya
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Daya (South Sumatra)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of South Sumatra (OKU): 121,289 (>50,000); now in aun.other_sumatra
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.aneuk_jamee
+  gid: 3372
+  name: Aneuk Jamee
+  level: 3
+  parent: aun.sumatra
+  endonym: Aneuk Jamee
+  alt_names:
+  - Jamee
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of south-west Aceh: 63,357 (>50,000); now in aun.other_sumatra
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.singkil
+  gid: 3373
+  name: Singkil
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Singkil
+  - Kade-kade
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of Aceh Singkil: 52,982 (>50,000); now in aun.other_sumatra
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.bangka
+  gid: 3374
+  name: Bangka Malay
+  level: 3
+  parent: aun.malayic
+  endonym: null
+  alt_names:
+  - Bangka
+  - Orang Bangka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group: 683,193 (0.29% of IDN, >50,000); now merged into aun.malay
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.belitung
+  gid: 3375
+  name: Belitung Malay
+  level: 3
+  parent: aun.malayic
+  endonym: null
+  alt_names:
+  - Belitung
+  - Belitong
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group: 201,068 (>50,000); now merged into aun.malay Source: Ananta
+    et al. (2015), pp. 119-122'
+- id: aun.tamiang
+  gid: 3376
+  name: Tamiang Malay
+  level: 3
+  parent: aun.malayic
+  endonym: null
+  alt_names:
+  - Tamiang
+  - Aceh Tamiang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of east Aceh: 52,901 (>50,000); now merged into aun.malay Source:
+    Ananta et al. (2015), pp. 119-122'
+- id: aun.luwu
+  gid: 3377
+  name: Luwu
+  level: 3
+  parent: aun.sulawesi
+  endonym: null
+  alt_names:
+  - Luwu'
+  - Tae'
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census counts Luwu (420,117) separately from Toraja; now merged into aun.toraja
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.buol
+  gid: 3378
+  name: Buol
+  level: 3
+  parent: aun.sulawesi
+  endonym: null
+  alt_names:
+  - Bwuolo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of Central Sulawesi: 119,713 (>50,000); now in aun.other_sulawesi
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.mamuju
+  gid: 3379
+  name: Mamuju
+  level: 3
+  parent: aun.sulawesi
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of West Sulawesi: 108,229 (>50,000); now in aun.other_sulawesi
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.paser
+  gid: 3380
+  name: Paser
+  level: 3
+  parent: aun.borneo
+  endonym: null
+  alt_names:
+  - Pasir
+  - Paser Dayak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of East Kalimantan: 73,350 (>50,000); now in aun.other_borneo
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.makian
+  gid: 3381
+  name: Makian
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: null
+  alt_names:
+  - Taba
+  - East Makian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of North Maluku: 90,960 (>50,000); now in aun.other_eastern_indonesia
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: aun.saparua
+  gid: 3382
+  name: Saparua
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (east_se_asia_pacific): Census ethnic group of Central Maluku: 89,674 (>50,000); now in aun.other_eastern_indonesia
+    Source: Ananta et al. (2015), pp. 119-122'
+- id: nwe.guernsey
+  gid: 3383
+  name: Guernsey people
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Guernésiais
+  alt_names:
+  - Guernsey
+  - Guernseyman
+  - Guernésiais
+  - Guernsey-born
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (europe): Island-born people of Guernsey: 53.0% of residents (59.2% of known birthplace), 33,955 people;
+    the map shows Guernsey as 100% English while Jersey (nwe.jersey) and the Isle of Man (nwe.manx) have their own leaves
+    (audit 5); used by sources/GGY/national_targets.csv Source: States of Guernsey, Annual Electronic Census Report 2023,
+    table 5.2.1 (country of birth at 31 March 2023), https://www.gov.gg/CHttpHandler.ashx?id=174892&p=0'
+- id: mix.white_black_caribbean_gbr
+  gid: 3384
+  name: Mixed White and Black Caribbean
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - White and Black Caribbean
+  - 'Mixed: White and Black Caribbean'
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (europe): Census tick-box category of 513,042 people (TS022; 513,040 in TS021) in England and Wales (0.9%);
+    the crosswalk split it 50/50 into British and Afro-Caribbean against the rule that census mixed categories are kept (docs/known_issues.md);
+    used by sources/GBR/crosswalk.csv Source: ONS Census 2021, TS021 ethnic group (England and Wales)'
+- id: mix.white_black_african_gbr
+  gid: 3385
+  name: Mixed White and Black African
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - White and Black African
+  - 'Mixed: White and Black African'
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (europe): Census tick-box category of 249,596 people in England and Wales (0.4%); previously split 50/50
+    into British and ''African, origin not stated''; used by sources/GBR/crosswalk.csv Source: ONS Census 2021, TS021 ethnic
+    group (England and Wales)'
+- id: mix.white_asian_gbr
+  gid: 3386
+  name: Mixed White and Asian
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - White and Asian
+  - 'Mixed: White and Asian'
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (europe): Census tick-box category of 488,225 people in England and Wales (0.8%); previously split 50/50
+    into British and ''Indo-Aryan South Asian, unspecified''; used by sources/GBR/crosswalk.csv Source: ONS Census 2021, TS021
+    ethnic group (England and Wales)'
+- id: mena.syrian_alawite
+  gid: 3387
+  name: Alawite (Syria)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: ʿAlawiyyūn
+  alt_names:
+  - Alawi
+  - Nusayri
+  - Syrian Alawite
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (mena_central_asia): Syria''s Alawites are a distinct ethno-religious community of about 1.7 million (about
+    7% of the map''s Syria), concentrated in Latakia and Tartus; Lebanon is already split by confession and Druze are a separate
+    leaf in Syria, so Alawites should not stay inside ''Syrian'' (audit 5 rows SYR Alawite/Syrian) Source: European Union
+    Agency for Asylum, Syria Country Focus (2025), section 2.4.2: about 1.7 million Alawites; pre-war estimates 10-12% of
+    Syrians'
+- id: mena.afro_iraqi
+  gid: 3388
+  name: Afro-Iraqi
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: null
+  alt_names:
+  - Black Iraqis
+  - Iraqis of African descent
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (mena_central_asia): Arabic-speaking Iraqis of East African descent (Basra, Zubair, Maysan, Dhi Qar) with
+    their own community organisations; every estimate is above the 50,000 threshold (0.2-2 million) Source: Australian DFAT,
+    Country Information Report Iraq (2023), paragraph 3.10: 0.2-2 million; US State Department, Iraq human rights report:
+    1.5-2 million (community estimate)'
+- id: mena.muhamasheen
+  gid: 3389
+  name: Muhamasheen (Al-Akhdam)
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: al-Muhammashīn
+  alt_names:
+  - Akhdam
+  - Al-Akhdam
+  - Muhamasheen
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (mena_central_asia): Hereditary, descent-based minority of Yemen of (largely) African descent, socially
+    distinct from other Yemenis; estimates 0.5-3.5 million, far above the threshold Source: UNHCR, ''Yemen''s marginalized
+    ones endure hunger and displacement'' (2021): 0.5-3.5 million'
+- id: mena.soqotri
+  gid: 3390
+  name: Soqotri
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: null
+  alt_names:
+  - Socotri
+  - Socotran
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (mena_central_asia): Indigenous people of the Socotra archipelago speaking Soqotri (Modern South Arabian,
+    not Arabic), about 50,000; sits beside the existing Mahri leaf Source: University of Leeds, Documentation and Ethnolinguistic
+    Analysis of Modern South Arabian (J. Watson), about 50,000 speakers; Yemen 2004 census: Socotra 42,842 inhabitants'
+- id: dsa.andh
+  gid: 3391
+  name: Andh
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Sadhu Andh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 487,465 (Andhra Pradesh, Chhattisgarh, Madhya
+    Pradesh, Maharashtra; over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011,
+    A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.dhanka
+  gid: 3392
+  name: Dhanka
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Tadvi
+  - Tetaria
+  - Valvi
+  - Tadvi Bhil
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 412,790 (Gujarat, Maharashtra, Rajasthan;
+    over the 50,000 threshold); now lumped in dsa.other_adivasi_other; Bhil-related tribe; census lists it separately from
+    Bhil Source: Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033),
+    https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.koli_dhor
+  gid: 3393
+  name: Koli Dhor
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Tokre Koli
+  - Kolcha
+  - Kolgha
+  - Dhor Koli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 403,684 (Dadra & Nagar Haveli, Gujarat, Karnataka,
+    Maharashtra, Rajasthan; over the 50,000 threshold); now lumped in dsa.other_adivasi_other; tribal Kolis listed separately
+    from Mahadev Koli and Malhar Koli Source: Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population
+    by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.naikda
+  gid: 3394
+  name: Naikda
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Nayaka
+  - Cholivala Nayaka
+  - Kapadia Nayaka
+  - Mota Nayaka
+  - Nana Nayaka
+  - Talavia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 491,285 (Dadra & Nagar Haveli, Daman & Diu,
+    Goa, Gujarat, Maharashtra, Rajasthan; over the 50,000 threshold); now lumped in dsa.other_adivasi_other; Gujarat/Maharashtra/Rajasthan
+    Naikda tribe only; the Karnataka row of the same ST entry (3.30M Valmiki/Beda/Nayaka, Kannada-speaking) stays with its
+    mother tongues pending the owner''s decision on caste-like STs Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.bharia
+  gid: 3395
+  name: Bharia
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bharia Bhumia
+  - Bhuinhar Bhumia
+  - Bhumiya
+  - Paliha
+  - Pando
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 308,545 (Chhattisgarh, Madhya Pradesh, Maharashtra;
+    over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.binjhwar
+  gid: 3396
+  name: Binjhwar
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Binjhal
+  - Binjhwal
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 281,130 (Chhattisgarh, Madhya Pradesh, Maharashtra,
+    Odisha; over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix,
+    district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.pardhi
+  gid: 3397
+  name: Pardhi
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bahelia
+  - Chita Pardhi
+  - Langoli Pardhi
+  - Phanse Pardhi
+  - Advichincher
+  - Haranshikari
+  - Takankar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 257,095 (Chhattisgarh, Gujarat, Karnataka,
+    Madhya Pradesh, Maharashtra; over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India
+    2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.lohra
+  gid: 3398
+  name: Lohra
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names:
+  - Lohara
+  - Kol Lohara
+  - Kolah Lohara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 258,285 (Bihar, Jharkhand, West Bengal; over
+    the 50,000 threshold); now lumped in dsa.other_munda; smith tribe of Chota Nagpur, already filed under Munda (dsa.other_munda)
+    Source: Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033),
+    https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.bedia
+  gid: 3399
+  name: Bedia
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bediya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 190,710 (Bihar, Jharkhand, West Bengal; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.saur
+  gid: 3400
+  name: Saur
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 167,568 (Chhattisgarh, Madhya Pradesh; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.bagata
+  gid: 3401
+  name: Bagata
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bhakta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 142,240 (Andhra Pradesh, Odisha; over the
+    50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise Scheduled
+    Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.jatapu
+  gid: 3402
+  name: Jatapu
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Jatapus
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 141,729 (Andhra Pradesh, Odisha; over the
+    50,000 threshold); now lumped in dsa.other_adivasi_other; Kui-origin hill tribe of the Andhra-Odisha border Source: Census
+    of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.bhumia_odisha
+  gid: 3403
+  name: Bhumia (Odisha)
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bhumia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 125,977 (Odisha; over the 50,000 threshold);
+    now lumped in dsa.other_adivasi_other; Odisha tribe, listed separately from Bharia Bhumia of central India Source: Census
+    of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.agariya
+  gid: 3404
+  name: Agariya
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Agaria
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 125,815 (Chhattisgarh, Madhya Pradesh, Uttar
+    Pradesh; over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix,
+    district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.panika
+  gid: 3405
+  name: Panika
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Pankha
+  - Panka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 122,629 (Madhya Pradesh, Uttar Pradesh; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.patelia
+  gid: 3406
+  name: Patelia
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 117,842 (Gujarat, Karnataka, Maharashtra,
+    Rajasthan; over the 50,000 threshold); now lumped in dsa.other_adivasi_other; Bhil-related tribe; census lists it separately
+    Source: Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033),
+    https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.konda_reddi
+  gid: 3407
+  name: Konda Reddi
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Kondareddis
+  - Hill Reddi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 117,594 (Andhra Pradesh, Tamil Nadu; over
+    the 50,000 threshold); now lumped in dsa.other_dravidian_adivasi; now an alt name of dsa.other_dravidian_adivasi Source:
+    Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.majhi_central
+  gid: 3408
+  name: Majhi (central India)
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Majhi (Chhattisgarh)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 115,682 (Chhattisgarh, Madhya Pradesh; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other; not the Nepali/Bihari Majhi boatmen of dsa.majhi Source:
+    Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.sounti
+  gid: 3409
+  name: Sounti
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Saunti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 112,803 (Odisha; over the 50,000 threshold);
+    now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population
+    by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.gawda
+  gid: 3410
+  name: Gawda
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Gauda (Goa)
+  - Kunbi Gawda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 106,659 (Goa; over the 50,000 threshold);
+    now lumped in dsa.other_adivasi_other; Goa ST Source: Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe
+    population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.damor
+  gid: 3411
+  name: Damor
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Damaria
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 93,334 (Chhattisgarh, Madhya Pradesh, Rajasthan;
+    over the 50,000 threshold); now lumped in dsa.other_adivasi_other; Bhil-related tribe; census lists it separately Source:
+    Census of India 2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.chik_baraik
+  gid: 3412
+  name: Chik Baraik
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Baraik
+  - Chik
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 77,674 (Bihar, Jharkhand, West Bengal; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.karmali
+  gid: 3413
+  name: Karmali
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 66,897 (Bihar, Jharkhand, West Bengal; over
+    the 50,000 threshold); now lumped in dsa.other_munda; already filed under Munda (dsa.other_munda) Source: Census of India
+    2011, A-11 Appendix, district-wise Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.bhaina
+  gid: 3414
+  name: Bhaina
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 62,602 (Chhattisgarh, Madhya Pradesh, Maharashtra;
+    over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.buksa
+  gid: 3415
+  name: Buksa
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bhoksa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 58,747 (Uttar Pradesh, Uttarakhand; over the
+    50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise Scheduled
+    Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.dhanwar
+  gid: 3416
+  name: Dhanwar
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Dhanuhar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 57,264 (Chhattisgarh, Madhya Pradesh, Maharashtra;
+    over the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.pao
+  gid: 3417
+  name: Pao
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 57,041 (Chhattisgarh, Madhya Pradesh; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.majhwar
+  gid: 3418
+  name: Majhwar
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Manjhwar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 55,763 (Chhattisgarh, Madhya Pradesh; over
+    the 50,000 threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise
+    Scheduled Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: dsa.kotia
+  gid: 3419
+  name: Kotia
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Bentho Oriya
+  - Bartika
+  - Dulia
+  - Holva
+  - Sanrona
+  - Sidhopaiko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): Scheduled Tribe counted by name in Census 2011: 52,897 (Andhra Pradesh, Odisha; over the 50,000
+    threshold); now lumped in dsa.other_adivasi_other Source: Census of India 2011, A-11 Appendix, district-wise Scheduled
+    Tribe population by tribe (ORGI catalogue 43004-43033), https://censusindia.gov.in/nada/index.php/catalog/43004'
+- id: tbu.kheng
+  gid: 3420
+  name: Kheng
+  level: 3
+  parent: tbu.tibetic
+  endonym: Khengpa
+  alt_names:
+  - Khengkha
+  - Khen
+  - Khengpa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): East Bodish people of Zhemgang and neighbouring districts, Bhutan; 8.05% of Bhutanese aged
+    15+ report Khengkha as mother tongue (GNH Survey 2015), about 60,000 people; no Bhutanese census asks ethnicity; now folded
+    into tbu.ngalop Source: Centre for Bhutan Studies and GNH Research, 2015 GNH Survey Report, Table 65 mother tongue, https://base.socioeco.org/docs/2015gnhsurveyreport.pdf'
+- id: tbu.bumthap
+  gid: 3421
+  name: Bumthap
+  level: 3
+  parent: tbu.tibetic
+  endonym: Bumthangpa
+  alt_names:
+  - Bumthangkha
+  - Bumthangpa
+  - Kurtöp
+  - Kurtoep
+  - Kurtopkha
+  - Nyen
+  - Henkha
+  - Mangdebikha
+  - Dzala
+  - Chali
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (south_asia): East Bodish peoples of central and north-eastern Bhutan (Bumthang, Kurtöp, Nyen, Dzala, Chali);
+    8.74% of Bhutanese aged 15+ by mother tongue (GNH Survey 2015: Bumthangkha 2.89, Kurtop 2.93, Nyenkha 1.70, Dzala 1.22,
+    Chali 0.30), about 65,000 people; now folded into tbu.ngalop Source: Centre for Bhutan Studies and GNH Research, 2015
+    GNH Survey Report, Table 65 mother tongue, https://base.socioeco.org/docs/2015gnhsurveyreport.pdf'
+- id: mena.bedouin_israel
+  gid: 3422
+  name: Bedouin (Negev and Galilee)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: بدو
+  alt_names:
+  - Negev Bedouin
+  - Bedouin of Israel
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Audit 5 (isr): Owner request (D-043): Bedouin localities and the Negev dispersion are counted by CBS (bedouin_flag
+    areas; 69,810 outside localities in the Southern District, census 2022) Source: CBS Census 2022 statistical areas; sources/ISR/neighbourhoods/README.md'

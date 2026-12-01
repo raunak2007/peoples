@@ -2,8 +2,9 @@ group_id,share,source,year
 eeu.bosniak,0.501137,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013
 eeu.serb,0.307755,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013
 eeu.croat,0.154278,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013
-unk.no_response,0.031278,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'; others (e.g. 'Bosnian', 'Bosnian and Herzegovinian'), undeclared and no answer (3.1%) spread to the area's mix",2013
+unk.no_response,0.027845,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'; others (e.g. 'Bosnian' 37,110, 'Bosnian and Herzegovinian' 11,406), undeclared and no answer (3.1%) spread to the area's mix; 'Muslim' (12,121) listed separately since audit 5",2013
 eeu.roma,0.003563,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013
+eeu.muslim_nationality,0.003433,"Agency for Statistics of BiH, Census 2013, book 2, table 2: Muslims (Muslimani) 12,121 of 3,531,159 (https://www.popis.gov.ba/popis2013/doc/Knjiga2/K2_B_E.pdf#page=23)",2013
 eeu.yugoslav,0.000728,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013
 seu.albanian_people,0.000728,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013
 eeu.montenegrin,0.000533,"Agency for Statistics of BiH, Census 2013, ethnicity, as tabulated in Wikipedia 'Demographics of Bosnia and Herzegovina'",2013

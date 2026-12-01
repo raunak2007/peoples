@@ -76,3 +76,18 @@ grid) takes the national mix. 88 units are more than 15% off the grid; 1st–99t
 - A per-territory source for AJK and GB (not searched beyond PBS).
 - `sas.khowar` for Chitral's "Others" given a citable count.
 - Hazara (Quetta) cannot be separated: no Hazaragi category.
+
+## Audit 5 (1 Dec 2026)
+
+No crosswalk change. The audit's Pakistan items all need code or shared-file changes, written up in
+`taxonomy/proposed/south_asia_notes.md`:
+
+- **AJK and Gilgit-Baltistan** (5.28M on the national mix): use a per-territory composition —
+  AJK Statistical Year Book (Pahari-Pothwari ~68%, Gojri ~19%, Kashmiri ~5%; district language
+  estimates, Table 15.33) and GB MICS 2016-17 (Shina, Balti, Burushaski, Khowar, Wakhi). This fixes
+  the Balti, Shina, Burusho, Pahari-Pothwari, Gujjar and Dogri rows and removes ~770k Sindhi, ~630k
+  Saraiki and ~170k Baloch dots now drawn in Kashmir and the Karakoram.
+- **District-scoped crosswalk keys** (`MT|<prov>|<district>|OTHERS`): Upper and Lower Chitral's
+  "Others" (~474k, 88-99.8% of residents) → `sas.khowar`; Quetta's "Others" (~186k, 86% of
+  Balochistan's) → `tms.hazara` once a source confirms they are Hazaragi/Dari speakers. A province key
+  would smear Khowar over Mansehra and Swat and Hazara over Lasbela, so it is not done here.

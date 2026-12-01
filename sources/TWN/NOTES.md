@@ -29,3 +29,19 @@ returned 403). TOWNCODE matches all 368 register townships.
 **Check.** Indigenous share 2.68% of the source total (644,686 / 24.07 M incl. migrant workers);
 build: Han 94.13 vs source 93.72 (grid 23.16 M vs source 24.07 M; differences come from per-township
 rescaling). 168 townships differ from the grid by >15%.
+
+
+## Audit 5 (1 Dec 2026): crosswalk changes
+
+- `RIS|residual` (non-indigenous registered population, was all `eas.han.unspecified`) is split
+  nationally by the Hakka Affairs Council 2021 survey, single self-identity, as reported by the Ministry
+  of the Interior (Population Policy Data Collection 2022, p. 63:
+  https://www.ris.gov.tw/documents/data/5/2/3/PopulationPolicyDataCollection%282022%29.pdf): Hoklo
+  71.3%, Hakka 15.7%, Mainlander 5.0%, Indigenous 3.0% → Hoklo 0.758, Hakka 0.167, Mainlander 0.053
+  of the residual. Correction to the note above: the council does publish township estimates (2021
+  survey report); a per-township split needs adapter code (requested in
+  taxonomy/proposed/east_se_asia_pacific_notes.md).
+- Marriage migrants (MOI foreign and mainland spouses, Jan-Oct 2020, https://data.gov.tw/en/datasets/13503:
+  Vietnam 110,217, Indonesia 30,742, Philippines 10,270, Thailand 9,252, Cambodia 4,341, mainland China
+  350,686) are given as shares of a ~23.2M residual (includes spouses not yet naturalised, who were
+  otherwise not shown). Confidence: medium (Han split), low (spouses).

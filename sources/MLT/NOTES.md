@@ -22,3 +22,15 @@ Confidence: medium. Rows marked 'estimate' in `source` are not from a published 
 | nwe.german_people | 1.29 | horn.somali | 1.27 |
 | nwe.irish | 1.10 | eeu.serb | 1.06 |
 | mena.libyan_arab | 0.94 | nwe.german_people | 0.88 |
+
+## Audit 5 (1 Dec 2026)
+
+The 'Other' citizenship block (23,569) is now split with the census racial-origin question (volume 1, table 4.3) instead of UN birthplace stock alone:
+- Hispanic or Latino 6,511 (1.25%) -> `mix.latino_unspecified` (Colombians, Brazilians, Venezuelans were missing: UN stock has no Colombia row).
+- The African groups of the block (Somali, Eritrean, Ethiopian, Nigerian, Ghanaian …) are scaled to the census 'African' total 8,178 (1.57%); Somali 1.27% -> 0.77%.
+  The UN stock reflected boat arrivals of 2008-2013, many of whom have since left.
+- The rest of the block (Asian, Arab and other origins) fills the remainder in its UN-stock proportions.
+- 'More than one racial origin' 6,101 (1.17%) -> `mix.unspecified`, taken from Maltese citizens (`seu.maltese` 77.78% -> 76.61%).
+
+Source: NSO Malta, Census of Population and Housing 2021, volume 1, table 4.3 (https://nso.gov.mt/wp-content/uploads/Census-of-Population-2021-volume1.pdf#page=150),
+racial-origin counts as reported by the auditors (6,511 Hispanic or Latino; 8,178 African; 6,101 more than one). Confidence: medium.

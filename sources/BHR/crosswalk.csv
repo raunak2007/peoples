@@ -4,6 +4,14 @@ Gulf Co-operative Countries,GCC nationals,mena.arab_unspecified,1.0,citizenship,
 Other Arabs,Other Arab nationals,mena.arab_unspecified,1.0,citizenship,low,aggregate; no country split published
 Asian,Asian nationals,unk.asian_unspecified,1.0,citizenship,low,"aggregate (mostly Indian, Bangladeshi, Pakistani, Filipino and Nepali workers); no country split in the census open data, so not converted with origin_mix"
 African,African nationals,unk.african_unspecified,1.0,citizenship,low,aggregate
-European,European nationals,nwe.european_unspecified,1.0,citizenship,low,aggregate
+European,European nationals,nwe.english,0.463344,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,nwe.french_people,0.349755,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,nwe.dutch_people,0.060441,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,nwe.scottish,0.0495,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,nwe.welsh,0.03006,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,nwe.white_nir,0.02036,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,nwe.british_unspecified,0.014168,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,mena.algerian_arab,0.010615,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
+European,European nationals,iac.turkish,0.001757,citizenship,low,"census 2020 European nationals split by UN DESA 2024 Bahrain stock of European origins (FRA 1,715, NLD 296, GBR 2,748), each with its origin mix; was nwe.european_unspecified"
 North American,North American nationals,edn.unspecified,1.0,citizenship,low,aggregate
 Others,Other nationals,unk.other_unspecified,1.0,citizenship,low,

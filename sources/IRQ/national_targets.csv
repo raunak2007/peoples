@@ -1,0 +1,18 @@
+group_id,share,source,year
+mena.iraqi_arab,0.767809,"No census by ethnicity since 1957; CIA World Factbook (current edition): Arab 75-80%, Kurdish 15-20%, other 5% (Turkmen, Yazidi, Shabak, Kaka'i, Bedouin, Romani, Assyrian, Circassian, Sabaean-Mandaean, Persian); Iraqi Arab = remainder",2024
+iac.kurd,0.174992,"No census by ethnicity since 1957; CIA World Factbook (current edition): Arab 75-80%, Kurdish 15-20%, other 5% (Turkmen, Yazidi, Shabak, Kaka'i, Bedouin, Romani, Assyrian, Circassian, Sabaean-Mandaean, Persian); Kurd 17% (mid-range; includes Kaka'i/Yarsan and Feyli Kurds) | PLUS: UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin: Syria-born 258,068; UNHCR Iraq: ~300,000 Syrian refugees, about 90% in the Kurdistan Region and mostly Syrian Kurds; 90% Kurd",2024
+iac.iraqi_turkmen,0.03,"Iraqi Turkmen: references range from 2.7% (1997 census, regarded as unreliable) to 9% (1957 census as revised; Iraqi Ministry of Planning 2013 claim); 3% used (LOW CONFIDENCE, lower part of the range because CIA puts all minorities together at ~5%)",2013
+iac.yazidi,0.01,"Yazidis ~450,000-500,000 (UNAMI/OHCHR and USCIRF estimates); 1% kept",2023
+iac.shabak,0.006448,"Shabak 250,000 (Australian DFAT Country Information Report Iraq 2023) to 350,000-400,000 (US State Department IRF report 2023); 300,000 used",2023
+mena.afro_iraqi,0.005,"Afro-Iraqis 0.2-2 million (Australian DFAT Country Information Report Iraq 2023, para 3.10; US State Department 1.5-2 million community estimate); 0.5% (~230,000, low end) used, LOW CONFIDENCE; proposed new leaf",2023
+mena.assyrian,0.003009,"Christians ~150,000 (Iraqi government estimate cited in USCIRF Iraq Country Brief 2026); Assyrian/Chaldean/Syriac 140,000, Armenians ~10,000",2026
+mena.syrian,0.000555,"UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin: Syria-born, 10% Arab",2024
+iac.turkish,0.000451,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024
+iac.iranian_unspecified,0.000317,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024
+mena.egyptian.unspecified,0.000316,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024
+mena.mandaean,0.000269,"Sabean-Mandaeans 10,000-15,000 (US State Department, International Religious Freedom Report Iraq 2023, community leaders)",2023
+mena.palestinian,0.000265,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024
+mena.jordanian,0.000227,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024
+iac.armenian_people,0.000215,"Christians ~150,000 (USCIRF 2026), of whom Armenians ~10,000 (approximate)",2026
+mena.sudanese_arab,8.3e-05,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024
+mena.yemeni,4.4e-05,UN DESA International Migrant Stock 2024 (OWID republication) for Iraq by origin,2024

@@ -16,13 +16,4 @@ edn.white_africa_other,unit_european,,"White, no origin reported (other African 
 edn.white_west_indian,fixed,nwe.english:0.55|nwe.scottish:0.15|nwe.irish:0.10|seu.portuguese:0.10|nwe.french_people:0.05|nwe.dutch_people:0.05,"White West Indians: mainly British-Isles descent, with Portuguese (Madeiran), French and Dutch (approximate)"
 edn.unspecified,unit_european,,European-descended new nations unspecified: the unit's European groups
 edn.other,unit_european,,Other European-descended new nations: the unit's European groups
-edn.branco_bra,latam,,"White Brazilians: cited origin mix (taxonomy/overlays/latam_white_origin.csv)"
-edn.blanco_cub,latam,,White Cubans: cited origin mix (Spanish)
-edn.blanco_dom,latam,,White Dominicans: cited origin mix (Spanish)
-edn.white_pri,latam,,White Puerto Ricans: cited origin mix (Spanish)
-edn.blanco_ven,latam,,White Venezuelans: cited origin mix (Spanish where none is quantified)
-edn.blanco_ecu,latam,,White Ecuadorians: cited origin mix (Spanish)
-edn.blanco_per,latam,,White Peruvians: cited origin mix (Spanish)
-edn.blanco_slv,latam,,White Salvadorans: cited origin mix (Spanish)
-edn.blanco_ury,latam,,White Uruguayans: cited origin mix (Italian and Spanish)
-edn.argentine,latam_split,mix.mestizo_arg,"Argentines with no Indigenous or Afro identity: white share of white+mestizo from LAPOP 2026 (0.511 / 0.908) to the cited European origin mix, the rest Mestizo (Argentina)"
+edn.argentine,split_keep,mix.mestizo_arg,"Argentines with no Indigenous or Afro identity: the LAPOP 2026 white share of white+mestizo stays White Argentine, the rest Mestizo (Argentina) (D-041)"

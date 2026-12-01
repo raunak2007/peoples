@@ -1,0 +1,7 @@
+group_id,share,source,year
+mena.yemeni,0.981851,No census by ethnicity; Yemeni Arabs = remainder (EPR 2021: Yemeni 100%),2025
+mena.muhamasheen,0.012142,"Muhamasheen (Al-Akhdam): no census category; UNHCR ('Yemen's marginalized ones endure hunger and displacement', 2021) reports 0.5-3.5 million; 500,000 (official estimate, low end) used, LOW CONFIDENCE; proposed new leaf",2021
+mena.mahri,0.002,"Mahri (Mehri speakers, Al Mahrah): Al Mahrah governorate had 88,594 inhabitants in the 2004 census (Central Statistical Organisation), not all Mahri; ~80,000 (0.2%) used, LOW CONFIDENCE",2004
+horn.ethiopian_unspecified,0.0017,"Ethiopians: IOM DTM Yemen counted ~55,500 migrants in government-held areas (Feb 2025 area assessment; 110,144 arrivals in 2025, 97% Ethiopian) plus ~15,000 Ethiopian refugees (UNHCR); 70,000 used, LOW CONFIDENCE (transit population)",2025
+mena.soqotri,0.001214,"Soqotri ~50,000 (University of Leeds, Documentation of Modern South Arabian, J. Watson); Socotra 42,842 inhabitants in the 2004 census; proposed new leaf",2014
+horn.somali,0.001093,"UNHCR Yemen: 61,240 registered refugees and asylum-seekers (31 Jan 2025; 65,308 Aug 2026), mainly from Somalia and Ethiopia; Somalis ~45,000 assumed (about three quarters), LOW CONFIDENCE; replaces the stale UN DESA stock of 285,211 Somalia-born",2025

@@ -1,0 +1,11 @@
+group_id,share,source,year
+mix.mestizo_dom,0.408182,"ONE, X Censo Nacional de Poblacion y Vivienda 2022, vol. III cuadro 12 (population 12+, colour/features): indio 34.2, moreno 26.1, blanco 18.7, mestizo 7.7, negro 7.5, mulato 3.8, asiatico 0.3, otro 0.3, NS/NR 1.4: indio + mestizo 41.9%, less Venezuelans (UN DESA 2024)",2022
+mix.moreno_dom,0.242238,"ONE, X Censo Nacional de Poblacion y Vivienda 2022, vol. III cuadro 12 (population 12+, colour/features): indio 34.2, moreno 26.1, blanco 18.7, mestizo 7.7, negro 7.5, mulato 3.8, asiatico 0.3, otro 0.3, NS/NR 1.4: moreno + mulato 29.9%, less Haitian-origin share",2022
+edn.blanco_dom,0.187000,"ONE, X Censo Nacional de Poblacion y Vivienda 2022, vol. III cuadro 12 (population 12+, colour/features): indio 34.2, moreno 26.1, blanco 18.7, mestizo 7.7, negro 7.5, mulato 3.8, asiatico 0.3, otro 0.3, NS/NR 1.4: blanco 18.7% (white overlay target, listed so the overlay does not take from moreno/Venezuelan leaves)",2022
+afd.haitian,0.071000,"ONE, II Encuesta Nacional de Inmigrantes ENI-2017: Haiti-born immigrants and their DR-born descendants about 7.1% of residents",2022
+afd.afro_dominican,0.060762,"ONE, X Censo Nacional de Poblacion y Vivienda 2022, vol. III cuadro 12 (population 12+, colour/features): indio 34.2, moreno 26.1, blanco 18.7, mestizo 7.7, negro 7.5, mulato 3.8, asiatico 0.3, otro 0.3, NS/NR 1.4: negro 7.5%, less Haitian-origin share",2022
+unk.no_response,0.017000,"ONE, X Censo Nacional de Poblacion y Vivienda 2022, vol. III cuadro 12 (population 12+, colour/features): indio 34.2, moreno 26.1, blanco 18.7, mestizo 7.7, negro 7.5, mulato 3.8, asiatico 0.3, otro 0.3, NS/NR 1.4: otro and NS/NR",2022
+mix.moreno_ven,0.005650,"UN DESA 2024 Venezuela-born 124,140 x INE Venezuela 2011 mix excl. Indigenous",2022
+edn.blanco_ven,0.004774,as above,2022
+eas.han.unspecified,0.003000,"ONE, X Censo Nacional de Poblacion y Vivienda 2022, vol. III cuadro 12 (population 12+, colour/features): indio 34.2, moreno 26.1, blanco 18.7, mestizo 7.7, negro 7.5, mulato 3.8, asiatico 0.3, otro 0.3, NS/NR 1.4: asiatico",2022
+afd.afro_venezuelan,0.000394,as above,2022

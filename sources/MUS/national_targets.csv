@@ -1,0 +1,6 @@
+group_id,share,source,year
+sas.indo_mauritian,0.713091,"Afrobarometer Mauritius R9 (2022, Q84A) and R10 (2024, Q83A), household weights, mean of two rounds over named answers (Hindu, Muslim, Tamil, Telugu, Marathi = Indo-Mauritian)",2024
+mix.mauritian_creole,0.235295,"Afrobarometer Mauritius R9 (2022, Q84A) and R10 (2024, Q83A), household weights, mean of two rounds over named answers (Hindu, Muslim, Tamil, Telugu, Marathi = Indo-Mauritian)",2024
+unk.foreign_unspecified,0.021700,"UN DESA International Migrant Stock 2024: 27,563 foreign-born (India 8,855, Bangladesh 8,488, China 3,007, Madagascar, France) = 2.2%",2024
+edn.franco_mauritian,0.020000,"EPR 2021 / previous model 2.0% kept: Euro-Mauritians are 0.53% in both Afrobarometer rounds (7 respondents each), likely under-covered",2021
+eas.han.hakka,0.009914,"Afrobarometer Mauritius R9 (2022, Q84A) and R10 (2024, Q83A), household weights, mean of two rounds over named answers (Hindu, Muslim, Tamil, Telugu, Marathi = Indo-Mauritian); Chinois 0.86-1.10% (the 1972 census, the last with ethnicity, had about 2.9%; emigration since). Sino-Mauritians are mostly Hakka",2024

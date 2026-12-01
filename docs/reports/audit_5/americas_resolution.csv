@@ -1,0 +1,252 @@
+iso3,group,auditor,action,file,note
+ABW,Aruban,fable,fixed,sources/ABW/national_targets.csv,"Aruba-born 62% (census 2010: 66%, lowered for post-2018 Venezuelans) and foreign-born 38% with UN DESA origins (only composition used: UN total too high)"
+AIA,Mixed (Anguilla),astra,fixed,sources/AIA/national_targets.csv,"census 2011 categories; mixed 3.8% -> Mixed, unspecified (other Caribbean)"
+ARG,Afro-Argentine,fable,fixed,sources/ARG/national_targets.csv,"Afro-Argentine 302,936 (0.66%, INDEC 2022) added to existing leaf afd.afro_argentine"
+ARG,Afro-Argentine,astra,fixed,sources/ARG/national_targets.csv,"Afro-Argentine 302,936 (0.66%, INDEC 2022) added to existing leaf afd.afro_argentine"
+ARG,Afro-Venezuelan,fable,proposed,taxonomy/proposed/americas_overrides.csv; taxonomy/proposed/americas_notes.md,"Venezuela stats already 3.6% Afro; ARG built before them (build order, notes 1c); (ARG,VEN) override gives the census mix without Indigenous"
+ARG,Aymara,fable,fixed,sources/ARG/national_targets.csv,"Aymara 19,247 (INDEC 2022 incl. foreign-born); Bolivian/Peruvian migrants get non-Indigenous mix (override)"
+ARG,Diaguita,fable,fixed,sources/ARG/national_targets.csv,"Diaguita 90,794 (Calchaqui + Cacano)"
+ARG,"Eastern European, unspecified",fable,fixed,"sources/ARG/national_targets.csv; pipeline/overlay.py (lead, D-041)",no European origin split any more: White Argentines are White Argentine (D-041); ARG residual is edn.argentine
+ARG,"Guaraní, people unspecified",fable,fixed,sources/ARG/national_targets.csv,"Guarani 135,232 and Mbya 11,014 from INDEC 2022"
+ARG,Iyojwa'ja,fable,fixed,sources/ARG/national_targets.csv,"Chorote 3,238 (INDEC 2022); the GREG polygon artefact no longer drives the total"
+ARG,Iyojwa'ja,astra,fixed,sources/ARG/national_targets.csv,"Chorote 3,238 (INDEC 2022); the GREG polygon artefact no longer drives the total"
+ARG,Kawésqar,fable,fixed,sources/ARG/national_targets.csv,Kawesqar 10 people (INDEC 2022)
+ARG,Kawésqar,astra,fixed,sources/ARG/national_targets.csv,Kawesqar 10 people (INDEC 2022)
+ARG,Lebanese and Syrian (Arab Argentines),fable,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+ARG,Mapuche Tehuelche,astra,rejected,sources/ARG/national_targets.csv,"rejected as a new leaf (23,416, under 50,000 and 0.5%); counted in the census-based totals: half to Mapuche, half to Aonikenk (Tehuelche)"
+ARG,Maronite,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3); church membership is not exclusive ancestry"
+ARG,Mestizo (Bolivia),fable,fixed,sources/ARG/national_targets.csv; taxonomy/proposed/americas_overrides.csv,foreign-born 4.2% (census) with UN origins; overlay no longer takes immigrants (European total meets the LAPOP target via the edn.argentine split); Bolivians get non-Indigenous mix
+ARG,Mestizo (Paraguay),fable,fixed,sources/ARG/national_targets.csv; taxonomy/proposed/americas_overrides.csv,"foreign-born 4.2% (census) -> about 520k Paraguayans; (ARG,PRY) override; overlay donor fix proposed (notes 1a)"
+ARG,Quechua,fable,fixed,sources/ARG/national_targets.csv; taxonomy/proposed/americas_overrides.csv,"Quechua 52,154 (INDEC 2022, incl. immigrants); Bolivian/Peruvian migrant mixes without Indigenous groups"
+ARG,Syrian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+ARG,Terena,fable,fixed,sources/ARG/national_targets.csv,Terena not in the census and not listed
+ARG,Tonokoté,astra,rejected,sources/ARG/national_targets.csv,"rejected as a new leaf (10,608, under 50,000 and 0.5%); counted in the census-based totals (Other Chaco and Southern Cone Indigenous)"
+ARG,Wichí,fable,fixed,sources/ARG/national_targets.csv,"Wichi 69,080 (INDEC 2022)"
+ATG,Indo-Caribbean,fable,fixed,sources/ATG/national_targets.csv; sources/GUY/national_targets.csv,census 2011 East Indian 1.11%; Guyana mix also fixed (census 2012)
+ATG,Indo-Caribbean,astra,fixed,sources/ATG/national_targets.csv; sources/GUY/national_targets.csv,census 2011 East Indian 1.11%; Guyana mix also fixed (census 2012)
+ATG,Mixed (Antigua and Barbuda),astra,fixed,sources/ATG/national_targets.csv,"census mixed 4.73% -> Mixed, unspecified (other Caribbean)"
+BES,Afro-Curaçaoan,fable,fixed,sources/BES/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,"CBS population register by country of birth, 1 Jan 2026: island-born 29.5% (new leaf afd.caribbean_netherlands), Curacao 14.5%, Netherlands 14.4%, Dominican Rep. 7.6%, Colombia 5.3%, Venezuela 4.1% …"
+BES,Afro-Curaçaoan,astra,fixed,sources/BES/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,"CBS population register by country of birth, 1 Jan 2026: island-born 29.5% (new leaf afd.caribbean_netherlands), Curacao 14.5%, Netherlands 14.4%, Dominican Rep. 7.6%, Colombia 5.3%, Venezuela 4.1% …"
+BES,Dutch (European Netherlands-born),fable,fixed,sources/BES/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,"CBS population register by country of birth, 1 Jan 2026: island-born 29.5% (new leaf afd.caribbean_netherlands), Curacao 14.5%, Netherlands 14.4%, Dominican Rep. 7.6%, Colombia 5.3%, Venezuela 4.1% …"
+BES,"Latin American-born (Dominican, Colombian, Venezuelan, Peruvian)",fable,fixed,sources/BES/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,"CBS population register by country of birth, 1 Jan 2026: island-born 29.5% (new leaf afd.caribbean_netherlands), Curacao 14.5%, Netherlands 14.4%, Dominican Rep. 7.6%, Colombia 5.3%, Venezuela 4.1% …"
+BHS,Mixed (Bahamas),astra,fixed,sources/BHS/national_targets.csv,"census 2010: Black and White 2.1% -> Mixed, unspecified (other Caribbean)"
+BLM,Portuguese,astra,fixed,sources/BLM/national_targets.csv,"flagged estimate: French 62%, Portuguese 30% (IEDOM 2022), other 8% (no ethnic census)"
+BLM,"Unknown or not stated, unspecified",fable,fixed,sources/BLM/national_targets.csv,"flagged estimate: French 62%, Portuguese 30% (IEDOM 2022), other 8% (no ethnic census)"
+BLZ,Indo-Caribbean,fable,rejected,sources/BLZ/national_targets.csv,"3.9% is the 2010 census; the 2022 census gives East Indian about 1.5%, which the targets already use"
+BLZ,Mennonite,astra,fixed,sources/BLZ/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,"Mennonite 15,249 (3.84%, census 2022) moved from German to new leaf nwe.mennonite"
+BMU,Black Bermudian,fable,fixed,sources/BMU/national_targets.csv,"census 2016: Black 52.3, White 30.5 (edn.white_west_indian), mixed 9.1, Asian 4.1"
+BMU,Black Bermudian,astra,fixed,sources/BMU/national_targets.csv,"census 2016: Black 52.3, White 30.5 (edn.white_west_indian), mixed 9.1, Asian 4.1"
+BMU,Mixed (Bermuda),astra,fixed,sources/BMU/national_targets.csv,"census mixed 9.06% -> Mixed, unspecified (other Caribbean)"
+BMU,White Bermudians (all European leaves together),fable,fixed,sources/BMU/national_targets.csv,"census 2016: Black 52.3, White 30.5 (edn.white_west_indian), mixed 9.1, Asian 4.1"
+BOL,Chaco Guaraní,fable,fixed,sources/BOL/national_targets.csv,"Guarani 103,712 (0.91%, INE 2024 cuadro 3.09.09.06)"
+BOL,Chaco Guaraní,astra,fixed,sources/BOL/national_targets.csv,"Guarani 103,712 (0.91%, INE 2024 cuadro 3.09.09.06)"
+BOL,Charka–Qhara Qhara,astra,rejected,sources/BOL/national_targets.csv,"rejected as a new leaf (20,323, under 50,000 and 0.5%); counted in the census-based totals -> Other Andean Indigenous"
+BOL,Chichas,astra,rejected,sources/BOL/national_targets.csv,"rejected as a new leaf (29,561, under 50,000 and 0.5%); counted in the census-based totals -> Other Andean Indigenous"
+BOL,Chiquitano,fable,fixed,sources/BOL/national_targets.csv,"Chiquitano 98,983 (0.87%, INE 2024)"
+BOL,Chiquitano,astra,fixed,sources/BOL/national_targets.csv,"Chiquitano 98,983 (0.87%, INE 2024)"
+BOL,Guarayo,fable,fixed,sources/BOL/national_targets.csv,"Gwarayu 20,154 (0.18%, INE 2024)"
+BOL,Japanese,astra,rejected,,"under 50,000 and 0.5% (13,000 Nikkei incl. mixed descent); no census count"
+BOL,Kallawaya,astra,rejected,sources/BOL/national_targets.csv,"rejected as a new leaf (15,384, under 50,000 and 0.5%); counted in the census-based totals -> Other Andean Indigenous"
+BOL,Leco,astra,fixed,sources/BOL/national_targets.csv,"existing leaf ind.leco now gets 19,110 (INE 2024)"
+BOL,Mojeño,fable,fixed,sources/BOL/national_targets.csv,"Mojeno Trinitario + Ignaciano + Mojeno 34,539 (0.30%); generic otras declaraciones (4.8%) now unk.no_response"
+BOL,Mojeño,astra,fixed,sources/BOL/national_targets.csv,"Mojeno Trinitario + Ignaciano + Mojeno 34,539 (0.30%); generic otras declaraciones (4.8%) now unk.no_response"
+BOL,Tsimane’,astra,rejected,sources/BOL/national_targets.csv,"rejected as a new leaf (22,343, under 50,000 and 0.5%); counted in the census-based totals -> Other Amazonian and lowland South American"
+BRA,Armenian,astra,rejected,,"40,000-100,000 by diplomatic estimates, no census/survey measure, under 0.5%; descent overlaps White Brazilian"
+BRA,Chinese,astra,fixed,sources/BRA/crosswalk.csv,"amarela split Japanese 75 / Chinese 19 / Korean 6 (ESTIMATE from community sizes: MOFA Nikkei 2.0-2.7M, USP Chinese 250-280k, OKA Korean 51,640); Nikkei who answer branca/parda stay there"
+BRA,"East Asian Brazilian, origin not reported",fable,fixed,sources/BRA/crosswalk.csv,"amarela split Japanese 75 / Chinese 19 / Korean 6 (ESTIMATE from community sizes: MOFA Nikkei 2.0-2.7M, USP Chinese 250-280k, OKA Korean 51,640); Nikkei who answer branca/parda stay there"
+BRA,German,fable,rejected,"pipeline/overlay.py (lead, D-041)",superseded: D-041 shows white Brazilians as White Brazilian with no European origin split
+BRA,Japanese,astra,fixed,sources/BRA/crosswalk.csv,"amarela split Japanese 75 / Chinese 19 / Korean 6 (ESTIMATE from community sizes: MOFA Nikkei 2.0-2.7M, USP Chinese 250-280k, OKA Korean 51,640); Nikkei who answer branca/parda stay there"
+BRA,Korean,astra,fixed,sources/BRA/crosswalk.csv,"amarela split Japanese 75 / Chinese 19 / Korean 6 (ESTIMATE from community sizes: MOFA Nikkei 2.0-2.7M, USP Chinese 250-280k, OKA Korean 51,640); Nikkei who answer branca/parda stay there"
+BRA,Lebanese,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+BRA,Lebanese and Syrian (Arab Brazilians),fable,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+BRA,Palestinian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+BRA,Quilombola,astra,proposed,taxonomy/proposed/americas_new_leaves.csv; taxonomy/proposed/americas_notes.md,new leaf afd.quilombola; needs BRA adapter to read the census quilombola variable (notes 1f)
+BRA,Roma,astra,deferred,taxonomy/proposed/americas_notes.md,"eeu.roma exists; only estimates (0.5-1M, differing 2x), no census count; owner decision on cited minority overlay"
+BRA,Syrian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+CAN,Armenian,fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,"Black Canadian, unspecified (all Black, African and Caribbean leaves together)",fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Cuban origin,astra,fixed,sources/CAN/crosswalk.csv,"Cuban origin split by Cuba census 2012 colour (white 64.1, mestizo/mulato 26.6, black 9.3)"
+CAN,Jatt,astra,rejected,,Jatt is a Punjabi caste/community name; brief forbids caste splits; stays Punjabi
+CAN,Korean,fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,"Lebanese, confession not stated (all Lebanese leaves together)",fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Maranao,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(CAN,PHL) override: Filipino home-language mix instead of the Philippine national mix"
+CAN,Mayan,astra,fixed,sources/CAN/crosswalk.csv; taxonomy/proposed/americas_new_leaves.csv,Mayan origin -> new leaf ind.maya_unspecified
+CAN,Mennonite,astra,fixed,sources/CAN/crosswalk.csv; taxonomy/proposed/americas_new_leaves.csv,Mennonite origin -> new leaf nwe.mennonite
+CAN,Mexican (mostly mestizo) (all Latin American leaves together),fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Métis,fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Punjabi (all South Asian leaves together),fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Sinhalese,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(CAN,LKA) override: Tamil 86%, Sinhalese 10% (StatCan mother tongue)"
+CAN,Somali,fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Tagalog (all Filipino leaves together),fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Turkish,fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CAN,Viet,fable,proposed,taxonomy/proposed/americas_notes.md,proposed: Canada adapter dilutes single-origin minorities by scaling multiple ethnic-origin responses; constrain DAs to visible-minority/Indigenous-identity totals (americas_notes.md 1e)
+CHL,Afro-Venezuelan,fable,proposed,taxonomy/proposed/americas_overrides.csv; taxonomy/proposed/americas_notes.md,"(CHL,VEN) override with census mix (Afro 3.6%); VEN stats already corrected (build order, notes 1c)"
+CHL,Chango,astra,rejected,sources/CHL/national_targets.csv,"rejected as a new leaf (11,795, under 50,000 and 0.5%); counted in the census-based totals -> Other Andean Indigenous"
+CHL,Mestizo (Bolivia),fable,fixed,sources/CHL/national_targets.csv; taxonomy/proposed/americas_overrides.csv,CHL now census 2024 targets: foreign-born 8.7% (UN origins); white listed explicitly so the overlay no longer removes 55% of immigrant mestizo leaves (notes 1a)
+CHL,Mestizo (Colombia),fable,fixed,sources/CHL/national_targets.csv; taxonomy/proposed/americas_overrides.csv,CHL now census 2024 targets: foreign-born 8.7% (UN origins); white listed explicitly so the overlay no longer removes 55% of immigrant mestizo leaves (notes 1a)
+CHL,Mestizo (Peru),fable,fixed,sources/CHL/national_targets.csv; taxonomy/proposed/americas_overrides.csv,CHL now census 2024 targets: foreign-born 8.7% (UN origins); white listed explicitly so the overlay no longer removes 55% of immigrant mestizo leaves (notes 1a)
+CHL,Moreno (Venezuela),fable,fixed,sources/CHL/national_targets.csv; taxonomy/proposed/americas_overrides.csv,CHL now census 2024 targets: foreign-born 8.7% (UN origins); white listed explicitly so the overlay no longer removes 55% of immigrant mestizo leaves (notes 1a)
+CHL,Palestinian,fable,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+CHL,Palestinian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+CHL,Pueblo Tribal Afrodescendiente Chileno,astra,fixed,sources/CHL/national_targets.csv,"Pueblo Tribal Afrodescendiente 13,791 -> existing leaf afd.afro_chilean"
+CHL,Quechua,fable,fixed,sources/CHL/national_targets.csv; taxonomy/proposed/americas_overrides.csv,census 2024 other peoples 0.82% split by 2017 counts (Quechua ~0.2%); Peruvian/Bolivian migrant mixes without Indigenous
+COL,Emberá Chamí,astra,fixed,sources/COL/crosswalk.csv; taxonomy/proposed/americas_new_leaves.csv,"Embera Chami 77,714 -> new leaf ind.embera_chami"
+COL,Emberá Katío,astra,rejected,sources/COL/crosswalk.csv,"48,117 is under the 50,000 threshold (0.1%); stays in Embera"
+COL,Lebanese,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+COL,Mestizo (Colombia),astra,rejected,,"deliberate: white share from LAPOP (0.28), mestizo is the census residual; adult survey shares are not all-age ancestry (known_issues)"
+CRI,Mestizo (Nicaragua) (all Nicaraguan leaves together),fable,fixed,sources/CRI/national_targets.csv; sources/NIC/national_targets.csv,white listed explicitly (seu.white_cri 36%) so the overlay stops taking 38% of mulato and Nicaraguan leaves (notes 1a); census mulato 6.1% of natives kept
+CRI,Mulato (Costa Rica),fable,fixed,sources/CRI/national_targets.csv; sources/NIC/national_targets.csv,white listed explicitly (seu.white_cri 36%) so the overlay stops taking 38% of mulato and Nicaraguan leaves (notes 1a); census mulato 6.1% of natives kept
+CRI,Mulato (Costa Rica),astra,fixed,sources/CRI/national_targets.csv; sources/NIC/national_targets.csv,white listed explicitly (seu.white_cri 36%) so the overlay stops taking 38% of mulato and Nicaraguan leaves (notes 1a); census mulato 6.1% of natives kept
+CRI,Nicaraguan Creole,fable,fixed,sources/NIC/national_targets.csv,"Nicaragua mix now census 2005 (Creole 0.39%), exported to Costa Rica"
+CRI,White or mestizo (Costa Rica),fable,proposed,taxonomy/proposed/americas_renames.csv,rename mix.mestizo_cri -> Mestizo (Costa Rica)
+CUW,Afro-Curaçaoan,fable,fixed,sources/CUW/national_targets.csv,Curacao-born about 70% (census 2011: 75.4%) + foreign-born 30% with UN origins
+CYM,"Afro-Caribbean, unspecified",fable,fixed,sources/CYM/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,new leaf mix.caymanian for native (mixed) Caymanians; ESO LFS 2020 ethnic shares
+CYM,Filipino (all Philippine leaves together),fable,fixed,sources/CYM/national_targets.csv,Asian 8.1% split Filipino/Indian by UN DESA birthplace (Filipino ~6.2%)
+CYM,White (Caymanian and expatriate; all European leaves together),fable,fixed,sources/CYM/national_targets.csv,White 24.1% (ESO) -> edn.white_west_indian
+DMA,Dominican (Dominica),astra,fixed,sources/DMA/national_targets.csv,"census 2011: African 84.8 split into immigrants and Dominica leaf; mixed 8.7, Kalinago 3.7"
+DMA,Kalinago,fable,fixed,sources/DMA/national_targets.csv,Kalinago 3.7% -> existing leaf ind.kalinago
+DMA,Kalinago,astra,fixed,sources/DMA/national_targets.csv,Kalinago 3.7% -> existing leaf ind.kalinago
+DMA,Mixed (Dominica),astra,fixed,sources/DMA/national_targets.csv,"mixed 8.7% -> Mixed, unspecified (other Caribbean)"
+DOM,Afro-Dominican,fable,fixed,sources/DOM/national_targets.csv,negro 7.5% less Haitian-origin share -> Afro-Dominican 5.9%
+DOM,Afro-Venezuelan,fable,fixed,sources/DOM/national_targets.csv; taxonomy/proposed/americas_overrides.csv,Venezuelans listed with the census mix (Afro 3.6%)
+DOM,Indio or mestizo (Dominican Republic),fable,fixed,sources/DOM/national_targets.csv,indio + mestizo 41.9% (census 2022) less Venezuelans
+DOM,Indio or mestizo (Dominican Republic),astra,fixed,sources/DOM/national_targets.csv,indio + mestizo 41.9% (census 2022) less Venezuelans
+DOM,Moreno (Dominican Republic),astra,fixed,sources/DOM/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,moreno + mulato 29.9% -> new leaf mix.moreno_dom (less Haitian-origin share)
+DOM,Moreno / mulato (Dominican Republic),fable,fixed,sources/DOM/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,moreno + mulato 29.9% -> new leaf mix.moreno_dom (less Haitian-origin share)
+DOM,Mulato (Dominican Republic),astra,fixed,sources/DOM/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,moreno + mulato 29.9% -> new leaf mix.moreno_dom (less Haitian-origin share)
+ECU,"Colombian-born (Mestizo (Colombia), Afro-Colombian)",fable,fixed,sources/ECU/national_targets.csv,"foreign-born 2.5% (census 2022) with UN DESA origins (Venezuela, Colombia)"
+ECU,Kayambi,fable,deferred,taxonomy/proposed/americas_notes.md,needs the INEC 2022 pueblo table; the 2010 counts in the audit were quoted from memory
+ECU,Venezuelan-born (Moreno (Venezuela) etc.),fable,fixed,sources/ECU/national_targets.csv,"foreign-born 2.5% (census 2022) with UN DESA origins (Venezuela, Colombia)"
+FLK,Saint Helenian origin,astra,fixed,sources/FLK/national_targets.csv,"Saint Helenian ~9.4% (normalised national identity) using mix.saint_helenian (proposed in africa_new_leaves.csv); Filipino, Chilean, Zimbabwean added"
+FLK,St Helenian,fable,fixed,sources/FLK/national_targets.csv,"Saint Helenian ~9.4% (normalised national identity) using mix.saint_helenian (proposed in africa_new_leaves.csv); Filipino, Chilean, Zimbabwean added"
+GLP,(country label),fable,proposed,taxonomy/proposed/americas_notes.md,"country names for GLP, MTQ, GUF, BES in webdata name table (notes 1h)"
+GLP,Martinican origin,astra,fixed,sources/GLP/national_targets.csv,"Martinique-born 6,827 (INSEE 2023) -> afd.martinican"
+GRD,Grenadian,astra,fixed,sources/GRD/national_targets.csv,"census 2021 prelim: African 85.4 (local + immigrants), mixed 10.1, East Indian 1.4"
+GRD,Mixed (Grenada),fable,fixed,sources/GRD/national_targets.csv,mixed 10.1% (census 2021 prelim; 13.3% in 2011)
+GRD,Mixed (Grenada),astra,fixed,sources/GRD/national_targets.csv,mixed 10.1% (census 2021 prelim; 13.3% in 2011)
+GRL,Filipino,fable,fixed,sources/GRL/national_targets.csv,"Filipino 1.5% (697 Philippines-born 2023; 1,110 nationals 2025)"
+GTM,Awakateka,astra,fixed,sources/GTM/national_targets.csv,census 2018 community count added to existing leaf
+GTM,Ch'orti',fable,deferred,taxonomy/proposed/americas_notes.md,Ch'orti' and other equal blocks need the full INE 2018 community table (audit figures from memory)
+GTM,Chalchiteka,astra,fixed,sources/GTM/national_targets.csv,census 2018 community count added to existing leaf
+GTM,Sakapulteka,astra,fixed,sources/GTM/national_targets.csv,census 2018 community count added to existing leaf
+GTM,Sipakapense,astra,rejected,sources/GTM/national_targets.csv,"rejected as a new leaf (17,373, under 50,000 and 0.5%); counted in the census-based totals -> Other Mesoamerican"
+GUF,Aluku (Boni),astra,fixed,sources/GUF/national_targets.csv,"Maroons by Price 2018: Ndyuka 47,000, Saamaka 35,500, Aluku 9,800, Pamaka 6,900 (35%); Creole remainder ~30%"
+GUF,Amerindians of French Guiana (all leaves together),fable,fixed,sources/GUF/national_targets.csv,"Amerindians ~3.4% (estimate ~10,000): Kali'na, Lokono, Wayampi, others"
+GUF,Hmong,astra,fixed,sources/GUF/national_targets.csv,"Hmong 4,400 (Assemblee nationale report 1502) -> msea.hmong; placement in Cacao/Javouhey left to the homeland/urban model"
+GUF,Indo-Caribbean,fable,fixed,sources/GUF/national_targets.csv,"Surinamese migrants counted as Maroons; Indo-Caribbean only from Guyanese (0.6%), Javanese none"
+GUF,Javanese,fable,fixed,sources/GUF/national_targets.csv,"Surinamese migrants counted as Maroons; Indo-Caribbean only from Guyanese (0.6%), Javanese none"
+GUF,"Maroon, unspecified",fable,fixed,sources/GUF/national_targets.csv,"Maroons by Price 2018: Ndyuka 47,000, Saamaka 35,500, Aluku 9,800, Pamaka 6,900 (35%); Creole remainder ~30%"
+GUF,Ndyuka (Okanisi),astra,fixed,sources/GUF/national_targets.csv,"Maroons by Price 2018: Ndyuka 47,000, Saamaka 35,500, Aluku 9,800, Pamaka 6,900 (35%); Creole remainder ~30%"
+GUF,Pamaka,astra,fixed,sources/GUF/national_targets.csv,"Maroons by Price 2018: Ndyuka 47,000, Saamaka 35,500, Aluku 9,800, Pamaka 6,900 (35%); Creole remainder ~30%"
+GUF,Saamaka (Saramaka),astra,fixed,sources/GUF/national_targets.csv,"Maroons by Price 2018: Ndyuka 47,000, Saamaka 35,500, Aluku 9,800, Pamaka 6,900 (35%); Creole remainder ~30%"
+GUY,Amerindian (all four leaves together),fable,fixed,sources/GUY/national_targets.csv,Amerindian 10.51% (census 2012) split by approximate MRG proportions; Pemon 0.1%
+GUY,Mixed (Guyana),astra,fixed,sources/GUY/national_targets.csv,Mixed 19.88% -> mix.mixed_guy
+GUY,"Mixed, unspecified (Guyana)",fable,fixed,sources/GUY/national_targets.csv,Mixed 19.88% -> mix.mixed_guy
+GUY,Pemón,fable,fixed,sources/GUY/national_targets.csv,Amerindian 10.51% (census 2012) split by approximate MRG proportions; Pemon 0.1%
+HND,Bay Islander Creole,fable,fixed,sources/HND/national_targets.csv,"Negro de habla inglesa 12,337 (0.15%); rest of race-question Black to mestizo"
+HND,Palestinian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+HTI,Mixed Haitian (mulâtre),astra,fixed,sources/HTI/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,new leaf mix.mulatto_hti 3% (LAPOP 2026 mulata 2.0 + part of white)
+HTI,Spanish,fable,fixed,sources/HTI/national_targets.csv; taxonomy/overlays/latam_selfid.csv,"no more Spaniards: HTI white_share 0.004 (French/European), Levantine 0.3%"
+JAM,Indo-Caribbean,fable,fixed,sources/JAM/national_targets.csv,East Indian 0.748% and Chinese 0.195% (census 2011)
+JAM,Indo-Caribbean,astra,fixed,sources/JAM/national_targets.csv,East Indian 0.748% and Chinese 0.195% (census 2011)
+JAM,Other African diaspora of the Americas,fable,fixed,sources/JAM/national_targets.csv,"Other African diaspora removed; census Black 92.1, mixed 6.1, East Indian, Chinese, White, other/unknown"
+JAM,Other African diaspora of the Americas,astra,fixed,sources/JAM/national_targets.csv,"Other African diaspora removed; census Black 92.1, mixed 6.1, East Indian, Chinese, White, other/unknown"
+KNA,Kittitian and Nevisian,astra,fixed,sources/KNA/national_targets.csv,"census 2022: Black 88.0 split into immigrants and Kittitian; white 3.1, East Indian 2.8, Hispanic 2.5, mixed 2.4"
+KNA,Mixed (Saint Kitts and Nevis),astra,fixed,sources/KNA/national_targets.csv,"mixed 2.37% -> Mixed, unspecified (other Caribbean)"
+LCA,Indo-Caribbean,astra,fixed,sources/LCA/national_targets.csv,East Indian 2.2% (census 2010)
+LCA,Mixed (Saint Lucia),fable,fixed,sources/LCA/national_targets.csv,"mixed 10.9% -> Mixed, unspecified (other Caribbean)"
+LCA,Mixed (Saint Lucia),astra,fixed,sources/LCA/national_targets.csv,"mixed 10.9% -> Mixed, unspecified (other Caribbean)"
+LCA,Saint Lucian,astra,fixed,sources/LCA/national_targets.csv,Black 85.3% split into immigrants and Saint Lucian
+MAF,Dominican Republic origin,astra,fixed,sources/MAF/national_targets.csv; taxonomy/proposed/americas_renames.csv,"INSEE 2022 birthplace: Haiti 13.65%, Dominica 5.25%, Dominican Rep. 3.85%; natives as Sint Maartener/Saint-Martinois (rename proposed), French 12% (estimate)"
+MAF,Haitian origin,astra,fixed,sources/MAF/national_targets.csv; taxonomy/proposed/americas_renames.csv,"INSEE 2022 birthplace: Haiti 13.65%, Dominica 5.25%, Dominican Rep. 3.85%; natives as Sint Maartener/Saint-Martinois (rename proposed), French 12% (estimate)"
+MAF,Origin in Dominica,astra,fixed,sources/MAF/national_targets.csv; taxonomy/proposed/americas_renames.csv,"INSEE 2022 birthplace: Haiti 13.65%, Dominica 5.25%, Dominican Rep. 3.85%; natives as Sint Maartener/Saint-Martinois (rename proposed), French 12% (estimate)"
+MAF,"Unknown or not stated, unspecified",fable,fixed,sources/MAF/national_targets.csv; taxonomy/proposed/americas_renames.csv,"INSEE 2022 birthplace: Haiti 13.65%, Dominica 5.25%, Dominican Rep. 3.85%; natives as Sint Maartener/Saint-Martinois (rename proposed), French 12% (estimate)"
+MEX,Guatemalan-born (Ladino and Maya) and other Central American / Caribbean immigrants,fable,proposed,taxonomy/proposed/americas_notes.md,MEX is census-based: needs birthplace in the adapter or second_generation.csv rows (notes 1g)
+MEX,Japanese,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+MEX,Korean,astra,rejected,,"13,680 is under 50,000 and 0.5%"
+MEX,Lebanese,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+MEX,Mexican (mostly mestizo),astra,rejected,,deliberate (known_issues: white shares revised toward census/commonly cited figures); mestizo is the census residual; LAPOP/Latinobarometro adult shares are not all-age ancestry and disagree with each other
+MSR,Mixed (Montserrat),astra,fixed,sources/MSR/national_targets.csv,"census 2011 mixed 4.8% (2023: 5.4%, full table not found)"
+MTQ,Guadeloupean origin,astra,fixed,sources/MTQ/national_targets.csv,"Guadeloupe-born 6,741 (INSEE 2023) -> afd.guadeloupean"
+NIC,Garifuna,fable,fixed,sources/NIC/national_targets.csv,"Garifuna 3,271 (0.06%, census 2005)"
+NIC,Garifuna,astra,fixed,sources/NIC/national_targets.csv,"Garifuna 3,271 (0.06%, census 2005)"
+NIC,Mestizo (Nicaragua),astra,rejected,,deliberate (known_issues: white shares revised toward census/commonly cited figures); mestizo is the census residual; LAPOP/Latinobarometro adult shares are not all-age ancestry and disagree with each other
+NIC,Mestizo de la Costa Caribe,astra,fixed,sources/NIC/national_targets.csv,"Mestizo de la Costa Caribe 112,253 (2.18%) -> existing leaf mix.mestizo_costa_caribe"
+NIC,Nicaraguan Creole,fable,fixed,sources/NIC/national_targets.csv,"Creole 19,890 (0.39%, census 2005)"
+NIC,Nicaraguan Creole,astra,fixed,sources/NIC/national_targets.csv,"Creole 19,890 (0.39%, census 2005)"
+PAN,Chinese,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+PAN,"Colombian-born (Mestizo (Colombia), Afro-Colombian)",fable,fixed,sources/PAN/national_targets.csv,"foreign-born ~249,000 (6.1%, census 2023 preliminary) with UN DESA origins"
+PAN,"Han, sub-group not reported (Chinese Panamanian, mostly Cantonese/Hakka)",fable,fixed,sources/PAN/national_targets.csv,China-born residents now shown via migrant stock; descendants (no census category) deferred with the descent-community question
+PAN,Indian diaspora,astra,rejected,,"15,000 is under 50,000 and 0.5%"
+PAN,Moreno (Panama),astra,rejected,sources/PAN/national_targets.csv,"colour terms within the Afro-Panamanian self-identification, already in the Afro-Panamanian leaf; not distinct ethnic groups"
+PAN,Negro (Panama census category),astra,rejected,sources/PAN/national_targets.csv,"colour terms within the Afro-Panamanian self-identification, already in the Afro-Panamanian leaf; not distinct ethnic groups"
+PAN,Nicaraguan-born (Mestizo (Nicaragua)),fable,fixed,sources/PAN/national_targets.csv,"foreign-born ~249,000 (6.1%, census 2023 preliminary) with UN DESA origins"
+PAN,Sephardi Jewish,fable,proposed,taxonomy/proposed/americas_notes.md,"Jewish overlay placed 0 of 10,000 in Panama (no European/MENA/vague donors before the white overlay; notes 1b)"
+PAN,Venezuelan-born (Moreno (Venezuela) etc.),fable,fixed,sources/PAN/national_targets.csv,"foreign-born ~249,000 (6.1%, census 2023 preliminary) with UN DESA origins"
+PER,Afro-Peruvian,astra,fixed,sources/PER/national_targets.csv; taxonomy/overlays/latam_selfid.csv,"Censos Nacionales 2025 (all ages): mestizo 61.8, Quechua 17.2, white 9.0, Afro 6.0, Aymara 2.0 (verified in the Ministerio de Cultura PDF)"
+PER,Afro-Venezuelan,fable,proposed,taxonomy/proposed/americas_overrides.csv; taxonomy/proposed/americas_notes.md,"(PER,VEN) override: census colour mix without Wayuu/Indigenous, Afro 3.6%"
+PER,Quechua,astra,fixed,sources/PER/national_targets.csv; taxonomy/overlays/latam_selfid.csv,"Censos Nacionales 2025 (all ages): mestizo 61.8, Quechua 17.2, white 9.0, Afro 6.0, Aymara 2.0 (verified in the Ministerio de Cultura PDF)"
+PER,Wayuu,fable,proposed,taxonomy/proposed/americas_overrides.csv; taxonomy/proposed/americas_notes.md,"(PER,VEN) override: census colour mix without Wayuu/Indigenous, Afro 3.6%"
+PRI,Cuban origin,astra,fixed,sources/PRI/crosswalk.csv,"HISP|Cuban (non-White-alone remainder) -> Mestizo or mulato (Cuba) 95%, Afro-Cuban 5%; WHITE|Cuban unchanged"
+PRY,"Brazilian-born (Pardo (Brazil), Portuguese, German-Brazilian)",fable,fixed,sources/PRY/national_targets.csv,immigrants 2.5% (UN DESA 2024; Brazil largest)
+PRY,German (Mennonite),fable,deferred,taxonomy/proposed/americas_notes.md,no census figure for Mennonites found (INE 2022); leaf nwe.mennonite proposed
+PRY,Mestizo (Paraguay),astra,rejected,,deliberate (known_issues: white shares revised toward census/commonly cited figures); mestizo is the census residual; LAPOP/Latinobarometro adult shares are not all-age ancestry and disagree with each other
+SLV,Palestinian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+SPM,Algerian Arab,fable,fixed,sources/SPM/national_targets.csv,French 97% (INSEE); Canadian-born 3%; no North African or Punjabi artefacts
+SPM,French,fable,fixed,sources/SPM/national_targets.csv,French 97% (INSEE); Canadian-born 3%; no North African or Punjabi artefacts
+SUR,Matawai,astra,fixed,sources/SUR/national_targets.csv,"census Maroon 21.86% split by Price 2018 (Saamaka 70,000, Ndyuka 58,000, Matawai 8,100)"
+SUR,Ndyuka (Okanisi),astra,fixed,sources/SUR/national_targets.csv,"census Maroon 21.86% split by Price 2018 (Saamaka 70,000, Ndyuka 58,000, Matawai 8,100)"
+SUR,Saamaka (Saramaka),astra,fixed,sources/SUR/national_targets.csv,"census Maroon 21.86% split by Price 2018 (Saamaka 70,000, Ndyuka 58,000, Matawai 8,100)"
+TCA,Jamaican origin,astra,fixed,sources/TCA/national_targets.csv,"Haitian 34.7%, Jamaican 6.34%, TCI Islander ~46%, white 7.9% (low confidence)"
+TCA,Turks and Caicos Islander,fable,fixed,sources/TCA/national_targets.csv,"Haitian 34.7%, Jamaican 6.34%, TCI Islander ~46%, white 7.9% (low confidence)"
+TTO,Mixed African and East Indian,astra,fixed,sources/TTO/national_targets.csv; taxonomy/proposed/americas_new_leaves.csv,Mixed African/East Indian 7.66% -> new leaf mix.dougla
+TTO,"Mixed, unspecified (Trinidad and Tobago)",fable,fixed,sources/TTO/national_targets.csv,"census 2011: mixed-other 15.16%, not stated 6.2% spread; post-census Venezuelans added"
+URY,Armenian,astra,rejected,,"15,000 is under 50,000 and 0.5%"
+URY,"Indigenous (Uruguay, people unspecified)",astra,fixed,sources/URY/national_targets.csv,principal ancestry 2011: Indigenous 2.4% -> ind.unspecified (Afro 4.8% principal)
+URY,"Indigenous descent (Charrua, Guarani)",fable,fixed,sources/URY/national_targets.csv,principal ancestry 2011: Indigenous 2.4% -> ind.unspecified (Afro 4.8% principal)
+USA,Amhara,fable,deferred,taxonomy/proposed/americas_notes.md,"no citable Ethiopian-American ethnic split (ACS Amharic 195,260 vs Cushitic 122,445 incl. Somali); notes 3"
+USA,Bamar,fable,deferred,taxonomy/proposed/americas_notes.md,refugee arrivals by ethnicity (WRAPS) not verified; notes 3
+USA,Black Cuban American,astra,fixed,sources/USA/crosswalk.csv,"non-White-alone remainder split: Afro-Cuban 5%, Afro-Mexican 1%, Afro-Puerto Rican 8% (ACS 2024 PUMS Black alone counts)"
+USA,Black Mexican American,astra,fixed,sources/USA/crosswalk.csv,"non-White-alone remainder split: Afro-Cuban 5%, Afro-Mexican 1%, Afro-Puerto Rican 8% (ACS 2024 PUMS Black alone counts)"
+USA,Black Puerto Rican,astra,fixed,sources/USA/crosswalk.csv,"non-White-alone remainder split: Afro-Cuban 5%, Afro-Mexican 1%, Afro-Puerto Rican 8% (ACS 2024 PUMS Black alone counts)"
+USA,Chumash,astra,rejected,,"4,671-11,313 is under 50,000"
+USA,Hausa,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(USA,NGA) override: Hausa 2.5% (ACS Chadic 8,565)"
+USA,"Hispanic or Latino, unspecified",fable,proposed,taxonomy/proposed/americas_notes.md,resolve mix.latino_unspecified over the tract's stated Hispanic origins (notes 1d)
+USA,Indio or mestizo (Dominican Republic),fable,fixed,sources/USA/crosswalk.csv; taxonomy/proposed/americas_new_leaves.csv,"HISP|Dominican split by the DR census non-white mix: indio/mestizo 52.8, moreno/mulato 37.7 (new leaf), negro 9.5; White-alone go to White Dominican (D-041)"
+USA,Indio or mestizo (Dominican Republic),astra,fixed,sources/USA/crosswalk.csv; taxonomy/proposed/americas_new_leaves.csv,"HISP|Dominican split by the DR census non-white mix: indio/mestizo 52.8, moreno/mulato 37.7 (new leaf), negro 9.5; White-alone go to White Dominican (D-041)"
+USA,Ladino (Guatemalan mestizo),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Maguindanao,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(USA,PHL) override: ACS home-language mix (Tagalog 92%, Ilocano 5% …)"
+USA,Maranao,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(USA,PHL) override: ACS home-language mix (Tagalog 92%, Ilocano 5% …)"
+USA,Maya (subgroup unspecified),astra,fixed,sources/USA/crosswalk.csv; taxonomy/proposed/americas_new_leaves.csv,"AIAN|Maya, Maya Central American, Guatemalan Mayan -> new leaf ind.maya_unspecified"
+USA,Mestizo (Bolivia),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Chile),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Colombia),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Ecuador),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (El Salvador),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Honduras),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Nicaragua),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Panama),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Paraguay),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Mestizo (Peru),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Moreno (Venezuela),astra,rejected,,"rejected: leaf names describe ethnicity, not national origin; since D-041 the White-alone part of each origin goes to White <nationality>, the rest keeps the origin country's main mixed leaf"
+USA,Oromo,fable,deferred,taxonomy/proposed/americas_notes.md,"no citable Ethiopian-American ethnic split (ACS Amharic 195,260 vs Cushitic 122,445 incl. Somali); notes 3"
+USA,Persian,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(USA,IRN) override: Persian 93% (ACS Persian 391,113)"
+USA,Sindhi,fable,deferred,taxonomy/proposed/americas_notes.md,no clean Pakistani-American language split (ACS Urdu/Panjabi include Indians); notes 3
+USA,Somali,fable,deferred,taxonomy/proposed/americas_notes.md,likely vague African/Black answers resolved to Somali; needs resolve diagnostics (notes 3)
+USA,Spanish,fable,fixed,"pipeline/overlay.py, sources/USA/crosswalk.csv (lead D-041); sources/USA/crosswalk.csv","Cubans no longer turn into Spanish: White-alone -> White Cuban (D-041), the rest -> Mestizo or mulato (Cuba) / Afro-Cuban"
+USA,Tausug,fable,proposed,taxonomy/proposed/americas_overrides.csv,"(USA,PHL) override: ACS home-language mix (Tagalog 92%, Ilocano 5% …)"
+USA,Uruguayan origin,astra,fixed,"sources/USA/crosswalk.csv (lead, D-041)",edn.blanco_ury is now kept as White Uruguayan (settler conversion removed by D-041)
+USA,White or mestizo (Costa Rica),astra,proposed,taxonomy/proposed/americas_renames.csv,display rename rejected (see Mestizo rows); leaf renamed Mestizo (Costa Rica) since White Costa Ricans are separate
+VCT,Indigenous (Saint Vincent and the Grenadines),astra,fixed,sources/VCT/national_targets.csv,"Indigenous 5.1% (census 2023, 5,587) -> ind.kalinago"
+VCT,Kalinago / Garifuna (Carib),fable,fixed,sources/VCT/national_targets.csv,"Indigenous 5.1% (census 2023, 5,587) -> ind.kalinago"
+VCT,Mixed (Saint Vincent and the Grenadines),astra,fixed,sources/VCT/national_targets.csv,"mixed 12.9% (census 2023; 2012: 23.0%) -> Mixed, unspecified (other Caribbean)"
+VCT,Mixed (St Vincent),fable,fixed,sources/VCT/national_targets.csv,"mixed 12.9% (census 2023; 2012: 23.0%) -> Mixed, unspecified (other Caribbean)"
+VCT,Vincentian,astra,fixed,sources/VCT/national_targets.csv,African 79.3% split into immigrants and Vincentian
+VEN,Chaima,astra,rejected,,"rejected as a new leaf (13,217, under 50,000 and 0.5%); counted in the census-based totals (in Other Amazonian)"
+VEN,"Colombian-born (Mestizo (Colombia), Afro-Colombian etc.)",fable,fixed,sources/VEN/national_targets.csv,"foreign-born 4.4% (UN DESA 2024; census 2011 4.2%, Colombians ~0.7M)"
+VEN,Kumanagoto,astra,rejected,,"rejected as a new leaf (20,876, under 50,000 and 0.5%); counted in the census-based totals (in Other Amazonian)"
+VEN,Syrian,astra,deferred,taxonomy/proposed/americas_notes.md,"deferred: descent estimate with no census/survey measure, overlapping white/mestizo; owner decision on cited descent overlays (americas_notes.md 3)"
+VGB,Mixed (British Virgin Islands),astra,fixed,sources/VGB/national_targets.csv,"mixed 5.3% (census 2010) -> Mixed, unspecified (other Caribbean)"
+VIR,Mexican (mostly mestizo),fable,fixed,sources/VIR/national_targets.csv,"census 2020: Puerto Rican 8.90%, Mexican 0.56%, other Hispanic 8.9%; non-Hispanic by race"
+VIR,Mexican (mostly mestizo),astra,fixed,sources/VIR/national_targets.csv,"census 2020: Puerto Rican 8.90%, Mexican 0.56%, other Hispanic 8.9%; non-Hispanic by race"
+VIR,Puerto Rican,astra,fixed,sources/VIR/national_targets.csv,"census 2020: Puerto Rican 8.90%, Mexican 0.56%, other Hispanic 8.9%; non-Hispanic by race"

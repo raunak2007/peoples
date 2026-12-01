@@ -16,3 +16,14 @@ p50 1.43). Worker dormitory subzones with no residents get no dots. This oversta
 understates South Asian and Southeast Asian workers.
 
 **Check.** Hokkien 29.15 vs 29.19, Malay 9.24 vs 9.16, Tamil 4.91 vs 4.91 (build vs census). Subzone counts are rounded to 10.
+
+
+## Audit 5 (1 Dec 2026): crosswalk change
+
+`Indians|OtherIndians` (105,925 residents) was `sas.indian_unspecified`, which India's whole mix
+resolved into Hindi, Tamil, Malayali, Punjabi (already counted by the census) and Adivasi leaves. It is
+now split over India's other scheduled languages by their 2011 census speakers (Bengali 97.2M, Marathi
+83.0M, Telugu 81.1M, Gujarati 55.5M, Urdu 50.8M, Kannada 43.7M, Odia 37.5M, Sindhi 2.8M, Konkani 2.3M;
+Census of India 2011, Statement 4). Low confidence: Singapore's Sindhi and Gujarati communities are
+probably larger than this. Non-residents are still drawn with the resident mix (adapter code; request
+in taxonomy/proposed/east_se_asia_pacific_notes.md).

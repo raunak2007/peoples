@@ -52,3 +52,7 @@ pipeline's 2,048-row blocks in `load_cells` and `rasterize_labels` allocate ~3.5
 first two builds were OOM-killed while loading cells. The adapter uses `lean_regions.py` (same
 file as sources/CHN; see CHN/NOTES.md) with 256-row blocks, which also writes the cell cache
 that `build_country` then reads. Pipeline fix: make `BLOCK_ROWS` depend on raster width.
+
+## Audit 5 (1 Dec 2026)
+
+Census 'Turks' (115,654 incl. Crimea) now map 97.4% to Meskhetian Turk and 2.6% to Turkish: Rosstat 2021 vol. 5 table 1 by subject puts them in the Meskhetian (Ahiska) settlement areas (Rostov 40,450, Kabardino-Balkaria 16,860, Stavropol 12,724, Krasnodar 8,070, Volgograd 5,063, Kalmykia 3,949 …), with 3,034 in Moscow, Moscow Oblast and St Petersburg (kept as Turkish citizens). Rejected: separate leaves for Andi (16,758), Tsez (14,881) and Hill Mari (14,077), below the 50,000 / 0.5% bar (they stay inside Avar and Mari). Proposed: rename `tms.tatar.unspecified` to 'Volga-Ural Tatar'.

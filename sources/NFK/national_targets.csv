@@ -1,0 +1,10 @@
+group_id,share,source,year
+mix.pitcairn_norfolk,0.320000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): Pitcairn 550 (25.1%) and Norfolk Islander 319 (14.6%) responses, up to two per person: 25-40% of people (estimate 32%)",2021
+nwe.english,0.220000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): English 600 responses (27.4%) (estimate)",2021
+edn.australian,0.200000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): Australian 619 responses (28.3%) (estimate)",2021
+nwe.scottish,0.070000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): Scottish 186 responses (8.5%)",2021
+edn.nz_european,0.060000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): born in New Zealand 322 (14.7%), part (estimate)",2021
+nwe.irish,0.050000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): other British Isles ancestries (estimate)",2021
+unk.no_response,0.049000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): other and not stated (estimate)",2021
+aun.filipino_unspecified,0.016000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): born in the Philippines 35 (1.6%)",2021
+pma.itaukei,0.015000,"ABS 2021 Census QuickStats, Norfolk Island (SAL90004, 2,188 people; https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL90004): born in Fiji 33 (1.5%)",2021

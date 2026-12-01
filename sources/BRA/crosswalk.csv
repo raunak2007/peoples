@@ -2,7 +2,9 @@ source_code,source_label,group_id,share,basis,confidence,note
 COR|branca,Cor ou raça: branca,edn.branco_bra,1.0,race,high,no origin reported (brief section 5)
 COR|preta,Cor ou raça: preta,afd.afro_brazilian,1.0,race,high,
 COR|parda,Cor ou raça: parda,mix.pardo_bra,1.0,race,high,
-COR|amarela,Cor ou raça: amarela,eas.amarelo_bra,1.0,race,high,leaf added from this source
+COR|amarela,Cor ou raça: amarela,eas.japanese,0.75,race,low,"audit 5: ESTIMATE split of 'amarela' (850,130 in 2022) by community sizes: Nikkei 2.0-2.7M (Japan MOFA 2023; many Nikkei answer branca/parda), Chinese 250-280k (USP Virtual Library), Korean 51,640 (Overseas Koreans Agency 2025)"
+COR|amarela,Cor ou raça: amarela,eas.han.unspecified,0.19,race,low,"audit 5: ESTIMATE split of 'amarela' (850,130 in 2022) by community sizes: Nikkei 2.0-2.7M (Japan MOFA 2023; many Nikkei answer branca/parda), Chinese 250-280k (USP Virtual Library), Korean 51,640 (Overseas Koreans Agency 2025)"
+COR|amarela,Cor ou raça: amarela,eas.korean_people,0.06,race,low,"audit 5: ESTIMATE split of 'amarela' (850,130 in 2022) by community sizes: Nikkei 2.0-2.7M (Japan MOFA 2023; many Nikkei answer branca/parda), Chinese 250-280k (USP Virtual Library), Korean 51,640 (Overseas Koreans Agency 2025)"
 ETNIA|6000000001,Não sabe,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
 ETNIA|-,Sem declaração,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
 ETNIA|2023650001,Tikúna,ind.tikuna,1.0,self_id,high,name match

@@ -1,0 +1,3 @@
+id,new_name,reason
+tms.tatar.unspecified,Volga-Ural Tatar,"Audit 5 (fable RUS row): the leaf holds the 4.7M census 'Tatars' of Russia (Kazan Tatars, Mishars and Tatars who named no sub-group; sources/RUS/crosswalk.csv), Siberian, Astrakhan and Crimean Tatars and Kryashens having their own leaves; 'sub-group not reported' reads like missing data. Old name kept in alt_names"
+mix.latino_unspecified,"Latin American, unspecified","Audit 5 (fable GBR row): 'Hispanic or Latino' is a US census term; the leaf also holds UK 'Hispanic or Latin American' write-ins and Malta's census 'Hispanic or Latino' racial origin. 'Latin American' fits every use (including the US). Old name kept in alt_names"

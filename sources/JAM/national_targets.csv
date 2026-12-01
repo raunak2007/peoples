@@ -1,0 +1,7 @@
+group_id,share,source,year
+afd.jamaican,0.920900,"Statistical Institute of Jamaica, Population and Housing Census 2011, ethnic origin (UNSD return): Black 92.090%",2011
+mix.mixed_jam,0.060640,"Statistical Institute of Jamaica, Population and Housing Census 2011, ethnic origin (UNSD return): Mixed 6.064%",2011
+sas.indo_caribbean,0.007480,"Statistical Institute of Jamaica, Population and Housing Census 2011, ethnic origin (UNSD return): East Indian 0.748% (20,075)",2011
+unk.no_response,0.007400,"Statistical Institute of Jamaica, Population and Housing Census 2011, ethnic origin (UNSD return): other 0.071% and unknown 0.669%",2011
+eas.han.unspecified,0.001950,"Statistical Institute of Jamaica, Population and Housing Census 2011, ethnic origin (UNSD return): Chinese 0.195% (5,231)",2011
+edn.white_west_indian,0.001630,"Statistical Institute of Jamaica, Population and Housing Census 2011, ethnic origin (UNSD return): White 0.163%",2011

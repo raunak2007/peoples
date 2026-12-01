@@ -60,7 +60,7 @@ T4|Solomon Islander,Solomon Islander,pma.solomon_islander,1.0,ancestry,high,
 T4|Tahitian,Tahitian,aun.tahitian,1.0,ancestry,high,
 T4|Tokelauan,Tokelauan,aun.tokelauan,1.0,ancestry,high,
 T4|Tongan,Tongan,aun.tongan,1.0,ancestry,high,
-T4|Torres Strait Islander,Torres Strait Islander,pma.torres_strait_islander,1.0,ancestry,high,
+T4|Torres Strait Islander,Torres Strait Islander,unk.no_response,1.0,ancestry,medium,"audit 5: Indigenous persons come from G01 Indigenous status; the Table 4 'Torres Strait Islander' ancestry responses (mostly given by Indigenous persons) were also drawn for non-Indigenous persons through the G08 'Other' split, double counting Torres Strait Islanders (10.5% of Indigenous dots vs 6.4% from G01 with the 50/50 rule); now spread to the area's stated mix"
 T4|Tuvaluan,Tuvaluan,aun.tuvaluan,1.0,ancestry,high,
 T4|Austrian,Austrian,nwe.austrian,1.0,ancestry,high,
 T4|Belgian,Belgian,nwe.belgian,1.0,ancestry,high,
@@ -196,7 +196,20 @@ T4|Singaporean,Singaporean,eas.han.unspecified,1.0,ancestry,low,national-origin 
 T4|Sundanese,Sundanese,aun.sundanese,1.0,ancestry,high,
 T4|Temoq,Temoq,aun.other_malayic,1.0,ancestry,high,
 T4|Thai,Thai,msea.thai,1.0,ancestry,high,
-T4|Timorese,Timorese,aun.unspecified,1.0,ancestry,low,national-origin answer; no Timorese-unspecified leaf
+T4|Timorese,Timorese,aun.tetum,0.37,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.mambai,0.17,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,pma.makasae,0.11,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.atoni,0.06,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.kemak,0.06,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,pma.bunak,0.055,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.tokodede,0.04,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,pma.fataluku,0.035,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.waimaa,0.02,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.galoli,0.015,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.naueti,0.015,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.idalaka,0.015,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,pma.makalero,0.008,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
+T4|Timorese,Timorese,aun.other_eastern_indonesia,0.027,ancestry,low,"audit 5: Timor-Leste mix by 2015 census mother tongue (Tetun 36.7%, Mambai 16.6%, Makasai 10.5% ...; Henderson et al. 2022 Table 1); ABS 2021 Timor-Leste-born: Chinese 5,676 and Timorese 5,086 answers, so 'Timorese' answers are indigenous Timorese"
 T4|Vietnamese,Vietnamese,msea.viet,1.0,ancestry,high,
 T4|Chinese,Chinese,eas.han.unspecified,1.0,ancestry,high,
 "T4|Chinese Asian, nec","Chinese Asian, nec",eas.han.other,1.0,ancestry,medium,
@@ -215,7 +228,9 @@ T4|Armenian,Armenian,iac.armenian_people,1.0,ancestry,high,
 T4|Azeri,Azeri,iac.azerbaijani,1.0,ancestry,high,
 T4|Bangladeshi,Bangladeshi,sas.bangladeshi_unspecified,1.0,ancestry,high,
 T4|Bengali,Bengali,sas.bengali,1.0,ancestry,high,
-T4|Bhutanese,Bhutanese,sas.nepali,1.0,ancestry,medium,Bhutanese in Australia are mostly Lhotshampa refugees (alt name of Nepali leaf)
+T4|Bhutanese,Bhutanese,tbu.ngalop,0.54,ancestry,low,"audit 5: ABS 2021 QuickStats Bhutan-born (12,002): ancestry Bhutanese 9,334, Nepalese 2,586; Buddhism 64.2%, Hinduism 26.2% - most 'Bhutanese' answers are recent Drukpa (Ngalop/Sharchop) migrants, Lhotshampa mostly answer Nepalese; split by sources/BTN Ngalop:Sharchop (estimate)"
+T4|Bhutanese,Bhutanese,tbu.sharchop,0.4,ancestry,low,audit 5: see Ngalop row (estimate)
+T4|Bhutanese,Bhutanese,sas.nepali,0.06,ancestry,low,"audit 5: Hindus not answering Nepalese, about 6% of Bhutanese answers (estimate)"
 T4|Burgher,Burgher,mix.burgher,1.0,ancestry,high,
 "T4|Central Asian, nec","Central Asian, nec",tms.other,1.0,ancestry,medium,
 "T4|Central Asian, nfd","Central Asian, nfd",tms.unspecified,1.0,ancestry,medium,
@@ -315,7 +330,9 @@ T4|Madi,Madi,nsa.madi,1.0,ancestry,high,
 T4|Malawian,Malawian,bnt.malawian_unspecified,1.0,ancestry,high,
 T4|Mandinka,Mandinka,waf.mandinka,1.0,ancestry,high,
 T4|Masai,Masai,nsa.maasai,1.0,ancestry,high,
-T4|Mauritian,Mauritian,sas.indo_mauritian,1.0,ancestry,low,national-origin answer; Indo-Mauritians are the majority of Mauritius
+T4|Mauritian,Mauritian,mix.mauritian_creole,0.8,ancestry,low,"audit 5: ABS 2021 QuickStats Mauritius-born (25,981): ancestry Mauritian 13,673, French 5,674, Indian 3,873, Chinese 2,751; Catholic 59.2%, Hindu 12.9%, Islam 3.2% - those of Indian, French or Chinese descent mostly name it; 'Mauritian' answers are mainly Creole (estimate)"
+T4|Mauritian,Mauritian,sas.indo_mauritian,0.15,ancestry,low,audit 5: see Creole row (estimate)
+T4|Mauritian,Mauritian,edn.franco_mauritian,0.05,ancestry,low,audit 5: see Creole row (estimate)
 T4|Mozambican,Mozambican,bnt.mozambican_unspecified,1.0,ancestry,high,
 T4|Namibian,Namibian,bnt.namibian_unspecified,1.0,ancestry,medium,
 T4|Nigerian,Nigerian,waf.nigerian_unspecified,1.0,ancestry,high,

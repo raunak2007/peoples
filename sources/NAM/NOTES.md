@@ -44,3 +44,28 @@ Built shares are within 1.5 points of the grid-weighted survey; Kavango gains 1.
 are resolved inside Kavango units. 2011 census home languages for comparison: Oshiwambo 48.9%, Nama/Damara 11.3%, Afrikaans 10.4%,
 Otjiherero 8.6%, Rukavango 10.1%, Silozi 4.8%, English 3.4%.
 
+
+
+## Audit 5 (1 Dec 2026): crosswalk calibrated to the 2023 census ethnicity table
+
+The 2023 census asked ethnicity for the first time (NSA; table in UN Demographic Yearbook table 26, 81 categories,
+total 3,022,401, downloaded from data.un.org). The adapter still uses DHS 2013 home language, so each language
+code keeps its survey total, but the leaves inside each code now follow the census:
+
+- Oshiwambo -> the eight Ovambo communities the census counts (Aakwanyama 712,165, Aandonga 311,211, Aakwambi
+  159,692, Aambalantu 83,935, Aangandjera 76,847, Aambadja 59,243, Aakwaluudhi 47,447, Aakolonkadhi 29,963;
+  proposed leaves `bnt.kwanyama` ... `bnt.kolonkadhi`) + Aawambo n.e.c. (`bnt.ovambo`).
+- Rukavango -> Vakwangali and Vagciriku (proposed leaves `bnt.kwangali`, `bnt.gciriku`), Hambukushu (Mbukushu),
+  Nyemba (Ngangela), and Mbunza, Sambyu and n.e.c. (`bnt.kavango`).
+- Khoekhoegowab -> Damara 219,203, Nama 112,156 and Hai//om 18,880 (San): Nama falls from 5.0% to ~3.4%.
+- Otjiherero -> Herero (incl. Ovambanderu), Himba + Ovadhimba/Ovazemba, Ovankumbi (Nyaneka-Humbe).
+- Silozi -> Masubia 62,590, Mafwe 43,398, Mayeyi 9,410, Matotela 12,183 (Lozi); Subiya rises 0.9 -> ~1.9%.
+- Afrikaans -> Coloured 62,226 (2.06%), Baster 45,629, 60% of Whites (53,773) as Afrikaner (judgement), 0.5%
+  San (judgement), and the rest (~3.9%: Afrikaans speakers beyond those census counts) to `unk.other_unspecified`,
+  resolved to the unit's mix. Coloured falls 4.2 -> 2.1%, Afrikaner 3.2 -> 1.1%.
+- Other languages -> Tswana 10,967, German (0.45%, judgement: whites not Afrikaans-speaking), Chokwe, 'Other
+  African' 73,486 (`unk.foreign_unspecified`) and the rest unresolved.
+
+Code totals still come from the 2013 survey (Ovambo ~52% vs census 50.4%, San ~2.0% vs 2.36%). Fitting codes to
+the 2023 census needs `census_fit=True` and a census national_targets.csv (code change; see
+taxonomy/proposed/africa_notes.md).

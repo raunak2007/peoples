@@ -1,0 +1,5 @@
+group_id,share,source,year
+mix.saint_helenian,0.849000,"St Helena 2021 census, population by country of birth (CIA World Factbook final edition, factbook.json mirror: St. Helena 82.1%, UK 7.6%, South Africa 3.6%, Ascension 2.8%, other 3.9%): St Helena + Ascension-born (new leaf mix.saint_helenian)",2021
+nwe.english,0.094000,"St Helena 2021 census, population by country of birth (CIA World Factbook final edition, factbook.json mirror: St. Helena 82.1%, UK 7.6%, South Africa 3.6%, Ascension 2.8%, other 3.9%): UK-born 7.6% + half of South Africa-born 3.6% (judgement), as English",2021
+unk.no_response,0.039000,"St Helena 2021 census, population by country of birth (CIA World Factbook final edition, factbook.json mirror: St. Helena 82.1%, UK 7.6%, South Africa 3.6%, Ascension 2.8%, other 3.9%): other countries of birth 3.9% (spread to the area's mix)",2021
+edn.afrikaner,0.018000,"St Helena 2021 census, population by country of birth (CIA World Factbook final edition, factbook.json mirror: St. Helena 82.1%, UK 7.6%, South Africa 3.6%, Ascension 2.8%, other 3.9%): South Africa-born 3.6%, split Afrikaner/English 50/50 (judgement)",2021

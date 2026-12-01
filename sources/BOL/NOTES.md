@@ -21,3 +21,27 @@ Confidence: high.
 | seu.spanish | 9.21 | ind.chiquitano | 2.57 |
 | ind.chiquitano | 1.33 | ind.mojeno | 1.90 |
 | ind.guarani.chiriguano | 0.53 | ind.guarani.chiriguano | 1.72 |
+
+## Audit 5 (americas, 1 Dec 2026)
+
+The 2024 census table by people (INE cuadro 3.09.09.06, published per department/municipality) replaces the 2012 shares used for lowland peoples. The earlier file gave the whole non-Quechua/Aymara remainder (9.3%) to lowland leaves; it is mostly the 544,984 "otras declaraciones" (generic campesino/originario answers), now `unk.no_response` (spread over each area's mix). Andean nations under the 50,000/0.5% threshold for a leaf (Chichas 29,561, Qhara Qhara 20,323, Kallawaya 15,384 …) -> `ind.other_andean`; Tsimane' 22,343 and other small lowland peoples -> `ind.other_amazonian`. White 5% (CIA) listed explicitly as `seu.white_bol`.
+
+Confidence: high.
+
+### Sources
+
+- INE Bolivia, Censo de Poblacion y Vivienda 2024, cuadro 3.09.09.06, poblacion que declara autoidentificacion segun listado referencial de nacion pueblo indigena originario campesino y afroboliviano (https://nimbus.ine.gob.bo/index.php/s/ADWHk8B7ZFWKxqP)
+- CIA World Factbook, Bolivia (white 5%)
+
+### Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
+
+| Before | % | After | % |
+|---|---|---|---|
+| mix.mestizo_bol | 56.30 | mix.mestizo_bol | 57.14 |
+| ind.quechua | 14.81 | ind.quechua | 14.51 |
+| ind.aymara | 14.35 | ind.aymara | 14.06 |
+| seu.spanish | 5.00 | seu.white_bol | 5.00 |
+| ind.chiquitano | 2.57 | unk.no_response | 4.85 |
+| ind.mojeno | 1.90 | ind.guarani.chiriguano | 0.91 |
+| ind.guarani.chiriguano | 1.72 | ind.other_andean | 0.90 |
+| ind.other_amazonian | 0.85 | ind.chiquitano | 0.87 |

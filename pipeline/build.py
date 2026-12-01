@@ -348,7 +348,7 @@ def finish_country(iso3, c, lab, cells, units, info, meta, leaves, t0) -> dict:
     c, rinfo2 = resolve(iso3, c, leaves)
     if rinfo2:
         info["resolved"] = rinfo2
-    c = overlay(iso3, c, lab, cells, info)
+    c, lab = overlay(iso3, c, lab, cells, info)
     dots = sample(iso3, c, lab, cells, leaves)
     info["n_dots"] = int(len(dots))
     info["seconds"] = round(time.time() - t0, 1)

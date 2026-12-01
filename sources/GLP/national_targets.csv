@@ -1,7 +1,8 @@
 group_id,share,source,year
-afd.guadeloupean,0.80,"ESTIMATE (no ethnic census): Afro-Guadeloupean and mixed Creole majority",2020
-sas.indo_caribbean,0.08,"ESTIMATE: Indo-Guadeloupeans (about 35,000-40,000)",2020
-nwe.french_people,0.07,"ESTIMATE: metropolitan French and white Creoles",2020
-afd.haitian,0.03,"ESTIMATE: Haitian immigrants (INSEE: largest foreign group)",2020
-afd.dominica,0.01,"ESTIMATE: Dominican (Dominica) immigrants",2020
-mena.lebanese.unspecified,0.01,"ESTIMATE: Syro-Lebanese",2020
+afd.guadeloupean,0.781966,ESTIMATE (no ethnic census): Afro-Guadeloupean and mixed Creole majority,2020
+sas.indo_caribbean,0.080000,"ESTIMATE: Indo-Guadeloupeans (about 35,000-40,000)",2020
+nwe.french_people,0.070000,ESTIMATE: metropolitan French and white Creoles,2020
+afd.haitian,0.030000,ESTIMATE: Haitian immigrants (INSEE: largest foreign group),2020
+afd.martinican,0.018034,"INSEE, Recensement 2023, place of birth (Insee Analyses Guadeloupe 95): 6,827 residents born in the neighbouring island, of about 378,561",2020
+afd.dominica,0.010000,ESTIMATE: Dominican (Dominica) immigrants,2020
+mena.lebanese.unspecified,0.010000,ESTIMATE: Syro-Lebanese,2020

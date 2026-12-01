@@ -20,3 +20,28 @@ Confidence: high.
 | aun.lampung | 3.41 | aun.madurese | 3.03 |
 | aun.palembang | 3.17 | aun.betawi | 2.88 |
 | aun.malay | 3.03 | aun.minangkabau | 2.73 |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: census groups of 50,000 or more that were folded into catch-alls get their own (proposed) leaves: Ogan, Rawas, Enim, Lembak, Rambang, Daya, Aneuk Jamee, Singkil (from Other Sumatran), Bangka, Belitung, Tamiang (from Malay), Luwu (from Toraja), Buol, Mamuju (from Other Sulawesi), Paser (from Other Bornean), Makian, Saparua (from Other Nusa Tenggara and Maluku). Musi goes to `aun.palembang` and Lauje to `aun.tomini` (existing alt names). Groups under 50,000 stay in the catch-alls. Indian diaspora (134,817, MEA 2025) taken from 'Others' (Tamil/Sindhi estimate). Placement problems (Betawi, Bantenese, Cirebonese, Papuans spread nationwide) need a province-level source; see the audit 5 notes.
+
+Confidence: high. Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- Ananta et al. (2015) Demography of Indonesia's Ethnicity, ISEAS/BPS, pp. 119-122 (as before)
+- India Ministry of External Affairs, Data on Indian Diaspora Abroad, January 2025: https://www.mea.gov.in/Images/CPV/1508-12-02-2026-en.pdf
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.javanese | 40.26 | aun.javanese | 40.06 |
+| aun.sundanese | 15.60 | aun.sundanese | 15.50 |
+| aun.malay | 4.14 | aun.malay | 3.70 |
+| aun.madurese | 3.07 | aun.madurese | 3.03 |
+| aun.betawi | 2.91 | aun.betawi | 2.88 |
+| aun.minangkabau | 2.76 | aun.minangkabau | 2.73 |
+| aun.bugis | 2.74 | aun.bugis | 2.71 |
+| aun.bantenese | 1.99 | aun.bantenese | 1.96 |

@@ -1,0 +1,4 @@
+id,new_name,reason
+mena.egyptian.unspecified,Egyptian,"The leaf is Egypt's non-Coptic (mostly Muslim) majority, 92% of Egypt, and Egyptians abroad; 'not further specified' reads like missing data next to 'Copt' and 'Egyptian Bedouin' (audit 5 fable EGY row). Alternative: 'Egyptian (Muslim)'."
+eas.hui,Hui (Dungan),"Kazakhstan (census 2021: 78,817) and Kyrgyzstan (2022: 76,573) count this people as Dungan; the name should show the local census category (audit 5, both auditors). Add 'Dungan' to alt_names."
+eeu.romani,"Romani, Dom and Lom peoples","The cluster holds Dom (Jordan ~70,000, Syria, Lebanon, Iraq) and Lom, Middle Eastern and Armenian-highland Indo-Aryan peoples, so 'Romani peoples' under European misleads (audit 5 fable JOR Dom row). The top-level placement (European) is a separate question in the notes."

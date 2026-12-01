@@ -43,3 +43,13 @@ max abs diff 2.21
 Built shares match the grid-weighted survey within 0.2 points; against the survey's own weights Banda is 22.9% vs 25.1% and Sara 8.0% vs 5.9%.
 Given its age, this adapter mainly provides a regional pattern; the coordinator may prefer the Tier 4 model (EPR 2021 shares) for CAR.
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- The DHS 1994-95 code 'Haoussa' (4.9%) is the Muslim northern bloc the 2003 census calls 'Arab-Fulani (Peuhl)'
+  (6%); it was mapped wholly to ethnic Hausa. It is now split Fula 50%, Shuwa/Chadian Arab 35%, Hausa 15%
+  (judgement; the census does not split Arabs from Fulani; it counted 38,589 Mbororo = 1%, CRC/C/CAF/2 para. 269),
+  each restricted to its home prefectures. Many fled in 2013-14, so today's share is lower.
+- Forest peoples (Aka): 12,393 = 0.3% in the 2003 census (CRC/C/CAF/2 para. 269, read) -> `ksf.aka` from the
+  Ngbaka-Bantu code (Lobaye, Sangha-Mbaéré).

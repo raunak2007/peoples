@@ -20,3 +20,27 @@ Confidence: high.
 | ind.kichwa.unspecified | 4.49 | ind.kichwa.unspecified | 2.57 |
 | seu.spanish | 3.94 | edn.blanco_ecu | 2.20 |
 | ind.kichwa.kayambi | 1.61 | mix.mulato_ecu | 1.27 |
+
+## Audit 5 (americas, 1 Dec 2026)
+
+Adds the foreign-born (2.5% in the 2022 census: Venezuelans and Colombians, origins from UN DESA 2024); census shares scaled to the native-born. Kichwa pueblo split unchanged (needs the 2022 pueblo table; deferred).
+
+Confidence: medium.
+
+### Sources
+
+- INEC, Censo Ecuador 2022, poblacion nacida en el extranjero (via Primicias / UNHCR summaries)
+- UN DESA International Migrant Stock 2024 (composition)
+
+### Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
+
+| Before | % | After | % |
+|---|---|---|---|
+| mix.mestizo_ecu | 77.53 | mix.mestizo_ecu | 75.56 |
+| mix.montubio | 7.72 | mix.montubio | 7.51 |
+| afd.afro_ecuadorian | 3.54 | afd.afro_ecuadorian | 3.44 |
+| ind.kichwa.unspecified | 2.59 | unk.foreign_unspecified | 2.51 |
+| seu.spanish | 2.20 | ind.kichwa.unspecified | 2.51 |
+| mix.mulato_ecu | 1.27 | edn.blanco_ecu | 2.14 |
+| ind.kichwa.puruha | 0.93 | mix.mulato_ecu | 1.23 |
+| ind.kichwa.kayambi | 0.93 | ind.kichwa.kayambi | 0.90 |

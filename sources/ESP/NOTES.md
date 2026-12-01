@@ -31,3 +31,7 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 - Largest groups, source share vs built share (%): `seu.spanish` 88.33 / 88.26; `eeu.romanian` 1.22 / 1.21; `mena.moroccan_arab` 1.11 / 1.11; `mix.mestizo_col` 0.59 / 0.59; `seu.italian_people` 0.57 / 0.58; `nwe.british_unspecified` 0.46 / 0.46; `eas.han.unspecified` 0.45 / 0.45; `mix.mestizo_hnd` 0.31 / 0.31.
 - Largest differences (source vs built, %): `seu.spanish` 88.33 / 88.26; `seu.italian_people` 0.57 / 0.58; `mena.moroccan_arab` 1.11 / 1.11. All within 1 percentage point.
 - still_unlabelled_pop: 4.092597007751465; units without cells: None; counts for unknown units: None; population given the national mix: None; unmatched source units: [].
+
+## Audit 5 (1 Dec 2026)
+
+`crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries).

@@ -4,6 +4,11 @@
 
 Replaces the homeland map's 99% 'Fang' (GREG 'Fang' with no STP crosswalk row, resolved by the `_any_country` fallback; audit 4 item 11). No census asks ethnicity. Creole language use (2012 census) is the proxy. Angolares, Tongas and Principenses have no leaf and are put under `mix.forro` (missing leaves listed in the summary).
 
+## Audit 5 (1 Dec 2026)
+
+- **Angolares** get the proposed leaf `mix.angolar` at 5.0% (2012 census: 6.6% speak Angolar; Almeida et al. 2021:
+  about 10,000 Angolares, ~4.5%), taken out of Forro (86.5 -> 81.5%).
+
 Confidence: low (split), high (that the map was wrong). Rows marked 'estimate' in `source` are not from a published table.
 
 ## Sources

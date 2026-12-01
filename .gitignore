@@ -8,3 +8,8 @@ web/node_modules/
 web/dist/
 web/public/tiles
 web/public/data
+
+# Inputs without a stated licence (IOM site list, Peace Now tables): used locally, not republished (see sources/PSE/neighbourhoods/README.md)
+sources/PSE/neighbourhoods/gaza_sites_2026.csv
+sources/PSE/neighbourhoods/outposts.csv
+sources/PSE/neighbourhoods/settlements.csv

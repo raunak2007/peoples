@@ -1,5 +1,6 @@
 source_code,source_label,group_id,share,basis,confidence,note
-HISP|Mexican,Mexican,mix.mestizo_mex,1.0,self_id,high,
+HISP|Mexican,Mexican,mix.mestizo_mex,0.99,self_id,medium,"audit 5: non-White-alone Mexicans: Black alone 302,201 of about 29M (ACS 2024 PUMS, HISP x RAC1P) -> Afro-Mexican 1%"
+HISP|Mexican,Mexican,afd.afro_mexican,0.01,self_id,medium,"audit 5: non-White-alone Mexicans: Black alone 302,201 of about 29M (ACS 2024 PUMS, HISP x RAC1P) -> Afro-Mexican 1%"
 HISP|Costa Rican,Costa Rican,mix.mestizo_cri,1.0,self_id,high,
 HISP|Guatemalan,Guatemalan,mix.ladino_gtm,1.0,self_id,high,
 HISP|Honduran,Honduran,mix.mestizo_hnd,1.0,self_id,high,
@@ -17,9 +18,13 @@ HISP|Peruvian,Peruvian,mix.mestizo_per,1.0,self_id,high,
 HISP|Uruguayan,Uruguayan,edn.blanco_ury,1.0,self_id,medium,national-origin answer; Uruguay's majority leaf
 HISP|Venezuelan,Venezuelan,mix.moreno_ven,1.0,self_id,medium,national-origin answer; Venezuela's majority leaf
 HISP|Other South American,Other South American,mix.latino_unspecified,1.0,self_id,medium,no leaf for other South American origins
-HISP|Cuban,Cuban,edn.blanco_cub,1.0,self_id,low,"national-origin answer; no 'Cuban, unspecified' leaf, so Cuba's majority (white) leaf; wanted: mix.cuban_unspecified"
-HISP|Dominican,Dominican,mix.mestizo_dom,1.0,self_id,high,
-HISP|Puerto Rican,Puerto Rican,mix.puerto_rican,1.0,self_id,high,
+HISP|Cuban,Cuban,mix.mulato_cub,0.95,self_id,medium,"audit 5: non-White-alone Cubans (White-alone go to WHITE|Cuban): Black alone 66,832 of about 1.3M (ACS 2024 PUMS, HISP x RAC1P) -> Afro-Cuban 5%, rest Mestizo or mulato (Cuba)"
+HISP|Cuban,Cuban,afd.afro_cuban,0.05,self_id,medium,"audit 5: non-White-alone Cubans (White-alone go to WHITE|Cuban): Black alone 66,832 of about 1.3M (ACS 2024 PUMS, HISP x RAC1P) -> Afro-Cuban 5%, rest Mestizo or mulato (Cuba)"
+HISP|Dominican,Dominican,mix.mestizo_dom,0.528,self_id,medium,"audit 5: non-White-alone Dominicans split by the Dominican census 2022 non-white categories: indio+mestizo 41.9, moreno+mulato 29.9, negro 7.5 (ONE, vol. III cuadro 12)"
+HISP|Dominican,Dominican,mix.moreno_dom,0.377,self_id,medium,"audit 5: non-White-alone Dominicans split by the Dominican census 2022 non-white categories: indio+mestizo 41.9, moreno+mulato 29.9, negro 7.5 (ONE, vol. III cuadro 12)"
+HISP|Dominican,Dominican,afd.afro_dominican,0.095,self_id,medium,"audit 5: non-White-alone Dominicans split by the Dominican census 2022 non-white categories: indio+mestizo 41.9, moreno+mulato 29.9, negro 7.5 (ONE, vol. III cuadro 12)"
+HISP|Puerto Rican,Puerto Rican,mix.puerto_rican,0.92,self_id,medium,"audit 5: non-White-alone Puerto Ricans: Black alone 395,766 of about 4.8M (ACS 2024 PUMS, HISP x RAC1P) -> Afro-Puerto Rican 8%"
+HISP|Puerto Rican,Puerto Rican,afd.afro_puerto_rican,0.08,self_id,medium,"audit 5: non-White-alone Puerto Ricans: Black alone 395,766 of about 4.8M (ACS 2024 PUMS, HISP x RAC1P) -> Afro-Puerto Rican 8%"
 HISP|Other Caribbean Hispanic,Other Caribbean Hispanic,mix.latino_unspecified,1.0,self_id,medium,
 HISP|Spaniard,Spaniard,seu.spanish,1.0,self_id,high,
 HISP|Spanish,Spanish,mix.latino_unspecified,1.0,self_id,medium,"US 'Spanish' answer, alt name of the leaf"
@@ -1285,14 +1290,14 @@ AIAN|Choco,Choco,ind.embera,1.0,self_id,high,
 AIAN|Costa Rican Indian,Costa Rican Indian,ind.central_american_indigenous_unspecified,1.0,self_id,high,
 AIAN|Salvadoran Indian,Salvadoran Indian,ind.pipil,1.0,self_id,high,
 AIAN|Guatemalan Indian,Guatemalan Indian,ind.central_american_indigenous_unspecified,1.0,self_id,high,
-AIAN|Guatemalan Mayan,Guatemalan Mayan,ind.central_american_indigenous_unspecified,1.0,self_id,high,
+AIAN|Guatemalan Mayan,Guatemalan Mayan,ind.maya_unspecified,1,self_id,high,"audit 5: Maya with no subgroup named: new leaf (180,359 alone, 300,519 alone or in combination, 2020 DHC-A)"
 AIAN|Guaymi,Guaymi,ind.ngabe,1.0,self_id,high,
 AIAN|Honduran Indian,Honduran Indian,ind.central_american_indigenous_unspecified,1.0,self_id,high,
 AIAN|Kanjobal,Kanjobal,ind.qanjobal,1.0,self_id,high,
 AIAN|Kekchi,Kekchi,ind.qeqchi,1.0,self_id,high,
 AIAN|Kuna Indian,Kuna Indian,ind.guna,1.0,self_id,high,
 AIAN|Lenca,Lenca,ind.lenca,1.0,self_id,high,
-AIAN|Maya Central American,Maya Central American,ind.central_american_indigenous_unspecified,1.0,self_id,high,
+AIAN|Maya Central American,Maya Central American,ind.maya_unspecified,1,self_id,high,"audit 5: Maya with no subgroup named: new leaf (180,359 alone, 300,519 alone or in combination, 2020 DHC-A)"
 AIAN|Miskito,Miskito,ind.miskitu,1.0,self_id,high,
 AIAN|Nahua,Nahua,ind.pipil,1.0,self_id,high,
 AIAN|Nicaraguan Indian,Nicaraguan Indian,ind.central_american_indigenous_unspecified,1.0,self_id,high,
@@ -1379,7 +1384,7 @@ AIAN|Puerto Rican Indian,Puerto Rican Indian,ind.taino,1.0,self_id,high,
 AIAN|Taino,Taino,ind.taino,1.0,self_id,high,
 "AIAN|Caribbean Indian, not elsewhere classified","Caribbean Indian, not elsewhere classified",ind.other_isthmo_caribbean,1.0,self_id,medium,
 AIAN|Spanish American Indian,Spanish American Indian,ind.south_american_indigenous_unspecified,1.0,self_id,high,
-AIAN|Maya,Maya,ind.central_american_indigenous_unspecified,1.0,self_id,high,
+AIAN|Maya,Maya,ind.maya_unspecified,1,self_id,high,"audit 5: Maya with no subgroup named: new leaf (180,359 alone, 300,519 alone or in combination, 2020 DHC-A)"
 AIAN|Other Mesoamerican Indian,Other Mesoamerican Indian,ind.other_mesoamerican,1.0,self_id,high,
 "AIAN|American Indian and Alaska Native, not specified","American Indian and Alaska Native, not specified",ind.american_indian_unspecified,1.0,race,medium,"AIAN checkbox, no tribe"
 "A|Chinese, except Taiwanese","Chinese, except Taiwanese",eas.han.unspecified,1.0,self_id,medium,national-origin answer; China's majority
@@ -1470,7 +1475,7 @@ SOR|Bermudan,Bermudan,afd.bermudian,1.0,self_id,high,
 SOR|Brazilian,Brazilian,mix.pardo_bra,1.0,self_id,low,national-origin answer; Brazil's largest group
 SOR|Cabo Verdean,Cabo Verdean,mix.cape_verdean,1.0,self_id,high,
 SOR|Comorian,Comorian,bnt.comorian.unspecified,1.0,self_id,high,
-SOR|Cayman Islander,Cayman Islander,mix.mixed_caribbean,1.0,self_id,low,
+SOR|Cayman Islander,Cayman Islander,mix.caymanian,1,self_id,low,audit 5: national-origin answer; Caymanian (mixed) leaf
 SOR|Guyanese,Guyanese,sas.indo_caribbean,1.0,self_id,low,national-origin answer; Guyana's largest group
 SOR|Mauritanian,Mauritanian,mena.haratin,1.0,self_id,low,national-origin answer; Mauritania's largest group
 SOR|Surinamese,Surinamese,sas.indo_caribbean,1.0,self_id,low,national-origin answer; Suriname's largest group
@@ -1482,7 +1487,7 @@ SOR|Hispanic,Hispanic,mix.latino_unspecified,1.0,self_id,high,
 SOR|Latin American,Latin American,mix.latino_unspecified,1.0,self_id,high,
 SOR|Mexican,Mexican,mix.mestizo_mex,1.0,self_id,high,
 SOR|Puerto Rican,Puerto Rican,mix.puerto_rican,1.0,self_id,high,
-SOR|Cuban,Cuban,edn.blanco_cub,1.0,self_id,high,
+SOR|Cuban,Cuban,mix.mulato_cub,1,self_id,medium,audit 5: 'Some other race: Cuban' answers are not White alone -> Mestizo or mulato (Cuba)
 "SOR|All other Hispanic, Latino, or Spanish responses","All other Hispanic, Latino, or Spanish responses",mix.latino_unspecified,1.0,self_id,high,
 "SOR|Other Some Other Race, specified","Other Some Other Race, specified",unk.other_unspecified,1.0,race,high,
 "SOR|Other Some Other Race, not specified","Other Some Other Race, not specified",unk.other_unspecified,1.0,race,high,
@@ -1545,4 +1550,33 @@ ACS|Ukrainian,Ukrainian,eeu.ukrainian,1.0,ancestry,medium,"ACS 5-year ancestry s
 ACS|Welsh,Welsh,nwe.welsh,1.0,ancestry,medium,"ACS 5-year ancestry share, used only for White people with no write-in"
 ACS|Yugoslavian,Yugoslavian,eeu.unspecified,1.0,ancestry,medium,"ACS 5-year ancestry share, used only for White people with no write-in"
 ACS|Albanian,Albanian,seu.albanian_people,1.0,ancestry,medium,"ACS 5-year ancestry share, used only for White people with no write-in"
-WHITE_HISPANIC,"Hispanic or Latino, White alone",seu.spanish,1.0,self_id,medium,"Owner decision D-040: White-alone Hispanics counted as European (Spanish); share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Mexican,"Hispanic or Latino (Mexican), White alone",seu.white_mex,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Costa Rican,"Hispanic or Latino (Costa Rican), White alone",seu.white_cri,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Guatemalan,"Hispanic or Latino (Guatemalan), White alone",seu.white_gtm,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Honduran,"Hispanic or Latino (Honduran), White alone",seu.white_hnd,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Nicaraguan,"Hispanic or Latino (Nicaraguan), White alone",seu.white_nic,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Panamanian,"Hispanic or Latino (Panamanian), White alone",seu.white_pan,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Salvadoran,"Hispanic or Latino (Salvadoran), White alone",edn.blanco_slv,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Other Central American,"Hispanic or Latino (Other Central American), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Argentinean,"Hispanic or Latino (Argentinean), White alone",edn.argentine,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Bolivian,"Hispanic or Latino (Bolivian), White alone",seu.white_bol,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Chilean,"Hispanic or Latino (Chilean), White alone",seu.white_chl,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Colombian,"Hispanic or Latino (Colombian), White alone",seu.white_col,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Ecuadorian,"Hispanic or Latino (Ecuadorian), White alone",edn.blanco_ecu,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Paraguayan,"Hispanic or Latino (Paraguayan), White alone",seu.white_pry,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Peruvian,"Hispanic or Latino (Peruvian), White alone",edn.blanco_per,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Uruguayan,"Hispanic or Latino (Uruguayan), White alone",edn.blanco_ury,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Venezuelan,"Hispanic or Latino (Venezuelan), White alone",edn.blanco_ven,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Other South American,"Hispanic or Latino (Other South American), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Cuban,"Hispanic or Latino (Cuban), White alone",edn.blanco_cub,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Dominican,"Hispanic or Latino (Dominican), White alone",edn.blanco_dom,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Puerto Rican,"Hispanic or Latino (Puerto Rican), White alone",edn.white_pri,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Other Caribbean Hispanic,"Hispanic or Latino (Other Caribbean Hispanic), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Spaniard,"Hispanic or Latino (Spaniard), White alone",seu.spanish,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Spanish,"Hispanic or Latino (Spanish), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Spanish American,"Hispanic or Latino (Spanish American), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+"WHITE|All other Hispanic or Latino, not specified","Hispanic or Latino (All other Hispanic or Latino, not specified), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Hispanic,"Hispanic or Latino (Hispanic), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Latino(a),"Hispanic or Latino (Latino(a)), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Afro Latino(a),"Hispanic or Latino (Afro Latino(a)), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"
+WHITE|Garifuna,"Hispanic or Latino (Garifuna), White alone",seu.white_hispanic_us,1.0,self_id,medium,"D-040/D-041: White-alone Hispanics by origin, under Iberian; share per tract from P1 White alone minus P2 non-Hispanic White alone"

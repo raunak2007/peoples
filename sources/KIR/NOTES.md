@@ -22,3 +22,28 @@ Confidence: high. Rows marked 'estimate' in `source` are not from a published ta
 | eas.han.unspecified | 4.23 |  |  |
 | nwe.english | 2.10 |  |  |
 | mix.puerto_rican | 1.81 |  |  |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: 2020 census shares (I-Kiribati 95.71%, Kiribati/mixed 3.76%, Tuvaluan 0.24%, other 0.29%) replace the 2015 ones. The 'other' share is no longer filled from UN birthplace stock, which turned Nauru- and FSM-born I-Kiribati into Nauruans and Pohnpeians.
+
+Confidence: medium (table not opened: Kiribati statistics site unreachable; consistent with the 95.7% in Wikipedia's census-cited infobox). Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- Kiribati NSO, 2020 Population and Housing Census report, Table A-3a (figures as reported by audit 5): https://psro.dataforall.org/sites/default/files/2024-10/Kiribati%20Population-and-Housing-Census-Report-2020.pdf
+- Wikipedia 'Kiribati' infobox, Ethnic groups (2020 census): Gilbertese 95.7%, other 4.3%
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.i_kiribati | 96.20 | aun.i_kiribati | 95.71 |
+| mix.part_i_kiribati | 1.80 | mix.part_i_kiribati | 3.76 |
+| aun.nauruan | 0.64 | unk.other_unspecified | 0.29 |
+| aun.pohnpeian | 0.51 | aun.tuvaluan | 0.24 |
+| aun.tuvaluan | 0.20 |  |  |
+| pma.itaukei | 0.18 |  |  |
+| sas.indo_fijian | 0.11 |  |  |
+| aun.kosraean | 0.10 |  |  |

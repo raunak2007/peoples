@@ -51,7 +51,7 @@ def settler_rules() -> dict[str, dict]:
                 if ":" in part:
                     g, w = part.split(":")
                     mix[g] = float(w)
-            out[r["group_id"]] = {"method": r["method"], "mix": mix, "target": r["mix"] if r["method"] == "latam_split" else None}
+            out[r["group_id"]] = {"method": r["method"], "mix": mix, "target": r["mix"] if r["method"] in ("latam_split", "split_keep") else None}
     return out
 
 
@@ -251,7 +251,12 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
         # group (audit 3, S5). "Black, origin not stated" can be either, so it keeps them.
         afr_only = leaf == "unk.african_unspecified"
         keep = lambda g, ms=macros, a=afr_only: macro.get(str(g)) in ms and not (a and str(g).startswith("afd."))
-        per, nat_s = _shares(c, keep)
+        # Weights include the national-origin answers already resolved in step 1 (Nigerian,
+        # Ghanaian …), which are no longer in `c` (audit 5: UK Somali inflation).
+        base = c[["label", "group_id", "count"]]
+        if new_parts:
+            base = pd.concat([base.astype({"group_id": str}), *[x.astype({"group_id": str}) for x in new_parts]], ignore_index=True)
+        per, nat_s = _shares(base, keep)
         if not len(nat_s) and len(mig_s):
             nat_s = mig_s[[keep(g) for g in mig_s.index]]
             nat_s = nat_s / nat_s.sum() if nat_s.sum() > 0 else nat_s.iloc[0:0]
@@ -272,17 +277,15 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
         elif m == "unit_european":
             per, nat_s = _shares(c, lambda g: macro.get(g) == "european" and g not in settler_ids)
             add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else pd.Series(GENERIC_EUROPEAN), leaf)
+        elif m == "split_keep" and iso3 in _latam_selfid():
+            # white share stays in this (White <nationality>) group, the rest goes to the mestizo group
+            w, mz = _latam_selfid()[iso3]
+            fw = w / (w + mz) if w + mz > 0 else 1.0
+            add = pd.concat([rows[["label", "count"]].assign(group_id=leaf, count=rows["count"] * fw),
+                             rows[["label", "count"]].assign(group_id=rule["target"], count=rows["count"] * (1 - fw))], ignore_index=True)[["label", "group_id", "count"]]
+            rest = rows.iloc[0:0][["label", "count"]]
         else:
-            from .overlay import latam
-            origin = pd.Series(latam().get(iso3, (0, {"seu.spanish": 1.0}))[1])
-            if m == "latam_split" and iso3 in _latam_selfid():
-                w, mz = _latam_selfid()[iso3]
-                fw = w / (w + mz) if w + mz > 0 else 1.0
-                add_w, _ = _spread(rows[["label", "count"]].assign(count=rows["count"] * fw), empty, origin, leaf + ":white")
-                add_m = rows[["label", "count"]].assign(group_id=rule["target"], count=rows["count"] * (1 - fw))
-                add, rest = pd.concat([add_w, add_m[["label", "group_id", "count"]]], ignore_index=True), rows.iloc[0:0][["label", "count"]]
-            else:
-                add, rest = _spread(rows[["label", "count"]], empty, origin, leaf)
+            add, rest = rows[["label", "count"]].assign(group_id=leaf)[["label", "group_id", "count"]], rows.iloc[0:0][["label", "count"]]
         info[f"settler:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())
         new_parts.append(add)
 

@@ -1,0 +1,9 @@
+group_id,share,source,year
+edn.falkland_islander,0.451343,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021
+nwe.english,0.319306,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021
+mix.saint_helenian,0.094066,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021
+aun.filipino_unspecified,0.048327,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021
+unk.no_response,0.030000,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%: other identities (ESTIMATE 3%)",2021
+mix.mestizo_chl,0.022783,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021
+seu.white_chl,0.018641,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021
+bnt.zimbabwean_unspecified,0.015534,"Falkland Islands Government, Census 2021, national identity (multiple answers; normalised): Falkland Islander 52.3%, British 37.0%, St Helenian 10.9%, Filipino 5.6%, Chilean 4.8%, Zimbabwean 1.8%",2021

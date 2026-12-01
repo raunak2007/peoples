@@ -26,3 +26,7 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 - Largest groups, source share vs built share (%): `nwe.austrian` 79.42 / 79.27; `nwe.german_people` 2.62 / 2.64; `eeu.serb` 2.21 / 2.23; `iac.turkish` 1.55 / 1.56; `eeu.romanian` 1.46 / 1.46; `eeu.hungarian_people` 1.12 / 1.13; `eeu.bosniak` 1.1 / 1.11; `eeu.croat` 0.93 / 0.94.
 - Largest differences (source vs built, %): `nwe.austrian` 79.42 / 79.27; `eeu.serb` 2.21 / 2.23; `nwe.german_people` 2.62 / 2.64. All within 1 percentage point.
 - still_unlabelled_pop: 2237.14111328125; units without cells: 12; counts for unknown units: None; population given the national mix: None; unmatched source units: n/a.
+
+## Audit 5 (1 Dec 2026)
+
+`crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Proposed override AUT/RUS (Chechen 0.5, from ÖIF and press estimates of 30,000-35,000 Chechens) is included in the non-EU birthplace group.

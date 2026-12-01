@@ -22,3 +22,27 @@ Confidence: high (Samoan, Filipino), low (small groups). Rows marked 'estimate' 
 | nwe.irish | 0.76 | pma.itaukei | 0.82 |
 | eas.korean_people | 0.67 | unk.other_unspecified | 0.77 |
 | mix.mestizo_mex | 0.67 | eas.korean_people | 0.64 |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: 'Two or more races' 2,192 is kept as `mix.unspecified` (census mixed categories are kept, and the US adapter maps Multiracial to `mix.unspecified`) instead of the estimated split.
+
+Confidence: high. Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- US Census Bureau, 2020 Island Areas press release, American Samoa: https://www.census.gov/newsroom/press-releases/2022/2020-island-areas-american-samoa.html
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.samoan | 87.18 | aun.samoan | 83.25 |
+| aun.tongan | 3.82 | mix.unspecified | 4.41 |
+| eas.han.unspecified | 1.63 | aun.tongan | 3.81 |
+| aun.tagalog | 1.51 | aun.filipino_unspecified | 3.42 |
+| pma.itaukei | 0.82 | eas.han.unspecified | 1.19 |
+| aun.cebuano | 0.65 | edn.white_usa | 0.89 |
+| aun.hiligaynon | 0.65 | pma.itaukei | 0.82 |
+| eas.korean_people | 0.64 | unk.other_unspecified | 0.77 |

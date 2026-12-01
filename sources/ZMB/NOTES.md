@@ -51,3 +51,15 @@ Sala -> bnt.lenje; Gowa -> bnt.tonga_zambezi; Yombe -> bnt.tumbuka; Chikunda, Ta
 Built shares match the grid-weighted survey within 0.2 points; against the survey's weights Bemba is 22.2% vs 24.2% (the grid gives
 Lusaka, Southern and Western provinces more people). 2010 census for comparison: Bemba 21.0%, Tonga 13.6%, Chewa 7.4%, Lozi 5.7%.
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- The 2022 census published ethnicity (Zambia Statistics Agency, Ethnicity Descriptive Tables, Table C3.0,
+  18,340,343 people, 73 groups; downloaded and read). Bwile (105,417, 0.57%) and Chishinga (62,533) pass the
+  threshold for a leaf: survey codes 17 and 6 now map to proposed leaves `bnt.bwile` and `bnt.chishinga` instead
+  of `bnt.other_luba_lunda`. The other small census groups (Ambo, Chikunda, Gowa, Kabende, Kwangwa, Makoma, Mashi,
+  Ngumbo, Nyengo, Sala, Shila, Swaka, Unga) are under 0.5% and 50,000 and keep their current mappings.
+- National totals still come from the survey (e.g. Bemba 22.2% vs census 25.4%, Aushi 1.79% vs 0.87%). Each
+  survey code is one census group, so census fitting (`census_fit=True` with a national_targets.csv built from
+  Table C3.0) would fix them; that is a code change, proposed in taxonomy/proposed/africa_notes.md.

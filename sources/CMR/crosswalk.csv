@@ -29,7 +29,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 188,ghomala-cent,bnt.bamileke,1,self_id,medium,
 229,yambassa,bnt.other_northwest,1,self_id,low,
 54,mousgoum,waf.musgum,1,self_id,medium,
-216,mbo,bnt.other_northwest,1,self_id,low,
+216,mbo,bnt.mbo,1,self_id,medium,proposed leaf bnt.mbo (audit 5)
 102,mboum,waf.mbum,1,self_id,medium,
 55,sara / laka,nsa.sara,1,self_id,medium,
 5,kanuri,nsa.kanuri,1,self_id,medium,

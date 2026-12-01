@@ -52,6 +52,14 @@ DRUZE = {"Daliyat Al-Karmel": 0.98, "Isifya": 0.70, "Yirka": 0.98, "Julis": 0.98
 
 def run():
     from pipeline.build import AdapterResult
+    from pipeline import isr_pse
+    if isr_pse.available():           # D-043: CBS 2022 statistical areas (neighbourhood level)
+        units, counts = isr_pse.units("ISR")
+        units = units.assign(admin_level=5, source_pop=units["pop"]).drop(columns="pop")
+        counts = counts.assign(basis="official_category", confidence="medium", source_id=SOURCE_ID, year=2025)
+        meta = {"sources": ["CBS Census 2022 by statistical area (religion fitted to locality totals), 2025 locality populations",
+                            "CBS statistical-area polygons 2022"], "unit_level": f"statistical area ({len(units)})"}
+        return AdapterResult(counts=counts, units=units, meta=meta)
     from pipeline import cells as C
     d = localities()
     pts = gpd.GeoSeries(gpd.points_from_xy(d.x, d.y), crs=2039).to_crs(4326)

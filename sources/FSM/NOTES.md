@@ -22,3 +22,27 @@ Confidence: high. Rows marked 'estimate' in `source` are not from a published ta
 | seu.spanish | 1.17 | aun.yap_outer_islander | 5.32 |
 | pma.itaukei | 0.83 | aun.outlier_polynesian | 1.49 |
 | sas.indo_fijian | 0.53 | aun.filipino_unspecified | 0.91 |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: Mortlockese (2,753) moved from Other Micronesian to the proposed leaf `aun.mortlockese`. Placement by state (Chuukese in Chuuk etc.) still needs regional targets (see audit 5 notes).
+
+Confidence: high. Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- FSM Division of Statistics, 2010 Census, Table 2: https://pacificweb.org/DOCS/fsm/census/html/FSM2010Education_files/sheet003.htm
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.chuukese | 43.38 | aun.chuukese | 43.37 |
+| aun.pohnpeian | 26.20 | aun.pohnpeian | 26.20 |
+| aun.other_micronesian | 7.48 | aun.kosraean | 6.74 |
+| aun.kosraean | 6.74 | aun.yapese | 6.57 |
+| aun.yapese | 6.57 | aun.yap_outer_islander | 5.32 |
+| aun.yap_outer_islander | 5.32 | aun.mortlockese | 5.22 |
+| aun.outlier_polynesian | 1.49 | aun.other_micronesian | 2.26 |
+| eas.han.unspecified | 0.67 | aun.outlier_polynesian | 1.49 |

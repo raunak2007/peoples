@@ -1,11 +1,13 @@
 group_id,share,source,year
 sas.indo_caribbean,0.276062,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Hindostaans 148,443",2012
-afd.maroon_unspecified,0.218642,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Marron 117,567",2012
 afd.surinamese_creole,0.157952,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Creool 84,933",2012
 aun.javanese,0.137573,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Javaans 73,975",2012
 mix.mixed_sur,0.134532,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Gemengd 72,340",2012
+afd.saamaka,0.112454,"ABS Suriname, Census 2012: Marron 117,567 (21.86%), split by R. Price (2018), ""Maroons in Guyane"", New West Indian Guide 92, table 1, residents of Suriname: Saamaka 70,000, Ndyuka 58,000, Matawai 8,100",2012
+afd.ndyuka,0.093176,"ABS Suriname, Census 2012: Marron 117,567 (21.86%), split by R. Price (2018), ""Maroons in Guyane"", New West Indian Guide 92, table 1, residents of Suriname: Saamaka 70,000, Ndyuka 58,000, Matawai 8,100",2012
 ind.inheemsen_sur,0.037834,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Inheems 20,344",2012
 eas.han.unspecified,0.014664,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Chinees 7,885",2012
 unk.foreign_unspecified,0.013327,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Anders 7,166 (largely Brazilians and Guyanese); filled from UN DESA 2024 stock by the build",2012
+afd.matawai,0.013012,"ABS Suriname, Census 2012: Marron 117,567 (21.86%), split by R. Price (2018), ""Maroons in Guyane"", New West Indian Guide 92, table 1, residents of Suriname: Saamaka 70,000, Ndyuka 58,000, Matawai 8,100",2012
 unk.no_response,0.006314,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Weet niet 1,805 + Geen antwoord 1,590",2012
 nwe.dutch_people,0.003100,"ABS Suriname, 8th Census 2012 (541,638), ethnic group, as tabulated in Wikipedia 'Demographics of Suriname': Blank 1,667 (mostly Dutch-descended Boeroes and Dutch)",2012

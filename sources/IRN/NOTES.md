@@ -23,3 +23,23 @@ Confidence: low.
 | mena.arab_irn | 2.90 | iac.lur | 4.04 |
 | iac.lur | 2.24 | unk.foreign_unspecified | 2.50 |
 | tms.turkmen | 2.00 | iac.baloch | 1.95 |
+
+## Audit 5 (2026-12-01)
+
+- Gilaki 3.0% and Mazandarani 3.0% (were 1.46% / 1.82%, a homeland-model split of CIA 'Persian 61%'), taken out of Persian. No census
+  asks language or ethnicity: Gilan and Mazandaran provinces hold 3.2% and 4.1% of the population (census 2016), the 1991
+  mother-tongue survey gave Gilaki+Mazandarani 7.2%, Mirshahidi (2016) Gilaki 3.6%, Mazandarani 3.0%. LOW CONFIDENCE.
+- Qashqai 0.5% (GAMAAN online survey Sept 2025, home language), taken from 'Other Oghuz Turkic'.
+Not done: naming the 0.85% 'Other Iranian ...' leaf (Talysh, Tat, Georgian ...) - only undated, uncited estimates exist.
+Placement (Kurds outside Kurdistan, Afghans on the Caspian) is listed in the proposals notes.
+
+### Before and after (audit 5)
+
+| Before (docs/compositions.csv) | % | After (national_targets.csv, before resolution of unk.* and national-origin leaves) | % |
+|---|---|---|---|
+| iac.persian_people | 56.18 | iac.persian_people | 53.48 |
+| iac.azerbaijani | 15.60 | iac.azerbaijani | 15.60 |
+| iac.kurd | 9.76 | iac.kurd | 9.75 |
+| iac.lur | 4.04 | iac.lur | 4.04 |
+| iac.baloch | 2.07 | iac.mazandarani | 3.00 |
+| mena.arab_irn | 1.95 | iac.gilaki | 3.00 |

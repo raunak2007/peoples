@@ -442,11 +442,12 @@ def white_hispanic(out: pd.DataFrame, pl: pd.DataFrame) -> pd.DataFrame:
     f = (hw / p["P2_2"].where(p["P2_2"] > 0)).clip(0, 1).fillna(0.0)
     m = out.code.astype(str).str.startswith("HISP|")
     fr = out.loc[m, "geo"].map(f).fillna(0.0).to_numpy()
-    moved = out.loc[m, ["geo"]].assign(count=out.loc[m, "count"].to_numpy() * fr)
+    moved = out.loc[m, ["geo", "code"]].assign(count=out.loc[m, "count"].to_numpy() * fr)
+    moved["code"] = "WHITE|" + moved["code"].astype(str).str[len("HISP|"):]      # White Mexican, White Cuban … (D-041)
     out = out.copy()
     out.loc[m, "count"] = out.loc[m, "count"].to_numpy() * (1 - fr)
-    add = moved.groupby("geo", as_index=False)["count"].sum().assign(code="WHITE_HISPANIC")
-    log.info("USA white Hispanic: %.0f people moved to WHITE_HISPANIC", add["count"].sum())
+    add = moved.groupby(["geo", "code"], as_index=False)["count"].sum()
+    log.info("USA white Hispanic: %.0f people moved to WHITE|<origin>", add["count"].sum())
     return pd.concat([out, add[add["count"] > 0][["geo", "code", "count"]]], ignore_index=True)
 
 

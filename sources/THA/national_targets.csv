@@ -1,0 +1,75 @@
+group_id,share,source,year
+msea.thai,0.346871,Central Thai: remainder (previous build 32.1%),2025
+msea.isan,0.249000,"Royal Thai Government report to CERD (CERD/C/THA/1-3, 2011), from the Mahidol University Ethnolinguistic Maps of Thailand: Lao/Isan 15.08M (24.9%), Khon Muang 6.0M (9.9%), Pak Tai 4.5M (7.5%), Khmer 1.4M (2.3%), Malay 0.9M (1.5%), as cited in Wikipedia 'Ethnic groups in Thailand': Lao/Isan 24.9%",2011
+eas.han.unspecified,0.117058,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.northern_thai,0.099000,"Royal Thai Government report to CERD (CERD/C/THA/1-3, 2011), from the Mahidol University Ethnolinguistic Maps of Thailand: Lao/Isan 15.08M (24.9%), Khon Muang 6.0M (9.9%), Pak Tai 4.5M (7.5%), Khmer 1.4M (2.3%), Malay 0.9M (1.5%), as cited in Wikipedia 'Ethnic groups in Thailand': Khon Muang 9.9%",2011
+msea.southern_thai,0.075000,"Royal Thai Government report to CERD (CERD/C/THA/1-3, 2011), from the Mahidol University Ethnolinguistic Maps of Thailand: Lao/Isan 15.08M (24.9%), Khon Muang 6.0M (9.9%), Pak Tai 4.5M (7.5%), Khmer 1.4M (2.3%), Malay 0.9M (1.5%), as cited in Wikipedia 'Ethnic groups in Thailand': Pak Tai 7.5%",2011
+msea.khmer,0.023000,"Royal Thai Government report to CERD (CERD/C/THA/1-3, 2011), from the Mahidol University Ethnolinguistic Maps of Thailand: Lao/Isan 15.08M (24.9%), Khon Muang 6.0M (9.9%), Pak Tai 4.5M (7.5%), Khmer 1.4M (2.3%), Malay 0.9M (1.5%), as cited in Wikipedia 'Ethnic groups in Thailand': Northern Khmer 2.3%",2011
+aun.malay,0.023000,"Royal Thai Government report to CERD (CERD/C/THA/1-3, 2011), from the Mahidol University Ethnolinguistic Maps of Thailand: Lao/Isan 15.08M (24.9%), Khon Muang 6.0M (9.9%), Pak Tai 4.5M (7.5%), Khmer 1.4M (2.3%), Malay 0.9M (1.5%), as cited in Wikipedia 'Ethnic groups in Thailand': Malay 0.9M (1.5%); 2010 census Malay/Yawi speakers about 2.3% (references disagree; upper value used, EPR had 5%)",2011
+tbu.bamar,0.016508,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.phu_tai,0.007837,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.shan,0.006861,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.karen,0.006230,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.kuy,0.006142,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.other,0.004614,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.lao,0.002267,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.mon,0.002049,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.hmong,0.001926,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+eas.japanese,0.001441,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.english,0.001201,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.lahu,0.001148,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.hani.akha,0.000827,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.khmu,0.000544,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.yao,0.000513,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.chin,0.000510,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.rakhine,0.000486,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.prai,0.000484,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.lisu,0.000463,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.german_people,0.000462,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.french_people,0.000383,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.hindi,0.000375,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.kachin,0.000364,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.viet,0.000294,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+eas.korean_people,0.000235,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.lawa,0.000227,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.palaung,0.000199,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.tai_dam,0.000166,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.rohingya,0.000158,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.scottish,0.000130,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.bru,0.000127,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.cham,0.000104,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.dai.tai_lue,0.000100,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.kayah,0.000097,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.irish,0.000094,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.tagalog,0.000091,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.katang,0.000091,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+mix.mestizo_mex,0.000089,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.bengali,0.000083,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+afd.african_american,0.000074,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.welsh,0.000073,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+afd.afro_caribbean,0.000066,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.marathi,0.000061,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.khun,0.000058,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+dsa.telugu,0.000052,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+dsa.tamil,0.000049,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+tbu.naga.unspecified,0.000049,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.white_nir,0.000047,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.bisaya,0.000047,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+seu.italian_people,0.000046,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+eeu.polish,0.000044,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.punjabi,0.000043,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.european_unspecified,0.000039,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.urdu,0.000038,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.bhojpuri,0.000036,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.gujarati,0.000035,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+nwe.british_unspecified,0.000035,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.gie_trieng,0.000032,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.ta_oi,0.000031,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.ilocano,0.000030,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+dsa.kannadiga,0.000029,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.cebuano,0.000027,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.hiligaynon,0.000024,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+msea.other_austroasiatic,0.000024,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+dsa.malayali,0.000022,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+sas.rajasthani,0.000020,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025
+aun.bikol,0.000020,"previous build (EPR 2021 sizes fitted to the GREG homeland map, docs/compositions.csv 1 Dec 2026) (unchanged share, incl. UN DESA 2024 migrants)",2025

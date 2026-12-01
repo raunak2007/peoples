@@ -1,0 +1,13 @@
+tier: 2
+title: "West Bank and Gaza 2026: Palestinian communities, settlements and East Jerusalem by neighbourhood, Gaza by displacement site"
+publisher: "OCHA oPt; PCBS; Israel CBS; Site Management Cluster / IOM; UNRWA; Peace Now"
+url: "https://data.humdata.org/group/pse"
+year: 2026
+licence: "OCHA/HDX CC BY / CC BY-IGO; CBS attribution; Peace Now, UNRWA and IOM layers: licence unstated (used as inputs, not republished)"
+category_basis: [modelled]
+unit_level: "Palestinian community (Voronoi), CBS statistical area, Gaza governorate west of the Yellow Line"
+known_problems:
+  - "Palestinian community populations are 2017 census figures grown by governorate to 2026, not 2026 counts."
+  - "Gaza: 1.82M people in 1,718 displacement sites (Aug 2026) placed within 300 m of each site; about 0.28M outside sites spread west of the Yellow Line (modelled). The Yellow Line is the May 2026 geometry."
+  - "East Jerusalem neighbourhoods and settlements from CBS 2022 statistical areas scaled to 2025; religion shares fitted from each area's main religion."
+stale: false

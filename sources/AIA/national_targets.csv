@@ -1,0 +1,12 @@
+group_id,share,source,year
+afd.anguillian,0.716318,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Black/African, remainder after immigrants",2011
+afd.kittitian,0.058183,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+mix.mestizo_dom,0.049000,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Hispanic, split by UN DESA 2024 stock of Hispanic origins",2011
+mix.mixed_caribbean,0.038000,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): mixed",2011
+edn.white_west_indian,0.032000,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): white",2011
+afd.jamaican,0.031228,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+afd.virgin_islander,0.021159,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+unk.no_response,0.018000,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): unknown",2011
+afd.montserratian,0.017946,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011
+sas.indo_caribbean,0.010000,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): east_indian",2011
+afd.afro_guyanese,0.008166,"Anguilla Statistics Department, 2011 Census (as given in CIA World Factbook; mixed 509 = 3.8% also in UNICEF 2017 p.17): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2011

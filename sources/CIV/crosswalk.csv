@@ -9,7 +9,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 115,bete,waf.bete,1,self_id,medium,
 133,gouro,waf.guro,1,self_id,medium,
 110,akye ou attie,waf.attie,1,self_id,medium,
-143,koyaka ou koyara,waf.other_mande,1,self_id,low,
+143,koyaka ou koyara,waf.koyaka,1,self_id,low,proposed leaf waf.koyaka (audit 5)
 134,guere,waf.krahn,1,self_id,medium,
 146,lobi,waf.lobi,1,self_id,medium,
 140,koulango,waf.kulango,1,self_id,medium,

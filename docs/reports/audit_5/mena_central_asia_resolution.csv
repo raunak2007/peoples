@@ -1,0 +1,212 @@
+iso3,group,auditor,action,file,note
+AFG,Afghan Arab,astra,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Arab 1% (Asia Foundation 2019 D-14, checked) added as existing leaf mena.central_asian_arab"
+AFG,Aimaq,fable,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Aimaq 4% -> 0.8% (Aimak/Temori/Jamshidi <0.5% each, Asia Foundation 2019); difference to Tajik"
+AFG,Aimaq,astra,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Aimaq 4% -> 0.8% (Aimak/Temori/Jamshidi <0.5% each, Asia Foundation 2019); difference to Tajik"
+AFG,Baloch,fable,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Baloch 2% -> 0.5% (Asia Foundation 2019 <0.5%, 2018 1%)"
+AFG,Baloch,astra,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Baloch 2% -> 0.5% (Asia Foundation 2019 <0.5%, 2018 1%)"
+AFG,Pashtun,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Kabul inside the 1960s Pashtun polygon; needs crosswalk/provincial split (notes section 4)
+AFG,"Pashtun (legend placement of Pashtun, Tajik, Baloch, Aimaq)",fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,legend/macro placement of the Iranian family is an owner decision (notes section 2)
+AFG,Sadat,astra,rejected,,"Sadat (Sayyids) are a religious-descent status across ethnic groups, mostly Persian-speaking, not a distinct ethnic group; their 1% counted with Tajik"
+AFG,Tajik,fable,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Tajik 27% -> 36.5% from The Asia Foundation 2019 appendix 2 (census-first rule: survey beats CIA estimate); Pashtun 42 -> 38.5, Hazara 9 -> 11, Uzbek 9 -> 8"
+AFG,Tajik,astra,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Tajik 27% -> 36.5% from The Asia Foundation 2019 appendix 2 (census-first rule: survey beats CIA estimate); Pashtun 42 -> 38.5, Hazara 9 -> 11, Uzbek 9 -> 8"
+AFG,Turkmen,fable,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Turkmen 3% -> 1.2% (Asia Foundation 2019: 1%, 2017-18: 2%)"
+AFG,Turkmen,astra,fixed,sources/AFG/national_targets.csv; sources/AFG/NOTES.md,"Turkmen 3% -> 1.2% (Asia Foundation 2019: 1%, 2017-18: 2%)"
+ARE,Emirati,fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,no federal citizenship figure; 1.31M citizens is an uncited estimate (notes section 5)
+ARE,English (British),fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"press/embassy estimates only; UN DESA stock kept (Chinese 0 is a UN-table gap, notes section 3)"
+ARE,"Han, sub-group not reported",fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"press/embassy estimates only; UN DESA stock kept (Chinese 0 is a UN-table gap, notes section 3)"
+ARE,Javanese (Indonesians),fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"press/embassy estimates only; UN DESA stock kept (Chinese 0 is a UN-table gap, notes section 3)"
+ARE,Nepali (all Nepali leaves),fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"press/embassy estimates only; UN DESA stock kept (Chinese 0 is a UN-table gap, notes section 3)"
+ARE,Persian (Iranian),fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,UN DESA table has no Iran row for the Gulf; supplement table proposed (notes section 3)
+ARM,Pontic Greek,fable,fixed,sources/ARM/national_targets.csv; sources/ARM/NOTES.md,"2022 census targets: Greeks 365 (0.012%) instead of 19,200 Pontic Greeks"
+ARM,Pontic Greek,astra,fixed,sources/ARM/national_targets.csv; sources/ARM/NOTES.md,"2022 census targets: Greeks 365 (0.012%) instead of 19,200 Pontic Greeks"
+AZE,Armenian,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"2019 census: Armenian 178 (0.002%); Karabakh Armenians left in 2023, no addition"
+AZE,Armenian,astra,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"2019 census: Armenian 178 (0.002%); Karabakh Armenians left in 2023, no addition"
+AZE,Avar,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"Avar 0.49% (48,636, census 2019)"
+AZE,Avar,astra,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"Avar 0.49% (48,636, census 2019)"
+AZE,Azerbaijani,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,Azerbaijani 94.82% (census 2019)
+AZE,Azerbaijani,astra,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,Azerbaijani 94.82% (census 2019)
+AZE,Meskhetian Turk,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"census Turks 30,516 -> existing leaf iac.meskhetian_turk"
+AZE,Russian,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"Russian 0.71%, Ukrainian 0.14% (census 2019)"
+AZE,Tat,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,Tat 3.05% -> 0.28% (census 2019)
+AZE,Tat,astra,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,Tat 3.05% -> 0.28% (census 2019)
+AZE,"Tatar, sub-group not reported",fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,Tatar 0.18% (census 2019)
+AZE,Tsakhur,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"Tsakhur 0.13% (census 'Sakhur' 13,361) with existing leaf iac.tsakhur"
+AZE,Tsakhur,astra,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"Tsakhur 0.13% (census 'Sakhur' 13,361) with existing leaf iac.tsakhur"
+AZE,Udi,fable,fixed,sources/AZE/national_targets.csv; sources/AZE/NOTES.md,"Udi 0.04% (3,540, census 2019)"
+BHR,"European, unspecified",fable,fixed,sources/BHR/crosswalk.csv; sources/BHR/NOTES.md,"European nationals split by UN DESA 2024 European origins (UK, France, Netherlands); Pakistanis already resolve via the BHR,PAK override; Iranians absent from the UN table (notes)"
+CYP,Bulgarian,fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Bulgarian 16,186 citizens (census 2021; ethnic-group table 16,579)"
+CYP,Bulgarian,astra,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Bulgarian 16,186 citizens (census 2021; ethnic-group table 16,579)"
+CYP,English,fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"British citizens 18,918 split English/Scottish/Welsh/NI; UK-born Cypriots now Greek Cypriot"
+CYP,Georgian,fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Georgian citizens 4,764 (Georgia-born Pontic Greeks counted with Cypriot/Greek citizens)"
+CYP,Greek,fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Greek citizens 43,438 (ethnic-group table 39,384)"
+CYP,Greek,astra,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Greek citizens 43,438 (ethnic-group table 39,384)"
+CYP,Greek Cypriot,fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,island built from census 2021 (south) + TRNC 2011 census (north): Greek Cypriot 69.5% -> 58.6%
+CYP,Romanian,fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Romanian 20,375 citizens (ethnic-group table 20,926)"
+CYP,Romanian,astra,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"Romanian 20,375 citizens (ethnic-group table 20,926)"
+CYP,Turkish Cypriot (with Turkish settlers),fable,fixed,sources/CYP/national_targets.csv; sources/CYP/NOTES.md,"north from the 2011 census (286,257; Hatay/PRIO 2017): Turkish Cypriot 12.5% + Turkish 10.0%; north 23.7% of the island (projections up to 34% noted)"
+DZA,"Amazigh, unspecified",fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"no census; total Amazigh matches estimates, no basis to reallocate the unnamed share"
+DZA,Chaoui,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Chaoui/Kabyle/Mozabite at national rate; homeland-map issue
+DZA,Moor (Bidhan),fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,relabel the Algerian Bidhan polygon as mena.sahrawi in the GREG crosswalk (shared seed file)
+DZA,Moor (Bidhan) [Sahrawi refugees],fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,Tindouf camps missing from the grid; place Sahrawi there (notes section 4)
+DZA,Sahrawi,astra,proposed,taxonomy/proposed/mena_central_asia_notes.md,"same as Bidhan rows: the 168,867 'Bidhan' are the Sahrawi refugees; crosswalk + grid fix"
+EGY,Copt,fable,fixed,sources/EGY/national_targets.csv; sources/EGY/NOTES.md,"Copt 8.9% -> 5.5% (censuses 1986/1996 5.7-5.9%, Pew ~5%); range 4.8-10.3% noted"
+EGY,Copt,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Copts by governorate needs a regional table
+EGY,Egyptian Bedouin,astra,fixed,sources/EGY/national_targets.csv; sources/EGY/NOTES.md,"existing leaf mena.egyptian.bedouin at ~1,000,000 (DFAT 2025)"
+EGY,"Egyptian, not further specified",fable,proposed,taxonomy/proposed/mena_central_asia_renames.csv,rename mena.egyptian.unspecified -> 'Egyptian'
+EGY,Nubian,fable,fixed,sources/EGY/national_targets.csv; sources/EGY/NOTES.md,"Nubian 300,000 (DFAT 2025 low end; range 0.3-5M noted)"
+EGY,Nubian,astra,fixed,sources/EGY/national_targets.csv; sources/EGY/NOTES.md,"Nubian 300,000 (DFAT 2025 low end; range 0.3-5M noted)"
+EGY,Other Central Sudanic peoples,fable,fixed,sources/EGY/national_targets.csv; sources/EGY/NOTES.md,Sudanese now split by Sudan's current targets: Other Central Sudanic 0.11% -> 0.002%
+EGY,Sudanese Arab,fable,fixed,sources/EGY/national_targets.csv; sources/EGY/NOTES.md,"Sudanese 1,000,000 (UNHCR 851,947 registered June 2026; government 1.5M arrivals); Sudanese Arab 0.21% -> 0.61%"
+GEO,Arab,astra,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Arab 12,533 (census 2024) as mena.arab_unspecified, resolved by origin"
+GEO,Indian,astra,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Indian 23,996 (census 2024) as sas.indian_unspecified"
+GEO,Kist,fable,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Kist 2.6% -> 5,697 (2014 census; 0.13%)"
+GEO,Kist,astra,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Kist 2.6% -> 5,697 (2014 census; 0.13%)"
+GEO,Russian,fable,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Russian 42,545 (2024) + Abkhazia 22,077 + S. Ossetia 610 = 1.5%"
+GEO,Yazidi,fable,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Yazidi 11,324 (census 2024)"
+GEO,Yazidi,astra,fixed,sources/GEO/national_targets.csv; sources/GEO/NOTES.md,"Yazidi 11,324 (census 2024)"
+IRN,Gilaki,fable,fixed,sources/IRN/national_targets.csv; sources/IRN/NOTES.md,Gilaki 1.46% -> 3.0% from Persian (low confidence; no census)
+IRN,"Hazara (Afghans: Hazara, Tajik, Pashtun, Uzbek)",fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Afghans by the 2016 census province table
+IRN,Kurd,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Kurds outside Kurdish provinces; homeland/IPF issue
+IRN,Mazandarani,fable,fixed,sources/IRN/national_targets.csv; sources/IRN/NOTES.md,Mazandarani 1.82% -> 3.0% from Persian (low confidence)
+IRN,"Other Iranian, Anatolian and Caucasus peoples",fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"only undated, uncited estimates for Talysh/Tat/Georgian in Iran"
+IRN,Other Oghuz Turkic,fable,fixed,sources/IRN/national_targets.csv; sources/IRN/NOTES.md,Qashqai 0.29% -> 0.5% (GAMAAN 2025) from Other Oghuz (0.37% -> 0.17%)
+IRQ,Afro-Iraqi,astra,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,"proposed new leaf mena.afro_iraqi at 0.5% (DFAT 0.2-2M; low end), low confidence"
+IRQ,Assyrian,fable,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md,"Assyrian 0.11% -> 140,000 (0.30%) of ~150,000 Christians (USCIRF 2026)"
+IRQ,Iraqi Turkmen,fable,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md,Iraqi Turkmen 1.0% -> 3.0% (range 2.7-9%; low confidence)
+IRQ,Kaka’i,astra,rejected,,Kaka'i (Yarsan) are a religious community whose members mostly identify ethnically as Kurds; kept inside Kurd
+IRQ,Kurd,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Erbil plain in the Arab polygon; crosswalk change
+IRQ,Sabean-Mandaean,astra,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md,"existing leaf mena.mandaean at 12,500 (State Dept IRF 2023: 10,000-15,000)"
+IRQ,Shabak,fable,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md,"existing leaf iac.shabak at 300,000 (0.64%; DFAT 250k, State Dept 350-400k)"
+IRQ,Shabak,astra,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md,"existing leaf iac.shabak at 300,000 (0.64%; DFAT 250k, State Dept 350-400k)"
+IRQ,Syrian,fable,fixed,sources/IRQ/national_targets.csv; sources/IRQ/NOTES.md,"Syria-born 258,068 now 90% Kurd / 10% Syrian Arab (Syrian 0.47% -> 0.06%)"
+IRQ,Yazidi,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Yazidis to Sinjar/Shekhan; crosswalk change
+ISR,Ashkenazi / Sephardi / Mizrahi Jewish (split within Israel),fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Jewish sub-groups and Jerusalem Arabs need locality/statistical-area data (adapter/overlay)
+ISR,"Ashkenazi Jewish (all Jewish leaves together: Ashkenazi, Sephardi, Mizrahi, Beta Israel, Bene Israel)",fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,overlay forces the absolute DellaPergola count onto a smaller grid; scale to grid share (code change)
+ISR,"Bukharan Jewish (also Mountain Jewish, Georgian Jewish)",fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,no CBS table by Jewish sub-group
+ISR,Chinese,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,"split FOREIGNERS by CBS table 2.41 (cbs.gov.il unreachable here, numbers not verified); proposed in notes"
+ISR,Eritrean,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,"split FOREIGNERS by CBS table 2.41 (cbs.gov.il unreachable here, numbers not verified); proposed in notes"
+ISR,Filipino,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,"split FOREIGNERS by CBS table 2.41 (cbs.gov.il unreachable here, numbers not verified); proposed in notes"
+ISR,"Foreign workers and asylum seekers (Thai, Filipino, Indian, Chinese, Sri Lankan, Moldovan, Eritrean)",fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,"split FOREIGNERS by CBS table 2.41 (cbs.gov.il unreachable here, numbers not verified); proposed in notes"
+ISR,Moroccan Arab,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,cause: FOREIGNERS resolved with the UN birthplace stock (mostly Jewish immigrants); fix by citizenship split (notes section 3)
+ISR,Negev Bedouin,astra,proposed,taxonomy/proposed/mena_central_asia_notes.md,Negev Bedouin by locality needs an adapter change and owner decision (CBS Arabs -> Palestinian)
+ISR,Russian,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,CBS 'others' are in the crosswalk (4.8%) but eaten by the Jewish overlay; overlay change proposed
+ISR,Sri Lankan,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,"split FOREIGNERS by CBS table 2.41 (cbs.gov.il unreachable here, numbers not verified); proposed in notes"
+ISR,Thai-origin diaspora,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,"split FOREIGNERS by CBS table 2.41 (cbs.gov.il unreachable here, numbers not verified); proposed in notes"
+JOR,Dom,fable,proposed,taxonomy/proposed/mena_central_asia_renames.csv,"rename eeu.romani -> 'Romani, Dom and Lom peoples'; top-level move is an owner decision (notes)"
+JOR,Palestinian,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,known_issues entry for the Palestinian-origin estimate (range 43-70% of citizens) proposed
+JOR,Syrian,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: governorate table and camps needed
+KAZ,Hui,fable,proposed,taxonomy/proposed/mena_central_asia_renames.csv,rename eas.hui -> 'Hui (Dungan)'
+KAZ,Hui,astra,proposed,taxonomy/proposed/mena_central_asia_renames.csv,rename eas.hui -> 'Hui (Dungan)'
+KGZ,Hui,astra,proposed,taxonomy/proposed/mena_central_asia_renames.csv,rename eas.hui -> 'Hui (Dungan)'
+KGZ,Uzbek,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Uzbeks by oblast (census 2022 regional table)
+KWT,"Egyptian, not further specified",astra,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Arab nationals split by PACI end-2024: Egyptians 657,280 (incl. 5.5% Copt) -> ~15.0% of the census-2021 total (was 18.5%)"
+KWT,"Egyptian, not further specified (+ Copt)",fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Arab nationals split by PACI end-2024: Egyptians 657,280 (incl. 5.5% Copt) -> ~15.0% of the census-2021 total (was 18.5%)"
+KWT,"European, unspecified",fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"European nationals split by UN DESA (UK, France, Netherlands); North Americans stay edn.unspecified"
+KWT,"Filipino (Tagalog, Bisaya, Ilocano ...)",fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Filipino 223,482 (PACI) -> ~4.0% (was 2.8%)"
+KWT,Kuwaiti,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,Kuwaiti share fixed by the census 2021 counts; PACI-register adapter needed
+KWT,Nepali,fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Nepalese 140,441 (PACI) -> ~2.5% (was 0.26%)"
+KWT,Persian (Iranian),fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,no Iran row in UN DESA or PACI top ten; only a 2015 embassy estimate
+KWT,Saudi,fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"GCC non-Kuwaitis (census 146,484) -> 97% Saudi (PACI 142,760): ~3.2% (was 0.06%)"
+KWT,Saudi,astra,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"GCC non-Kuwaitis (census 146,484) -> 97% Saudi (PACI 142,760): ~3.2% (was 0.06%)"
+KWT,"Sri Lankan (Sinhalese, Sri Lankan Tamil, Sri Lankan Moor)",fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Sri Lankan 170,251 (PACI) -> ~3.0% (was 0.7%)"
+KWT,"Sudanese (Sudanese Arab, Beja, Nuba, Fur ...)",fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,Sudanese now one Sudanese Arab row from UN DESA within Arab nationals: ~1.2% (was 2.1%)
+KWT,Syrian,fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Syrian 183,103 (PACI) -> ~4.2% of the census-2021 base (register 3.7%; was 1.3%)"
+KWT,Syrian,astra,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Syrian 183,103 (PACI) -> ~4.2% of the census-2021 base (register 3.7%; was 1.3%)"
+KWT,Yemeni,fable,fixed,sources/KWT/crosswalk.csv; sources/KWT/NOTES.md,"Yemeni 3.1% -> ~1.7% (UN DESA within the remaining Arab nationals); still likely high, noted"
+LBN,Bangladeshi,astra,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Bangladeshi 36,145 (IOM MPM 2023) as sas.bangladeshi_unspecified"
+LBN,Bengali (Bangladeshi workers),fable,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Bangladeshi 36,145 (IOM MPM 2023) as sas.bangladeshi_unspecified"
+LBN,Ethiopian,astra,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Ethiopian 58,772 (IOM MPM 2023) as horn.ethiopian_unspecified"
+LBN,"Ethiopian domestic workers (Oromo, Amhara)",fable,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Ethiopian 58,772 (IOM MPM 2023) as horn.ethiopian_unspecified"
+LBN,Filipino,astra,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Filipino 9,252 (IOM MPM 2023; 2026 round ~13,200 not verified)"
+LBN,Lebanese Shia / Sunni / Maronite / Druze / Greek Orthodox (all confessions),fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,per-district confession split needs electoral-roll data and an adapter
+LBN,Sudanese,fable,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Sudanese 14,613 (IOM MPM 2023)"
+LBN,Sudanese,astra,fixed,sources/LBN/national_targets.csv; sources/LBN/NOTES.md,"Sudanese 14,613 (IOM MPM 2023)"
+LBY,"Chadian (Toubou, Arab, Sara, Zaghawa)",fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,"Chadians 9% of 928,839 migrants (IOM DTM R59) as nsa.chadian_unspecified"
+LBY,"Egyptian, not further specified (+ Copt)",fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,Egyptians 20% of migrants -> 2.5% (was 0.4%)
+LBY,Iraqi Arab,fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,Iraqi UN-stock relic removed (migrants now from IOM DTM)
+LBY,Nafusi,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Nafusi spread nationwide; polygon check
+LBY,"Nigerien (Hausa, Zarma, Tuareg, Toubou)",fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,Nigeriens 19% of migrants (2.4%) as waf.nigerien_unspecified
+LBY,Palestinian,fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,"Palestinian 4.1% -> 50,000 (0.68%; pre-2011 50-70k)"
+LBY,Palestinian,astra,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,"Palestinian 4.1% -> 50,000 (0.68%; pre-2011 50-70k)"
+LBY,Saudi,fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,Saudi UN-stock relic removed
+LBY,Somali,fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,"Somali 1.6% -> ~0 (IOM 2024: 1,450; not in R59 top five)"
+LBY,Somali,astra,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,"Somali 1.6% -> ~0 (IOM 2024: 1,450; not in R59 top five)"
+LBY,Sudanese Arab (all Sudanese leaves),fable,fixed,sources/LBY/national_targets.csv; sources/LBY/NOTES.md,Sudanese 36% of migrants -> 4.5% (was 0.55%)
+LBY,Tuareg,fable,rejected,,"no census; the cited range (17,000-250,000) is from memory and EPR gives 5%; Tuareg kept at the EPR size (4.3%)"
+MAR,"Amazigh, unspecified",fable,fixed,sources/MAR/national_targets.csv; sources/MAR/NOTES.md,"'Amazigh, unspecified' 13.3% removed (no census basis); RGPH 2024 languages used"
+MAR,Central Atlas Amazigh,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Central Atlas polygon over Marrakech; RGPH regional table
+MAR,Moroccan Arab,fable,fixed,sources/MAR/national_targets.csv; sources/MAR/NOTES.md,Moroccan Arab 59.1% -> 74.4% (RGPH 2024 Arabic-only 75.2% less Sahrawi and foreigners)
+MAR,Moroccan Arab,astra,fixed,sources/MAR/national_targets.csv; sources/MAR/NOTES.md,census (RGPH 2024 language) preferred over Afrobarometer; survey range 45.6-68.4% noted in NOTES
+MAR,Sahrawi,fable,fixed,sources/MAR/national_targets.csv; sources/MAR/NOTES.md,"Sahrawi 1.6% -> 0.4% (Hassaniya 0.8% nationally, half in ESH)"
+MAR,Shilha,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Shilha by region from the RGPH table
+OMN,Baloch,astra,fixed,sources/OMN/national_targets.csv; sources/OMN/NOTES.md,"Omani Baluch 6.5% (Peterson 205-245k on 2010 base, scaled; low confidence)"
+OMN,Bengali,fable,fixed,sources/OMN/national_targets.csv; sources/OMN/NOTES.md,"Bengali 16.7% -> Bangladeshi 12.0% (NCSI workforce May 2025: 623,186)"
+OMN,"Bhil, Gond and other Adivasi groups",fable,fixed,sources/OMN/national_targets.csv; sources/OMN/NOTES.md,"India now a national-origin leaf resolved with the OMN,IND Gulf override; Adivasi relics gone"
+OMN,Malayali,fable,fixed,sources/OMN/national_targets.csv; sources/OMN/NOTES.md,"Malayali via OMN,IND override (~20% of Indians, ~3% of Oman; KMS 2023 137,874)"
+OMN,Malayali,astra,fixed,sources/OMN/national_targets.csv; sources/OMN/NOTES.md,"Malayali via OMN,IND override (~20% of Indians, ~3% of Oman; KMS 2023 137,874)"
+OMN,Shahri (Jibbali),astra,rejected,,"Shahri/Jibbali 20,000-30,000: below the 50,000 / 0.5% threshold for a new leaf"
+PSE,Ashkenazi Jewish,astra,proposed,taxonomy/proposed/mena_central_asia_notes.md,Jewish overlay must be limited to the West Bank (code change in pipeline/overlay.py)
+PSE,Beta Israel,astra,proposed,taxonomy/proposed/mena_central_asia_notes.md,Jewish overlay must be limited to the West Bank (code change in pipeline/overlay.py)
+PSE,"Egyptian, not further specified",fable,proposed,taxonomy/proposed/mena_central_asia_overrides.csv,"PSE,JOR/EGY/SYR/LBN/YEM/TUN/IRQ -> Palestinian overrides"
+PSE,Jewish settlers (Ashkenazi + Sephardi + Mizrahi + Beta Israel),fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,settler placement by CBS Judea and Samaria localities (adapter/overlay change)
+PSE,Mizrahi Jewish,astra,proposed,taxonomy/proposed/mena_central_asia_notes.md,Jewish overlay must be limited to the West Bank (code change in pipeline/overlay.py)
+PSE,Palestinian Bedouin,astra,rejected,,"40,000 West Bank Bedouin: below the 50,000 / 0.5% threshold for a new leaf"
+PSE,Sephardi Jewish,astra,proposed,taxonomy/proposed/mena_central_asia_notes.md,Jewish overlay must be limited to the West Bank (code change in pipeline/overlay.py)
+QAT,Nepali (all Nepali leaves),fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,Nepal government figure not re-opened; UN DESA stock kept
+SAU,Copt,fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,no data on the religion of Gulf migrants; an override would need a citation
+SAU,Druze,fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,no data on the religion of Gulf migrants; an override would need a citation
+SDN,Beja,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: SDN polygons/crosswalk check
+SDN,Nuba,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: SDN polygons/crosswalk check
+SYR,Alawite,astra,fixed,sources/SYR/national_targets.csv; sources/SYR/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,"proposed new leaf mena.syrian_alawite at 9% (EUAA 2025: ~1.7M, 9%)"
+SYR,Armenian,fable,fixed,sources/SYR/national_targets.csv; sources/SYR/NOTES.md,"Armenian 0.97% -> 50,000 (0.2%); rest of EPR 'Christians' to Syrian"
+SYR,Druze,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Druze polygon in the crosswalk (Jabal al-Druze)
+SYR,Iraqi Arab,fable,fixed,sources/SYR/national_targets.csv; sources/SYR/NOTES.md,"Iraqi 0.68% -> 17,500 (0.07%, UNHCR registered ~15-20k, low confidence)"
+SYR,Syrian,fable,fixed,sources/SYR/national_targets.csv; sources/SYR/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,Alawites split out (9%); Christians/Ismailis stay in 'Syrian' (no figures)
+TJK,Tajik,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,legend/macro placement of the Iranian family is an owner decision
+TUN,Amazigh (Tunisian Berber),fable,deferred,taxonomy/proposed/mena_central_asia_notes.md,no census or survey figure for Tunisian Amazigh speakers
+TUR,"Afghan (Hazara, Uzbek, Tajik, Pashtun)",fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"foreign residents added (TurkStat 2024 register): Afghans 139,251 as iac.afghan_unspecified"
+TUR,Armenian,fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Armenians 60,000 (Netherlands MFA COI 2025, MRG: 50-70k) from KONDA 'others'"
+TUR,Armenian,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Armenians 60,000 (Netherlands MFA COI 2025, MRG: 50-70k) from KONDA 'others'"
+TUR,Azerbaijan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Azerbaijan citizens 80,133 (TurkStat 2024) with Azerbaijan's census mix"
+TUR,Azerbaijani (Azerbaijan nationals),fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Azerbaijan citizens 80,133 (TurkStat 2024) with Azerbaijan's census mix"
+TUR,Bosniak,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,1-3M by descent; no self-identification count to allocate exclusive dots
+TUR,Crimean Tatar,astra,deferred,taxonomy/proposed/mena_central_asia_notes.md,1-5M by descent; no self-identification count
+TUR,Egyptian-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Indonesian-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,"Iranian (Persian, Azerbaijani)",fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Iran citizens 95,924 (TurkStat 2024) as iac.iranian_unspecified"
+TUR,"Iraqi (Iraqi Arab, Iraqi Turkmen, Kurd)",fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Iraq citizens 177,988 (TurkStat 2024) with Iraq's new mix"
+TUR,Jordanian-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Kazakhstan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Kurd,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: uniform Kurdish layer; regional table needed
+TUR,Kyrgyzstan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Libyan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Moroccan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Pakistani-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Palestinian,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Russia-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Russian,fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Russia citizens 85,752 (TurkStat 2024)"
+TUR,Somali-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Syrian,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Syrians by the PMM province table
+TUR,Turkmenistan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Ukraine-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Ukrainian,fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Ukraine citizens 35,446 (TurkStat 2024)"
+TUR,Uyghur,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Uyghurs 52,500 (Netherlands MFA COI 2025: 50-55k) from KONDA 'others'"
+TUR,"Uzbek, Turkmen, Kazakh and Kyrgyz migrants",fable,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"Turkmenistan 113,762, Uzbekistan 59,132, Kazakhstan 44,445, Kyrgyzstan 23,802 citizens (TurkStat 2024)"
+TUR,Uzbekistan-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+TUR,Yemeni-origin diaspora,astra,fixed,sources/TUR/national_targets.csv; sources/TUR/NOTES.md,"added from the TurkStat 31 Dec 2024 register (Eurostat migr_pop1ctz), each citizenship with its origin's mix"
+UZB,Armenian,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+UZB,Azerbaijani,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+UZB,Belarusian,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+UZB,Korean,fable,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"Koreans ~0.2% (~76,000) as share of the 2026 census residual; 2023 count 172,934 is an upper bound (low confidence)"
+UZB,Korean (Koryo-saram),astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"Koreans ~0.2% (~76,000) as share of the 2026 census residual; 2023 count 172,934 is an upper bound (low confidence)"
+UZB,Meskhetian Turk,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+UZB,Roma,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+UZB,Tajik,fable,proposed,taxonomy/proposed/mena_central_asia_notes.md,placement: Tajiks in Samarkand/Bukhara; regional census table needed
+UZB,Tatar,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+UZB,Ukrainian,astra,fixed,sources/UZB/national_targets.csv; sources/UZB/NOTES.md,"census residual 'other' (300,010) split by the 2023 counts, scaled to 90% of it (low confidence; 2023 counts are twice the residual)"
+YEM,Mehri and Soqotri,fable,fixed,sources/YEM/national_targets.csv; sources/YEM/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,"Mahri 0.2% (existing leaf mena.mahri) and Soqotri 50,000 (proposed leaf mena.soqotri)"
+YEM,Muhamasheen,astra,fixed,sources/YEM/national_targets.csv; sources/YEM/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,"proposed leaf mena.muhamasheen at 500,000 (UNHCR 0.5-3.5M; low end)"
+YEM,Muhamasheen (Al-Akhdam),fable,fixed,sources/YEM/national_targets.csv; sources/YEM/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,"proposed leaf mena.muhamasheen at 500,000 (UNHCR 0.5-3.5M; low end)"
+YEM,Oromo,fable,fixed,sources/YEM/national_targets.csv; sources/YEM/NOTES.md,"Ethiopians 70,000 (IOM DTM ~55,500 + refugees), above Somalis"
+YEM,Somali,fable,fixed,sources/YEM/national_targets.csv; sources/YEM/NOTES.md,"Somali 0.7% -> 45,000 (0.11%; UNHCR 61,240 refugees, mainly Somali/Ethiopian)"
+YEM,Soqotri,astra,fixed,sources/YEM/national_targets.csv; sources/YEM/NOTES.md; taxonomy/proposed/mena_central_asia_new_leaves.csv,"proposed leaf mena.soqotri at 50,000"

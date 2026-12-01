@@ -22,10 +22,10 @@ source_code,source_label,group_id,share,basis,confidence,note
 13,sara (ngambaye/sara madjin-gaye/mbaye),nsa.sara,1,self_id,medium,
 14,peul / foulbé / bodoré,waf.fula,1,self_id,medium,
 15,tama / assongori / mararit,nsa.tama,1,self_id,medium,
-16,gabri / kabalaye / nangtchéré / soumraye,waf.other_chadic,1,self_id,medium,East Chadic peoples of Tandjilé
-17,marba / lélé / mesmé,waf.other_chadic,1,self_id,medium,Chadic peoples of Tandjilé and Mayo-Kebbi
-18,mesmedjé / massalat / kadjaksé,nsa.other_sudanic_other,1,self_id,low,
-19,karo / zimé / pévé,waf.other_chadic,1,self_id,medium,
+16,gabri / kabalaye / nangtchéré / soumraye,waf.nancere,1,self_id,medium,proposed leaf waf.nancere (audit 5); within: Tandjilé
+17,marba / lélé / mesmé,waf.marba,1,self_id,medium,proposed leaf waf.marba (audit 5); within: Tandjilé|Mayo-Kebbi-Est
+18,mesmedjé / massalat / kadjaksé,nsa.mesmedje,1,self_id,low,proposed leaf nsa.mesmedje (audit 5); within: Batha|Ouaddaï
+19,karo / zimé / pévé,waf.zime,1,self_id,medium,proposed leaf waf.zime (audit 5); within: Mayo-Kebbi-Ouest
 20,other chad ethnic (achit/banda/kim),waf.other_chadic,0.4,self_id,low,Kim and others; within: Mayo-Kebbi-Est|Tandjilé|Chari-Baguirmi
 20,other chad ethnic (achit/banda/kim),waf.banda,0.2,self_id,low,within: Moyen-Chari|Salamat|Mandoul
 20,other chad ethnic (achit/banda/kim),unk.other_unspecified,0.4,residual,low,

@@ -1,0 +1,13 @@
+group_id,share,source,year
+sas.indo_caribbean,0.346488,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): East Indian 35.43%; scaled by 0.9771 for post-census Venezuelans",2011
+afd.afro_trinidadian,0.334372,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): African 34.22%; scaled by 0.9771 for post-census Venezuelans",2011
+mix.mixed_tto,0.148132,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): Mixed-other 15.16%; scaled by 0.9771 for post-census Venezuelans",2011
+mix.dougla,0.074848,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): Mixed African/East Indian 7.66%; scaled by 0.9771 for post-census Venezuelans",2011
+unk.no_response,0.062145,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): other 0.13% and not stated 6.23%; scaled by 0.9771 for post-census Venezuelans",2011
+mix.moreno_ven,0.011948,"UN DESA 2024 Venezuela-born (34,543; post-census arrivals) x INE Venezuela 2011 mix excl. Indigenous",2011
+edn.blanco_ven,0.010095,as above,2011
+edn.white_west_indian,0.006351,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): European incl. Portuguese 8,669 (0.65%); scaled by 0.9771 for post-census Venezuelans",2011
+eas.han.unspecified,0.002931,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): Chinese 0.30%; scaled by 0.9771 for post-census Venezuelans",2011
+ind.other_isthmo_caribbean,0.001075,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): Indigenous 0.11%; scaled by 0.9771 for post-census Venezuelans",2011
+afd.afro_venezuelan,0.000833,as above,2011
+mena.lebanese.unspecified,0.000782,"CSO Trinidad and Tobago, 2011 Population and Housing Census Demographic Report (chart 1.10): Syrian/Lebanese 0.08%; scaled by 0.9771 for post-census Venezuelans",2011

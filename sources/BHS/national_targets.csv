@@ -1,0 +1,11 @@
+group_id,share,source,year
+afd.bahamian,0.806102,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, remainder after immigrants",2010
+afd.haitian,0.074509,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+edn.white_west_indian,0.047000,"Bahamas Department of Statistics, 2010 Census of Population and Housing: white",2010
+unk.no_response,0.026000,"Bahamas Department of Statistics, 2010 Census of Population and Housing: unknown",2010
+mix.mixed_caribbean,0.021000,"Bahamas Department of Statistics, 2010 Census of Population and Housing: mixed",2010
+afd.jamaican,0.019483,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.turks_caicos,0.003813,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.afro_guyanese,0.001102,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.barbadian,0.000616,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.afro_trinidadian,0.000376,"Bahamas Department of Statistics, 2010 Census of Population and Housing: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010

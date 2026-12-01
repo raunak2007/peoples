@@ -1,17 +1,37 @@
 source_code,source_label,group_id,share,basis,confidence,note
-1,afrikaans,mix.coloured,0.45,language,low,"Afrikaans home language: Coloured, Afrikaner and Baster (approximate split); within: Khomas|Erongo|Hardap|Karas|Otjozondjupa|Omaheke"
-1,afrikaans,edn.afrikaner,0.35,language,low,within: Khomas|Erongo|Hardap|Karas|Otjozondjupa|Omaheke|Oshana
-1,afrikaans,mix.baster,0.2,language,low,within: Hardap|Khomas
-2,damara/nama,ksf.damara,0.55,language,low,Khoekhoegowab speakers (approximate split); by homeland
-2,damara/nama,ksf.nama,0.45,language,low,by homeland
+1,afrikaans,mix.coloured,0.243188,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Coloured 62,226; within: Khomas|Erongo|Hardap|Karas|Otjozondjupa|Omaheke"
+1,afrikaans,mix.baster,0.178324,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Baster 45,629; within: Hardap|Khomas"
+1,afrikaans,edn.afrikaner,0.126091,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): White 53,773, of whom about 60% Afrikaans-speaking (judgement; the census does not split whites); within: Khomas|Erongo|Hardap|Karas|Otjozondjupa|Omaheke|Oshana"
+1,afrikaans,ksf.san,0.059060,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): San 71,201 (2.36%) exceed San-language (0.8%) and Khoekhoe-speaking Hai//om (0.6%) speakers; 0.5% of the population taken as Afrikaans-speaking San (judgement); within: Omaheke|Otjozondjupa"
+1,afrikaans,unk.other_unspecified,0.393337,language,low,"Afrikaans home-language speakers beyond the census Coloured, Baster and Afrikaans-speaking White counts: ethnicity not known, resolved to the unit's composition"
+2,damara/nama,ksf.damara,0.625867,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Damara (all named Damara communities + n.e.c.) 219,203"
+2,damara/nama,ksf.nama,0.320227,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Nama (all named Nama communities + n.e.c.) 112,156"
+2,damara/nama,ksf.san,0.053906,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Hai//om 18,880 (Khoekhoegowab-speaking San); within: Oshikoto|Kunene|Otjozondjupa|Oshana"
 3,english,unk.other_unspecified,1,residual,low,English home language: no ethnic language; resolved to the unit's composition
-4,herero,bnt.herero,0.9,language,medium,Otjiherero (approximate split with Himba)
-4,herero,bnt.himba,0.1,language,low,within: Kunene|Cunene
-5,kwangali,bnt.kavango,1,language,medium,Rukavango languages
-6,lozi,bnt.lozi,0.4,language,low,"Silozi, the Zambezi region's lingua franca (Lozi, Mafwe, Subiya, Yeyi; approximate split); within: Caprivi|Khomas"
-6,lozi,bnt.mafwe,0.3,language,low,within: Caprivi
-6,lozi,bnt.subiya,0.2,language,low,within: Caprivi
-6,lozi,bnt.yeyi,0.1,language,low,within: Caprivi
-7,oshiwambo,bnt.ovambo,1,language,medium,
+4,herero,bnt.herero,0.703668,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Ovaherero, Ovambanderu and small Herero communities 206,118"
+4,herero,bnt.himba,0.242064,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Ovahimba 35,221 + Ovadhimba/Ovazemba 35,684 (Zemba is an alt name of Himba); within: Kunene|Cunene"
+4,herero,bnt.nyaneka,0.054268,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Ovankumbi 15,896 (Nkhumbi, Nyaneka-Humbe group); within: Kunene|Omusati"
+5,kwangali,bnt.kavango,0.264517,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Vambunza 5,426 + Vasambyu 13,499 + Vakavango n.e.c. 81,646"
+5,kwangali,bnt.kwangali,0.388291,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Vakwangali 147,631 (proposed leaf); within: Kavango"
+5,kwangali,bnt.gciriku,0.132899,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Vagciriku 50,529 (proposed leaf); within: Kavango"
+5,kwangali,bnt.mbukushu,0.135247,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Hambukushu 51,422"
+5,kwangali,bnt.ngangela,0.079046,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Nyemba 30,054 (Ngangela group; Nyemba is an alt name of Ngangela); within: Kavango"
+6,lozi,bnt.subiya,0.490591,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Masubia 62,590; within: Caprivi"
+6,lozi,bnt.mafwe,0.340160,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Mafwe 43,398; within: Caprivi"
+6,lozi,bnt.yeyi,0.073757,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Mayeyi 9,410; within: Caprivi"
+6,lozi,bnt.lozi,0.095492,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Matotela 12,183 (Lozi-related; the census lists no Lozi as such); within: Caprivi|Khomas"
+7,oshiwambo,bnt.kwanyama,0.467532,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aakwanyama 712,165 (proposed leaf); within: Ohangwena|Khomas|Erongo|Oshana"
+7,oshiwambo,bnt.ndonga,0.204309,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aandonga 311,211 (proposed leaf); within: Oshikoto|Oshana|Khomas|Erongo"
+7,oshiwambo,bnt.kwambi,0.104837,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aakwambi 159,692 (proposed leaf); within: Oshana|Omusati|Khomas"
+7,oshiwambo,bnt.mbalantu,0.055103,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aambalantu 83,935 (proposed leaf); within: Omusati|Khomas"
+7,oshiwambo,bnt.ngandjera,0.050450,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aangandjera 76,847 (proposed leaf); within: Omusati|Khomas"
+7,oshiwambo,bnt.mbadja,0.038893,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aambadja 59,243 (proposed leaf); within: Omusati|Ohangwena"
+7,oshiwambo,bnt.kwaluudhi,0.031149,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aakwaluudhi 47,447 (proposed leaf); within: Omusati"
+7,oshiwambo,bnt.kolonkadhi,0.019671,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aakolonkadhi 29,963 (proposed leaf); within: Omusati"
+7,oshiwambo,bnt.ovambo,0.028056,language,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Aawambo n.e.c. 42,736"
 8,san,ksf.san,1,language,medium,
-96,other,unk.other_unspecified,1,residual,low,"other languages (German, Setswana, Portuguese, other African)"
+96,other,bnt.tswana,0.085338,residual,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Tswana 10,967; within: Omaheke|Khomas"
+96,other,nwe.german_people,0.105833,residual,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): White 53,773 less the Afrikaans-speaking 60%; about 0.45% German-speaking (judgement; census 2011: German main household language about 0.9% of households); within: Khomas|Erongo|Otjozondjupa"
+96,other,bnt.chokwe,0.048384,residual,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Chokwe 6,218; within: Caprivi|Kavango"
+96,other,unk.foreign_unspecified,0.571820,residual,low,"NSA 2023 Population and Housing Census, ethnic group (UN Demographic Yearbook table 26): Other African 73,486 (resolved to UN DESA migrants by origin)"
+96,other,unk.other_unspecified,0.188625,residual,low,"other languages not attributed (Portuguese, other)"

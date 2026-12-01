@@ -22,3 +22,23 @@ Confidence: low-medium.
 | mena.lebanese.maronite | 12.27 | mena.lebanese.maronite | 13.05 |
 | mena.syrian | 11.37 | mena.lebanese.greek_orthodox | 6.20 |
 | mena.druze | 5.00 | mena.druze | 4.48 |
+
+## Audit 5 (2026-12-01): migrant workers added
+
+IOM Lebanon, Migrant Presence Monitoring 2023 (data April-June 2023; report opened): 160,738 migrants - Ethiopian 58,772,
+Bangladeshi 36,145, Sudanese 14,613, Egyptian 12,630, Filipino 9,252, other 29,326 (84 nationalities). Added as Ethiopian and
+Bangladeshi national-origin leaves (resolved with each origin's mix), Sudanese Arab, Egyptian, Filipino; 'other' → `unk.no_response`.
+All other rows scaled by 0.972. A 2026 round (audit 5, not opened: 164,490; Ethiopian 43%, Bangladeshi 22%) is similar.
+Still open: the confession mix is national, so every district shows the same mix (proposals notes: per-district split from
+electoral rolls needs an adapter).
+
+### Before and after (audit 5)
+
+| Before (docs/compositions.csv) | % | After (national_targets.csv, before resolution of unk.* and national-origin leaves) | % |
+|---|---|---|---|
+| mena.lebanese.shia | 26.25 | mena.lebanese.shia | 25.53 |
+| mena.lebanese.sunni | 25.44 | mena.lebanese.sunni | 24.74 |
+| mena.syrian | 15.00 | mena.syrian | 14.59 |
+| mena.lebanese.maronite | 13.04 | mena.lebanese.maronite | 12.69 |
+| mena.lebanese.greek_orthodox | 6.20 | mena.lebanese.greek_orthodox | 6.03 |
+| mena.druze | 4.48 | mena.druze | 4.36 |

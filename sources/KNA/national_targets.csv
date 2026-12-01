@@ -1,0 +1,18 @@
+group_id,share,source,year
+afd.kittitian,0.828515,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, remainder after immigrants",2022
+edn.white_west_indian,0.031000,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): white",2022
+sas.indo_caribbean,0.028000,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): east_indian",2022
+mix.mestizo_dom,0.025000,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Hispanic (mostly Dominican Republic)",2022
+mix.mixed_caribbean,0.023660,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): mixed",2022
+afd.virgin_islander,0.014146,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.montserratian,0.008422,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.antiguan,0.008008,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+unk.no_response,0.006310,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): other",2022
+eas.han.unspecified,0.006000,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): chinese",2022
+afd.afro_guyanese,0.005182,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.dominica,0.003835,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.vincentian,0.003011,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.jamaican,0.002908,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.afro_trinidadian,0.002065,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.barbadian,0.001991,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022
+afd.saint_lucian,0.001947,"Saint Kitts and Nevis Department of Statistics, 2022 Census, ethnicity (UNSD return): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2022

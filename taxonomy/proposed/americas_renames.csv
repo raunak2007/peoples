@@ -1,0 +1,3 @@
+id,new_name,reason
+mix.mestizo_cri,Mestizo (Costa Rica),"The census category is 'blanco o mestizo', but whites are now a separate leaf (White Costa Rican, D-041; listed in sources/CRI/national_targets.csv), so the remainder is mestizo; the old name duplicated White Costa Rican in the legend (audit 5, fable)"
+afd.sint_maartener,Sint Maartener and Saint-Martinois,"Native islanders of both the Dutch and the French side of Saint Martin are one Creole people; sources/MAF/national_targets.csv uses this leaf for French Saint-Martin"

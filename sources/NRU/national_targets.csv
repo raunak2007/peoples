@@ -1,8 +1,16 @@
 group_id,share,source,year
-aun.nauruan,0.920804,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': Nauruan 10,755",2021
-aun.i_kiribati,0.023545,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': I-Kiribati 275",2021
-pma.itaukei,0.021747,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': Fijian 254",2021
-unk.foreign_unspecified,0.013870,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': other 162; filled from UN DESA 2024 stock by the build",2021
-edn.australian,0.011815,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': Australian 138",2021
-aun.tuvaluan,0.006849,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': Tuvaluan 80",2021
-eas.han.unspecified,0.001370,"Nauru Bureau of Statistics, 2021 Population and Housing Census (11,680), ethnicity, as tabulated in Wikipedia 'Demographics of Nauru': Chinese 16",2021
+aun.nauruan,0.945719,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Nauruan 11,046",2021
+aun.i_kiribati,0.022346,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Kiribati 261",2021
+pma.itaukei,0.013099,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Fijian 153",2021
+aun.tuvaluan,0.005822,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Tuvaluan 68",2021
+pma.solomon_islander,0.003596,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Solomon Islander 42",2021
+unk.other_unspecified,0.002055,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Other ethnicity 24",2021
+aun.tongan,0.001627,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Tongan 19",2021
+nwe.english,0.001541,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Australian 18 (shown as English)",2021
+eas.han.unspecified,0.001370,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Chinese 10, Taiwanese 6",2021
+aun.filipino_unspecified,0.001199,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Filipino 14",2021
+aun.samoan,0.000599,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Samoan 7",2021
+sas.indian_unspecified,0.000428,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Indian 5",2021
+aun.kosraean,0.000342,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Kosraean 4",2021
+pma.ni_vanuatu,0.000171,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): Vanuatu 2",2021
+edn.nz_european,0.000086,"Nauru Bureau of Statistics, 2021 Census, Person Tables, Table 1 population by ethnic group (11,680; https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf): New Zealander 1",2021

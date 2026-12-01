@@ -1,0 +1,21 @@
+group_id,share,source,year
+afd.caribbean_netherlands,0.295254,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Bonaire, St Eustatius or Saba 9811",2026
+afd.curacaoan,0.144633,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Curaçao 4806",2026
+nwe.dutch_people,0.144482,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in the European Netherlands 4801",2026
+mix.mestizo_dom,0.075627,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in the Dominican Republic 2513",2026
+mix.mestizo_col,0.053297,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Colombia 1771",2026
+mix.moreno_ven,0.041440,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Venezuela 1377",2026
+edn.american,0.033736,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in the United States or Canada 1121",2026
+unk.no_response,0.031930,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): other Asia, Africa, Oceania, other Central/South America",2026
+afd.sint_maartener,0.029191,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Sint Maarten 970",2026
+mix.mestizo_per,0.027777,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Peru 923",2026
+nwe.european_unspecified,0.023082,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born elsewhere in Europe 767",2026
+mix.aruban,0.021638,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Aruba 719",2026
+mix.mixed_sur,0.020193,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Suriname 671",2026
+afd.haitian,0.017003,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Haiti 565",2026
+eas.han.unspecified,0.016341,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in China 543",2026
+afd.kittitian,0.006229,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in St Kitts and Nevis 207",2026
+afd.jamaican,0.005447,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Jamaica 181",2026
+mix.mestizo_ecu,0.005146,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Ecuador 171",2026
+afd.afro_guyanese,0.004875,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Guyana 162",2026
+afd.afro_trinidadian,0.002678,"Statistics Netherlands (CBS), StatLine 85902ENG, Caribbean Netherlands population by country of birth, 1 January 2026 (total 33,229): born in Trinidad and Tobago 89",2026

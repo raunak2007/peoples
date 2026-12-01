@@ -22,3 +22,27 @@ Confidence: high. Rows marked 'estimate' in `source` are not from a published ta
 | pma.itaukei | 0.93 | aun.tuvaluan | 0.68 |
 | iac.azerbaijani | 0.81 | eas.han.unspecified | 0.14 |
 | pma.solomon_islander | 0.68 |  |  |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: rebuilt from the 2021 census Person Table 1 (the earlier Wikipedia figures differed: Fijian 254 vs 153, other 162 vs 24). 'Australian' (18) is shown as English so no stray Australian-mix leaf (Croat) appears. No UN stock is added.
+
+Confidence: high. Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- Nauru Bureau of Statistics, 2021 Census Person Tables, Table 1: https://stats.gov.nr/download/49/2021/358/person-tables-1-36.pdf
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.nauruan | 92.49 | aun.nauruan | 94.57 |
+| aun.i_kiribati | 2.36 | aun.i_kiribati | 2.23 |
+| pma.itaukei | 2.27 | pma.itaukei | 1.31 |
+| eeu.croat | 0.84 | aun.tuvaluan | 0.58 |
+|  |  | pma.solomon_islander | 0.36 |
+|  |  | unk.other_unspecified | 0.21 |
+|  |  | aun.tongan | 0.16 |
+|  |  | nwe.english | 0.15 |

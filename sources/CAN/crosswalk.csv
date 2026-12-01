@@ -51,7 +51,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 1748,Haitian,afd.haitian,1.0,ancestry,high,
 1749,Hindu,unk.religious_answer,1.0,ancestry,high,
 1750,Mexican,mix.mestizo_mex,1.0,ancestry,medium,
-1751,Mennonite,nwe.german_people,1.0,ancestry,low,ethnoreligious answer; Canadian Mennonites are mostly Low German-speaking Russian Mennonites (would want a Mennonite leaf)
+1751,Mennonite,nwe.mennonite,1,ancestry,medium,"audit 5: Mennonite origin (70,420 single, 155,095 total responses, Census 2021): new leaf Mennonite (Low German)"
 1752,Swiss,nwe.swiss,1.0,ancestry,high,
 1753,Finnish,nwe.finnish,1.0,ancestry,high,
 1754,Sri Lankan,sas.sri_lankan_unspecified,1.0,ancestry,high,
@@ -131,7 +131,9 @@ source_code,source_label,group_id,share,basis,confidence,note
 1828,"Yugoslavian, n.o.s.",eeu.yugoslav,1.0,ancestry,high,
 1829,Tunisian,mena.tunisian_arab,1.0,ancestry,medium,
 1830,"Slavic, n.o.s.",eeu.slavic_unspecified,1.0,ancestry,high,
-1831,Cuban,edn.blanco_cub,1.0,ancestry,low,national-origin answer
+1831,Cuban,edn.blanco_cub,0.641,ancestry,medium,"audit 5: national-origin answer split by ONEI Cuba, Censo 2012 color de la piel (white 64.1, mestizo/mulato 26.6, black 9.3)"
+1831,Cuban,mix.mulato_cub,0.266,ancestry,medium,"audit 5: national-origin answer split by ONEI Cuba, Censo 2012 color de la piel (white 64.1, mestizo/mulato 26.6, black 9.3)"
+1831,Cuban,afd.afro_cuban,0.093,ancestry,medium,"audit 5: national-origin answer split by ONEI Cuba, Censo 2012 color de la piel (white 64.1, mestizo/mulato 26.6, black 9.3)"
 1832,Bosnian,eeu.bosniak,1.0,ancestry,medium,
 1833,Venezuelan,mix.moreno_ven,1.0,ancestry,medium,
 1834,"Innu/Montagnais, n.o.s.",ind.innu,1.0,ancestry,high,
@@ -197,7 +199,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 1894,Malayali,dsa.malayali,1.0,ancestry,high,
 1895,Chaldean,mena.assyrian,1.0,ancestry,high,Chaldean is an alt name of Assyrian
 1896,Sinhalese,sas.sinhalese,1.0,ancestry,high,
-1897,Mayan,ind.central_american_indigenous_unspecified,1.0,ancestry,high,
+1897,Mayan,ind.maya_unspecified,1,ancestry,high,"audit 5: Mayan origin: new leaf (3,925 single, 11,710 total responses, Census 2021)"
 1898,Honduran,mix.mestizo_hnd,1.0,ancestry,medium,
 1899,Cherokee,ind.cherokee,1.0,ancestry,high,
 1900,Qalipu Mi'kmaq,ind.mikmaq,1.0,ancestry,high,

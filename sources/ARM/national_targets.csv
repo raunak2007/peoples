@@ -1,0 +1,9 @@
+group_id,share,source,year
+iac.armenian_people,0.98055,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'",2022
+iac.yazidi,0.0106,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'",2022
+eeu.russian,0.0048,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'",2022
+unk.no_response,0.00208,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'; 'other' 0.189% and 'refused' 0.019% spread to the area's mix",2022
+mena.assyrian,0.00094,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'",2022
+iac.kurd,0.00057,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'",2022
+eeu.ukrainian,0.00034,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'",2022
+seu.pontic_greek,0.00012,"Statistical Committee of Armenia, 2022 census, de jure population by ethnicity (2,932,731), shares as given in audit 5 (UN Demographic Yearbook) and Wikipedia 'Ethnic minorities in Armenia'; census 'Greeks' 365 (Pontic Greek communities)",2022

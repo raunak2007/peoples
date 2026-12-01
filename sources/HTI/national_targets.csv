@@ -1,0 +1,6 @@
+group_id,share,source,year
+afd.haitian,0.956000,"LAPOP Lab, AmericasBarometer 2026 Haiti, ETID weighted (negra 95.6%); CIA World Factbook: Black 95%",2025
+mix.mulatto_hti,0.030000,"LAPOP 2026 Haiti ETID: mulata 2.0% + about half of ""white"" 1.8% (light-skinned mulattoes); CIA: mixed and white 5% (ESTIMATE)",2025
+unk.no_response,0.007000,LAPOP 2026 Haiti ETID: otra 0.7%,2025
+nwe.french_people,0.004000,ESTIMATE: white Haitians of French and other European descent,2025
+mena.lebanese.unspecified,0.003000,"ESTIMATE: Arab Haitians (Lebanese, Syrian, Palestinian descent; a few thousand)",2025

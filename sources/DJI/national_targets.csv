@@ -1,0 +1,8 @@
+group_id,share,source,year
+horn.somali,0.597000,"CIA World Factbook (final edition, factbook.json mirror), Djibouti: 'Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)'",2021
+horn.afar,0.350000,"CIA World Factbook (final edition, factbook.json mirror), Djibouti: 'Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)'",2021
+mena.yemeni,0.040000,"CIA World Factbook (final edition, factbook.json mirror), Djibouti: 'Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)'; Yemeni = most of 'other 5%' (UNHCR Djibouti Country Operations Plan 2006 is cited by audit 5 for 5-8% Yemeni origin; not re-checked, unhcr.org blocks this machine)",2021
+horn.oromo_people,0.005000,"UN DESA International Migrant Stock 2024: 13,235 Ethiopia-born (1.1%), split Oromo/Amhara/Tigrayan as the previous build's Ethiopian migrants (judgement)",2024
+horn.amhara,0.004800,"UN DESA International Migrant Stock 2024: 13,235 Ethiopia-born (1.1%), split Oromo/Amhara/Tigrayan as the previous build's Ethiopian migrants (judgement)",2024
+nwe.french_people,0.002000,"CIA World Factbook (final edition, factbook.json mirror), Djibouti: 'Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)'; French residents (judgement 0.2%)",2021
+horn.tigrayan,0.001200,"UN DESA International Migrant Stock 2024: 13,235 Ethiopia-born (1.1%), split Oromo/Amhara/Tigrayan as the previous build's Ethiopian migrants (judgement)",2024

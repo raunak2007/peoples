@@ -1,0 +1,7 @@
+id,new_name,reason
+msea.dong,Dong (Kam),"China's census nationality is Dong (侗族, 3.50M in 2020); census name first, endonym in brackets, as done for Dongxiang (Santa) (audit 5, row CHN Kam)"
+msea.li,Li (Hlai),"China's census nationality is Li (黎族, 1.60M in 2020, Hainan); 'Hlai' alone is little known (audit 5, row CHN Hlai)"
+tms.monguor,Tu (Monguor),"China's census nationality is Tu (土族); census name first (audit 5, row CHN Kam)"
+msea.palaung,"Ta'ang (Palaung, De'ang)","China counts De'ang (德昂族), Myanmar uses Palaung/Ta'ang; show both (audit 5, row CHN Kam)"
+tbu.kachin,Kachin (Jingpo),"China's census nationality is Jingpo (景颇族); Myanmar uses Kachin (audit 5, row CHN Kam)"
+pma.solomon_islander,Solomon Islander (Melanesian),"Solomon Islands 2019 census category is 'Melanesian' (95.5%), tabulated separately from Polynesian and Micronesian residents (Vol. 2 Table P8.4)"

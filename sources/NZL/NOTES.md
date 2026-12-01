@@ -36,3 +36,21 @@ an interim Tier 1 (level 1 local, level 3 national).
 (level-1 responses / all responses, 5.72 M): European groups 59.5 vs 59.1; Māori 15.1 vs 15.5;
 Pacific 7.6 vs 7.7; Asian (Indian + Chinese + Filipino + Korean + other Asian) 15.1 vs 15.1;
 New Zealander 0.75 vs 0.75. All within 1 pp. still_unlabelled_pop = 0.
+
+
+## Audit 5 (1 Dec 2026): crosswalk changes
+
+"Other Asian" (16.6% of Asian responses, 143,214) and MELAA (92,760) were `unk.other_unspecified` and
+dissolved into the other groups. They are now split nationally by the 2023 detailed counts from Stats
+NZ's place and ethnic group summaries (https://tools.summaries.stats.govt.nz/ethnic-group/<group>):
+Japanese 19,488, Sinhalese 14,436, Vietnamese 14,157, Thai 12,858, Cambodian 11,514, Afghan 8,721,
+Pakistani 8,094, Indonesian 7,614, Nepali 6,948, Sri Lankan nfd 5,100, Malay 4,797, Sri Lankan Tamil
+4,221, Bangladeshi 3,552, Burmese 3,453, Lao 1,860, Eurasian 1,296, Chin 1,110, Karen 780 (rest of the
+Asian remainder, incl. Asian nfd 12,645 and Southeast Asian nfd 8,235, → `unk.asian_unspecified`);
+Middle Eastern 33,309 (Iranian 5,613, Israeli/Jewish 2,757, Iraqi 2,490, Lebanese 1,878, Egyptian
+1,854, Turkish 1,779, Syrian 1,233, Assyrian 1,101, Kurd 990, Palestinian 390, rest → `mena.arab_unspecified`),
+Latin American 38,154 (Brazilian 9,216 split white/pardo by estimate, Chilean 4,083, Argentinian 2,826,
+Colombian 2,226, Mexican 1,965; the 15,861 nfd and others in proportion), African 21,795 (Zimbabwean
+2,760, Somali 2,376, Ethiopian 2,148, Nigerian 1,365 …; nfd 6,402 and rest → `unk.african_unspecified`).
+The split is still national inside each level-1 group (the per-SA2 level-3 table needs the API key).
+Confidence: low (national split), high (counts).

@@ -31,3 +31,28 @@ Australians came from what is now South Sudan); South African → `edn.white_zaf
 Asian/Creole "so described" → `unk.other_unspecified`; African "so described" → `bnt.unspecified`.
 Leaves that would help: Timorese, Malaysian, Sudanese and South African "unspecified" leaves; an
 Anglo-Burmese leaf (now `mix.other`).
+
+
+## Audit 5 (1 Dec 2026): crosswalk changes
+
+- `T4|Torres Strait Islander` → `unk.no_response`. Torres Strait Islanders were 10.5% of the Indigenous
+  dots (103k) against about 6.4% from G01 with the 50/50 rule (ABS 2021: 4.2% TSI only, 4.4% both, of
+  812,728). Cause: Indigenous persons come from G01, but the Table 4 "Torres Strait Islander" ancestry
+  responses (mostly from Indigenous persons) were also drawn for non-Indigenous persons through the
+  G08 "Other" split. TSI now come only from G01. Confidence medium.
+- `T4|Bhutanese` → Ngalop 0.54 / Sharchop 0.40 / Nepali 0.06 (was all Nepali). ABS QuickStats 2021,
+  Bhutan-born (12,002): ancestry Bhutanese 9,334, Nepalese 2,586; Buddhism 64.2%, Hinduism 26.2%.
+  Most "Bhutanese" answers come from recent Drukpa migrants; Lhotshampa mostly answer Nepalese.
+  Split by sources/BTN Ngalop:Sharchop (estimate, low).
+- `T4|Mauritian` → Mauritian Creole 0.80 / Indo-Mauritian 0.15 / Franco-Mauritian 0.05 (was all
+  Indo-Mauritian). ABS QuickStats 2021, Mauritius-born (25,981): ancestry Mauritian 13,673, French
+  5,674, Indian 3,873, Chinese 2,751; Catholic 59.2%, Hindu 12.9%, Islam 3.2% (estimate, low).
+- `T4|Timorese` → Timor-Leste 2015 census mother-tongue mix (Tetum 0.37, Mambai 0.17, Makasae
+  0.11 …) instead of `aun.unspecified`. ABS QuickStats Timor-born: Chinese 5,676 and Timorese 5,086
+  answers, so "Timorese" answers are indigenous Timorese (low).
+
+Sources: https://www.abs.gov.au/census/find-census-data/quickstats/2021/7102_AUS,
+https://www.abs.gov.au/census/find-census-data/quickstats/2021/9214_AUS,
+https://www.abs.gov.au/census/find-census-data/quickstats/2021/5206_AUS,
+https://www.abs.gov.au/statistics/people/aboriginal-and-torres-strait-islander-peoples/aboriginal-and-torres-strait-islander-people-census/2021,
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9411783/ (TLS mother tongue).

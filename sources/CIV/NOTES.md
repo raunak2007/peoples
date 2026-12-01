@@ -53,3 +53,13 @@ Leaves that would help: Wè (Guéré/Wobé, now under Krahn), Koyaka, Mahou, Gag
 Built shares match the grid-weighted survey within 0.6 points for Ivorian groups. The foreign quarter is redistributed to the migrant mix,
 which adds Mossi (7.4%), Samo, Kurumba, Malinke etc. from neighbours' builds.
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- Survey code 143 (Koyaka/Koyara, 2.4% of respondents; Afrobarometer R10: 1.1% of adult citizens) now maps to the
+  proposed leaf `waf.koyaka` instead of `waf.other_mande`.
+- Abidji (code 102: 0.41% of respondents) stays in `waf.other_kwa`: the DHS share is under 0.5% (Afrobarometer R10
+  gives 1.65% from 14 respondents). Djimini (code 121) stay Senufo (a Senufo sub-group).
+- 'Krahn' for the Wè (Guéré, Wobé): rename proposed in taxonomy/proposed/africa_renames.csv.
+- Lebanese (45,000-100,000) cannot come from the survey; an overlay is proposed in africa_notes.md.

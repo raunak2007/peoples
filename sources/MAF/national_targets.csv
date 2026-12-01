@@ -1,0 +1,11 @@
+group_id,share,source,year
+afd.sint_maartener,0.500000,ESTIMATE: native Saint-Martin Creoles (the same people as Sint Maarteners; no ethnic census),2022
+afd.haitian,0.136500,"INSEE, Recensement 2022 (Insee Analyses Guadeloupe 92): immigrants 35% of residents, 39% of them born in Haiti",2022
+nwe.french_people,0.120000,ESTIMATE: metropolitan French (France-born residents are not immigrants in INSEE terms),2022
+unk.no_response,0.057500,ESTIMATE (as above): other immigrants,2022
+afd.dominica,0.052500,INSEE RP 2022: 15% of immigrants born in Dominica,2022
+mix.mestizo_dom,0.038500,INSEE RP 2022: 11% of immigrants born in the Dominican Republic,2022
+afd.jamaican,0.030000,"ESTIMATE: other immigrants (Jamaica, Guyana, Sint Maarten, India …) 12.25%, split roughly",2022
+afd.guadeloupean,0.030000,ESTIMATE: born in Guadeloupe,2022
+afd.afro_guyanese,0.025000,ESTIMATE (as above),2022
+sas.indian_unspecified,0.010000,ESTIMATE (as above): Indian merchants,2022

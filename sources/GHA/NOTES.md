@@ -51,3 +51,17 @@ than this survey; this adapter can be replaced by one.
 2021 PHC national shares: Akan 45.7%, Mole-Dagbani 18.5%, Ewe 12.8%, Ga-Dangme 7.1%, Gurma 6.4%, Guan 3.2%, Grusi 2.7%, Mande 2.0%.
 Built: Akan 44.6%, Ewe 13.0%, Ga+Dangme 7.9%; within 1 point except Ga-Dangme (+0.8).
 
+
+
+## Audit 5 (1 Dec 2026): Akan sub-groups
+
+The survey's Akan code is now split into the sub-groups of the 2000 census (the last with a published Akan
+breakdown; the 2021 Vol. 3C tables give only the eight major groupings): Asante 14.8, Fante 9.9, Bono 4.6,
+Akyem 3.4, Akuapem 2.9, Kwahu 1.9, Ahanta 1.5, Agona 1.4, Wassa 1.4, Nzema 1.2, Sefwi 1.2, Ahafo 1.1, Assin 0.8,
+Akwamu 0.6, Aowin 0.6, Denkyira 0.5, Chokosi + Evalue 0.5 (-> `waf.akan.other`), not specified 0.8 (% of the
+2000 population; source: GSS 2000 PHC as tabulated in Gyimah-Boadi and Asante, UN Working Group on Minorities,
+2003). Proportions within Akan are applied to the survey's (census-sized) Akan total. GREG has one Akan homeland,
+so each sub-group is placed by home regions (`within:`; Greater Accra added for the large groups) with 10% of
+its weight by population everywhere. 'Akan, sub-group not stated' falls from 44.6% to about 0.7%.
+Guan, Grusi and Gurma sub-groups (Gonja, Nkonya, Kasena, Mo, Vagla ...) stay in their existing leaves
+(`waf.guan`, `waf.gurunsi` list them as alt names).

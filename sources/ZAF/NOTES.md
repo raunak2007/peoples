@@ -54,3 +54,18 @@ grid: Zulu 22.4, Xhosa 15.0, Pedi 9.1, Coloured 9.1, Tswana 7.5, Sotho 7.1, Blac
 stated 5.9, Afrikaner 5.2, Tsonga 4.6, white unspecified 3.8, Swazi 2.8, Indian 2.5, Venda 2.4,
 Ndebele 2.2 — each within 1 pp of the 2011 census figures above (Xhosa −0.9 pp: Eastern Cape
 municipalities grew less than the national grid). still_unlabelled_pop = 8.
+
+
+## Audit 5 (1 Dec 2026)
+
+- **Black African, first language 'Other'** (about 1.6% of Black Africans in the seed) now maps to
+  `unk.foreign_unspecified`, which the resolve step fills with UN DESA 2024 migrants by origin (Zimbabwe,
+  Mozambique, Lesotho, Malawi, Ethiopia, DR Congo, Somalia, Bangladesh ...). Before, it sat in 'Black South
+  African, language not stated'; Zimbabweans (Census 2022: 1.01M Zimbabwe-born, 743,739 Shona speakers),
+  Malawians, Ethiopians and Somalis were absent. This is a partial fix: the ward data are Census 2011, before
+  much of that migration.
+- English, Afrikaans, sign language and 'not applicable' among Black Africans stay in
+  `bnt.black_south_african_unspecified`; a rename to 'Black South African, ancestry unspecified' is proposed
+  (taxonomy/proposed/africa_renames.csv).
+- White share (Census 2011 8.9% vs Census 2022 7.3%), Chinese South Africans and a move to Census 2022 wards are
+  code/data changes (taxonomy/proposed/africa_notes.md).

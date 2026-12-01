@@ -1,20 +1,25 @@
 source_code,source_label,group_id,share,basis,confidence,note
-11,adja-ewe/mina,waf.ewe,0.6,self_id,low,"split of Adja-Ewe/Mina (approximate); by homeland"
-11,adja-ewe/mina,waf.ouatchi,0.2,self_id,low,within: Maritime Region
-11,adja-ewe/mina,waf.mina,0.1,self_id,low,within: Maritime Region
-11,adja-ewe/mina,waf.adja,0.1,self_id,low,within: Plateaux Region|Maritime Region
-12,kabye/tem,waf.kabye,0.75,self_id,low,split of Kabyè/Tem (approximate); by homeland
-12,kabye/tem,waf.tem,0.15,self_id,low,by homeland
-12,kabye/tem,waf.lamba,0.05,self_id,low,within: Kara Region
-12,kabye/tem,waf.nawdm,0.05,self_id,low,by homeland
+11,adja-ewe/mina,waf.ewe,0.540765,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Ewe 1,324,157 + Anlo 2,567 + Peda 16,233 + Kpessi 3,709; by homeland"
+11,adja-ewe/mina,waf.ouatchi,0.234608,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Ouatchi 584,245; within: Maritime Region|Plateaux Region"
+11,adja-ewe/mina,waf.mina,0.109895,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Mina 273,672; within: Maritime Region"
+11,adja-ewe/mina,waf.adja,0.093441,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Adja 232,696; within: Plateaux Region|Maritime Region"
+11,adja-ewe/mina,waf.fon,0.021291,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Fon 53,021; within: Maritime Region|Plateaux Region"
+12,kabye/tem,waf.kabye,0.515040,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Kabiye 853,391; by homeland"
+12,kabye/tem,waf.tem,0.212342,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Kotokoli 351,838; by homeland"
+12,kabye/tem,waf.lamba,0.136309,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Losso (Lamba, Nawdum, Taoula) 451,712, split 50/50 Lamba/Nawdm (judgement); within: Kara Region"
+12,kabye/tem,waf.nawdm,0.136309,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Losso, see Lamba; by homeland"
 13,akposso/akebou,waf.ghana_togo_mountain,1,self_id,medium,
-14,ana-ife,waf.yoruba,1,self_id,medium,Ana-Ifè are Yoruboid
-15,para-gourma/akan,waf.moba,0.35,self_id,low,split of Para-Gourma/Akan (approximate); by homeland
-15,para-gourma/akan,waf.gurma,0.2,self_id,low,by homeland
-15,para-gourma/akan,waf.konkomba,0.15,self_id,low,by homeland
-15,para-gourma/akan,waf.bassar,0.12,self_id,low,within: Kara Region|Centrale Region
-15,para-gourma/akan,waf.akan.unspecified,0.08,self_id,low,"Akan-related groups of Plateaux (Adélé, Anyanga, ...); by homeland"
-15,para-gourma/akan,waf.betammaribe,0.05,self_id,low,by homeland
-15,para-gourma/akan,waf.other_gur,0.05,self_id,low,by homeland
+14,ana-ife,waf.ana_ife,0.885341,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Ana-Ife 165,079 (proposed leaf); within: Plateaux Region|Centrale Region"
+14,ana-ife,waf.yoruba,0.114659,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Nago/Yoruba 21,379; by homeland"
+15,para-gourma/akan,waf.moba,0.425804,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Moba 498,109; by homeland"
+15,para-gourma/akan,waf.gurma,0.134676,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Gourma 157,545; by homeland"
+15,para-gourma/akan,waf.konkomba,0.105748,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Kokomba 123,705; by homeland"
+15,para-gourma/akan,waf.bassar,0.082964,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Bassar 97,052; within: Kara Region|Centrale Region"
+15,para-gourma/akan,waf.akan.other,0.079199,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Tchokossi (Anufo) 77,643 + Anyanga 15,005 (Akan-related); within: Savanes Region|Plateaux Region"
+15,para-gourma/akan,waf.tchamba,0.056512,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Tchamba 66,108 (proposed leaf); within: Centrale Region"
+15,para-gourma/akan,waf.ngamgam,0.052120,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Ngam-gam 60,970 (proposed leaf); within: Savanes Region"
+15,para-gourma/akan,waf.betammaribe,0.026002,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Bariba-Tamberma 30,417; by homeland"
+15,para-gourma/akan,waf.mossi,0.018146,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Mossi 21,227; within: Savanes Region"
+15,para-gourma/akan,waf.other_gur,0.018829,self_id,low,"RGPH 2010 Togolese by ethnic group (CERD/C/TGO/18-19, pp. 43-44): Yanga 22,026; within: Savanes Region"
 95,other togolese,unk.other_unspecified,1,residual,low,
 96,stranger,unk.foreign_unspecified,1,residual,low,

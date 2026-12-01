@@ -1,0 +1,23 @@
+group_id,share,source,year
+sas.indo_caribbean,0.375626,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: East Indian 39.83%",2012
+afd.afro_guyanese,0.275849,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: African 29.25%",2012
+mix.mixed_guy,0.187483,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Mixed 19.88% (148,532)",2012
+ind.lokono,0.028248,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+mix.moreno_ven,0.025405,"UN DESA 2024 Venezuela-born (40,545, post-census) x INE Venezuela 2011 mix excl. Indigenous",2012
+edn.blanco_ven,0.021466,as above,2012
+ind.kapon,0.019724,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+ind.makushi,0.017841,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+ind.wapishana,0.016949,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+ind.warao,0.009416,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+ind.kalina,0.005650,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+afd.ndyuka,0.002829,"UN DESA 2024 Suriname-born (border Maroons and others, ESTIMATE)",2012
+afd.surinamese_creole,0.002829,as above,2012
+seu.portuguese,0.002452,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Portuguese 0.26%",2012
+afd.afro_venezuelan,0.001771,as above,2012
+eas.han.unspecified,0.001698,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Chinese 0.18%",2012
+mix.pardo_bra,0.001576,"UN DESA 2024 Brazil-born (Roraima border), ESTIMATE split",2012
+edn.branco_bra,0.001051,as above,2012
+ind.pemon,0.000942,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+edn.white_west_indian,0.000566,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: White 0.06%",2012
+ind.wai_wai,0.000347,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: Amerindian 10.51%, split by approximate proportions of peoples (Minority Rights Group, World Directory of Minorities, Guyana) - ESTIMATE",2012
+unk.no_response,0.000283,"Bureau of Statistics Guyana, 2012 Population and Housing Census, Compendium 2, table 2.1: other",2012

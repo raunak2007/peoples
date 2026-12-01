@@ -44,3 +44,11 @@ max abs diff 5.34
 Leaf-level built shares are within about 2 points of the grid-weighted survey: the 12.6% "other" answers are resolved inside each unit (they are
 concentrated in Libreville and Port-Gentil), which raises Fang, Nzebi and Obamba relative to the even spread assumed in the table.
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- Survey code 6 (Okande-Tsogho, 1.7%) now maps to the proposed leaf `bnt.tsogho` (was `bnt.other_northwest`).
+  Afrobarometer R9/R10 give 4.1-5.1% Tsogho among adult citizens; the survey code total is kept.
+- Fang 29.5% vs 23.5% and foreigners 9.4% vs 16.2% (survey report) come from grid re-weighting and from how
+  'not asked' (foreign) respondents are resolved; both need code changes (taxonomy/proposed/africa_notes.md).

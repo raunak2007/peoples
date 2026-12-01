@@ -20,3 +20,9 @@ Confidence: high.
 | eeu.hungarian_people | 3.45 | eeu.bosniak | 2.31 |
 | seu.albanian_people | 0.99 | eeu.roma | 1.98 |
 | eeu.montenegrin | 0.87 | seu.albanian_people | 0.93 |
+
+## Audit 5 (1 Dec 2026)
+
+- Added `eeu.muslim_nationality` 0.196% (Muslims 13,011) and `eeu.russian` 0.158% (Russians 10,486), census 2022, taken out of `unk.no_response` (now 7.65%).
+  Both leaves already exist, so the named answers are kept instead of being spread to the area's mix.
+- Source: RZS Serbia, 2022 Census, Population by ethnicity (https://publikacije.stat.gov.rs/G2026/pdfE/G202617019.pdf#page=28). Confidence: high.

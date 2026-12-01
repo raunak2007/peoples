@@ -7,7 +7,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 4,myene,bnt.myene,1,self_id,medium,
 5,nzabi-duma,bnt.nzebi,0.85,self_id,low,Nzebi-Duma family (approximate split)
 5,nzabi-duma,bnt.other_northwest,0.15,self_id,low,Duma; within: Haut-Ogooué|Ogooué-Lolo
-6,okande-tsogho,bnt.other_northwest,1,self_id,medium,"Okandé, Tsogo and related (no leaf)"
+6,okande-tsogho,bnt.tsogho,1,self_id,medium,Okande-Tsogho -> proposed leaf bnt.tsogho (Okande are few; audit 5)
 7,shira-punu/vili,bnt.punu,0.55,self_id,low,Shira-Punu/Vili family (approximate split); by homeland
 7,shira-punu/vili,bnt.eshira,0.35,self_id,low,by homeland
 7,shira-punu/vili,bnt.vili,0.1,self_id,low,within: Nyanga|Ogooué-Maritime

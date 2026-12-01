@@ -7,7 +7,12 @@
   members: [nwe, seu, eeu]
 - id: mena
   name: Middle Eastern and North African
-  members: [mena, iac]
+  members: [mena]
+- id: iranian_caucasian
+  name: Iranian, Anatolian and Caucasian
+  members: [iac]
+  # D-042: Persians, Kurds, Pashtuns, Tajiks, Baloch, Turks, Armenians, Georgians … are not Arab or
+  # North African; a top-level group of their own keeps Afghanistan and Tajikistan from reading as MENA.
 - id: central_asian
   name: Central Asian and Siberian
   members: [tms]

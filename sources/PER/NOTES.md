@@ -21,3 +21,26 @@ Confidence: high.
 | afd.afro_peruvian | 3.41 | unk.foreign_unspecified | 5.00 |
 | ind.aymara | 2.36 | unk.no_response | 4.20 |
 | ind.matses | 2.13 | afd.afro_peruvian | 3.39 |
+
+## Audit 5 (americas, 1 Dec 2026)
+
+The 2025 census (all ages: mestizo 61.8, Quechua 17.2, white 9.0, Afro-Peruvian 6.0, Aymara 2.0, other Indigenous 1.6, other 2.1, unknown 0.4) replaces the 2017 census of people 12+. Quechua falls from 22.3% to 17.2% and Afro-Peruvian rises from 3.6% to 6.0%. Immigrants kept at 5% as before.
+
+Confidence: high.
+
+### Sources
+
+- Ministerio de Cultura / INEI, Censos Nacionales 2025 (XIII de Poblacion), Identificacion etnica en el Peru, p. 2 (https://infocultura.cultura.pe/sites/default/files/item/item1_1/file/2026-11/Identificacion%20etnica%20en%20el%20Per%C3%BA.pdf)
+
+### Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
+
+| Before | % | After | % |
+|---|---|---|---|
+| mix.mestizo_per | 59.16 | mix.mestizo_per | 58.71 |
+| ind.quechua | 22.72 | ind.quechua | 16.30 |
+| seu.spanish | 7.76 | edn.blanco_per | 8.50 |
+| afd.afro_peruvian | 3.58 | afd.afro_peruvian | 5.74 |
+| ind.aymara | 2.45 | unk.foreign_unspecified | 5.00 |
+| mix.moreno_ven | 1.85 | unk.no_response | 2.19 |
+| ind.other_amazonian | 0.62 | ind.aymara | 1.90 |
+| afd.afro_venezuelan | 0.56 | ind.other_amazonian | 0.78 |

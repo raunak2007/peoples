@@ -1,0 +1,11 @@
+group_id,share,source,year
+mena.syrian,0.762018,"Ethnic Power Relations 2021 group sizes for Syria (Sunni Arab/other 86, Kurds 8, Druze 3, Christians 2 split Armenian/Assyrian), as in the previous model; Syrian (Sunni Arab, Arab Christians, Ismailis and others) = remainder after the Alawite split",2025
+mena.syrian_alawite,0.09,"Alawites about 1.7 million, 9% of Syria's population, mainly Latakia and Tartous (EUAA, Syria Country Focus 2025, section 2.4.2, citing France24 Dec 2024); pre-war estimates 10-12%; proposed new leaf",2025
+iac.kurd,0.08,"Ethnic Power Relations 2021 group sizes for Syria (Sunni Arab/other 86, Kurds 8, Druze 3, Christians 2 split Armenian/Assyrian), as in the previous model",2025
+mena.druze,0.03,"Ethnic Power Relations 2021 group sizes for Syria (Sunni Arab/other 86, Kurds 8, Druze 3, Christians 2 split Armenian/Assyrian), as in the previous model",2025
+mena.palestinian,0.017401,"Palestine refugees remaining in Syria ~438,000 (UNRWA 2024 estimate, cited in EUAA Syria Country Focus 2025, 2.4.7; UNRWA 2025 emergency appeal)",2025
+mena.assyrian,0.01,"Ethnic Power Relations 2021 group sizes for Syria (Sunni Arab/other 86, Kurds 8, Druze 3, Christians 2 split Armenian/Assyrian), as in the previous model; Assyrian/Syriac share kept (no newer figure)",2025
+iac.circassian,0.0045,"Circassians: share from the previous homeland model (0.45%; ~100,000 commonly cited), kept",2025
+iac.syrian_turkmen,0.0034,"Syrian Turkmen: share from the previous homeland model (0.34%), kept; LOW CONFIDENCE (estimates range far higher)",2025
+iac.armenian_people,0.001986,"Armenians of Syria: ~100,000 before 2011, about 15,000-60,000 remaining (Armenian community and Ministry of Diaspora estimates, audit 3/5; ~22,000 moved to Armenia per UNHCR); 50,000 used, LOW CONFIDENCE. The rest of EPR's 'Christians' (Greek Orthodox and Catholic Arabs) is in 'Syrian'",2025
+mena.iraqi_arab,0.000695,"Iraqi refugees in Syria: about 15,000-20,000 registered with UNHCR in recent years (audit 5, not re-checked); replaces the UN DESA 2024 stock of 209,390 Iraq-born, a relic of the 2006-2010 influx; LOW CONFIDENCE",2025

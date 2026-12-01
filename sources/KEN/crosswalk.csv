@@ -1,27 +1,58 @@
 source_code,source_label,group_id,share,basis,confidence,note
 1,embu,bnt.embu,0.674620,self_id,low,census 2019 proportion within the survey category; within: Embu|Kirinyaga|Nairobi|Kiambu
 1,embu,bnt.mbeere,0.325380,self_id,low,census 2019 proportion within the survey category; within: Embu|Machakos|Nairobi
-2,kalenjin,nsa.kalenjin.kipsigis,0.298690,self_id,low,census 2019 proportion within the survey category; within: Kericho|Bomet|Nakuru|Narok
-2,kalenjin,nsa.kalenjin.nandi,0.146975,self_id,low,census 2019 proportion within the survey category; within: Nandi|Uasin Gishu|Trans Nzoia|Kakamega
-2,kalenjin,nsa.kalenjin.pokot,0.121982,self_id,low,census 2019 proportion within the survey category; within: West Pokot|Baringo|Trans Nzoia
-2,kalenjin,nsa.kalenjin.keiyo,0.039401,self_id,low,census 2019 proportion within the survey category; within: Elgeyo-Marakwet|Uasin Gishu
-2,kalenjin,nsa.kalenjin.marakwet,0.018799,self_id,low,census 2019 proportion within the survey category; within: Elgeyo-Marakwet|Trans Nzoia|West Pokot
-2,kalenjin,nsa.kalenjin.tugen,0.030956,self_id,low,census 2019 proportion within the survey category; within: Baringo|Nakuru
-2,kalenjin,nsa.kalenjin.terik,0.003652,self_id,low,census 2019 proportion within the survey category; within: Nandi|Vihiga|Kakamega
-2,kalenjin,nsa.ogiek,0.003630,self_id,low,census 2019 proportion within the survey category; within: Nakuru|Narok
-2,kalenjin,nsa.kalenjin.unspecified,0.335915,self_id,low,census 2019 proportion within the survey category; within: Uasin Gishu|Nakuru|Trans Nzoia|Baringo|Kericho|Bomet|Nandi|Elgeyo-Marakwet|Narok|West Pokot|Laikipia|Kajiado|Nairobi|Bungoma
+2,kalenjin,nsa.kalenjin.kipsigis,0.298689,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kericho|Bomet|Nakuru|Narok"
+2,kalenjin,nsa.kalenjin.nandi,0.146974,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Nandi|Uasin Gishu|Trans Nzoia|Kakamega"
+2,kalenjin,nsa.kalenjin.pokot,0.121981,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: West Pokot|Baringo|Trans Nzoia"
+2,kalenjin,nsa.kalenjin.keiyo,0.039401,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Elgeyo-Marakwet|Uasin Gishu"
+2,kalenjin,nsa.kalenjin.marakwet,0.018799,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Elgeyo-Marakwet|Trans Nzoia|West Pokot"
+2,kalenjin,nsa.kalenjin.tugen,0.030956,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Baringo|Nakuru"
+2,kalenjin,nsa.kalenjin.terik,0.003652,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Nandi|Vihiga|Kakamega"
+2,kalenjin,nsa.ogiek,0.011872,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Nakuru|Narok"
+2,kalenjin,nsa.kalenjin.unspecified,0.243381,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split)"
+2,kalenjin,nsa.kalenjin.sabaot,0.046445,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Bungoma|Trans Nzoia"
+2,kalenjin,nsa.kalenjin.sengwer,0.002986,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Trans Nzoia|Elgeyo-Marakwet|West Pokot"
+2,kalenjin,nsa.kalenjin.arror,0.014491,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Elgeyo-Marakwet"
+2,kalenjin,nsa.kalenjin.lembus,0.011221,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Baringo"
+2,kalenjin,nsa.kalenjin.other,0.009152,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Baringo|Elgeyo-Marakwet"
 3,kamba,bnt.kamba,1.000000,self_id,medium,
 4,kikuyu,bnt.kikuyu,1.000000,self_id,medium,
 5,kisii,bnt.gusii,1.000000,self_id,medium,
-6,luhya,bnt.luhya.unspecified,1.000000,self_id,medium,
+6,luhya,bnt.luhya.unspecified,0.578011,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split)"
+6,luhya,bnt.luhya.bukusu,0.174237,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Bungoma|Trans Nzoia"
+6,luhya,bnt.luhya.maragoli,0.049082,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Vihiga|Trans Nzoia|Nairobi"
+6,luhya,bnt.luhya.nyala,0.033290,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Busia|Kakamega"
+6,luhya,bnt.luhya.nyole,0.022649,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Vihiga|Kisumu"
+6,luhya,bnt.luhya.kabras,0.020071,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.isukha,0.014917,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.wanga,0.013803,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.tiriki,0.013686,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Vihiga"
+6,luhya,bnt.luhya.tachoni,0.012544,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Bungoma|Kakamega"
+6,luhya,bnt.luhya.samia,0.012431,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Busia"
+6,luhya,bnt.luhya.tsotso,0.010652,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.khayo,0.010068,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Busia"
+6,luhya,bnt.luhya.marachi,0.009618,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Busia"
+6,luhya,bnt.luhya.idakho,0.008010,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.marama,0.006312,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.kisa,0.005149,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega"
+6,luhya,bnt.luhya.other,0.005470,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kakamega|Busia"
 7,luo,nsa.luo,1.000000,self_id,medium,
 8,maasai,nsa.maasai,0.973037,self_id,low,census 2019 proportion within the survey category
 8,maasai,nsa.ilchamus,0.026963,self_id,low,census 2019 proportion within the survey category; within: Baringo
 9,meru,bnt.meru,0.899799,self_id,low,census 2019 proportion within the survey category; within: Meru|Tharaka|Nairobi|Isiolo|Laikipia|Kiambu
 9,meru,bnt.tharaka,0.100201,self_id,low,census 2019 proportion within the survey category; within: Tharaka|Meru
-10,mijikenda/swahili,bnt.mijikenda.unspecified,0.944050,self_id,low,census 2019 proportion within the survey category
-10,mijikenda/swahili,bnt.swahili,0.021272,self_id,low,census 2019 proportion within the survey category; within: Mombasa|Kilifi|Kwale|Lamu|Tana River
-10,mijikenda/swahili,bnt.bajuni,0.034678,self_id,low,census 2019 proportion within the survey category; within: Lamu|Mombasa|Kilifi|Tana River
+10,mijikenda/swahili,bnt.mijikenda.unspecified,0.015447,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split)"
+10,mijikenda/swahili,bnt.mijikenda.giriama,0.382239,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi|Mombasa"
+10,mijikenda/swahili,bnt.mijikenda.duruma,0.210583,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kwale|Mombasa"
+10,mijikenda/swahili,bnt.mijikenda.digo,0.155374,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kwale|Mombasa"
+10,mijikenda/swahili,bnt.mijikenda.chonyi,0.075356,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi|Mombasa"
+10,mijikenda/swahili,bnt.mijikenda.rabai,0.047685,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi|Mombasa"
+10,mijikenda/swahili,bnt.mijikenda.kauma,0.026956,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi"
+10,mijikenda/swahili,bnt.mijikenda.jibana,0.014592,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi"
+10,mijikenda/swahili,bnt.mijikenda.kambe,0.011762,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi"
+10,mijikenda/swahili,bnt.mijikenda.ribe,0.004055,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Kilifi"
+10,mijikenda/swahili,bnt.swahili,0.021271,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Mombasa|Kilifi|Kwale|Lamu|Tana River"
+10,mijikenda/swahili,bnt.bajuni,0.034680,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); within: Lamu|Mombasa|Kilifi|Tana River"
 11,somali,horn.somali,1.000000,self_id,medium,
 12,taita/taveta,bnt.taita,0.928333,self_id,low,census 2019 proportion within the survey category; within: Taita Taveta|Mombasa|Kwale|Nairobi
 12,taita/taveta,bnt.taveta,0.071667,self_id,low,census 2019 proportion within the survey category; within: Taita Taveta
@@ -30,7 +61,8 @@ source_code,source_label,group_id,share,basis,confidence,note
 96,other,nsa.teso,0.114003,self_id,low,census 2019 proportion within the survey category; within: Busia|Bungoma
 96,other,bnt.kuria,0.085675,self_id,low,census 2019 proportion within the survey category; within: Migori|Nairobi
 96,other,horn.borana,0.075405,self_id,low,census 2019 proportion within the survey category; within: Marsabit|Isiolo|Garissa|Wajir|Mandera
-96,other,horn.orma,0.043402,self_id,low,census 2019 proportion within the survey category; within: Tana River|Garissa|Lamu|Isiolo
+96,other,horn.orma,0.025392,self_id,low,census 2019 proportion within the survey category; within: Tana River|Garissa|Lamu|Isiolo
+96,other,horn.wardei,0.018010,self_id,low,"census 2019 proportion within the survey category (KNBS 2019 Vol. IV Table 2.31, census_detail.csv; audit 5 split); Wardei 65,975 of the Orma total 158,993; within: Tana River|Garissa|Isiolo"
 96,other,bnt.suba,0.043064,self_id,low,census 2019 proportion within the survey category; within: Homa Bay|Migori
 96,other,horn.gabra,0.038546,self_id,low,census 2019 proportion within the survey category; within: Marsabit|Isiolo
 96,other,bnt.pokomo,0.030588,self_id,low,census 2019 proportion within the survey category; within: Tana River|Lamu|Kilifi|Mombasa
@@ -43,7 +75,8 @@ source_code,source_label,group_id,share,basis,confidence,note
 96,other,horn.dasenach,0.005284,self_id,low,census 2019 proportion within the survey category; within: Marsabit|Turkana
 96,other,bnt.ugandan_unspecified,0.026187,self_id,low,census 2019 proportion within the survey category; within: Nairobi|Busia|Bungoma|Kisumu|Mombasa
 96,other,nsa.south_sudanese_unspecified,0.017163,self_id,low,census 2019 proportion within the survey category; within: Turkana|Nairobi
-96,other,mena.arab_unspecified,0.016112,self_id,low,census 2019 proportion within the survey category; within: Mombasa|Lamu|Kilifi|Nairobi|Kwale
+96,other,mena.omani,0.008056,self_id,low,"Kenyan Arabs 59,021 (KNBS 2019), coastal communities of Omani and Hadhrami origin; split 50/50 Omani/Yemeni (judgement); within: Mombasa|Lamu|Kilifi|Kwale"
+96,other,mena.yemeni,0.008056,self_id,low,"Kenyan Arabs 59,021 (KNBS 2019), coastal communities of Omani and Hadhrami origin; split 50/50 Omani/Yemeni (judgement); within: Mombasa|Lamu|Kilifi|Kwale"
 96,other,sas.indian_unspecified,0.012983,self_id,low,census 2019 proportion within the survey category; within: Nairobi|Mombasa|Kisumu|Nakuru|Kiambu
 96,other,bnt.tanzanian_unspecified,0.012230,self_id,low,census 2019 proportion within the survey category; within: Nairobi|Mombasa|Kwale|Migori|Taita Taveta
 96,other,bnt.kenyan_unspecified,0.049959,self_id,low,census 2019 proportion within the survey category

@@ -1,0 +1,21 @@
+group_id,share,source,year
+afd.virgin_islander,0.364464,"US Census Bureau, 2020 Census of the US Virgin Islands, demographic profile (87,146 residents): Black alone 71.4%, White 13.3%, Asian 1.0%, AIAN 0.4%, NHPI 0.1%, Some other race 6.3%, Two or more 7.5%; Hispanic 18.4%: non-Hispanic Black (Black alone x non-Hispanic factor), remainder",2020
+edn.white_west_indian,0.115825,"US Census Bureau, 2020 Census of the US Virgin Islands, demographic profile (87,146 residents): Black alone 71.4%, White 13.3%, Asian 1.0%, AIAN 0.4%, NHPI 0.1%, Some other race 6.3%, Two or more 7.5%; Hispanic 18.4%: non-Hispanic White (continental Americans and white Virgin Islanders)",2020
+mix.mestizo_dom,0.089400,"2020 Census USVI: other Hispanic 8.9%, mostly Dominican (Dominican Republic-born 4,644 in UN DESA 2024) - ESTIMATE",2020
+mix.puerto_rican,0.089000,"2020 Census USVI: Puerto Rican origin 8.90% (audit 5, astra)",2020
+afd.kittitian,0.071491,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+mix.mixed_caribbean,0.065315,"US Census Bureau, 2020 Census of the US Virgin Islands, demographic profile (87,146 residents): Black alone 71.4%, White 13.3%, Asian 1.0%, AIAN 0.4%, NHPI 0.1%, Some other race 6.3%, Two or more 7.5%; Hispanic 18.4%: Two or more races, non-Hispanic",2020
+afd.dominica,0.055447,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.antiguan,0.046172,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.saint_lucian,0.034473,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.anguillian,0.009768,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+sas.indian_unspecified,0.008709,"US Census Bureau, 2020 Census of the US Virgin Islands, demographic profile (87,146 residents): Black alone 71.4%, White 13.3%, Asian 1.0%, AIAN 0.4%, NHPI 0.1%, Some other race 6.3%, Two or more 7.5%; Hispanic 18.4%: Asian (mostly Indian and Sindhi merchants)",2020
+afd.montserratian,0.007836,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.afro_trinidadian,0.007119,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.haitian,0.006468,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.grenadian,0.005925,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+mix.mestizo_mex,0.005600,2020 Census USVI: Mexican origin 484 (0.56%),2020
+afd.vincentian,0.005201,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+unk.no_response,0.004354,"US Census Bureau, 2020 Census of the US Virgin Islands, demographic profile (87,146 residents): Black alone 71.4%, White 13.3%, Asian 1.0%, AIAN 0.4%, NHPI 0.1%, Some other race 6.3%, Two or more 7.5%; Hispanic 18.4%: AIAN and NHPI",2020
+afd.jamaican,0.003742,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020
+afd.barbadian,0.003692,UN DESA 2024 birthplace x Black share (Caribbean-born Black residents),2020

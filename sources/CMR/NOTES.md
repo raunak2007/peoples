@@ -53,3 +53,14 @@ Leaves that would help: Yambassa, Bafia, Banen, Guidar, Daba, Podoko.
 Built shares match the grid-weighted survey within 0.4 points. Against the survey's own weights: Beti 8.0% vs 10.9% and Bamoun 3.3% vs
 5.1% (the grid gives Centre and West less weight), Grassfields groups +1 point (North-West has more grid population).
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- Survey code 216 (Mbo, 0.95% of respondents; Afrobarometer 0.8-1.0%) now maps to the proposed leaf `bnt.mbo`
+  (was `bnt.other_northwest`).
+- Other Afrobarometer names checked against the survey's own codes: Bafut (0.35%) and Mankon (0.65%) are Ngemba
+  chiefdoms (`bnt.ngemba`); Batibo is Moghamo (`bnt.meta`); Bafia (0.2%), Oku (0.18%) and Kenyang/Bayangi (0.01%)
+  are under 0.5% in the DHS, so no leaves.
+- Bamum, Beti, Bulu and other Grassfields differences against the survey's national shares come from grid
+  re-weighting (code change, taxonomy/proposed/africa_notes.md).

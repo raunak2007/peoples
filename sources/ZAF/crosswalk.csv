@@ -5,7 +5,7 @@ Black African|IsiNdebele,"Black African, first language IsiNdebele",bnt.ndebele_
 Black African|IsiXhosa,"Black African, first language IsiXhosa",bnt.xhosa,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
 Black African|IsiZulu,"Black African, first language IsiZulu",bnt.zulu,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
 Black African|Not applicable,"Black African, first language Not applicable",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
-Black African|Other,"Black African, first language Other",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
+Black African|Other,"Black African, first language Other",unk.foreign_unspecified,1,residual,low,"first language 'Other' among Black Africans is mostly a foreign African language (Shona, Chichewa, Portuguese, Swahili, French ...; Census 2022 counted Shona 743,739 and Chichewa/Nyanja ~186,000 home-language speakers); resolved to UN DESA 2024 migrants by origin (audit 5)"
 Black African|Sepedi,"Black African, first language Sepedi",bnt.pedi,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
 Black African|Sesotho,"Black African, first language Sesotho",bnt.sotho,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
 Black African|Setswana,"Black African, first language Setswana",bnt.tswana,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"

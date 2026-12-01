@@ -1,0 +1,207 @@
+iso3,group,auditor,action,file,note
+ALA,Finnish,fable,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread"
+ALA,Finnish,astra,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread"
+ALA,Latvian,astra,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread"
+ALA,Romanian,astra,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread"
+ALA,Swedish,fable,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread; uses existing leaf nwe.finland_swede (alt name Ålanders) as suggested"
+ALA,Swedish,astra,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread"
+ALA,Ukrainian,astra,fixed,sources/ALA/national_targets.csv; sources/ALA/NOTES.md,"ÅSUB BE036 2025 (verified via API): registered language with birthplace; Swedish-speakers not born in Sweden -> nwe.finland_swede 74.1%, Sweden-born Swedish-speakers -> Swedish 10.3%, Finnish 4.5%, Romanian 1.7%, Latvian 1.6%, Ukrainian 1.2%, Russian, Estonian, Thai, Arabic, German, Tagalog; rest 3.7% spread"
+AND,Portuguese,fable,fixed,sources/AND/national_targets.csv; sources/AND/NOTES.md,"Departament d'Estadística, Dec 2024 nationality (verified): Andorran 45.3, Spanish 23.8, Portuguese 9.8, French 4.4, Argentine/Colombian/Peruvian/Brazilian by origin mix, other 10.0 by UN stock; Portuguese 13.9 -> 10.0"
+AUT,Burgenland Croat,astra,rejected,,"19,374 (0.2%, 2001 language data) is below the 50,000 / 0.5% bar for a separate group; Burgenland Croats stay inside Austrian (eeu.croat counts Croatian-origin migrants)"
+AUT,Chechen,fable,proposed,taxonomy/proposed/europe_overrides.csv; sources/AUT/crosswalk.csv; sources/AUT/NOTES.md,"AUT/RUS override Chechen 0.5 (ÖIF: 35,586 Russian citizens 2023; ORF/Der Standard: 30,000-35,000 Chechens; derived share, low confidence); applied in the regenerated AUT crosswalk; fable's 0.7-0.8 not supported by a source"
+BEL,Flemish,fable,deferred,taxonomy/proposed/europe_notes.md,"Valid (Statbel 64.8% Belgian background vs 76.6% Flemish+Walloon); needs Statbel origin rows added to taxonomy/overlays/second_generation.csv (shared file); described in notes, data not fetched"
+BEL,German,astra,proposed,taxonomy/proposed/europe_notes.md,"Placement: replace the Wallonia-wide 2% German rule in region_split.csv by the nine German-speaking municipalities (about 79,000); needs municipal units"
+BEL,Riffian,fable,deferred,taxonomy/proposed/europe_notes.md,No Belgian source on the Rif share of Moroccans found (the Dutch register study cannot be transferred without a citation); NLD override proposed instead
+BEL,Walloon,fable,deferred,taxonomy/proposed/europe_notes.md,As the Flemish row: second-generation coverage for Belgium (Statbel origin table) needed
+BGR,Roma,fable,rejected,,"census preferred (brief rule); the map follows the census count, already tagged undercounted; estimates range noted (census 2021 4.4% vs CoE 2012 9.9%)"
+BIH,Bosnian,astra,rejected,sources/BIH/NOTES.md,"'Bosnian' is a national-identity answer, not an ethnic group (D-033: such answers take the area's mix); no leaf proposed"
+BIH,Bosnian and Herzegovinian,astra,rejected,sources/BIH/NOTES.md,'Bosnian and Herzegovinian' is a national-identity answer (D-033); stays spread to the area's mix
+BIH,Muslim (nationality),astra,fixed,sources/BIH/national_targets.csv; sources/BIH/NOTES.md,"Muslims 12,121 (0.343%) added as existing leaf eeu.muslim_nationality, taken from unk.no_response"
+CHE,Albanian,fable,deferred,taxonomy/proposed/europe_notes.md,Plausible but unverified (from memory); needs FSO main language by citizenship to set Albanian shares of Serbian and North Macedonian citizens
+CHE,Sinhalese,fable,proposed,taxonomy/proposed/europe_overrides.csv; sources/CHE/crosswalk.csv; sources/CHE/NOTES.md,"CHE/LKA override Tamil 0.925 (Bräunlein NFP 58, 2010: 90-95% of about 50,000 Sri Lankans are Tamil); applied in the regenerated CHE crosswalk"
+CHE,Swiss German,astra,proposed,taxonomy/proposed/europe_notes.md,Placement within canton: district-level language rule (Sense/Singine) needs district units in region_split.csv
+CZE,Roma,fable,rejected,,"census preferred (brief rule); the map follows the census count, already tagged undercounted; estimates range noted (census 2021 0.2% vs government/CoE about 2%)"
+CZE,Russian,fable,proposed,taxonomy/proposed/europe_overrides.csv,"CZE/UKR override: proposed UKR override (Razumkov Centre 2017: 92% Ukrainian, 6% Russian in government-controlled Ukraine) replaces the 2001 census mix (17.7% Russian) for post-2022 arrivals"
+DEU,Arab (Turkey),fable,fixed,sources/DEU/crosswalk.csv; sources/DEU/NOTES.md,"Regenerated crosswalk uses the corrected Turkey build: Arab (Turkey) 4.6% -> 1.3% of Turkish citizens; the remaining 1.3% is Turkey's own target (MENA region), noted"
+DEU,Assyrian,fable,deferred,taxonomy/proposed/europe_notes.md,"No census; community estimate (about 100,000) from memory; needs a cited Assyrian share of Turkey/Syria/Iraq-born in Germany"
+DEU,Chechen,fable,deferred,taxonomy/proposed/europe_notes.md,"Estimate only (about 50,000, press); no citable share of Russian citizens"
+DEU,Danish,fable,proposed,taxonomy/proposed/europe_notes.md,"Danish minority of Schleswig (about 50,000) as an overlay in Flensburg, Schleswig-Flensburg, Nordfriesland; leaf nwe.danish exists"
+DEU,Danish,astra,proposed,taxonomy/proposed/europe_notes.md,"Same as fable row: about 50,000 (Schleswig-Holstein State Chancellery 2026) overlay proposed"
+DEU,Kazakh,fable,deferred,taxonomy/proposed/europe_notes.md,Kazakhs come from the remainder of the existing DEU/KAZ override (6.8% of 1.335M); no cited count of ethnic Kazakhs found. DEU crosswalk now keeps Kazakh citizens' own mix (not Aussiedler)
+DEU,Kyrgyz,fable,proposed,taxonomy/proposed/europe_overrides.csv,"DEU/KGZ override German 0.81 (bpb/BVA: 74,000 Aussiedler arrivals from Kyrgyzstan; Mikrozensus 2025: 91,000 first generation), as for DEU/KAZ; used by the second-generation overlay"
+DEU,North Frisian,astra,proposed,taxonomy/proposed/europe_notes.md,"North Frisians 50,000-60,000 (FCNM 2nd State Report) overlay in Nordfriesland; leaf nwe.frisian exists"
+DEU,Russian,fable,proposed,taxonomy/proposed/europe_overrides.csv; sources/DEU/crosswalk.csv; sources/DEU/NOTES.md,"DEU/UKR override replaced (Ukrainian 0.89, Russian 0.06, German 0.03): proposed UKR override (Razumkov Centre 2017: 92% Ukrainian, 6% Russian in government-controlled Ukraine) replaces the 2001 census mix (17.7% Russian) for post-2022 arrivals; DEU crosswalk for Ukrainian citizens already uses 0.92/0.06"
+DEU,Sorb,fable,proposed,taxonomy/proposed/europe_notes.md,"Sorbs about 60,000 (FCNM 2nd State Report: 2/3 Saxony, 1/3 Brandenburg) overlay in Lusatia; leaf eeu.sorbian exists"
+DEU,Sorb,astra,proposed,taxonomy/proposed/europe_notes.md,Same as fable row; overlay proposed
+DEU,Yazidi,fable,deferred,taxonomy/proposed/europe_notes.md,"No census; estimates 60,000-230,000 disagree widely; owner decision on an overlay"
+DNK,Faroese,astra,rejected,taxonomy/proposed/europe_notes.md,"10,720 Faroe-born (0.18%) is below the 50,000 / 0.5% bar; adapter change (BEF5F) described as low priority"
+DNK,Greenlandic origin,astra,rejected,taxonomy/proposed/europe_notes.md,"17,646 (0.3%) is below the 50,000 / 0.5% bar; adapter change described as low priority"
+DNK,Inuit (Greenlandic),fable,rejected,taxonomy/proposed/europe_notes.md,"About 16,800 (0.28%) is below the 50,000 / 0.5% bar; same as astra row"
+DNK,Sinhalese,fable,deferred,taxonomy/proposed/europe_notes.md,Plausible (mostly Tamil refugees) but no citable Tamil share for Denmark found
+ESP,Afro-Venezuelan,fable,fixed,sources/ESP/crosswalk.csv; sources/ESP/NOTES.md,"Crosswalk regenerated: Venezuela Afro-Venezuelan 12.6% -> 3.6%, Bolivia Quechua 31% -> 15%, Aymara -> 14%"
+ESP,"Amazigh, unspecified",fable,deferred,taxonomy/proposed/europe_notes.md,"Morocco's own mix exports 13% 'Amazigh, unspecified' (MENA region's MAR targets); no Spanish source on regional origin; noted for the MAR owner"
+ESP,Roma,fable,proposed,taxonomy/proposed/europe_notes.md,"Spanish Gitanos (government strategy 725,000-750,000; leaf eeu.gitano exists) in the Roma overlay proposal for countries without a Roma census count"
+ESP,Roma,astra,proposed,taxonomy/proposed/europe_notes.md,Same as fable row (Spanish Roma strategy 2012-2020 / Council of the EU 2026)
+EST,Russian,fable,proposed,taxonomy/proposed/europe_overrides.csv; taxonomy/proposed/europe_notes.md,"EST/UKR override (proposed UKR override (Razumkov Centre 2017: 92% Ukrainian, 6% Russian in government-controlled Ukraine) replaces the 2001 census mix (17.7% Russian) for post-2022 arrivals); EST adapter change to the annual register RV0222U (Russian 20.29% in 2026) proposed"
+EST,Russian,astra,proposed,taxonomy/proposed/europe_overrides.csv; taxonomy/proposed/europe_notes.md,"Same: EST/UKR override plus register-based adapter change (Estonian 68.54, Russian 20.29, Ukrainian 5.53)"
+EST,Ukrainian,fable,proposed,taxonomy/proposed/europe_notes.md,Register 2025 Ukrainian 5.37%: adapter change to RV0222U proposed; post-census overlay uses UN DESA stock by design (D-034)
+EST,Ukrainian,astra,proposed,taxonomy/proposed/europe_notes.md,Same as fable row: RV0222U 2026 (5.53%) proposed for the EST adapter
+FIN,"Eastern European, unspecified",fable,deferred,taxonomy/proposed/europe_notes.md,Valid; UN DESA successor-state weights for Finland are unusable (Russia 0.12 of USSR successors); needs Statistics Finland language x background table
+FIN,Roma,fable,rejected,,"Finnish Kale about 10,000-12,000 (0.2%) is below the 50,000 / 0.5% bar"
+FIN,Sámi,fable,proposed,taxonomy/proposed/europe_notes.md,"leaf nwe.sami_people exists; Sápmi overlay (NOR/SWE/FIN) proposed with counts and municipalities; census-type data absent (Sámi Parliament roll 10,759, 2019)"
+FRA,"Afro-Caribbean, unspecified",fable,proposed,taxonomy/proposed/europe_notes.md,"DOM-born in metropolitan France 364,800 (INSEE Première 1389, 2008, verified): rows FRA/GLP, MTQ, REU, GUF proposed for second_generation.csv"
+FRA,"Amazigh, unspecified",fable,deferred,taxonomy/proposed/europe_notes.md,"Morocco's own 'Amazigh, unspecified' share is the cause (MAR targets, MENA region); flagged in notes section 5; NLD override folds it into named groups"
+FRA,Armenian,fable,deferred,taxonomy/proposed/europe_notes.md,"No census; community estimates 400,000-600,000 (from memory); owner decision on an Armenian overlay"
+FRA,Chechen,fable,deferred,taxonomy/proposed/europe_notes.md,"Estimates only (30,000-67,000); no citable share of Russia-born"
+FRA,Kabyle,fable,deferred,taxonomy/proposed/europe_notes.md,Kabyle share of Algerian-origin (about 40%) is an academic estimate quoted from memory; no verified source
+FRA,Ngazidja (all Comorian leaves together),fable,deferred,taxonomy/proposed/europe_notes.md,INSEE (about 150k immigrants) and UN DESA (232k) disagree; FRA birthplace groups do not single out Comoros; needs a cited second-generation row
+FRA,Roma,fable,proposed,taxonomy/proposed/europe_notes.md,"Roma, Manouches, Gitans, Gens du voyage 300,000-500,000 (CoE 2012) in the Roma overlay proposal (owner decision; leaves eeu.roma/eeu.sinti/eeu.gitano exist)"
+FRA,Sahrawi,fable,deferred,taxonomy/proposed/europe_notes.md,"Sahrawi 1.6% is in Morocco's own mix (MAR targets, MENA region); flagged in notes; NLD override drops it"
+FRA,Sinhalese,fable,deferred,taxonomy/proposed/europe_notes.md,No citable Tamil share for France found (reference from memory)
+FRA,Soninke,fable,deferred,taxonomy/proposed/europe_notes.md,Soninke predominance among Malian migrants is plausible but the cited studies were not verified
+FRO,Danish,astra,fixed,sources/FRO/national_targets.csv; sources/FRO/NOTES.md,"Danish 8.0% -> 3.0% (2011 census first language, government page verified); other nationalities 5% (Filipino 0.87, Polish 0.67, Thai 0.30, Icelandic 0.28 …); Faroese 92%"
+GBR,"Afro-Caribbean, unspecified",fable,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md,White and Black Caribbean (513k) no longer half Afro-Caribbean: kept as Mixed (proposed leaf); 'Other Black' stays a continent-only answer (D-033)
+GBR,"Afro-Caribbean, unspecified",astra,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,Same: WBC kept as its own mixed group; Afro-Caribbean falls by about 256k
+GBR,"Black South African, language not stated",fable,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md,"'African unspecified' now takes the named Black African write-in distribution (South African 1%), removing the 161k artefact"
+GBR,"European, unspecified",fable,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md,"'European Mixed' and 'Other White, White unspecified' (E&W) and Scotland 'Other White' split by the named European write-ins of TS022 (Polish 29%, Romanian 16%, Italian 7% …); 'Other Eastern European' by named Eastern European write-ins"
+GBR,"Hausa (with Kanuri, Tiv, Nupe, Igala and other northern Nigerian leaves)",fable,deferred,taxonomy/proposed/europe_notes.md,No citable Nigerian-diaspora ethnic split (ONS main language has no Hausa category); flagged as a Nigeria export problem
+GBR,"Hispanic or Latino, unspecified",fable,proposed,taxonomy/proposed/europe_renames.csv,"Rename mix.latino_unspecified -> 'Latin American, unspecified'; the count includes 'Hispanic or Latin American' write-ins from every census block, so it exceeds the Mixed-block 56k"
+GBR,Iraqi Arab,fable,deferred,taxonomy/proposed/europe_notes.md,Resolve-step design (Arab answers by UN stock x Arab share); code change described (split by census Arab write-ins or birthplace of the Arab group)
+GBR,"Mixed, unspecified (United Kingdom)",fable,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,The four census Mixed categories are kept as Mixed (three proposed leaves plus mix.mixed_gbr); two-group write-ins under Other Mixed -> mix.mixed_gbr
+GBR,"Nilotic and Saharan, unspecified",fable,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md,By-product of 'African unspecified' resolution; now national named distribution (Sudanese about 1.5%)
+GBR,Sinhalese,fable,deferred,taxonomy/proposed/europe_notes.md,No citable Tamil/Sinhalese split for UK Sri Lankans (reference from memory)
+GBR,Somali,fable,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_notes.md,'African unspecified' (614k) now takes the named write-in distribution (Somali 23% incl. Somalilander) instead of the unit's non-national-origin groups; resolve.py fix proposed
+GBR,Somali,astra,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_notes.md,Same: cause confirmed (national-origin answers excluded from the weights); crosswalk fix plus proposed code fix
+GBR,White and Asian,astra,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,"White and Asian 488,225 -> proposed leaf mix.white_asian_gbr"
+GBR,White and Black African,astra,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,"White and Black African 249,596 -> proposed leaf mix.white_black_african_gbr"
+GBR,White and Black Caribbean,astra,fixed,sources/GBR/crosswalk.csv; sources/GBR/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,"White and Black Caribbean 513,042 -> proposed leaf mix.white_black_caribbean_gbr"
+GBR,"White, Northern Ireland",fable,proposed,taxonomy/proposed/europe_notes.md,Split NI 'White' by national identity per Data Zone (as D-032) proposed instead of a rename; the leak into IMN and GIB is fixed by their new targets
+GGY,English,fable,fixed,sources/GGY/national_targets.csv; sources/GGY/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,"Electronic Census 2023 table 5.2.1 (verified): Guernsey-born 59.2% of known birthplace (proposed leaf nwe.guernsey), UK/Ireland 26.3%, Portugal 2.3, Latvia 1.5, other Europe 3.0, rest of world 6.9"
+GGY,Guernsey people,astra,fixed,sources/GGY/national_targets.csv; sources/GGY/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,"Proposed leaf nwe.guernsey, 33,955 Guernsey-born (59.2% of known birthplace)"
+GGY,Guernsey people (Guernesiais),fable,fixed,sources/GGY/national_targets.csv; sources/GGY/NOTES.md; taxonomy/proposed/europe_new_leaves.csv,Same as astra row
+GGY,Latvian,astra,fixed,sources/GGY/national_targets.csv; sources/GGY/NOTES.md,Latvia-born 887 (1.5% of known birthplace)
+GGY,Portuguese,astra,fixed,sources/GGY/national_targets.csv; sources/GGY/NOTES.md,"Portugal-born 1,326 (2.3% of known birthplace)"
+GIB,Spanish,fable,fixed,sources/GIB/national_targets.csv; sources/GIB/NOTES.md,"Census 2012 nationality: Gibraltarian 79.0, other British 13.2, Spanish 2.1, Moroccan 1.6, other EU 2.4, other 1.6; Afro-Caribbean and White NIR gone"
+GRC,Macedonian,fable,deferred,taxonomy/proposed/europe_notes.md,No ethnic census since 1951; speaker vs identity estimates disagree 10-fold; owner decision
+HUN,Chinese,astra,rejected,,"18,154 Chinese citizens (0.19%) is below the 50,000 / 0.5% bar"
+HUN,"Han, sub-group not reported",fable,rejected,,"About 20,800 China-born (0.2%) is below the 50,000 / 0.5% bar"
+HUN,Roma,fable,rejected,,"census preferred (brief rule); the map follows the census count, already tagged undercounted; estimates range noted (census 2022 2.5% vs 7.5-8.9% estimates)"
+IMN,"Afro-Caribbean, unspecified",fable,fixed,sources/IMN/national_targets.csv; sources/IMN/NOTES.md,Census 2021 ethnicity: Black 0.6% in all (unk.black_unspecified); UK mix no longer imported
+IMN,"Afro-Caribbean, unspecified",astra,fixed,sources/IMN/national_targets.csv; sources/IMN/NOTES.md,"Same: 483 Black residents in all; Afro-Caribbean 1,030 -> none named"
+IMN,Manx,fable,fixed,sources/IMN/national_targets.csv; sources/IMN/NOTES.md,Census self-identification (White Manx 48.2%) used rather than birthplace (49.6%)
+IMN,Manx,astra,fixed,sources/IMN/national_targets.csv; sources/IMN/NOTES.md,"White Manx 40,555 (48.2%), White British 38.4%, Irish 2.7%, other White 5.3%, Asian 3.1%, Mixed 1.0%, Black 0.6%"
+IRL,Afro-Brazilian (preto),fable,fixed,sources/IRL/crosswalk.csv; sources/IRL/NOTES.md,"Crosswalk regenerated with the current Brazil build (preto 10.2%, pardo 45%); the Black-African part now uses African origins only"
+IRL,"European, unspecified",fable,fixed,sources/IRL/crosswalk.csv; sources/IRL/NOTES.md,"'Any other White' of Irish, UK, dual/unknown, other-EU and rest-of-Europe citizenship now split by the European groups of the matching UN DESA origins (UK citizens: white UK groups); low confidence"
+IRL,Filipino,astra,rejected,,"19,846 Philippines-born (0.39%) is below the 50,000 / 0.5% bar; they stay in the 'other Asian' answers"
+IRL,Hausa,fable,deferred,taxonomy/proposed/europe_notes.md,No citable Nigerian-diaspora split; flagged as a Nigeria export problem
+IRL,"Indo-Aryan South Asian, unspecified",fable,fixed,sources/IRL/crosswalk.csv; sources/IRL/NOTES.md,Indian/Pakistani/Bangladeshi category split by UN DESA stock of the three countries with their mixes (Malayali share still from India's national mix: deferred)
+IRL,Russian,fable,proposed,taxonomy/proposed/europe_overrides.csv,"IRL/UKR override: proposed UKR override (Razumkov Centre 2017: 92% Ukrainian, 6% Russian in government-controlled Ukraine) replaces the 2001 census mix (17.7% Russian) for post-2022 arrivals"
+IRL,Zulu,fable,fixed,sources/IRL/crosswalk.csv; sources/IRL/NOTES.md,"Black African now takes the African groups of sub-Saharan origins excluding South Africa (UN DESA lists only Nigeria for Ireland), removing about 21,500 Zulu/Xhosa/Tswana/Sotho"
+ISL,Ukrainian,fable,fixed,sources/ISL/national_targets.csv; sources/ISL/NOTES.md,"Statistics Iceland 1 Jan 2026 (verified via API): immigrants by country of birth incl. 4,719 Ukraine-born; Icelandic 78.3%"
+ITA,Aromanian,fable,fixed,sources/ITA/crosswalk.csv; sources/ITA/NOTES.md; sources/DNK/crosswalk.csv; sources/DNK/NOTES.md; sources/FIN/crosswalk.csv; sources/FIN/NOTES.md; sources/NOR/crosswalk.csv; sources/NOR/NOTES.md; sources/SWE/crosswalk.csv; sources/SWE/NOTES.md,"All origin-mix crosswalks in the region regenerated: Albania Aromanian 6.5% -> 0, Greek 8.0% -> 1.1%"
+ITA,German,fable,proposed,taxonomy/proposed/europe_notes.md,"South Tyrolean German speakers (314,604 in 2011; leaf nwe.south_tyrolean exists) as a Bolzano province overlay"
+ITA,Greek,fable,fixed,sources/ITA/crosswalk.csv; sources/ITA/NOTES.md,Albania mix regenerated: Greek 8.0% -> 1.1% of Albanian citizens
+ITA,Hausa,fable,deferred,taxonomy/proposed/europe_notes.md,Edo predominance plausible but no citable split; Nigeria export problem flagged
+ITA,Hindi,fable,deferred,taxonomy/proposed/europe_notes.md,Punjabi predominance among Indians in Italy plausible but no citable split
+ITA,Hungarian,fable,deferred,taxonomy/proposed/europe_notes.md,No source on the regional origin of Romanian emigrants to Italy quoted; Romania's national mix kept
+ITA,Ladin,fable,proposed,taxonomy/proposed/europe_notes.md,"Ladins (20,548 in 2011) in the same ASTAT-based Bolzano overlay as South Tyroleans (leaf seu.ladin exists)"
+ITA,Punjabi,fable,deferred,taxonomy/proposed/europe_notes.md,No citable Punjabi share of Indian and Pakistani citizens in Italy
+ITA,Roma,fable,proposed,taxonomy/proposed/europe_notes.md,"Italian Rom and Sinti (CoE 2012: 120,000-180,000) in the Roma overlay proposal"
+ITA,Slovene,fable,deferred,taxonomy/proposed/europe_notes.md,"No census; estimates 50,000-100,000 disagree; owner decision on a Friuli-Venezia Giulia overlay"
+ITA,Zhuang (all non-Han leaves from China's mix together),fable,deferred,taxonomy/proposed/europe_notes.md,Plausible (Zhejiang/Fujian Han migrants) but no source quoted; flagged as a China export problem
+JEY,British,fable,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Census 2021 ethnicity: British 30.5% (UK white groups' proportions)
+JEY,"British, unspecified",astra,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Same: British 30.5%
+JEY,Irish,astra,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Irish 2.1%
+JEY,Jersey people,fable,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,"Jersey 44.4% (verified in parish profiles), British 30.5, Portuguese/Madeiran 9.4, Polish 3.0 …"
+JEY,Jersey people,astra,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Full table 3.4 shares used (main shares verified; the report site blocks automated access)
+JEY,Polish,fable,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Polish 3.0% (ethnicity)
+JEY,Polish,astra,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Polish 3.0%
+JEY,Portuguese (Madeiran),fable,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Portuguese/Madeiran 9.4% (ethnicity; seu.portuguese has Madeiran as alt name)
+JEY,Portuguese / Madeiran,astra,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Portuguese/Madeiran 9.4%
+JEY,Romanian,astra,fixed,sources/JEY/national_targets.csv; sources/JEY/NOTES.md,Romanian 1.4%
+LIE,Austrian,fable,fixed,sources/LIE/national_targets.csv; sources/LIE/NOTES.md,Nationality 2023: Austrian 9.1 -> 5.7
+LIE,Liechtensteiner,fable,fixed,sources/LIE/national_targets.csv; sources/LIE/NOTES.md,Liechtensteiner 29.8 -> 65.7 (citizens; census residence-at-birth 58.1% noted as lower bound)
+LIE,Liechtensteiner,astra,fixed,sources/LIE/national_targets.csv; sources/LIE/NOTES.md,Census 2020 residence at birth noted as range (58.1%); citizenship series used for named groups
+LIE,Swiss (language region not split),fable,fixed,sources/LIE/national_targets.csv; sources/LIE/NOTES.md,Swiss 28.9 -> 9.3
+LIE,Swiss (language region not split),astra,fixed,sources/LIE/national_targets.csv; sources/LIE/NOTES.md,Swiss 28.9 -> 9.3 (census residence at birth 13.3% noted)
+LTU,Belarusian,astra,fixed,sources/LTU/national_targets.csv; sources/LTU/NOTES.md,Register 1 Jan 2025: Belarusian 2.12%
+LTU,Russian,fable,fixed,sources/LTU/national_targets.csv; sources/LTU/NOTES.md,Russian 7.8 -> 5.0 (register 2025; census 2021 5.0)
+LTU,Russian,astra,fixed,sources/LTU/national_targets.csv; sources/LTU/NOTES.md,Russian 4.99% (register 2025)
+LTU,Ukrainian,astra,fixed,sources/LTU/national_targets.csv; sources/LTU/NOTES.md,Ukrainian 2.21% (register 2025)
+MCO,Belgian (Flemish/Walloon not split),astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Belgian 2.7% (IMSEE census 2023 nationality)
+MCO,British,fable,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,British 7.5%
+MCO,"British, unspecified",astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,British 7.5%
+MCO,Dutch,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Dutch 1.3%
+MCO,French,fable,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,French 17.6 -> 22.1
+MCO,French,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,French 22.1%
+MCO,German,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,German 2.4%
+MCO,Greek,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Greek 1.2%
+MCO,Italian,fable,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Italian 77.3 -> 19.6
+MCO,Italian,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Italian 19.6%
+MCO,Monegasque,fable,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Monégasque 23.9% (existing leaf nwe.monegasque)
+MCO,Monégasque,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Monégasque 23.9%
+MCO,Portuguese,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Portuguese 0.4 -> 1.3
+MCO,Russian,astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Russian 3.1%
+MCO,Swiss (language region not split),astra,fixed,sources/MCO/national_targets.csv; sources/MCO/NOTES.md,Swiss 3.1%
+MDA,Moldovan,fable,proposed,taxonomy/proposed/europe_notes.md,MDA adapter change: Transnistrian 2015 census by district for left-bank units
+MDA,Moldovan,astra,proposed,taxonomy/proposed/europe_notes.md,Same: left-bank units should use the 2015 Transnistrian distribution
+MDA,Russian,fable,proposed,taxonomy/proposed/europe_notes.md,Same (Russians about a third of Transnistria)
+MDA,Ukrainian,fable,proposed,taxonomy/proposed/europe_notes.md,Same (Ukrainians about a quarter of Transnistria)
+MLT,"Latin American (Colombian, Brazilian, Venezuelan)",fable,fixed,sources/MLT/national_targets.csv; sources/MLT/NOTES.md,"Hispanic or Latino 6,511 (1.25%) added as mix.latino_unspecified, taken from the 'Other' citizenship block"
+MLT,More than one racial origin,astra,fixed,sources/MLT/national_targets.csv; sources/MLT/NOTES.md,"More than one racial origin 6,101 (1.17%) added as mix.unspecified"
+MLT,Somali,fable,fixed,sources/MLT/national_targets.csv; sources/MLT/NOTES.md,"African groups of the 'Other' block scaled to the census 'African' 8,178: Somali 1.27 -> 0.77%"
+NLD,Arab (Turkey),fable,fixed,sources/NLD/crosswalk.csv; sources/NLD/NOTES.md,Regenerated with the corrected Turkey build: Arab (Turkey) 4.6% -> 1.3% of Turkish-origin; rest is Turkey's own target
+NLD,"Eastern European, unspecified",fable,deferred,taxonomy/proposed/europe_notes.md,Valid; successor-state weights from UN DESA unusable for NLD (Ukraine refugees dominate); CBS successor-state detail needed
+NLD,Frisian,fable,proposed,taxonomy/proposed/europe_notes.md,Frisians: overlay in Friesland proposed (CBS survey: 2% speak Frisian most at home; 42% in Friesland); leaf nwe.frisian exists
+NLD,Frisian,astra,proposed,taxonomy/proposed/europe_notes.md,Same: CBS Social Cohesion and Well-being survey figures in the overlay proposal
+NLD,"Maroon, unspecified",fable,deferred,taxonomy/proposed/europe_notes.md,Surinamese Maroon share (studies quoted from memory) not verified
+NLD,Riffian,fable,proposed,taxonomy/proposed/europe_overrides.csv; sources/NLD/crosswalk.csv; sources/NLD/NOTES.md,"NLD/MAR override Riffian 0.448 (Bovenkerk & Fokkema 2016, CBS register; verified); applied in the regenerated NLD crosswalk (was 3.9%)"
+NLD,Somali,fable,deferred,taxonomy/proposed/europe_notes.md,NLD source is CBS herkomstland (already first and second generation); the doubling likely comes from the PC4 'Africa' remainder spread; needs a check of the NLD adapter's remainder rule
+NLD,Zulu,fable,deferred,taxonomy/proposed/europe_notes.md,Valid (South Africa-origin Dutch are mostly White) but no cited split; the PC4 'Africa' remainder spread also needs checking
+NOR,Sami,fable,proposed,taxonomy/proposed/europe_notes.md,"leaf nwe.sami_people exists; Sápmi overlay (NOR/SWE/FIN) proposed with counts and municipalities; census-type data absent (Norway about 1%: roll 25,690 adults 2025)"
+NOR,Sinhalese,fable,deferred,taxonomy/proposed/europe_notes.md,No citable Tamil share for Norway found
+NOR,Sámi,astra,proposed,taxonomy/proposed/europe_notes.md,"leaf nwe.sami_people exists; Sápmi overlay (NOR/SWE/FIN) proposed with counts and municipalities; census-type data absent (SSB: 25,690 on the 2025 roll)"
+POL,Russian,fable,proposed,taxonomy/proposed/europe_overrides.csv,"POL/UKR override: proposed UKR override (Razumkov Centre 2017: 92% Ukrainian, 6% Russian in government-controlled Ukraine) replaces the 2001 census mix (17.7% Russian) for post-2022 arrivals"
+POL,Ukrainian,fable,deferred,,The overlay raises Ukraine-born to the UN DESA 2024 stock (1.10M) by design (D-034); register counts (1.5M) are higher; references disagree
+PRT,Fang,fable,fixed,sources/PRT/crosswalk.csv; sources/PRT/NOTES.md,Crosswalk regenerated: Fang 2.1% of non-EU-born -> 0 (São Tomé now Forro/Cape Verdean); Guinea-Bissau Fula/Balanta now ahead of Mandinka
+PRT,Mixed ethnic origin (no migration background),astra,deferred,taxonomy/proposed/europe_notes.md,"Survey (ICOT 2023, ages 18-74) self-identified mixed people without migration background; no census basis and the Portuguese residual has no ethnic split; owner decision"
+PRT,Portuguese,fable,deferred,sources/PRT/crosswalk.csv; sources/PRT/NOTES.md,Birthplace-based design (PRT NOTES admits up to 3 points); needs INE country of birth by nationality to exclude retornados and emigrants' children
+PRT,Roma,fable,proposed,taxonomy/proposed/europe_notes.md,"Portuguese Ciganos (INE ICOT 2023: 47,500 aged 18-74; ACM 2017: 37,089) in the Roma overlay proposal (leaf eeu.gitano)"
+PRT,Roma,astra,proposed,taxonomy/proposed/europe_notes.md,Same (ICOT 2023)
+PRT,Spanish,fable,deferred,,"Already addressed by the owner's D-041 (White Brazilians stay 'White Brazilian', settler conversion to Spanish removed); check after rebuild"
+ROU,Roma,fable,rejected,,"census preferred (brief rule); the map follows the census count, already tagged undercounted; estimates range noted (census 3.4% vs CoE 8.6%)"
+RUS,Andi,astra,rejected,sources/RUS/NOTES.md,"16,758 is below the 50,000 / 0.5% bar; Andi stay inside Avar (alt name)"
+RUS,Chechen,fable,proposed,taxonomy/proposed/europe_notes.md,Top-level placement of the Caucasus family is a macro.yaml (shared) owner decision; shares match the census
+RUS,Hill Mari,astra,rejected,sources/RUS/NOTES.md,"14,077 is below the 50,000 / 0.5% bar; Hill Mari stay inside Mari (alt name)"
+RUS,"Tatar, sub-group not reported",fable,proposed,taxonomy/proposed/europe_renames.csv,Rename tms.tatar.unspecified -> 'Volga-Ural Tatar'
+RUS,Tsez (Dido),astra,rejected,sources/RUS/NOTES.md,"14,881 is below the 50,000 / 0.5% bar; Tsez stay inside Avar (alt name)"
+RUS,Turkish,fable,fixed,sources/RUS/crosswalk.csv; sources/RUS/NOTES.md,"Census 'Turks' -> Meskhetian Turk 97.4% / Turkish 2.6% (Rosstat 2021 by subject: Rostov, KBR, Stavropol, Krasnodar …; metro share kept Turkish)"
+SJM,"Filipino, unspecified",astra,fixed,sources/SJM/national_targets.csv; sources/SJM/NOTES.md; taxonomy/proposed/europe_notes.md,"Targets written (SSB 1 Jan 2026, verified: Filipino 136); invisible until the population grid (7.7 people) is fixed, proposed in notes"
+SJM,Norwegian,astra,fixed,sources/SJM/national_targets.csv; sources/SJM/NOTES.md; taxonomy/proposed/europe_notes.md,"Norwegian 1,598 of 2,904; grid-total problem proposed"
+SJM,Russian,astra,fixed,sources/SJM/national_targets.csv; sources/SJM/NOTES.md; taxonomy/proposed/europe_notes.md,Russian 305; grid-total problem proposed
+SJM,Thai,astra,fixed,sources/SJM/national_targets.csv; sources/SJM/NOTES.md; taxonomy/proposed/europe_notes.md,Thai 115; grid-total problem proposed
+SRB,Muslim (nationality),astra,fixed,sources/SRB/national_targets.csv; sources/SRB/NOTES.md,"Muslims 13,011 added as existing leaf eeu.muslim_nationality, taken from unk.no_response"
+SRB,Roma,fable,rejected,,"census preferred (brief rule); the map follows the census count, already tagged undercounted; estimates range noted (census 2.0% vs CoE 8.2%)"
+SRB,Russian,astra,fixed,sources/SRB/national_targets.csv; sources/SRB/NOTES.md,"Russians 10,486 added as eeu.russian, taken from unk.no_response"
+SVK,Roma,fable,proposed,taxonomy/proposed/europe_notes.md,SVK adapter change: count Roma by first or second nationality (2.87%); the Atlas estimate (7.6%) not used (census preferred)
+SVK,Roma,astra,proposed,taxonomy/proposed/europe_notes.md,Same: weight first and additional nationality responses (code change)
+SVN,Albanian,fable,fixed,sources/SVN/national_targets.csv; sources/SVN/NOTES.md,"Foreign citizens 2025 by citizenship added (Kosovo 29,905 -> Albanian); Albanian 0.38 -> 1.8%"
+SVN,Bosniak,astra,fixed,sources/SVN/national_targets.csv; sources/SVN/NOTES.md,2002 census (verified table 53) applied to Slovenian citizens plus foreign citizens 2025: Bosniak 4.2 -> 3.5% (BIH citizens take Bosnia's mix)
+SVN,Croat,fable,fixed,sources/SVN/national_targets.csv; sources/SVN/NOTES.md,Croat 3.8 -> 2.9% (2002 census 1.8% for citizens plus Croatian and Bosnian citizens)
+SVN,Croat,astra,fixed,sources/SVN/national_targets.csv; sources/SVN/NOTES.md,"Same method as astra suggested (2002 base, later migration separately)"
+SVN,Serb,fable,fixed,sources/SVN/national_targets.csv; sources/SVN/NOTES.md,Serb 5.3 -> 4.4% (2002 census 2.0% plus Bosnian and Serbian citizens); within the auditor's upper range after recent immigration
+SVN,Serb,astra,fixed,sources/SVN/national_targets.csv; sources/SVN/NOTES.md,Same: 2002 census base plus SiStat 2025 foreign citizens
+SWE,Assyrian,fable,deferred,taxonomy/proposed/europe_notes.md,"No census; community estimates 120,000-150,000 from memory; needs cited Assyrian shares of Syria/Iraq/Turkey-born in Sweden"
+SWE,Bosniak,fable,deferred,taxonomy/proposed/europe_notes.md,Bosnian refugees in Sweden were mostly Bosniak (plausible) but no cited share; Yugoslavia-born row left unsplit
+SWE,Finnish,astra,proposed,taxonomy/proposed/europe_notes.md,"Sweden Finns 400,000-700,000 incl. Sweden-born (Swedish Institute): overlay or third-generation count proposed"
+SWE,Roma,fable,proposed,taxonomy/proposed/europe_notes.md,"Swedish Roma about 50,000 (government) in the Roma overlay proposal"
+SWE,Sami,fable,proposed,taxonomy/proposed/europe_notes.md,"leaf nwe.sami_people exists; Sápmi overlay (NOR/SWE/FIN) proposed with counts and municipalities; census-type data absent (Sweden 20,000-40,000)"
+SWE,Somali Bantu,fable,deferred,taxonomy/proposed/europe_notes.md,Somali Bantu 14% is in Somalia's own mix (other region); flagged as a Somalia export problem
+SWE,Sámi,astra,proposed,taxonomy/proposed/europe_notes.md,"leaf nwe.sami_people exists; Sápmi overlay (NOR/SWE/FIN) proposed with counts and municipalities; census-type data absent (Swedish Institute / Truth Commission 20,000-40,000)"
+SWE,Tornedalian,astra,proposed,taxonomy/proposed/europe_notes.md,"Tornedalians about 50,000 (Swedish Institute) overlay in the Torne valley; leaf nwe.tornedalian exists"
+UKR,Russian,fable,rejected,,"The 2001 census is the latest census; surveys cover a different territory and question (references disagree); census kept, range noted"
+VAT,Swiss (language region not split),astra,deferred,taxonomy/proposed/europe_notes.md,VAT has no build at all (no data/stats/VAT.json); composition irrelevant until it is built
+XKX,Albanian,fable,fixed,sources/XKX/national_targets.csv; sources/XKX/NOTES.md,Census 2024 incl. northern estimates (verified): Albanian 86.6 -> 90.8
+XKX,Albanian,astra,fixed,sources/XKX/national_targets.csv; sources/XKX/NOTES.md,"Official series used: Albanian 90.79, Serb 3.31, Bosniak 1.69, Turk 1.21, Ashkali 1.01, Egyptian 0.66, Gorani 0.57, Roma 0.54"
+XKX,Serb,fable,fixed,sources/XKX/national_targets.csv; sources/XKX/NOTES.md,Serb 7.8 -> 3.31% (census with northern estimates); OSCE about 5% and older 6-7% noted as range
+XKX,Serb,astra,fixed,sources/XKX/national_targets.csv; sources/XKX/NOTES.md,Serb 3.31% (official series)

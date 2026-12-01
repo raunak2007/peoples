@@ -1,0 +1,4 @@
+group_id,share,source,year
+bnt.barundi,0.965840,Burundi has no ethnic census since independence; Barundi (Hutu and Tutsi; no separate leaves) = remainder after Twa and foreign-born,2008
+unk.foreign_unspecified,0.024700,"UN DESA International Migrant Stock 2024 (via Our World in Data): 351,242 foreign-born in Burundi = 2.47% of the 2025 grid population; filled by the build from UN stock by origin (origin mixes for DR Congo and Tanzania in taxonomy/proposed/africa_overrides.csv)",2024
+ksf.twa,0.009460,"UNIPROBA 2008 survey of Batwa (78,071) against the 2008 census total 8,053,574 = 0.97%, reproduced in World Bank, Burundi Indigenous Peoples Planning Framework, table 1 (https://documents1.worldbank.org/curated/en/099245009072237966/pdf/P1729880982d520010915a0e067e874c9bf.pdf#page=14)",2008

@@ -1,0 +1,14 @@
+group_id,share,source,year
+afd.grenadian,0.835856,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, remainder after immigrants",2021
+mix.mixed_caribbean,0.101000,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): mixed",2021
+unk.no_response,0.020000,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): unknown",2021
+sas.indo_caribbean,0.014000,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): east_indian",2021
+edn.white_west_indian,0.009000,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): white",2021
+afd.afro_trinidadian,0.006799,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021
+afd.virgin_islander,0.004080,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021
+afd.vincentian,0.002739,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021
+ind.kalinago,0.002000,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): kalinago",2021
+afd.barbadian,0.001442,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021
+afd.saint_lucian,0.001222,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021
+afd.jamaican,0.000935,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021
+afd.afro_guyanese,0.000927,"Grenada Central Statistical Office, 2021 Census preliminary results, table 16 (non-institutional residents): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2021

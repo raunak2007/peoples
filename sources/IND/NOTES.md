@@ -104,3 +104,34 @@ polygon with that unit's mix).
 - Karnataka Valmiki/Nayaka (3.3M) if the owner wants caste-like STs shown as groups.
 - Leaves for the larger `dsa.other_adivasi_other` tribes: Andh (474k), Pardhi (260k), Dhanka (413k),
   Koli Dhor (402k), Bharia/Bhumia (434k), Binjhwar (281k), Saur (167k).
+
+## Audit 5 (1 Dec 2026)
+
+Crosswalk changes (no adapter change):
+
+- **New tribe leaves** (proposed in `taxonomy/proposed/south_asia_new_leaves.csv`; the crosswalk
+  already uses them, so groups.yaml must gain them before the next build): every Scheduled Tribe of
+  50,000+ (A-11, all states summed) that sat in `dsa.other_adivasi_other`, `dsa.other_dravidian_adivasi`
+  or `dsa.other_munda` and is a tribe rather than a caste-like category — Andh 487k, Dhanka/Tadvi 413k,
+  Koli Dhor/Tokre Koli 404k, Naikda (Gujarat, Maharashtra, Rajasthan, DNH, Daman, Goa) 491k, Bharia
+  Bhumia 309k, Binjhwar/Binjhal 281k, Lohra (incl. Kol Lohara) 258k, Pardhi 257k, Bedia 191k, Saur
+  168k, Bagata 142k, Jatapu 142k, Bhumia (Odisha) 126k, Agariya 126k, Panika/Pankha 123k, Patelia
+  118k, Konda Reddi 118k, Majhi (central India) 116k, Sounti 113k, Gawda 107k, Damor 93k, Chik
+  Baraik 78k, Karmali 67k, Bhaina 63k, Buksa 59k, Dhanwar 57k, Pao 57k, Majhwar 56k, Kotia 53k
+  (85 state-tribe rows). `dsa.other_adivasi_other` drops from 5.09M named-tribe members (2011) to about 0.59M of
+  genuinely small tribes.
+- **Poumai Naga** (ST 127k) and the Paola mother tongue → the existing leaf `tbu.naga.poumai`
+  (was `tbu.naga.other`).
+- **Arabic mother tongue** (55k, Indian residents) → `sas.indian_unspecified` like English and
+  Sanskrit (was `mena.arab_unspecified`, which the resolve step spread over Gulf and Levant
+  nationals: Saudi 20k, Egyptian 11k, Emirati 10k, Kuwaiti 9k ...).
+
+Left for the owner (caste-like ST categories, as in "Better leaves wanted"): Karnataka
+Naikda/Nayaka/Valmiki/Beda (3.30M), Kunbi of the Dangs (65k), Kammara (56k), Marati of South Kanara
+(82k), Rabari of the Gir nesses (60k), Valmiki of the Andhra agency (71k). Tribes under 50,000 stay in
+the residual leaves. Siddi (19.5k) stays `bnt.unspecified` (below the threshold for a leaf).
+
+Not fixable in the crosswalk (see `taxonomy/proposed/south_asia_notes.md`): Tulu (map 4.06M vs 1.85M
+in C-16) and Kutchi (2.03M vs 1.03M) are inflated by per-unit rescaling to the 2025 grid; "Hindi:
+Others" (16.7M) cannot be split by district because the adapter takes one leaf per mother-tongue code;
+Sri Lankan Tamil refugees (about 93k in Tamil Nadu) are inside the Tamil count.

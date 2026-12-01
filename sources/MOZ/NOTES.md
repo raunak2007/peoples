@@ -45,3 +45,19 @@ Portuguese first-language speakers are concentrated in Maputo, Matola and Beira,
 (-2.7) loses relative to the even spread. Before resolution, unit totals match the grid-weighted survey exactly (IPF).
 2017 census mother-tongue shares for comparison: Emakhuwa 26.1%, Portuguese 16.6%, Xichangana 8.6%, Cisena 7.1%, Elomwe 7.0%.
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- **Portuguese first language** (code 2, 14.9% of respondents) was wholly resolved to the unit's mix. The 2017
+  census race table (INE via UN Demographic Yearbook table 26: Mixed 212,540, White 22,258, Indian 15,492,
+  Pakistani 4,423, Chinese 1,746 of 26,899,105; read on data.un.org) is now carved out of it: Mestiço
+  (`mix.mestico_moz`, 0.79%), Portuguese (0.08%), Gujarati (Indians, mostly Gujarati-origin; judgement), Pakistani,
+  Chinese, in the cities; the rest of the code is still resolved to the unit's mix.
+- **'Other' languages** (code 96, 7.5%) are now split by Afrobarometer R9/R10 self-identification for the groups
+  whose languages the 2022 DHS does not list (Chichewa, Chope, Bitonga, Xironga, Makonde, Matewe, Ekoti, Kimwani)
+  instead of 2011 DHS language shares. Chopi and Ronga rise (Ronga ~0.2 -> ~0.7%), but stay below Afrobarometer
+  (Chopi 2.0-2.9, Ronga 1.6) because the DHS 'other' code is only 7.5% of respondents (Ronga and Chopi speakers
+  may answer Changana).
+- Koti (Ekoti, 0.3-1.4% from 5-16 respondents) and Matewe (1.0-1.6%) get no leaves: Koti -> Makhuwa (Makhuwa-group
+  language), Matewe (Tewe) -> other Shona-Tsonga.

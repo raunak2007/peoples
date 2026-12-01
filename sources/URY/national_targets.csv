@@ -1,0 +1,7 @@
+group_id,share,source,year
+edn.blanco_ury,0.866642,"INE Uruguay, Censo 2011, ascendencia principal (Cabella, Nathan and Tenenbaum 2013, Atlas sociodemografico, cuadro 1): blanca 90.7, afro o negra 4.8, indigena 2.4, asiatica 0.2, otra 0.2, ninguna principal 1.7: blanca",2011
+afd.afro_uruguayan,0.045864,"INE Uruguay, Censo 2011, ascendencia principal (Cabella, Nathan and Tenenbaum 2013, Atlas sociodemografico, cuadro 1): blanca 90.7, afro o negra 4.8, indigena 2.4, asiatica 0.2, otra 0.2, ninguna principal 1.7: afro o negra",2011
+unk.foreign_unspecified,0.044496,"UN DESA 2024 migrant stock 4.4% (Argentina, Venezuela, Spain, Brazil, Italy …); census shares scaled down",2011
+ind.unspecified,0.022932,"INE Uruguay, Censo 2011, ascendencia principal (Cabella, Nathan and Tenenbaum 2013, Atlas sociodemografico, cuadro 1): blanca 90.7, afro o negra 4.8, indigena 2.4, asiatica 0.2, otra 0.2, ninguna principal 1.7: indigena (Charrua/Guarani descent; 6.3-6.4% name it as one of their ancestries in 2023)",2011
+unk.no_response,0.018155,"INE Uruguay, Censo 2011, ascendencia principal (Cabella, Nathan and Tenenbaum 2013, Atlas sociodemografico, cuadro 1): blanca 90.7, afro o negra 4.8, indigena 2.4, asiatica 0.2, otra 0.2, ninguna principal 1.7: otra and ninguna principal",2011
+eas.han.unspecified,0.001911,"INE Uruguay, Censo 2011, ascendencia principal (Cabella, Nathan and Tenenbaum 2013, Atlas sociodemografico, cuadro 1): blanca 90.7, afro o negra 4.8, indigena 2.4, asiatica 0.2, otra 0.2, ninguna principal 1.7: asiatica",2011

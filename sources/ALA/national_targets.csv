@@ -1,0 +1,14 @@
+group_id,share,source,year
+nwe.finland_swede,0.740562,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Swedish registered language, not born in Sweden (Ålanders and Finland Swedes)",2025
+nwe.swedish,0.103321,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Swedish registered language, born in Sweden",2025
+nwe.finnish,0.044656,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Finnish",2025
+unk.other_unspecified,0.036775,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): other languages under 100 speakers each, and English (212, no single origin), spread to the area's mix",2025
+eeu.romanian,0.016766,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Romanian",2025
+eeu.latvian,0.016150,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Latvian",2025
+eeu.ukrainian,0.011545,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Ukrainian",2025
+eeu.russian,0.006324,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Russian",2025
+nwe.estonian,0.006032,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Estonian",2025
+msea.thai,0.005740,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Thai",2025
+mena.arab_unspecified,0.004248,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Arabic",2025
+nwe.german_people,0.004054,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): German",2025
+aun.tagalog,0.003827,"ÅSUB (Statistics and Research Åland), table BE036, population by language and country of birth, 31 Dec 2025 (30,836): Tagalog",2025

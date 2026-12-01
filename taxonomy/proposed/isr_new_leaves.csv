@@ -1,0 +1,2 @@
+id,name,parent_id,endonym,alt_names,reason,source
+mena.bedouin_israel,Bedouin (Negev and Galilee),mena.arab_mashriq,بدو,Negev Bedouin|Bedouin of Israel,"Owner request (D-043): Bedouin localities and the Negev dispersion are counted by CBS (bedouin_flag areas; 69,810 outside localities in the Southern District, census 2022)","CBS Census 2022 statistical areas; sources/ISR/neighbourhoods/README.md"

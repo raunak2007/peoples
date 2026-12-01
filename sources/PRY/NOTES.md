@@ -21,3 +21,26 @@ Confidence: high.
 | ind.guarani.mbya | 0.35 | ind.nivacle | 0.29 |
 | ind.guarani.ava | 0.29 | ind.guarani.kaiowa | 0.26 |
 | mix.pardo_bra | 0.29 | ind.enlhet | 0.15 |
+
+## Audit 5 (americas, 1 Dec 2026)
+
+Adds immigrants (UN DESA 2024: 2.5%, Brazilians the largest group, then Argentines, Koreans, Japanese); white 20% listed explicitly so the overlay does not take from Brazilian/Argentine immigrant leaves. Mennonites not separated (no census figure found; deferred).
+
+Confidence: medium.
+
+### Sources
+
+- UN DESA International Migrant Stock 2024 (composition)
+
+### Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
+
+| Before | % | After | % |
+|---|---|---|---|
+| mix.mestizo_pry | 77.71 | mix.mestizo_pry | 75.74 |
+| seu.spanish | 20.00 | seu.white_pry | 19.50 |
+| ind.guarani.mbya | 0.46 | unk.foreign_unspecified | 2.53 |
+| ind.guarani.ava | 0.36 | ind.guarani.mbya | 0.44 |
+| ind.nivacle | 0.29 | ind.guarani.ava | 0.35 |
+| ind.guarani.kaiowa | 0.26 | ind.nivacle | 0.28 |
+| ind.enlhet | 0.15 | ind.guarani.kaiowa | 0.25 |
+| ind.wichi | 0.15 | ind.enlhet | 0.15 |

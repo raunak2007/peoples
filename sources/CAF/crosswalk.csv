@@ -1,13 +1,16 @@
 source_code,source_label,group_id,share,basis,confidence,note
-1,haoussa,waf.hausa,1,self_id,medium,
+1,haoussa,waf.fula,0.500000,self_id,low,"DHS 1994-95 'Haoussa' = the Muslim northern bloc the 2003 census calls Arab-Fulani (Peuhl); Fula (Peuhl and Mbororo), split by judgement; CIA World Factbook (2003 census): 'Arab-Fulani (Peuhl) 6%'; CAR report to the CRC (CRC/C/CAF/2): 2003 census 38,589 Mbororo, 12,393 Pygmies; within: Nana-Mambéré|Ouham-Pendé|Ouham|Mambéré-Kadéï|Bangui"
+1,haoussa,mena.chadian_arab,0.350000,self_id,low,"DHS 1994-95 'Haoussa' = the Muslim northern bloc the 2003 census calls Arab-Fulani (Peuhl); Arab (Shuwa/Chadian Arab), split by judgement; CIA World Factbook (2003 census): 'Arab-Fulani (Peuhl) 6%'; CAR report to the CRC (CRC/C/CAF/2): 2003 census 38,589 Mbororo, 12,393 Pygmies; within: Vakaga|Bamingui-Bangoran|Haute-Kotto|Bangui"
+1,haoussa,waf.hausa,0.150000,self_id,low,"DHS 1994-95 'Haoussa' = the Muslim northern bloc the 2003 census calls Arab-Fulani (Peuhl); Hausa traders, split by judgement; CIA World Factbook (2003 census): 'Arab-Fulani (Peuhl) 6%'; CAR report to the CRC (CRC/C/CAF/2): 2003 census 38,589 Mbororo, 12,393 Pygmies; within: Bangui|Vakaga|Haute-Kotto"
 2,sara,nsa.sara,1,self_id,medium,
 3,mboum,waf.mbum,1,self_id,medium,
 4,gbaya,waf.gbaya,1,self_id,medium,
 5,mandjia,waf.manza,1,self_id,medium,Mandja = Manza
 6,banda,waf.banda,1,self_id,medium,
-7,ngbaka-bantou,waf.ngbaka,0.5,self_id,low,"Ngbaka and Bantu peoples of the south-west (approximate split); within: Lobaye|Bangui|Ombella-M'Poko"
-7,ngbaka-bantou,bnt.other_congo_basin,0.5,self_id,low,Bantu peoples of Lobaye and Sangha; within: Lobaye|Sangha-Mbaéré|Mambéré-Kadéï|Bangui
-8,yakoma-sango,waf.yakoma,0.6,self_id,low,"Yakoma and Sango (Ngbandi group; approximate split); within: Basse-Kotto|Mbomou|Ouaka|Bangui"
+7,ngbaka-bantou,waf.ngbaka,0.481000,self_id,low,Ngbaka and Bantu peoples of the south-west (approximate split); within: Lobaye|Bangui|Ombella-M'Poko
+7,ngbaka-bantou,ksf.aka,0.038000,self_id,low,"forest peoples (Aka/Pygmies) 12,393 = 0.3% of the 2003 census (CIA World Factbook (2003 census): 'Arab-Fulani (Peuhl) 6%'; CAR report to the CRC (CRC/C/CAF/2): 2003 census 38,589 Mbororo, 12,393 Pygmies), taken from the Ngbaka-Bantu code (7.9%); within: Lobaye|Sangha-Mbaéré"
+7,ngbaka-bantou,bnt.other_congo_basin,0.481000,self_id,low,Bantu peoples of Lobaye and Sangha; within: Lobaye|Sangha-Mbaéré|Mambéré-Kadéï|Bangui
+8,yakoma-sango,waf.yakoma,0.6,self_id,low,Yakoma and Sango (Ngbandi group; approximate split); within: Basse-Kotto|Mbomou|Ouaka|Bangui
 8,yakoma-sango,waf.ngbandi,0.4,self_id,low,Sango; within: Basse-Kotto|Ouaka|Kémo|Bangui
 9,zande-nzakara,waf.zande,0.8,self_id,low,split by homeland
 9,zande-nzakara,waf.other_adamawa_ubangi,0.2,self_id,low,Nzakara; within: Mbomou|Haut-Mbomou

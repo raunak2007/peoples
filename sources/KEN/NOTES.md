@@ -50,3 +50,24 @@ El Molo, Konso, other Cushitic, white Africans.
 This adapter takes precedence over national_targets.csv (which the Tier 4 model used before).
 Built shares match the census within 0.2 points for every leaf.
 
+
+
+## Audit 5 (1 Dec 2026): census sub-groups in the crosswalk
+
+- **Luhya** (survey code 6) is split into the 17 sub-groups the 2019 census counts (census_detail.csv:
+  Bukusu 1,188,963, Maragoli 334,926, Nyala 227,165, Banyore 154,553 ... ; 'Luhya' so stated 3,944,257) with
+  home counties in the crosswalk note (`within:`), so 'Luhya, sub-group not stated' falls from 14.4% to ~8.3%.
+- **Mijikenda** (code 10) is split into its 9 census sub-groups (Giriama 1,007,653, Duruma 555,135, Digo
+  409,595 ...); only 40,724 stay 'not stated'.
+- **Kalenjin** (code 2): the old 'not stated' share also held Sabaot (296,374), Sengwer, Ogiek (52,596) and the
+  small census sub-groups; they now get their own leaves: Sabaot, Sengwer, Ogiek, and the proposed leaves
+  `nsa.kalenjin.arror` (92,470) and `nsa.kalenjin.lembus` (71,600); Endorois, Samor and two tiny entries go to
+  `nsa.kalenjin.other`.
+- **Wardei** (65,975, inside the census Orma total 158,993) get the proposed leaf `horn.wardei`.
+- **Kenyan Arabs** (59,021) were `mena.arab_unspecified`, which the resolve step turned into Sudanese Arabs via
+  UN DESA; they are now Omani/Yemeni (Hadhrami) 50/50 on the coast (judgement split). national_targets.csv still
+  lists `mena.arab_unspecified`, so census code 96's target is 0.12 points low and the census fit renormalises
+  (negligible); updating national_targets.csv is outside audit 5's remit for adapter countries.
+- Somali clans counted by the census (Ogaden, Degodia, Garre, Ajuran, Murule, Leysan) are not split.
+- Shares within each code are census proportions; the code's national total is unchanged (the census fit sums
+  the national_targets.csv shares of the code's leaves, and the new leaves are not listed there).

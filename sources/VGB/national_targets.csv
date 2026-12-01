@@ -1,0 +1,18 @@
+group_id,share,source,year
+afd.virgin_islander,0.503172,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, remainder after immigrants",2010
+afd.jamaican,0.056641,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.vincentian,0.056536,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+edn.white_west_indian,0.054000,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): white",2010
+unk.no_response,0.054000,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): other",2010
+mix.mixed_caribbean,0.053100,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): mixed",2010
+mix.mestizo_dom,0.042067,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Hispanic, split by UN DESA 2024 stock of Hispanic origins",2010
+afd.kittitian,0.038679,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.dominica,0.033740,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.afro_guyanese,0.021481,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.antiguan,0.021378,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+sas.indo_caribbean,0.021000,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): east_indian",2010
+afd.saint_lucian,0.014213,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+mix.puerto_rican,0.012933,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Hispanic, split by UN DESA 2024 stock of Hispanic origins",2010
+afd.montserratian,0.005854,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.afro_trinidadian,0.005724,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.barbadian,0.005482,"Virgin Islands 2010 Population and Housing Census, ethnicity (UNSD return; CIA World Factbook): Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010

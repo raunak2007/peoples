@@ -22,3 +22,27 @@ Confidence: high (single groups), low (multiracial split). Rows marked 'estimate
 | nwe.german_people | 4.27 | unk.other_unspecified | 2.23 |
 | aun.ilocano | 2.98 | aun.other_micronesian | 2.22 |
 | aun.bisaya | 2.88 | eas.han.unspecified | 1.45 |
+
+
+## Audit 5 (1 Dec 2026)
+
+Audit 5: 'Two or more ethnic origins or races' 15,441 is kept as `mix.unspecified` instead of the estimated split. Han on the map (2.6% vs 1.45% target) was inflated by the multiracial 'other' share and by the Philippine export mix (EPR Han 1.5%), both fixed; 'Other Asian 1,600' still resolves to the Asian groups.
+
+Confidence: high. Rows marked 'estimate' in `source` are not from a published table. Ids from taxonomy/proposed/east_se_asia_pacific_new_leaves.csv need that proposal accepted before the build.
+
+Sources:
+
+- US Census Bureau, 2020 Census for Guam, Guam Statistical Yearbook 2021 as reproduced in Guam State Epidemiological Profile 2021, Table 7: https://gbhwc.guam.gov/sites/default/files/2021_Epi_Profile_full_20230918.pdf
+
+Before (docs/compositions.csv, 1 Dec 2026 build, after resolution) and after (targets, before resolution of unk.*/national-origin leaves):
+
+| Before (docs/compositions.csv) | % | After (targets) | % |
+|---|---|---|---|
+| aun.chamorro | 38.03 | aun.chamorro | 32.82 |
+| aun.tagalog | 8.72 | aun.filipino_unspecified | 29.12 |
+| aun.chuukese | 6.97 | mix.unspecified | 10.04 |
+| aun.bisaya | 5.04 | edn.white_usa | 6.82 |
+| nwe.english | 4.24 | aun.chuukese | 6.68 |
+| aun.ilocano | 3.09 | eas.korean_people | 2.23 |
+| eas.korean_people | 3.00 | aun.other_micronesian | 2.22 |
+| eas.han.unspecified | 2.57 | eas.han.unspecified | 1.45 |

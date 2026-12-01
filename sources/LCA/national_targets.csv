@@ -1,0 +1,14 @@
+group_id,share,source,year
+afd.saint_lucian,0.840433,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, remainder after immigrants",2010
+mix.mixed_caribbean,0.109000,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: mixed",2010
+sas.indo_caribbean,0.022000,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: east_indian",2010
+unk.no_response,0.015000,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: other",2010
+afd.afro_guyanese,0.003330,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.barbadian,0.002003,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.jamaican,0.001848,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.vincentian,0.001340,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.martinican,0.001247,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.dominica,0.001136,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+edn.white_west_indian,0.001000,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: white",2010
+afd.afro_trinidadian,0.000928,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010
+afd.grenadian,0.000736,"Saint Lucia Central Statistics Office, 2010 Population and Housing Census: Black/African, immigrants by origin (UN DESA International Migrant Stock 2024 (via Our World in Data) x origin Black share)",2010

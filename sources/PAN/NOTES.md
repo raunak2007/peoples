@@ -20,3 +20,27 @@ Confidence: high.
 | afd.afro_panamanian.unspecified | 6.45 | ind.guna | 2.76 |
 | afd.afro_panamanian.colonial | 4.30 | ind.embera | 1.27 |
 | afd.afro_panamanian.antillean | 3.58 | ind.other_isthmo_caribbean | 1.14 |
+
+## Audit 5 (americas, 1 Dec 2026)
+
+Adds the foreign-born (about 249,000 = 6.1% in the 2023 census; UN DESA 2024 origins: Venezuela, Colombia, China, United States, Nicaragua …); census shares scaled to the native-born. White (6.7%, CIA) listed explicitly so the white overlay does not take from immigrant leaves. Chinese-born residents now appear; descendants (estimates 50,000-300,000, no census category) are not added.
+
+Confidence: medium.
+
+### Sources
+
+- INEC Panama, Censo 2023, population born abroad (preliminary, via Panama America)
+- UN DESA International Migrant Stock 2024 (composition)
+
+### Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
+
+| Before | % | After | % |
+|---|---|---|---|
+| mix.mestizo_pan | 44.49 | mix.mestizo_pan | 41.77 |
+| afd.afro_panamanian.unspecified | 30.98 | afd.afro_panamanian.unspecified | 29.08 |
+| ind.ngabe | 10.94 | ind.ngabe | 10.27 |
+| seu.spanish | 6.70 | seu.white_pan | 6.29 |
+| ind.guna | 2.76 | unk.foreign_unspecified | 6.13 |
+| ind.embera | 1.27 | ind.guna | 2.59 |
+| ind.other_isthmo_caribbean | 1.14 | ind.embera | 1.19 |
+| ind.bugle | 0.60 | ind.other_isthmo_caribbean | 1.07 |

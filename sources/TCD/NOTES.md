@@ -52,3 +52,13 @@ Leaves that would help: Ngambaye (largest Sara group), Kim, Gabri/Nancere, Mesme
 Built shares match the grid-weighted survey within 0.2 points; Sara is 27.3% against 31.5% of weighted respondents, because the grid gives the
 south a smaller share of the population than the 2014-15 frame (and includes eastern refugee camps).
 
+
+
+## Audit 5 (1 Dec 2026)
+
+- Four named survey answers that were pooled into 'other Chadic' / 'other Sudanic' now map to proposed leaves:
+  code 16 Gabri/Kabalaye/Nangtchéré/Soumraye -> `waf.nancere` (2.0% of respondents), code 17 Marba/Lélé/Mesmé ->
+  `waf.marba` (3.5%), code 19 Karo/Zimé/Pévé -> `waf.zime` (1.3%), code 18 Mesmedjé/Massalat/Kadjaksé ->
+  `nsa.mesmedje` (0.8%). The census (RGPH2 2009) counts the same groupings (2.4%, 3.0%, 1.4%, 1.0%).
+- Sara, Tama and Zaghawa differences and the eastern refugee camps: code changes, see
+  taxonomy/proposed/africa_notes.md.

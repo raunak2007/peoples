@@ -20,3 +20,10 @@ Confidence: high.
 | eeu.roma | 1.02 | unk.no_response | 3.13 |
 | eeu.slovak | 0.09 | eeu.roma | 0.36 |
 | eeu.montenegrin | 0.06 | eeu.yugoslav | 0.07 |
+
+## Audit 5 (1 Dec 2026)
+
+- Added `eeu.muslim_nationality` 0.343% (census 2013, book 2, table 2: Muslims 12,121), taken out of `unk.no_response` (now 2.78%).
+- Not changed: 'Bosnian' (37,110) and 'Bosnian and Herzegovinian' (11,406) are national-identity answers, not ethnic groups; as before they are
+  spread to the area's stated mix (D-033: national-identity-only answers take the unit's composition). Proposing a 'Bosnian (civic)' leaf was rejected (see docs/reports/audit_5/europe_resolution.csv).
+- Source: Agency for Statistics of BiH, Census 2013, book 2, table 2 (https://www.popis.gov.ba/popis2013/doc/Knjiga2/K2_B_E.pdf#page=23). Confidence: high.

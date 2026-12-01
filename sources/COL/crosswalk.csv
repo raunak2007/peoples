@@ -38,7 +38,7 @@ PUEBLO|260,Desano,ind.other_amazonian,1.0,self_id,medium,manual match
 PUEBLO|270,Dujos,ind.other_andean,1.0,self_id,medium,no leaf yet
 PUEBLO|280,Emberá,ind.embera,1.0,self_id,medium,manual match
 PUEBLO|281,Emberá Katío,ind.embera,1.0,self_id,medium,manual match
-PUEBLO|282,Emberá Chamí,ind.embera,1.0,self_id,medium,manual match
+PUEBLO|282,Emberá Chamí,ind.embera_chami,1,self_id,high,"audit 5: Emberá Chamí 77,714 (DANE CNPV 2018), tabulated separately: new leaf"
 PUEBLO|283,Eperara Siapidara,ind.embera,1.0,self_id,medium,manual match
 PUEBLO|284,Emberá Dobida,ind.embera,1.0,self_id,medium,manual match
 PUEBLO|285,Nutabe,ind.other_andean,1.0,self_id,medium,no leaf yet

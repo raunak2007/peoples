@@ -1,22 +1,37 @@
 # Guinea-Bissau (GNB) — notes (national targets only, Tier 4)
 
-`national_targets.csv` replaces the EPR 2021 sizes used by the homeland-map model (audit 3, 1 Dec 2026). Shares sum to 1, so groups not listed get no one.
+`national_targets.csv` sets national shares for the homeland-map model (audit 5, 1 Dec 2026). Shares sum to 1,
+so groups not listed get no one; `unk.foreign_unspecified` (where listed) is filled with UN DESA 2024 migrants by
+origin, and `unk.no_response` is spread to the area's mix.
 
-2009 census ethnic shares as given by the CIA. Balanta Mane and Mansoanca (no leaf) added to Balanta; 'other' 1.8% split Nalu/Soninke/Susu/Cape Verdean by the previous model; 'none' 2.2% -> `unk.no_response`.
+## What changed (audit 5)
 
-Confidence: high.
+- Rebuilt directly from the census table (INE, RGPH 2009, Caracteristicas Socioculturais, Quadro 2: Guinean
+  nationals by ethnic group) instead of the CIA rounding used in audit 3.
+- **Mansoanca** (20,456, 1.4%) gets its own proposed leaf `waf.mansoanca` (taxonomy/proposed/africa_new_leaves.csv);
+  it was folded into Balanta. **Nalu** (13,420, 0.9%) now gets its census count (was 9 people on the map).
+- **Balanta Mane** (14,460, 1.0%) is counted separately by the census but is a Balanta sub-group (Islamised
+  Balanta of Oio); kept in Balanta.
+- Cape Verdean (1.8% in audit 3, from splitting 'other' by the previous model) is dropped: the census 'other'
+  rows are Nalu, Saracule and Sosso, which together are exactly that 1.8%. Creole-identifying people are in
+  'sem etnia' (2.2%), resolved to the area's mix.
+- Foreign nationals (1,933, 0.1%) -> `unk.foreign_unspecified` (UN DESA mix).
+
+Confidence: high (census 2009).
 
 ## Sources
 
-- Guinea-Bissau Recenseamento Geral 2009 ethnic shares as given by the CIA World Factbook (2009 est.
+- INE Guinea-Bissau, RGPH 2009, Caracteristicas Socioculturais, Quadros 1-2: https://www.stat-guinebissau.com/Menu_principal/IV_RGPH/rgph1/caracteristicas_socio_cultural.pdf
 
 ## Before (data/stats, 1 Dec 2026 build) and after (targets, before overlays and resolution of unk.*)
 
 | Before | % | After | % |
 |---|---|---|---|
-| waf.balanta | 55.94 | waf.fula | 28.53 |
-| waf.manjak | 26.11 | waf.balanta | 24.92 |
-| waf.papel | 13.05 | waf.mandinka | 14.71 |
-| mix.cape_verdean | 3.76 | waf.papel | 9.11 |
-| waf.wolof | 0.28 | waf.manjak | 8.31 |
-| waf.fula | 0.23 | waf.biafada | 3.50 |
+| waf.fula | 28.93 | waf.fula | 28.43 |
+| waf.balanta | 25.53 | waf.balanta | 23.43 |
+| waf.mandinka | 15.12 | waf.mandinka | 14.70 |
+| waf.papel | 9.32 | waf.papel | 9.05 |
+| waf.manjak | 8.53 | waf.manjak | 8.30 |
+| waf.biafada | 3.61 | waf.biafada | 3.50 |
+| waf.mancanha | 3.20 | waf.mancanha | 3.10 |
+| waf.bijago | 2.17 | unk.no_response | 2.31 |
