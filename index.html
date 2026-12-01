@@ -177,7 +177,7 @@ summary.item { cursor: pointer; }
 <section class="page" id="about" hidden aria-labelledby="about-h">
   <div class="inner">
     <header><h2 id="about-h">About and sources</h2><button type="button" id="aboutclose">Back to map</button></header>
-    <p>Each dot stands for about 2,000 people (a random 1 in 20 of the full map's dots, which are 100 people each). Dots are placed at random among the populated 100 m cells of the area the count comes from, so a dot shows the area a group lives in, not an address. Colours mark ancestry families; groups within a family are shades of its colour. Colours do not describe skin colour.</p>
+    <p>Zoomed in to street level, each dot stands for 100 people. Zoomed out, the map shows a random sample of those dots (the note at the top gives the number of people per dot at the current zoom). Dots are placed at random among the populated 100 m cells of the area the count comes from, so a dot shows the area a group lives in, not an address. Colours mark ancestry families; groups within a family are shades of its colour. Colours do not describe skin colour.</p>
     <p>Where a census counts ethnicity or ancestry for small areas, the map uses it. Elsewhere it uses district tables or surveys, a stand-in such as language or citizenship, or, failing those, an estimate from a 1960s homeland map fitted to national shares. Vague answers ("not stated", "Indian" abroad, "foreign") are split by the area's stated mix, the origin country's mix or the migrant mix. Every country's method and known problems are listed below.</p>
     <h3>Sources used everywhere</h3>
     <div id="gsrc"></div>
@@ -200,9 +200,12 @@ const SITE = !!window.maplibregl;
 const STYLE = () => "https://tiles.openfreemap.org/styles/" + (isDark() ? "dark" : "positron");
 const LABELS_FROM = () => isDark() ? "highway_name_other" : "highway-name-path";   // dots go under these layers
 let map = null, overlay = null;
-const SITE_TILES = [["low", "dots_low.pmtiles", 0, 9], ["west", "dots_west.pmtiles", 9, 24], ["east", "dots_east.pmtiles", 9, 24]];
+// Zooms 0-8 and 9-11: a 1-in-10 sample; zoom 12 and closer: every dot (1 = 100 people), 8 files.
+const SITE_TILES = [["low", "dots_low.pmtiles", 0, 9], ["west", "dots_west.pmtiles", 9, 12], ["east", "dots_east.pmtiles", 9, 12],
+  ...Array.from({ length: 8 }, (_, i) => ["full" + i, `dots_full_${i}.pmtiles`, 12, 24])];
 const SITE_SAMPLE = 10, SITE_THIN = 1.25, SITE_FULL = 11;   // scripts/site_tiles.py
-const siteRadius = () => ["interpolate", ["linear"], ["zoom"], 0, 0.8 * size, 3, 0.95 * size, 6, 1.25 * size, 9, 1.8 * size, 11, 2.3 * size, 14, 3.6 * size, 17, 6 * size];
+const siteRadius = () => ["interpolate", ["linear"], ["zoom"], 0, 0.8 * size, 3, 0.95 * size, 6, 1.25 * size, 9, 1.8 * size, 11.99, 2.3 * size,
+  12, 1.4 * size, 14, 2.1 * size, 16, 3.2 * size, 17, 4 * size];
 function siteColour() {
   const e = ["match", ["get", "g"]];
   for (const n of meta.nodes) if (!(kids.get(n.g)?.length)) e.push(n.g, colourOf(n));
@@ -232,7 +235,7 @@ function siteUpdate() {
   const col = siteColour(), f = siteFilter(), r = siteRadius();
   for (const [k] of SITE_TILES) { map.setPaintProperty("dots-" + k, "circle-color", col); map.setPaintProperty("dots-" + k, "circle-radius", r); map.setFilter("dots-" + k, f); }
 }
-const sitePerDot = z => Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
+const sitePerDot = z => z >= 12 ? 100 : Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
 
 let meta, deckgl, low = null, places = [], tileList = new Set(), size = 1, shaded = true, zoom = 1.6, startZoom = 1.6;
 const chunks = [];
@@ -539,6 +542,7 @@ async function main() {
     map.fitBounds(wide ? [[-170, -50], [180, 70]] : [[-150, -40], [165, 62]], { padding: { left: wide ? 370 : 4, right: 4, top: wide ? 8 : 50, bottom: wide ? 8 : 60 }, animate: false });
     startZoom = zoom = map.getZoom();
     map.on("style.load", siteAddDots);
+    map.on("styledata", () => { if (meta && !map.getSource("dots-low")) siteAddDots(); });   // safety net
     map.on("zoom", () => onView({ viewState: { zoom: map.getZoom() } }));
     if (!coarse) {
       const ids = SITE_TILES.map(t => "dots-" + t[0]);
@@ -557,7 +561,7 @@ async function main() {
     siteAddDots();
     $("status").textContent = innerWidth < 700
       ? `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people`
-      : `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
+      : `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; 100 when zoomed in`;
     loadedOnce = true;
     return;
   }
@@ -602,19 +606,19 @@ $("handle").addEventListener("click", () => { const p = $("panel"), o = p.datase
 if (innerWidth < 700) { $("panel").dataset.open = "false"; $("handle").setAttribute("aria-expanded", "false"); }
 const retheme = () => {
   chunks.forEach(colourChunk);
-  if (SITE && map) { map.setStyle(STYLE()); return; }   // style.load adds the dot layers again
+  // A full style reload (no diff) so "style.load" fires and the dot layers are added again;
+  // MapLibre's default diffing dropped them without firing it.
+  if (SITE && map) { map.setStyle(STYLE(), { diff: false }); return; }
   redraw();
 };
-// Light or dark follows the device until the viewer picks one in Settings.
+// Dark by default (the dot palette is tuned for a dark ground); light only when chosen in Settings.
 let themeChoice = null;
-const lightQ = matchMedia("(prefers-color-scheme: light)");
 function applyTheme() {
-  const light = themeChoice ?? lightQ.matches;
+  const light = themeChoice ?? false;
   document.documentElement.classList.toggle("light", light);
   $("light").checked = light;
 }
 applyTheme();
-lightQ.addEventListener("change", () => { if (themeChoice === null) { applyTheme(); retheme(); } });
 $("light").addEventListener("change", e => { themeChoice = e.target.checked; applyTheme(); retheme(); });
 main().catch(e => { $("status").textContent = "Could not load the map data: " + e.message; });
 </script>
