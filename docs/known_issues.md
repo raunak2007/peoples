@@ -47,17 +47,19 @@ items listed here; do report anything that is still wrong in the data despite be
   labelled Afro-Caribbean.
 - Malaysia's "other Bumiputera" by state; Réunion, New Caledonia, Mayotte, Guadeloupe,
   Martinique from census or flagged estimates.
+- Belgium (Flemish/Walloon by region) and Switzerland (Swiss German/Romand/Italian/Romansh by
+  canton).
+- Small countries from census or flagged estimates: Seychelles, São Tomé, Kiribati, Tuvalu, Palau,
+  Nauru, Marshall Islands, Micronesia, Guam, Northern Mariana Islands, American Samoa, Tokelau,
+  Wallis and Futuna, Sint Maarten, Luxembourg, Malta, Bhutan, Brunei, Suriname, Belize, Jordan,
+  Western Sahara.
+- Pakistani, Bangladeshi and Nepali migrants in the Gulf by home region.
+- Clearer legend names (Yao (Malawi) / Yao (Mien), Hmong and Miao, Dongxiang (Santa) …).
 
 ## Known and pending (no need to report)
 
-- Belgium and Switzerland natives shown as "Belgian/Swiss, unspecified" rather than Flemish,
-  Walloon, Swiss German, Romand, Italian Swiss.
-- Small countries mis-modelled by the homeland map: Seychelles, São Tomé, Kiribati, Tuvalu,
-  Palau, Nauru, Marshall Islands, Micronesia, Guam, Luxembourg, Bhutan, Brunei, Suriname, Malta,
-  Belize, Jordan, Western Sahara.
-- Confusing legend names (duplicate names such as Yao, Mina, Kayan; "Hmong" covering Miao …).
 - Regional peoples of Spain, Italy and France (Catalan, Basque, Galician, Sardinian, Breton …)
   are not shown separately (open question for the owner).
-- Indians in Myanmar and Kenya, and Pakistanis/Bangladeshis/Nepalis in the Gulf, use national
-  mixes.
+- Indians in Myanmar and Kenya use India's national language mix (no cited split found).
+- Post-census migrants are added only for people born in Ukraine, Venezuela and Hong Kong.
 - Full detail (1 dot = 100 people at street level) is not on the website yet (hosting).
