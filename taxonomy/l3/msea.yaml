@@ -1,0 +1,809 @@
+- id: msea.viet
+  name: "Viet"
+  level: 3
+  parent: msea.vietic
+  endonym: "Người Việt / Người Kinh"
+  alt_names: ["Kinh", "Vietnamese", "Gin", "Jing", "Kinh (Vietnamese)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Gin (Jing) nationality is the same node (rule 5)."
+
+- id: msea.muong
+  name: "Mường"
+  level: 3
+  parent: msea.vietic
+  endonym: "Mol"
+  alt_names: ["Muong", "Mon"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.tho
+  name: "Thổ"
+  level: 3
+  parent: msea.vietic
+  endonym: null
+  alt_names: ["Tho", "Keo", "Cuoi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.chut
+  name: "Chứt"
+  level: 3
+  parent: msea.vietic
+  endonym: null
+  alt_names: ["Chut", "Ruc", "Sach", "May", "Arem"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.phong
+  name: "Phong"
+  level: 3
+  parent: msea.vietic
+  endonym: null
+  alt_names: ["Thavung", "Phong-Kniang"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Laos."
+
+- id: msea.khmer
+  name: "Khmer"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: "ខ្មែរ"
+  alt_names: ["Khmers", "Khmer Krom", "Northern Khmer", "Khơ-me", "Cambodian"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.mon
+  name: "Mon"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: "မန်"
+  alt_names: ["Mons", "Talaing", "Mon (Talaing)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.khmu
+  name: "Khmu"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: "Kmhmu'"
+  alt_names: ["Khmou", "Kammu", "Khamu", "Khơ mú"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.wa
+  name: "Wa"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Va", "Vo", "Kawa", "Wa (Kawa)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.palaung
+  name: "Ta'ang"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Palaung", "De'ang", "Deang", "Benglong"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.blang
+  name: "Blang"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Bulang", "Plang", "Pulang", "Pulang (Puman)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.lamet
+  name: "Lamet"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Rmeet", "Lemet"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.khang
+  name: "Kháng"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Khang", "Xa Khao"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.xinh_mun
+  name: "Xinh Mun"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Singmoun", "Puok", "Puok and Ksakau"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.mang
+  name: "Mảng"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Mang", "Xá Mảng"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.kuy
+  name: "Kuy"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Kui", "Suay", "Xuay", "Kuoy", "Suai"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.bru
+  name: "Bru"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Bru-Vân Kiều", "Vân Kiều", "Makong", "Mangkong", "So", "Tri", "Bo and So", "Vankieu"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam's Bru-Vân Kiều and Laos's Makong and Tri are one people (rule 5). Distinct from tbu.reang (Bru of Tripura)."
+
+- id: msea.katang
+  name: "Katang"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Kataang"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.ta_oi
+  name: "Ta Oi"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Tà Ôi", "Taoih", "Ta-oy", "Pa Cô"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam's Tà Ôi category includes Pa Cô; Laos counts Pacoh separately (msea.pacoh)."
+
+- id: msea.pacoh
+  name: "Pacoh"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Pa Koh"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.katu
+  name: "Katu"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Cơ Tu", "Co Tu", "Khatu"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.alak
+  name: "Alak"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Harak", "Hrlak"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.oy
+  name: "Oy"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Oi", "Ong"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.kriang
+  name: "Kriang"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Ngeq", "Krieng"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.bahnar
+  name: "Bahnar"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Ba Na", "Banar"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.sedang
+  name: "Xơ Đăng"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Sedang", "Rengao", "Sadang", "Sedang (incl. Rongao)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.koho
+  name: "Cơ Ho"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Koho", "K'Ho", "Sre", "Chil", "Lach"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.ma
+  name: "Mạ"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Maa", "Ma"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.mnong
+  name: "Mnông"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["M'Nong", "Bunong", "Phnong", "Pnong"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.stieng
+  name: "Stiêng"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Xtiêng", "Stieng"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.hre
+  name: "Hrê"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Hre", "Cham Re", "Chăm Rê"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.gie_trieng
+  name: "Giẻ Triêng"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Gie-Trieng", "Jeh", "Ve", "Trieng", "Talieng", "Yae", "Ve (incl. Jeh)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.co
+  name: "Co"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Cor", "Kor", "Cua"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.cho_ro
+  name: "Chơ Ro"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Chrau", "Jro"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.brao
+  name: "Brao"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Brâu", "Lave", "Lavae", "Kavet", "Brau"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.tampuan
+  name: "Tampuan"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Tumpoun", "Tampuon"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.kreung
+  name: "Kreung"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Krung"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.lawa
+  name: "Lawa"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Lua", "Lavua", "L'wa"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Lawa of northern Thailand."
+
+- id: msea.prai
+  name: "Prai"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Htin", "H'tin", "Mal", "Phai", "Pray", "Thin"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.khasi
+  name: "Khasi"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: "Ka Khasi"
+  alt_names: ["Khasis", "Hynniewtrep", "Pnar", "Jaintia", "Synteng", "War", "Bhoi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): Austroasiatic language, lives in India; placed with the language family."
+
+- id: msea.nicobarese
+  name: "Nicobarese"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Nicobari", "Shompen"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml), as for Khasi. India's census also counts the small Shompen inside the Nicobar ST figures."
+
+- id: msea.lao_theung_unspecified
+  name: "Lao Theung, unspecified (Laos)"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: "ລາວເທິງ"
+  alt_names: ["Lao Theung", "Lao Thoeng", "Phuteng", "Phuteng (Laoteng)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Laos's umbrella for Austroasiatic upland peoples, used where a source gives no specific group (rule 7)."
+
+- id: msea.other_austroasiatic
+  name: "Other Khmer, Mon and other Austroasiatic"
+  level: 3
+  parent: msea.austroasiatic
+  endonym: null
+  alt_names: ["Ơ Đu", "O Du", "Oedou", "Rơ Măm", "Ro Mam", "Cheng", "Samtao", "Bid", "Thaen", "Moy", "Kri", "Toum", "Ngouan", "Nyaheun", "Yrou", "Chong", "Mlabri", "Nyah Kur", "Pear", "Laven", "Boloven", "Souei"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Many small upland groups of Laos, Vietnam, Cambodia and Thailand below the leaf threshold."
+
+- id: msea.thai
+  name: "Thai"
+  level: 3
+  parent: msea.tai
+  endonym: "ไทย"
+  alt_names: ["Siamese", "Central Thai", "Khon Thai", "Siamese (Khon-Tai)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.isan
+  name: "Isan"
+  level: 3
+  parent: msea.tai
+  endonym: "คนอีสาน"
+  alt_names: ["Thai Isan", "Lao Isan", "Northeastern Thai"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Lao-speaking people of northeast Thailand who mostly identify as Thai Isan; kept apart from Lao of Laos by self-identification."
+
+- id: msea.northern_thai
+  name: "Khon Mueang"
+  level: 3
+  parent: msea.tai
+  endonym: "คนเมือง"
+  alt_names: ["Northern Thai", "Tai Yuan", "Yuan", "Nyouan", "Lanna", "Yuang"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.southern_thai
+  name: "Pak Tai"
+  level: 3
+  parent: msea.tai
+  endonym: "คนใต้"
+  alt_names: ["Southern Thai", "Khon Tai", "Dambro"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.lao
+  name: "Lao"
+  level: 3
+  parent: msea.tai
+  endonym: "ລາວ"
+  alt_names: ["Laotian", "Lao Loum", "Phuan", "Lào"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Lao of Laos and the Lao diaspora; Vietnam's Lào ethnic group is the same node."
+
+- id: msea.phu_tai
+  name: "Phu Tai"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Phouthay", "Phu Thai", "Phutai"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.tai_dam
+  name: "Tai Dam, Tai Don and Tai Daeng"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Thái (Vietnam)", "Tai (Laos)", "Black Tai", "White Tai", "Red Tai", "Tai Dam", "Tai Don", "Tai Daeng", "Thai (incl. Thai Nea, Thai Pho)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam's Thái and Laos's Tai categories are one people (rule 5)."
+
+- id: msea.tay
+  name: "Tày"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Tay", "Tho (historical)", "Tay (Tho)", "Pa Di", "Thu Lao"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.nung
+  name: "Nùng"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Nung", "Nung and Giai"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.giay
+  name: "Giáy"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Giay", "Nhang", "Yang (Laos)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Laos's Yang are the same people (rule 5)."
+
+- id: msea.san_chay
+  name: "Sán Chay"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["San Chay", "Cao Lan", "Caolan", "Sán Chỉ"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam's category joins Tai-speaking Cao Lan and Chinese-speaking Sán Chỉ."
+
+- id: msea.zhuang
+  name: "Zhuang"
+  level: 3
+  parent: msea.tai
+  endonym: "Bouxcuengh"
+  alt_names: ["Chuang", "Tchouang", "Zhuangzu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (brief): Tai peoples of China placed with Mainland Southeast Asian."
+
+- id: msea.bouyei
+  name: "Bouyei"
+  level: 3
+  parent: msea.tai
+  endonym: "Buxqyaix"
+  alt_names: ["Buyi", "Puyi", "Bố Y"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam's Bố Y are the same node."
+
+- id: msea.dong
+  name: "Kam"
+  level: 3
+  parent: msea.tai
+  endonym: "Gaeml"
+  alt_names: ["Dong", "Tung", "Kam (Dong)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.sui
+  name: "Sui"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Shui", "Shuichia"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.maonan
+  name: "Maonan"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.mulam
+  name: "Mulam"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Mulao"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.gelao
+  name: "Gelao"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Gelo", "Cơ Lao", "Kehlao"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam's Cơ Lao are the same node."
+
+- id: msea.la_chi
+  name: "La Chí"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["La Chi", "Lati", "Cù Tê"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.la_ha
+  name: "La Ha"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Laha", "Khlá Phlạo"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.li
+  name: "Hlai"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Li", "Loi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.dai
+  name: "Dai"
+  level: 3
+  parent: msea.tai
+  endonym: "傣族"
+  alt_names: ["Tai Lue", "Tai Nüa"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Dai nationality joins Tai Lue and Tai Nüa; Laos and Vietnam count Lue and Tai Nüa separately (L4)."
+
+- id: msea.dai.unspecified
+  name: "Dai, sub-group not reported"
+  level: 4
+  parent: msea.dai
+  endonym: null
+  alt_names: ["Dai"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.dai.tai_lue
+  name: "Tai Lue"
+  level: 4
+  parent: msea.dai
+  endonym: "ᦺᦑᦟᦹᧉ"
+  alt_names: ["Lue", "Lü", "Lự", "Lu", "Xishuangbanna Dai"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.dai.tai_nuea
+  name: "Tai Nüa"
+  level: 4
+  parent: msea.dai
+  endonym: null
+  alt_names: ["Tai Nuea", "Tai Neua", "Dehong Dai", "Tai Mao", "Nua"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.shan
+  name: "Shan"
+  level: 3
+  parent: msea.tai
+  endonym: "တႆး"
+  alt_names: ["Tai Yai", "Tai Long", "Ngiaw", "Shans"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.khun
+  name: "Tai Khün"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Khun", "Khün"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.khamti
+  name: "Tai Khamti"
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: ["Khamti", "Khamtis", "Tai Phake", "Tai Aiton"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Tai of Assam and Arunachal Pradesh; Phake and Aiton counted with Khamti."
+
+- id: msea.ahom
+  name: "Ahom"
+  level: 3
+  parent: msea.tai
+  endonym: "আহোম"
+  alt_names: ["Tai Ahom"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Tai-descended, Assamese-speaking; no census separates them (they report Assamese mother tongue), so crosswalks will rarely use this leaf (rule 8)."
+
+- id: msea.hmong
+  name: "Hmong"
+  level: 3
+  parent: msea.hmong_mien
+  endonym: "Hmoob / 苗族"
+  alt_names: ["Miao", "Meo", "H'Mông", "Hmub", "A-Hmao", "Qo Xiong", "Hmong (Miao)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Miao nationality and the Hmong are one node (groups.yaml)."
+
+- id: msea.yao
+  name: "Yao"
+  level: 3
+  parent: msea.hmong_mien
+  endonym: "Iu Mien / 瑶族"
+  alt_names: ["Mien", "Iu Mien", "Iumien", "Dao", "Kim Mun", "Bunu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Yao nationality, Vietnam's Dao and Laos's Iu Mien."
+
+- id: msea.lanten
+  name: "Lanten"
+  level: 3
+  parent: msea.hmong_mien
+  endonym: null
+  alt_names: ["Lao Huay", "Kim Mun (Laos)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Laos counts them separately; China and Vietnam count them as Yao/Dao."
+
+- id: msea.she
+  name: "She"
+  level: 3
+  parent: msea.hmong_mien
+  endonym: "Hō Ne / 畲族"
+  alt_names: ["Ho Ne"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.pa_then
+  name: "Pà Thẻn"
+  level: 3
+  parent: msea.hmong_mien
+  endonym: null
+  alt_names: ["Pa Then", "Pa-Hng"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.san_diu
+  name: "Sán Dìu"
+  level: 3
+  parent: msea.hmong_mien
+  endonym: null
+  alt_names: ["San Diu", "San Deo", "Shan Yao"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Vietnam classifies them with the Yao; they speak a Cantonese-type Chinese."
+
+- id: msea.unspecified
+  name: "Mainland Southeast Asian, unspecified"
+  level: 3
+  parent: msea.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: msea.other
+  name: "Other Mainland Southeast Asian"
+  level: 3
+  parent: msea.nfs
+  endonym: null
+  alt_names: ["Pu Péo", "Xaek", "Saek", "Lakkia"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Groups below the leaf threshold (rule R12); raw source labels are kept in the crosswalks."
+
+- id: msea.laotian_unspecified
+  name: "Laotian, unspecified"
+  level: 3
+  parent: msea.nfs
+  endonym: null
+  alt_names: ["Laotian"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "People of Laos known only by citizenship or birthplace."

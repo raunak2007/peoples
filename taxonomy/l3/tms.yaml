@@ -1,0 +1,759 @@
+- id: tms.kazakh
+  name: "Kazakh"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "Қазақ"
+  alt_names: ["Kazak", "Qazaq", "Kazakhs", "Hasake"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.kyrgyz
+  name: "Kyrgyz"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "Кыргыз"
+  alt_names: ["Kirghiz", "Kirgiz", "Kirghis", "Ke'erkezi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.uzbek
+  name: "Uzbek"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "Oʻzbek"
+  alt_names: ["Uzbeks", "Ozbek", "Wuzibieke"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.turkmen
+  name: "Turkmen"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "Türkmen"
+  alt_names: ["Turkmens", "Turkoman", "Turkomans"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Central Asian Turkmen (Turkmenistan, Iran, Afghanistan, Uzbekistan, Russia's Stavropol Trukhmen). Iraqi and Syrian Turkmen are a separate Oghuz population left to iac."
+
+- id: tms.karakalpak
+  name: "Karakalpak"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "Qaraqalpaq"
+  alt_names: ["Karakalpaks", "Qoraqalpoq"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.uyghur
+  name: "Uyghur"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "ئۇيغۇر"
+  alt_names: ["Uighur", "Uygur", "Uighurs", "Weiwu'er"]
+  tags: [at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.salar
+  name: "Salar"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: "Salır"
+  alt_names: ["Sala", "Salars"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oghuz Turkic people of Qinghai and Gansu; one of China's 56 nationalities."
+
+- id: tms.yugur
+  name: "Yugur"
+  level: 3
+  parent: tms.central_asian_turkic
+  endonym: null
+  alt_names: ["Yellow Uyghur", "Sari-Uighurs", "Sarig Yugur", "Yuguzu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Yugur nationality includes Turkic-speaking (Western) and Mongolic-speaking (Eastern) Yugur; placed with the Uyghur by descent from the Ganzhou Uyghurs."
+
+- id: tms.tatar
+  name: "Tatar"
+  level: 3
+  parent: tms.volga_kipchak
+  endonym: "Татар"
+  alt_names: ["Tatars", "Volga Tatar", "Kazan Tatar", "Tata'er"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Volga-Ural Tatars and the Tatar diaspora in Central Asia and China. L4 only for sub-groups Russia's census counts. Crimean Tatars are a separate L3."
+
+- id: tms.tatar.unspecified
+  name: "Tatar, sub-group not reported"
+  level: 4
+  parent: tms.tatar
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.tatar.kryashen
+  name: "Kryashen"
+  level: 4
+  parent: tms.tatar
+  endonym: "Керәшен"
+  alt_names: ["Kryashens", "Keräşen", "Baptised Tatars"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.tatar.siberian
+  name: "Siberian Tatar"
+  level: 4
+  parent: tms.tatar
+  endonym: "Себер татарлары"
+  alt_names: ["Siberian Tatars", "Sibirtatar"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.tatar.astrakhan
+  name: "Astrakhan Tatar"
+  level: 4
+  parent: tms.tatar
+  endonym: null
+  alt_names: ["Astrakhan Tatars", "Karagash", "Yurt Tatars"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.crimean_tatar
+  name: "Crimean Tatar"
+  level: 3
+  parent: tms.volga_kipchak
+  endonym: "Qırımtatar"
+  alt_names: ["Crimean Tatars", "Qirimli", "Dobrujan Tatar", "Tătari (Romania)", "Tatari (Bulgaria)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): kept with Volga and Crimean Turkic. Romania's and Bulgaria's census 'Tatar' maps here."
+
+- id: tms.bashkir
+  name: "Bashkir"
+  level: 3
+  parent: tms.volga_kipchak
+  endonym: "Башҡорт"
+  alt_names: ["Bashkort", "Bashkirs", "Bashqort"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.chuvash
+  name: "Chuvash"
+  level: 3
+  parent: tms.volga_kipchak
+  endonym: "Чăваш"
+  alt_names: ["Chuvashes", "Chavash"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.nogai
+  name: "Nogai"
+  level: 3
+  parent: tms.volga_kipchak
+  endonym: "Ногай"
+  alt_names: ["Noghay", "Nogay", "Noghays", "Nogais"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.sakha
+  name: "Sakha"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Саха"
+  alt_names: ["Yakut", "Yakuts"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.dolgan
+  name: "Dolgan"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Долган"
+  alt_names: ["Dolgans", "Haka"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.tuvan
+  name: "Tuvan"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Тыва"
+  alt_names: ["Tuvinian", "Tuvinians", "Tyva", "Tuva", "Todzhin", "Tozhu", "Dukha", "Tsaatan", "Uriankhai-Monchak", "Monchak"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Includes Russia's Tuvan-Todzhin (counted inside the Tuvan total) and Mongolia's Tsengel Tuvans and Dukha."
+
+- id: tms.altai
+  name: "Altai"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Алтай кижи"
+  alt_names: ["Altaian", "Altaians", "Altai-Kizhi", "Altayans"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Russia's census counts Telengit, Tubalar, Chelkan, Kumandin and Teleut separately and also inside the Altai total; they are L4."
+
+- id: tms.altai.unspecified
+  name: "Altai, sub-group not reported"
+  level: 4
+  parent: tms.altai
+  endonym: null
+  alt_names: ["Altai-Kizhi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.altai.telengit
+  name: "Telengit"
+  level: 4
+  parent: tms.altai
+  endonym: "Теленгит"
+  alt_names: ["Telengits"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.altai.tubalar
+  name: "Tubalar"
+  level: 4
+  parent: tms.altai
+  endonym: "Тубалар"
+  alt_names: ["Tubalars"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.altai.chelkan
+  name: "Chelkan"
+  level: 4
+  parent: tms.altai
+  endonym: "Чалканду"
+  alt_names: ["Chelkans", "Lebedin"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.altai.kumandin
+  name: "Kumandin"
+  level: 4
+  parent: tms.altai
+  endonym: "Куманды"
+  alt_names: ["Kumandins"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.altai.teleut
+  name: "Teleut"
+  level: 4
+  parent: tms.altai
+  endonym: "Тадар-кижи"
+  alt_names: ["Teleuts"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.khakas
+  name: "Khakas"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Тадар"
+  alt_names: ["Khakass", "Khakhas", "Tadar", "Chulym", "Khakass (incl. Chulyms)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.shor
+  name: "Shor"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Шор"
+  alt_names: ["Shors", "Tadar-kizhi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.soyot
+  name: "Soyot"
+  level: 3
+  parent: tms.siberian_turkic
+  endonym: "Соёт"
+  alt_names: ["Soyots"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Small people of Buryatia, now Buryat-speaking; Samoyed then Turkic (Tuvan-related) origin."
+
+- id: tms.mongol
+  name: "Mongol"
+  level: 3
+  parent: tms.mongolic
+  endonym: "Монгол"
+  alt_names: ["Mongolian", "Mongols", "Menggu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Mongolia's census counts sub-ethnic groups (yastan); these are L4. China's Mongol nationality and diaspora answers go to the 'sub-group not reported' L4."
+
+- id: tms.mongol.unspecified
+  name: "Mongol, sub-group not reported"
+  level: 4
+  parent: tms.mongol
+  endonym: null
+  alt_names: ["Mongols of Chinese Peoples' Republic", "Inner Mongolian", "Khorchin", "Chahar"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.khalkh
+  name: "Khalkh"
+  level: 4
+  parent: tms.mongol
+  endonym: "Халх"
+  alt_names: ["Khalkha", "Khalka-Mongols"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.dorvod
+  name: "Dörvöd"
+  level: 4
+  parent: tms.mongol
+  endonym: "Дөрвөд"
+  alt_names: ["Dorvod", "Durvud", "Därbäts", "Dörbet"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat."
+
+- id: tms.mongol.bayad
+  name: "Bayad"
+  level: 4
+  parent: tms.mongol
+  endonym: "Баяд"
+  alt_names: ["Bayat"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat."
+
+- id: tms.mongol.zakhchin
+  name: "Zakhchin"
+  level: 4
+  parent: tms.mongol
+  endonym: "Захчин"
+  alt_names: ["Zakhchins"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat."
+
+- id: tms.mongol.dariganga
+  name: "Dariganga"
+  level: 4
+  parent: tms.mongol
+  endonym: "Дарьганга"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.uriankhai
+  name: "Altai Uriankhai"
+  level: 4
+  parent: tms.mongol
+  endonym: "Урианхай"
+  alt_names: ["Uriankhai", "Altayan Urlankhai"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat-speaking Uriankhai of western Mongolia; distinct from Tuvan-speaking Uriankhai (tms.tuvan)."
+
+- id: tms.mongol.darkhad
+  name: "Darkhad"
+  level: 4
+  parent: tms.mongol
+  endonym: "Дархад"
+  alt_names: ["Darkhat"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.khotgoid
+  name: "Khotgoid"
+  level: 4
+  parent: tms.mongol
+  endonym: "Хотгойд"
+  alt_names: ["Khotogoid"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.torguud
+  name: "Torguud"
+  level: 4
+  parent: tms.mongol
+  endonym: "Торгууд"
+  alt_names: ["Torgut", "Torghut"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat."
+
+- id: tms.mongol.oold
+  name: "Ööld"
+  level: 4
+  parent: tms.mongol
+  endonym: "Өөлд"
+  alt_names: ["Olöts", "Oold", "Eleuth"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat."
+
+- id: tms.mongol.khoton
+  name: "Khoton"
+  level: 4
+  parent: tms.mongol
+  endonym: "Хотон"
+  alt_names: ["Khotons"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Oirat-speaking people of Uvs with Turkic (Central Asian Muslim) origins; counted as a Mongolian yastan."
+
+- id: tms.mongol.myangad
+  name: "Myangad"
+  level: 4
+  parent: tms.mongol
+  endonym: "Мянгад"
+  alt_names: ["Mingat"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.barga
+  name: "Barga"
+  level: 4
+  parent: tms.mongol
+  endonym: "Барга"
+  alt_names: ["Bargut"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.uzemchin
+  name: "Üzemchin"
+  level: 4
+  parent: tms.mongol
+  endonym: "Үзэмчин"
+  alt_names: ["Uzemchin"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mongol.other
+  name: "Other Mongol sub-groups"
+  level: 4
+  parent: tms.mongol
+  endonym: null
+  alt_names: ["Sartuul", "Khamnigan", "Kharchin", "Chahar", "Tümed", "Eljigen"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Mongolian census yastan below 1,000 people, or several small ones grouped."
+
+- id: tms.buryat
+  name: "Buryat"
+  level: 3
+  parent: tms.mongolic
+  endonym: "Буряад"
+  alt_names: ["Buriad", "Buryats", "Buryat-Mongol"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.kalmyk
+  name: "Kalmyk"
+  level: 3
+  parent: tms.mongolic
+  endonym: "Хальмг"
+  alt_names: ["Kalmyks", "Kalmuck", "Oirat (Russia)", "Sart-Kalmyk"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.daur
+  name: "Daur"
+  level: 3
+  parent: tms.mongolic
+  endonym: null
+  alt_names: ["Dahur", "Dagur", "Dahurs", "Dawo'er"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.monguor
+  name: "Monguor"
+  level: 3
+  parent: tms.mongolic
+  endonym: "Mongghul"
+  alt_names: ["Tu", "Tuzu", "Mangghuer", "Tujen", "Tujen (Monguor)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's 'Tu' nationality; own names Mongghul and Mangghuer."
+
+- id: tms.dongxiang
+  name: "Santa"
+  level: 3
+  parent: tms.mongolic
+  endonym: null
+  alt_names: ["Dongxiang", "Sarta", "Tunghsiang"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's 'Dongxiang' nationality; own name Santa/Sarta."
+
+- id: tms.bonan
+  name: "Bonan"
+  level: 3
+  parent: tms.mongolic
+  endonym: null
+  alt_names: ["Bao'an", "Baonan", "Paoan"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.hazara
+  name: "Hazara"
+  level: 3
+  parent: tms.mongolic
+  endonym: "هزاره"
+  alt_names: ["Hazaragi", "Hazara-Berberi", "Hazara-Deh-i-Zainat", "Hezareh"]
+  tags: [at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (brief): Persian-speaking, placed in Mongolic by partial Mongol descent."
+
+- id: tms.manchu
+  name: "Manchu"
+  level: 3
+  parent: tms.tungusic
+  endonym: "ᠮᠠᠨᠵᡠ / 满族"
+  alt_names: ["Manchus", "Man", "Manzu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): placed by Tungusic descent rather than with East Asian."
+
+- id: tms.xibe
+  name: "Xibe"
+  level: 3
+  parent: tms.tungusic
+  endonym: "ᠰᡞᠪᡝ"
+  alt_names: ["Sibe", "Sibo", "Xibo"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml), as for Manchu."
+
+- id: tms.evenk
+  name: "Evenk"
+  level: 3
+  parent: tms.tungusic
+  endonym: "Эвэнкил"
+  alt_names: ["Evenki", "Ewenki", "Evenks", "Tungus", "Solon", "Khamnigan", "Evenks (incl. Hamnigans)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.even
+  name: "Even"
+  level: 3
+  parent: tms.tungusic
+  endonym: "Эвэн"
+  alt_names: ["Evens", "Lamut"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.oroqen
+  name: "Oroqen"
+  level: 3
+  parent: tms.tungusic
+  endonym: null
+  alt_names: ["Orochen", "Orochon", "Orochons", "Elunchun"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.nanai
+  name: "Nanai"
+  level: 3
+  parent: tms.tungusic
+  endonym: "Нанай / 赫哲族"
+  alt_names: ["Hezhen", "Hezhe", "Goldi", "Nanaians", "Nanais"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Hezhen nationality and Russia's Nanai are one node (rule 5)."
+
+- id: tms.ulch
+  name: "Ulch"
+  level: 3
+  parent: tms.tungusic
+  endonym: "Нани"
+  alt_names: ["Ulchi", "Olcha", "Ulchs"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.udege
+  name: "Udege"
+  level: 3
+  parent: tms.tungusic
+  endonym: "Удээ"
+  alt_names: ["Udeghe", "Udihe", "Udegei"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.nenets
+  name: "Nenets"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Ненэць"
+  alt_names: ["Nenetses", "Yurak"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.selkup
+  name: "Selkup"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Сёльӄуп"
+  alt_names: ["Selkups", "Ostyak-Samoyed"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.khanty
+  name: "Khanty"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Ханти"
+  alt_names: ["Khants", "Ostyak"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.mansi
+  name: "Mansi"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Мāньси"
+  alt_names: ["Vogul"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.ket
+  name: "Ket"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Кет"
+  alt_names: ["Kets", "Yenisei Ostyak"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.chukchi
+  name: "Chukchi"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Лыгъоравэтлян"
+  alt_names: ["Chukchee", "Luoravetlan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.koryak
+  name: "Koryak"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Нымылан"
+  alt_names: ["Koryaks", "Nymylan", "Chavchuven"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.itelmen
+  name: "Itelmen"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Итэнмэн"
+  alt_names: ["Itelmens"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.kamchadal
+  name: "Kamchadal"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Камчадал"
+  alt_names: ["Kamchadals"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Russian-speaking people of mixed Itelmen and Russian descent, counted separately by Russia's census; kept here by homeland."
+
+- id: tms.yukaghir
+  name: "Yukaghir"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Одул / Вадул"
+  alt_names: ["Yukaghirs", "Odul"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.nivkh
+  name: "Nivkh"
+  level: 3
+  parent: tms.siberian_other
+  endonym: "Нивхгу"
+  alt_names: ["Nivkhs", "Gilyak"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.other_siberian_other
+  name: "Other Uralic and Paleo-Siberian peoples of Siberia"
+  level: 3
+  parent: tms.siberian_other
+  endonym: null
+  alt_names: ["Enets", "Ens", "Nganasan", "Nganasans", "Yugh", "Kerek", "Alyutor", "Chuvan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Peoples below the leaf threshold (rule R12)."
+
+- id: tms.unspecified
+  name: "Turkic, Mongolic and Siberian, unspecified"
+  level: 3
+  parent: tms.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tms.other
+  name: "Other Turkic, Mongolic and Siberian"
+  level: 3
+  parent: tms.nfs
+  endonym: null
+  alt_names: ["Tofalar", "Chulym", "Oroch", "Oroches", "Negidal", "Orok", "Uilta", "Oroks", "Taz", "Karaim", "Moghol"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Groups below the leaf threshold (rule R12); raw source labels are kept in the crosswalks."

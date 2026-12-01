@@ -1,0 +1,1349 @@
+- id: tbu.tibetan
+  name: "Tibetan"
+  level: 3
+  parent: tbu.tibetic
+  endonym: "བོད་པ"
+  alt_names: ["Bod", "Bodpa", "Zang", "Tibetans", "Gyalrong", "Hsifan", "Khampa", "Amdowa"]
+  tags: [at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.sherpa
+  name: "Sherpa"
+  level: 3
+  parent: tbu.tibetic
+  endonym: "ཤར་པ"
+  alt_names: ["Sharwa", "Sherpas"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.hyolmo
+  name: "Hyolmo"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Yolmo", "Helambu Sherpa"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.ladakhi
+  name: "Ladakhi"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Bot", "Boto", "Ladakhs", "Bhoti (Ladakh)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.balti
+  name: "Balti"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Baltis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.purigpa
+  name: "Purigpa"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Purki", "Purig"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.bhutia
+  name: "Bhutia"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Bhotia", "Bhotias", "Denjongpa", "Sikkimese", "Lhopo", "Shauka"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "India's 'Bhutia' (Sikkim, Darjeeling) and 'Bhotia' (Uttarakhand) ST categories."
+
+- id: tbu.ngalop
+  name: "Ngalop"
+  level: 3
+  parent: tbu.tibetic
+  endonym: "སྔ་ལོང"
+  alt_names: ["Drukpa", "Ngalong", "Ngalops (Drupka)", "Tibetan-speaking peoples of Bhutan"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.sharchop
+  name: "Sharchop"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Sharchops", "Tshangla"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Tshangla-speaking people of eastern Bhutan; placed with the Tibetic cluster as an East Bodish neighbour."
+
+- id: tbu.monpa
+  name: "Monpa"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Monba", "Moinba", "Menba"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.other_tibetic
+  name: "Other Tibetic peoples"
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names: ["Dolpo", "Lhomi", "Walung", "Lhopa", "Topkegola", "Mugal", "Larke", "Bhote (Nepal)", "Brokpa (Bhutan)", "Changpa"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Small Tibetic groups, mostly from Nepal's census, below the leaf threshold."
+
+- id: tbu.magar
+  name: "Magar"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "मगर"
+  alt_names: ["Mangar", "Magars"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.tamang
+  name: "Tamang"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "तामाङ"
+  alt_names: ["Murmi", "Tamangs (Murmis)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.gurung
+  name: "Gurung"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "तमु"
+  alt_names: ["Tamu", "Gurungs"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.rai
+  name: "Rai"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "राई"
+  alt_names: ["Kirati", "Kiratis", "Khambu", "Bantawa", "Chamling", "Kulung", "Thulung", "Sampang", "Khaling", "Bahing"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.limbu
+  name: "Yakthung"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "याक्थुङ"
+  alt_names: ["Limbu", "Limbus", "Yakthungba"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.yakkha
+  name: "Yakkha"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.newar
+  name: "Newar"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "नेवा:"
+  alt_names: ["Newa", "Newars", "Nepal Bhasa"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.sunuwar
+  name: "Sunuwar"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "Koinch"
+  alt_names: ["Koinch", "Mukhia", "Sunwars"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.chepang
+  name: "Chepang"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Praja"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.thami
+  name: "Thami"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Thangmi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.bhujel
+  name: "Bhujel"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Gharti", "Gharti/Bhujel"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.thakali
+  name: "Thakali"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Tamhang"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.chhantyal
+  name: "Chhantyal"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Chantel", "Chhantel"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.jirel
+  name: "Jirel"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.dhimal
+  name: "Dhimal"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.baram
+  name: "Baram"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Baramu"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.dura
+  name: "Dura"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.byasi
+  name: "Byasi"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Byansi", "Rung", "Sauka"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.raji
+  name: "Raji"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Raute"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.lepcha
+  name: "Lepcha"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "Róng"
+  alt_names: ["Rong", "Rongkup", "Lepchas"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.kinnaura
+  name: "Kinnaura"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Kinnauri", "Kanaura", "Kanauri"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.lahauli
+  name: "Lahauli"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Lahaula", "Lahuli", "Gahri"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.adi
+  name: "Adi"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Abor", "Padam", "Minyong", "Pasi", "Bokar"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.galo
+  name: "Galo"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Gallong", "Adi Gallong"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.nyishi
+  name: "Nyishi"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Nishi", "Dafla", "Daflas", "Bangni"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.apatani
+  name: "Apatani"
+  level: 3
+  parent: tbu.himalayan
+  endonym: "Tanii"
+  alt_names: ["Tanw", "Apatanis"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.tagin
+  name: "Tagin"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.mising
+  name: "Mising"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Miri", "Mishing", "Miris"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.mishmi
+  name: "Mishmi"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Idu", "Digaro", "Taraon", "Miju", "Kaman", "Mishmis", "Deng"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.lhoba
+  name: "Lhoba"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Luoba"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Lhoba nationality (Bokar Adi and Idu Mishmi in Tibet); kept separate because China counts it alone."
+
+- id: tbu.other_himalayan
+  name: "Other Himalayan peoples"
+  level: 3
+  parent: tbu.himalayan
+  endonym: null
+  alt_names: ["Hayu", "Kusunda", "Sherdukpen", "Aka", "Hrusso", "Miji", "Bugun", "Jad", "Rongpa", "Hill Miri"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Small Himalayan groups of Nepal and Arunachal Pradesh below the leaf threshold."
+
+- id: tbu.bamar
+  name: "Bamar"
+  level: 3
+  parent: tbu.burmish
+  endonym: "ဗမာ"
+  alt_names: ["Burman", "Burmans", "Burmese", "Barman", "Bamar (Barman)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (brief): Burmans placed with Tibeto-Burman."
+
+- id: tbu.rakhine
+  name: "Rakhine"
+  level: 3
+  parent: tbu.burmish
+  endonym: "ရခိုင်"
+  alt_names: ["Arakanese", "Rakhaing", "Buddhist Arakanese"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.marma
+  name: "Marma"
+  level: 3
+  parent: tbu.burmish
+  endonym: null
+  alt_names: ["Mogh", "Magh", "Mog"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Arakanese-descended people of the Chittagong Hill Tracts and Tripura; separate leaf because censuses count them as Marma/Mog."
+
+- id: tbu.intha
+  name: "Intha"
+  level: 3
+  parent: tbu.burmish
+  endonym: "အင်းသား"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.danu
+  name: "Danu"
+  level: 3
+  parent: tbu.burmish
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.taungyo
+  name: "Taungyo"
+  level: 3
+  parent: tbu.burmish
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.achang
+  name: "Achang"
+  level: 3
+  parent: tbu.burmish
+  endonym: null
+  alt_names: ["Ngochang", "Maingtha"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.burmese_unspecified
+  name: "Burmese, unspecified"
+  level: 3
+  parent: tbu.burmish
+  endonym: null
+  alt_names: ["Myanmar national"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "People of Myanmar known only by citizenship or birthplace (e.g. migrant counts in Thailand and Malaysia)."
+
+- id: tbu.yi
+  name: "Yi"
+  level: 3
+  parent: tbu.lolo
+  endonym: "ꆈꌠ"
+  alt_names: ["Nuosu", "Lolo", "Lô Lô", "Yi (incl. Chila, Pupiao, Lolo)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Yi nationality, Vietnam's Lô Lô and Laos's Lolo."
+
+- id: tbu.hani
+  name: "Hani"
+  level: 3
+  parent: tbu.lolo
+  endonym: "Haqniq"
+  alt_names: ["Akha", "Hani (Akha, Uni, Xapho, Cosung, Cote, Khape)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's Hani nationality includes the Akha; Laos counts Akha and Hayi (Hani) separately (L4)."
+
+- id: tbu.hani.unspecified
+  name: "Hani, sub-group not reported"
+  level: 4
+  parent: tbu.hani
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.hani.akha
+  name: "Akha"
+  level: 4
+  parent: tbu.hani
+  endonym: "Aqkaq"
+  alt_names: ["Ko", "Aini", "Ekaw"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.hani.hani
+  name: "Hani proper"
+  level: 4
+  parent: tbu.hani
+  endonym: null
+  alt_names: ["Hà Nhì", "Hayi", "Haya"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.lisu
+  name: "Lisu"
+  level: 3
+  parent: tbu.lolo
+  endonym: "ꓡꓲ‐ꓢꓴ"
+  alt_names: ["Lisaw", "Lishaw", "Yawyin"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.lahu
+  name: "Lahu"
+  level: 3
+  parent: tbu.lolo
+  endonym: "Ladhulsi"
+  alt_names: ["La Hủ", "Musoe", "Mussur", "Mussuh"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naxi
+  name: "Naxi"
+  level: 3
+  parent: tbu.lolo
+  endonym: "Naqxi"
+  alt_names: ["Nakhi", "Nahsi", "Mosuo"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.bai
+  name: "Bai"
+  level: 3
+  parent: tbu.lolo
+  endonym: "Baip ni"
+  alt_names: ["Pai", "Minjia"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): language classification disputed."
+
+- id: tbu.jino
+  name: "Jino"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Jinuo"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.nu
+  name: "Nu"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Nusu", "Anong"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.derung
+  name: "Derung"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Drung", "Dulong", "Tulung"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.rawang
+  name: "Rawang"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Nung (Myanmar)", "Nung-Rawang"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.phunoy
+  name: "Phunoy"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Phounoy", "Singsily", "Phu Noi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.cong
+  name: "Cống"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Cong", "Xá Xeng"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.sila
+  name: "Sila"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Si La", "Sida"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.phu_la
+  name: "Phù Lá"
+  level: 3
+  parent: tbu.lolo
+  endonym: null
+  alt_names: ["Phula", "Xá Phó"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.karen
+  name: "Karen"
+  level: 3
+  parent: tbu.karenic
+  endonym: "ကညီ"
+  alt_names: ["Kayin", "Kariang", "S'gaw", "Pwo", "Kayin (Karens)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.kayah
+  name: "Kayah"
+  level: 3
+  parent: tbu.karenic
+  endonym: null
+  alt_names: ["Karenni", "Red Karen", "Karenni (Red Karens)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.pao
+  name: "Pa-O"
+  level: 3
+  parent: tbu.karenic
+  endonym: "ပအိုဝ်ႏ"
+  alt_names: ["Pa'O", "Taungthu", "Black Karen"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.kayan
+  name: "Kayan"
+  level: 3
+  parent: tbu.karenic
+  endonym: null
+  alt_names: ["Padaung", "Kayan Lahwi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.meitei
+  name: "Meitei"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: "ꯃꯩꯇꯩ"
+  alt_names: ["Manipuri", "Meithei", "Meetei", "Manipuris (Meithei)", "Meitei Pangal"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.mizo
+  name: "Mizo"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Lushai", "Lusei", "Lushei", "Lushai (Bangladesh)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.hmar
+  name: "Hmar"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.thadou
+  name: "Thadou"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Thado", "Thadou-Kuki"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Kept separate from tbu.kuki: India counts Thadou as its own ST and some Thadou reject the Kuki label (rule 9)."
+
+- id: tbu.kuki
+  name: "Kuki"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Any Kuki tribes", "Halam", "Hallam"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "'Any Kuki tribes' and other Kuki answers with no specific tribe."
+
+- id: tbu.paite
+  name: "Paite"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Tedim", "Zomi (India)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.vaiphei
+  name: "Vaiphei"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.zou
+  name: "Zou"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Zo"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.gangte
+  name: "Gangte"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.chin
+  name: "Chin"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Zo", "Zomi", "Lai", "Hakha", "Falam", "Mindat", "Chini", "Zomis (Chins)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Myanmar's Chin; no source counts Chin sub-groups."
+
+- id: tbu.khumi
+  name: "Khumi"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Khami", "Khumi Chin"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.mara
+  name: "Mara"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Lakher"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.bawm
+  name: "Bawm"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Bawm Chin", "Bawn"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.mru
+  name: "Mru"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Mro", "Mrucha", "Mro-Khimi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Mruic language, a separate Tibeto-Burman branch; placed here with Chittagong Hill Tracts neighbours."
+
+- id: tbu.karbi
+  name: "Karbi"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: "Arleng"
+  alt_names: ["Mikir", "Mikirs"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.tangsa
+  name: "Tangsa"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Tangshang", "Tase Naga"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.nocte
+  name: "Nocte"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.wancho
+  name: "Wancho"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga
+  name: "Naga"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Nagas", "Nagas (Ao, Sema, Lhota, Rengma, etc.)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nagaland's ST list records only 'Naga'; mother tongue and Manipur's ST list name tribes, which are L4."
+
+- id: tbu.naga.unspecified
+  name: "Naga, tribe not reported"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.ao
+  name: "Ao"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.angami
+  name: "Angami"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.sumi
+  name: "Sümi"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Sema"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.lotha
+  name: "Lotha"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Lhota"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.konyak
+  name: "Konyak"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.chakhesang
+  name: "Chakhesang"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Chokri", "Khezha"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.tangkhul
+  name: "Tangkhul"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.rongmei
+  name: "Rongmei"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Kabui", "Ruangmei"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.zeliang
+  name: "Zeliang"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Zeme", "Liangmai", "Kacha Naga"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.mao
+  name: "Mao"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Memei"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.maram
+  name: "Maram"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.poumai
+  name: "Poumai"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.phom
+  name: "Phom"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.chang
+  name: "Chang"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.yimkhiung
+  name: "Yimkhiung"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Yimchunger"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.sangtam
+  name: "Sangtam"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.khiamniungan
+  name: "Khiamniungan"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.rengma
+  name: "Rengma"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.pochury
+  name: "Pochury"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.anal
+  name: "Anal"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.maring
+  name: "Maring"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Marings"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.naga.other
+  name: "Other Naga tribes"
+  level: 4
+  parent: tbu.naga
+  endonym: null
+  alt_names: ["Lamkang", "Moyon", "Monsang", "Inpui", "Tarao", "Chothe"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.other_kuki_chin_naga
+  name: "Other Kuki-Chin and Naga peoples"
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: ["Simte", "Kom", "Aimol", "Chiru", "Koireng", "Ralte", "Khyang", "Pangkhua", "Sakachep"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Small Kuki-Chin groups of Manipur, Tripura, Mizoram and Bangladesh below the leaf threshold."
+
+- id: tbu.bodo
+  name: "Bodo"
+  level: 3
+  parent: tbu.sal
+  endonym: "बर'"
+  alt_names: ["Boro", "Bodo-Kachari", "Mech", "Meche", "Kachari"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.dimasa
+  name: "Dimasa"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Dimasa-Kachari", "Hills Kachari"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.sonowal
+  name: "Sonowal Kachari"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Sonowal"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Assamese-speaking; placed by Bodo-Kachari descent."
+
+- id: tbu.garo
+  name: "Garo"
+  level: 3
+  parent: tbu.sal
+  endonym: "A·chik"
+  alt_names: ["A·chik", "Achik", "Mandi", "Garos"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.tripuri
+  name: "Tripuri"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Tipra", "Tripura", "Tippera", "Kokborok", "Indigenous Tripuri"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.reang
+  name: "Bru (Reang)"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Reang", "Riang", "Bru"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Distinct from msea.bru (Bru of Laos and Vietnam)."
+
+- id: tbu.jamatia
+  name: "Jamatia"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.rabha
+  name: "Rabha"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.tiwa
+  name: "Tiwa"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Lalung"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.deori
+  name: "Deori"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Jimochaya"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.hajong
+  name: "Hajong"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Indo-Aryan language, Bodo-Garo descent; placed by descent like Chakma."
+
+- id: tbu.koch
+  name: "Koch"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Koche"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Koch ST of Meghalaya and Bangladesh's Koch; Rajbanshi (Koch-Rajbongshi) speakers are sas.rajbanshi."
+
+- id: tbu.kachin
+  name: "Kachin"
+  level: 3
+  parent: tbu.sal
+  endonym: "Jinghpaw"
+  alt_names: ["Jinghpaw", "Jingpo", "Jingpho", "Singpho", "Kachins", "Kachins (Singpho)", "Zaiwa", "Lhaovo", "Lacid"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Myanmar's Kachin, China's Jingpo and India's Singpho. Lisu and Rawang, often counted as Kachin in Myanmar, have their own nodes."
+
+- id: tbu.chakma
+  name: "Chakma"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Changma", "Changhma", "Daingnet"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): Indo-Aryan language, placed by descent."
+
+- id: tbu.tanchangya
+  name: "Tanchangya"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.kadu
+  name: "Kadu"
+  level: 3
+  parent: tbu.sal
+  endonym: null
+  alt_names: ["Kadu-Ganan", "Sak", "Chak"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Luish peoples of Myanmar and Bangladesh's Chak."
+
+- id: tbu.qiang
+  name: "Qiang"
+  level: 3
+  parent: tbu.qiangic
+  endonym: "Rrmea"
+  alt_names: ["Rma", "Ch'iang", "Chiang"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.pumi
+  name: "Pumi"
+  level: 3
+  parent: tbu.qiangic
+  endonym: null
+  alt_names: ["Prinmi", "Primmi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.tujia
+  name: "Tujia"
+  level: 3
+  parent: tbu.qiangic
+  endonym: "Bizika"
+  alt_names: ["Bizika", "Tuchia"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.unspecified
+  name: "Tibeto-Burman, unspecified"
+  level: 3
+  parent: tbu.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: tbu.other
+  name: "Other Tibeto-Burman"
+  level: 3
+  parent: tbu.nfs
+  endonym: null
+  alt_names: ["Mpi", "Bisu", "Ugong", "Si La (Vietnam)", "Noatia"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Groups below the leaf threshold (rule R12); raw source labels are kept in the crosswalks."

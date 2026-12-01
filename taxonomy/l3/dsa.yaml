@@ -1,0 +1,919 @@
+- id: dsa.tamil
+  name: "Tamil"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "தமிழர்"
+  alt_names: ["Tamils"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.sri_lankan_tamil
+  name: "Sri Lankan Tamil"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "ஈழத் தமிழர்"
+  alt_names: ["Eelam Tamil", "Ceylon Tamil", "Sri Lankan Tamils"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Sri Lanka's census separates Sri Lankan Tamils from Indian (Malaiyaha) Tamils."
+
+- id: dsa.malaiyaha_tamil
+  name: "Malaiyaha Tamil"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "மலையகத் தமிழர்"
+  alt_names: ["Indian Tamil (Sri Lanka)", "Indian Tamils", "Hill Country Tamil", "Up-Country Tamil"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.sri_lankan_moor
+  name: "Sri Lankan Moor"
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: ["Moors", "Moors (Muslims)", "Ceylon Moor", "Sonakar"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED: Tamil-speaking Muslims with partly Arab descent; counted as an ethnic group by Sri Lanka's census. Placed with Dravidian by language and homeland."
+
+- id: dsa.sri_lankan_chetty
+  name: "Sri Lankan Chetty"
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: ["Colombo Chetty"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bharatha
+  name: "Bharatha"
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: ["Paravar"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.telugu
+  name: "Telugu"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "తెలుగు"
+  alt_names: ["Andhra", "Telugu (Andhra)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kannadiga
+  name: "Kannadiga"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "ಕನ್ನಡಿಗ"
+  alt_names: ["Kannada", "Kannarese", "Canarese"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.malayali
+  name: "Malayali"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "മലയാളി"
+  alt_names: ["Malayalam", "Malayalis", "Malyalam", "Keralite"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.tulu
+  name: "Tulu"
+  level: 3
+  parent: dsa.dravidian
+  endonym: "ತುಳುವ"
+  alt_names: ["Tuluva"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kodava
+  name: "Kodava"
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: ["Coorg", "Kodagu", "Kodagus (Coorgs)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.badaga
+  name: "Badaga"
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.beary
+  name: "Beary"
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: ["Byari"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.gond
+  name: "Gond"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: "Koitur"
+  alt_names: ["Koitur", "Gondi", "Raj Gond", "Muria", "Maria", "Madia", "Gonds"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.oraon
+  name: "Kurukh"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Oraon", "Uraon", "Kurux", "Oraons", "Dhangar (Nepal)", "Jhangad"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.khond
+  name: "Kondh"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Khond", "Kandh", "Kandha", "Kui", "Kuvi", "Kandh (Khonds)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.koya
+  name: "Koya"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Koi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kolam
+  name: "Kolam"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Kolavar"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.pardhan
+  name: "Pardhan"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Pradhan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.paroja
+  name: "Paroja"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Parja", "Poroja", "Dhurwa"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.konda_dora
+  name: "Konda Dora"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Kubi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.malto
+  name: "Sauria Paharia"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Malto", "Maler"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kisan
+  name: "Kisan"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Nagesia", "Kisan (Nepal)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.yerukula
+  name: "Yerukula"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Erukala", "Kurru"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.yanadi
+  name: "Yanadi"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.chenchu
+  name: "Chenchu"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.irula
+  name: "Irula"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Irular"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.malayali_st
+  name: "Malayali (Tamil Nadu hill people)"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Malayali ST", "Malayalee (ST)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kurumba
+  name: "Kurumba"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Kuruman", "Kurumans", "Jenu Kuruba", "Betta Kuruba"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.paniya
+  name: "Paniya"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Paniyan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kattunayakan
+  name: "Kattunayakan"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kurichiya
+  name: "Kurichiya"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Kurichiyan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.soliga
+  name: "Soliga"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Sholaga"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.toda
+  name: "Toda"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: []
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.other_dravidian_adivasi
+  name: "Other Dravidian-speaking Adivasi"
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names: ["Kota", "Koraga", "Kadar", "Muthuvan", "Konda Reddi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.santal
+  name: "Santal"
+  level: 3
+  parent: dsa.munda
+  endonym: "ᱥᱟᱱᱛᱟᱲ"
+  alt_names: ["Santhal", "Santali", "Satar", "Santals"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.munda_people
+  name: "Munda"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Mundari", "Mundas", "Pahan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.ho
+  name: "Ho"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kharia
+  name: "Kharia"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Kharias"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bhumij
+  name: "Bhumij"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.sora
+  name: "Sora"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Savara", "Saora", "Sabar", "Savaras"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.korku
+  name: "Korku"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Korkus"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.juang
+  name: "Juang"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Juangs"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.gadaba
+  name: "Gadaba"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Gutob", "Gadabas"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bonda
+  name: "Bonda"
+  level: 3
+  parent: dsa.munda
+  endonym: "Remo"
+  alt_names: ["Remo"]
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.mahali
+  name: "Mahali"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Mahle"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.korwa
+  name: "Korwa"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Kodaku"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.asur
+  name: "Asur"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: []
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.birhor
+  name: "Birhor"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: []
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.turi
+  name: "Turi"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.koda
+  name: "Koda"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Kora"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.lodha
+  name: "Lodha"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Lodha Sabar"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.other_munda
+  name: "Other Munda peoples"
+  level: 3
+  parent: dsa.munda
+  endonym: null
+  alt_names: ["Didayi", "Gorum", "Parenga"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bhil
+  name: "Bhil"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Bhils", "Bhili", "Bhilodi", "Vasava", "Bhil Mina"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): Indo-Aryan-speaking Adivasi placed here by descent."
+
+- id: dsa.bhilala
+  name: "Bhilala"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.mina
+  name: "Mina"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Meena"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "ST of Rajasthan; Indo-Aryan-speaking Adivasi (CONTESTED, as Bhil)."
+
+- id: dsa.warli
+  name: "Warli"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Varli"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kokna
+  name: "Kokna"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Kokni", "Kukna"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.gamit
+  name: "Gamit"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Gamta", "Mavchi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.dhodia
+  name: "Dhodia"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Dhodi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.chaudhri
+  name: "Chaudhri"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Chodhara"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.dubla
+  name: "Halpati"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Dubla"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.rathwa
+  name: "Rathwa"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Rathawa"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.thakar
+  name: "Thakar"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Ka Thakur", "Ma Thakur"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.katkari
+  name: "Katkari"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Kathodi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.mahadev_koli
+  name: "Mahadev Koli"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Koli Mahadev", "Koli Malhar"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kolhi
+  name: "Kolhi"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Parkari Kolhi", "Koli (Sindh)"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Parkari and Kachhi Kolhi of Sindh and Gujarat."
+
+- id: dsa.tharu
+  name: "Tharu"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Rana Tharu", "Dangaura Tharu", "Tharus"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.baiga
+  name: "Baiga"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.halba
+  name: "Halba"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Halbi", "Halabi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bhatra
+  name: "Bhatra"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.saharia
+  name: "Sahariya"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Saharia", "Sehariya"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bhuiya
+  name: "Bhuiyan"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Bhuiya", "Bhuyan"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kol
+  name: "Kol"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kawar
+  name: "Kawar"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Kanwar"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kharwar
+  name: "Kharwar"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.chero
+  name: "Chero"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.bathudi
+  name: "Bathudi"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.mal_paharia
+  name: "Mal Paharia"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.kumal
+  name: "Kumal"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal."
+
+- id: dsa.majhi
+  name: "Majhi"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal's Majhi (river fishers)."
+
+- id: dsa.danuwar
+  name: "Danuwar"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal."
+
+- id: dsa.darai
+  name: "Darai"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal."
+
+- id: dsa.bote
+  name: "Bote"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal."
+
+- id: dsa.gangai
+  name: "Gangai"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Ganesh"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal."
+
+- id: dsa.tajpuriya
+  name: "Tajpuriya"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepal."
+
+- id: dsa.vedda
+  name: "Vedda"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Wanniyala-Aetto", "Veddas"]
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Sri Lanka's aboriginal people; placed here by homeland."
+
+- id: dsa.andamanese
+  name: "Andamanese"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Great Andamanese", "Jarawa", "Onge", "Sentinelese", "Jangil"]
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): placed here by homeland. Kept as a leaf below the R12 threshold because it is the only node for a distinct lineage and a GREG homeland."
+
+- id: dsa.other_adivasi_other
+  name: "Other Adivasi"
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: ["Naikda", "Dhanka", "Damor", "Patelia", "Bhumia", "Dhanwar", "Binjhwar", "Raji (Nepal)", "Kusunda"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Small Scheduled Tribes and Nepal Adivasi groups below the leaf threshold."
+
+- id: dsa.unspecified
+  name: "Dravidian and Adivasi South Asian, unspecified"
+  level: 3
+  parent: dsa.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: dsa.other
+  name: "Other Dravidian and Adivasi South Asian"
+  level: 3
+  parent: dsa.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Groups below the leaf threshold (rule R12); raw source labels are kept in the crosswalks."
+
+- id: dsa.scheduled_tribe_unspecified
+  name: "Scheduled Tribe, unspecified (India)"
+  level: 3
+  parent: dsa.nfs
+  endonym: null
+  alt_names: ["Scheduled Tribes", "Adivasi"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Scheduled Tribe people with no tribe named (generic entries such as 'Adivasi'); spans dsa and tbu, placed here by majority."

@@ -1,0 +1,1177 @@
+# L3/L4 seed for horn (milestone 2). Generated from compact tables; edit here or regenerate.
+- id: horn.somali
+  name: Somali
+  level: 3
+  parent: horn.somali_afar
+  endonym: Soomaali
+  alt_names:
+  - Somalis
+  - Somalilander
+  - Issa
+  - Isaaq
+  - Ogaden
+  - Darod
+  - Hawiye
+  - Dir
+  - Rahanweyn
+  - Digil-Mirifle
+  - Ajuran
+  - Degodia
+  - Garre
+  - Murulle
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Somalia, Ethiopia, Kenya, Djibouti and diaspora; EPR groups. Clans are not modelled. Somali Bantu (Jareer) are a
+    separate Bantu leaf.
+- id: horn.afar
+  name: Afar
+  level: 3
+  parent: horn.somali_afar
+  endonym: Qafar
+  alt_names:
+  - Danakil
+  - Adal
+  - Qafaraf-speakers
+  - Adali
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia, Eritrea, Djibouti; EPR group in all three.
+- id: horn.saho
+  name: Saho
+  level: 3
+  parent: horn.somali_afar
+  endonym: Saaho
+  alt_names:
+  - Shaho
+  - Irob
+  - Asaorta
+  - Minifere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eritrea (official group, EPR) and Ethiopia (2007 census; Irob included).
+- id: horn.rendille
+  name: Rendille
+  level: 3
+  parent: horn.somali_afar
+  endonym: null
+  alt_names:
+  - Randile
+  - Reendile
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: horn.aweer
+  name: Aweer
+  level: 3
+  parent: horn.somali_afar
+  endonym: Aweer
+  alt_names:
+  - Boni
+  - Waboni
+  - Bon
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census 'Boni'; Somalia. Cushitic-speaking hunter-gatherers.
+- id: horn.oromo_people
+  name: Oromo
+  level: 3
+  parent: horn.oromo
+  endonym: Oromoo
+  alt_names:
+  - Galla
+  - Afaan Oromoo-speakers
+  - Tulama
+  - Macha
+  - Arsi
+  - Guji
+  - Kereyu
+  - Ittu
+  - Wello Oromo
+  - Raya Oromo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Ethiopia (2007 census); EPR 'Oroma'. 'Galla' is a rejected exonym kept for search only. Kenyan Oromo-speaking
+    groups counted separately have their own leaves below.
+- id: horn.borana
+  name: Borana
+  level: 3
+  parent: horn.oromo
+  endonym: Booranaa
+  alt_names:
+  - Boran
+  - Borana Oromo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; in Ethiopia counted as Oromo.
+- id: horn.orma
+  name: Orma
+  level: 3
+  parent: horn.oromo
+  endonym: Orma
+  alt_names:
+  - Wardei
+  - Warday
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category (Tana River).
+- id: horn.gabra
+  name: Gabra
+  level: 3
+  parent: horn.oromo
+  endonym: Gabbra
+  alt_names:
+  - Gabbra
+  - Gabra Miigo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Oromo-speaking camel herders of Somali–Rendille affinity, also in Ethiopia.
+- id: horn.sakuye
+  name: Sakuye
+  level: 3
+  parent: horn.oromo
+  endonym: null
+  alt_names:
+  - Sakuye Oromo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: horn.waata
+  name: Waata
+  level: 3
+  parent: horn.oromo
+  endonym: null
+  alt_names:
+  - Watha
+  - Wata
+  - Sanye
+  - Ariangulu
+  - Langulo
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Oromo-speaking hunter-gatherers.
+- id: horn.sidama
+  name: Sidama
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Sidaama
+  alt_names:
+  - Sidamo
+  - Sidaamu Afoo-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia; EPR group.
+- id: horn.hadiya
+  name: Hadiya
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Hadiyya
+  alt_names:
+  - Hadiyya
+  - Adiya
+  - Gudula
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.kambaata
+  name: Kambaata
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Kembata
+  - Kambatta
+  - Kambata
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.alaba
+  name: Halaba
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Alaba
+  - Allaaba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.tembaro
+  name: Tembaro
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Timbaro
+  - Timbaaro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.libido
+  name: Libido
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Mareko
+  - Marako
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.gedeo
+  name: Gedeo
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Gede'uffa
+  alt_names:
+  - Derasa
+  - Darasa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.burji
+  name: Burji
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Bambala
+  - Daashi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census) and Kenya census category.
+- id: horn.konso
+  name: Konso
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Komso
+  - Af-Kareti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census) and Kenya census category.
+- id: horn.dirashe
+  name: Dirashe
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Gidole
+  - Diraasha
+  - Gardulla
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.gawwada
+  name: Gawwada
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Gawada
+  - Dullay
+  - Gollango
+  - Harso
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.tsamai
+  name: Tsamai
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Tsamay
+  - Ts'amakko
+  - Kuile
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.kusumie
+  name: Kusume
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Kusumie
+  - Bussa
+  - Mosiye
+  - Mossiya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Kusumie' and 'Mosiye').
+- id: horn.dasenach
+  name: Daasanach
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Daasanach
+  alt_names:
+  - Dasenech
+  - Dassanetch
+  - Geleba
+  - Merille
+  - Galab
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census) and Kenya census category.
+- id: horn.arbore
+  name: Arbore
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Erbore
+  - Irbore
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.kebena
+  name: Kebena
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Qabena
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.awi
+  name: Awi
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Awŋi
+  alt_names:
+  - Agew-Awi
+  - Agaw
+  - Agau
+  - Awiya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Agew/Awi').
+- id: horn.xamir
+  name: Xamir
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Agew-Hamyra
+  - Hamyra
+  - Xamtanga-speakers
+  - Khamir
+  - Wag Agaw
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Agew/Hamyra').
+- id: horn.qimant
+  name: Qimant
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Kemant
+  - Kimant
+  - Qemant
+  - Kamta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Qimant').
+- id: horn.bilen
+  name: Bilen
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Blin
+  alt_names:
+  - Blin
+  - Bilin
+  - Bogos
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eritrea (official ethnic group).
+- id: horn.beja
+  name: Beja
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Bidhaawyeet
+  alt_names:
+  - Bedawi
+  - Bidhaawyeet-speakers
+  - Hadendoa
+  - Bishari
+  - Bisharin
+  - Ababda
+  - Amarar
+  - Beni Amer
+  - Hedareb
+  - Hidareb
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (EPR group), Eritrea ('Hedareb' official group) and Egypt. Placed with Cushitic peoples of the Horn by language
+    and homeland.
+- id: horn.iraqw
+  name: Iraqw
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Iraqw
+  alt_names:
+  - Mbulu
+  - Mbulu-Iraqw
+  - Iraku
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Manyara).
+- id: horn.gorowa
+  name: Gorowa
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Fiome
+  - Goroa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Manyara).
+- id: horn.el_molo
+  name: El Molo
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Elmolo
+  - Ldes
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Lake Turkana fishers, now Samburu-speaking.
+- id: horn.other_cushitic_other
+  name: Other Cushitic peoples
+  level: 3
+  parent: horn.cushitic_other
+  endonym: null
+  alt_names:
+  - Burunge
+  - Alagwa
+  - Dahalo
+  - Yaaku
+  - Mukogodo
+  - Bayso
+  - Harso
+  - Ale
+  - Kuchumba
+  - Dullay
+  - Weyto
+  - Ongota
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: horn.amhara
+  name: Amhara
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: አማራ
+  alt_names:
+  - Amara
+  - Amharic-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); EPR group.
+- id: horn.tigrayan
+  name: Tigrayan
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: ተጋሩ
+  alt_names:
+  - Tegaru
+  - Tigray
+  - Tigrai
+  - Tigre (Ethiopia)
+  - Tigry
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Tigraway'); EPR 'Tigry'. Same language as Eritrean Tigrinya but a distinct national self-identification,
+    so a separate leaf.
+- id: horn.tigrinya
+  name: Tigrinya
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: ብሄረ ትግርኛ
+  alt_names:
+  - Biher-Tigrinya
+  - Tigrigna
+  - Kebessa
+  - Jeberti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eritrea (official ethnic group; largest). Jeberti (Muslim Tigrinya) included.
+- id: horn.tigre
+  name: Tigre
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: ትግሬ
+  alt_names:
+  - Tigré
+  - Tigray (Eritrea, archaic)
+  - Beni Amer (Tigre-speaking)
+  - Mensa
+  - Bet Juk
+  - Habab
+  - Marya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eritrea (official ethnic group).
+- id: horn.gurage
+  name: Gurage
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: null
+  alt_names:
+  - Guraghe
+  - Sebat Bet
+  - Soddo
+  - Kistane
+  - Mesqan
+  - Muher
+  - Ezha
+  - Chaha
+  - Inor
+  - Gumer
+  - Wolane
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census). Silte have their own leaf.
+- id: horn.silte
+  name: Silte
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: Siltʼe
+  alt_names:
+  - Silt'e
+  - East Gurage
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); recognised separately from Gurage since 2001.
+- id: horn.harari
+  name: Harari
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: Gēy Usu'
+  alt_names:
+  - Adare
+  - Hareri
+  - Ge'usu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia; EPR group.
+- id: horn.argobba
+  name: Argobba
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.zay
+  name: Zay
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: null
+  alt_names:
+  - Lak'i
+  - Zway
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.wolaita
+  name: Wolaita
+  level: 3
+  parent: horn.omotic
+  endonym: Wolayttatto
+  alt_names:
+  - Welayta
+  - Wolayta
+  - Ometo
+  - Uolamo
+  - Walamo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.gamo
+  name: Gamo
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Gamu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.gofa
+  name: Gofa
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.dawro
+  name: Dawro
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Kullo
+  - Dauro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.konta
+  name: Konta
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Conta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.dorze
+  name: Dorze
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Doko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.kafficho
+  name: Kafficho
+  level: 3
+  parent: horn.omotic
+  endonym: Kafecho
+  alt_names:
+  - Kafa
+  - Kaffa
+  - Kaficho
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.shekacho
+  name: Shekacho
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Mocha
+  - Shakacho
+  - Shekkacho
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.bench
+  name: Bench
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Gimira
+  - Gimirra
+  - Dizu (Bench)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.sheko
+  name: Sheko
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Shekko
+  - Tschako
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.yem
+  name: Yem
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Yemsa
+  - Janjero
+  - Janjor
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.koore
+  name: Koore
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Amaro
+  - Badittu
+  - Koyra
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Koore').
+- id: horn.basketo
+  name: Basketo
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Baskeet
+  - Mesketo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.male
+  name: Male
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Maale
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.ari
+  name: Ari
+  level: 3
+  parent: horn.omotic
+  endonym: Aari
+  alt_names:
+  - Aari
+  - Shankilla (Ari)
+  - Ara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.hamer
+  name: Hamer
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Hamar
+  - Hamer-Banna
+  - Amer
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.banna
+  name: Banna
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Bana
+  - Bena
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Bena').
+- id: horn.karo
+  name: Karo
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Kara (Ethiopia)
+  - Cherre
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.dime
+  name: Dime
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Dima
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.dizi
+  name: Dizi
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Maji
+  - Sizi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.oyda
+  name: Oyda
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.melo
+  name: Melo
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Malo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.zeyse
+  name: Zeyse
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Zaysse
+  - Zayse
+  - Zergulla
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census). Zergulla included.
+- id: horn.chara
+  name: Chara
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Ciara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census).
+- id: horn.shinasha
+  name: Shinasha
+  level: 3
+  parent: horn.omotic
+  endonym: Boro
+  alt_names:
+  - Boro
+  - Bworo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); EPR 'Beni-Shugal-Gumez'.
+- id: horn.mao
+  name: Mao
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Mao (Bambassi)
+  - Hozo
+  - Sezo
+  - Bambassi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); EPR 'Beni-Shugal-Gumez'.
+- id: horn.other_omotic
+  name: Other Omotic peoples
+  level: 3
+  parent: horn.omotic
+  endonym: null
+  alt_names:
+  - Gidicho
+  - Haro
+  - Ganza
+  - Nao
+  - Kontoma
+  - Gayil
+  - Ganjule
+  - Bosha
+  - Anfillo
+  - Kachama
+  - Mosiye (Omotic)
+  - Shita (Omotic)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: horn.unspecified
+  name: Horn of Africa, unspecified
+  level: 3
+  parent: horn.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: horn.other
+  name: Other Horn of Africa
+  level: 3
+  parent: horn.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: horn.ethiopian_unspecified
+  name: Ethiopian, ethnic group not stated
+  level: 3
+  parent: horn.nfs
+  endonym: null
+  alt_names:
+  - Ethiopian
+  - Habesha
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Diaspora answers giving only ''Ethiopian'' (e.g. UK ''African: Ethiopian'').'
+- id: horn.eritrean_unspecified
+  name: Eritrean, ethnic group not stated
+  level: 3
+  parent: horn.nfs
+  endonym: null
+  alt_names:
+  - Eritrean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: horn.djiboutian_unspecified
+  name: Djiboutian, ethnic group not stated
+  level: 3
+  parent: horn.nfs
+  endonym: null
+  alt_names:
+  - Djiboutian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''

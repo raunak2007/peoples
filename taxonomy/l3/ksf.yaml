@@ -1,0 +1,298 @@
+# L3/L4 seed for ksf (milestone 2). Generated from compact tables; edit here or regenerate.
+- id: ksf.san
+  name: San
+  level: 3
+  parent: ksf.khoe_san
+  endonym: null
+  alt_names:
+  - Bushmen
+  - Basarwa
+  - Sesarwa-speakers
+  - Juǀʼhoan
+  - ǃXun
+  - ǃKung
+  - Khwe
+  - Kxoe
+  - Naro
+  - Nharo
+  - Gǀui
+  - Gǁana
+  - ǃXóõ
+  - Tshwa
+  - ǂKhomani
+  - Haiǁom
+  - Vasekela
+  - Barakwena
+  - Nǀuu
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana, Namibia, South Africa, Angola, Zimbabwe; EPR group in Botswana, Namibia and South Africa. Censuses do not
+    split San peoples, so one leaf. 'Bushmen' and 'Basarwa' are outside labels kept for search.
+- id: ksf.nama
+  name: Nama
+  level: 3
+  parent: ksf.khoe_san
+  endonym: Nama
+  alt_names:
+  - Namaqua
+  - Khoekhoe
+  - Nama-speakers
+  - Oorlam
+  - Hottentot
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibia (EPR group) and South Africa (Northern Cape). South African people of Khoekhoe descent who identify as Coloured
+    belong to mix.
+- id: ksf.damara
+  name: Damara
+  level: 3
+  parent: ksf.khoe_san
+  endonym: ǂNūkhoen
+  alt_names:
+  - ǂNūkhoen
+  - Bergdama
+  - Dama
+  - Khoekhoegowab-speakers (Damara)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Namibia; EPR group. CONTESTED: Khoekhoe-speaking, distinct descent.'
+- id: ksf.hadza
+  name: Hadza
+  level: 3
+  parent: ksf.khoe_san
+  endonym: Hadzabe
+  alt_names:
+  - Hadzabe
+  - Hadzapi
+  - Watindiga
+  - Kindiga
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Tanzania (Lake Eyasi). CONTESTED: click-language isolate placed with Khoe-San.'
+- id: ksf.sandawe
+  name: Sandawe
+  level: 3
+  parent: ksf.khoe_san
+  endonym: null
+  alt_names:
+  - Wasandawe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Tanzania (Dodoma). CONTESTED: click language, placed with Khoe-San.'
+- id: ksf.other_khoe_san
+  name: Other Khoe-San peoples
+  level: 3
+  parent: ksf.khoe_san
+  endonym: null
+  alt_names:
+  - Korana
+  - ǃOra
+  - Griqua (Khoekhoe-identified)
+  - Dahalo
+  - Kwadi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small groups and revival identities not counted elsewhere.
+- id: ksf.mbuti
+  name: Mbuti
+  level: 3
+  parent: ksf.forest
+  endonym: Bambuti
+  alt_names:
+  - Bambuti
+  - Asua
+  - Sua
+  - Kango
+  - Basua
+  - Ituri forest peoples
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri forest). Efe have their own leaf.
+- id: ksf.efe
+  name: Efe
+  level: 3
+  parent: ksf.forest
+  endonym: null
+  alt_names:
+  - Bambuti (Efe)
+  - Lese-speaking foragers
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri); Central Sudanic-speaking forest people.
+- id: ksf.twa
+  name: Twa
+  level: 3
+  parent: ksf.forest
+  endonym: Batwa
+  alt_names:
+  - Batwa
+  - Abatwa
+  - Twa (Great Lakes)
+  - Twa of Lake Tumba
+  - Cwa
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rwanda, Burundi, Uganda (census 'Batwa'), DR Congo; also small Twa groups of Zambia.
+- id: ksf.baka
+  name: Baka
+  level: 3
+  parent: ksf.forest
+  endonym: Baka
+  alt_names:
+  - Baka (Cameroon)
+  - Bebayaka
+  - Bibaya
+  - Babinga (Baka)
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon, Gabon, Congo, Central African Republic; Ubangian-speaking. Not the Baka of South Sudan.
+- id: ksf.aka
+  name: Aka
+  level: 3
+  parent: ksf.forest
+  endonym: BaAka
+  alt_names:
+  - BaAka
+  - BaYaka
+  - Bayaka (forest)
+  - Mbenga
+  - Mbendjele
+  - Babenzele
+  - Babinga
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central African Republic and Congo.
+- id: ksf.bakola
+  name: Bakola
+  level: 3
+  parent: ksf.forest
+  endonym: Bagyeli
+  alt_names:
+  - Bagyeli
+  - Bagielli
+  - Gyele
+  - Kola
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (South).
+- id: ksf.bongo_gabon
+  name: Bongo (Gabon)
+  level: 3
+  parent: ksf.forest
+  endonym: Babongo
+  alt_names:
+  - Babongo
+  - Akoa
+  - Rimba
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon and Congo. Not the Bongo of South Sudan.
+- id: ksf.other_forest
+  name: Other Central African forest peoples
+  level: 3
+  parent: ksf.forest
+  endonym: null
+  alt_names:
+  - Bedzan
+  - Medzan
+  - Koya
+  - Bakoya
+  - Baka (Gabon)
+  - Bakwe (forest)
+  - Bambenga
+  - Luma
+  - Bofi
+  - Gyeli
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small forest peoples below the leaf threshold.
+- id: ksf.unspecified
+  name: Khoe-San and Central African forest peoples, unspecified
+  level: 3
+  parent: ksf.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ksf.other
+  name: Other Khoe-San and Central African forest peoples
+  level: 3
+  parent: ksf.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''

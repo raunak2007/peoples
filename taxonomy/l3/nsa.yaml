@@ -1,0 +1,1498 @@
+# L3/L4 seed for nsa (milestone 2). Generated from compact tables; edit here or regenerate.
+- id: nsa.dinka
+  name: Dinka
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Jiɛ̈ŋ
+  alt_names:
+  - Jieng
+  - Monyjang
+  - Padang
+  - Rek
+  - Agar
+  - Bor Dinka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in South Sudan; EPR group.
+- id: nsa.nuer
+  name: Nuer
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Naath
+  alt_names:
+  - Naadh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan and Ethiopia (Gambela); EPR group.
+- id: nsa.shilluk
+  name: Shilluk
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Chollo
+  alt_names:
+  - Collo
+  - Chollo
+  - Shulluk
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Upper Nile); EPR group.
+- id: nsa.anuak
+  name: Anuak
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Anywaa
+  alt_names:
+  - Anyuak
+  - Anywa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (Gambela) and South Sudan; EPR group in both.
+- id: nsa.luwo
+  name: Luwo
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: null
+  alt_names:
+  - Jur-Luo
+  - Jur Chol
+  - Jo Luo
+  - Jur
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Bahr el Ghazal).
+- id: nsa.mabaan
+  name: Mabaan
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: null
+  alt_names:
+  - Maban
+  - Meban
+  - Burun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Upper Nile); Burun-speaking.
+- id: nsa.luo
+  name: Luo
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Joluo
+  alt_names:
+  - Joluo
+  - Dholuo-speakers
+  - Kavirondo Luo
+  - Jaluo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Tanzania (Mara). EPR group.
+- id: nsa.acholi
+  name: Acholi
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Acoli
+  alt_names:
+  - Acoli
+  - Gang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; South Sudan. EPR 'Langi/Acholi'.
+- id: nsa.lango
+  name: Langi
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Lango
+  alt_names:
+  - Lango
+  - Lwoo-Lango
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category. Not the Rangi (Langi) of Tanzania.
+- id: nsa.alur
+  name: Alur
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Alur
+  alt_names:
+  - Lur
+  - Aluru
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; DR Congo (Ituri).
+- id: nsa.jonam
+  name: Jonam
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; Alur-speaking.
+- id: nsa.jopadhola
+  name: Jopadhola
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Jopadhola
+  alt_names:
+  - Padhola
+  - Adhola
+  - Japadhola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: nsa.kumam
+  name: Kumam
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: Ikokolemu
+  alt_names:
+  - Akum
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: nsa.ethur
+  name: Ethur
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: null
+  alt_names:
+  - Ethur (Abim)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: nsa.other_nilotic_west
+  name: Other Western Nilotic peoples
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: null
+  alt_names:
+  - Pari
+  - Thuri
+  - Belanda Bor
+  - Atuot
+  - Reel
+  - Burun
+  - Chai
+  - Chope (Uganda)
+  - Dhopaluo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: nsa.maasai
+  name: Maasai
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ilmaasai
+  alt_names:
+  - Masai
+  - Maa-speakers
+  - Parakuyo
+  - Kisongo
+  - Purko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Tanzania (EPR 'Maasai'). Arusha, Samburu and Il Chamus have their own leaves.
+- id: nsa.arusha
+  name: Arusha
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ilarusa
+  alt_names:
+  - Il-Arusha
+  - Larusa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Maa-speaking farmers of Mount Meru, Tanzania.
+- id: nsa.samburu
+  name: Samburu
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Lokop
+  alt_names:
+  - Sampur
+  - Loikop
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: nsa.ilchamus
+  name: Il Chamus
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ilchamus
+  alt_names:
+  - Njemps
+  - Ilchamus
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category (Baringo).
+- id: nsa.turkana
+  name: Turkana
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ŋiturkana
+  alt_names:
+  - Ngiturkana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: nsa.teso
+  name: Iteso
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Iteso
+  alt_names:
+  - Teso
+  - Ateso-speakers
+  - Itesot
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; Kenya census 'Teso'. EPR group.
+- id: nsa.karamojong
+  name: Karimojong
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ŋikarimojoŋ
+  alt_names:
+  - Karamojong
+  - Karamojo
+  - Matheniko
+  - Bokora
+  - Pian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; EPR 'Karamojong'.
+- id: nsa.jie
+  name: Jie
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ŋijie
+  alt_names:
+  - Jie (Uganda)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category. Distinct from the Jiye of South Sudan.
+- id: nsa.dodoth
+  name: Dodoth
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ŋidodoso
+  alt_names:
+  - Dodos
+  - Dodoso
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: nsa.toposa
+  name: Toposa
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ŋitoposa
+  alt_names:
+  - Taposa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Eastern Equatoria); EPR group.
+- id: nsa.nyangatom
+  name: Nyangatom
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Ŋinyaŋatom
+  alt_names:
+  - Donyiro
+  - Inyangatom
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census) and South Sudan.
+- id: nsa.jiye
+  name: Jiye
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names:
+  - Jie (South Sudan)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan.
+- id: nsa.bari
+  name: Bari
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names:
+  - Kutuk na Bari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Central Equatoria); EPR group.
+- id: nsa.mundari
+  name: Mundari
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names:
+  - Mandari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan; EPR group.
+- id: nsa.kakwa
+  name: Kakwa
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names:
+  - Kakwa (Uganda)
+  - Bari-Kakwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; South Sudan, DR Congo.
+- id: nsa.kuku
+  name: Kuku
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; South Sudan.
+- id: nsa.pojulu
+  name: Pojulu
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names:
+  - Fadjulu
+  - Pajulu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan.
+- id: nsa.lotuko
+  name: Otuho
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: Otuho
+  alt_names:
+  - Lotuko
+  - Lotuho
+  - Latuka
+  - Lokoya
+  - Lopit
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Eastern Equatoria).
+- id: nsa.other_nilotic_east
+  name: Other Eastern Nilotic peoples
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names:
+  - Nyangbara
+  - Mondari
+  - Lango (South Sudan)
+  - Dongotono
+  - Ongamo
+  - Ketebo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: nsa.kalenjin
+  name: Kalenjin
+  level: 3
+  parent: nsa.nilotic_south
+  endonym: Kalenjin
+  alt_names:
+  - Kalenjin peoples
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census reports Kalenjin with sub-groups (L4); EPR 'Kalenjin-Masai-Turkana-Samburu'.
+- id: nsa.kalenjin.kipsigis
+  name: Kipsigis
+  level: 4
+  parent: nsa.kalenjin
+  endonym: Kipsigiis
+  alt_names:
+  - Lumbwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.nandi
+  name: Nandi
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.keiyo
+  name: Keiyo
+  level: 4
+  parent: nsa.kalenjin
+  endonym: Keyo
+  alt_names:
+  - Elgeyo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.marakwet
+  name: Marakwet
+  level: 4
+  parent: nsa.kalenjin
+  endonym: Markweta
+  alt_names:
+  - Markweta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.tugen
+  name: Tugen
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.pokot
+  name: Pokot
+  level: 4
+  parent: nsa.kalenjin
+  endonym: Pökoot
+  alt_names:
+  - Suk
+  - Pokoot
+  - West Pokot
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya and Uganda (Uganda census 'Pokot').
+- id: nsa.kalenjin.sabaot
+  name: Sabaot
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names:
+  - Sebei
+  - Sabiny
+  - Kony
+  - Bong'om
+  - Bok
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya; Uganda census 'Sabiny' maps here.
+- id: nsa.kalenjin.terik
+  name: Terik
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names:
+  - Nyang'ori
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.sengwer
+  name: Sengwer
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names:
+  - Cherangany
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; forest hunter-gatherers of the Cherangany Hills.
+- id: nsa.kalenjin.other
+  name: Other Kalenjin
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names:
+  - Endorois
+  - Lembus
+  - Akie
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.kalenjin.unspecified
+  name: Kalenjin, sub-group not stated
+  level: 4
+  parent: nsa.kalenjin
+  endonym: null
+  alt_names:
+  - Kalenjin nfs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.datooga
+  name: Datooga
+  level: 3
+  parent: nsa.nilotic_south
+  endonym: null
+  alt_names:
+  - Tatoga
+  - Taturu
+  - Barabaig
+  - Tatog
+  - Mang'ati
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Manyara, Singida).
+- id: nsa.ogiek
+  name: Ogiek
+  level: 3
+  parent: nsa.nilotic_south
+  endonym: Ogiek
+  alt_names:
+  - Okiek
+  - Dorobo
+  - Ndorobo
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Kalenjin-speaking forest hunter-gatherers of Mau. 'Dorobo' in Kenya's census maps here.
+- id: nsa.sara
+  name: Sara
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Ngambay
+  - Sara Madjingay
+  - Mbaye
+  - Gulay
+  - Kaba
+  - Sar
+  - Nar
+  - Day
+  - Gor
+  - Mouroum
+  - Laka
+  - Sara Kaba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Chad; Central African Republic; EPR group.
+- id: nsa.bagirmi
+  name: Bagirmi
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: Barma
+  alt_names:
+  - Baguirmi
+  - Barma
+  - Baguirmien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad.
+- id: nsa.bilala
+  name: Bilala
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Bulala
+  - Kuka
+  - Medogo
+  - Fitri-Batha
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad (Lake Fitri).
+- id: nsa.lugbara
+  name: Lugbara
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Logbara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; DR Congo.
+- id: nsa.aringa
+  name: Aringa
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Low Lugbara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: nsa.madi
+  name: Ma'di
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: Ma'di
+  alt_names:
+  - Madi
+  - Moyo Madi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; South Sudan.
+- id: nsa.kebu
+  name: Kebu
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: Okebu
+  alt_names:
+  - Okebu
+  - Ndu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; DR Congo.
+- id: nsa.logo
+  name: Logo
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Logoti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Haut-Uele, Ituri).
+- id: nsa.mangbetu
+  name: Mangbetu
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Mangbettu
+  - Amangbetu
+  - Makere
+  - Meje
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Haut-Uele).
+- id: nsa.lendu
+  name: Lendu
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: Bale
+  alt_names:
+  - Bbaledha
+  - Balendru
+  - Lendu-Ngiti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri); also a Uganda census category.
+- id: nsa.ngiti
+  name: Ngiti
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Lendu-Ngiti
+  - Lendu-Sud
+  - Bindi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri, south).
+- id: nsa.mamvu
+  name: Mamvu
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Momvu
+  - Lese
+  - Mamvu-Lese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri).
+- id: nsa.moru
+  name: Moru
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Avokaya
+  - Moru-Madi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Western Equatoria).
+- id: nsa.bongo
+  name: Bongo (South Sudan)
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Bongo
+  - Dor
+  - Baka (South Sudan)
+  - Yulu
+  - Kresh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Bahr el Ghazal). Not the Bongo forest people of Gabon or the Baka of Cameroon.
+- id: nsa.kara_car
+  name: Kara
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Kara (Central African Republic)
+  - Yamegi
+  - Gula
+  - Goula
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: North-eastern Central African Republic; EPR 'Northern Muslim groups (Goula, Runga, Kara)'.
+- id: nsa.other_central_sudanic
+  name: Other Central Sudanic peoples
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names:
+  - Kaliko
+  - Keliko
+  - Lese
+  - Mangbutu
+  - Mvuba
+  - Ndo
+  - Avukaya
+  - Baka (Sudanic)
+  - Lulubo
+  - Olu'bo
+  - Kenga
+  - Beli
+  - Jur Modo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: nsa.kanuri
+  name: Kanuri
+  level: 3
+  parent: nsa.saharan
+  endonym: Kanuri
+  alt_names:
+  - Beriberi
+  - Yerwa
+  - Manga
+  - Mober
+  - Kanouri
+  - Kanouri-Manga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nigeria (Borno), Niger, Chad, Cameroon.
+- id: nsa.kanembu
+  name: Kanembu
+  level: 3
+  parent: nsa.saharan
+  endonym: null
+  alt_names:
+  - Kanembou
+  - Kanem
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad (Kanem, Lac).
+- id: nsa.toubou
+  name: Toubou
+  level: 3
+  parent: nsa.saharan
+  endonym: Teda / Daza
+  alt_names:
+  - Tubu
+  - Tebu
+  - Teda
+  - Daza
+  - Dazaga
+  - Gorane
+  - Goran
+  - Kreda
+  - Tibbu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad, Niger, Libya; EPR group in all three. Chad census 'Gorane'.
+- id: nsa.zaghawa
+  name: Zaghawa
+  level: 3
+  parent: nsa.saharan
+  endonym: Beri
+  alt_names:
+  - Beri
+  - Bideyat
+  - Kobe
+  - Zagawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (Darfur) and Chad; EPR groups.
+- id: nsa.berti
+  name: Berti
+  level: 3
+  parent: nsa.saharan
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (North Darfur); Saharan language now mostly replaced by Arabic.
+- id: nsa.fur
+  name: Fur
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Fòòr
+  alt_names:
+  - For
+  - Forok
+  - Konjara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (Darfur); EPR group.
+- id: nsa.masalit
+  name: Masalit
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Massalit
+  - Masalaat
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (West Darfur) and Chad; EPR group.
+- id: nsa.maba
+  name: Maba
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Bora Mabang
+  - Ouaddaïen
+  - Wadai
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad (Ouaddaï).
+- id: nsa.tama
+  name: Tama
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Tamongobo
+  - Erenga
+  - Mararit
+  - Sungor
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad and Sudan; EPR group.
+- id: nsa.daju
+  name: Daju
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Dago
+  - Dajo
+  - Daju (Darfur)
+  - Daju (Chad)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (Darfur), Chad. Dadjo of the Guéra are included in Hadjerai.
+- id: nsa.runga
+  name: Runga
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Rounga
+  - Aiki
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad and Central African Republic; EPR 'Northern Muslim groups (Goula, Runga, Kara)'.
+- id: nsa.nuba
+  name: Nuba
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Nuba peoples
+  - Koalib
+  - Tagoi
+  - Tira
+  - Moro (Nuba)
+  - Otoro
+  - Heiban
+  - Kadugli
+  - Krongo
+  - Temein
+  - Tegali
+  - Nyimang
+  - Ama
+  - Tima
+  - Katla
+  - Lafofa
+  - Kadaru
+  - Dilling
+  - Ghulfan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peoples of the Nuba Mountains, Sudan; EPR group. Over 40 language groups share the Nuba identity; not split (rule
+    8).
+- id: nsa.ingessana
+  name: Gaam
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Ingessana
+  - Tabi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (Blue Nile).
+- id: nsa.uduk
+  name: Uduk
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Twampa
+  alt_names:
+  - Kwanim pa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sudan (Blue Nile); refugees in Ethiopia and South Sudan.
+- id: nsa.komo
+  name: Komo
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Koma
+  - Kwama
+  - Gokwom
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census), Sudan, South Sudan.
+- id: nsa.opo
+  name: Opo
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Shita
+  - Opuuo
+  - Ciita
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Shita/Opuuo').
+- id: nsa.gumuz
+  name: Gumuz
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Gumz
+  - Sezo
+  - Gumuz-Begi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (Benishangul-Gumuz, Amhara) and Sudan; EPR 'Beni-Shugal-Gumez'.
+- id: nsa.berta
+  name: Berta
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Bertha
+  - Benishangul
+  - Funj (Berta)
+  - Rutana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (Benishangul-Gumuz) and Sudan; EPR 'Beni-Shugal-Gumez'.
+- id: nsa.kunama
+  name: Kunama
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Baza
+  - Bazen
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eritrea (EPR group) and Ethiopia.
+- id: nsa.nara
+  name: Nara
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Barya
+  - Barea
+  - Higir
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eritrea (official ethnic group).
+- id: nsa.majang
+  name: Majang
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Majangir
+  alt_names:
+  - Majangir
+  - Masongo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); Surmic.
+- id: nsa.meen
+  name: Me'en
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Mekan
+  - Tishena
+  - Bodi (Me'en)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); Surmic.
+- id: nsa.suri
+  name: Suri
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Surma
+  - Shuri
+  - Tirma
+  - Chai
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census 'Surma') and South Sudan; Surmic.
+- id: nsa.mursi
+  name: Mursi
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Mun
+  alt_names:
+  - Murzu
+  - Merdu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); Surmic.
+- id: nsa.bodi
+  name: Bodi
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Podi
+  - Me'en (Bodi)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethiopia (2007 census); Surmic.
+- id: nsa.murle
+  name: Murle
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Murele
+  - Merule
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan (Pibor) and Ethiopia; EPR group; Surmic.
+- id: nsa.didinga
+  name: Didinga
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Toi
+  - Xaroxa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan; EPR group; Surmic.
+- id: nsa.larim
+  name: Larim
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Boya
+  - Longarim
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan; Surmic.
+- id: nsa.ik
+  name: Ik
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Teuso
+  - Icetot
+  tags:
+  - indigenous
+  - at_risk
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; Kuliak.
+- id: nsa.nubi
+  name: Nubi
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Nubi
+  alt_names:
+  - Nubians (Kenya, Uganda)
+  - Ki-Nubi speakers
+  - Kakwa-Nubian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda and Kenya census categories. Descendants of Sudanese soldiers of mainly southern Sudanese origin, speaking
+    an Arabic creole; placed here by descent. Distinct from the Nubians of the Nile valley (mena).
+- id: nsa.other_sudanic_other
+  name: Other Nilo-Saharan peoples
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Sinyar
+  - Mimi
+  - Kibet
+  - Dar Fur Daju
+  - Kwegu
+  - Koegu
+  - Tennet
+  - Kacipo
+  - Balesi
+  - Baale
+  - Shabo
+  - Mao (Komuz)
+  - Gule
+  - Tepeth
+  - So
+  - Nyangea
+  - Kenga
+  - Midob
+  - Birgid
+  - Tagle
+  - Liguri
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: nsa.unspecified
+  name: Nilotic and Saharan, unspecified
+  level: 3
+  parent: nsa.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.other
+  name: Other Nilotic and Saharan
+  level: 3
+  parent: nsa.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nsa.south_sudanese_unspecified
+  name: South Sudanese, ethnic group not stated
+  level: 3
+  parent: nsa.nfs
+  endonym: null
+  alt_names:
+  - South Sudanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Placed here as South Sudan's majority L1.
+- id: nsa.chadian_unspecified
+  name: Chadian, ethnic group not stated
+  level: 3
+  parent: nsa.nfs
+  endonym: null
+  alt_names:
+  - Chadian
+  - Tchadien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Placed here as Chad's largest L1.

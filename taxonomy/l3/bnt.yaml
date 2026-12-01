@@ -1,0 +1,4294 @@
+# L3/L4 seed for bnt (milestone 2). Generated from compact tables; edit here or regenerate.
+- id: bnt.fang
+  name: Fang
+  level: 3
+  parent: bnt.northwest
+  endonym: Faŋ
+  alt_names:
+  - Pahouin
+  - Pangwe
+  - Ntumu
+  - Okak
+  - Mvae
+  - Mekeny
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon, Equatorial Guinea, Cameroon; EPR group in Gabon and Equatorial Guinea.
+- id: bnt.beti
+  name: Beti
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Ewondo
+  - Yaoundé
+  - Eton
+  - Mvele
+  - Bene
+  - Manguissa
+  - Beti-Pahouin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Centre). EPR 'Beti (and related peoples)'.
+- id: bnt.bulu
+  name: Bulu
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Boulou
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (South).
+- id: bnt.duala
+  name: Duala
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Douala
+  - Sawa
+  - Dwala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Littoral).
+- id: bnt.basaa
+  name: Basaa
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Bassa (Cameroon)
+  - Mbene
+  - Bissa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon. Not the Bassa of Liberia or the Basa of Nigeria.
+- id: bnt.bakweri
+  name: Bakweri
+  level: 3
+  parent: bnt.northwest
+  endonym: Bakpe
+  alt_names:
+  - Kpe
+  - Mokpwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Southwest Region).
+- id: bnt.bakossi
+  name: Bakossi
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Akoose
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Southwest Region).
+- id: bnt.oroko
+  name: Oroko
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Balundu
+  - Barombi
+  - Bima
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Southwest Region).
+- id: bnt.maka
+  name: Maka
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Makaa
+  - Mekaa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (East).
+- id: bnt.kako
+  name: Kako
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Kaka
+  - Mkako
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (East) and Central African Republic.
+- id: bnt.myene
+  name: Myene
+  level: 3
+  parent: bnt.northwest
+  endonym: Omyènè
+  alt_names:
+  - Mpongwe
+  - Orungu
+  - Nkomi
+  - Galwa
+  - Adyumba
+  - Enenga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon (coast); EPR group.
+- id: bnt.punu
+  name: Punu
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Bapounou
+  - Pounou
+  - Yipunu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon and Congo.
+- id: bnt.eshira
+  name: Shira
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Eshira
+  - Gisira
+  - Sira
+  - Bushira
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon.
+- id: bnt.nzebi
+  name: Nzebi
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Njabi
+  - Nzabi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon and Congo.
+- id: bnt.obamba
+  name: Mbede
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Obamba
+  - Ambaama
+  - Mbete
+  - Mbédé
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon and Congo.
+- id: bnt.kota
+  name: Kota
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Bakota
+  - Ikota
+  - Mahongwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon and Congo.
+- id: bnt.kele
+  name: Kele
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Bakele
+  - Akele
+  - Banyabi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gabon.
+- id: bnt.ndowe
+  name: Ndowe
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Ndowé
+  - Combe
+  - Kombe
+  - Benga
+  - Playeros
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Equatorial Guinea (Río Muni coast); EPR group.
+- id: bnt.bubi
+  name: Bubi
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Bobe
+  - Bube
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bioko, Equatorial Guinea; EPR group.
+- id: bnt.other_northwest
+  name: Other Northwest Bantu peoples
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names:
+  - Bafia
+  - Yambassa
+  - Banen
+  - Bakoko
+  - Malimba
+  - Pongo
+  - Balong
+  - Mbo
+  - Banyang
+  - Kenyang
+  - Lumbu
+  - Vungu
+  - Sanga (Cameroon)
+  - Kwasio
+  - Ngumba
+  - Pol
+  - Bakwele
+  - Mpiemo
+  - Bekwil
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.bamileke
+  name: Bamileke
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Bamiléké
+  - Bamileke peoples
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Cameroon (West Region). CONTESTED: Grassfields Bantoid kept under Bantu.'
+- id: bnt.bamum
+  name: Bamum
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Bamoun
+  - Bamun
+  - Shüpamom
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (West Region).
+- id: bnt.tikar
+  name: Tikar
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Tikari
+  - Tigar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Adamawa, Centre, Northwest) and Nigeria.
+- id: bnt.nso
+  name: Nso
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Banso
+  - Banso'
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Northwest Region).
+- id: bnt.kom
+  name: Kom
+  level: 3
+  parent: bnt.grassfields
+  endonym: Itangikom
+  alt_names:
+  - Bikom
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Northwest Region).
+- id: bnt.wimbum
+  name: Wimbum
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Limbum
+  - Mbum (Nkambe)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Northwest Region).
+- id: bnt.ngemba
+  name: Ngemba
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Mankon
+  - Bafut
+  - Bambili
+  - Nkwen
+  - Mendankwe
+  - Bamenda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Northwest Region, Bamenda area).
+- id: bnt.meta
+  name: Meta'
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Menemo
+  - Moghamo
+  - Widikum
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Northwest Region).
+- id: bnt.other_grassfields
+  name: Other Grassfields peoples
+  level: 3
+  parent: bnt.grassfields
+  endonym: null
+  alt_names:
+  - Aghem
+  - Bafanji
+  - Babanki
+  - Oku
+  - Noni
+  - Mbembe (Cameroon)
+  - Ndop
+  - Batibo
+  - Esimbi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.kongo
+  name: Kongo
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: Bakongo
+  alt_names:
+  - Bakongo
+  - Kikongo
+  - Lari
+  - Laadi
+  - Manianga
+  - Ntandu
+  - Ndibu
+  - Zombo
+  - Sorongo
+  - Woyo
+  - Kakongo
+  - Solongo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Angola, DR Congo, Congo; EPR groups 'Bakongo', 'Lari/Bakongo'.
+- id: bnt.vili
+  name: Vili
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Bavili
+  - Loango
+  - Fiote
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Congo (Pointe-Noire), Gabon, Cabinda.
+- id: bnt.yombe
+  name: Yombe
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Mayombe
+  - Bayombe
+  - Cabindan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cabinda (Angola), DR Congo, Congo; EPR 'Cabindan Mayombe'.
+- id: bnt.beembe
+  name: Beembe
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Bembe (Congo)
+  - Kibeembe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Congo (Bouenza); EPR group 'Bembe'. Not the Bembe of South Kivu.
+- id: bnt.teke
+  name: Teke
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: Bateke
+  alt_names:
+  - Bateke
+  - Batéké
+  - Tio
+  - Anzique
+  - Tsaayi
+  - Laali
+  - Tege
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Congo, DR Congo, Gabon; EPR group.
+- id: bnt.mbundu
+  name: Mbundu
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: Ambundu
+  alt_names:
+  - Ambundu
+  - Kimbundu
+  - Kimbundu-speakers
+  - Dembos
+  - Ngola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Angola (Luanda and Malanje).
+- id: bnt.ovimbundu
+  name: Ovimbundu
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: Ovimbundu
+  alt_names:
+  - Umbundu
+  - Mbundu (Southern)
+  - Bimbundu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Angola.
+- id: bnt.yaka
+  name: Yaka
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: Bayaka
+  alt_names:
+  - Bayaka (Kwango)
+  - Iaca
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kwango) and Angola. Not the BaYaka/Aka forest people.
+- id: bnt.suku
+  name: Suku
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Basuku
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kwango).
+- id: bnt.mbala
+  name: Mbala
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Rumbala
+  - Gimbala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kwilu).
+- id: bnt.pende
+  name: Pende
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Bapende
+  - Phende
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kwilu, Kasai); Zone L Bantu, grouped with Kwango-Kwilu neighbours.
+- id: bnt.mbun
+  name: Mbuun
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Mbun
+  - Ambun
+  - Babunda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kwilu).
+- id: bnt.yansi
+  name: Yansi
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Yans
+  - Bayansi
+  - Eyansi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kwilu, Mai-Ndombe).
+- id: bnt.other_kongo_mbundu
+  name: Other Kongo and Mbundu peoples
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names:
+  - Holo
+  - Dinga
+  - Lele (Kwilu)
+  - Ngongo
+  - Hungana
+  - Boma
+  - Tiene
+  - Mfinu
+  - Kisama
+  - Libolo
+  - Songo (Angola)
+  - Bangala (Angola)
+  - Imbangala
+  - Mbangala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.mongo
+  name: Mongo
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Bamongo
+  alt_names:
+  - Nkundo
+  - Ekonda
+  - Ntomba
+  - Bolia
+  - Sengele
+  - Ngandu
+  - Bokote
+  - Lalia
+  - Mbole (Tshuapa)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Equateur, Tshuapa); EPR group.
+- id: bnt.tetela
+  name: Tetela
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Atetela
+  alt_names:
+  - Batetela
+  - Otetela
+  - Sungu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Sankuru, Maniema); EPR 'Tetela-Kusu'.
+- id: bnt.kusu
+  name: Kusu
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Bakusu
+  - Kikusu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Maniema); EPR 'Tetela-Kusu'.
+- id: bnt.ngombe
+  name: Ngombe
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Bangombe
+  - Lingombe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Equateur, Mongala).
+- id: bnt.lokele
+  name: Lokele
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Yalokele
+  alt_names:
+  - Kele (Congo)
+  - Topoke
+  - Tofoke
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Tshopo).
+- id: bnt.budja
+  name: Budja
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Mbuja
+  - Buja
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Mongala).
+- id: bnt.boa
+  name: Boa
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Babua
+  alt_names:
+  - Babua
+  - Bua
+  - Bwa (Congo)
+  - Baboa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Bas-Uele).
+- id: bnt.bangala
+  name: Bangala
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Mangala
+  - Lingala-speakers
+  - Bangala (DR Congo)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Equateur, Mongala). The ethnic label for Lingala-speaking riverine peoples of Equateur.
+- id: bnt.bobangi
+  name: Bobangi
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Bubangi
+  - Lobobangi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo and Congo (river traders).
+- id: bnt.mbochi
+  name: Mbochi
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Mbosi
+  alt_names:
+  - Mboshi
+  - Mbosi
+  - Mbochi (proper)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Congo (Cuvette); EPR group.
+- id: bnt.kuyu
+  name: Kuyu
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Kouyou
+  - Ekuyu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Congo (Cuvette); EPR group.
+- id: bnt.sakata
+  name: Sakata
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Basakata
+  alt_names:
+  - Basakata
+  - Lesa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Mai-Ndombe).
+- id: bnt.kumu
+  name: Komo
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Bakomo
+  alt_names:
+  - Kumu
+  - Bakumu
+  - Bakomo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Tshopo, Maniema, North Kivu).
+- id: bnt.budu
+  name: Budu
+  level: 3
+  parent: bnt.congo_basin
+  endonym: Mabudu
+  alt_names:
+  - Mabudu
+  - Babudu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri, Haut-Uele).
+- id: bnt.other_congo_basin
+  name: Other Congo basin peoples
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names:
+  - Ngiri
+  - Ngundi
+  - Bamitaba
+  - Likuba
+  - Likouala
+  - Makoua
+  - Mboko
+  - Akwa
+  - Lia
+  - Mbesa
+  - Poto
+  - Soko
+  - Mbole
+  - Lengola
+  - Bali
+  - Enya
+  - Genya
+  - Lombi
+  - Bira
+  - Mbo (Ituri)
+  - Ndaka
+  - Babali
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.luba_kasai
+  name: Luba-Kasai
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Baluba
+  alt_names:
+  - Luba-Lulua
+  - Tshiluba-speakers
+  - Baluba (Kasai)
+  - Bena Kalundwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kasai-Oriental); EPR 'Luba Kasai'.
+- id: bnt.luba_katanga
+  name: Luba-Katanga
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Baluba
+  alt_names:
+  - Luba-Shaba
+  - Kiluba-speakers
+  - Baluba (Katanga)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Haut-Lomami, Tanganyika); EPR 'Luba Shaba'.
+- id: bnt.lulua
+  name: Lulua
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Bena Lulua
+  alt_names:
+  - Bena Lulua
+  - Luluwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kasai-Central); EPR group.
+- id: bnt.songye
+  name: Songye
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Basongye
+  alt_names:
+  - Basonge
+  - Songe
+  - Kisongye
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Lomami, Kasai).
+- id: bnt.kanyok
+  name: Kanyok
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Bena Kanyok
+  - Kanioka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kasai-Oriental).
+- id: bnt.kuba
+  name: Kuba
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Bakuba
+  alt_names:
+  - Bakuba
+  - Bushong
+  - Bushoong
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kasai).
+- id: bnt.hemba
+  name: Hemba
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Luba-Hemba
+  - Kihemba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Tanganyika).
+- id: bnt.sanga
+  name: Sanga (Katanga)
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Basanga
+  - Kisanga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Haut-Katanga).
+- id: bnt.lunda
+  name: Lunda
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Aluunda
+  alt_names:
+  - Ruund
+  - Luunda
+  - Ndembu
+  - Lunda-Ndembu
+  - Kazembe Lunda
+  - Balunda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo, Angola, Zambia; EPR groups 'Lunda-Yeke', 'Luanda (NW Province)'.
+- id: bnt.yeke
+  name: Yeke
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Bayeke
+  alt_names:
+  - Bayeke
+  - Garenganze
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Haut-Katanga); of Nyamwezi origin (Msiri's kingdom); EPR 'Lunda-Yeke'.
+- id: bnt.chokwe
+  name: Chokwe
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Tucokwe
+  alt_names:
+  - Cokwe
+  - Tshokwe
+  - Quioco
+  - Wachokwe
+  - Kioko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Angola, DR Congo, Zambia.
+- id: bnt.luvale
+  name: Luvale
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Balovale
+  alt_names:
+  - Lovale
+  - Lwena
+  - Luena
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia (North-Western) and Angola; EPR group.
+- id: bnt.luchazi
+  name: Luchazi
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Lucazi
+  - Lujazi
+  - Waluchazi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category; Angola.
+- id: bnt.mbunda
+  name: Mbunda
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Mbúùnda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category; Angola.
+- id: bnt.ngangela
+  name: Ngangela
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Ganguela
+  - Nyemba
+  - Lwimbi
+  - Luimbe
+  - Mbwela
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Angolan umbrella name for the Chokwe-Luchazi peoples of the southeast; used by Angolan sources.
+- id: bnt.kaonde
+  name: Kaonde
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Bakaonde
+  alt_names:
+  - Kahonde
+  - Chikaonde
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia; EPR group.
+- id: bnt.bemba
+  name: Bemba
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Ababemba
+  alt_names:
+  - Awemba
+  - Chibemba-speakers
+  - Wemba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia (largest group) and DR Congo; EPR 'Bemba speakers'.
+- id: bnt.bisa
+  name: Bisa
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Ababisa
+  alt_names:
+  - Wisa
+  - Biza
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category. Not the Bissa of Burkina Faso.
+- id: bnt.lala
+  name: Lala
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Ichilala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.aushi
+  name: Aushi
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Ushi
+  - Bena-Aushi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.lamba
+  name: Lamba (Zambia)
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Ichilamba
+  - Lamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category; DR Congo. Not the Lamba of Togo.
+- id: bnt.tabwa
+  name: Tabwa
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Batabwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia and DR Congo.
+- id: bnt.lozi
+  name: Lozi
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Malozi
+  alt_names:
+  - Barotse
+  - Rotse
+  - Silozi-speakers
+  - Luyi
+  - Aluyi
+  - Kwangwa
+  - Mbowe
+  - Simaa
+  - Kwandi
+  - Mwenyi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia (Western); Namibia; EPR group. Luyana peoples counted under Lozi except where a census lists them.
+- id: bnt.nkoya
+  name: Nkoya
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Mbwela
+  - Mashasha
+  - Bankoya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.tonga_zambezi
+  name: Tonga (Zambia and Zimbabwe)
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Batonga
+  alt_names:
+  - Batonga
+  - Plateau Tonga
+  - Valley Tonga
+  - Chitonga
+  - Tonga (Zambia)
+  - Tonga (Zimbabwe)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia (second-largest group) and Zimbabwe; EPR 'Tonga-Ila-Lenje'. Distinct from the Tonga of Malawi and Inhambane.
+- id: bnt.ila
+  name: Ila
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: Baila
+  alt_names:
+  - Baila
+  - Shukulumbwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.lenje
+  name: Lenje
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Chilenje
+  - Ciina Mukuni
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.soli
+  name: Soli
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Chisoli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.toka_leya
+  name: Toka-Leya
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Toka
+  - Leya
+  - Totela
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category.
+- id: bnt.other_luba_lunda
+  name: Other Luba, Lunda and Bemba peoples
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names:
+  - Kete
+  - Bindji
+  - Luntu
+  - Lwalwa
+  - Salampasu
+  - Mbagani
+  - Zela
+  - Lomotwa
+  - Chishinga
+  - Kabende
+  - Ngumbo
+  - Mukulu
+  - Unga
+  - Shila
+  - Lima
+  - Swaka
+  - Seba
+  - Kunda (Zambia)
+  - Lukolwe
+  - Mashi
+  - Nyengo
+  - Mbumi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups, including the small Zambian census tribes.
+- id: bnt.baganda
+  name: Baganda
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Baganda
+  alt_names:
+  - Ganda
+  - Luganda-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda (largest group); EPR group.
+- id: bnt.banyankole
+  name: Banyankole
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Banyankore
+  alt_names:
+  - Ankole
+  - Nkore
+  - Banyankore
+  - Bahima
+  - Bairu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; EPR 'South-Westerners'.
+- id: bnt.bahororo
+  name: Bahororo
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Hororo
+  - Mpororo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.basoga
+  name: Basoga
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Basoga
+  alt_names:
+  - Soga
+  - Lusoga-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda; EPR group.
+- id: bnt.bakiga
+  name: Bakiga
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bakiga
+  alt_names:
+  - Kiga
+  - Chiga
+  - Bachiga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.bagisu
+  name: Bagisu
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bamasaba
+  alt_names:
+  - Gisu
+  - Masaba
+  - Bamasaba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.banyoro
+  name: Banyoro
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Banyoro
+  alt_names:
+  - Nyoro
+  - Runyoro-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda; EPR 'South-Westerners'.
+- id: bnt.batoro
+  name: Batooro
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Batooro
+  alt_names:
+  - Toro
+  - Tooro
+  - Batoro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda; EPR 'South-Westerners'.
+- id: bnt.bagwere
+  name: Bagwere
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Gwere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.banyole
+  name: Banyole
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Nyole (Uganda)
+  - Lunyole-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category. Distinct from the Nyole sub-group of the Luhya in Kenya.
+- id: bnt.bagwe
+  name: Bagwe
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Gwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.bakonjo
+  name: Bakonzo
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bakonzo
+  alt_names:
+  - Konjo
+  - Konzo
+  - Bakonjo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; related to the Nande of DR Congo.
+- id: bnt.bamba
+  name: Bamba
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Baamba
+  alt_names:
+  - Amba
+  - Baamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.babwisi
+  name: Babwisi
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Bwisi
+  - Talinga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category; DR Congo.
+- id: bnt.bagungu
+  name: Bagungu
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Gungu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.bakenyi
+  name: Bakenyi
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Kenyi
+  - Lukenyi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.baruuli
+  name: Baruuli
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Ruuli
+  - Baruli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uganda census category.
+- id: bnt.banyarwanda
+  name: Banyarwanda
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abanyarwanda
+  alt_names:
+  - Rwandan
+  - Rwandese
+  - Kinyarwanda-speakers
+  - Hutu
+  - Tutsi
+  - Banyarwanda (Kivu)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rwanda (whole population) and neighbouring countries. Rwanda publishes no Hutu/Tutsi/Twa breakdown; do not model
+    one (EPR Hutu and Tutsi both map here). Twa have their own leaf under ksf.
+- id: bnt.bafumbira
+  name: Bafumbira
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Fumbira
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kinyarwanda-speakers of Kisoro, Uganda; counted separately from Banyarwanda in Uganda's census.
+- id: bnt.banyamulenge
+  name: Banyamulenge
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Tutsi-Banyamulenge
+  - Banyamulenge Tutsi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kinyarwanda-speaking Tutsi of South Kivu, DR Congo; distinct self-identification; EPR 'Tutsi-Banyamulenge'.
+- id: bnt.barundi
+  name: Barundi
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abarundi
+  alt_names:
+  - Rundi
+  - Burundian
+  - Kirundi-speakers
+  - Hutu (Burundi)
+  - Tutsi (Burundi)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burundi (whole population) and neighbours. No Hutu/Tutsi breakdown is modelled.
+- id: bnt.ha
+  name: Ha
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abaha
+  alt_names:
+  - Baha
+  - Waha
+  - Giha-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Kigoma).
+- id: bnt.haya
+  name: Haya
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bahaya
+  alt_names:
+  - Bahaya
+  - Ziba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Kagera).
+- id: bnt.zinza
+  name: Zinza
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Jinja
+  - Bazinza
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Kagera, Geita).
+- id: bnt.kerewe
+  name: Kerewe
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bakerewe
+  alt_names:
+  - Bakerewe
+  - Kerebe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Ukerewe).
+- id: bnt.jita
+  name: Jita
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Wajita
+  - Kwaya
+  - Ruri
+  - Regi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Mara).
+- id: bnt.kuria
+  name: Kuria
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abakuria
+  alt_names:
+  - Kurya
+  - Tende
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Tanzania.
+- id: bnt.suba
+  name: Suba
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abasuba
+  alt_names:
+  - Basuba
+  - Suba-Simbiti
+  - Simbiti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Tanzania.
+- id: bnt.gusii
+  name: Abagusii
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abagusii
+  alt_names:
+  - Kisii
+  - Gusii
+  - Ekegusii-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census 'Kisii'; EPR 'Kisii'.
+- id: bnt.luhya
+  name: Luhya
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Abaluhya
+  alt_names:
+  - Luyia
+  - Abaluyia
+  - Baluhya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census reports Luhya with sub-groups (L4); also Uganda and Tanzania.
+- id: bnt.luhya.bukusu
+  name: Bukusu
+  level: 4
+  parent: bnt.luhya
+  endonym: Babukusu
+  alt_names:
+  - Babukusu
+  - Vugusu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Also a Uganda census category (Babukusu).
+- id: bnt.luhya.maragoli
+  name: Maragoli
+  level: 4
+  parent: bnt.luhya
+  endonym: Avalogooli
+  alt_names:
+  - Logooli
+  - Lulogooli
+  - Logoli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.wanga
+  name: Wanga
+  level: 4
+  parent: bnt.luhya
+  endonym: Abawanga
+  alt_names:
+  - Hanga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.idakho
+  name: Idakho
+  level: 4
+  parent: bnt.luhya
+  endonym: Abidakho
+  alt_names:
+  - Idaxo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.isukha
+  name: Isukha
+  level: 4
+  parent: bnt.luhya
+  endonym: Abisukha
+  alt_names:
+  - Isuxa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.kabras
+  name: Kabras
+  level: 4
+  parent: bnt.luhya
+  endonym: Abakabarasi
+  alt_names:
+  - Kabarasi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.khayo
+  name: Khayo
+  level: 4
+  parent: bnt.luhya
+  endonym: Abakhayo
+  alt_names:
+  - Xaayo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.kisa
+  name: Kisa
+  level: 4
+  parent: bnt.luhya
+  endonym: Abakisa
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.marachi
+  name: Marachi
+  level: 4
+  parent: bnt.luhya
+  endonym: Abamarachi
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.marama
+  name: Marama
+  level: 4
+  parent: bnt.luhya
+  endonym: Abamarama
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.nyala
+  name: Banyala
+  level: 4
+  parent: bnt.luhya
+  endonym: Abanyala
+  alt_names:
+  - Nyala
+  - Abanyala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.nyole
+  name: Nyole (Kenya)
+  level: 4
+  parent: bnt.luhya
+  endonym: Abanyole
+  alt_names:
+  - Nyore
+  - Olunyole
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Not the Banyole of Uganda.
+- id: bnt.luhya.samia
+  name: Samia
+  level: 4
+  parent: bnt.luhya
+  endonym: Abasamia
+  alt_names:
+  - Basamia
+  - Lusamia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census Luhya sub-group; Uganda census 'Basamia' maps here.
+- id: bnt.luhya.tachoni
+  name: Tachoni
+  level: 4
+  parent: bnt.luhya
+  endonym: Abatachoni
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.tiriki
+  name: Tiriki
+  level: 4
+  parent: bnt.luhya
+  endonym: Vatirichi
+  alt_names:
+  - Tirichi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.tsotso
+  name: Tsotso
+  level: 4
+  parent: bnt.luhya
+  endonym: Abatsotso
+  alt_names:
+  - Batsotso
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.luhya.other
+  name: Other Luhya
+  level: 4
+  parent: bnt.luhya
+  endonym: null
+  alt_names:
+  - Bakhayo
+  - Abashisa
+  - Kabarasi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Luhya sub-groups below the leaf threshold.
+- id: bnt.luhya.unspecified
+  name: Luhya, sub-group not stated
+  level: 4
+  parent: bnt.luhya
+  endonym: null
+  alt_names:
+  - Luhya nfs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.sukuma
+  name: Sukuma
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Basukuma
+  alt_names:
+  - Wasukuma
+  - Kisukuma-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Tanzania.
+- id: bnt.nyamwezi
+  name: Nyamwezi
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Wanyamwezi
+  alt_names:
+  - Wanyamwezi
+  - Banyamwezi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Tabora).
+- id: bnt.sumbwa
+  name: Sumbwa
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Wasumbwa
+  - Shisumbwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania.
+- id: bnt.nyaturu
+  name: Nyaturu
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Arimi
+  alt_names:
+  - Rimi
+  - Turu
+  - Wanyaturu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Singida).
+- id: bnt.iramba
+  name: Iramba
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Nyiramba
+  - Anilamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Singida).
+- id: bnt.rangi
+  name: Rangi
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Warangi
+  alt_names:
+  - Langi (Tanzania)
+  - Irangi
+  - Kilangi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Dodoma). Not the Lango of Uganda.
+- id: bnt.kimbu
+  name: Kimbu
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Wakimbu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Tabora, Mbeya).
+- id: bnt.nande
+  name: Nande
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Banande
+  alt_names:
+  - Yira
+  - Bayira
+  - Kinande-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (North Kivu); EPR 'Other Kivu groups'.
+- id: bnt.shi
+  name: Shi
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bashi
+  alt_names:
+  - Bashi
+  - Mashi
+  - Mashi-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (South Kivu); EPR 'Other Kivu groups'.
+- id: bnt.hunde
+  name: Hunde
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bahunde
+  alt_names:
+  - Kihunde
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (North Kivu).
+- id: bnt.havu
+  name: Havu
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bahavu
+  alt_names:
+  - Kihavu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kivu, Idjwi).
+- id: bnt.lega
+  name: Lega
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Balega
+  alt_names:
+  - Barega
+  - Rega
+  - Kilega
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (South Kivu, Maniema).
+- id: bnt.bembe_kivu
+  name: Bembe (Kivu)
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Babembe
+  alt_names:
+  - Babembe
+  - Ebembe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (South Kivu, Fizi). Not the Beembe of Congo-Brazzaville.
+- id: bnt.fuliiru
+  name: Fuliiru
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bafuliiru
+  alt_names:
+  - Bafuliru
+  - Fuliru
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (South Kivu, Uvira).
+- id: bnt.nyanga
+  name: Nyanga
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Banyanga
+  alt_names:
+  - Kinyanga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (North Kivu, Walikale).
+- id: bnt.tembo
+  name: Tembo
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Batembo
+  alt_names:
+  - Kitembo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Kivu).
+- id: bnt.hema
+  name: Hema
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Bahema
+  alt_names:
+  - Bahima (Ituri)
+  - Gegere
+  - Kihema-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Ituri).
+- id: bnt.other_great_lakes
+  name: Other Great Lakes peoples
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Batuku
+  - Banyabindi
+  - Basongora
+  - Batagwenda
+  - Banyabutumbi
+  - Banyara
+  - Vira
+  - Joba
+  - Nyambo
+  - Hangaza
+  - Subi
+  - Shubi
+  - Vinza
+  - Tongwe
+  - Bende
+  - Konongo
+  - Holoholo
+  - Zanaki
+  - Ikizu
+  - Ngoreme
+  - Ikoma
+  - Isenye
+  - Nata
+  - Kwaya
+  - Talinga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups, including small Uganda census tribes.
+- id: bnt.kikuyu
+  name: Kikuyu
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Agĩkũyũ
+  alt_names:
+  - Gikuyu
+  - Akikuyu
+  - Agikuyu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Kenya; EPR 'Kikuyu-Meru-Embu'.
+- id: bnt.meru
+  name: Meru
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Ameru
+  alt_names:
+  - Ameru
+  - Imenti
+  - Tigania
+  - Igembe
+  - Chuka
+  - Mwimbi
+  - Muthambi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category. Chuka are counted under Meru.
+- id: bnt.embu
+  name: Embu
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Aembu
+  alt_names:
+  - Aembu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: bnt.mbeere
+  name: Mbeere
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Ambeere
+  alt_names:
+  - Mbere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: bnt.tharaka
+  name: Tharaka
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Atharaka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: bnt.kamba
+  name: Kamba
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Akamba
+  alt_names:
+  - Akamba
+  - Wakamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; EPR group.
+- id: bnt.chaga
+  name: Chaga
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Wachagga
+  alt_names:
+  - Chagga
+  - Wachaga
+  - Wadjagga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Kilimanjaro).
+- id: bnt.pare
+  name: Pare
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Wapare
+  alt_names:
+  - Asu
+  - Chasu
+  - Gweno
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Kilimanjaro).
+- id: bnt.shambaa
+  name: Shambaa
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Washambaa
+  alt_names:
+  - Sambaa
+  - Shambala
+  - Washambala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Tanga).
+- id: bnt.bondei
+  name: Bondei
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Wabondei
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Tanga).
+- id: bnt.zigua
+  name: Zigua
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Wazigua
+  alt_names:
+  - Zigula
+  - Wazigula
+  - Nguu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Tanga). The Somali Bantu Mushunguli are of Zigua origin but have their own leaf.
+- id: bnt.taita
+  name: Taita
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Wadawida
+  alt_names:
+  - Dawida
+  - Teita
+  - Wateita
+  - Sagalla
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: bnt.taveta
+  name: Taveta
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Wataveta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category.
+- id: bnt.pokomo
+  name: Pokomo
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Wapokomo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category (Tana River).
+- id: bnt.ilwana
+  name: Ilwana
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Malakote
+  - Munyoyaya
+  - Wailwana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census categories (Malakote/Munyoyaya), Tana River.
+- id: bnt.mijikenda
+  name: Mijikenda
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Mijikenda
+  alt_names:
+  - Wanyika
+  - Nyika
+  - Miji Kenda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census reports Mijikenda with sub-groups (L4); EPR group.
+- id: bnt.mijikenda.giriama
+  name: Giriama
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Agiriama
+  alt_names:
+  - Giryama
+  - Agiryama
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.digo
+  name: Digo
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Adigo
+  alt_names:
+  - Wadigo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Also Tanzania (Tanga).
+- id: bnt.mijikenda.duruma
+  name: Duruma
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Aduruma
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.rabai
+  name: Rabai
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Arabai
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.chonyi
+  name: Chonyi
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Achonyi
+  alt_names:
+  - Conyi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.kambe
+  name: Kambe
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Akambe
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.kauma
+  name: Kauma
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Akauma
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.ribe
+  name: Ribe
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Aribe
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.jibana
+  name: Jibana
+  level: 4
+  parent: bnt.mijikenda
+  endonym: Ajibana
+  alt_names:
+  - Dzihana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mijikenda.unspecified
+  name: Mijikenda, sub-group not stated
+  level: 4
+  parent: bnt.mijikenda
+  endonym: null
+  alt_names:
+  - Mijikenda nfs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.swahili
+  name: Swahili
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Waswahili
+  alt_names:
+  - Waswahili
+  - Wangwana
+  - Mswahili
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Coastal Kenya and Tanzania (Kenya census category). CONTESTED: Bantu with Arab and Persian admixture, kept here.'
+- id: bnt.bajuni
+  name: Bajuni
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Wagunya
+  alt_names:
+  - Bajun
+  - Gunya
+  - Tikuu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya census category; Somalia (Bajuni islands).
+- id: bnt.shirazi
+  name: Shirazi
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Wahadimu
+  - Watumbatu
+  - Wapemba
+  - Hadimu
+  - Tumbatu
+  - Pemba
+  - Zanzibar Africans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Indigenous Swahili-speaking people of Zanzibar and Pemba; EPR 'Shirazi (Zanzibar Africans)'.
+- id: bnt.comorian
+  name: Comorian
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Wakomori
+  alt_names:
+  - Comorien
+  - Komori
+  - Shikomori-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Comoros and Mayotte. EPR lists one group per island; L4 by island where a source separates them.
+- id: bnt.comorian.ngazidja
+  name: Ngazidja
+  level: 4
+  parent: bnt.comorian
+  endonym: Wangazidja
+  alt_names:
+  - Grande Comore
+  - Grande Comorien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.comorian.nzwani
+  name: Nzwani
+  level: 4
+  parent: bnt.comorian
+  endonym: Wanzwani
+  alt_names:
+  - Anjouan
+  - Anjouanais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.comorian.mwali
+  name: Mwali
+  level: 4
+  parent: bnt.comorian
+  endonym: Wamwali
+  alt_names:
+  - Mohéli
+  - Mohélien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.comorian.maore
+  name: Mahorais
+  level: 4
+  parent: bnt.comorian
+  endonym: Wamaore
+  alt_names:
+  - Maore
+  - Mahoran
+  - Mayotte
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Comorian-speaking people of Mayotte (France).
+- id: bnt.comorian.unspecified
+  name: Comorian, island not stated
+  level: 4
+  parent: bnt.comorian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.somali_bantu
+  name: Somali Bantu
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Jareer
+  alt_names:
+  - Jareer
+  - Gosha
+  - Mushunguli
+  - Wagosha
+  - Shidle
+  - Shabelle Bantu
+  - Jarir
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bantu peoples of the Jubba and Shabelle valleys, Somalia; refugees in Kenya and the US. Kenya census 'Gosha'.
+- id: bnt.other_northeast_coast
+  name: Other Northeast Bantu peoples
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: null
+  alt_names:
+  - Segeju
+  - Daiso
+  - Mbugu
+  - Ma'a
+  - Gweno
+  - Sonjo
+  - Temi
+  - Elwana
+  - Wakifundi
+  - Malindi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.chewa
+  name: Chewa
+  level: 3
+  parent: bnt.east_central
+  endonym: Achewa
+  alt_names:
+  - Cewa
+  - Achewa
+  - Nyanja-Chewa
+  - Malavi
+  - Maravi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi (largest group), Zambia, Mozambique; EPR 'Central (Chewa)'.
+- id: bnt.nyanja
+  name: Nyanja
+  level: 3
+  parent: bnt.east_central
+  endonym: Anyanja
+  alt_names:
+  - Anyanja
+  - Chinyanja-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi census category; Mozambique, Zambia.
+- id: bnt.manganja
+  name: Mang'anja
+  level: 3
+  parent: bnt.east_central
+  endonym: Amang'anja
+  alt_names:
+  - Manganja
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi census category.
+- id: bnt.nsenga
+  name: Nsenga
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Senga (Petauke)
+  - Asenga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia (Eastern); Mozambique.
+- id: bnt.kunda
+  name: Kunda
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Chikunda
+  - Akunda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia and Mozambique.
+- id: bnt.senga
+  name: Senga
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Asenga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia (Eastern) and Malawi census category.
+- id: bnt.tumbuka
+  name: Tumbuka
+  level: 3
+  parent: bnt.east_central
+  endonym: Atumbuka
+  alt_names:
+  - Chitumbuka-speakers
+  - Tumbuka-Henga
+  - Kamanga
+  - Henga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi and Zambia.
+- id: bnt.tonga_malawi
+  name: Tonga (Malawi)
+  level: 3
+  parent: bnt.east_central
+  endonym: Atonga
+  alt_names:
+  - Chitonga (Malawi)
+  - Lakeside Tonga
+  - Atonga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi census category. Distinct from the Tonga of Zambia and Zimbabwe.
+- id: bnt.ngonde
+  name: Ngonde
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Nkhonde
+  - Nyakyusa-Ngonde (Malawi)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi census 'Nkhonde'; same language as the Nyakyusa of Tanzania, separate identity.
+- id: bnt.lambya
+  name: Lambya
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Rambia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi census category; Tanzania.
+- id: bnt.sukwa
+  name: Sukwa
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi census category.
+- id: bnt.nyakyusa
+  name: Nyakyusa
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Sochile
+  - Ngonde (Tanzania)
+  - Wanyakyusa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Mbeya).
+- id: bnt.nyiha
+  name: Nyiha
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Nyika (Mbeya)
+  - Wanyiha
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania and Zambia.
+- id: bnt.namwanga
+  name: Namwanga
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Inamwanga
+  - Mwanga
+  - Winamwanga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category; Tanzania.
+- id: bnt.mambwe
+  name: Mambwe
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Mambwe-Lungu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category; Tanzania.
+- id: bnt.lungu
+  name: Lungu
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Rungu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zambia census category; Tanzania.
+- id: bnt.fipa
+  name: Fipa
+  level: 3
+  parent: bnt.east_central
+  endonym: Wafipa
+  alt_names:
+  - Wafipa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Rukwa).
+- id: bnt.safwa
+  name: Safwa
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wasafwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Mbeya).
+- id: bnt.ndali
+  name: Ndali
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wandali
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Mbeya).
+- id: bnt.kinga
+  name: Kinga
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wakinga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Njombe).
+- id: bnt.bena
+  name: Bena
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wabena
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Njombe).
+- id: bnt.hehe
+  name: Hehe
+  level: 3
+  parent: bnt.east_central
+  endonym: Wahehe
+  alt_names:
+  - Wahehe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Iringa); also a Uganda census category (Bahehe).
+- id: bnt.sangu
+  name: Sangu
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wasangu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Mbeya).
+- id: bnt.gogo
+  name: Gogo
+  level: 3
+  parent: bnt.east_central
+  endonym: Wagogo
+  alt_names:
+  - Wagogo
+  - Chigogo-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Dodoma).
+- id: bnt.kaguru
+  name: Kaguru
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wakaguru
+  - Megi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Morogoro).
+- id: bnt.sagara
+  name: Sagara
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wasagara
+  - Sagala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Morogoro).
+- id: bnt.luguru
+  name: Luguru
+  level: 3
+  parent: bnt.east_central
+  endonym: Waluguru
+  alt_names:
+  - Waluguru
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Morogoro).
+- id: bnt.zaramo
+  name: Zaramo
+  level: 3
+  parent: bnt.east_central
+  endonym: Wazaramo
+  alt_names:
+  - Wazaramo
+  - Dzalamo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Dar es Salaam, Pwani).
+- id: bnt.kwere
+  name: Kwere
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wakwere
+  - Zigua-Kwere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Pwani).
+- id: bnt.ndengereko
+  name: Ndengereko
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Rufiji
+  - Wandengereko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Pwani).
+- id: bnt.pogoro
+  name: Pogoro
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wapogoro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Morogoro).
+- id: bnt.ngindo
+  name: Ngindo
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wangindo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Lindi, Ruvuma).
+- id: bnt.mwera
+  name: Mwera
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wamwera
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Lindi).
+- id: bnt.matengo
+  name: Matengo
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Wamatengo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania (Ruvuma).
+- id: bnt.makonde
+  name: Makonde
+  level: 3
+  parent: bnt.east_central
+  endonym: Wamakonde
+  alt_names:
+  - Konde
+  - Chimakonde-speakers
+  - Maconde
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tanzania, Mozambique; Kenya census category (since 2017). EPR 'Makonde-Yao'.
+- id: bnt.yao
+  name: Yao
+  level: 3
+  parent: bnt.east_central
+  endonym: Wayao
+  alt_names:
+  - Ayao
+  - Wayao
+  - Ajawa
+  - Chiyao-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi, Mozambique, Tanzania; EPR 'Makonde-Yao'.
+- id: bnt.makhuwa
+  name: Makhuwa
+  level: 3
+  parent: bnt.east_central
+  endonym: Amakhuwa
+  alt_names:
+  - Makua
+  - Macua
+  - Emakhuwa-speakers
+  - Meto
+  - Marenje
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Mozambique; Tanzania.
+- id: bnt.lomwe
+  name: Lomwe
+  level: 3
+  parent: bnt.east_central
+  endonym: Alomwe
+  alt_names:
+  - Elomwe-speakers
+  - Lolo
+  - Nguru
+  - Anguru
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique and Malawi (second-largest group in Malawi).
+- id: bnt.chuwabo
+  name: Chuwabo
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Echuwabo-speakers
+  - Chuabo
+  - Cuabo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Zambezia).
+- id: bnt.sena
+  name: Sena
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Asena
+  - Cisena-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique and Malawi.
+- id: bnt.nyungwe
+  name: Nyungwe
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Tete
+  - Cinyungwe-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Tete).
+- id: bnt.mwani
+  name: Mwani
+  level: 3
+  parent: bnt.east_central
+  endonym: Wamwani
+  alt_names:
+  - Kimwani-speakers
+  - Mwane
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Cabo Delgado coast).
+- id: bnt.ngoni
+  name: Ngoni
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Angoni
+  alt_names:
+  - Angoni
+  - Wangoni
+  - Abangoni
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malawi, Zambia, Tanzania, Mozambique. Descended from Nguni migrants of the 1820s–40s; most now speak Chewa, Tumbuka
+    or Nsenga.
+- id: bnt.other_east_central
+  name: Other East-Central Bantu peoples
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names:
+  - Ndendeule
+  - Matumbi
+  - Makwe
+  - Ndonde
+  - Machinga
+  - Pangwa
+  - Wanji
+  - Kisi (Tanzania)
+  - Manda
+  - Malila
+  - Wungu
+  - Doe
+  - Kami
+  - Kutu
+  - Vidunda
+  - Ngulu
+  - Barwe
+  - Tawara
+  - Podzo
+  - Phodzo
+  - Koti
+  - Nathembo
+  - Chirima
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.ovambo
+  name: Ovambo
+  level: 3
+  parent: bnt.southwest
+  endonym: Aawambo
+  alt_names:
+  - Owambo
+  - Oshiwambo-speakers
+  - Kwanyama
+  - Kuanyama
+  - Ndonga
+  - Kwambi
+  - Ngandjera
+  - Mbalantu
+  - Kwaluudhi
+  - Nkolonkadhi
+  - Kolonkadhi
+  - Eunda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Namibia; southern Angola.
+- id: bnt.kavango
+  name: Kavango
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names:
+  - Kwangali
+  - Mbunza
+  - Shambyu
+  - Gciriku
+  - Rukavango-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibia (Kavango); EPR group. Mbukushu have their own leaf.
+- id: bnt.mbukushu
+  name: Mbukushu
+  level: 3
+  parent: bnt.southwest
+  endonym: Hambukushu
+  alt_names:
+  - Hambukushu
+  - Thimbukushu-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana (EPR group), Namibia, Angola.
+- id: bnt.herero
+  name: Herero
+  level: 3
+  parent: bnt.southwest
+  endonym: Ovaherero
+  alt_names:
+  - Ovaherero
+  - Mbanderu
+  - Ovambanderu
+  - Otjiherero-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibia and Botswana; EPR 'Herero, Mbanderu'. Himba have their own leaf.
+- id: bnt.himba
+  name: Himba
+  level: 3
+  parent: bnt.southwest
+  endonym: Ovahimba
+  alt_names:
+  - Ovahimba
+  - Zemba
+  - Tjimba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibia (Kunene) and Angola; EPR group.
+- id: bnt.nyaneka
+  name: Nyaneka-Humbe
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names:
+  - Nyaneka
+  - Nhaneca
+  - Humbe
+  - Mwila
+  - Muila
+  - Handa
+  - Wanyaneka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Angola.
+- id: bnt.kuvale
+  name: Kuvale
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names:
+  - Mucubal
+  - Mukubal
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Angola.
+- id: bnt.subiya
+  name: Subiya
+  level: 3
+  parent: bnt.southwest
+  endonym: Basubiya
+  alt_names:
+  - Basubia
+  - Subia
+  - Ikuhane
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibia (Zambezi), Botswana, Zambia; EPR 'Basubia'.
+- id: bnt.mafwe
+  name: Mafwe
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names:
+  - Fwe
+  - Masubia-Mafwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibia (Zambezi); EPR group.
+- id: bnt.yeyi
+  name: Yeyi
+  level: 3
+  parent: bnt.southwest
+  endonym: Bayeyi
+  alt_names:
+  - Bayei
+  - Wayeyi
+  - Shiyeyi-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana (EPR group), Namibia.
+- id: bnt.other_southwest
+  name: Other Southwest Bantu peoples
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names:
+  - Totela (Namibia)
+  - Mbalanhu
+  - Ndombe
+  - Hakavona
+  - Kwisi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.shona
+  name: Shona
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: VaShona
+  alt_names:
+  - Mashona
+  - Zezuru
+  - Karanga
+  - Korekore
+  - Manyika
+  - Budya
+  - Maungwe
+  - Chishona-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zimbabwe (majority) and Mozambique; EPR group. Manyika are counted as a language in Mozambique and map here.
+- id: bnt.ndau
+  name: Ndau
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: VaNdau
+  alt_names:
+  - Cindau-speakers
+  - Vandau
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Sofala, Manica) and Zimbabwe; EPR 'Shona-Ndau'.
+- id: bnt.kalanga
+  name: Kalanga
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: BaKalanga
+  alt_names:
+  - Bakalanga
+  - Ikalanga-speakers
+  - Lilima
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana (EPR group) and Zimbabwe.
+- id: bnt.nambya
+  name: Nambya
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: null
+  alt_names:
+  - Banyai
+  - Nanzwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zimbabwe (Hwange).
+- id: bnt.venda
+  name: Venda
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: Vhavenḓa
+  alt_names:
+  - Vhavenda
+  - Tshivenda-speakers
+  - Bawenda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa (Limpopo) and Zimbabwe; EPR group.
+- id: bnt.tsonga
+  name: Tsonga
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: Vatsonga
+  alt_names:
+  - Shangaan
+  - Shangana
+  - Changana
+  - Xitsonga-speakers
+  - Xichangana-speakers
+  - Hlengwe
+  - Gwamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa, Mozambique, Zimbabwe, Eswatini; EPR 'Tsonga', 'Tsonga-Chopi'.
+- id: bnt.ronga
+  name: Ronga
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: Varonga
+  alt_names:
+  - Xironga-speakers
+  - Landim
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Maputo).
+- id: bnt.tswa
+  name: Tswa
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: Vatshwa
+  alt_names:
+  - Xitswa-speakers
+  - Tshwa
+  - Hlengwe (Mozambique)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Inhambane).
+- id: bnt.chopi
+  name: Chopi
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: Vachopi
+  alt_names:
+  - Copi
+  - Cicopi-speakers
+  - Lenge
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Inhambane, Gaza); EPR 'Tsonga-Chopi'.
+- id: bnt.gitonga
+  name: Tonga (Inhambane)
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: Vatonga
+  alt_names:
+  - Bitonga
+  - Gitonga
+  - Inhambane Tonga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique (Inhambane).
+- id: bnt.other_shona_tsonga
+  name: Other Shona, Venda and Tsonga peoples
+  level: 3
+  parent: bnt.shona_tsonga
+  endonym: null
+  alt_names:
+  - Tawara
+  - Tewe
+  - Danda
+  - Sanga (Mozambique)
+  - Teve
+  - Rozvi
+  - Hwesa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.zulu
+  name: Zulu
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: amaZulu
+  alt_names:
+  - isiZulu-speakers
+  - Zulus
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa (largest group); EPR group.
+- id: bnt.xhosa
+  name: Xhosa
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: amaXhosa
+  alt_names:
+  - isiXhosa-speakers
+  - Xosa
+  - Mfengu
+  - Fingo
+  - Thembu
+  - Mpondo
+  - Pondo
+  - Bhaca
+  - Hlubi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa; EPR group. Mpondo, Thembu, Mfengu etc. are not counted separately.
+- id: bnt.swazi
+  name: Swazi
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: emaSwati
+  alt_names:
+  - Swati
+  - siSwati-speakers
+  - Swazis
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Eswatini (whole population) and South Africa; EPR group.
+- id: bnt.ndebele_southafrica
+  name: Ndebele (South Africa)
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: amaNdebele
+  alt_names:
+  - Southern Ndebele
+  - Transvaal Ndebele
+  - isiNdebele-speakers
+  - Ndzundza
+  - Manala
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa; EPR 'Ndebele'. Distinct from the Ndebele of Zimbabwe.
+- id: bnt.ndebele_zimbabwe
+  name: Ndebele (Zimbabwe)
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: amaNdebele
+  alt_names:
+  - Matabele
+  - Northern Ndebele
+  - Matebele
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zimbabwe; EPR 'Ndebele-Kalanga-(Tonga)'.
+- id: bnt.sotho
+  name: Sotho
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Basotho
+  alt_names:
+  - Basotho
+  - Southern Sotho
+  - Sesotho-speakers
+  - Basuto
+  - South Sotho
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lesotho (whole population) and South Africa; EPR groups 'Sotho', 'South Sotho'.
+- id: bnt.pedi
+  name: Pedi
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Bapedi
+  alt_names:
+  - Bapedi
+  - Northern Sotho
+  - Sepedi-speakers
+  - Sesotho sa Leboa
+  - Lobedu
+  - Balobedu
+  - Tlokwa (Limpopo)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa (Limpopo); EPR 'Pedi (North Sotho)'.
+- id: bnt.tswana
+  name: Tswana
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Batswana
+  alt_names:
+  - Batswana
+  - Setswana-speakers
+  - Bechuana
+  - Bechuanas
+  - Ngwato
+  - Kwena
+  - Ngwaketse
+  - Rolong
+  - Tlhaping
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana (majority) and South Africa; EPR group.
+- id: bnt.kgalagadi
+  name: Kgalagadi
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Bakgalagadi
+  alt_names:
+  - Bakgalagadi
+  - Shekgalagari-speakers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana; EPR group.
+- id: bnt.birwa
+  name: Birwa
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Babirwa
+  alt_names:
+  - Babirwa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana; EPR group.
+- id: bnt.tswapong
+  name: Tswapong
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: Batswapong
+  alt_names:
+  - Batswapong
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Botswana; EPR group.
+- id: bnt.other_nguni_sotho
+  name: Other Nguni and Sotho-Tswana peoples
+  level: 3
+  parent: bnt.nguni_sotho
+  endonym: null
+  alt_names:
+  - Phuthi
+  - Northern Transvaal Ndebele
+  - Tlokwa
+  - Kololo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: bnt.unspecified
+  name: Bantu, unspecified
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Bantu nfs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.other
+  name: Other Bantu
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.black_south_african_unspecified
+  name: Black South African, language not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Black African (South Africa)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa census 'Black African' with no or another home language (rule 7).
+- id: bnt.cameroonian_unspecified
+  name: Cameroonian, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Cameroonian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Placed in Bantu as the country's largest L1.
+- id: bnt.congolese_drc_unspecified
+  name: Congolese (DR Congo), ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Congolese (Kinshasa)
+  - Zairean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.congolese_rep_unspecified
+  name: Congolese (Republic of the Congo), ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Congolese (Brazzaville)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.gabonese_unspecified
+  name: Gabonese, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Gabonese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.equatoguinean_unspecified
+  name: Equatorial Guinean, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Equatoguinean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.angolan_unspecified
+  name: Angolan, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Angolan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.zambian_unspecified
+  name: Zambian, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Zambian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.zimbabwean_unspecified
+  name: Zimbabwean, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Zimbabwean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.malawian_unspecified
+  name: Malawian, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Malawian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.mozambican_unspecified
+  name: Mozambican, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Mozambican
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.tanzanian_unspecified
+  name: Tanzanian, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Tanzanian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: bnt.kenyan_unspecified
+  name: Kenyan, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Kenyan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kenya 2019 census answer 'Kenyan' (R17) and diaspora answers giving only 'Kenyan'. Placed in Bantu as Kenya's largest
+    L1; Kenya also has large Nilotic and Cushitic populations.
+- id: bnt.ugandan_unspecified
+  name: Ugandan, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Ugandan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Placed in Bantu as Uganda's largest L1.
+- id: bnt.namibian_unspecified
+  name: Namibian, ethnic group not stated
+  level: 3
+  parent: bnt.nfs
+  endonym: null
+  alt_names:
+  - Namibian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''

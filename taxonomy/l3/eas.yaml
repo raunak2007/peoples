@@ -1,0 +1,229 @@
+- id: eas.han
+  name: "Han"
+  level: 3
+  parent: eas.sinitic
+  endonym: "汉族 / 漢族"
+  alt_names: ["Han Chinese", "Chinese", "Hua", "Huaren", "Hoa", "Chinese (Han)", "Tionghoa"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "One L3 (brief: nested identities). L4 only where a source counts sub-groups (Malaysia, Singapore, Taiwan, Vietnam's Ngái); everyone else goes to 'Han, sub-group not reported'."
+
+- id: eas.han.unspecified
+  name: "Han, sub-group not reported"
+  level: 4
+  parent: eas.han
+  endonym: null
+  alt_names: ["Chinese", "Hoa", "Kokang", "Chin Haw", "Ho (Laos)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.hokkien
+  name: "Hokkien"
+  level: 4
+  parent: eas.han
+  endonym: "福建人 / 河洛人"
+  alt_names: ["Hoklo", "Minnan", "Hokkienese", "Taiwanese Hoklo", "Fujianese"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.teochew
+  name: "Teochew"
+  level: 4
+  parent: eas.han
+  endonym: "潮州人"
+  alt_names: ["Teochiu", "Chaozhou", "Tiechiu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.cantonese
+  name: "Cantonese"
+  level: 4
+  parent: eas.han
+  endonym: "廣府人"
+  alt_names: ["Yue", "Guangfu", "Punti"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.hakka
+  name: "Hakka"
+  level: 4
+  parent: eas.han
+  endonym: "客家人"
+  alt_names: ["Kejia", "Khek", "Ngái"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Includes Vietnam's Ngái ethnic group (Hakka-speaking)."
+
+- id: eas.han.hainanese
+  name: "Hainanese"
+  level: 4
+  parent: eas.han
+  endonym: "海南人"
+  alt_names: ["Hainam", "Qiongnan"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.foochow
+  name: "Foochow"
+  level: 4
+  parent: eas.han
+  endonym: "福州人"
+  alt_names: ["Hokchiu", "Fuzhou", "Mindong"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.henghua
+  name: "Henghua"
+  level: 4
+  parent: eas.han
+  endonym: "興化人"
+  alt_names: ["Hinghwa", "Putian", "Puxian"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.hokchia
+  name: "Hokchia"
+  level: 4
+  parent: eas.han
+  endonym: "福清人"
+  alt_names: ["Fuqing"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.kwongsai
+  name: "Kwongsai"
+  level: 4
+  parent: eas.han
+  endonym: "廣西人"
+  alt_names: ["Guangxi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.shanghainese
+  name: "Shanghainese"
+  level: 4
+  parent: eas.han
+  endonym: "上海人"
+  alt_names: ["Wu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.han.waishengren
+  name: "Mainlander (Taiwan)"
+  level: 4
+  parent: eas.han
+  endonym: "外省人"
+  alt_names: ["Waishengren", "Mainland Chinese (Taiwan)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Taiwan surveys count post-1945 mainland-origin Han separately from Hoklo and Hakka."
+
+- id: eas.han.other
+  name: "Other Han sub-groups"
+  level: 4
+  parent: eas.han
+  endonym: null
+  alt_names: ["Other Chinese"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Malaysia's and Singapore's 'Other Chinese' dialect groups."
+
+- id: eas.hui
+  name: "Hui"
+  level: 3
+  parent: eas.sinitic
+  endonym: "回族"
+  alt_names: ["Dungan", "Huihui", "Hui (Dungans)", "Panthay", "Chin Haw (Muslim)"]
+  tags: [ethnoreligious]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Ethnoreligious leaf allowed by brief section 5; Dungan of Kazakhstan and Kyrgyzstan are the same node (rule 5)."
+
+- id: eas.japanese
+  name: "Japanese"
+  level: 3
+  parent: eas.japonic
+  endonym: "日本人 / 大和民族"
+  alt_names: ["Yamato", "Nihonjin", "Nikkei", "Burakumin"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "National majority leaf for Japan's citizenship-based proxy. Burakumin are a caste-like status group, not modelled (brief section 5)."
+
+- id: eas.ryukyuan
+  name: "Ryukyuan"
+  level: 3
+  parent: eas.japonic
+  endonym: "琉球民族 / ウチナーンチュ"
+  alt_names: ["Okinawan", "Okinawans", "Uchinanchu"]
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.ainu
+  name: "Ainu"
+  level: 3
+  parent: eas.japonic
+  endonym: "アイヌ"
+  alt_names: []
+  tags: [indigenous]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.korean_people
+  name: "Korean"
+  level: 3
+  parent: eas.korean
+  endonym: "한국인 / 조선족 / 고려사람"
+  alt_names: ["Koreans", "Chaoxianzu", "Joseonjok", "Koryo-saram", "Zainichi Korean", "Chaoxian"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.unspecified
+  name: "East Asian, unspecified"
+  level: 3
+  parent: eas.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: eas.other
+  name: "Other East Asian"
+  level: 3
+  parent: eas.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Groups below the leaf threshold (rule R12); raw source labels are kept in the crosswalks."
+
+- id: eas.taiwanese
+  name: "Taiwanese, unspecified"
+  level: 3
+  parent: eas.nfs
+  endonym: null
+  alt_names: ["Taiwanese"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "People reporting 'Taiwanese' as an identity or ancestry with no further detail (e.g. US census detailed Asian groups)."
+
+- id: eas.unrecognised_chn
+  name: "Undistinguished ethnic group (China)"
+  level: 3
+  parent: eas.nfs
+  endonym: "未识别民族"
+  alt_names: ["Weishibie minzu", "Chuanqing", "Gejia", "Deng"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "China's census category for people not assigned one of the 56 nationalities (mostly Chuanqing and Gejia in Guizhou). Placed under East Asian as the best-known parent (rule 7)."

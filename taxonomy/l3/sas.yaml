@@ -1,0 +1,819 @@
+- id: sas.hindi
+  name: "Hindi"
+  level: 3
+  parent: sas.central
+  endonym: "हिन्दी"
+  alt_names: ["Hindustani", "Khari Boli", "Hindi-speaking peoples of Northern India", "Hindustanis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "India's 'Hindi' mother tongue proper (brief: detailed mother tongues, not the grouped total). basis: language."
+
+- id: sas.urdu
+  name: "Urdu-speaking"
+  level: 3
+  parent: sas.central
+  endonym: "اردو"
+  alt_names: ["Urdu", "Muhajir", "Mohajir", "Mohajirs", "Dakhini", "Deccani", "Bihari (Bangladesh)", "Stranded Pakistanis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Urdu mother-tongue speakers: India's Urdu speakers, Pakistan's Muhajir and Bangladesh's Urdu-speaking 'Biharis' (rule 5)."
+
+- id: sas.bhojpuri
+  name: "Bhojpuri"
+  level: 3
+  parent: sas.central
+  endonym: "भोजपुरी"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.awadhi
+  name: "Awadhi"
+  level: 3
+  parent: sas.central
+  endonym: "अवधी"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.maithili
+  name: "Maithili"
+  level: 3
+  parent: sas.central
+  endonym: "मैथिली"
+  alt_names: ["Mithila"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.magahi
+  name: "Magahi"
+  level: 3
+  parent: sas.central
+  endonym: "मगही"
+  alt_names: ["Magadhi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bajjika
+  name: "Bajjika"
+  level: 3
+  parent: sas.central
+  endonym: "बज्जिका"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.angika
+  name: "Angika"
+  level: 3
+  parent: sas.central
+  endonym: "अंगिका"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.chhattisgarhi
+  name: "Chhattisgarhi"
+  level: 3
+  parent: sas.central
+  endonym: "छत्तीसगढ़ी"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.surgujia
+  name: "Surgujia"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Sargujia"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bagheli
+  name: "Bagheli"
+  level: 3
+  parent: sas.central
+  endonym: "बघेली"
+  alt_names: ["Baghelkhandi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bundeli
+  name: "Bundeli"
+  level: 3
+  parent: sas.central
+  endonym: "बुंदेली"
+  alt_names: ["Bundelkhandi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.braj
+  name: "Braj"
+  level: 3
+  parent: sas.central
+  endonym: "ब्रज"
+  alt_names: ["Braj Bhasha"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.haryanvi
+  name: "Haryanvi"
+  level: 3
+  parent: sas.central
+  endonym: "हरियाणवी"
+  alt_names: ["Bangru", "Jatu"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.rajasthani
+  name: "Rajasthani"
+  level: 3
+  parent: sas.central
+  endonym: "राजस्थानी"
+  alt_names: ["Rajasthanis", "Shekhawati"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.marwari
+  name: "Marwari"
+  level: 3
+  parent: sas.central
+  endonym: "मारवाड़ी"
+  alt_names: ["Marvari"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.mewari
+  name: "Mewari"
+  level: 3
+  parent: sas.central
+  endonym: "मेवाड़ी"
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.harauti
+  name: "Harauti"
+  level: 3
+  parent: sas.central
+  endonym: "हाड़ौती"
+  alt_names: ["Hadoti"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.dhundhari
+  name: "Dhundhari"
+  level: 3
+  parent: sas.central
+  endonym: "ढूंढाड़ी"
+  alt_names: ["Jaipuri"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bagri
+  name: "Bagri"
+  level: 3
+  parent: sas.central
+  endonym: "बागड़ी"
+  alt_names: ["Bagri Rajasthani"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.mewati
+  name: "Mewati"
+  level: 3
+  parent: sas.central
+  endonym: "मेवाती"
+  alt_names: ["Meo"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.malvi
+  name: "Malvi"
+  level: 3
+  parent: sas.central
+  endonym: "माळवी"
+  alt_names: ["Malwi", "Sondwari"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.nimadi
+  name: "Nimadi"
+  level: 3
+  parent: sas.central
+  endonym: "निमाड़ी"
+  alt_names: ["Nimari"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.lambadi
+  name: "Banjara"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Lambadi", "Lamani", "Lambada", "Sugali", "Banjari", "Gor"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Lambadi/Banjari mother tongue and the Sugali/Lambada ST of Andhra Pradesh and Telangana. Rajasthani-origin; kept in the Hindi belt."
+
+- id: sas.gujjar
+  name: "Gujjar"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Gujar", "Gurjar", "Gojri", "Gujari", "Bakarwal", "Gujars"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Gojri-speaking pastoral Gujjar and Bakarwal (ST in Jammu and Kashmir, and in Pakistan). Gujjar as a caste name elsewhere is not modelled."
+
+- id: sas.khortha
+  name: "Khortha"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Khotta"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.nagpuri
+  name: "Nagpuri"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Sadri", "Sadan", "Sadani", "Nagpuria"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.kurmali
+  name: "Kurmali"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Kurmali Thar"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.panchpargania
+  name: "Panchpargania"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: ["Tamaria"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.surjapuri
+  name: "Surjapuri"
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.punjabi
+  name: "Punjabi"
+  level: 3
+  parent: sas.northwest
+  endonym: "ਪੰਜਾਬੀ / پنجابی"
+  alt_names: ["Panjabi", "Panjabis", "Punjabi-Sikhs"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Religion does not split the group (brief section 5)."
+
+- id: sas.saraiki
+  name: "Saraiki"
+  level: 3
+  parent: sas.northwest
+  endonym: "سرائیکی"
+  alt_names: ["Siraiki", "Multani", "Riasti"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.hindko
+  name: "Hindko"
+  level: 3
+  parent: sas.northwest
+  endonym: "ہندکو"
+  alt_names: ["Hindkowan", "Hindki"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.pahari_pothwari
+  name: "Pahari-Pothwari"
+  level: 3
+  parent: sas.northwest
+  endonym: null
+  alt_names: ["Pothohari", "Pothwari", "Mirpuri", "Pahari (Pakistan)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Counted as Punjabi in Pakistan's census; reported separately in the UK (Mirpuri diaspora)."
+
+- id: sas.sindhi
+  name: "Sindhi"
+  level: 3
+  parent: sas.northwest
+  endonym: "سنڌي"
+  alt_names: ["Sindhs"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.dogri
+  name: "Dogra"
+  level: 3
+  parent: sas.northwest
+  endonym: "डोगरी"
+  alt_names: ["Dogri"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.kashmiri
+  name: "Kashmiri"
+  level: 3
+  parent: sas.dardic
+  endonym: "کٲشُر"
+  alt_names: ["Koshur", "Kashmiris", "Kashmiri Muslims", "Kashmiri Pandit"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.shina
+  name: "Shina"
+  level: 3
+  parent: sas.dardic
+  endonym: "ݜݨیاٗ"
+  alt_names: ["Shinaki", "Brokpa (Ladakh)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.khowar
+  name: "Kho"
+  level: 3
+  parent: sas.dardic
+  endonym: "کھوار"
+  alt_names: ["Khowar", "Chitrali"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.kohistani
+  name: "Kohistani"
+  level: 3
+  parent: sas.dardic
+  endonym: null
+  alt_names: ["Kohistanis", "Indus Kohistani"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.torwali
+  name: "Torwali"
+  level: 3
+  parent: sas.dardic
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.gawri
+  name: "Gawri"
+  level: 3
+  parent: sas.dardic
+  endonym: null
+  alt_names: ["Kalami", "Bashkarik"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.kalasha
+  name: "Kalasha"
+  level: 3
+  parent: sas.dardic
+  endonym: "Kaḷaṣa"
+  alt_names: ["Kalash"]
+  tags: [indigenous, at_risk]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.pashai
+  name: "Pashai"
+  level: 3
+  parent: sas.dardic
+  endonym: null
+  alt_names: ["Pashayi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.nuristani
+  name: "Nuristani"
+  level: 3
+  parent: sas.dardic
+  endonym: null
+  alt_names: ["Nuristanis", "Kafirs", "Kati", "Waigali"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED: Nuristani is its own Indo-Iranian branch; placed with the neighbouring Dardic peoples (alternative: iac.eastern_iranian)."
+
+- id: sas.burusho
+  name: "Burusho"
+  level: 3
+  parent: sas.dardic
+  endonym: null
+  alt_names: ["Burushaski", "Burushaskis", "Hunzakuts"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED: language isolate of Gilgit-Baltistan; placed here by homeland."
+
+- id: sas.gujarati
+  name: "Gujarati"
+  level: 3
+  parent: sas.western
+  endonym: "ગુજરાતી"
+  alt_names: ["Gujaratis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.marathi
+  name: "Marathi"
+  level: 3
+  parent: sas.western
+  endonym: "मराठी"
+  alt_names: ["Marathis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.konkani
+  name: "Konkani"
+  level: 3
+  parent: sas.western
+  endonym: "कोंकणी"
+  alt_names: ["Konkanis", "Goan"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.kutchi
+  name: "Kutchi"
+  level: 3
+  parent: sas.western
+  endonym: "કચ્છી"
+  alt_names: ["Kachchhi", "Kachhi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.khandeshi
+  name: "Khandeshi"
+  level: 3
+  parent: sas.western
+  endonym: null
+  alt_names: ["Ahirani"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.saurashtra
+  name: "Saurashtra"
+  level: 3
+  parent: sas.western
+  endonym: null
+  alt_names: ["Sourashtra", "Patnuli"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bengali
+  name: "Bengali"
+  level: 3
+  parent: sas.eastern
+  endonym: "বাঙালি"
+  alt_names: ["Bangali", "Bengalis", "Bengali Muslims", "Bengali Hindus"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.sylheti
+  name: "Sylheti"
+  level: 3
+  parent: sas.eastern
+  endonym: "ছিলটি"
+  alt_names: ["Sylhetti"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.chittagonian
+  name: "Chittagonian"
+  level: 3
+  parent: sas.eastern
+  endonym: "চাটগাঁইয়া"
+  alt_names: ["Chatgaiya"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.assamese
+  name: "Assamese"
+  level: 3
+  parent: sas.eastern
+  endonym: "অসমীয়া"
+  alt_names: ["Axomiya", "Asamiya"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.odia
+  name: "Odia"
+  level: 3
+  parent: sas.eastern
+  endonym: "ଓଡ଼ିଆ"
+  alt_names: ["Oriya", "Oriyas"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.sambalpuri
+  name: "Sambalpuri"
+  level: 3
+  parent: sas.eastern
+  endonym: null
+  alt_names: ["Kosli"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.rajbanshi
+  name: "Rajbanshi"
+  level: 3
+  parent: sas.eastern
+  endonym: null
+  alt_names: ["Kamtapuri", "Rangpuri", "Koch-Rajbongshi", "Rajbongshi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bishnupriya
+  name: "Bishnupriya Manipuri"
+  level: 3
+  parent: sas.eastern
+  endonym: null
+  alt_names: ["Bishnupriya"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.rohingya
+  name: "Rohingya"
+  level: 3
+  parent: sas.eastern
+  endonym: "Ruáingga"
+  alt_names: ["Muslim Arakanese"]
+  tags: [at_risk, undercounted]
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Not counted by Myanmar's state (brief section 5); counts are modelled."
+
+- id: sas.nepali
+  name: "Nepali"
+  level: 3
+  parent: sas.pahari
+  endonym: "नेपाली"
+  alt_names: ["Khas", "Khas Arya", "Gorkhali", "Gurkha", "Nepalese", "Lhotshampa", "Lhotsampa", "Nepalese (Gurkhas, Khas-Kura)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Nepali-speaking Khas people of Nepal, Bhutan (Lhotshampa) and India. Nepal's hill caste categories map here; castes are not modelled."
+
+- id: sas.doteli
+  name: "Doteli"
+  level: 3
+  parent: sas.pahari
+  endonym: "डोटेली"
+  alt_names: ["Dotyali"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.garhwali
+  name: "Garhwali"
+  level: 3
+  parent: sas.pahari
+  endonym: "गढ़वाली"
+  alt_names: ["Garhwalis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.kumaoni
+  name: "Kumaoni"
+  level: 3
+  parent: sas.pahari
+  endonym: "कुमाऊँनी"
+  alt_names: ["Kumauni", "Kumaonis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.himachali
+  name: "Himachali"
+  level: 3
+  parent: sas.pahari
+  endonym: null
+  alt_names: ["Western Pahari", "Pahari", "Mandeali", "Kangri", "Kului", "Chambeali", "Mahasui", "Sirmauri", "Bilaspuri"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.jaunsari
+  name: "Jaunsari"
+  level: 3
+  parent: sas.pahari
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.gaddi
+  name: "Gaddi"
+  level: 3
+  parent: sas.pahari
+  endonym: null
+  alt_names: ["Gaddis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.sinhalese
+  name: "Sinhalese"
+  level: 3
+  parent: sas.insular
+  endonym: "සිංහල"
+  alt_names: ["Sinhala"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.dhivehi
+  name: "Dhivehi"
+  level: 3
+  parent: sas.insular
+  endonym: "ދިވެހި"
+  alt_names: ["Maldivian", "Divehis"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.indo_caribbean
+  name: "Indo-Caribbean"
+  level: 3
+  parent: sas.indentured_diaspora
+  endonym: null
+  alt_names: ["East Indian", "Indo-Guyanese", "Indo-Trinidadian", "Hindustani (Suriname)", "Hindoestanen", "Indo-Surinamese", "Indo-Jamaican"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "CONTESTED (groups.yaml): colonial-era migration without mixing."
+
+- id: sas.indo_fijian
+  name: "Indo-Fijian"
+  level: 3
+  parent: sas.indentured_diaspora
+  endonym: null
+  alt_names: ["Fiji Indian", "Girmitiya", "Indians (Fiji)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.indo_mauritian
+  name: "Indo-Mauritian"
+  level: 3
+  parent: sas.indentured_diaspora
+  endonym: null
+  alt_names: ["Hindu (Mauritius)", "Indians of India and Pakistan"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "All Indian-descended Mauritians, whatever ancestral language or religion (rule: religion does not split)."
+
+- id: sas.south_african_indian
+  name: "South African Indian"
+  level: 3
+  parent: sas.indentured_diaspora
+  endonym: null
+  alt_names: ["Indian/Asian (South Africa)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.malbar
+  name: "Malbar"
+  level: 3
+  parent: sas.indentured_diaspora
+  endonym: null
+  alt_names: ["Malbars", "Tamoul (Réunion)"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Indian-descended Réunionnais."
+
+- id: sas.unspecified
+  name: "Indo-Aryan South Asian, unspecified"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.other
+  name: "Other Indo-Aryan South Asian"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: ["Tirahi", "Domaaki", "Dameli", "Pawari", "Kanauji"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "Groups below the leaf threshold (rule R12); raw source labels are kept in the crosswalks."
+
+- id: sas.indian_unspecified
+  name: "Indian, unspecified"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: ["Asian Indian", "Indian", "East Indian (unspecified)", "Other Indian"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "People reported only as Indian (census 'Indian' in the UK, US, Malaysia, Singapore, Myanmar). Spans sas and dsa; placed here by majority."
+
+- id: sas.pakistani_unspecified
+  name: "Pakistani, unspecified"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: ["Pakistani"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.bangladeshi_unspecified
+  name: "Bangladeshi, unspecified"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: ["Bangladeshi"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.sri_lankan_unspecified
+  name: "Sri Lankan, unspecified"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: ["Sri Lankan"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: ""
+
+- id: sas.nepalese_unspecified
+  name: "Nepalese, unspecified"
+  level: 3
+  parent: sas.nfs
+  endonym: null
+  alt_names: ["Nepalese national"]
+  tags: []
+  external: {wikidata: null, glottolog: null, epr: null}
+  notes: "People of Nepal known only by citizenship or birthplace."

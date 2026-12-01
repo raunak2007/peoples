@@ -1,0 +1,305 @@
+greg_name,iso3,group_id,share,confidence,note
+Achang,*,tbu.achang,1,high,
+Ainu,*,eas.ainu,1,high,
+Altayan Urlankhai,*,tms.mongol.uriankhai,1,high,
+Altayans,*,tms.altai.unspecified,1,high,
+Andamanese,*,dsa.andamanese,1,high,
+Assamese,*,sas.assamese,1,high,
+Baltis,*,tbu.balti,1,high,
+Banar,*,msea.bahnar,1,high,
+Bashkirs,*,tms.bashkir,1,high,
+Bayat,*,tms.mongol.bayad,1,high,
+Bengalis,*,sas.bengali,1,high,
+Bengalis,MMR,sas.rohingya,1,medium,GREG Bengali polygon in northern Rakhine = Rohingya (state does not count)
+Bhils,*,dsa.bhil,1,high,
+Bhotias,*,tbu.bhutia,1,medium,
+Bhumij,*,dsa.bhumij,1,high,
+Biharis,IND,sas.bhojpuri,0.6255,low,umbrella; split by approx. 2011 mother-tongue totals in Bihar and Jharkhand
+Biharis,IND,sas.maithili,0.1681,low,umbrella; split by approx. 2011 mother-tongue totals in Bihar and Jharkhand
+Biharis,IND,sas.magahi,0.157,low,umbrella; split by approx. 2011 mother-tongue totals in Bihar and Jharkhand
+Biharis,IND,sas.angika,0.0247,low,umbrella; split by approx. 2011 mother-tongue totals in Bihar and Jharkhand
+Biharis,IND,sas.bajjika,0.0247,low,umbrella; split by approx. 2011 mother-tongue totals in Bihar and Jharkhand
+Biharis,NPL,sas.maithili,0.5652,low,umbrella; split by Nepal 2011 mother-tongue shares
+Biharis,NPL,sas.bhojpuri,0.2899,low,umbrella; split by Nepal 2011 mother-tongue shares
+Biharis,NPL,sas.bajjika,0.1449,low,umbrella; split by Nepal 2011 mother-tongue shares
+Bo and So,*,msea.bru,1,high,
+Boloven,*,msea.other_austroasiatic,1,low,Laven (Jru') of the Bolaven plateau; below leaf threshold
+Burmese,*,tbu.bamar,1,high,
+Burushaskis,*,sas.burusho,1,high,
+Buryats,*,tms.buryat,1,high,
+Caolan,*,msea.san_chay,1,high,
+Cham Re,*,msea.hre,1,medium,Hre are called Chăm Rê; not the Austronesian Cham
+Chiang,*,tbu.qiang,1,high,
+Chinese (Han),*,eas.han.unspecified,1,high,
+Chinese (Han),TWN,eas.han.hokkien,0.7142,medium,"split by Taiwan survey shares (Hoklo ~70%, Hakka ~15%, Mainlanders ~13%)"
+Chinese (Han),TWN,eas.han.hakka,0.1531,medium,"split by Taiwan survey shares (Hoklo ~70%, Hakka ~15%, Mainlanders ~13%)"
+Chinese (Han),TWN,eas.han.waishengren,0.1327,medium,"split by Taiwan survey shares (Hoklo ~70%, Hakka ~15%, Mainlanders ~13%)"
+Chini,*,tbu.chin,1,medium,
+Chuang,CHN,msea.zhuang,1,high,
+Chuang,VNM,msea.nung,0.6,low,"Pa Di, Tu Di, Thu Lao counted as Tày/Nùng in Vietnam; Phula = Phù Lá; shares are a judgement"
+Chuang,VNM,msea.tay,0.3,low,"Pa Di, Tu Di, Thu Lao counted as Tày/Nùng in Vietnam; Phula = Phù Lá; shares are a judgement"
+Chuang,VNM,tbu.phu_la,0.1,low,"Pa Di, Tu Di, Thu Lao counted as Tày/Nùng in Vietnam; Phula = Phù Lá; shares are a judgement"
+Chukchi,*,tms.chukchi,1,high,
+Chuvashes,*,tms.chuvash,1,high,
+Dahurs,*,tms.daur,1,high,
+Darkhat,*,tms.mongol.darkhad,1,high,
+Dolgans,*,tms.dolgan,1,high,
+Därbäts,*,tms.mongol.dorvod,1,high,
+Ens,*,tms.other_siberian_other,1,high,Enets; below leaf threshold
+Evenks (incl. Hamnigans),*,tms.evenk,1,high,
+Evens,*,tms.even,1,high,
+Gadabas,*,dsa.gadaba,1,high,
+Garos,*,tbu.garo,1,high,
+Gonds,*,dsa.gond,1,high,
+Gujaratis,*,sas.gujarati,1,high,
+Gujars,*,sas.gujjar,1,high,
+Gurungs,*,tbu.gurung,1,high,
+Hani,CHN,tbu.hani.unspecified,1,high,
+Hani,LAO,tbu.hani.akha,1,medium,Laos's Akha far outnumber Hayi
+Hani,MMR,tbu.hani.akha,1,medium,
+Hani,VNM,tbu.hani.hani,1,medium,
+Hazara-Berberi,*,tms.hazara,1,high,
+Hazara-Deh-i-Zainat,*,tms.hazara,1,high,
+Hindi-speaking peoples of Northern India,FJI,sas.indo_fijian,1,high,
+Hindi-speaking peoples of Northern India,GUY,sas.indo_caribbean,1,high,
+Hindi-speaking peoples of Northern India,IND,sas.hindi,0.6279,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.bhojpuri,0.0986,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.rajasthani,0.0503,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.chhattisgarhi,0.0316,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.magahi,0.0248,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.haryanvi,0.0191,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.khortha,0.0156,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.marwari,0.0152,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.malvi,0.0121,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.nagpuri,0.0113,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.bundeli,0.0109,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.lambadi,0.0088,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.mewari,0.0082,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.other,0.0078,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.awadhi,0.0076,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.himachali,0.0066,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.harauti,0.0057,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.bagheli,0.0051,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.garhwali,0.0049,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.nimadi,0.0045,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.kumaoni,0.0041,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.surgujia,0.0033,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.bagri,0.0033,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.braj,0.0031,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.dhundhari,0.0029,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.gujjar,0.0023,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.mewati,0.0016,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.surjapuri,0.0012,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.kurmali,0.0011,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,IND,sas.panchpargania,0.0005,low,umbrella; split by approx. 2011 Hindi-group detailed mother tongues (brief: do not use the grouped Hindi total)
+Hindi-speaking peoples of Northern India,NPL,sas.maithili,0.5177,low,Terai polygon; split by Nepal 2011 mother-tongue shares
+Hindi-speaking peoples of Northern India,NPL,sas.bhojpuri,0.2655,low,Terai polygon; split by Nepal 2011 mother-tongue shares
+Hindi-speaking peoples of Northern India,NPL,sas.bajjika,0.1327,low,Terai polygon; split by Nepal 2011 mother-tongue shares
+Hindi-speaking peoples of Northern India,NPL,sas.awadhi,0.0841,low,Terai polygon; split by Nepal 2011 mother-tongue shares
+Hindi-speaking peoples of Northern India,SUR,sas.indo_caribbean,1,high,
+Ho,*,dsa.ho,1,high,
+Hui,*,eas.hui,1,high,
+Indians of India and Pakistan,MUS,sas.indo_mauritian,1,high,
+Indians of India and Pakistan,TTO,sas.indo_caribbean,1,high,
+Itelmens,*,tms.itelmen,1,high,
+Japanese,*,eas.japanese,1,high,
+"Jhats, Awans",*,sas.punjabi,0.5,low,"Lahnda-speaking umbrella; judgement split, no counts"
+"Jhats, Awans",*,sas.saraiki,0.3,low,"Lahnda-speaking umbrella; judgement split, no counts"
+"Jhats, Awans",*,sas.hindko,0.1,low,"Lahnda-speaking umbrella; judgement split, no counts"
+"Jhats, Awans",*,sas.pahari_pothwari,0.1,low,"Lahnda-speaking umbrella; judgement split, no counts"
+Juangs,*,dsa.juang,1,high,
+Kacharis,*,tbu.bodo,0.6,low,Kachari umbrella; judgement split
+Kacharis,*,tbu.dimasa,0.25,low,Kachari umbrella; judgement split
+Kacharis,*,tbu.sonowal,0.15,low,Kachari umbrella; judgement split
+Kachins,*,tbu.kachin,1,high,
+Kalmyks,*,tms.kalmyk,1,high,
+"Kanauri, Lahuli",*,tbu.kinnaura,0.7,low,split by approx. ST populations of Kinnaur and Lahaul
+"Kanauri, Lahuli",*,tbu.lahauli,0.3,low,split by approx. ST populations of Kinnaur and Lahaul
+Kandh,*,dsa.khond,1,high,
+Kannarese,*,dsa.kannadiga,1,high,
+Karakalpaks,*,tms.karakalpak,1,high,
+Karen,*,tbu.karen,1,high,
+Kashmiris,*,sas.kashmiri,1,high,
+Kayah,*,tbu.kayah,1,high,
+Kazakhs,*,tms.kazakh,1,high,
+Kehlao,*,msea.gelao,1,high,
+Kets,*,tms.ket,1,high,
+Khakass,*,tms.khakas,1,high,
+Khalka-Mongols,*,tms.mongol.khalkh,1,medium,Dariganga and Myangad included in GREG polygon but not separable
+Khamtis,*,msea.khamti,1,high,
+Khants,*,tms.khanty,1,high,
+Kharias,*,dsa.kharia,1,high,
+Khasis,*,msea.khasi,1,high,
+Khatu,*,msea.katu,1,high,
+Khmers,*,msea.khmer,1,high,
+Khmu,*,msea.khmu,1,high,
+Kho,*,sas.khowar,1,high,
+Khoton,*,tms.mongol.khoton,1,high,
+Khun,*,msea.khun,1,high,
+Kiratis,*,tbu.rai,1,high,
+Kirghis,*,tms.kyrgyz,1,high,
+Kodagus,*,dsa.kodava,1,high,
+Kohistanis,*,sas.kohistani,1,high,
+Koreans,*,eas.korean_people,1,high,
+Korkus,*,dsa.korku,1,high,
+Koryaks,*,tms.koryak,1,high,
+Kui,*,msea.kuy,1,high,
+"Kumaonis, Garhwalis",IND,sas.himachali,0.425,low,split by 2011 mother tongue
+"Kumaonis, Garhwalis",IND,sas.garhwali,0.3125,low,split by 2011 mother tongue
+"Kumaonis, Garhwalis",IND,sas.kumaoni,0.2625,low,split by 2011 mother tongue
+"Kumaonis, Garhwalis",NPL,sas.doteli,1,low,far-western Nepal sliver; Doteli is the local Khas variety
+Ladakhs,*,tbu.ladakhi,1,high,
+Lahu,*,tbu.lahu,1,high,
+Lamet,*,msea.lamet,1,high,
+Lao,*,msea.lao,1,high,
+Lao,THA,msea.isan,1,medium,Lao-speaking people of Thailand identify as Thai Isan
+Lati and Lakwa,*,msea.la_chi,0.8,low,"Lati = La Chí; Lakwa read as Qabiao (Pu Péo), below threshold"
+Lati and Lakwa,*,msea.other,0.2,low,"Lati = La Chí; Lakwa read as Qabiao (Pu Péo), below threshold"
+Lepchas,*,tbu.lepcha,1,high,
+Li,*,msea.li,1,high,
+Limbus,*,tbu.limbu,1,high,
+Lisu,*,tbu.lisu,1,high,
+Loba,*,tbu.nyishi,0.36,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Loba,*,tbu.adi,0.29,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Loba,*,tbu.galo,0.12,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Loba,*,tbu.tagin,0.08,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Loba,*,tbu.mishmi,0.07,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Loba,*,tbu.apatani,0.06,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Loba,*,tbu.other_himalayan,0.02,low,Tani/Mishmi umbrella; split by approx. 2011 ST populations of Arunachal Pradesh
+Lu,*,msea.dai.tai_lue,1,high,
+Lushei,*,tbu.mizo,1,high,
+Ma,*,msea.ma,1,high,
+Magars,*,tbu.magar,1,high,
+Malayalis,*,dsa.malayali,1,high,
+Maler,*,dsa.malto,1,high,
+Manchus,*,tms.manchu,1,high,
+Manipuris,*,tbu.meitei,1,high,
+Mansi,*,tms.mansi,1,high,
+Maonan,*,msea.maonan,1,high,
+Marathis,*,sas.marathi,1,high,
+Miao,*,msea.hmong,1,high,
+Mikirs,*,tbu.karbi,1,high,
+Mnong and Brao,*,msea.mnong,0.7,low,judgement split
+Mnong and Brao,*,msea.brao,0.3,low,judgement split
+Mon (Talaing),*,msea.mon,1,high,
+Mongols,*,tms.other,1,low,Moghol of Afghanistan; below leaf threshold
+Mongols of Chinese Peoples' Republic,*,tms.mongol.unspecified,1,high,China does not count Mongol sub-groups
+Mulao,*,msea.mulam,1,high,
+Mundas,*,dsa.munda_people,1,high,
+Muong,*,msea.muong,1,high,
+Nagas,*,tbu.naga.unspecified,1,high,GREG does not split Naga tribes
+Nahsi,*,tbu.naxi,1,high,
+Nanaians,*,tms.nanai,1,high,
+Nenets,*,tms.nenets,1,high,
+Nepalese,*,sas.nepali,1,high,
+Newars,*,tbu.newar,1,high,
+Nganasans,*,tms.other_siberian_other,1,high,below leaf threshold
+Nicobarese,*,msea.nicobarese,1,high,
+Nivkhs,*,tms.nivkh,1,high,
+Noghays,*,tms.nogai,1,high,
+Nua,*,msea.dai.tai_nuea,1,low,read as Tai Nüa (Dehong/northern Shan); could also be the Nu of Nujiang
+Nung and Giai,*,msea.nung,0.9417,medium,split by Vietnam 2019 census
+Nung and Giai,*,msea.giay,0.0583,medium,split by Vietnam 2019 census
+Nuristanis,*,sas.nuristani,1,high,
+Olcha,*,tms.ulch,1,high,
+Olöts,*,tms.mongol.oold,1,high,
+Oraons,*,dsa.oraon,1,high,
+Oriyas,*,sas.odia,1,high,
+Oroches,*,tms.other,1,medium,below leaf threshold
+Orochons,*,tms.oroqen,1,high,
+Oroks,*,tms.other,1,medium,below leaf threshold (Uilta)
+Pai,*,tbu.bai,1,medium,
+Palaung,*,msea.palaung,1,high,
+Panjabis,*,sas.punjabi,1,high,
+Paoan,*,tms.bonan,1,high,
+Pashai,*,sas.pashai,1,high,
+Phuteng,*,msea.lao_theung_unspecified,1,medium,generic Lao Theung (upland Austroasiatic) polygon
+Pulang,*,msea.blang,1,high,
+Puok and Ksakau,*,msea.xinh_mun,1,low,Puok = Xinh Mun
+Puyi,*,msea.bouyei,1,high,
+Rajasthanis,IND,sas.rajasthani,0.5771,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,IND,sas.marwari,0.1745,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,IND,sas.mewari,0.094,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,IND,sas.harauti,0.0649,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,IND,sas.bagri,0.038,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,IND,sas.dhundhari,0.0336,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,IND,sas.mewati,0.0179,low,split by 2011 Rajasthani-family mother tongues
+Rajasthanis,PAK,sas.marwari,0.5,low,Thar polygon; judgement split
+Rajasthanis,PAK,dsa.kolhi,0.3,low,Thar polygon; judgement split
+Rajasthanis,PAK,dsa.bhil,0.2,low,Thar polygon; judgement split
+Salars,*,tms.salar,1,high,
+Santals,*,dsa.santal,1,high,
+Sari-Uighurs,*,tms.yugur,1,high,
+Savaras,*,dsa.sora,1,high,
+Sedang,*,msea.sedang,1,high,
+Selkups,*,tms.selkup,1,high,
+Shan,*,msea.shan,1,high,
+She,*,msea.she,1,high,
+Sherpas,*,tbu.sherpa,1,high,
+Shina,*,sas.shina,1,high,
+Shors,*,tms.shor,1,high,
+Shuichia,*,msea.sui,1,high,
+Siamese,*,msea.thai,1,medium,
+Sibo,*,tms.xibe,1,high,
+Sindhs,*,sas.sindhi,1,high,
+Sinhalese,*,sas.sinhalese,1,high,
+Sre,*,msea.koho,1,high,
+Stieng,*,msea.stieng,1,high,
+Sui,*,msea.kuy,0.6,low,read as Suay (Kuy) and Alak of southern Laos; not China's Sui (= Shuichia)
+Sui,*,msea.alak,0.4,low,read as Suay (Kuy) and Alak of southern Laos; not China's Sui (= Shuichia)
+Sunwars,*,tbu.sunuwar,1,high,
+Tamangs (Murmis),*,tbu.tamang,1,high,
+Tamils,*,dsa.tamil,1,high,
+Tamils,LKA,dsa.sri_lankan_tamil,1,medium,northern and eastern polygon; Malaiyaha Tamils live in the hill country
+Tatars,*,tms.tatar.unspecified,1,high,
+Tatars,BGR,tms.crimean_tatar,1,medium,Dobrujan Tatars are of Crimean Tatar origin
+Tatars,ROU,tms.crimean_tatar,1,medium,Dobrujan Tatars are of Crimean Tatar origin
+Tay,*,msea.tay,1,high,
+Telugu,*,dsa.telugu,1,high,
+"Thado, Mhar, Hallam, Marings,",*,tbu.thadou,0.45,low,Kuki umbrella; judgement split
+"Thado, Mhar, Hallam, Marings,",*,tbu.hmar,0.2,low,Kuki umbrella; judgement split
+"Thado, Mhar, Hallam, Marings,",*,tbu.kuki,0.15,low,Kuki umbrella; judgement split
+"Thado, Mhar, Hallam, Marings,",*,tbu.vaiphei,0.1,low,Kuki umbrella; judgement split
+"Thado, Mhar, Hallam, Marings,",*,tbu.naga.maring,0.05,low,Kuki umbrella; judgement split
+"Thado, Mhar, Hallam, Marings,",*,tbu.other_kuki_chin_naga,0.05,low,Kuki umbrella; judgement split
+"Thai (incl. Thai Nea, Thai Pho)",LAO,msea.tai_dam,0.6,low,judgement split
+"Thai (incl. Thai Nea, Thai Pho)",LAO,msea.phu_tai,0.3,low,judgement split
+"Thai (incl. Thai Nea, Thai Pho)",LAO,msea.dai.tai_nuea,0.1,low,judgement split
+"Thai (incl. Thai Nea, Thai Pho)",VNM,msea.tai_dam,1,high,
+Tharu,*,dsa.tharu,1,high,
+Tibetan-speaking peoples of Bhutan,BTN,tbu.ngalop,1,medium,
+Tibetan-speaking peoples of Bhutan,IND,tbu.monpa,1,low,Tawang border sliver
+Tibetans,*,tbu.tibetan,1,high,
+Tippera,*,tbu.tripuri,1,high,
+Tirahi,*,sas.other,1,low,near-extinct Dardic group; below leaf threshold
+Tofalar,*,tms.other,1,medium,"below leaf threshold; Other Turkic, Mongolic and Siberian"
+Torgut,*,tms.mongol.torguud,1,high,
+Tuchia,*,tbu.tujia,1,high,
+Tujen,*,tms.monguor,1,high,
+Tulu,*,dsa.tulu,1,high,
+Tulung,*,tbu.derung,1,high,
+Tung,*,msea.dong,1,high,
+Tunghsiang,*,tms.dongxiang,1,high,
+Turkmens,AFG,tms.turkmen,1,high,
+Turkmens,IRN,tms.turkmen,1,high,
+Turkmens,RUS,tms.turkmen,1,high,
+Turkmens,TKM,tms.turkmen,1,high,
+Turkmens,UZB,tms.turkmen,1,high,
+Tuvinians,*,tms.tuvan,1,high,
+Udeghe,*,tms.udege,1,high,
+Uighurs,*,tms.uyghur,1,high,
+Uriankhai of former Shabinsky area,*,tms.tuvan,1,low,Tuvan-speaking reindeer herders (Dukha) of Khovsgol
+Uriankhai-Monchak,*,tms.tuvan,1,low,Monchak are Tuvan-origin
+Uzbeks,*,tms.uzbek,1,high,
+Vankieu,*,msea.bru,0.85,low,Ruc and May are Chứt; judgement split
+Vankieu,*,msea.chut,0.15,low,Ruc and May are Chứt; judgement split
+Ve,*,msea.gie_trieng,1,high,
+Veddas,*,dsa.vedda,1,high,
+Vietnamese,*,msea.viet,1,high,
+Wa,*,msea.wa,1,high,
+Yakuts,*,tms.sakha,1,high,
+Yao,*,msea.yao,1,high,
+Yi,*,tbu.yi,1,high,
+Yuang,*,msea.northern_thai,1,medium,Yuan (Nyouan) of Laos = Tai Yuan
+Yukaghirs,*,tms.yukaghir,1,high,
+Zakhchins,*,tms.mongol.zakhchin,1,high,

@@ -1,0 +1,602 @@
+iso3,epr_group,gwgroupid,group_id,share,confidence,note
+AFG,Hazara,70007000,tms.hazara,1,high,
+AFG,Nuristani,70008000,sas.nuristani,1,medium,Nuristani placed under sas.dardic (CONTESTED)
+AFG,Turkmen,70015000,tms.turkmen,1,high,
+AFG,Uzbeks,70016000,tms.uzbek,1,high,
+AUS,Asians,90002000,eas.han.unspecified,0.4,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,sas.indian_unspecified,0.22,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,msea.viet,0.09,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,sas.sri_lankan_unspecified,0.04,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,eas.korean_people,0.03,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,sas.nepalese_unspecified,0.03,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,sas.pakistani_unspecified,0.02,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,msea.thai,0.02,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,eas.japanese,0.02,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+AUS,Asians,90002000,msea.khmer,0.01,low,PARTIAL (sum 0.88): Filipino and Indonesian (~0.12) left to aun; approx. 2021 census ancestry
+BGD,Bengali Hindus,77101000,sas.bengali,1,high,
+BGD,Bengali Muslims,77102000,sas.bengali,1,high,
+BGD,Tribal-Buddhists,77103000,tbu.chakma,0.4896,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.marma,0.228,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.tripuri,0.1581,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.mru,0.0527,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.tanchangya,0.0456,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.bawm,0.0132,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.other_kuki_chin_naga,0.0061,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.khumi,0.0037,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Tribal-Buddhists,77103000,tbu.kadu,0.003,low,Chittagong Hill Tracts peoples; split by approx. 2022 census counts
+BGD,Biharis (Urdu-Speaker),77104000,sas.urdu,1,high,
+BRN,Chinese,83504000,eas.han.unspecified,1,high,
+BTN,Ngalops (Drupka),76001010,tbu.ngalop,1,high,
+BTN,Sharchops,76001020,tbu.sharchop,1,high,
+BTN,Lhotsampa (Hindu Nepalese),76002000,sas.nepali,1,high,
+CHN,Bai,71001000,tbu.bai,1,high,
+CHN,Bouyei,71002000,msea.bouyei,1,high,
+CHN,Chinese (Han),71003000,eas.han.unspecified,1,high,
+CHN,Dong,71004000,msea.dong,1,high,
+CHN,Hui (proper),71005100,eas.hui,1,high,
+CHN,Dongxiang,71005300,tms.dongxiang,1,high,
+CHN,Kirghiz,71005400,tms.kyrgyz,1,high,
+CHN,Salar,71005500,tms.salar,1,high,
+CHN,Koreans,71006000,eas.korean_people,1,high,
+CHN,Manchu,71007000,tms.manchu,1,high,
+CHN,Miao,71008000,msea.hmong,1,high,
+CHN,Mongolians,71009000,tms.mongol.unspecified,1,high,
+CHN,Tibetans,71010000,tbu.tibetan,1,high,
+CHN,Yao,71011000,msea.yao,1,high,
+CHN,Yi,71012000,tbu.yi,1,high,
+CHN,Zhuang,71013000,msea.zhuang,1,high,
+CHN,Dai,71014000,msea.dai.unspecified,1,high,
+CHN,Daur,71015000,tms.daur,1,high,
+CHN,Hani,71016000,tbu.hani.unspecified,1,high,
+CHN,Jingpo,71017000,tbu.kachin,1,high,
+CHN,Lahu,71018000,tbu.lahu,1,high,
+CHN,Li,71019000,msea.li,1,high,
+CHN,Lisu,71020000,tbu.lisu,1,high,
+CHN,Mulam,71021000,msea.mulam,1,high,
+CHN,Naxi,71022000,tbu.naxi,1,high,
+CHN,Qiang,71023000,tbu.qiang,1,high,
+CHN,She,71024000,msea.she,1,high,
+CHN,Shui,71025000,msea.sui,1,high,
+CHN,Tu,71026000,tms.monguor,1,high,
+CHN,Tujia,71027000,tbu.tujia,1,high,
+CHN,Wa,71028000,msea.wa,1,high,
+CHN,Gelao,71030000,msea.gelao,1,high,
+CHN,Xibe,71032000,tms.xibe,1,high,
+CHN,Blang,71033000,msea.blang,1,high,
+CHN,Maonan,71034000,msea.maonan,1,high,
+CHN,Kazakh,71035000,tms.kazakh,1,high,
+CHN,Uyghur,71036000,tms.uyghur,1,high,
+FJI,Indians,95002000,sas.indo_fijian,1,high,
+GBR,Asians,20003000,sas.punjabi,0.38,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,sas.gujarati,0.15,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,sas.pahari_pothwari,0.12,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,sas.sylheti,0.12,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,sas.indian_unspecified,0.1,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,sas.urdu,0.05,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,dsa.tamil,0.05,low,South Asians of the UK; judgement split from census ethnic group and language data
+GBR,Asians,20003000,sas.bengali,0.03,low,South Asians of the UK; judgement split from census ethnic group and language data
+GUY,Indo-Guyanese,11001000,sas.indo_caribbean,1,high,
+IDN,Chinese (Han),85005000,eas.han.unspecified,1,high,
+IND,Assamese (non-SC/ST/OBCs),75001000,sas.assamese,1,high,
+IND,Bengali (non-SC/ST/OBCs),75002000,sas.bengali,1,high,
+IND,Bodo,75003000,tbu.bodo,1,high,
+IND,Gujarati (non-SC/ST),75004000,sas.gujarati,1,high,
+IND,Hindi (Non SC/ST OBCs),75005000,sas.hindi,0.6279,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.bhojpuri,0.0986,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.rajasthani,0.0503,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.chhattisgarhi,0.0316,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.magahi,0.0248,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.haryanvi,0.0191,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.khortha,0.0156,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.marwari,0.0152,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.malvi,0.0121,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.nagpuri,0.0113,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.bundeli,0.0109,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.lambadi,0.0088,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.mewari,0.0082,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.other,0.0078,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.awadhi,0.0076,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.himachali,0.0066,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.harauti,0.0057,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.bagheli,0.0051,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.garhwali,0.0049,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.nimadi,0.0045,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.kumaoni,0.0041,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.surgujia,0.0033,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.bagri,0.0033,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.braj,0.0031,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.dhundhari,0.0029,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.gujjar,0.0023,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.mewati,0.0016,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.surjapuri,0.0012,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.kurmali,0.0011,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Hindi (Non SC/ST OBCs),75005000,sas.panchpargania,0.0005,low,split by approx. 2011 Hindi-group detailed mother tongues
+IND,Kashmiri Muslims,75006000,sas.kashmiri,1,high,
+IND,Indigenous Tripuri,75007000,tbu.tripuri,0.8,low,Tripura's STs; judgement split
+IND,Indigenous Tripuri,75007000,tbu.reang,0.16,low,Tripura's STs; judgement split
+IND,Indigenous Tripuri,75007000,tbu.jamatia,0.04,low,Tripura's STs; judgement split
+IND,Kannada (non-SC/ST),75008000,dsa.kannadiga,1,high,
+IND,Malyalam (non-SC/ST),75009000,dsa.malayali,1,high,
+IND,Manipuri,75010000,tbu.meitei,1,high,
+IND,Marathi (non-SC/ST),75011000,sas.marathi,1,high,
+IND,Mizo,75012000,tbu.mizo,1,high,
+IND,Other Muslims,75013000,sas.urdu,0.3222,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.hindi,0.2219,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.bengali,0.2029,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,dsa.malayali,0.0564,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.bhojpuri,0.0317,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.marathi,0.0254,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.gujarati,0.0254,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,dsa.tamil,0.0254,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.assamese,0.019,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.other,0.019,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,dsa.kannadiga,0.0127,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.maithili,0.0127,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,dsa.telugu,0.0127,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,sas.punjabi,0.0063,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Other Muslims,75013000,dsa.beary,0.0063,low,religion does not split a group; split by approx. mother tongue of India's Muslims
+IND,Naga,75014000,tbu.naga.unspecified,1,high,
+IND,Oriya (non-SC/ST),75015000,sas.odia,1,high,
+IND,Other Backward Classes/Castes,75016000,sas.hindi,0.2951,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.bengali,0.089,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.marathi,0.076,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,dsa.telugu,0.0743,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,dsa.tamil,0.0632,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.gujarati,0.0508,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.bhojpuri,0.0463,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,dsa.kannadiga,0.04,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.odia,0.0343,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,dsa.malayali,0.0319,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.punjabi,0.0303,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.rajasthani,0.0236,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.chhattisgarhi,0.0148,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.assamese,0.014,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.maithili,0.0125,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.magahi,0.0116,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.haryanvi,0.009,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.khortha,0.0073,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.marwari,0.0071,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.malvi,0.0057,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.nagpuri,0.0053,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.bundeli,0.0051,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.lambadi,0.0041,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.mewari,0.0038,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.other,0.0037,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.awadhi,0.0036,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.himachali,0.0031,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.harauti,0.0027,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.nepali,0.0027,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.sindhi,0.0026,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.bagheli,0.0024,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.dogri,0.0024,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.garhwali,0.0023,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.nimadi,0.0021,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.konkani,0.0021,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.kumaoni,0.0019,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.khandeshi,0.0017,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.surgujia,0.0016,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.bagri,0.0016,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,dsa.tulu,0.0016,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.braj,0.0015,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.dhundhari,0.0014,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.gujjar,0.0011,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.kutchi,0.0009,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.mewati,0.0007,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.surjapuri,0.0005,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.kurmali,0.0005,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Other Backward Classes/Castes,75016000,sas.panchpargania,0.0002,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Punjabi-Sikhs (non-SC/ST/OBCs),75017000,sas.punjabi,1,high,
+IND,Tamil (non-SC/ST/OBCs),75019000,dsa.tamil,1,high,
+IND,Telugu (Non SC/ST/OBCs),75020000,dsa.telugu,1,high,
+IND,Scheduled Castes,75021000,sas.hindi,0.2951,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.bengali,0.089,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.marathi,0.076,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,dsa.telugu,0.0743,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,dsa.tamil,0.0632,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.gujarati,0.0508,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.bhojpuri,0.0463,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,dsa.kannadiga,0.04,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.odia,0.0343,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,dsa.malayali,0.0319,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.punjabi,0.0303,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.rajasthani,0.0236,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.chhattisgarhi,0.0148,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.assamese,0.014,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.maithili,0.0125,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.magahi,0.0116,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.haryanvi,0.009,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.khortha,0.0073,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.marwari,0.0071,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.malvi,0.0057,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.nagpuri,0.0053,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.bundeli,0.0051,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.lambadi,0.0041,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.mewari,0.0038,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.other,0.0037,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.awadhi,0.0036,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.himachali,0.0031,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.harauti,0.0027,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.nepali,0.0027,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.sindhi,0.0026,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.bagheli,0.0024,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.dogri,0.0024,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.garhwali,0.0023,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.nimadi,0.0021,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.konkani,0.0021,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.kumaoni,0.0019,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.khandeshi,0.0017,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.surgujia,0.0016,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.bagri,0.0016,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,dsa.tulu,0.0016,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.braj,0.0015,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.dhundhari,0.0014,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.gujjar,0.0011,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.kutchi,0.0009,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.mewati,0.0007,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.surjapuri,0.0005,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.kurmali,0.0005,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Castes,75021000,sas.panchpargania,0.0002,low,caste not modelled; split by approx. 2011 national mother-tongue shares
+IND,Scheduled Tribes,75022000,dsa.bhil,0.2105,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.gond,0.1636,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.santal,0.0812,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.mina,0.0529,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.oraon,0.0455,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,sas.lambadi,0.0295,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.munda_people,0.0271,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.other_adivasi_other,0.0246,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.khond,0.0197,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.mahadev_koli,0.0185,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,msea.khasi,0.0172,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kol,0.0148,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,sas.gujjar,0.0135,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.sora,0.0123,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.ho,0.0114,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.bhumij,0.0111,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.garo,0.0111,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kawar,0.0111,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.warli,0.0098,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.bhuiya,0.0098,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kokna,0.009,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.korku,0.009,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.mising,0.0084,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.rathwa,0.008,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.dhodia,0.0076,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.dubla,0.0076,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.saharia,0.0076,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.koya,0.0074,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.yanadi,0.0074,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.thakar,0.007,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kharia,0.0062,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.yerukula,0.0062,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kharwar,0.0062,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.halba,0.0055,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.karbi,0.0053,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.baiga,0.005,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.paroja,0.0049,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.gamit,0.0047,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.tharu,0.0046,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.malayali_st,0.0044,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kisan,0.0042,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.chaudhri,0.0037,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.rabha,0.0037,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.katkari,0.0036,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.mahali,0.0031,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.nyishi,0.0031,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.sonowal,0.0031,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.konda_dora,0.0028,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.thadou,0.0027,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.bathudi,0.0027,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.bhatra,0.0026,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kolam,0.0025,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.irula,0.0025,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.adi,0.0025,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,sas.gaddi,0.0022,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.tiwa,0.0022,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.pardhan,0.0018,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.lodha,0.0017,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.dimasa,0.0017,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.mal_paharia,0.0016,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.korwa,0.0016,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.bhutia,0.0014,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.hmar,0.0012,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.ladakhi,0.0012,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.gadaba,0.0012,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.kurumba,0.0012,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.paniya,0.0012,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.chero,0.0012,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,sas.jaunsari,0.0011,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.galo,0.001,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.hajong,0.0009,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.chenchu,0.0007,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.monpa,0.0007,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.paite,0.0007,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.tagin,0.0007,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.mishmi,0.0006,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,dsa.juang,0.0006,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.kinnaura,0.0006,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.lepcha,0.0005,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IND,Scheduled Tribes,75022000,tbu.apatani,0.0005,low,"split by approx. 2011 ST populations, excluding NE groups EPR lists separately"
+IRN,Turkmen,63010000,tms.turkmen,1,high,
+JPN,Ainu,74001000,eas.ainu,1,high,
+JPN,Burakumin,74002000,eas.japanese,1,medium,"caste-like status group, not modelled"
+JPN,Japanese,74003000,eas.japanese,1,high,
+JPN,Okinawans,74005000,eas.ryukyuan,1,high,
+JPN,Koreans,74006000,eas.korean_people,1,high,
+KAZ,Kazakhs,70502000,tms.kazakh,1,high,
+KAZ,Tatars,70504000,tms.tatar.unspecified,1,high,
+KAZ,Uighur,70505000,tms.uyghur,1,high,
+KAZ,Uzbeks,70507000,tms.uzbek,1,high,
+KGZ,Kyrgyz,70301000,tms.kyrgyz,1,high,
+KGZ,Uyghur,70304000,tms.uyghur,1,high,
+KGZ,Uzbeks,70305000,tms.uzbek,1,high,
+KHM,Chinese,81102000,eas.han.unspecified,1,high,
+KHM,Khmer,81103000,msea.khmer,1,high,
+KHM,Vietnamese,81104000,msea.viet,1,high,
+KHM,Khmer Loeu (various indigenous minorities),81105000,msea.mnong,0.22,low,"PARTIAL (sum 0.85): remaining 0.15 is Jarai (aun.chamic, mapped by the Austronesian crosswalk); approx. 2019 census mother tongues"
+KHM,Khmer Loeu (various indigenous minorities),81105000,msea.kuy,0.22,low,"PARTIAL (sum 0.85): remaining 0.15 is Jarai (aun.chamic, mapped by the Austronesian crosswalk); approx. 2019 census mother tongues"
+KHM,Khmer Loeu (various indigenous minorities),81105000,msea.tampuan,0.18,low,"PARTIAL (sum 0.85): remaining 0.15 is Jarai (aun.chamic, mapped by the Austronesian crosswalk); approx. 2019 census mother tongues"
+KHM,Khmer Loeu (various indigenous minorities),81105000,msea.kreung,0.135,low,"PARTIAL (sum 0.85): remaining 0.15 is Jarai (aun.chamic, mapped by the Austronesian crosswalk); approx. 2019 census mother tongues"
+KHM,Khmer Loeu (various indigenous minorities),81105000,msea.brao,0.06,low,"PARTIAL (sum 0.85): remaining 0.15 is Jarai (aun.chamic, mapped by the Austronesian crosswalk); approx. 2019 census mother tongues"
+KHM,Khmer Loeu (various indigenous minorities),81105000,msea.stieng,0.035,low,"PARTIAL (sum 0.85): remaining 0.15 is Jarai (aun.chamic, mapped by the Austronesian crosswalk); approx. 2019 census mother tongues"
+KHM,Thai-Lao,81107000,msea.lao,0.7,low,Lao of Stung Treng and Thai of Koh Kong; judgement split
+KHM,Thai-Lao,81107000,msea.thai,0.3,low,Lao of Stung Treng and Thai of Koh Kong; judgement split
+KOR,Koreans,73201000,eas.korean_people,1,high,
+LAO,Hmong,81201000,msea.hmong,1,high,
+LAO,Khmou,81202000,msea.khmu,1,high,
+LAO,Lao (incl. Phuan),81203000,msea.lao,1,high,
+LAO,Lao Sung (excl. Hmong),81204000,tbu.hani.akha,0.491,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,tbu.phunoy,0.1694,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,msea.yao,0.139,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,tbu.lahu,0.0825,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,eas.han.unspecified,0.0521,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,msea.lanten,0.0391,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,tbu.sila,0.013,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,tbu.yi,0.0087,low,split by approx. 2015 census group counts
+LAO,Lao Sung (excl. Hmong),81204000,tbu.hani.hani,0.0052,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.bru,0.2637,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.katang,0.189,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.gie_trieng,0.0656,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.ta_oi,0.0643,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.kuy,0.0604,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.prai,0.0394,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.phong,0.0394,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.other_austroasiatic,0.0394,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.katu,0.0367,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.brao,0.0354,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.alak,0.0341,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.oy,0.0328,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.lamet,0.0302,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.pacoh,0.0289,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.kriang,0.0197,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.xinh_mun,0.0118,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.khmer,0.0079,low,split by approx. 2015 census group counts
+LAO,Lao Thoeng (excl. Khmou),81205000,msea.sedang,0.0013,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.phu_tai,0.3611,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.tai_dam,0.3344,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.dai.tai_lue,0.2086,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.northern_thai,0.0513,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.dai.tai_nuea,0.0281,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.giay,0.0099,low,split by approx. 2015 census group counts
+LAO,Lao Tai,81209000,msea.other,0.0066,low,split by approx. 2015 census group counts
+LKA,Indian Tamils,78001000,dsa.malaiyaha_tamil,1,high,
+LKA,Moors (Muslims),78002000,dsa.sri_lankan_moor,1,high,
+LKA,Sinhalese,78003000,sas.sinhalese,1,high,
+LKA,Sri Lankan Tamils,78004000,dsa.sri_lankan_tamil,1,high,
+MDV,Divehis,78101000,sas.dhivehi,1,high,
+MMR,Bamar (Barman),77501000,tbu.bamar,1,high,
+MMR,Buddhist Arakanese,77502000,tbu.rakhine,1,high,
+MMR,Chinese,77503000,eas.han.unspecified,1,high,
+MMR,Indians,77504000,sas.indian_unspecified,1,medium,
+MMR,Kachins,77505000,tbu.kachin,1,high,
+MMR,Kayin (Karens),77506000,tbu.karen,1,high,
+MMR,Mons,77507000,msea.mon,1,high,
+MMR,Muslim Arakanese,77508000,sas.rohingya,1,medium,EPR's label; the group's own name is Rohingya (rule 9); Kaman Muslims not separable
+MMR,Shan,77509000,msea.shan,1,high,
+MMR,Wa,77510000,msea.wa,1,high,
+MMR,Zomis (Chins),77511000,tbu.chin,1,high,
+MMR,Karenni (Red Karens),77512000,tbu.kayah,1,high,
+MNG,Kazakh,71202000,tms.kazakh,1,high,
+MNG,Mongols,71203000,tms.mongol.khalkh,0.858,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.dorvod,0.0287,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.bayad,0.0224,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.buryat,0.0178,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.zakhchin,0.013,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.dariganga,0.0108,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.uriankhai,0.0106,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.darkhad,0.0085,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.oold,0.0061,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.khotgoid,0.0061,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.torguud,0.0056,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.khoton,0.0045,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.myangad,0.0026,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.tuvan,0.0021,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.barga,0.0012,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.uzemchin,0.001,medium,split by 2010 census yastan
+MNG,Mongols,71203000,tms.mongol.other,0.001,medium,split by 2010 census yastan
+MUS,Hindi-speaking Hindus,59001100,sas.indo_mauritian,1,high,
+MUS,Marathis,59001200,sas.indo_mauritian,1,high,
+MUS,Tamils and Telugus,59001300,sas.indo_mauritian,1,high,
+MUS,Muslims,59002000,sas.indo_mauritian,1,high,
+MYS,Chinese,82001000,eas.han.hokkien,0.28,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.hakka,0.25,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.cantonese,0.2,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.teochew,0.15,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.hainanese,0.06,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.foochow,0.04,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.kwongsai,0.01,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.henghua,0.005,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.hokchia,0.003,medium,split by approx. 2000 census dialect groups
+MYS,Chinese,82001000,eas.han.other,0.002,medium,split by approx. 2000 census dialect groups
+MYS,East Indians,82003000,dsa.tamil,0.86,medium,split by approx. census Indian sub-groups
+MYS,East Indians,82003000,sas.punjabi,0.04,medium,split by approx. census Indian sub-groups
+MYS,East Indians,82003000,sas.indian_unspecified,0.04,medium,split by approx. census Indian sub-groups
+MYS,East Indians,82003000,dsa.telugu,0.03,medium,split by approx. census Indian sub-groups
+MYS,East Indians,82003000,dsa.malayali,0.03,medium,split by approx. census Indian sub-groups
+NPL,Caste Hill Hindu Elite,79001000,sas.nepali,1,medium,"Chhetri, Bahun, Thakuri, Sanyasi: castes not modelled"
+NPL,Adibasi Janajati,79002000,tbu.magar,0.2416,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.tharu,0.2234,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.tamang,0.1973,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.rai,0.0784,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.gurung,0.0669,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.limbu,0.0496,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.kumal,0.0156,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.bhujel,0.0153,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,sas.rajbanshi,0.0149,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.sherpa,0.0146,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.majhi,0.0109,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.danuwar,0.0109,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.chepang,0.0088,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.sunuwar,0.0071,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.santal,0.0065,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.oraon,0.0048,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.gangai,0.0048,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.thami,0.0037,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.yakkha,0.0031,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.dhimal,0.0027,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.other_tibetic,0.0027,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.tajpuriya,0.0024,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.darai,0.002,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.thakali,0.0017,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.other_adivasi_other,0.0017,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.bote,0.0014,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.hyolmo,0.0014,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.chhantyal,0.0014,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.baram,0.001,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.bodo,0.0007,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.jirel,0.0007,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.raji,0.0007,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.dura,0.0007,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,dsa.kisan,0.0003,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Adibasi Janajati,79002000,tbu.lepcha,0.0003,low,split by approx. 2011 census caste/ethnicity shares
+NPL,Newars,79003000,tbu.newar,1,high,
+NPL,Dalits,79004000,sas.nepali,0.64,low,"caste not modelled; hill Dalits are Nepali-speaking, Madhesi Dalits split by language; approx. 2011 census"
+NPL,Dalits,79004000,sas.maithili,0.18,low,"caste not modelled; hill Dalits are Nepali-speaking, Madhesi Dalits split by language; approx. 2011 census"
+NPL,Dalits,79004000,sas.bhojpuri,0.11,low,"caste not modelled; hill Dalits are Nepali-speaking, Madhesi Dalits split by language; approx. 2011 census"
+NPL,Dalits,79004000,sas.bajjika,0.05,low,"caste not modelled; hill Dalits are Nepali-speaking, Madhesi Dalits split by language; approx. 2011 census"
+NPL,Dalits,79004000,sas.awadhi,0.02,low,"caste not modelled; hill Dalits are Nepali-speaking, Madhesi Dalits split by language; approx. 2011 census"
+NPL,Madhesi,79005000,sas.maithili,0.5,low,Madhesi castes split by Terai mother tongues; approx. 2011 census
+NPL,Madhesi,79005000,sas.bhojpuri,0.26,low,Madhesi castes split by Terai mother tongues; approx. 2011 census
+NPL,Madhesi,79005000,sas.bajjika,0.13,low,Madhesi castes split by Terai mother tongues; approx. 2011 census
+NPL,Madhesi,79005000,sas.awadhi,0.08,low,Madhesi castes split by Terai mother tongues; approx. 2011 census
+NPL,Madhesi,79005000,sas.hindi,0.03,low,Madhesi castes split by Terai mother tongues; approx. 2011 census
+NPL,Muslims,79006000,sas.urdu,0.6,low,religion does not split a group; split by mother tongue of Nepal's Muslims
+NPL,Muslims,79006000,sas.maithili,0.15,low,religion does not split a group; split by mother tongue of Nepal's Muslims
+NPL,Muslims,79006000,sas.bhojpuri,0.1,low,religion does not split a group; split by mother tongue of Nepal's Muslims
+NPL,Muslims,79006000,sas.awadhi,0.1,low,religion does not split a group; split by mother tongue of Nepal's Muslims
+NPL,Muslims,79006000,sas.bajjika,0.05,low,religion does not split a group; split by mother tongue of Nepal's Muslims
+NZL,Asians,92004000,eas.han.unspecified,0.36,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,sas.indian_unspecified,0.33,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,eas.korean_people,0.06,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,eas.japanese,0.03,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,sas.sri_lankan_unspecified,0.02,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,msea.viet,0.02,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,msea.thai,0.02,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+NZL,Asians,92004000,msea.khmer,0.01,low,PARTIAL (sum 0.85): Filipino and other Austronesian (~0.15) left to aun; approx. 2018 census
+PAK,Mohajirs,77003000,sas.urdu,1,high,
+PAK,Punjabi,77005000,sas.punjabi,0.7266,medium,EPR 'Punjabi' includes Saraiki and Hindko; split by 2017 census mother tongue
+PAK,Punjabi,77005000,sas.saraiki,0.2285,medium,EPR 'Punjabi' includes Saraiki and Hindko; split by 2017 census mother tongue
+PAK,Punjabi,77005000,sas.hindko,0.0449,medium,EPR 'Punjabi' includes Saraiki and Hindko; split by 2017 census mother tongue
+PAK,Sindhi,77006000,sas.sindhi,1,high,
+PAK,Ahmadis,77007000,sas.punjabi,0.8,low,religion does not split a group
+PAK,Ahmadis,77007000,sas.urdu,0.2,low,religion does not split a group
+PAK,Hindus,77008000,sas.sindhi,0.55,low,religion does not split a group; judgement split of Sindh's Hindus
+PAK,Hindus,77008000,dsa.kolhi,0.2,low,religion does not split a group; judgement split of Sindh's Hindus
+PAK,Hindus,77008000,dsa.bhil,0.15,low,religion does not split a group; judgement split of Sindh's Hindus
+PAK,Hindus,77008000,sas.marwari,0.05,low,religion does not split a group; judgement split of Sindh's Hindus
+PAK,Hindus,77008000,sas.kutchi,0.05,low,religion does not split a group; judgement split of Sindh's Hindus
+PAK,Christians,77009000,sas.punjabi,0.9,low,religion does not split a group
+PAK,Christians,77009000,sas.urdu,0.1,low,religion does not split a group
+PHL,Fil-Chinese,84004000,eas.han.unspecified,1,medium,mostly Hokkien but no count (rule 8)
+PRK,Koreans,73101000,eas.korean_people,1,high,
+RUS,Tatars,36503000,tms.tatar.unspecified,1,high,
+RUS,Chuvashes,36506000,tms.chuvash,1,high,
+RUS,Bashkirs,36507000,tms.bashkir,1,high,
+RUS,Kazakhs,36512000,tms.kazakh,1,high,
+RUS,Buryats,36532000,tms.buryat,1,high,
+RUS,Yakuts,36536000,tms.sakha,1,high,
+RUS,Koreans,36538000,eas.korean_people,1,high,
+RUS,Tuvinians,36539000,tms.tuvan,1,high,
+RUS,Altai,36547000,tms.altai.unspecified,1,high,
+RUS,Chukchi,36548000,tms.chukchi,1,high,
+RUS,Crimean Tatars,36549000,tms.crimean_tatar,1,high,
+RUS,Kalmyks,36553000,tms.kalmyk,1,high,
+RUS,Khakass,36557000,tms.khakas,1,high,
+SGP,Chinese,83001000,eas.han.hokkien,0.3992,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.teochew,0.1901,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.cantonese,0.1478,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.hakka,0.0839,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.other,0.0761,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.hainanese,0.0629,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.foochow,0.0193,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.henghua,0.0085,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.shanghainese,0.0071,high,split by 2020 census dialect groups
+SGP,Chinese,83001000,eas.han.hokchia,0.0051,high,split by 2020 census dialect groups
+SGP,Indians,83003000,dsa.tamil,0.54,medium,split by census Indian dialect groups; 'Other Indian' to unspecified
+SGP,Indians,83003000,sas.indian_unspecified,0.33,medium,split by census Indian dialect groups; 'Other Indian' to unspecified
+SGP,Indians,83003000,dsa.malayali,0.07,medium,split by census Indian dialect groups; 'Other Indian' to unspecified
+SGP,Indians,83003000,sas.punjabi,0.04,medium,split by census Indian dialect groups; 'Other Indian' to unspecified
+SGP,Indians,83003000,sas.gujarati,0.01,medium,split by census Indian dialect groups; 'Other Indian' to unspecified
+SGP,Indians,83003000,sas.sindhi,0.01,medium,split by census Indian dialect groups; 'Other Indian' to unspecified
+SUR,Chinese,11502000,eas.han.unspecified,1,high,
+SUR,East Indians,11503000,sas.indo_caribbean,1,high,
+THA,Shan,80002000,msea.shan,1,high,
+THA,Thai,80003000,msea.thai,0.4101,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.isan,0.332,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.northern_thai,0.1172,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.southern_thai,0.0879,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.khmer,0.0273,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.phu_tai,0.0098,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.kuy,0.0078,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.other,0.0059,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Thai,80003000,msea.mon,0.002,low,split by Ethnologue/Smalley language estimates; Thailand's census does not count ethnicity
+THA,Chinese,80004000,eas.han.unspecified,1,medium,mostly Teochew but no count (rule 8)
+THA,Hill Tribes,80005000,tbu.karen,0.4722,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,msea.hmong,0.166,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,tbu.lahu,0.1111,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,tbu.hani.akha,0.0744,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,msea.yao,0.0518,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,msea.prai,0.0485,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,tbu.lisu,0.041,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,msea.lawa,0.0237,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,msea.khmu,0.0108,medium,split by 2002 hill-tribe registry
+THA,Hill Tribes,80005000,msea.other_austroasiatic,0.0005,medium,split by 2002 hill-tribe registry
+TJK,Kyrgyz,70201000,tms.kyrgyz,1,high,
+TJK,Tatars,70204000,tms.tatar.unspecified,1,high,
+TJK,Uzbeks,70205000,tms.uzbek,1,high,
+TKM,Kazakhs,70111000,tms.kazakh,1,high,
+TKM,Turkmen,70113000,tms.turkmen,1,high,
+TKM,Uzbeks,70114000,tms.uzbek,1,high,
+TTO,East Indians,5201000,sas.indo_caribbean,1,high,
+TWN,Mainland Chinese,71302000,eas.han.waishengren,1,high,
+TWN,Taiwanese,71303000,eas.han.hokkien,0.82,medium,"Taiwanese = Hoklo + Hakka; split by survey shares (Hoklo ~70%, Hakka ~15% of population)"
+TWN,Taiwanese,71303000,eas.han.hakka,0.18,medium,"Taiwanese = Hoklo + Hakka; split by survey shares (Hoklo ~70%, Hakka ~15% of population)"
+UGA,Asians,50001000,sas.gujarati,0.6,low,judgement split of Ugandan Asians
+UGA,Asians,50001000,sas.indian_unspecified,0.25,low,judgement split of Ugandan Asians
+UGA,Asians,50001000,sas.punjabi,0.15,low,judgement split of Ugandan Asians
+USA,Asian Americans,204000,eas.han.unspecified,0.22,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,sas.indian_unspecified,0.21,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,msea.viet,0.1,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,eas.korean_people,0.09,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,eas.japanese,0.07,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,sas.pakistani_unspecified,0.03,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,msea.hmong,0.015,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,msea.khmer,0.015,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,eas.taiwanese,0.01,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,msea.laotian_unspecified,0.01,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,msea.thai,0.01,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,sas.bangladeshi_unspecified,0.01,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,sas.nepalese_unspecified,0.01,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+USA,Asian Americans,204000,tbu.burmese_unspecified,0.01,low,"PARTIAL (sum 0.81): Filipino, Indonesian and other Austronesian (~0.19) left to aun; approx. ACS 2019 detailed Asian groups"
+UZB,Karakalpak,70401000,tms.karakalpak,1,high,
+UZB,Uzbeks,70406000,tms.uzbek,1,high,
+VNM,Hoa (Chinese),81601000,eas.han.unspecified,1,high,
+VNM,Kinh (Vietnamese),81602000,msea.viet,1,high,
+VNM,Dao,81603000,msea.yao,1,high,
+VNM,Hmong,81611000,msea.hmong,1,high,
+VNM,Khmer,81613000,msea.khmer,1,high,
+VNM,Muong,81615000,msea.muong,1,high,
+VNM,Nung,81616000,msea.nung,1,high,
+VNM,Tay,81617000,msea.tay,1,high,
+VNM,Thai,81618000,msea.tai_dam,1,high,
+ZAF,Asians,56002000,sas.south_african_indian,0.97,medium,Chinese South Africans ~3% of 'Asian'
+ZAF,Asians,56002000,eas.han.unspecified,0.03,medium,Chinese South Africans ~3% of 'Asian'

@@ -1,0 +1,3704 @@
+# L3/L4 seed for waf (milestone 2). Generated from compact tables; edit here or regenerate.
+- id: waf.wolof
+  name: Wolof
+  level: 3
+  parent: waf.atlantic
+  endonym: Wolof
+  alt_names:
+  - Ouolof
+  - Jolof
+  - Lebou
+  - Lebu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Senegal, Gambia, Mauritania. Lebu are a Wolof sub-group and are not counted separately.
+- id: waf.fula
+  name: Fula
+  level: 3
+  parent: waf.atlantic
+  endonym: Fulɓe
+  alt_names:
+  - Fulani
+  - Peul
+  - Peulh
+  - Fulbe
+  - Pullo
+  - Pulaar
+  - Fellata
+  - Bororo
+  - Wodaabe
+  - Mbororo
+  - Fulfulde
+  - Fula/Lorobo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Spread across the Sahel from Senegal to Sudan. CONTESTED (brief): placed in West African by homeland. Where a source
+    reports ''Haalpulaar'' without separating Toucouleur, map to this leaf.'
+- id: waf.toucouleur
+  name: Toucouleur
+  level: 3
+  parent: waf.atlantic
+  endonym: Haalpulaar'en
+  alt_names:
+  - Tukulor
+  - Tukulur
+  - Tokolor
+  - Futanke
+  - Haalpulaar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Pulaar-speaking people of the Futa Toro (Senegal river valley); counted apart from Fula in some Senegalese, Gambian
+    and Mauritanian lists.
+- id: waf.serer
+  name: Serer
+  level: 3
+  parent: waf.atlantic
+  endonym: Seereer
+  alt_names:
+  - Sereer
+  - Serere
+  - Sérère
+  - Serer-Sine
+  - Ndut
+  - Safen
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.jola
+  name: Jola
+  level: 3
+  parent: waf.atlantic
+  endonym: Joola
+  alt_names:
+  - Diola
+  - Djola
+  - Jola-Fonyi
+  - Karoninka
+  - Felupe
+  - Floup
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gambia census 'Jola/Karoninka'.
+- id: waf.balanta
+  name: Balanta
+  level: 3
+  parent: waf.atlantic
+  endonym: Bɐlɐntɐ
+  alt_names:
+  - Balante
+  - Brassa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Guinea-Bissau.
+- id: waf.manjak
+  name: Manjak
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Manjaco
+  - Mandjak
+  - Manjaku
+  - Manjago
+  - Mandyak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.mancanha
+  name: Mancanha
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Mankanya
+  - Brame
+  - Bola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea-Bissau census category.
+- id: waf.papel
+  name: Papel
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Pepel
+  - Papei
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea-Bissau census category.
+- id: waf.bijago
+  name: Bijagó
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Bissagos
+  - Bijogo
+  - Bidyogo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea-Bissau census category.
+- id: waf.biafada
+  name: Biafada
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Beafada
+  - Biafar
+  - Bidyola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea-Bissau census category.
+- id: waf.nalu
+  name: Nalu
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Nalou
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea and Guinea-Bissau.
+- id: waf.tenda
+  name: Tenda
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Bassari
+  - Konyagi
+  - Coniagui
+  - Badyara
+  - Pajadinca
+  - Bedik
+  - Tanda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small related peoples of the Senegal–Guinea–Guinea-Bissau border kept together as in GREG; no source counts them
+    apart.
+- id: waf.temne
+  name: Temne
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Timne
+  - Themne
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category.
+- id: waf.limba
+  name: Limba
+  level: 3
+  parent: waf.atlantic
+  endonym: Yimbe
+  alt_names:
+  - Yimba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category.
+- id: waf.sherbro
+  name: Sherbro
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Bullom
+  - Sherbro-Bullom
+  - Mampa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category.
+- id: waf.krim
+  name: Krim
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Kim
+  - Kittim
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category (small).
+- id: waf.kissi
+  name: Kissi
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Kisi
+  - Gizi
+  - Kissien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea, Sierra Leone, Liberia (Liberia census category).
+- id: waf.gola
+  name: Gola
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Gula (Liberia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category; also Sierra Leone.
+- id: waf.baga
+  name: Baga
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Baga Sitemu
+  - Baga Fore
+  - Landuma
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Coastal Guinea. Landuma included.
+- id: waf.other_atlantic
+  name: Other Atlantic peoples
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names:
+  - Bainuk
+  - Banyun
+  - Mansoanka
+  - Kasanga
+  - Kobiana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller Atlantic-speaking peoples below the leaf threshold.
+- id: waf.bambara
+  name: Bamanan
+  level: 3
+  parent: waf.mande
+  endonym: Bamanankaw
+  alt_names:
+  - Bambara
+  - Bamana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Mali.
+- id: waf.malinke
+  name: Maninka
+  level: 3
+  parent: waf.mande
+  endonym: Maninka
+  alt_names:
+  - Malinke
+  - Malinké
+  - Mandingo (Liberia, Sierra Leone)
+  - Konyanka
+  - Wasulunka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea, Mali, Côte d'Ivoire, Liberia, Sierra Leone. Liberia and Sierra Leone census 'Mandingo' maps here.
+- id: waf.mandinka
+  name: Mandinka
+  level: 3
+  parent: waf.mande
+  endonym: Mandinkoolu
+  alt_names:
+  - Mandingo
+  - Mandingue
+  - Socé
+  - Jahanka
+  - Jakhanke
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gambia, Senegal, Guinea-Bissau. Gambia census 'Mandinka/Jahanka'.
+- id: waf.dyula
+  name: Dyula
+  level: 3
+  parent: waf.mande
+  endonym: Julakan
+  alt_names:
+  - Jula
+  - Dioula
+  - Wangara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire, Burkina Faso, Ghana.
+- id: waf.soninke
+  name: Soninke
+  level: 3
+  parent: waf.mande
+  endonym: Sooninko
+  alt_names:
+  - Sarakole
+  - Sarakolé
+  - Serahuli
+  - Serahuleh
+  - Marka (Mali)
+  - Maraka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mali, Senegal, Mauritania, Gambia.
+- id: waf.marka
+  name: Marka-Dafing
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Dafing
+  - Meka
+  - Marka (Burkina Faso)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso; related to Soninke but counted separately there.
+- id: waf.khassonke
+  name: Khassonké
+  level: 3
+  parent: waf.mande
+  endonym: Xasonka
+  alt_names:
+  - Kassonké
+  - Khasonke
+  - Xasonke
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Western Mali.
+- id: waf.bozo
+  name: Bozo
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Sorogama
+  - Tieyaxo
+  - Sorko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Fishing people of the inner Niger delta, Mali.
+- id: waf.susu
+  name: Susu
+  level: 3
+  parent: waf.mande
+  endonym: Sosoxi
+  alt_names:
+  - Soussou
+  - Sosso
+  - Soso
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea, Sierra Leone (census category).
+- id: waf.jalonke
+  name: Yalunka
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Dialonké
+  - Jallonke
+  - Djallonke
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guinea, Sierra Leone (census category), Mali.
+- id: waf.kuranko
+  name: Kuranko
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Koranko
+  - Kouranko
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category.
+- id: waf.mende
+  name: Mende
+  level: 3
+  parent: waf.mande
+  endonym: Mɛnde
+  alt_names:
+  - Mendi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone, Liberia (both census categories).
+- id: waf.loko
+  name: Loko
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Landogo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category.
+- id: waf.vai
+  name: Vai
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Vei
+  - Vy
+  - Gallinas
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia and Sierra Leone census category.
+- id: waf.kono
+  name: Kono
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Konnoh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sierra Leone census category.
+- id: waf.kpelle
+  name: Kpelle
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Guerzé
+  - Kpese
+  - Gbese
+  - Pessy
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Liberia; Guinea.
+- id: waf.loma
+  name: Loma
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Toma
+  - Lorma
+  - Looma
+  - Buzi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census 'Lorma'; Guinea 'Toma'.
+- id: waf.gbandi
+  name: Gbandi
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Bandi
+  - Gbande
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category.
+- id: waf.dan
+  name: Dan
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Gio
+  - Yacouba
+  - Yakuba
+  - Ya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census 'Gio'; Côte d'Ivoire 'Yacouba'.
+- id: waf.mano
+  name: Mano
+  level: 3
+  parent: waf.mande
+  endonym: Maa
+  alt_names:
+  - Mah
+  - Mawe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category; Guinea.
+- id: waf.guro
+  name: Guro
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Gouro
+  - Kweni
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire.
+- id: waf.samo
+  name: Samo
+  level: 3
+  parent: waf.mande
+  endonym: San
+  alt_names:
+  - Sanu
+  - Sane
+  - San (Burkina Faso)
+  - Matya
+  - Maka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso and Mali. Their own name is San; the node is named Samo to avoid confusion with the San of southern
+    Africa.
+- id: waf.bissa
+  name: Bissa
+  level: 3
+  parent: waf.mande
+  endonym: Bisa
+  alt_names:
+  - Busansi
+  - Busanga
+  - Bisa (Burkina Faso)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso and Ghana (Busanga in the Ghana census).
+- id: waf.busa
+  name: Busa
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Boko
+  - Bokobaru
+  - Busa-Bisã
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin and Nigeria (Borgu).
+- id: waf.bobo
+  name: Bobo
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Bobo-Madaré
+  - Bobo-Fing
+  - Bobo Madare
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mande-speaking Bobo of Burkina Faso and Mali (distinct from the Gur-speaking Bwa, 'Bobo-Oulé').
+- id: waf.other_mande
+  name: Other Mande peoples
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names:
+  - Ligbi
+  - Numu
+  - Toura
+  - Gban
+  - Gagou
+  - Yaouré
+  - Wan
+  - Mwan
+  - Jowulu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller Mande-speaking peoples.
+- id: waf.mossi
+  name: Mossi
+  level: 3
+  parent: waf.gur
+  endonym: Moose
+  alt_names:
+  - Mossé
+  - Moaga
+  - Mooré
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Burkina Faso.
+- id: waf.dagomba
+  name: Dagomba
+  level: 3
+  parent: waf.gur
+  endonym: Dagbamba
+  alt_names:
+  - Dagbani
+  - Dagbon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Mole-Dagbani).
+- id: waf.mamprusi
+  name: Mamprusi
+  level: 3
+  parent: waf.gur
+  endonym: Mampruli
+  alt_names:
+  - Mamprussi
+  - Manprusi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Mole-Dagbani).
+- id: waf.nanumba
+  name: Nanumba
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Nanun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Mole-Dagbani).
+- id: waf.frafra
+  name: Frafra
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Gurune
+  - Gurensi
+  - Nankani
+  - Nankansi
+  - Nankanse
+  - Talensi
+  - Nabdam
+  - Nabt
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census Mole-Dagbani sub-groups Nankansi/Gurensi, Talensi and Nabdam, usually called Frafra together.
+- id: waf.kusasi
+  name: Kusasi
+  level: 3
+  parent: waf.gur
+  endonym: Kusaas
+  alt_names:
+  - Kusaal
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Mole-Dagbani).
+- id: waf.builsa
+  name: Builsa
+  level: 3
+  parent: waf.gur
+  endonym: Bulsa
+  alt_names:
+  - Buli
+  - Kanjaga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Mole-Dagbani).
+- id: waf.dagaba
+  name: Dagaaba
+  level: 3
+  parent: waf.gur
+  endonym: Dagaaba
+  alt_names:
+  - Dagara
+  - Dagari
+  - Dagaare
+  - Dagarti
+  - Dagarte
+  - Birifor
+  - Lobi-Dagarti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana and Burkina Faso. Birifor included.
+- id: waf.wala
+  name: Wala
+  level: 3
+  parent: waf.gur
+  endonym: Waala
+  alt_names:
+  - Wali
+  - Walba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Mole-Dagbani).
+- id: waf.sisaala
+  name: Sisaala
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Sissala
+  - Sisala
+  - Isaalung
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Grusi) and Burkina Faso.
+- id: waf.gurunsi
+  name: Gurunsi
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Grusi
+  - Gourounsi
+  - Kasena
+  - Kassena
+  - Nuna
+  - Nunuma
+  - Lyele
+  - Lela
+  - Ko
+  - Winiama
+  - Vagla
+  - Tampulma
+  - Mo
+  - Deg
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso and Ghana. Ghana census 'Grusi' sub-groups other than Sisaala map here.
+- id: waf.kurumba
+  name: Kurumba
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Fulse
+  - Koromba
+  - Kouroumba
+  - Akurumfe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Northern Burkina Faso.
+- id: waf.gurma
+  name: Gurma
+  level: 3
+  parent: waf.gur
+  endonym: Gulmanceba
+  alt_names:
+  - Gourmantché
+  - Gourmanchéma
+  - Gurmance
+  - Gulimancema
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso, Niger, Togo, Benin.
+- id: waf.konkomba
+  name: Konkomba
+  level: 3
+  parent: waf.gur
+  endonym: Bikpakpaam
+  alt_names:
+  - Kokomba
+  - Likpakpaln
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana (census Gurma group) and Togo.
+- id: waf.moba
+  name: Moba
+  level: 3
+  parent: waf.gur
+  endonym: Bimoba
+  alt_names:
+  - Bimoba
+  - Ben
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo and Ghana (Bimoba in the Ghana census).
+- id: waf.bassar
+  name: Bassar
+  level: 3
+  parent: waf.gur
+  endonym: Bisaab
+  alt_names:
+  - Basare
+  - Bassari (Togo)
+  - Ncham
+  - Natchamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo and Ghana. Not the Tenda 'Bassari' of Senegal.
+- id: waf.kabye
+  name: Kabye
+  level: 3
+  parent: waf.gur
+  endonym: Kabɩyɛ
+  alt_names:
+  - Kabre
+  - Kabiyè
+  - Cabrais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo.
+- id: waf.nawdm
+  name: Nawdm
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Losso
+  - Naudem
+  - Lusa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo.
+- id: waf.lamba
+  name: Lamba (Togo)
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Lama
+  - Lamba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo and Benin. Not the Bantu Lamba of Zambia.
+- id: waf.tem
+  name: Tem
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Kotokoli
+  - Temba
+  - Cotocoli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo, Benin, Ghana (Kotokoli).
+- id: waf.bariba
+  name: Bariba
+  level: 3
+  parent: waf.gur
+  endonym: Baatombu
+  alt_names:
+  - Baatonu
+  - Bargu
+  - Borgawa
+  - Barba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin census 'Bariba et apparentés'; Nigeria (Borgu).
+- id: waf.betammaribe
+  name: Betammaribe
+  level: 3
+  parent: waf.gur
+  endonym: Batammariba
+  alt_names:
+  - Somba
+  - Tamberma
+  - Ditammari
+  - Otammari
+  - Berba
+  - Biali
+  - Waama
+  - Natemba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin census 'Betammaribè et apparentés'; Togo. Berba (Biali) and Waama included as in that category.
+- id: waf.yom_lokpa
+  name: Yoa-Lokpa
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Yom
+  - Pila
+  - Pila-Pila
+  - Lokpa
+  - Lukpa
+  - Yowa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin census category.
+- id: waf.senufo
+  name: Senufo
+  level: 3
+  parent: waf.gur
+  endonym: Siɛnambele
+  alt_names:
+  - Sénoufo
+  - Siena
+  - Tagbana
+  - Tagwana
+  - Djimini
+  - Nafana
+  - Supyire
+  - Sucite
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire, Mali, Burkina Faso. Mali sources often join Minyanka ('Sénoufo/Minianka').
+- id: waf.minyanka
+  name: Minyanka
+  level: 3
+  parent: waf.gur
+  endonym: Mamara
+  alt_names:
+  - Minianka
+  - Mianka
+  - Mamara Senoufo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Mali; Senufo-related but self-identified separately.
+- id: waf.lobi
+  name: Lobi
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Lobiri
+  - Lobi-Dagarti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso, Côte d'Ivoire, Ghana.
+- id: waf.kulango
+  name: Kulango
+  level: 3
+  parent: waf.gur
+  endonym: Nkuraeng
+  alt_names:
+  - Koulango
+  - Kulango-Bondoukou
+  - Lorhon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire and Ghana.
+- id: waf.bwa
+  name: Bwa
+  level: 3
+  parent: waf.gur
+  endonym: Bwaba
+  alt_names:
+  - Bwamu
+  - Bobo-Oulé
+  - Bobo Wule
+  - Bomu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Burkina Faso and Mali.
+- id: waf.dogon
+  name: Dogon
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Habe
+  - Kado
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mali and Burkina Faso. Dogon languages form their own family; placed here as a Voltaic-plateau people. CONTESTED.
+- id: waf.other_gur
+  name: Other Gur peoples
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names:
+  - Chakosi
+  - Tchamba
+  - Natemba
+  - Nateni
+  - Tampulma
+  - Vagala
+  - Kantosi
+  - Toussian
+  - Turka
+  - Samogo
+  - Ngangam
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller Gur-speaking peoples.
+- id: waf.akan
+  name: Akan
+  level: 3
+  parent: waf.kwa
+  endonym: Akan
+  alt_names:
+  - Akanfo
+  - Twi
+  - Akan peoples
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census counts Akan with sub-groups (L4). Ivorian Akan peoples (Baoulé, Anyi, Abron) are L4 here too; the lagoon
+    peoples of Côte d'Ivoire are separate L3s.
+- id: waf.akan.asante
+  name: Asante
+  level: 4
+  parent: waf.akan
+  endonym: Asantefo
+  alt_names:
+  - Ashanti
+  - Ashante
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.fante
+  name: Fante
+  level: 4
+  parent: waf.akan
+  endonym: Fantefo
+  alt_names:
+  - Fanti
+  - Mfantse
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.bono
+  name: Bono
+  level: 4
+  parent: waf.akan
+  endonym: Bono
+  alt_names:
+  - Brong
+  - Abron
+  - Brong-Ahafo
+  - Bron
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census 'Bono'; Côte d'Ivoire 'Abron'.
+- id: waf.akan.akuapem
+  name: Akuapem
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Akwapim
+  - Akuapim
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.akyem
+  name: Akyem
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Akim
+  - Akyim
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.kwahu
+  name: Kwahu
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Kwawu
+  - Kwaw
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.assin
+  name: Assin
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Asin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.denkyira
+  name: Denkyira
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Denkera
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.wassa
+  name: Wassa
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Wasa
+  - Wasaw
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.sefwi
+  name: Sefwi
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Sehwi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.ahanta
+  name: Ahanta
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census counts Ahanta under Akan.
+- id: waf.akan.nzema
+  name: Nzema
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Nzima
+  - Appolo
+  - Apollonian
+  - Evalue
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census counts Nzema under Akan; also Côte d'Ivoire.
+- id: waf.akan.ahafo
+  name: Ahafo
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.agona
+  name: Agona
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.aowin
+  name: Aowin
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Brissa
+  - Anyi-Aowin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.akwamu
+  name: Akwamu
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.akan.baoule
+  name: Baoulé
+  level: 4
+  parent: waf.akan
+  endonym: Baule
+  alt_names:
+  - Baule
+  - Bawule
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Largest group in Côte d'Ivoire; EPR lists Baule apart from 'Other Akans'.
+- id: waf.akan.anyi
+  name: Anyi
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Agni
+  - Anyin
+  - Ndenye
+  - Sanwi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire and Ghana.
+- id: waf.akan.other
+  name: Other Akan
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Chokosi
+  - Anufo
+  - Evalue
+  - Akwamu
+  - Abidji
+  - Abbey-Akan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Akan sub-groups below the leaf threshold.
+- id: waf.akan.unspecified
+  name: Akan, sub-group not stated
+  level: 4
+  parent: waf.akan
+  endonym: null
+  alt_names:
+  - Akan nfs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: People reported as Akan with no sub-group.
+- id: waf.guan
+  name: Guan
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Gonja
+  - Efutu
+  - Awutu
+  - Larteh
+  - Nkonya
+  - Krachi
+  - Nchumburu
+  - Nawuri
+  - Anum
+  - Boso
+  - Cherepong
+  - Kyerepong
+  - Gua
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census category with sub-groups; Gonja is the largest. Ghana adapter may add L4s.
+- id: waf.ga
+  name: Ga
+  level: 3
+  parent: waf.kwa
+  endonym: Gamei
+  alt_names:
+  - Gã
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Ga-Dangme).
+- id: waf.dangme
+  name: Dangme
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Adangbe
+  - Adangme
+  - Krobo
+  - Ada
+  - Shai
+  - Ningo
+  - Prampram
+  - Osudoku
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana census (Ga-Dangme); Krobo, Ada and Shai are counted sub-groups.
+- id: waf.ewe
+  name: Ewe
+  level: 3
+  parent: waf.kwa
+  endonym: Eʋeawo
+  alt_names:
+  - Eʋe
+  - Ewé
+  - Evhe
+  - Anlo
+  - Ewe-Ouatchi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ghana and Togo; Ouatchi and Mina have their own leaves.
+- id: waf.ouatchi
+  name: Ouatchi
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Watchi
+  - Waci
+  - Ouatchi-Ewe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Togo and Benin.
+- id: waf.mina
+  name: Mina
+  level: 3
+  parent: waf.kwa
+  endonym: Gɛn
+  alt_names:
+  - Gen
+  - Guin
+  - Gẽ
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Togo and Benin.
+- id: waf.adja
+  name: Adja
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Aja
+  - Adja-Tado
+  - Hwe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin census 'Adja et apparentés'; Togo.
+- id: waf.fon
+  name: Fon
+  level: 3
+  parent: waf.kwa
+  endonym: Fɔn
+  alt_names:
+  - Fongbe
+  - Dahomeans
+  - Fon-gbe
+  - Agbome
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin census 'Fon et apparentés' (the largest category).
+- id: waf.gun
+  name: Gun
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Goun
+  - Egun
+  - Alada
+  - Gu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin (Porto-Novo) and Nigeria (Egun of Badagry).
+- id: waf.mahi
+  name: Mahi
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Maxi
+  - Mahi-gbe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central Benin.
+- id: waf.aizo
+  name: Aizo
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Ayizo
+  - Aïzo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Benin.
+- id: waf.ghana_togo_mountain
+  name: Ghana-Togo Mountain peoples
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Akposo
+  - Avatime
+  - Nyangbo
+  - Tafi
+  - Logba
+  - Likpe
+  - Lelemi
+  - Buem
+  - Akebu
+  - Adele
+  - Santrokofi
+  - Bowiri
+  - Akpafu
+  - Ahlo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small Volta Region and Togo peoples ('Togo remnant'); grouped as in GREG 'Togo tribes'.
+- id: waf.attie
+  name: Attié
+  level: 3
+  parent: waf.kwa
+  endonym: Akyé
+  alt_names:
+  - Atye
+  - Akye
+  - Akie
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lagoon people of Côte d'Ivoire.
+- id: waf.abbey
+  name: Abbey
+  level: 3
+  parent: waf.kwa
+  endonym: Abé
+  alt_names:
+  - Abe
+  - Abé
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lagoon people of Côte d'Ivoire.
+- id: waf.ebrie
+  name: Ébrié
+  level: 3
+  parent: waf.kwa
+  endonym: Tchaman
+  alt_names:
+  - Ebrie
+  - Kyama
+  - Caman
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lagoon people of the Abidjan area.
+- id: waf.adioukrou
+  name: Adioukrou
+  level: 3
+  parent: waf.kwa
+  endonym: Adjukru
+  alt_names:
+  - Adjoukrou
+  - Adyukru
+  - Adyoukrou
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lagoon people of Côte d'Ivoire.
+- id: waf.kru
+  name: Kru
+  level: 3
+  parent: waf.kwa
+  endonym: Klao
+  alt_names:
+  - Krou
+  - Kroo
+  - Klao
+  - Kroumen
+  - Krao
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category; Sierra Leone 'Kroo'.
+- id: waf.krahn
+  name: Krahn
+  level: 3
+  parent: waf.kwa
+  endonym: Wee
+  alt_names:
+  - Guéré
+  - Gere
+  - Wè
+  - Wobé
+  - Wenyon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census 'Krahn'; Côte d'Ivoire 'Guéré/Wobé'.
+- id: waf.grebo
+  name: Grebo
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Glebo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category.
+- id: waf.bassa
+  name: Bassa
+  level: 3
+  parent: waf.kwa
+  endonym: Gbasa
+  alt_names:
+  - Bassa (Liberia)
+  - Basa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category. Not the Basaa of Cameroon or the Basa of Nigeria.
+- id: waf.belle
+  name: Belle
+  level: 3
+  parent: waf.kwa
+  endonym: Kuwaa
+  alt_names:
+  - Kuwaa
+  - Belleh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category.
+- id: waf.dey
+  name: Dey
+  level: 3
+  parent: waf.kwa
+  endonym: Dewoin
+  alt_names:
+  - Dewoi
+  - De
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category.
+- id: waf.sapo
+  name: Sapo
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Sarpo
+  - Southern Krahn
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Liberia census category.
+- id: waf.bete
+  name: Bété
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Bete
+  - Bhété
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire (Kru).
+- id: waf.dida
+  name: Dida
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Yocoboué Dida
+  - Lozoua Dida
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Côte d'Ivoire (Kru).
+- id: waf.other_kwa
+  name: Other Kwa and Kru peoples
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names:
+  - Alladian
+  - Avikam
+  - Abouré
+  - Abidji
+  - Mbato
+  - Krobou
+  - Gwa
+  - Xwla
+  - Xwela
+  - Tofin
+  - Saxwe
+  - Kotafon
+  - Godié
+  - Neyo
+  - Bakwé
+  - Wané
+  - Kouya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller Kwa and Kru peoples.
+- id: waf.yoruba
+  name: Yoruba
+  level: 3
+  parent: waf.lower_niger
+  endonym: Yorùbá
+  alt_names:
+  - Yorouba
+  - Nago
+  - Nagot
+  - Anago
+  - Lucumí
+  - Oyo
+  - Ijebu
+  - Egba
+  - Ekiti
+  - Ijesha
+  - Ife
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nigeria, Benin ('Yoruba et apparentés'), Togo. Itsekiri have their own leaf.
+- id: waf.itsekiri
+  name: Itsekiri
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Jekri
+  - Iwere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger Delta; Yoruboid.
+- id: waf.igbo
+  name: Igbo
+  level: 3
+  parent: waf.lower_niger
+  endonym: Ndị Igbo
+  alt_names:
+  - Ibo
+  - Iboe
+  - Ika
+  - Ika-Igbo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nigeria. Ikwerre and Ukwuani have their own leaves.
+- id: waf.ikwerre
+  name: Ikwerre
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Iwhuruohna
+  - Ikwere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rivers State; Igboid, self-identified separately.
+- id: waf.ukwuani
+  name: Ukwuani
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Ukwuani-Aboh
+  - Kwale
+  - Aboh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Delta State; Igboid.
+- id: waf.ekpeye
+  name: Ekpeye
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rivers State; Igboid.
+- id: waf.edo
+  name: Edo
+  level: 3
+  parent: waf.lower_niger
+  endonym: Ẹdo
+  alt_names:
+  - Bini
+  - Benin
+  - Edo (Bini)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Edo State.
+- id: waf.esan
+  name: Esan
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Ishan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Edo State.
+- id: waf.afemai
+  name: Afemai
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Etsako
+  - Afenmai
+  - Yekhee
+  - Owan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Edo State (Etsako and Owan).
+- id: waf.urhobo
+  name: Urhobo
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Sobo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Delta State.
+- id: waf.isoko
+  name: Isoko
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Igabo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Delta State.
+- id: waf.ijaw
+  name: Ijaw
+  level: 3
+  parent: waf.lower_niger
+  endonym: Izon
+  alt_names:
+  - Ijo
+  - Izon
+  - Kalabari
+  - Nembe
+  - Okrika
+  - Ibani
+  - Bonny
+  - Epie
+  - Ogbia
+  - Ijaw (Izon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger Delta; EPR group. Eastern Ijaw (Kalabari, Okrika, Nembe) included.
+- id: waf.ogoni
+  name: Ogoni
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Khana
+  - Gokana
+  - Eleme
+  - Tai
+  - Baan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rivers State; EPR group.
+- id: waf.ibibio
+  name: Ibibio
+  level: 3
+  parent: waf.lower_niger
+  endonym: Ibibio
+  alt_names:
+  - Ibibio-Efik
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Akwa Ibom State.
+- id: waf.annang
+  name: Annang
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Anaang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Akwa Ibom State.
+- id: waf.efik
+  name: Efik
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Calabar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cross River State.
+- id: waf.oron
+  name: Oron
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Oro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Akwa Ibom State.
+- id: waf.ekoi
+  name: Ejagham
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Ekoi
+  - Keaka
+  - Etung
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cross River State and Cameroon (Southwest Region).
+- id: waf.bekwarra
+  name: Bekwarra
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Yakoro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cross River State.
+- id: waf.yakurr
+  name: Yakurr
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Yako
+  - Lokaa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cross River State.
+- id: waf.mbembe
+  name: Mbembe
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Okam
+  - Mbembe (Cross River)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cross River State.
+- id: waf.boki
+  name: Bokyi
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Boki
+  - Nki
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cross River State and Cameroon.
+- id: waf.nupe
+  name: Nupe
+  level: 3
+  parent: waf.lower_niger
+  endonym: Nupenchi
+  alt_names:
+  - Nupawa
+  - Tapa
+  - Bassa-Nge
+  - Kakanda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger and Kwara States.
+- id: waf.ebira
+  name: Ebira
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Igbira
+  - Egbira
+  - Ebira Tao
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kogi State.
+- id: waf.igala
+  name: Igala
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Igalla
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kogi State.
+- id: waf.idoma
+  name: Idoma
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benue State.
+- id: waf.igede
+  name: Igede
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Egede
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benue State.
+- id: waf.alago
+  name: Alago
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Arago
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nasarawa State; Idomoid.
+- id: waf.other_lower_niger
+  name: Other Lower Niger and Cross River peoples
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names:
+  - Abua
+  - Ogba
+  - Egbema
+  - Engenni
+  - Agatu
+  - Yala
+  - Etulo
+  - Ogoja
+  - Ekajuk
+  - Abakaliki
+  - Mbaise
+  - Ukwa
+  - Uvwie
+  - Okpe
+  - Ika (Edo)
+  - Ora
+  - Emai
+  - Ososo
+  - Kakanda
+  - Gade
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Smaller groups.
+- id: waf.tiv
+  name: Tiv
+  level: 3
+  parent: waf.middle_belt
+  endonym: Tiv
+  alt_names:
+  - Munshi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Benue State; EPR group. CONTESTED: Tivoid (Bantoid) placed with West African.'
+- id: waf.jukun
+  name: Jukun
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Wapan
+  - Kororofa
+  - Jukun Wukari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Taraba and Benue States.
+- id: waf.berom
+  name: Berom
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Birom
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.tarok
+  name: Tarok
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Yergam
+  - Appa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.atyap
+  name: Atyap
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Kataf
+  - Katab
+  - Kagoro
+  - Gworok
+  - Oegworok
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Kaduna. Kagoro (Gworok) included.
+- id: waf.bajju
+  name: Bajju
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Kaje
+  - Jju
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Kaduna.
+- id: waf.adara
+  name: Adara
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Kadara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Kaduna.
+- id: waf.ham
+  name: Ham
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Jaba
+  - Hyam
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Southern Kaduna.
+- id: waf.gbagyi
+  name: Gbagyi
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Gwari
+  - Gbari
+  - Gbagye
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: FCT, Niger, Kaduna.
+- id: waf.koro
+  name: Koro
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Koro Wachi
+  - Koro Ija
+  - Migili
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger, Kaduna and Nasarawa States.
+- id: waf.eggon
+  name: Eggon
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Egon
+  - Mo-Eggon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nasarawa State.
+- id: waf.mada
+  name: Mada
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Nyankpa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nasarawa and Kaduna States.
+- id: waf.afizere
+  name: Afizere
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Jarawa (Plateau)
+  - Afusari
+  - Izere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.irigwe
+  name: Irigwe
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Rigwe
+  - Miango
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.kuteb
+  name: Kuteb
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Zumper
+  - Kutev
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Taraba State.
+- id: waf.kambari
+  name: Kambari
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Kamberi
+  - Kambarawa
+  - Tsishingini
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger and Kebbi States (Kainji).
+- id: waf.lelna
+  name: Lela
+  level: 3
+  parent: waf.middle_belt
+  endonym: C'lela
+  alt_names:
+  - Dakarkari
+  - Dakarawa
+  - Lelna
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kebbi and Niger States (Kainji).
+- id: waf.kamuku
+  name: Kamuku
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Cinda
+  - Acipa
+  - Ucinda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger and Kaduna States (Kainji).
+- id: waf.basa_ng
+  name: Basa
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Bassa (Nigeria)
+  - Bassa-Komo
+  - Bassa-Kwomu
+  - Abacha
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kogi, Nasarawa, Niger, FCT. Not the Bassa of Liberia or Basaa of Cameroon.
+- id: waf.mambila
+  name: Mambila
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Mambilla
+  - Nor
+  - Torbi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Taraba State and Cameroon; Mambiloid.
+- id: waf.vute
+  name: Vute
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Bute
+  - Wute
+  - Babute
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Adamawa, Centre) and Nigeria; Mambiloid.
+- id: waf.other_middle_belt
+  name: Other Middle Belt and Plateau peoples
+  level: 3
+  parent: waf.middle_belt
+  endonym: null
+  alt_names:
+  - Anaguta
+  - Rukuba
+  - Bache
+  - Ninzo
+  - Kurama
+  - Kagoma
+  - Ikulu
+  - Chawai
+  - Atakar
+  - Gure
+  - Kahugu
+  - Duguza
+  - Dukawa
+  - Reshe
+  - Gungawa
+  - Lopa
+  - Ichen
+  - Tigon
+  - Ndoro
+  - Yandang
+  - Fyam
+  - Buji
+  - Pyem
+  - Jere
+  - Ron
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Many small Plateau, Kainji, Jukunoid and Bantoid groups.
+- id: waf.hausa
+  name: Hausa
+  level: 3
+  parent: waf.chadic
+  endonym: Hausawa
+  alt_names:
+  - Haoussa
+  - Hausawa
+  - Habe
+  - Haousa
+  - Maguzawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Nigeria, Niger, Ghana, Cameroon, Sudan. CONTESTED (brief): Afroasiatic language, placed in West African by homeland.'
+- id: waf.ngas
+  name: Ngas
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Angas
+  - Kerang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.mwaghavul
+  name: Mwaghavul
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Sura
+  - Mupun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.goemai
+  name: Goemai
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Ankwe
+  - Gamai
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Plateau State.
+- id: waf.tangale
+  name: Tangale
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gombe State.
+- id: waf.bole
+  name: Bole
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Bolewa
+  - Bolanci
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Yobe and Gombe States.
+- id: waf.karekare
+  name: Karekare
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Kerekere
+  - Kerikeri
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Yobe and Bauchi States.
+- id: waf.ngizim
+  name: Ngizim
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Ngizimawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Yobe State.
+- id: waf.bade
+  name: Bade
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Bede
+  - Badawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Yobe State.
+- id: waf.bura
+  name: Bura
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Babur
+  - Pabir
+  - Kibaku
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Borno and Adamawa States.
+- id: waf.marghi
+  name: Marghi
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Margi
+  - Marghi Central
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Borno and Adamawa States.
+- id: waf.kilba
+  name: Kilba
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Huba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Adamawa State.
+- id: waf.higi
+  name: Kamwe
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Higi
+  - Hiji
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Adamawa State and Cameroon.
+- id: waf.bachama
+  name: Bachama
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Bwatiye
+  - Gbwata
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Adamawa State.
+- id: waf.bata
+  name: Bata
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Gbwata (Bata)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Adamawa State and Cameroon.
+- id: waf.tera
+  name: Tera
+  level: 3
+  parent: waf.chadic
+  endonym: Nyimatli
+  alt_names:
+  - Nyimatli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gombe State.
+- id: waf.gude
+  name: Gude
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Cheke
+  - Mapuda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Adamawa State and Cameroon.
+- id: waf.gwandara
+  name: Gwandara
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nasarawa, Niger, FCT.
+- id: waf.mandara
+  name: Wandala
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Mandara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Far North) and Nigeria.
+- id: waf.mafa
+  name: Mafa
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Matakam
+  - Mofa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Far North) and Nigeria.
+- id: waf.mofu
+  name: Mofu
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Mofu-Gudur
+  - Mofu-Diamaré
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Far North).
+- id: waf.giziga
+  name: Giziga
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Guiziga
+  - Gisiga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Far North).
+- id: waf.kotoko
+  name: Kotoko
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Lagwan
+  - Makari
+  - Mser
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon and Chad.
+- id: waf.musgum
+  name: Musgum
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Mousgoum
+  - Munjuk
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon and Chad.
+- id: waf.masa
+  name: Masa
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Massa
+  - Masana
+  - Banana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad and Cameroon.
+- id: waf.hadjerai
+  name: Hadjerai
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Hadjaraï
+  - Hajarai
+  - Dangaléat
+  - Migaama
+  - Mukulu
+  - Bidiyo
+  - Kenga
+  - Sokoro
+  - Mubi
+  - Moubi
+  - Dadjo (Guéra)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peoples of the Guéra massif, Chad; EPR group. Mostly East Chadic-speaking; Kenga (Central Sudanic) included as in
+    the Chadian category.
+- id: waf.kera
+  name: Kera
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad (Mayo-Kebbi).
+- id: waf.buduma
+  name: Buduma
+  level: 3
+  parent: waf.chadic
+  endonym: Yedina
+  alt_names:
+  - Yedina
+  - Boudouma
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lake Chad islands; Niger census category.
+- id: waf.other_chadic
+  name: Other Chadic peoples
+  level: 3
+  parent: waf.chadic
+  endonym: null
+  alt_names:
+  - Gidar
+  - Lamang
+  - Glavda
+  - Guduf
+  - Zulgo
+  - Podoko
+  - Mada (Cameroon)
+  - Daba
+  - Mbuko
+  - Hide
+  - Kofyar
+  - Montol
+  - Pyapun
+  - Ron
+  - Fyer
+  - Dass
+  - Zaar
+  - Saya
+  - Polchi
+  - Geji
+  - Zeem
+  - Miya
+  - Warji
+  - Kanakuru
+  - Dera
+  - Nancere
+  - Lele
+  - Kwang
+  - Gabri
+  - Sarua
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Many small Chadic-speaking groups.
+- id: waf.songhai_people
+  name: Songhai
+  level: 3
+  parent: waf.songhai
+  endonym: Soŋay
+  alt_names:
+  - Sonrai
+  - Sonrhaï
+  - Songhay
+  - Koyraboro
+  - Sonink
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mali, Niger, Burkina Faso. Niger sources often combine 'Djerma-Songhai'.
+- id: waf.zarma
+  name: Zarma
+  level: 3
+  parent: waf.songhai
+  endonym: Zarma
+  alt_names:
+  - Djerma
+  - Dyerma
+  - Zerma
+  - Zabarma
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Niger.
+- id: waf.dendi
+  name: Dendi
+  level: 3
+  parent: waf.songhai
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Benin census category; also Niger and Nigeria.
+- id: waf.gbaya
+  name: Gbaya
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Baya
+  - Gbeya
+  - Gbaya-Kara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central African Republic, Cameroon, Congo, DR Congo; EPR group 'Baya'.
+- id: waf.manza
+  name: Manza
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Mandja
+  - Manja
+  - Mandjia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central African Republic.
+- id: waf.banda
+  name: Banda
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Linda
+  - Yakpa
+  - Togbo
+  - Ngbugu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central African Republic, DR Congo, South Sudan.
+- id: waf.zande
+  name: Zande
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: Azande
+  alt_names:
+  - Azande
+  - Niam-Niam
+  - Pazande
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sudan, DR Congo, Central African Republic. Nzakara included.
+- id: waf.mbandja
+  name: Mbandja
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Mbanja
+  - Mbanza
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Nord-Ubangi); EPR group.
+- id: waf.ngbandi
+  name: Ngbandi
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Mbati
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo; EPR group.
+- id: waf.yakoma
+  name: Yakoma
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central African Republic; a Ngbandi people, EPR group.
+- id: waf.ngbaka
+  name: Ngbaka
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Ngbaka Minagende
+  - Ngbaka (DR Congo)
+  - Bwaka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: DR Congo (Sud-Ubangi); EPR group.
+- id: waf.mbaka
+  name: Mbaka
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Ngbaka Ma'bo
+  - Ngbaka-Mabo
+  - Mbaka (CAR)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Central African Republic (Lobaye); EPR 'Ngbaka/Mbaka'. Distinct from the Ngbaka of DR Congo.
+- id: waf.mbum
+  name: Mbum
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Mboum
+  - Mbum (Cameroon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Adamawa), Chad, Central African Republic.
+- id: waf.dii
+  name: Dii
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Duru
+  - Durru
+  - Duupa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cameroon (Adamawa).
+- id: waf.mundang
+  name: Mundang
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Moundang
+  - Mundang (Chad)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad (Mayo-Kebbi) and Cameroon.
+- id: waf.tupuri
+  name: Tupuri
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Toupouri
+  - Tuburi
+  - Ndoré
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chad and Cameroon.
+- id: waf.fali
+  name: Fali
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Fali (Cameroon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Northern Cameroon.
+- id: waf.chamba
+  name: Chamba
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Chamba Leko
+  - Chamba Daka
+  - Samba
+  - Duru
+  - Bali (Chamba)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nigeria and Cameroon. Chamba Daka is Dakoid (Bantoid), Leko is Adamawa; one identity.
+- id: waf.mumuye
+  name: Mumuye
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Taraba State.
+- id: waf.longuda
+  name: Longuda
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Nunguda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Adamawa and Gombe States.
+- id: waf.other_adamawa_ubangi
+  name: Other Adamawa-Ubangi peoples
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Nzakara
+  - Banziri
+  - Gbanziri
+  - Sango
+  - Buraka
+  - Monzombo
+  - Gbanu
+  - Mono
+  - Ngbugu
+  - Mba
+  - Ndunga
+  - Ndogo
+  - Sere
+  - Mundu
+  - Kare
+  - Bakare
+  - Yungur
+  - Waja
+  - Tula
+  - Kam
+  - Dadiya
+  - Awak
+  - Vere
+  - Kpasam
+  - Laka (Adamawa)
+  - Day
+  - Ngbundu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small Adamawa and Ubangian groups, including the riverine peoples of the Ubangi.
+- id: waf.unspecified
+  name: West African, unspecified
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - West African nfs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: People known only as West African.
+- id: waf.other
+  name: Other West African
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: West African groups below the leaf threshold not placed in a cluster.
+- id: waf.nigerian_unspecified
+  name: Nigerian, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Nigerian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Diaspora answers giving only ''Nigerian'' (e.g. UK ''African: Nigerian''); placed in West African as the country''s
+    majority L1.'
+- id: waf.ghanaian_unspecified
+  name: Ghanaian, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Ghanaian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.sierra_leonean_unspecified
+  name: Sierra Leonean, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Sierra Leonean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.liberian_unspecified
+  name: Liberian, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Liberian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.ivorian_unspecified
+  name: Ivorian, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Ivorian
+  - Ivoirien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.senegalese_unspecified
+  name: Senegalese, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Senegalese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.gambian_unspecified
+  name: Gambian, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Gambian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.guinean_unspecified
+  name: Guinean, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Guinean (Conakry)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.bissau_guinean_unspecified
+  name: Bissau-Guinean, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Bissau-Guinean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.malian_unspecified
+  name: Malian, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Malian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.burkinabe_unspecified
+  name: Burkinabè, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Burkinabe
+  - Burkinabè
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.nigerien_unspecified
+  name: Nigerien, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Nigerien
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.togolese_unspecified
+  name: Togolese, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Togolese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.beninese_unspecified
+  name: Beninese, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Beninese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: waf.central_african_unspecified
+  name: Central African, ethnic group not stated
+  level: 3
+  parent: waf.nfs
+  endonym: null
+  alt_names:
+  - Central African Republic
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Placed in West African because most of the country's peoples are Adamawa-Ubangi.

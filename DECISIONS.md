@@ -97,3 +97,53 @@ test results are in `docs/verification/global.md`.
 The CIA World Factbook was discontinued on 2026-02-04. National-share checks use EPR 2021 and the
 census national totals collected during verification. An archived 2025 Factbook edition is used
 only if one can be obtained with a checksum.
+
+## D-014 Small census units are rescaled to the grid by region (settled)
+
+The brief rescales each unit's counts to the grid population inside it. For the UK's output
+areas (~300 people) the grid and the census disagree by more than 15% in 153,000 of 239,000
+units. That is the grid's modelled placement inside tiny areas, not a census error.
+Adapters may give units a `rescale_group` (local authority in the UK). Counts are then scaled
+so each group of units matches the grid, and the census's own split between the units is kept.
+Grid people inside units with no census residents get no dots. The brief's test ("counts in each
+unit sum to grid_pop within 0.5%") applies per rescale group for these countries.
+
+## D-015 Thinning factor 2.0 per zoom (settled)
+
+The brief's 2.5 looked too sparse at mid zoom: London at z9 was 1 dot per 2,000 people. With 2.0
+it is 1 per 800. Per-tile feature counts stay far below tippecanoe's limits, because populous
+low-zoom tiles cover large areas.
+
+## D-016 Dot files are plain Parquet, not GeoParquet (settled)
+
+`data/dots/<ISO3>.parquet` has `lon, lat` (float32), `gid` (uint16), `l1` (uint8) and `iso3`
+(dictionary). The brief's column set is kept. A WKB geometry column for 82 M points would roughly
+double the size and nothing downstream reads it.
+
+## D-017 Randomness (settled)
+
+Random rounding of dot counts is seeded by (country, unit, group), as the brief says. Cell
+choice, jitter and the final shuffle use one generator seeded by the country code. A rebuild with
+the same inputs gives byte-identical dots (tested).
+
+## D-018 Tier 4 model inputs: GREG homelands and EPR 2021 shares (settled, licence flagged)
+
+GREG polygons (no licence stated) give homelands for every country. EPR 2021 group sizes give
+national targets where EPR covers the country. That reverses the milestone 0 default of keeping
+EPR/GeoEPR out: EPR Core is the only open list of national group shares that covers most
+countries, and the Factbook is gone. Only the EPR *Core* table is used, not the GeoEPR polygons.
+Its CC BY-NC-SA licence is recorded for every Tier 4 country, so the release licence decision
+(milestone 0, decision 1) now covers it. Murdock (Africa) is not used in v1: GREG covers Africa, and a
+second crosswalk of 844 names was not worth it for a coarse model.
+
+## D-019 A "not further specified" L2 under every L1 (settled)
+
+Leaves such as "<L1> unspecified", per-country unspecified groups and "Other <L1>" need an L2
+parent; `<l1>.nfs` (gid 240–262) provides one.
+
+## D-020 Regional model for Tier 2 sources with large units (settled)
+
+Where a census reports only provinces or regions (China online, Russia federal subjects, Vietnam
+provinces), the regional totals are placed inside each region by GREG homelands with IPF
+(`pipeline.model_tier4.model_regions`), not spread uniformly. Totals per region are exact.
+The placement inside each region is modelled, which the source panel states.

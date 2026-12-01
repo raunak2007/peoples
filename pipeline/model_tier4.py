@@ -92,6 +92,86 @@ def ipf(W: np.ndarray, rows: np.ndarray, cols: np.ndarray, iters: int = IPF_ITER
     return X
 
 
+def model_regions(iso3: str, units: gpd.GeoDataFrame, counts: pd.DataFrame, max_km: float = 50.0) -> AdapterResult:
+    """Census counts for large regions, placed within each region by GREG homelands.
+
+    For Tier 2 sources whose units are provinces or regions. Each region's group totals are kept
+    exactly (after scaling to the grid); inside a region, cells are classed by (GREG polygon,
+    urban) and IPF distributes the region's totals over those classes, using homeland membership
+    as start weights. Counts keep the source's basis and confidence; the placement inside each
+    region is modelled (recorded in meta).
+    """
+    iso3 = iso3.upper()
+    cells = C.load_cells(iso3)
+    u = units.reset_index(drop=True).copy()
+    u["unit_id"] = u["unit_id"].astype(str)
+    u["label"] = np.arange(1, len(u) + 1, dtype=np.uint32)
+    ulab = C.rasterize_labels(cells, u.geometry, u["label"].to_numpy())
+    ulab, uinfo = C.fill_unlabelled(cells, ulab, max_km=max_km)
+    G = greg()
+    x, y = cells.xy()
+    poly = G.cx[x.min() - 0.5:x.max() + 0.5, y.min() - 0.5:y.max() + 0.5].copy()
+    xw = greg_xwalk()
+    unmapped: set[str] = set()
+    poly["label"] = np.arange(1, len(poly) + 1, dtype=np.uint32)
+    plab = C.rasterize_labels(cells, poly.geometry.reset_index(drop=True), poly["label"].to_numpy()) if len(poly) else np.zeros(len(cells.pop), np.uint32)
+    plab, _ = C.fill_unlabelled(cells, plab, max_km=50.0)
+    mixes = [polygon_mix(r, iso3, xw, unmapped) for r in poly.itertuples(index=False)]
+    urban = cells.pop >= URBAN_PER_CELL
+    key = (ulab.astype(np.int64) * (len(poly) + 1) + plab.astype(np.int64)) * 2 + urban
+    uniq, inv = np.unique(key, return_inverse=True)
+    P = np.bincount(inv, weights=cells.pop.astype(np.float64))
+    k_unit = uniq // 2 // (len(poly) + 1)
+    k_poly = (uniq // 2) % (len(poly) + 1)
+    k_urban = (uniq % 2).astype(bool)
+    lab2uid = dict(zip(u["label"], u["unit_id"]))
+    c = counts.copy(); c["unit_id"] = c["unit_id"].astype(str)
+    meta_cols = c.groupby(["unit_id", "group_id"]).agg(basis=("basis", "first"), confidence=("confidence", "first"),
+                                                      source_id=("source_id", "first"), year=("year", "first"))
+    tgt = c.groupby(["unit_id", "group_id"])["count"].sum()
+    rows = []
+    fit_err = 0.0
+    for ul in np.unique(k_unit):
+        ks = np.flatnonzero(k_unit == ul)
+        uid = lab2uid.get(int(ul))
+        if uid is None or uid not in tgt.index.get_level_values(0):
+            continue  # cells outside every region, or a region with no counts: dropped and reported
+        t = tgt.loc[uid]
+        groups = list(t.index); gi = {g: i for i, g in enumerate(groups)}
+        Pu = P[ks]
+        cols = t.to_numpy() / t.sum() * Pu.sum()
+        ref = cols / cols.sum()
+        M = np.zeros((len(ks), len(groups)))
+        for r, k in enumerate(ks):
+            p = k_poly[k]
+            if p > 0:
+                for g, s in mixes[p - 1].items():
+                    if g in gi:
+                        M[r, gi[g]] += s
+        M[k_urban[ks]] = (1 - URBAN_MIX) * M[k_urban[ks]] + URBAN_MIX * ref
+        W = Pu[:, None] * (M + EPSILON * ref[None, :])
+        X = ipf(W, Pu, cols)
+        fit_err += float(np.abs(X.sum(0) - cols).sum())
+        for r, k in enumerate(ks):
+            for j in np.flatnonzero(X[r] > 1e-6):
+                rows.append((f"k{uniq[k]}", groups[j], float(X[r, j]), uid))
+    out = pd.DataFrame(rows, columns=["unit_id", "group_id", "count", "region"])
+    m = meta_cols.reset_index().rename(columns={"unit_id": "region"})
+    out = out.merge(m, on=["region", "group_id"], how="left").drop(columns="region")
+    present = sorted(set(out.unit_id))
+    idx = {s: i + 1 for i, s in enumerate(present)}
+    kid = np.array([f"k{v}" for v in uniq])
+    labels = np.array([idx.get(s, 0) for s in kid], dtype=np.uint32)[inv]
+    label_units = pd.DataFrame({"label": np.arange(1, len(present) + 1, dtype=np.uint32), "unit_id": present,
+                                "name": present, "admin_level": -1,
+                                "source_pop": pd.Series(P, index=kid).reindex(present).to_numpy()})
+    meta = {"model": "regions+greg", "regions": int(len(u)), "classes": int(len(present)),
+            "ipf_error_share": round(fit_err / max(P.sum(), 1), 5), "unmapped_greg": sorted(unmapped),
+            "pop_without_region_counts": float(P[np.array([idx.get(s, 0) == 0 for s in kid], dtype=bool)].sum()),
+            **{k: v for k, v in uinfo.items() if "pop" in k}}
+    return AdapterResult(counts=out, labels=labels, label_units=label_units, meta=meta)
+
+
 def model_country(iso3: str, targets: dict[str, float] | None = None) -> AdapterResult:
     iso3 = iso3.upper()
     cells = C.load_cells(iso3)
