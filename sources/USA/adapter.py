@@ -129,7 +129,7 @@ def pl_tracts() -> pd.DataFrame:
             for ch in pd.read_csv(zf.open(f"{st}000012020.pl"), sep="|", header=None, names=cols, chunksize=200_000,
                                   dtype={"FILEID": str, "STUSAB": str, "CHARITER": str, "CIFSN": str}):
                 seg.append(ch[ch.LOGRECNO.isin(keep)])
-        s = pd.concat(seg)
+        s = pd.concat(seg).copy()
         s["geo"] = s.LOGRECNO.map(dict(zip(geo.LOGRECNO.astype(int), geo.GEOID.str[-11:])))
         parts.append(s.drop(columns=["FILEID", "STUSAB", "CHARITER", "CIFSN", "LOGRECNO"]))
         log.info("PL %s: %d tracts", st, len(s))
@@ -259,14 +259,46 @@ def allocate(pl: pd.DataFrame, tract: pd.DataFrame, county: pd.DataFrame, state:
     spec = lambda df: df[~df.code.isin(NOT_SPECIFIED)]
     cty, stt, nat = county.rename(columns={"geo": "county"}), state.rename(columns={"geo": "state"}), nation.rename(columns={"geo": "nation"})
     nat = nat.assign(nation="1")
-    # 2. shortfall of alone pools: multiple detailed answers within the race, suppressed small groups
-    r, i2 = distribute(short, [("geo", _normalise(spec(t), "geo", "m")),
-                               ("county", _normalise(spec(cty), "county", "m")),
-                               ("county", _normalise(spec(cty), "county", "d")),
-                               ("state", _normalise(spec(stt), "state", "d")),
-                               ("nation", _normalise(spec(nat), "nation", "d"))])
+    # 2. shortfall of alone pools. Two kinds of people are missing from the tract's published groups:
+    #  (a) people reporting two detailed groups of the race (German and Irish): split by the tract's
+    #      multiple-response counts (AOIC minus alone), halved because each such person gives ~2 responses;
+    #  (b) people in groups not published for the tract (suppressed below 22, or published only for
+    #      states, e.g. "Other European", Hispanic "Hispanic"/"Latino"): the "unseen" mass of each group,
+    #      county total minus its tracts' published counts (plus state minus counties for state-only
+    #      groups), spread over the county's tracts in proportion to their pool.
+    alone["county"], alone["state"] = alone.geo.str[:5], alone.geo.str[:2]
+    pc = alone.groupby(["county", "block"]).pool.sum().rename("pc")
+    ps = alone.groupby(["state", "block"]).pool.sum().rename("ps")
+    tsum = t.assign(county=t.geo.str[:5]).groupby(["county", "block", "code"]).d.sum().rename("dt")
+    uc = cty.set_index(["county", "block", "code"]).d.sub(tsum, fill_value=0).clip(lower=0).rename("uc").reset_index()
+    uc = uc[uc.uc > 0]
+    csum = cty.assign(state=cty.county.str[:2]).groupby(["state", "block", "code"]).d.sum().rename("dc")
+    us_ = stt.set_index(["state", "block", "code"]).d.sub(csum, fill_value=0).clip(lower=0).rename("us").reset_index()
+    us_ = us_[us_.us > 0]
+    cs = pc.reset_index().assign(state=lambda x: x.county.str[:2]).merge(ps.reset_index(), on=["state", "block"])
+    cs["k"] = np.where(cs.ps > 0, cs.pc / cs.ps, 0.0)
+    us_c = us_.merge(cs[["county", "state", "block", "k"]], on=["state", "block"])
+    us_c["uc"] = us_c.us * us_c.k
+    unseen = pd.concat([uc, us_c[["county", "block", "code", "uc"]]]).groupby(["county", "block", "code"], as_index=False).uc.sum()
+    utot = unseen.groupby(["county", "block"]).uc.sum().rename("utot")
+    mt = (spec(t).groupby(["geo", "block"]).m.sum() * 0.5).rename("mt")
+    sh = short.merge(mt.reset_index(), on=["geo", "block"], how="left").fillna({"mt": 0.0})
+    sh["county"] = sh.geo.str[:5]
+    sh = sh.merge(utot.reset_index(), on=["county", "block"], how="left").merge(pc.reset_index(), on=["county", "block"], how="left")
+    sh = sh.merge(alone[["geo", "block", "pool"]], on=["geo", "block"], how="left")
+    sh["ut"] = (sh.utot.fillna(0) * sh.pool / sh.pc.where(sh.pc > 0)).fillna(0.0)
+    den = sh.mt + sh.ut
+    sh["a_multi"] = np.where(den > 0, sh.amount * sh.mt / den.where(den > 0, 1), 0.0)
+    sh["a_unseen"] = sh.amount - sh.a_multi
+    r, i2a = distribute(sh[["geo", "block"]].assign(amount=sh.a_multi), [("geo", _normalise(spec(t), "geo", "m"))])
     parts.append(r)
-    info["alone_shortfall"] = i2
+    r, i2b = distribute(sh[["geo", "block"]].assign(amount=sh.a_unseen),
+                        [("county", _normalise(unseen, "county", "uc")),
+                         ("county", _normalise(spec(cty), "county", "d")),
+                         ("state", _normalise(spec(stt), "state", "d")),
+                         ("nation", _normalise(spec(nat), "nation", "d"))])
+    parts.append(r)
+    info["alone_shortfall"] = {"multi_detail": i2a, "unseen": i2b}
     # 3. multi-race pools
     multi = pool["multi"].stack().rename("amount").reset_index()
     multi.columns = ["geo", "block", "amount"]
@@ -305,8 +337,10 @@ def acs_split(out: pd.DataFrame, xw: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     ct = tracts[tracts.str.startswith("09")]
     ct_map = pd.Series(ct.values, index="09" + ct.str[5:]).groupby(level=0).first()
     for b in (b6, b7):
-        isct = b.geo.str.startswith("09")
-        b.loc[isct, "geo"] = ("09" + b.loc[isct, "geo"].str[5:]).map(ct_map)
+        g = b.geo.astype(object)
+        isct = g.str.startswith("09")
+        g[isct] = ("09" + g[isct].str[5:]).map(ct_map)
+        b["geo"] = g
     f = (b7.set_index("geo").B04007_E002 / b7.set_index("geo").B04007_E001.where(lambda s: s > 0)).dropna()
     f = f[~f.index.isna()]
     long = b6.drop(columns="GEO_ID").melt(id_vars="geo", var_name="var", value_name="n")
@@ -353,21 +387,67 @@ def tract_units(states: set[str], pl: pd.DataFrame):
     return u[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]].reset_index(drop=True)
 
 
+def stochastic_round(out: pd.DataFrame, q: float = 1.0) -> pd.DataFrame:
+    """Rows under q people become q with probability count/q, else 0 (seeded by tract and code).
+
+    Keeps every group's expected total while cutting millions of sub-person rows (unbiased; the
+    pipeline's own random rounding to dots is equally unbiased)."""
+    small = out["count"] < q
+    h = pd.util.hash_pandas_object(out.loc[small, ["geo", "code"]], index=False).to_numpy()
+    u = (h >> np.uint64(11)).astype(np.float64) / float(1 << 53)
+    out = out.copy()
+    out.loc[small, "count"] = np.where(u < out.loc[small, "count"].to_numpy() / q, q, 0.0)
+    return out[out["count"] > 0]
+
+
 def build(states: set[str], pr: bool = False):
+    """Allocate state by state (memory), then concatenate."""
     it = iterations()
     xw = crosswalk()
-    pl = pl_tracts()
-    pl = pl[pl.geo.str[:2].isin(states)]
+    pl_all = pl_tracts()
     tl, cl, sl, nl = (("PR-TRACT", "PR-COUNTY", "PR-STATE", "PR-STATE") if pr else ("TRACT", "COUNTY", "STATE", "USA"))
     d = ddhca()
-    tract = detail_table(d[d.level == tl], it)
-    county = detail_table(d[d.level == cl], it)
-    state = detail_table(d[d.level == sl], it)
+    tract_all = detail_table(d[d.level == tl], it)
+    county_all = detail_table(d[d.level == cl], it)
+    state_all = detail_table(d[d.level == sl], it)
     nation = detail_table(d[d.level == nl], it)
-    if not pr:
-        tract, county, state = (x[x.geo.str[:2].isin(states)] for x in (tract, county, state))
-    out, info = allocate(pl, tract, county, state, nation)
-    return out, info, xw, pl
+    del d
+    outs, infos = [], {}
+    for st in sorted(states):
+        pl = pl_all[pl_all.geo.str[:2] == st]
+        if pl.empty:
+            continue
+        sel = lambda x: x[x.geo.str[:2] == st]
+        out, info = allocate(pl, sel(tract_all), sel(county_all), sel(state_all), nation)
+        n0 = len(out)
+        out = stochastic_round(out)
+        info["rows_before_after_rounding"] = [n0, len(out)]
+        outs.append(out)
+        infos[st] = info
+        log.info("USA state %s: %s", st, info)
+    out = pd.concat(outs, ignore_index=True)
+    pl = pl_all[pl_all.geo.str[:2].isin(states)]
+    return out, summarise(infos), xw, pl
+
+
+def summarise(infos: dict) -> dict:
+    """Add up the per-state allocation diagnostics."""
+    def add(a, b):
+        if isinstance(b, dict):
+            a = a if isinstance(a, dict) else {}
+            for k, v in b.items():
+                a[k] = add(a.get(k), v)
+            return a
+        if isinstance(b, list):
+            return [x + y for x, y in zip(a, b)] if a else list(b)
+        if isinstance(b, (int, float)):
+            return (a or 0) + b
+        return b
+    tot: dict = {}
+    for v in infos.values():
+        tot = add(tot, v)
+    tot["max_tract_gap"] = max(v["max_tract_gap"] for v in infos.values())
+    return tot
 
 
 def run():

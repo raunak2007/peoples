@@ -1,0 +1,131 @@
+source_code,source_label,group_id,share,basis,confidence,note
+ETN|Rrom,Rrom,eeu.roma,1.0,self_id,high,
+ETN|Raizal,"Raizal del Archipiélago de San Andrés, Providencia y Santa Catalina",afd.raizal,1.0,self_id,high,
+ETN|Palenquero,Palenquero de San Basilio,afd.palenquero,1.0,self_id,high,
+ETN|NMAA,"Negro(a), mulato(a), afrodescendiente, afrocolombiano(a)",afd.afro_colombian,1.0,self_id,high,
+ETN|Ningun,Ningún grupo étnico,mix.mestizo_col,1.0,residual,medium,no ethnic group: mestizo and white Colombians together (brief section 5); basis residual
+ETN|SinInfo,Sin información de pertenencia étnica,unk.unspecified,1.0,self_id,high,not stated
+PUEBLO|10,Achagua,ind.other_amazonian,1.0,self_id,medium,manual match
+PUEBLO|20,Amorúa,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|21,Wipiwi,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|25,Yamalero,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|26,Yaruro,ind.pume,1.0,self_id,high,name match
+PUEBLO|30,Andoke,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|40,Arhuaco,ind.arhuaco,1.0,self_id,high,name match
+PUEBLO|50,Wiwa,ind.wiwa,1.0,self_id,high,name match
+PUEBLO|60,Bara,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|70,Barasano,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|80,Bari,ind.bari,1.0,self_id,high,name match
+PUEBLO|90,Betoye,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|100,Bora,ind.bora,1.0,self_id,high,name match
+PUEBLO|110,Kawiyarí,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|130,Carapana,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|140,Karijona,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|150,Chimila,ind.ette_ennaka,1.0,self_id,high,name match
+PUEBLO|160,Chiricoa,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|170,Cocama,ind.kukama,1.0,self_id,high,name match
+PUEBLO|180,Coconuco,ind.kokonuko,1.0,self_id,high,name match
+PUEBLO|190,Coreguaje,ind.korebaju,1.0,self_id,medium,manual match
+PUEBLO|200,Pijao,ind.pijao,1.0,self_id,high,name match
+PUEBLO|210,Awá,ind.awa,1.0,self_id,high,name match
+PUEBLO|220,Cubeo,ind.cubeo,1.0,self_id,high,name match
+PUEBLO|230,Cuiba,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|240,Cuna Tule,ind.guna,1.0,self_id,high,name match
+PUEBLO|250,Curripaco,ind.baniwa,1.0,self_id,high,name match
+PUEBLO|251,Baniva,ind.baniwa,1.0,self_id,medium,manual match
+PUEBLO|252,Guariquema,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|260,Desano,ind.other_amazonian,1.0,self_id,medium,manual match
+PUEBLO|270,Dujos,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|280,Emberá,ind.embera,1.0,self_id,medium,manual match
+PUEBLO|281,Emberá Katío,ind.embera,1.0,self_id,medium,manual match
+PUEBLO|282,Emberá Chamí,ind.embera,1.0,self_id,medium,manual match
+PUEBLO|283,Eperara Siapidara,ind.embera,1.0,self_id,medium,manual match
+PUEBLO|284,Emberá Dobida,ind.embera,1.0,self_id,medium,manual match
+PUEBLO|285,Nutabe,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|290,Misak,ind.misak,1.0,self_id,high,name match
+PUEBLO|291,Ambaló,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|292,Kizgó,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|300,Guanaca,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|310,Wanano,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|320,Guayabero,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|330,Cañamomo Lomaprieta,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|340,Inga,ind.inga,1.0,self_id,high,name match
+PUEBLO|350,Kamëntsa,ind.kamentsa,1.0,self_id,high,name match
+PUEBLO|360,Kofán,ind.cofan,1.0,self_id,medium,manual match
+PUEBLO|370,Kogui,ind.kogui,1.0,self_id,high,name match
+PUEBLO|380,Letuama,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|390,Makaguaje,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|400,Hitnu,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|401,Macahuan,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|410,Makuna,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|430,Nukak,ind.other_amazonian,1.0,self_id,medium,manual match
+PUEBLO|431,Kakua,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|432,Hupdu,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|433,Juhup,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|434,Jupda,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|435,Makú,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|440,Masiguare,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|450,Matapí,ind.yukuna,1.0,self_id,high,name match
+PUEBLO|455,Je´Eruriwa,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|460,Miraña,ind.bora,1.0,self_id,high,name match
+PUEBLO|470,Muisca,ind.muisca,1.0,self_id,high,name match
+PUEBLO|480,Nonuya,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|490,Ocaina,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|500,Nasa,ind.nasa,1.0,self_id,high,name match
+PUEBLO|501,Polindara,ind.totoro,1.0,self_id,high,name match
+PUEBLO|505,Andakies,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|510,Piapoco,ind.piapoco,1.0,self_id,high,name match
+PUEBLO|520,Piaroa,ind.piaroa,1.0,self_id,high,name match
+PUEBLO|530,Piratapuyo,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|540,Pisamira,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|550,Puinave,ind.puinave,1.0,self_id,high,name match
+PUEBLO|560,Pastos,ind.pastos,1.0,self_id,high,name match
+PUEBLO|565,Quillacinga,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|570,Sáliva,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|580,Sikuani,ind.sikuani,1.0,self_id,high,name match
+PUEBLO|585,Mapayerri,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|590,Siona,ind.siona_secoya,1.0,self_id,high,name match
+PUEBLO|600,Siriano,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|610,Taiwano,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|620,Tanimuka,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|621,Tanigua,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|630,Tariano,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|640,Tatuyo,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|650,Totoró,ind.totoro,1.0,self_id,high,name match
+PUEBLO|660,Tikuna,ind.tikuna,1.0,self_id,high,name match
+PUEBLO|670,Tsiripu,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|680,Tukano,ind.tukano,1.0,self_id,high,name match
+PUEBLO|690,U`Wa,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|700,Tuyuca,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|710,Wounan,ind.wounaan,1.0,self_id,medium,manual match
+PUEBLO|720,Wayuu,ind.wayuu,1.0,self_id,high,name match
+PUEBLO|730,Muruí,ind.uitoto,1.0,self_id,medium,manual match
+PUEBLO|731,Muinane,ind.other_amazonian,1.0,self_id,medium,manual match
+PUEBLO|732,Yarí,ind.other_amazonian,1.0,self_id,medium,manual match
+PUEBLO|740,Yagua,ind.yagua,1.0,self_id,high,name match
+PUEBLO|750,Yanacona,ind.yanacona,1.0,self_id,high,name match
+PUEBLO|760,Yauna,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|770,Yukuna,ind.yukuna,1.0,self_id,medium,manual match
+PUEBLO|780,Yukpa,ind.yukpa,1.0,self_id,high,name match
+PUEBLO|790,Yurutí,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|800,Zenú,ind.zenu,1.0,self_id,high,name match
+PUEBLO|810,Guane,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|820,Mokana,ind.mokana,1.0,self_id,high,name match
+PUEBLO|830,Otavaleño,ind.kichwa.otavalo,1.0,self_id,high,name match
+PUEBLO|840,Kichwa,ind.kichwa.unspecified,1.0,self_id,medium,manual match
+PUEBLO|850,Kankuamo,ind.kankuamo,1.0,self_id,high,name match
+PUEBLO|855,Tayronas,ind.other_isthmo_caribbean,1.0,self_id,medium,manual match
+PUEBLO|860,Chitarero,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|870,Quimbaya,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|880,Calima,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|890,Panches,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|900,Indígenas Ecuador (Diferente De Otavaleños),ind.south_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|910,Indígenas Peru,ind.south_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|920,Indígenas Venezuela,ind.south_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|930,Indígenas Mexico,ind.mexican_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|940,Indígenas Brasil,ind.south_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|941,Yeral,ind.other_amazonian,1.0,self_id,medium,no leaf yet
+PUEBLO|950,Indígenas Panama,ind.central_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|960,Indigenas Bolivia,ind.south_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|970,Maya (Guatemala),ind.central_american_indigenous_unspecified,1.0,self_id,medium,manual match
+PUEBLO|999,Indigena Sin Información,ind.south_american_indigenous_unspecified,1.0,self_id,medium,manual match

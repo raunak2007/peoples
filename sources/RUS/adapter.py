@@ -163,8 +163,12 @@ def subjects() -> gpd.GeoDataFrame:
     return u.to_crs(4326)
 
 
+
 def run():
-    from pipeline.model_tier4 import model_regions
+    import sys
+    if str(HERE) not in sys.path:
+        sys.path.insert(0, str(HERE))
+    from lean_regions import model_regions  # memory-lean copy of pipeline.model_tier4.model_regions
     counts, pop = build_counts()
     units = subjects()
     missing = sorted(set(pop.index) ^ set(units.unit_id))
@@ -172,7 +176,7 @@ def run():
         raise ValueError(f"subjects without a match between table and boundaries: {missing}")
     units["admin_level"] = 1
     units["source_pop"] = units.unit_id.map(pop)
-    res = model_regions(ISO3, units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], counts)
+    res = model_regions(ISO3, units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], counts, block_rows=256)
     res.meta.update({
         "sources": ["Rosstat VPN-2020 vol. 5 table 1 (mirror: Internet Archive capture via GitHub)"],
         "unit_level": "federal subject (83; Crimea and Sevastopol excluded)",

@@ -1,0 +1,123 @@
+- id: eas.amarelo_bra
+  name: East Asian Brazilian, origin not reported
+  level: 3
+  parent: eas.nfs
+  endonym: Amarelo
+  alt_names:
+  - Amarela
+  - Amarelos
+  - Asian Brazilian
+  tags: []
+  notes: Brazil's census colour 'amarela'. Mostly Japanese, Chinese and Korean descent,
+    but the census does not split it (rule 8).
+- id: ind.tapeba
+  name: Tapeba
+  level: 3
+  parent: ind.amazonian
+  endonym: Tapeba
+  alt_names:
+  - Tapebas
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 11,333 responses.'
+- id: ind.kambeba
+  name: Kambeba
+  level: 3
+  parent: ind.amazonian
+  endonym: Kambeba
+  alt_names:
+  - Omagua
+  - Kambéba
+  - Cambeba
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 10,316 responses.'
+- id: ind.pankara
+  name: Pankará
+  level: 3
+  parent: ind.amazonian
+  endonym: Pankará
+  alt_names:
+  - Pankara
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 10,160 responses.'
+- id: ind.tabajara
+  name: Tabajara
+  level: 3
+  parent: ind.amazonian
+  endonym: Tabajara
+  alt_names: []
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 7,916 responses.'
+- id: ind.tupiniquim
+  name: Tupiniquim
+  level: 3
+  parent: ind.amazonian
+  endonym: Tupiniquim
+  alt_names:
+  - Tupinikim
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 7,547 responses.'
+- id: ind.truka
+  name: Truká
+  level: 3
+  parent: ind.amazonian
+  endonym: Truká
+  alt_names:
+  - Truka
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 6,999 responses.'
+- id: ind.pitaguari
+  name: Pitaguary
+  level: 3
+  parent: ind.amazonian
+  endonym: Pitaguary
+  alt_names:
+  - Pitaguari
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 6,325 responses.'
+- id: ind.kaixana
+  name: Kaixana
+  level: 3
+  parent: ind.amazonian
+  endonym: Kaixana
+  alt_names:
+  - Caixana
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 6,236 responses.'
+- id: ind.anace
+  name: Anacé
+  level: 3
+  parent: ind.amazonian
+  endonym: Anacé
+  alt_names:
+  - Anace
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 5,497 responses.'
+- id: ind.kambiwa
+  name: Kambiwá
+  level: 3
+  parent: ind.amazonian
+  endonym: Kambiwá
+  alt_names:
+  - Kambiwa
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 5,183 responses.'
+- id: ind.xukuru_kariri
+  name: Xukuru-Kariri
+  level: 3
+  parent: ind.amazonian
+  endonym: Xukuru-Kariri
+  alt_names:
+  - Xucuru-Kariri
+  tags:
+  - indigenous
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 4,956 responses.'

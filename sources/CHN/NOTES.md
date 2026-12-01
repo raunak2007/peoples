@@ -29,3 +29,11 @@ province. Counties in Hong Kong/Macau/Taiwan are dropped.
 - 京族 Jing -> `msea.viet`; 高山族 Gaoshan -> `aun.formosan_unspecified`; 景颇族 Jingpo -> `tbu.kachin`.
 - 未定族称人口 (836,488 undetermined) -> `eas.unrecognised_chn`.
 - 入籍 (16,595 naturalised foreigners) -> `unk.foreign_unspecified` (origin not tabulated).
+
+## Build memory
+The first build was OOM-killed at 9.4 GB RSS (160.6 M populated cells; `model_regions` keeps a
+float64 copy of all cell coordinates while `fill_unlabelled` makes two more). `run()`
+temporarily swaps `Cells.xy` for a float32 version (about 1 m precision; the coordinates
+are only used for the bounding box and the nearest-labelled-cell fill) for the duration of
+the `model_regions` call. A pipeline-level fix (float32 coordinates, or not holding `x, y`
+across the function) would make this unnecessary.

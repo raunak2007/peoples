@@ -1,0 +1,100 @@
+tier: "1"
+publisher: U.S. Census Bureau
+title: 2020 Census Detailed Demographic and Housing Characteristics File A (Detailed DHC-A), table T01001; 2020 Census Redistricting Data (P.L. 94-171) P1 and P2; American Community Survey 2020-2024 5-year B04006 and B04007
+url: https://www2.census.gov/programs-surveys/decennial/2020/data/detailed-dhc-a/
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: Public domain (U.S. Government work, 17 U.S.C. 105); the Census Data API metadata for these datasets states CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+licence_risk: null
+licence_status: ok
+year: 2020
+retrieved: 2026-12-01
+unit_level: Census tract (2020; 84,414 tracts in the 50 states and DC, about 3,900 people)
+mix_level: >-
+  Tract for published detailed groups. Groups suppressed in a tract (noisy count under 22) or published
+  only for states ("Other European", Hispanic "Hispanic"/"Latino"/"All other", "Other White, specified")
+  are filled from the county's (then state's) unpublished remainder. White people with no write-in are
+  split by ACS ancestry at tract (2020-2024 sample).
+boundary_vintage: 2020 cartographic boundary file cb_2020_us_tract_500k (same 2020 tracts as the census and the 2020-2024 ACS)
+sample_fraction: null
+category_basis: [self_id, race, ancestry]
+known_problems:
+  - Detailed DHC-A counts carry differential-privacy noise (SafeTab-P, MOE about 11 per detailed group per tract) and are suppressed under 22 in a tract, so they do not add up to the tract population; they are scaled to P.L. 94-171 pools, which carry separate (TopDown) noise.
+  - Multiracial people are split 1/k across their k races (brief section 5), then by the tract's "alone or in any combination" minus "alone" responses; people reporting two groups of one race (German and Irish) are split the same way.
+  - Hispanic people are coloured by Hispanic origin whatever their race (Mexican -> Mestizo (Mexico) etc.), except Hispanic American Indians alone, who go to their tribe. Hispanic Black people are not split out as Afro-Latino.
+  - National-origin answers that span several ethnic groups (Nigerian, Asian Indian, Chinese, Guyanese, Brazilian, Cuban…) go to the country's 'unspecified' or majority leaf, not split.
+  - Cuban has no own leaf; it uses edn.blanco_cub (Cuba's majority leaf). Venezuelan and Uruguayan likewise use their country's majority leaf.
+  - Black people with no write-in (14.3 million) go to afd.unspecified, White people with no write-in to edn.white_usa unless ACS ancestry moves them.
+  - ACS ancestry (rule 8 second source) is a sample, counts responses not persons, and is applied to White people who wrote no origin in 2020 in proportion to the tract's ancestry-reporting rate (B04007); 'American' stays edn.american.
+  - American Indian tribes without an own leaf go to ind.other_north_american; Alaska villages are matched to their people by name.
+  - Counts are scaled to the 2025 population grid by county (rescale_group); the split between tracts is the census's.
+stale: false
+sources_used:
+  - https://www2.census.gov/programs-surveys/decennial/2020/data/detailed-dhc-a/2020-ddhc-a.zip
+  - https://www2.census.gov/programs-surveys/decennial/2020/technical-documentation/complete-tech-docs/detailed-demographic-and-housing-characteristics-file-a/2020-census-hispanic-origin-and-race-iterations-list.xlsx
+  - https://www2.census.gov/programs-surveys/decennial/2020/technical-documentation/complete-tech-docs/detailed-demographic-and-housing-characteristics-file-a/2020census-detailed-dhc-a-techdoc.pdf
+  - https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/<State>/<st>2020.pl.zip (51 files)
+  - https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b04006.dat
+  - https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b04007.dat
+  - https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/ACS20245YR_Table_Shells.txt
+  - https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_tract_500k.zip
+sha256:
+  2020-ddhc-a.zip: 8b13635f8390db20c8cbd670cfa41a580fd82e63cc67adad75b0724bc5451e5b
+  2020-census-hispanic-origin-and-race-iterations-list.xlsx: 9f1d2de97aa5e332778072e1deff6f7a69c768ff788002c6d7e82544026f06a8
+  2020census-detailed-dhc-a-techdoc.pdf: 66af5b8f52d8382b80b45fb8aa328ca097313dba4cb35f71dab274a493560b88
+  geo/cb_2020_us_tract_500k.zip: 2375fd892078592cb6ede13ec81821923ce575f6d801b00c236bfe1521901394
+  acs/acsdt5y2024-b04006.dat: 04c946c8e37f6a3114fd3148c0c07307a25b9fed482ed95e121b6ad5404cdc91
+  acs/acsdt5y2024-b04007.dat: 7a34d55177a01616157145afe9a6d3dd86294264454a5c0f94f75cdec7cac347
+  acs/ACS20245YR_Table_Shells.txt: 5b46f4af873744a415c4974204010db976e2a61ff916674732f81c496a6b517d
+  pl/ak2020.pl.zip: c90837c12ab2f5fe99132c558705e8d0b5174afdf2a0d28b71927f535fe63487
+  pl/al2020.pl.zip: bd3fbbf22615b166869f9119aa12017b9a7b82baf0f22a9170e92a88a397cd77
+  pl/ar2020.pl.zip: 940ad2916676e443dfdab98c3e145fcf62ef9dcd9f10c763ccdb195f4d5f132e
+  pl/az2020.pl.zip: 56997e8b1b5175148fd3e1157ab57eee7c1722221cafebfd5d12fe2e687b2aff
+  pl/ca2020.pl.zip: e02c83c85a9a5d69ded4bf0d4c8ebe3f4bcd2d8e5911db765e9e42915ad1f753
+  pl/co2020.pl.zip: fce76008aedd10681bf0e57fa366ca788d280264edfe91e7d80a9b33ae86ab2c
+  pl/ct2020.pl.zip: c4a2d42a79c52de10ea9397cca43db59c2df38e6d6e66b4396a0de8bd3f66780
+  pl/dc2020.pl.zip: 21b5189f45ce260c4607c9579f4ad52d11920133af827b14b183121b48d40ce4
+  pl/de2020.pl.zip: 2d7743cc442574dc785c728e9637c5d4648bef518beef41b5f03756eb56ea78a
+  pl/fl2020.pl.zip: fdcc98180f634b69c40ed1d71a63fe00fdda4cda3e35fbaa6382336501f4b0cf
+  pl/ga2020.pl.zip: 26434588ceab435fa33a138ff999e4187c923a74732fcc488c3a0597b4adebcb
+  pl/hi2020.pl.zip: b7e1ba6350c5d75267b688504052af001ad227763995f6bb26ccdd92fc45261f
+  pl/ia2020.pl.zip: c55e8276080b684431b8629269d4225c31080ea17257a737f9d99e3cf2ac6822
+  pl/id2020.pl.zip: 89345b6d5d12ccdec8af4039b0a6f1f5ba4cd7ca86c8f73ad6250b5713e3df47
+  pl/il2020.pl.zip: e73f82d6aea0b9b372e9f8572c6edbedfa72ae9fc2039da84faf0cdf0c478a32
+  pl/in2020.pl.zip: 5f4999237a9bf3b3337865494d0d62c0a1dc620cad7e48caebaa83811f95901a
+  pl/ks2020.pl.zip: ac6b4ae5e2af4c8d639b46748d55927ee7821756f6073cc4f8238c1fb00498ee
+  pl/ky2020.pl.zip: 252a04b760e4da69665d5654108be2b63d55d294c1c0c608bfc7e7fcf2360ac4
+  pl/la2020.pl.zip: d8d9ea96195f2b848be70ef33dcb224d433d8d58025e11aaa0432c5211e5345c
+  pl/ma2020.pl.zip: 9857362fbc1162d3943685134a77a91542a70eb667f3477559d07fd0a81e4889
+  pl/md2020.pl.zip: 9af1e1f0185b6219a9432132ef78e47c2d74c474948d2ed6004c7061412393f3
+  pl/me2020.pl.zip: f9bb6fe4cf13bb28b44e4d6a8d5d3e5209f9249ebc402db7ea5c24f8a673ac07
+  pl/mi2020.pl.zip: 971bd53abeb1d905bb9b09bfe4dc1afe8514a916f24d285b289e0f66ec5cfb62
+  pl/mn2020.pl.zip: 7d30974597e73893d25ffef0975c8e673afcc1166f9919d5ff2a466a2e0e188f
+  pl/mo2020.pl.zip: 900d8a3bcc59e2cc3c174730e2a8704bd653af1fc043c9fbd73196e1c0d7fba5
+  pl/ms2020.pl.zip: cb64e3465cee9623dc574605f4dfcada33eaea6833062d31f769811fd20a5f26
+  pl/mt2020.pl.zip: e01288ce3ae37ae732eb61d40268c6ac3ec8f9772c8609c6e9ca538bdd0bc130
+  pl/nc2020.pl.zip: 04f2f250dad877d237d94f553f9cb2209594c2a021d15f9fdeedd4404db538db
+  pl/nd2020.pl.zip: a37d18e05a73b311a8fd7ade36dd5b17cac16ff125318c9ec6d2edd7f6968b71
+  pl/ne2020.pl.zip: 29298d68a5905cf9cb14cd64e35750d14727a330c5940ccf5238a8ae6e110300
+  pl/nh2020.pl.zip: 31852c0cfa871ea81f933bb1df904f0d45997097e38ade83db87ba58255d4468
+  pl/nj2020.pl.zip: caf0da4a9e9d46ced3f8020a7a2bf5240cd8805ed0679716f0cb2b8fcc65e811
+  pl/nm2020.pl.zip: 77133ba4bb2fb2c28d39993bb4cff5f1c42823c9d13b75e51e8ecf986354c259
+  pl/nv2020.pl.zip: ac7e792e0a1d6248ff1700159f4ec6a3a7b3330ebe10899bb4f47ab97c19952d
+  pl/ny2020.pl.zip: 9d046014bee6b61afa808c5dfe841a6d036c77bff70197472fbdd291a40b8ce2
+  pl/oh2020.pl.zip: ceef338247ad2dccc267885f2879e167ab6730c7a332d3ceb5aef9d6e2338aa0
+  pl/ok2020.pl.zip: e95c99e6385f4ed3a5ea67962444a53ad7a731f26d1dd88df2efde504f101dff
+  pl/or2020.pl.zip: f8e7fa8c331446850b1bf545e6c4aa63733373f582b11edd6b3cf31016bc4509
+  pl/pa2020.pl.zip: 2d33a7dab29c8dd5692bbde203d253e06eebbc44fcbaa96b1caa958d454026ae
+  pl/ri2020.pl.zip: a2a6de20d0bac0dfe91aef66d3c2dde0eb768863884fbc45d4f3df5c49f5dcd0
+  pl/sc2020.pl.zip: e8996f6873405d6c048c42e8878231fc7f152564295498ff586a041648a46bb5
+  pl/sd2020.pl.zip: 30d4edc3ccc86ad76a2a388c763ecdaebe23f43a5dcb92658587c04ca5cfa1a5
+  pl/tn2020.pl.zip: 89f843dbc717409169fef44df2682548c308c06c0d825451bf2e78340234daf2
+  pl/tx2020.pl.zip: 6fee8ca5759eb4942db25a59b8cbd3439ad4188279fccff87dac70a89ceca6ff
+  pl/ut2020.pl.zip: 4e6de13cd7b5307bfdd327446dd7107e2fdb790903f59186bb8285881531d0f0
+  pl/va2020.pl.zip: e33c7c1ac0aa84b5fe5ba20188d2e562c5c96b1c02f59e766e18d037b23df9e8
+  pl/vt2020.pl.zip: 6a18a3364dff5e0432b25f4b4972eaf22ac0699ea0273430509a9b6a763638e9
+  pl/wa2020.pl.zip: dde77f2db632a4af274a968c39a7ab58fac6cfd90718e4a72ec239b84980db5b
+  pl/wi2020.pl.zip: e70f80ef4a803cdeb1e1767fc42e13f7d01ce9f98566c82ca4c2379aa9809f7f
+  pl/wv2020.pl.zip: 8356c49f300e9c18658de56c06e551f5e8cb591c395fc3d1748077d46322889b
+  pl/wy2020.pl.zip: 98dd7d035942fea2758e0fcabe71efa0588a7ec7c9c33110bcde493fe8e8b942

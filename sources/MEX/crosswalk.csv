@@ -1,0 +1,143 @@
+source_code,source_label,group_id,share,basis,confidence,note
+LANG|0101,"Self-ascribed indigenous, speaks Kickapoo",ind.kickapoo,1.0,language,high,people named by the language they speak
+LANG|0201,"Self-ascribed indigenous, speaks Pápago",ind.tohono_oodham,1.0,language,high,people named by the language they speak
+LANG|0202,"Self-ascribed indigenous, speaks Pima",ind.pima,1.0,language,high,people named by the language they speak
+LANG|0203,"Self-ascribed indigenous, speaks Tepehuano del norte",ind.tepehuano_norte,1.0,language,high,people named by the language they speak
+LANG|0204,"Self-ascribed indigenous, speaks Tepehuano del sur",ind.tepehuano_sur,1.0,language,high,people named by the language they speak
+LANG|0205,"Self-ascribed indigenous, speaks Tarahumara",ind.raramuri,1.0,language,high,people named by the language they speak
+LANG|0206,"Self-ascribed indigenous, speaks Guarijío",ind.guarijio,1.0,language,high,people named by the language they speak
+LANG|0207,"Self-ascribed indigenous, speaks Yaqui",ind.yaqui,1.0,language,high,people named by the language they speak
+LANG|0208,"Self-ascribed indigenous, speaks Mayo",ind.mayo,1.0,language,high,people named by the language they speak
+LANG|0209,"Self-ascribed indigenous, speaks Cora",ind.cora,1.0,language,high,people named by the language they speak
+LANG|0210,"Self-ascribed indigenous, speaks Huichol",ind.wixarika,1.0,language,high,people named by the language they speak
+LANG|0211,"Self-ascribed indigenous, speaks Náhuatl",ind.nahua,1.0,language,high,people named by the language they speak
+LANG|0301,"Self-ascribed indigenous, speaks Paipai",ind.yuman,1.0,language,high,people named by the language they speak
+LANG|0303,"Self-ascribed indigenous, speaks Cucapá",ind.yuman,1.0,language,high,people named by the language they speak
+LANG|0304,"Self-ascribed indigenous, speaks Kumiai",ind.yuman,1.0,language,high,people named by the language they speak
+LANG|0305,"Self-ascribed indigenous, speaks Kiliwa",ind.yuman,1.0,language,high,people named by the language they speak
+LANG|0401,"Self-ascribed indigenous, speaks Seri",ind.other_mesoamerican,1.0,language,medium,people named by the language they speak
+LANG|0501,"Self-ascribed indigenous, speaks Otomí",ind.otomi,1.0,language,high,people named by the language they speak
+LANG|0502,"Self-ascribed indigenous, speaks Mazahua",ind.mazahua,1.0,language,high,people named by the language they speak
+LANG|0503,"Self-ascribed indigenous, speaks Matlatzinca",ind.matlatzinca,1.0,language,high,people named by the language they speak
+LANG|0504,"Self-ascribed indigenous, speaks Tlahuica",ind.other_mesoamerican,1.0,language,medium,people named by the language they speak
+LANG|0505,"Self-ascribed indigenous, speaks Pame",ind.pame,1.0,language,high,people named by the language they speak
+LANG|0506,"Self-ascribed indigenous, speaks Chichimeco Jonaz",ind.chichimeca_jonaz,1.0,language,high,people named by the language they speak
+LANG|0507,"Self-ascribed indigenous, speaks Chinanteco",ind.chinantec,1.0,language,high,people named by the language they speak
+LANG|0508,"Self-ascribed indigenous, speaks Tlapaneco",ind.mephaa,1.0,language,high,people named by the language they speak
+LANG|0509,"Self-ascribed indigenous, speaks Mazateco",ind.mazatec,1.0,language,high,people named by the language they speak
+LANG|0510,"Self-ascribed indigenous, speaks Ixcateco",ind.other_mesoamerican,1.0,language,medium,people named by the language they speak
+LANG|0511,"Self-ascribed indigenous, speaks Chocholteco",ind.other_mesoamerican,1.0,language,medium,people named by the language they speak
+LANG|0512,"Self-ascribed indigenous, speaks Popoloca",ind.popoloca,1.0,language,high,people named by the language they speak
+LANG|0513,"Self-ascribed indigenous, speaks Zapoteco",ind.zapotec,1.0,language,high,people named by the language they speak
+LANG|0514,"Self-ascribed indigenous, speaks Chatino",ind.chatino,1.0,language,high,people named by the language they speak
+LANG|0515,"Self-ascribed indigenous, speaks Amuzgo",ind.amuzgo,1.0,language,high,people named by the language they speak
+LANG|0516,"Self-ascribed indigenous, speaks Mixteco",ind.mixtec,1.0,language,high,people named by the language they speak
+LANG|0517,"Self-ascribed indigenous, speaks Cuicateco",ind.cuicatec,1.0,language,high,people named by the language they speak
+LANG|0518,"Self-ascribed indigenous, speaks Triqui",ind.triqui,1.0,language,high,people named by the language they speak
+LANG|0601,"Self-ascribed indigenous, speaks Huasteco",ind.teenek,1.0,language,high,people named by the language they speak
+LANG|0602,"Self-ascribed indigenous, speaks Maya",ind.yucatec_maya,1.0,language,high,people named by the language they speak
+LANG|0603,"Self-ascribed indigenous, speaks Lacandón",ind.lacandon,1.0,language,high,people named by the language they speak
+LANG|0604,"Self-ascribed indigenous, speaks Ch'ol",ind.chol,1.0,language,high,people named by the language they speak
+LANG|0605,"Self-ascribed indigenous, speaks Chontal de Tabasco",ind.chontal_tabasco,1.0,language,high,people named by the language they speak
+LANG|0606,"Self-ascribed indigenous, speaks Tseltal",ind.tseltal,1.0,language,high,people named by the language they speak
+LANG|0607,"Self-ascribed indigenous, speaks Tsotsil",ind.tsotsil,1.0,language,high,people named by the language they speak
+LANG|0608,"Self-ascribed indigenous, speaks Q’anjob’al",ind.qanjobal,1.0,language,high,people named by the language they speak
+LANG|0609,"Self-ascribed indigenous, speaks Akateko",ind.akateko,1.0,language,high,people named by the language they speak
+LANG|0610,"Self-ascribed indigenous, speaks Jakalteko",ind.jakalteko,1.0,language,high,people named by the language they speak
+LANG|0611,"Self-ascribed indigenous, speaks Qato'k",ind.other_mesoamerican,1.0,language,medium,people named by the language they speak
+LANG|0612,"Self-ascribed indigenous, speaks Chuj",ind.chuj,1.0,language,high,people named by the language they speak
+LANG|0613,"Self-ascribed indigenous, speaks Tojolabal",ind.tojolabal,1.0,language,high,people named by the language they speak
+LANG|0614,"Self-ascribed indigenous, speaks Q’eqchi’",ind.qeqchi,1.0,language,high,people named by the language they speak
+LANG|0615,"Self-ascribed indigenous, speaks K’iche’",ind.kiche,1.0,language,high,people named by the language they speak
+LANG|0616,"Self-ascribed indigenous, speaks Kaqchikel",ind.kaqchikel,1.0,language,high,people named by the language they speak
+LANG|0617,"Self-ascribed indigenous, speaks Teko",ind.tektiteko,1.0,language,high,people named by the language they speak
+LANG|0618,"Self-ascribed indigenous, speaks Mam",ind.mam,1.0,language,high,people named by the language they speak
+LANG|0619,"Self-ascribed indigenous, speaks Awakateko",ind.awakateko,1.0,language,high,people named by the language they speak
+LANG|0620,"Self-ascribed indigenous, speaks Ixil",ind.ixil,1.0,language,high,people named by the language they speak
+LANG|0701,"Self-ascribed indigenous, speaks Totonaco",ind.totonac,1.0,language,high,people named by the language they speak
+LANG|0702,"Self-ascribed indigenous, speaks Tepehua",ind.tepehua,1.0,language,high,people named by the language they speak
+LANG|0801,"Self-ascribed indigenous, speaks Tarasco",ind.purepecha,1.0,language,high,people named by the language they speak
+LANG|0901,"Self-ascribed indigenous, speaks Mixe",ind.mixe,1.0,language,high,people named by the language they speak
+LANG|0902,"Self-ascribed indigenous, speaks Sayulteco",ind.popoluca,1.0,language,high,people named by the language they speak
+LANG|0903,"Self-ascribed indigenous, speaks Oluteco",ind.popoluca,1.0,language,high,people named by the language they speak
+LANG|0904,"Self-ascribed indigenous, speaks Texistepequeño",ind.popoluca,1.0,language,high,people named by the language they speak
+LANG|0905,"Self-ascribed indigenous, speaks Ayapaneco",ind.other_mesoamerican,1.0,language,medium,people named by the language they speak
+LANG|0906,"Self-ascribed indigenous, speaks Popoluca de la Sierra",ind.popoluca,1.0,language,high,people named by the language they speak
+LANG|0907,"Self-ascribed indigenous, speaks Zoque",ind.zoque,1.0,language,high,people named by the language they speak
+LANG|1001,"Self-ascribed indigenous, speaks Chontal de Oaxaca",ind.chontal_oaxaca,1.0,language,high,people named by the language they speak
+LANG|1101,"Self-ascribed indigenous, speaks Huave",ind.huave,1.0,language,high,people named by the language they speak
+LANG|8000,"Self-ascribed indigenous, speaks Otras lenguas indígenas de América",ind.other,1.0,language,medium,people named by the language they speak
+LANG|9010,"Self-ascribed indigenous, speaks Chontal insuficientemente especificado",ind.mexican_indigenous_unspecified,1.0,language,medium,people named by the language they speak
+LANG|9020,"Self-ascribed indigenous, speaks Tepehuano insuficientemente especificado",ind.mexican_indigenous_unspecified,1.0,language,medium,people named by the language they speak
+LANG|9030,"Self-ascribed indigenous, speaks Popoluca insuficientemente especificado",ind.popoluca,1.0,language,high,people named by the language they speak
+SPLIT|0101,"Self-ascribed indigenous, no language reported; share of Kickapoo speakers in the municipality",ind.kickapoo,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0201,"Self-ascribed indigenous, no language reported; share of Pápago speakers in the municipality",ind.tohono_oodham,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0202,"Self-ascribed indigenous, no language reported; share of Pima speakers in the municipality",ind.pima,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0203,"Self-ascribed indigenous, no language reported; share of Tepehuano del norte speakers in the municipality",ind.tepehuano_norte,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0204,"Self-ascribed indigenous, no language reported; share of Tepehuano del sur speakers in the municipality",ind.tepehuano_sur,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0205,"Self-ascribed indigenous, no language reported; share of Tarahumara speakers in the municipality",ind.raramuri,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0206,"Self-ascribed indigenous, no language reported; share of Guarijío speakers in the municipality",ind.guarijio,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0207,"Self-ascribed indigenous, no language reported; share of Yaqui speakers in the municipality",ind.yaqui,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0208,"Self-ascribed indigenous, no language reported; share of Mayo speakers in the municipality",ind.mayo,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0209,"Self-ascribed indigenous, no language reported; share of Cora speakers in the municipality",ind.cora,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0210,"Self-ascribed indigenous, no language reported; share of Huichol speakers in the municipality",ind.wixarika,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0211,"Self-ascribed indigenous, no language reported; share of Náhuatl speakers in the municipality",ind.nahua,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0301,"Self-ascribed indigenous, no language reported; share of Paipai speakers in the municipality",ind.yuman,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0303,"Self-ascribed indigenous, no language reported; share of Cucapá speakers in the municipality",ind.yuman,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0304,"Self-ascribed indigenous, no language reported; share of Kumiai speakers in the municipality",ind.yuman,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0305,"Self-ascribed indigenous, no language reported; share of Kiliwa speakers in the municipality",ind.yuman,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0401,"Self-ascribed indigenous, no language reported; share of Seri speakers in the municipality",ind.other_mesoamerican,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0501,"Self-ascribed indigenous, no language reported; share of Otomí speakers in the municipality",ind.otomi,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0502,"Self-ascribed indigenous, no language reported; share of Mazahua speakers in the municipality",ind.mazahua,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0503,"Self-ascribed indigenous, no language reported; share of Matlatzinca speakers in the municipality",ind.matlatzinca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0504,"Self-ascribed indigenous, no language reported; share of Tlahuica speakers in the municipality",ind.other_mesoamerican,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0505,"Self-ascribed indigenous, no language reported; share of Pame speakers in the municipality",ind.pame,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0506,"Self-ascribed indigenous, no language reported; share of Chichimeco Jonaz speakers in the municipality",ind.chichimeca_jonaz,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0507,"Self-ascribed indigenous, no language reported; share of Chinanteco speakers in the municipality",ind.chinantec,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0508,"Self-ascribed indigenous, no language reported; share of Tlapaneco speakers in the municipality",ind.mephaa,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0509,"Self-ascribed indigenous, no language reported; share of Mazateco speakers in the municipality",ind.mazatec,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0510,"Self-ascribed indigenous, no language reported; share of Ixcateco speakers in the municipality",ind.other_mesoamerican,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0511,"Self-ascribed indigenous, no language reported; share of Chocholteco speakers in the municipality",ind.other_mesoamerican,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0512,"Self-ascribed indigenous, no language reported; share of Popoloca speakers in the municipality",ind.popoloca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0513,"Self-ascribed indigenous, no language reported; share of Zapoteco speakers in the municipality",ind.zapotec,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0514,"Self-ascribed indigenous, no language reported; share of Chatino speakers in the municipality",ind.chatino,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0515,"Self-ascribed indigenous, no language reported; share of Amuzgo speakers in the municipality",ind.amuzgo,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0516,"Self-ascribed indigenous, no language reported; share of Mixteco speakers in the municipality",ind.mixtec,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0517,"Self-ascribed indigenous, no language reported; share of Cuicateco speakers in the municipality",ind.cuicatec,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0518,"Self-ascribed indigenous, no language reported; share of Triqui speakers in the municipality",ind.triqui,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0601,"Self-ascribed indigenous, no language reported; share of Huasteco speakers in the municipality",ind.teenek,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0602,"Self-ascribed indigenous, no language reported; share of Maya speakers in the municipality",ind.yucatec_maya,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0603,"Self-ascribed indigenous, no language reported; share of Lacandón speakers in the municipality",ind.lacandon,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0604,"Self-ascribed indigenous, no language reported; share of Ch'ol speakers in the municipality",ind.chol,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0605,"Self-ascribed indigenous, no language reported; share of Chontal de Tabasco speakers in the municipality",ind.chontal_tabasco,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0606,"Self-ascribed indigenous, no language reported; share of Tseltal speakers in the municipality",ind.tseltal,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0607,"Self-ascribed indigenous, no language reported; share of Tsotsil speakers in the municipality",ind.tsotsil,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0608,"Self-ascribed indigenous, no language reported; share of Q’anjob’al speakers in the municipality",ind.qanjobal,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0609,"Self-ascribed indigenous, no language reported; share of Akateko speakers in the municipality",ind.akateko,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0610,"Self-ascribed indigenous, no language reported; share of Jakalteko speakers in the municipality",ind.jakalteko,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0611,"Self-ascribed indigenous, no language reported; share of Qato'k speakers in the municipality",ind.other_mesoamerican,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0612,"Self-ascribed indigenous, no language reported; share of Chuj speakers in the municipality",ind.chuj,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0613,"Self-ascribed indigenous, no language reported; share of Tojolabal speakers in the municipality",ind.tojolabal,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0614,"Self-ascribed indigenous, no language reported; share of Q’eqchi’ speakers in the municipality",ind.qeqchi,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0615,"Self-ascribed indigenous, no language reported; share of K’iche’ speakers in the municipality",ind.kiche,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0616,"Self-ascribed indigenous, no language reported; share of Kaqchikel speakers in the municipality",ind.kaqchikel,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0617,"Self-ascribed indigenous, no language reported; share of Teko speakers in the municipality",ind.tektiteko,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0618,"Self-ascribed indigenous, no language reported; share of Mam speakers in the municipality",ind.mam,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0619,"Self-ascribed indigenous, no language reported; share of Awakateko speakers in the municipality",ind.awakateko,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0620,"Self-ascribed indigenous, no language reported; share of Ixil speakers in the municipality",ind.ixil,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0701,"Self-ascribed indigenous, no language reported; share of Totonaco speakers in the municipality",ind.totonac,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0702,"Self-ascribed indigenous, no language reported; share of Tepehua speakers in the municipality",ind.tepehua,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0801,"Self-ascribed indigenous, no language reported; share of Tarasco speakers in the municipality",ind.purepecha,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0901,"Self-ascribed indigenous, no language reported; share of Mixe speakers in the municipality",ind.mixe,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0902,"Self-ascribed indigenous, no language reported; share of Sayulteco speakers in the municipality",ind.popoluca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0903,"Self-ascribed indigenous, no language reported; share of Oluteco speakers in the municipality",ind.popoluca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0904,"Self-ascribed indigenous, no language reported; share of Texistepequeño speakers in the municipality",ind.popoluca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0905,"Self-ascribed indigenous, no language reported; share of Ayapaneco speakers in the municipality",ind.other_mesoamerican,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0906,"Self-ascribed indigenous, no language reported; share of Popoluca de la Sierra speakers in the municipality",ind.popoluca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|0907,"Self-ascribed indigenous, no language reported; share of Zoque speakers in the municipality",ind.zoque,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|1001,"Self-ascribed indigenous, no language reported; share of Chontal de Oaxaca speakers in the municipality",ind.chontal_oaxaca,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+SPLIT|1101,"Self-ascribed indigenous, no language reported; share of Huave speakers in the municipality",ind.huave,1.0,modelled,low,non-speakers split by the municipality language mix (R15)
+IND|unspecified,"Self-ascribed indigenous, people not identifiable (no language and few speakers in the municipality)",ind.mexican_indigenous_unspecified,1.0,self_id,high,
+AFRO,"Afromexicano(a), negro(a) o afrodescendiente",afd.afro_mexican,1.0,self_id,high,persons also self-ascribed indigenous count 1/2 here
+RESID,Neither indigenous nor Afro-descendant (residual),mix.mestizo_mex,1.0,residual,medium,brief section 5
+NS,Indigenous self-ascription not specified,unk.unspecified,1.0,self_id,high,not stated

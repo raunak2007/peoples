@@ -1,0 +1,30 @@
+tier: '4'
+publisher: Statistics Sierra Leone
+title: Sierra Leone 2015 Population and Housing Census, Thematic Report on Population Structure and Population Distribution,
+  Table 5.2 Ethnic composition of Sierra Leone, regions and districts
+url: https://www.statistics.sl/
+mirror_url: https://sierraleone.unfpa.org/sites/default/files/pub-pdf/Population%20structure%20Report_1.pdf
+manual_fetch: false
+account_required: false
+licence: not found
+licence_risk: unknown
+licence_status: ok
+year: 2015
+retrieved: '2026-12-01'
+sha256:
+  sl2015_popstructure.pdf: 36184c23c74d400584e9dc3fe93fcadd154ca89e163d18579d6c24b3a9c1f54c
+unit_level: national total only
+mix_level: null
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- self_id
+known_problems:
+- Shares are printed percentages (one decimal); Vai (0.0) and non-Sierra Leoneans (0.5) are left to the homeland model.
+- Madingo mapped to waf.malinke (Maninka; alt name Mandingo).
+- 'Table 5.2 also gives the shares for the 4 regions and 14 districts (2015 boundaries): a district adapter with model_regions
+  would be possible.'
+stale: false
+national_targets_only: true
+sources_used:
+- https://www.statistics.sl/

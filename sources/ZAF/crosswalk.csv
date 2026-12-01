@@ -1,0 +1,71 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Black African|Afrikaans,"Black African, first language Afrikaans",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
+Black African|English,"Black African, first language English",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
+Black African|IsiNdebele,"Black African, first language IsiNdebele",bnt.ndebele_southafrica,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|IsiXhosa,"Black African, first language IsiXhosa",bnt.xhosa,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|IsiZulu,"Black African, first language IsiZulu",bnt.zulu,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|Not applicable,"Black African, first language Not applicable",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
+Black African|Other,"Black African, first language Other",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
+Black African|Sepedi,"Black African, first language Sepedi",bnt.pedi,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|Sesotho,"Black African, first language Sesotho",bnt.sotho,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|Setswana,"Black African, first language Setswana",bnt.tswana,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|SiSwati,"Black African, first language SiSwati",bnt.swazi,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|Sign language,"Black African, first language Sign language",bnt.black_south_african_unspecified,1,race,high,"first language not a Bantu language of South Africa, or not stated"
+Black African|Tshivenda,"Black African, first language Tshivenda",bnt.venda,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Black African|Xitsonga,"Black African, first language Xitsonga",bnt.tsonga,1,language,medium,"race split by first language (ward IPF, see NOTES.md)"
+Coloured|Afrikaans,"Coloured, first language Afrikaans",mix.coloured,1,race,high,
+Coloured|English,"Coloured, first language English",mix.coloured,1,race,high,
+Coloured|IsiNdebele,"Coloured, first language IsiNdebele",mix.coloured,1,race,high,
+Coloured|IsiXhosa,"Coloured, first language IsiXhosa",mix.coloured,1,race,high,
+Coloured|IsiZulu,"Coloured, first language IsiZulu",mix.coloured,1,race,high,
+Coloured|Not applicable,"Coloured, first language Not applicable",mix.coloured,1,race,high,
+Coloured|Other,"Coloured, first language Other",mix.coloured,1,race,high,
+Coloured|Sepedi,"Coloured, first language Sepedi",mix.coloured,1,race,high,
+Coloured|Sesotho,"Coloured, first language Sesotho",mix.coloured,1,race,high,
+Coloured|Setswana,"Coloured, first language Setswana",mix.coloured,1,race,high,
+Coloured|SiSwati,"Coloured, first language SiSwati",mix.coloured,1,race,high,
+Coloured|Sign language,"Coloured, first language Sign language",mix.coloured,1,race,high,
+Coloured|Tshivenda,"Coloured, first language Tshivenda",mix.coloured,1,race,high,
+Coloured|Xitsonga,"Coloured, first language Xitsonga",mix.coloured,1,race,high,
+Indian or Asian|Afrikaans,"Indian or Asian, first language Afrikaans",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|English,"Indian or Asian, first language English",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|IsiNdebele,"Indian or Asian, first language IsiNdebele",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|IsiXhosa,"Indian or Asian, first language IsiXhosa",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|IsiZulu,"Indian or Asian, first language IsiZulu",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Not applicable,"Indian or Asian, first language Not applicable",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Other,"Indian or Asian, first language Other",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Sepedi,"Indian or Asian, first language Sepedi",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Sesotho,"Indian or Asian, first language Sesotho",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Setswana,"Indian or Asian, first language Setswana",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|SiSwati,"Indian or Asian, first language SiSwati",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Sign language,"Indian or Asian, first language Sign language",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Tshivenda,"Indian or Asian, first language Tshivenda",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Indian or Asian|Xitsonga,"Indian or Asian, first language Xitsonga",sas.south_african_indian,1,race,high,includes the small Chinese and other Asian population
+Other|Afrikaans,"Other population group, first language Afrikaans",unk.other_unspecified,1,race,high,
+Other|English,"Other population group, first language English",unk.other_unspecified,1,race,high,
+Other|IsiNdebele,"Other population group, first language IsiNdebele",unk.other_unspecified,1,race,high,
+Other|IsiXhosa,"Other population group, first language IsiXhosa",unk.other_unspecified,1,race,high,
+Other|IsiZulu,"Other population group, first language IsiZulu",unk.other_unspecified,1,race,high,
+Other|Not applicable,"Other population group, first language Not applicable",unk.other_unspecified,1,race,high,
+Other|Other,"Other population group, first language Other",unk.other_unspecified,1,race,high,
+Other|Sepedi,"Other population group, first language Sepedi",unk.other_unspecified,1,race,high,
+Other|Sesotho,"Other population group, first language Sesotho",unk.other_unspecified,1,race,high,
+Other|Setswana,"Other population group, first language Setswana",unk.other_unspecified,1,race,high,
+Other|SiSwati,"Other population group, first language SiSwati",unk.other_unspecified,1,race,high,
+Other|Sign language,"Other population group, first language Sign language",unk.other_unspecified,1,race,high,
+Other|Tshivenda,"Other population group, first language Tshivenda",unk.other_unspecified,1,race,high,
+Other|Xitsonga,"Other population group, first language Xitsonga",unk.other_unspecified,1,race,high,
+White|Afrikaans,"White, first language Afrikaans",edn.afrikaner,1,language,medium,race split by first language (ward IPF)
+White|English,"White, first language English",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|IsiNdebele,"White, first language IsiNdebele",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|IsiXhosa,"White, first language IsiXhosa",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|IsiZulu,"White, first language IsiZulu",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Not applicable,"White, first language Not applicable",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Other,"White, first language Other",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Sepedi,"White, first language Sepedi",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Sesotho,"White, first language Sesotho",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Setswana,"White, first language Setswana",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|SiSwati,"White, first language SiSwati",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Sign language,"White, first language Sign language",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Tshivenda,"White, first language Tshivenda",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|Xitsonga,"White, first language Xitsonga",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)

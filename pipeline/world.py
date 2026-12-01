@@ -55,11 +55,11 @@ def build_all(isos: list[str], jobs: int, model_only: bool, skip_existing: bool)
         for f in as_completed(futs):
             iso, r = f.result(); results[iso] = r
             print(f"[{time.time()-t0:6.0f}s] {iso}: {'ERROR' if isinstance(r, str) else r.get('n_dots')}", flush=True)
-    import fcntl
+    # Big grids build one at a time. Callers that may overlap with other builds wrap the whole
+    # command in `flock /tmp/worlddots-build.lock` (docs/ADAPTERS.md); no inner lock here, which
+    # would deadlock under that outer flock.
     for i in big:
-        with open("/tmp/worlddots-build.lock", "w") as lk:   # same lock as docs/ADAPTERS.md
-            fcntl.flock(lk, fcntl.LOCK_EX)
-            iso, r = build_one(i, model_only); results[iso] = r
+        iso, r = build_one(i, model_only); results[iso] = r
         print(f"[{time.time()-t0:6.0f}s] {iso}: {'ERROR' if isinstance(r, str) else r.get('n_dots')}", flush=True)
     errs = {k: v for k, v in results.items() if isinstance(v, str)}
     (STATS.parent / "build_errors.json").write_text(json.dumps(errs, indent=1))

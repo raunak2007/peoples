@@ -25,8 +25,12 @@ known_problems:
   report (sub-group sums checked against the printed Kalenjin, Luhya and Mijikenda totals).
 - National totals only; placement is the Tier 4 homeland model.
 - 'Unmapped remainder (0.6%): non-Kenyans other than East Africans, Kenyan Americans, Wayyu, not stated.'
-- Kalenjin sub-groups Arror, Endo, Endorois, Lembus, Samor, Senger go to nsa.kalenjin.other; Ogiek and Dorobo to nsa.ogiek;
-  Abakhenye and Batura to bnt.luhya.other.
+- 'Census sub-groups that GREG (the homeland map) does not place in Kenya are merged into the parent leaf so the model can
+  place them: all Luhya sub-groups -> bnt.luhya.unspecified, all Mijikenda sub-groups -> bnt.mijikenda.unspecified, Kalenjin
+  sub-groups other than Kipsigis, Nandi, Pokot, Keiyo, Tugen, Marakwet and Terik (incl. Ogiek listed under Kalenjin) -> nsa.kalenjin.unspecified.
+  Full census detail mapped to leaves is in census_detail.csv.'
+- Groups with no GREG homeland in Kenya (e.g. Turkana, Meru, Embu, Samburu) are spread by the model in proportion
+  to population; see coordinator report.
 stale: false
 national_targets_only: true
 sources_used:

@@ -1,0 +1,40 @@
+tier: "1"
+publisher: Instituto Brasileiro de Geografia e Estatística (IBGE)
+title: 'Censo Demográfico 2022 - Agregados por setores censitários (básico, cor ou raça, pessoas indígenas); Etnias e Línguas Indígenas, Tabela complementar 25'
+url: https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'not found (no general IBGE data licence located; IBGE product terms require the credit "Fonte: IBGE")'
+licence_risk: unknown
+licence_status: ok
+year: 2022
+retrieved: 2026-12-01
+sha256:
+  Agregados_por_setores_basico_BR_20260520.zip: ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63
+  Agregados_por_setores_cor_ou_raca_BR.zip: cd4d628878f619b69c9e0d06e613011a05b67643edbb3cfc25735ae6b6941b1a
+  Agregados_por_setores_pessoas_indigenas_BR.zip: 31a1e1af798966ec75f62777f6366faee6ec7336631a2330abc85e82c6bfb13d
+  BR_setores_CD2022.gpkg: 7b961b05adaedd23ca4a4951bbf1e3bf98c3c2f68e99756e28394f9338d1ab8f
+  Tabela_complementar_25.xlsx: f36bef71396e55defa595e8e336db068d40b76776e71f9a280fe3445e1e67502
+  dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx: c2630e685e1156e4bd3a62c79c62b93a83d8a41bfa0da75f6e21b9404619c3f0
+unit_level: Setor censitário (468,099 sectors in the tables; 467,9xx polygons after merging multipart features)
+mix_level: municipality (5,570) for the split of indigenous persons into etnias
+boundary_vintage: Malha de setores censitários 2022 (IBGE, with attributes), simplified to 5e-5 degrees for rasterising
+sample_fraction: null
+category_basis: [race, self_id]
+known_problems:
+  - No ancestry. Branco (43%) is one "White, no origin reported (Brazil)" leaf, amarela is not split into Japanese, Chinese or Korean (rule 8).
+  - Cells with 1-2 persons are suppressed ("X"); they are filled so each sector's colours sum to its total, using the municipality colour mix.
+  - '"Pessoa indígena" (1.69M) is wider than cor/raça indígena (1.23M): it includes people in indigenous localities who chose another colour. The difference is taken from the sector''s other colours pro rata.'
+  - Etnia is published only by municipality and allows two etnias per person; responses are normalised to shares and applied to every sector of the municipality.
+  - About 290 etnias have no taxonomy leaf yet and are pooled in "Other Amazonian and lowland South American" (see NOTES.md and new leaves wanted).
+  - Quilombola is a tag, not a leaf (DECISIONS D-005); quilombolas stay in their colour.
+  - Counts are scaled to the 2025 grid by municipality (rescale_group); the census split between sectors is kept.
+stale: false
+sources_used:
+  - https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_basico_BR_20260520.zip
+  - https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_cor_ou_raca_BR.zip
+  - https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_pessoas_indigenas_BR.zip
+  - https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/malha_com_atributos/setores/gpkg/BR/BR_setores_CD2022.gpkg
+  - https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Etnias_e_Linguas_Indigenas_principais_caracteristicas_sociodemograficas_Resultados_do_universo/Tabelas_complementares/xlsx/Tabela_complementar_25.xlsx
+  - https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx

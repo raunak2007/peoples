@@ -1,0 +1,24 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Români,Romanians,eeu.romanian,1,self_id,high,
+Maghiari,Hungarians,eeu.hungarian_people,1,self_id,high,includes Székely (alt name of the leaf)
+Romi,Roma,eeu.roma,1,self_id,high,census count; independent estimates are much higher (undercounted tag)
+Ucraineni,Ukrainians,eeu.ukrainian,1,self_id,high,
+Germani,Germans,nwe.german_people,1,self_id,high,Transylvanian Saxons and Banat Swabians
+Turci,Turks,iac.turkish,1,self_id,high,Dobruja Turks
+Rusi-Lipoveni,Russians-Lipovans,eeu.russian,1,self_id,high,Lipovans are an alt name of the Russian leaf
+Tatari,Tatars,tms.crimean_tatar,1,self_id,high,Dobrujan Tatars (alt name of the Crimean Tatar leaf)
+Slovaci,Slovaks,eeu.slovak,1,self_id,high,
+Bulgari,Bulgarians,eeu.bulgarian,1,self_id,high,includes Banat Bulgarians
+Greci,Greeks,seu.greek_people,1,self_id,high,
+Italieni,Italians,seu.italian_people,1,self_id,high,
+Evrei,Jews,mena.jewish_unspecified,1,self_id,high,
+Ruteni,Ruthenians,eeu.rusyn,1,self_id,high,
+Armeni,Armenians,iac.armenian_people,1,self_id,high,
+Sarbi,Serbs,eeu.serb,1,self_id,high,
+Polonezi,Poles,eeu.polish,1,self_id,high,
+Albanezi,Albanians,seu.albanian_people,1,self_id,high,
+Cehi,Czechs,eeu.czech,1,self_id,high,
+Croati,Croats,eeu.croat,1,self_id,high,Carașovans included
+Macedoneni,Macedonians,eeu.macedonian,1,self_id,medium,Slavic Macedonians; Aromanians are a separate answer within Alta etnie
+Alta etnie,Other ethnicity,unk.other_unspecified,1,self_id,medium,"aggregate of small groups (Aromanians, Csángós, Chinese, Moldovans, etc.) not itemised at UAT level"
+Informație nedisponibila,Information not available,unk.no_response,1,residual,high,13% of residents; mostly enumerated from administrative records

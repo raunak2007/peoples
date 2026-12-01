@@ -1,0 +1,75 @@
+# India (IND) — notes
+
+## Sources
+
+- **Census 2011 C-16** *Population by mother tongue*, one XLSX per state/UT from the ORGI NADA
+  catalogue (catalog 10191–10226). Rows: state, district, sub-district; each scheduled or
+  non-scheduled language (`LLL000`), its detailed mother tongues (`LLLnnn`) and a per-language
+  "Others" row (`LLL999`); a final "124 OTHERS" row has no detail. The adapter uses the detailed
+  rows (plus "124 OTHERS"), so Hindi is split into Bhojpuri, Rajasthani, Chhattisgarhi, Magahi,
+  Haryanvi, Marwari … and only "Hindi" proper (322M) stays `sas.hindi`. Detail + lone headers sum to
+  1,210,854,977 = census total.
+- **A-11 Appendix** *District-wise Scheduled Tribe population* (catalog 43004–43033): each named
+  tribe by district. Nagaland's "Naga" row (505) is the total of its listed sub-tribes and is dropped.
+- **PCA 2011 sub-district file** (catalog 42558): total and ST population per sub-district (to spread
+  district tribe counts, R16) and a check of C-16 totals (identical except Shajapur, below).
+- **Boundaries**: SHRUG 2.0 open sub-district polygons (Development Data Lab, CC BY-NC-SA 4.0), with
+  Census 2011 codes, fetched from the ramSeraph/indian_admin_boundaries GitHub release
+  `census-2011` (GitHub release downloads work from this machine although github.com pages do not).
+  DataMeet `maps` (git clone works) has only 2011 *district* polygons. A BharatMaps (NIC) 2011
+  sub-district layer in the same release also carries census codes but lacks 53.8M people's units
+  (all "Area not under any Sub-district" polygons) and has no stated licence; SHRUG covers every
+  C-16 unit except 23 town remainders. If the non-commercial licence matters, the BharatMaps layer
+  (`SubDistricts_2011.parquet`) is the fallback.
+
+## Method
+
+1. Mother tongue → leaf via `crosswalk.csv` (`MT|<code>`, state override `MT|<state>|<code>`;
+   basis `language`). Notable calls:
+   - "Hindi: Others" (16.7M, 14.9M of them in Bihar) → `sas.other`. Not split into Bajjika/Angika (rule 8).
+   - "Pahari" → `sas.himachali` in Himachal, `sas.pahari_pothwari` in J&K, `sas.unspecified` in Uttarakhand.
+   - "124 Others" → `unk.other_unspecified`, but `tbu.unspecified` in Arunachal and Nagaland, where
+     every small language is Tibeto-Burman (Nagaland's 241k are likely mostly Sumi: Sema mother
+     tongue is only 10.8k against 236k Sema tribe members).
+   - "Angami: Others" (112k, Nagaland) → `tbu.naga.unspecified`; Paola (Poumai Naga) → `tbu.naga.other`.
+   - English (260k) and Sanskrit → `sas.indian_unspecified`; Arabic → `mena.arab_unspecified` (low).
+   - Bhili group: Wagdi, Barel, Vasava, Pawri, Tadavi, Garasia → `dsa.bhil`; Bhilali → `dsa.bhilala`.
+   - Lamani/Lambadi, Banjari, Sugali, Gorboli → `sas.lambadi`; Sadri/Nagpuria → `sas.nagpuri`.
+2. **R16 (Scheduled Tribes override language).** Each named tribe (`ST|<state>|<code>`, basis
+   `official_category`) is spread from its district to the district's sub-districts by PCA total-ST
+   population. In each sub-district the tribe is first taken from speakers of its own language —
+   mother tongues mapping to the same leaf, plus `also_own:` leaves in the crosswalk note
+   (`Bhil, Bhilala, Barela, Patelia` also claims Bhilali speakers; `Lodha, Kheria, Kharia` claims
+   Kharia speakers). The remainder is taken pro rata from every other remaining mother tongue of the
+   sub-district. Tribes are processed largest first. Totals: 98.29M named ST; 36.7M found among
+   own-language speakers; 61.6M taken pro rata; no overflow.
+3. Not overridden (basis `language` rows in the crosswalk, group_id unused): caste-like ST
+   categories without a leaf — Karnataka "Naikda, Nayaka…" (3.30M, the Kannada-speaking
+   Valmiki/Beda Nayaka), Marati (South Kanara), Maratha (Coorg), Gujarat's Bharwad/Charan/Rabari of
+   the Gir nesses, J&K Sippi, Lakshadweep islanders (4 named) — 3.45M in all. About 6.3M ST people
+   are not named by tribe ("generic tribes") and stay with their mother tongue.
+4. Tribes without a specific leaf: `dsa.other_adivasi_other` (125 state-tribe rows, 4.54M: Andh,
+   Dhanka/Tadvi, Pardhi, Koli Dhor, Bharia Bhumia, Saur, Binjhwar, Bagata, Patelia, Damor, Gawda,
+   Velip, Kunbi of the Dangs …); `tbu.unspecified` in the north-east. Siddi (African descent,
+   Gujarat/Karnataka/Goa, ~20k) → `bnt.unspecified` (low).
+5. **Units.** Key = `<district>_<sub-district>` (Mizoram's part-sub-districts span districts).
+   "Area not under any Sub-district" (`dt_99999`, statutory towns) has a SHRUG polygon in Kolkata,
+   Mumbai, Mumbai Suburban, Chennai and three Karnataka districts (Bangalore among them), but not
+   in 23 districts (West Bengal, Tripura, Uttara Kannada): there the C-16 and PCA counts are
+   spread over the district's sub-districts by their C-16 urban population. Shajapur (MP): C-16
+   reports sub-districts 03518–03522 inside 03523 Kalapipal (sum equals PCA), so the six polygons are
+   merged. SHRUG polygons with no census counts: `000_00000` (J&K area outside census coverage),
+   `468_00000` (Rann of Kachchh), `328_99998`, `329_99998`; their cells join the nearest unit within
+   5 km or take the national mix.
+
+## Checks
+
+BUILD_CHECKS
+
+## Better leaves wanted (not added; existing leaves used)
+
+- `tbu.naga.poumai` (Poumai Naga, 127k ST, 135k Paola speakers; now `tbu.naga.other`).
+- A Siddi leaf (now `bnt.unspecified`).
+- Karnataka Valmiki/Nayaka (3.3M) if the owner wants caste-like STs shown as groups.
+- Leaves for the larger `dsa.other_adivasi_other` tribes: Andh (474k), Pardhi (260k), Dhanka (413k),
+  Koli Dhor (402k), Bharia/Bhumia (434k), Binjhwar (281k), Saur (167k).

@@ -1,0 +1,45 @@
+tier: "3"
+publisher: Pakistan Bureau of Statistics (PBS)
+title: 7th Population and Housing Census 2023 (Digital Census), Table 11 Population by mother tongue, sex and rural/urban (district and tehsil)
+url: https://www.pbs.gov.pk/result-excel/
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "Census tables: not found (site footer '(c) 2026. All Rights Reserved'). Boundaries: OCHA COD-AB Pakistan (HDX cod-ab-pak), CC BY-IGO (https://creativecommons.org/licenses/by/3.0/igo/)"
+licence_risk: unknown
+licence_status: ok
+year: 2023
+retrieved: 2026-12-01
+unit_level: "tehsil / taluka / sub-division / sub-tehsil (591 in Table 11), drawn as 434 units: 418 matched tehsils, 10 district-remainder units, 35 whole districts where 2023 tehsils do not match the 2022 boundaries"
+mix_level: null
+boundary_vintage: "OCHA COD-AB Pakistan adm3, valid on 2022-09-09 (v01); predates some 2023 tehsil and district changes"
+sample_fraction: null
+category_basis: [language]
+known_problems:
+  - Azad Jammu & Kashmir and Gilgit-Baltistan have no Table 11 and are not units; grid cells there within 5 km of a tehsil join it, the rest take Pakistan's national mix (build stats rest_pop).
+  - Only 14 named mother tongues; 'Others' (1.4%) hides Khowar (most of Chitral), Gujari, Pahari/Pothwari, Torwali, Gujarati/Memoni and others, mapped to sas.unspecified (unk.other_unspecified in Balochistan, where 'Others' is largely Hazaragi/Dari).
+  - The Punjabi/Saraiki/Hindko boundary is politically contested and self-reported; the 2023 census results were themselves disputed.
+  - Mother tongue is a proxy for ethnicity (rule 6): e.g. Urdu speakers (Muhajirs) are a language community; Pashto speakers in Karachi are Pashtun.
+  - 68M people (28%) are drawn at district level (Lahore, Karachi's 7 districts, Quetta, Gujranwala, Muzaffargarh, Bahawalpur and 29 more) because 2023 tehsils could not be matched to 2022 polygons.
+stale: false
+sources_used:
+  - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_kp_districts.xlsx
+  - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_punjab_districts.xlsx
+  - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_sindh_districts.xlsx
+  - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_balochistan_districts.xlsx
+  - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_islamabad.xlsx
+  - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_national.xlsx (check only)
+  - https://data.humdata.org/dataset/cod-ab-pak (pak_admin_boundaries.gdb.zip, pak_admin_boundaries.xlsx)
+sha256:
+  t11/table_11_balochistan_districts.xlsx: e9a857c12142edc36b73f22cb7d10e95c3166fd859ecd3bc5f8fd17898966f07
+  t11/table_11_balochistan_province.xlsx: 6cc4d46ce911342cddd37b5d26c67a474781b5c74c1a1307e007f44ff05aeb30
+  t11/table_11_islamabad.xlsx: 9f919411195c49a54797a5685a570b041227cb88a73509920250deb7a1807766
+  t11/table_11_kp_districts.xlsx: 035e7b24dc896a9e45f070aab25c3bd8d4c3a5e3beaf46422238c484af82df46
+  t11/table_11_kp_province.xlsx: 80aa1ef0bc34e7e490490c61bd55dbb283a625cbea3589a8db3011429efa7071
+  t11/table_11_national.xlsx: ae96e0db24ca5501e84976f402459425e2bdc9a1808f1cf70598667c3e693dee
+  t11/table_11_punjab_districts.xlsx: 424ddfc96775035e50547477fd407e9c2c48304d9a5bc8958f1419d81e562ec8
+  t11/table_11_punjab_province.xlsx: 08a03cd9455927503a8fea6e10e34b0012024ee34953188e369ad6cc812db73a
+  t11/table_11_sindh_districts.xlsx: 2ed3fbe73fb570f95d864de3c6ac9d0b9a5bf5da6fa00215e9c13363211c8626
+  t11/table_11_sindh_province.xlsx: 8fe7f168fc02f42dadc34b29f97640bc7a23208777064e01f28e038faed3953e
+  cod/pak_admin_boundaries.gdb.zip: bd5ca6d478e944979e5c31e0f6a45d643d42f8e312e139e48db68feadd83d232
+  cod/pak_admin_boundaries.xlsx: cd1ebe9565ae88290ef31dd2db600751ba0dbfa1f1e3eeeca83d059da9f0f408

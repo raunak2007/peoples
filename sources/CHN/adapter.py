@@ -102,8 +102,12 @@ def build_counts() -> tuple[pd.DataFrame, pd.Series]:
     return counts, pop
 
 
+
 def run():
-    from pipeline.model_tier4 import model_regions
+    import sys
+    if str(HERE) not in sys.path:
+        sys.path.insert(0, str(HERE))
+    from lean_regions import model_regions  # memory-lean copy of pipeline.model_tier4.model_regions
     counts, pop = build_counts()
     units = provinces()
     units["admin_level"] = 1
@@ -111,7 +115,7 @@ def run():
     missing = sorted(set(pop.index) - set(units.unit_id))
     if missing:
         raise ValueError(f"provinces without polygons: {missing}")
-    res = model_regions(ISO3, units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], counts)
+    res = model_regions(ISO3, units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], counts, block_rows=512)
     res.meta.update({
         "sources": ["NBS China Population Census Yearbook 2020, table 1-4 (A0104.xls)"],
         "unit_level": "province (31)", "placement": "within-province by GREG homelands (D-020)",

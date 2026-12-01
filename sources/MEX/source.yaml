@@ -1,0 +1,36 @@
+tier: "2a"
+publisher: Instituto Nacional de Estadística y Geografía (INEGI)
+title: 'Censo de Población y Vivienda 2020 - cuestionario ampliado microdata (municipality estimates); Principales resultados por localidad (ITER); Marco Geoestadístico 2020'
+url: https://www.inegi.org.mx/programas/ccpv/2020/
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'INEGI Términos de libre uso de la información (https://www.inegi.org.mx/inegi/terminos.html) - reuse, redistribution and commercial use allowed with the credit "Fuente: INEGI" and a statement of transformations'
+licence_risk: null
+licence_status: ok
+year: 2020
+retrieved: 2026-12-01
+sha256:
+  Censo2020_CA_eum_csv.zip: cdb7030db1d4e4db5dfd130c83a6a55916f103e93588a6d10c35635e16db1c88
+  iter_00_cpv2020_csv.zip: 9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60
+  mg_2020_integrado.zip: 98ccee5e796da1e00a3c6fa3d7d821d16b8cc407a16d782f9ce0d072b9dfcac7
+  clasif_702825198701.pdf: 6b96ad3536e980e5c50171dabe3f2b097dee30bb31c737cd362f1a33f4a658c4
+unit_level: Municipio (2,469)
+mix_level: null
+boundary_vintage: Marco Geoestadístico 2020 (INEGI), 00mun
+sample_fraction: 0.12  # cuestionario ampliado: about 4 million of 35 million dwellings, weighted (FACTOR); totals scaled to the full-count ITER population
+category_basis: [self_id, language, modelled, residual]
+known_problems:
+  - Composition comes from the census sample (cuestionario ampliado), representative by municipality; totals are the full count (ITER).
+  - Self-ascription sets the indigenous total (19%); language spoken (6%) only names the people (MILESTONE_0 R15). 16M self-ascribed non-speakers are split by the municipality's language mix where speakers are at least 10% of the self-ascribed population, else they are "Indigenous, no group specified (Mexico)".
+  - 1.06M persons are both indigenous and Afro-Mexican; each counts 1/2 to each group, so Afro-Mexican is 1.6% here against INEGI's 2.0%.
+  - Speakers of an indigenous language who do not self-ascribe (0.37M) are in the mestizo residual.
+  - No data on white, European, East Asian or other origins; "Mexican mestizo" is a residual.
+  - Positions inside a municipality follow the population grid only; large northern municipalities show seams.
+  - Encuesta Intercensal 2025 (released 2026-09-22) would be newer; its microdata were not used (see NOTES.md).
+stale: false
+sources_used:
+  - https://www.inegi.org.mx/contenidos/programas/ccpv/2020/microdatos/Censo2020_CA_eum_csv.zip
+  - https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip
+  - https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/889463807469/mg_2020_integrado.zip
+  - https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825198701.pdf (Clasificaciones del Censo 2020, INALI language codes)

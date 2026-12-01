@@ -114,6 +114,22 @@ def polygon_mix(row, iso3: str, xw, unmapped: set) -> dict[str, float]:
     return dict(mix)
 
 
+@lru_cache(maxsize=1)
+def _parents() -> dict[str, str | None]:
+    from .taxonomy import load_groups
+    raw, _ = load_groups()
+    return {n["id"]: n["parent"] for n in raw}
+
+
+def _ancestor(par: dict, g: str, depth: int) -> str | None:
+    x = g
+    for _ in range(depth):
+        x = par.get(x)
+        if x is None:
+            return None
+    return x if x and "." in x else None   # never climb to an L1
+
+
 def ipf(W: np.ndarray, rows: np.ndarray, cols: np.ndarray, iters: int = IPF_ITER) -> np.ndarray:
     X = W.copy()
     for _ in range(iters):
@@ -147,7 +163,8 @@ def model_regions(iso3: str, units: gpd.GeoDataFrame, counts: pd.DataFrame, max_
     poly["label"] = np.arange(1, len(poly) + 1, dtype=np.uint32)
     plab = C.rasterize_labels(cells, poly.geometry.reset_index(drop=True), poly["label"].to_numpy()) if len(poly) else np.zeros(len(cells.pop), np.uint32)
     plab, _ = C.fill_unlabelled(cells, plab, max_km=50.0)
-    mixes = [polygon_mix(r, iso3, xw, unmapped) for r in poly.itertuples(index=False)]
+    used = np.bincount(plab, minlength=len(poly) + 1)[1:] > 0
+    mixes = [polygon_mix(r, iso3, xw, unmapped) if u else {} for r, u in zip(poly.itertuples(index=False), used)]
     urban = cells.pop >= URBAN_PER_CELL
     key = (ulab.astype(np.int64) * (len(poly) + 1) + plab.astype(np.int64)) * 2 + urban
     uniq, inv = np.unique(key, return_inverse=True)
@@ -216,7 +233,8 @@ def model_country(iso3: str, targets: dict[str, float] | None = None) -> Adapter
         poly["label"] = np.arange(1, len(poly) + 1, dtype=np.uint32)
         lab = C.rasterize_labels(cells, poly.geometry.reset_index(drop=True), poly["label"].to_numpy())
         lab, info = C.fill_unlabelled(cells, lab, max_km=50.0)
-        mixes = [polygon_mix(r, iso3, xw, unmapped) for r in poly.itertuples(index=False)]
+        used = np.bincount(lab, minlength=len(poly) + 1)[1:] > 0
+        mixes = [polygon_mix(r, iso3, xw, unmapped) if u else {} for r, u in zip(poly.itertuples(index=False), used)]
     else:
         lab = np.zeros(len(cells.pop), dtype=np.uint32); info = {}; mixes = []
     # Cells with no polygon at all get the country's polygon-weighted mix (label 0 -> its own class).
@@ -249,6 +267,22 @@ def model_country(iso3: str, targets: dict[str, float] | None = None) -> Adapter
         m = mixes[p - 1] if p > 0 else greg_comp
         for g, s in m.items():
             M[k, gi[g]] += s
+    # Target groups the homeland map never names (e.g. a census group GREG folds into a
+    # neighbour) borrow the homeland of their closest relatives: siblings under the same parent,
+    # else groups in the same L2 cluster. Only if none is present do they spread evenly.
+    if targets:
+        par = _parents()
+        for g in targets:
+            j = gi[g]
+            if M[:, j].sum() > 0:
+                continue
+            for depth in (1, 2):
+                anc = _ancestor(par, g, depth)
+                rel = [gi[h] for h in groups if h != g and M[:, gi[h]].sum() > 0 and _ancestor(par, h, depth) == anc]
+                if anc and rel:
+                    pres = (M[:, rel] > 0).any(axis=1).astype(float)
+                    M[:, j] = pres / max(1, len(groups))  # small positive weight where relatives live
+                    break
     # National reference composition for urban blending: targets where known, else GREG.
     if targets:
         tsum = sum(targets.values())

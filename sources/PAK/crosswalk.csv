@@ -1,0 +1,17 @@
+source_code,source_label,group_id,share,basis,confidence,note
+MT|URDU,Urdu,sas.urdu,1.0,language,high,
+MT|PUNJABI,Punjabi,sas.punjabi,1.0,language,high,
+MT|SINDHI,Sindhi,sas.sindhi,1.0,language,high,
+MT|PUSHTO,Pushto,iac.pashtun,1.0,language,high,
+MT|BALOCHI,Balochi,iac.baloch,1.0,language,high,
+MT|KASHMIRI,Kashmiri,sas.kashmiri,1.0,language,medium,"census label; may include Pahari-Pothwari speakers of Kashmiri origin"
+MT|SARAIKI,Saraiki,sas.saraiki,1.0,language,high,
+MT|HINDKO,Hindko,sas.hindko,1.0,language,high,
+MT|BRAHVI,Brahvi,iac.brahui,1.0,language,high,
+MT|SHINA,Shina,sas.shina,1.0,language,high,
+MT|BALTI,Balti,tbu.balti,1.0,language,high,
+MT|MEWATI,Mewati,sas.mewati,1.0,language,high,
+MT|KALASHA,Kalasha,sas.kalasha,1.0,language,high,
+MT|KOHISTANI,Kohistani,sas.kohistani,1.0,language,high,
+MT|OTHERS,Others,sas.unspecified,1.0,language,low,"mother tongues outside the 14 listed (Khowar in Chitral, Gujari, Pahari/Pothwari, Torwali, Gujarati/Memoni/Kutchi in Karachi, ...); not split (rule 8)"
+MT|BA|OTHERS,Others (Balochistan),unk.other_unspecified,1.0,language,low,"Balochistan 'Others' (8% of Quetta) is largely Hazaragi/Dari, not Indo-Aryan; source does not say"

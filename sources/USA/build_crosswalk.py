@@ -6,7 +6,7 @@ Source codes: "<block>|<group name>" where block is HISP (Hispanic origin), W, B
 SOR (detailed race groups, same code for "alone" and "alone or in any combination"), and
 "ACS|<ancestry>" for ACS B04006 ancestries used to split White people with no write-in.
 Regional (starred) groups are subtotals and are not crosswalked.
-Rules for the 1,187 AIAN groups are keyword patterns (AIAN_RULES), falling back by region.
+Rules for the 1,187 AIAN groups are keyword patterns (ALASKA_RULES, OTHER_RULES), falling back by region.
 """
 from __future__ import annotations
 
@@ -189,8 +189,7 @@ ACS = {
 }
 
 # ---------------------------------------------------------------- AIAN groups
-AIAN_RULES = [
-    (r"not specified|^American Indian and Alaska Native", None),  # handled by region below
+ALASKA_RULES = [
     (r"\bTlingit|Sealaska|Yakutat|Angoon|Chilkat|Chilkoot|Hoonah|Sitka|Douglas Indian|Wrangell|Petersburg|Klawock|Craig Tribal|Organized Village of Kake|Kasaan|Saxman|Skagway|Ketchikan|Pelican|Tenakee", "ind.tlingit"),
     (r"Haida|Hydaburg", "ind.haida"),
     (r"Tsimshian|Metlakatla", "ind.tsimshian"),
@@ -202,6 +201,12 @@ AIAN_RULES = [
     (r"Alutiiq|Sugpiaq|Koniag|Kodiak|Afognak|Akhiok|Karluk|Larsen Bay|Old Harbor|Ouzinkie|Port Lions|Kaguyak|Sun'aq|Tangirnaq|Chugach|Chanega|Chenega|Nanwalek|Port Graham|Tatitlek|Eyak|Seldovia|Chignik|Perryville|Ivanof|Kanatak|Egegik|Ugashik|Pilot Point|Port Heiden|Naknek|King Salmon|Levelock|Igiugig|Kokhanok|Newhalen|Pedro Bay|Iliamna|Clarks Point|Portage Creek|Bristol Bay$|Ninilchik|Salamatof", "ind.sugpiaq"),
     (r"Aleut|Unangan|Atka|Akutan|Nikolski|Unga|Belkofski|False Pass|Nelson Lagoon|Pauloff|Qagan|Qawalangin|Saint George|Saint Paul|King Cove|Agdaagux", "ind.unangan"),
     (r"Athabascan|Athapaskan|Ahtna|Doyon|Tanana|Gwich|Arctic Village|Venetie|Fort Yukon|Chalkyitsik|Birch Creek|Beaver Village|Circle|Eagle|Northway|Tetlin|Tanacross|Dot Lake|Healy Lake|Tok$|Mentasta|Cheesh-Na|Slana|Gulkana|Gakona|Tazlina|Chitina|Kluti Kaah|Copper River|Cantwell|Nenana|Minto|Stevens|Rampart|Manley|Huslia|Hughes|Allakaket|Alatna|Evansville|Koyukuk|Galena|Ruby|Nulato|Kaltag|Anvik|Grayling|Shageluk|Holy Cross|McGrath|Nikolai|Takotna|Telida|Lake Minchumina|Nondalton|Knik|Eklutna|Chickaloon|Tyonek|Kenaitze|Cook Inlet|Wiseman|Alanvik|Alexander|Dene|Dogrib|Kaska|Carcross|Liard|Ache Dene|Tahltan|Carrier|Chilcotin|Sarcee|Tsuut'ina|Oregon Athabascan", "ind.dene"),
+]
+# Alaska rules apply only to groups under the "Alaska Native" header; the rest only outside it.
+OTHER_RULES = [
+    (r"Dene|Dogrib|Kaska|Carcross|Liard|Tahltan|Carrier|Chilcotin|Sarcee|Tsuut'ina|Athabascan|Gwich", "ind.dene"),
+    (r"Tlingit", "ind.tlingit"),
+    (r"Haida", "ind.haida"),
     (r"Navajo", "ind.navajo"),
     (r"Hopi", "ind.hopi"),
     (r"Pueblo|Ohkay Owingeh|Zuni|Kewa|Isleta|Tiwa|Piro Manso", "ind.pueblo"),
@@ -309,8 +314,8 @@ SPECIAL_AIAN = {
 def aian_leaf(name: str, region: str):
     if name in SPECIAL_AIAN:
         return SPECIAL_AIAN[name]
-    for pat, leaf in AIAN_RULES:
-        if leaf and re.search(pat, name):
+    for pat, leaf in (ALASKA_RULES if region == "Alaska Native" else OTHER_RULES):
+        if re.search(pat, name):
             return leaf
     return REGION_FALLBACK[region]
 
@@ -322,12 +327,12 @@ def rows():
         code = f"{r.block}|{r.name}"
         if r.block == "AIAN":
             v = aian_leaf(r.name, r.region)
-            basis = "race"
+            basis = "race" if "not specified" in r.name or r.name.startswith("American Indian and Alaska") else "self_id"
         else:
             if code not in MAP:
                 raise KeyError(code)
             v = MAP[code]
-            basis = "self_id" if r.block == "HISP" else "race"
+            basis = "race" if ("not specified" in r.name or ", specified" in r.name) else "self_id"
         leaf, conf, note = (v, "high", "") if isinstance(v, str) else v
         out.append((code, r.name, leaf, 1.0, basis, conf, note))
     for k, v in ACS.items():
@@ -335,13 +340,29 @@ def rows():
     return out
 
 
-def main():
-    with open(HERE / "crosswalk.csv", "w", newline="") as f:
+PRI_EXTRA = [
+    ("PR|White, Puerto Rican origin", "Puerto Rican origin, White alone (Puerto Rico)", "edn.white_pri", 1.0, "race", "medium",
+     "Puerto Rico only: Puerto Rican origin split by the tract's Hispanic race shares (P1 minus P2)"),
+    ("PR|Black, Puerto Rican origin", "Puerto Rican origin, Black alone (Puerto Rico)", "afd.afro_puerto_rican", 1.0, "race", "medium",
+     "Puerto Rico only: Puerto Rican origin split by the tract's Hispanic race shares (P1 minus P2)"),
+]
+
+
+def write(path: Path, rs) -> None:
+    with open(path, "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["source_code", "source_label", "group_id", "share", "basis", "confidence", "note"])
-        for r in rows():
+        for r in rs:
             w.writerow(r)
-    print("wrote", HERE / "crosswalk.csv")
+    print("wrote", path)
+
+
+def main():
+    rs = rows()
+    write(HERE / "crosswalk.csv", rs)
+    pri = HERE.parent / "PRI"
+    if pri.exists():
+        write(pri / "crosswalk.csv", [r for r in rs if not r[0].startswith("ACS|")] + PRI_EXTRA)
 
 
 if __name__ == "__main__":

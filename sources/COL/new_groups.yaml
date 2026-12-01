@@ -1,0 +1,22 @@
+- id: ind.uwa
+  name: U'wa
+  level: 3
+  parent: ind.andean
+  endonym: U'wa
+  alt_names:
+  - Tunebo
+  - U`Wa
+  tags:
+  - indigenous
+  notes: 'Pueblo counted by DANE CNPV 2018: 10,649 persons.'
+- id: ind.quillacinga
+  name: Quillacinga
+  level: 3
+  parent: ind.andean
+  endonym: Quillacinga
+  alt_names:
+  - Quillasinga
+  - Killacinga
+  tags:
+  - indigenous
+  notes: 'Pueblo counted by DANE CNPV 2018: 7,333 persons.'

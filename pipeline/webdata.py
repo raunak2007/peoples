@@ -26,6 +26,36 @@ TIER_LABEL = {
 }
 
 
+# Brief section 5: census or survey shares predate recent mass displacement.
+STALE = {"SYR", "UKR", "SDN", "SSD", "MMR", "AFG", "VEN", "PSE"}
+MODEL_PROBLEMS = [
+    "Estimated, not counted: group shares come from national figures and an old homeland map, not from local data.",
+    "Homeland polygons date from the 1960s Atlas Narodov Mira (GREG); migration and urbanisation since then are only roughly reflected by mixing 30% of the national composition into cities.",
+    "Immigrant and refugee populations are not included unless the national shares include them.",
+]
+
+
+def model_source(iso: str, st: dict) -> dict:
+    """Source record for a country built only by the Tier 4 world model."""
+    m = st.get("meta", {})
+    has_targets = (SOURCES / iso / "national_targets.csv").exists()
+    if has_targets:
+        shares = "national census shares (sources/%s/national_targets.csv)" % iso
+    elif m.get("targets"):
+        shares = "Ethnic Power Relations 2021 group sizes"
+    else:
+        shares = "the homeland map alone (no national shares available)"
+    return {
+        "tier": "4", "title": f"Estimated from the GREG homeland map fitted to {shares}",
+        "publisher": "World Ethnicity Dot Map model (pipeline/model_tier4.py)",
+        "url": "", "year": "2025 grid; shares 2021 or census year",
+        "licence": "Derived from GREG (no licence stated), EPR 2021 (CC BY-NC-SA 4.0), WorldPop (CC BY 4.0)",
+        "category_basis": ["modelled"], "unit_level": "Homeland polygons crossed with urban/rural 100 m cells",
+        "known_problems": MODEL_PROBLEMS + ([f"Homeland names not matched to groups: {', '.join(m['unmapped_greg'][:8])}"] if m.get("unmapped_greg") else []),
+        "stale": iso in STALE,
+    }
+
+
 def country_names() -> dict[str, str]:
     p = DATA / "tiles" / "basemap" / "countries.geojson"
     g = gpd.read_file(p)
@@ -44,7 +74,7 @@ def build() -> None:
         for g, v in st["people"].items():
             people_leaf[g] += v
         src_file = SOURCES / iso / "source.yaml"
-        src = yaml.safe_load(src_file.read_text()) if src_file.exists() else {}
+        src = yaml.safe_load(src_file.read_text()) if src_file.exists() else model_source(iso, st)
         tier = str(src.get("tier", "4"))
         gid_of = {n["id"]: n["gid"] for n in raw}
         top = sorted(((gid_of[g], v) for g, v in st["people"].items()), key=lambda x: -x[1])[:15]

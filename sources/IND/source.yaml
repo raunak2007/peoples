@@ -1,0 +1,101 @@
+tier: "3"
+publisher: Office of the Registrar General & Census Commissioner, India (ORGI)
+title: Census of India 2011 — C-16 Population by mother tongue (sub-district); A-11 Appendix District-wise Scheduled Tribe population; Primary Census Abstract (sub-district)
+url: https://censusindia.gov.in/nada/index.php/catalog/10191
+mirror_url: https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/census-2011  # boundaries only (SHRUG copy)
+manual_fetch: false
+account_required: false
+licence: "Census tables: not found (ORGI digital library footer '(c) ORGI Digital Library, All Rights Reserved'). Boundaries: SHRUG 2.0 open polygons, CC BY-NC-SA 4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/), Development Data Lab"
+licence_risk: non_commercial
+licence_status: ok
+year: 2011
+retrieved: 2026-12-01
+unit_level: "Census 2011 sub-district (tahsil/taluk/CD block), 5,960 units with polygons (5,983 in C-16)"
+mix_level: "district (640) for individual Scheduled Tribes; sub-district for mother tongue and total ST"
+boundary_vintage: "Census 2011 sub-districts (SHRUG 2.0 pc11 sub-district polygons)"
+sample_fraction: null
+category_basis: [language, official_category]
+known_problems:
+  - Data are from 2011 (15 years old); Census 2027 results are not yet published. Counts are scaled to the 2025 grid per sub-district, which keeps 2011 shares.
+  - Mother tongue is a proxy for ethnicity (rule 6). 'Hindi' proper (322M) is still a large residual; mother tongues under 10,000 speakers nationally are only in each language's 'Others' row (e.g. 14.9M 'Hindi: Others' in Bihar, mapped to sas.other) or in '124 Others' (1.9M, unk.other_unspecified; tbu.unspecified in Arunachal and Nagaland).
+  - Named Scheduled Tribes (98.3M) override language (R16). Tribe counts exist only by district; they are spread to sub-districts by total ST population (PCA), and the part of a tribe not found among speakers of its own language (61.6M) is taken pro rata from all other mother tongues of the sub-district, so every language loses about 6% nationally.
+  - 3.45M ST people in caste-like ST categories without a taxonomy leaf (Karnataka Nayaka 3.30M, Marati, Maratha in Coorg, Gujarat Bharwad/Charan/Rabari, Sippi, Lakshadweep islanders) and ~6M 'generic' (unnamed) ST people stay with their mother tongue.
+  - 127 smaller tribes without a specific leaf go to dsa.other_adivasi_other (4.5M) or tbu.unspecified in the north-east.
+  - Statutory towns outside every sub-district ("Area not under any sub-district", 23 districts in West Bengal, Tripura, Uttara Kannada) have no polygon; its counts are spread over the district's sub-districts by urban population. Shajapur (MP) sub-districts 03518-03522 are reported inside 03523 in C-16 and merged.
+  - Census 2011 excluded/estimated parts of Senapati district (Manipur).
+stale: false
+sources_used:
+  - https://censusindia.gov.in/nada/index.php/catalog/10191 (C-16, catalog 10191-10226, one XLSX per state; urls in data/raw/ind/c16/urls.txt)
+  - https://censusindia.gov.in/nada/index.php/catalog/43004 (A-11 Appendix, catalog 43004-43033; urls in data/raw/ind/a11a/urls.txt)
+  - https://censusindia.gov.in/nada/index.php/catalog/42558/download/46184/2011-IndiaStateDistSbDist-0000.xlsx (PCA sub-district totals incl. ST)
+  - https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-subdistrict-pc11.parquet (SHRUG 2.0 open polygons, Development Data Lab, https://www.devdatalab.org/shrug_download/)
+sha256:
+  c16/DDW-C16-STMT-MDDS-0000.XLSX: b800cd544d7196c9bbc3c88ec1814138b8b7c8d4ccb7a5a2263a84e4bbf28f83
+  c16/DDW-C16-STMT-MDDS-0100.XLSX: b6dc5bb18c141505188e24d8348d5155ddfed2f2f2352421620a4f6b882fc4a6
+  c16/DDW-C16-STMT-MDDS-0200.XLSX: dc1116255ed41413d6908119a185385437ce20e24cd6ffa140f50aeecea120a0
+  c16/DDW-C16-STMT-MDDS-0300.XLSX: 8c9941a39b9e902b7ecd6908d07448b10136c9390eab7fb3231f486736fedb70
+  c16/DDW-C16-STMT-MDDS-0400.XLSX: d5508f1bbbebad76f2664b339146d68d838f9325c90a8cdacd910ff8b666ab48
+  c16/DDW-C16-STMT-MDDS-0500.XLSX: ee79fbb793eafe8bbb59332e914c9875d7e2fc80f073aa1e335593b14b0ae532
+  c16/DDW-C16-STMT-MDDS-0600.XLSX: 5f89834553eb39d23acfad928ecf70675b340ebc775ef8daeb169f1629d94828
+  c16/DDW-C16-STMT-MDDS-0700.XLSX: 79217f4ba251574a141dcdebb2d006c8925c74aca6ba984c6ae1975c92a74f3a
+  c16/DDW-C16-STMT-MDDS-0800.XLSX: 7287a95103bdbec20027a085aa1e91090258028b8501c1bbed980260fc029f2e
+  c16/DDW-C16-STMT-MDDS-0900.XLSX: b847e7c5a2d5f240432dc96c1191de68e64a75fa782539258c463c0fd013c97a
+  c16/DDW-C16-STMT-MDDS-1000.XLSX: e7ef6069584179a3ded48d996a34168f6ed67152a644cd299ad4f24893fc865a
+  c16/DDW-C16-STMT-MDDS-1100.XLSX: 4af1a2f7e592ae0e91c5c4b56c39c204faa4c3d62a4b936630a40a82e5fcd7b8
+  c16/DDW-C16-STMT-MDDS-1200.XLSX: 6bbc9b2f25b40f985a97cf5c9ca8d2223efcb2daa7d45f3899a083d98b9cb03e
+  c16/DDW-C16-STMT-MDDS-1300.XLSX: 8d88601299121aa52890c7411b6900391d28bee7e1585498f9a864ae2e0dda19
+  c16/DDW-C16-STMT-MDDS-1400.XLSX: e823776757c79feec931ce591370bb1f76575c4fa93303edcefc7c1c594a834e
+  c16/DDW-C16-STMT-MDDS-1500.XLSX: 13933ffa7c804f686285e1e08ae5fbfc780074d9f9bedfc7b1d858b9e0982ba4
+  c16/DDW-C16-STMT-MDDS-1600.XLSX: 0d86e4729b5bd0e542add09931043b481109a4f5f0b309c28553c8b9ac0b9443
+  c16/DDW-C16-STMT-MDDS-1700.XLSX: e9170f192dd70694eda77b47716018c72df4ed41c558f3baf84cf2605f4ba0f3
+  c16/DDW-C16-STMT-MDDS-1800.XLSX: c170a9abebfc416bcf7d0031e6783f6a0514c0bf40cfd7051ab3002686aa87c4
+  c16/DDW-C16-STMT-MDDS-1900.XLSX: ef8161ceb80cb63765ccb0bc06117e75a41150393f7dab24cd8e61582e359088
+  c16/DDW-C16-STMT-MDDS-2000.XLSX: cc80240f375ad3c65ba081a8c30e920ebc72f85a39ecfce252a05c5d3025be25
+  c16/DDW-C16-STMT-MDDS-2100.XLSX: bc538f2b805158d3a6025e40163bc64ac0af4d0b2b2bf470fad531d7d65062db
+  c16/DDW-C16-STMT-MDDS-2200.XLSX: 62d1eb89b91ae514655e1d34c090741579438a1dc3ca590fbf21b91c148567f5
+  c16/DDW-C16-STMT-MDDS-2300.XLSX: 48df78a65b36538d07c68ebe4c5316478cbc587f869f0cc03621dffbdf9c3e90
+  c16/DDW-C16-STMT-MDDS-2400.XLSX: da94408541ddbee708576826518c0b8be492cee10d7ba1e9270590d07c206283
+  c16/DDW-C16-STMT-MDDS-2500.XLSX: d7c74bbbda0689e2cd14c6c07b821ad9a492a3af0e018316913e0f83a82839b9
+  c16/DDW-C16-STMT-MDDS-2600.XLSX: 05621ed3e7ce1586f4b0f7a3dfff6bbb844d1874b5b7a1e6f5184a921cb1f66d
+  c16/DDW-C16-STMT-MDDS-2700.XLSX: 21ef4e31d0901a154273f57006b2d0afd81f2374786775c1be4035fc4f365534
+  c16/DDW-C16-STMT-MDDS-2800.XLSX: cd4be53ef2f022629805097e45d02aed2b62880d072231a9358407b346f6dcc4
+  c16/DDW-C16-STMT-MDDS-2900.XLSX: e0a091ca4cc5521d162df0cc876c6f790ed615bcd6c4ed171e32fe7055e2bf1a
+  c16/DDW-C16-STMT-MDDS-3000.XLSX: 413948d473abd68f7e4cff989bfc86dd5740f93051758bc4c939fafb12508cd7
+  c16/DDW-C16-STMT-MDDS-3100.XLSX: d7d570283de1d60d1f568119a5756377843362a81f4cdf228a23b2468d228f43
+  c16/DDW-C16-STMT-MDDS-3200.XLSX: c10008cc4069c2bc8c4275c6703611e4cb0cba3c5bd1b3707daca0bcaab819ef
+  c16/DDW-C16-STMT-MDDS-3300.XLSX: 13c42634aea3361d3054233d6cb2ec1dcc3f3724b633fda4b3ac07d27326c788
+  c16/DDW-C16-STMT-MDDS-3400.XLSX: cb0fd45becc5088497f60b7a4b5cde7d016e98724e510eb4a28fa68511f58d69
+  c16/DDW-C16-STMT-MDDS-3500.XLSX: 7022ffcc7f59ec27ed0cbb515026242e284d4b93e327ef8d49acf1b188b23781
+  a11a/ST-01-PCA-A11-APPENDIX.xlsx: 3ac8b38ef8f4e4cec92279457e6810ebeefc52bb04bc5d6baec2a7bba3dd15f2
+  a11a/ST-02-PCA-A11-APPENDIX.xlsx: f7cbe1196c746848cec73c62dc5e57947cc40fb865459aca54399b023387eecd
+  a11a/ST-05-PCA-A11-APPENDIX.xlsx: e59703754c9e51c5690ae38a4f2368e1c4929b98424782dc0172fe6e42731292
+  a11a/ST-08-PCA-A11-APPENDIX.xlsx: c935ec4fc8e4ab11a484aae07cf2847a409a3ec593d88da1124ec2a5c2cb478d
+  a11a/ST-09-PCA-A11-APPENDIX.xlsx: 0fbb2dd143207f7b53cd5cbe1e8c23ba26c74f249eeb1a3ea69fbfc3fb116293
+  a11a/ST-10-PCA-A11-APPENDIX.xlsx: acb19c2b58dda2c57a15289ec91a21a9374095d2b39c9090f3ae01f8bde58025
+  a11a/ST-11-PCA-A11-APPENDIX.xlsx: 13af47e2e5c09958c3068be117eb5d60f2c073b17f60a5249aec1a2ce3b8a8ab
+  a11a/ST-12-PCA-A11-APPENDIX.xlsx: 490a09d0c615f04c8fd8bdc592aaa20004c8610cf0e75f96e4a5752f6e962064
+  a11a/ST-13-PCA-A11-APPENDIX.xlsx: eb3cd4f56293fd59584b5e650d0772aa327b26076634c5cc112fd6295be35071
+  a11a/ST-14-PCA-A11-APPENDIX.xlsx: 24050698909ac137dec0f5f85e5fd292ba36898f7abee61503b3dc044dceb0b9
+  a11a/ST-15-PCA-A11-APPENDIX.xlsx: cc4e58cb7407581771634045f617e47d1b211b6ad80fbdc63373592c696079c2
+  a11a/ST-16-PCA-A11-APPENDIX.xlsx: 98858f77f99e8cfe244d7696b2b976b310df654cfcf82ac78ca5b25d5c7100df
+  a11a/ST-17-PCA-A11-APPENDIX.xlsx: 9bf71a01bb3ea6f161a9661d352ffeda295dd0acb7c1d6ff5eba9ce651cede84
+  a11a/ST-18-PCA-A11-APPENDIX.xlsx: 4597b23df6b98171c9937abfd0e3dd790323f74f28eaa67e90b672abccc48aad
+  a11a/ST-19-PCA-A11-APPENDIX.xlsx: 0e69d88ad257da67b335cc1e876720f800f589033531a022769493d7c8ae9f1b
+  a11a/ST-20-PCA-A11-APPENDIX.xlsx: 5fd220785f575b9e005dfb4129839cb0a047f53aeee3a58491515368d1a9a6e6
+  a11a/ST-21-PCA-A11-APPENDIX.xlsx: 6387abf293cedc419232cb592b6bc95376f8bcacf0864a720dfde30ce93b0b75
+  a11a/ST-22-PCA-A11-APPENDIX.xlsx: 5f1ecc030a12402e90718a54ef06a3039d17c7411b2f9ea7d18f47678d23ec0c
+  a11a/ST-23-PCA-A11-APPENDIX.xlsx: 17167ad9c79d7f38beaad8772102aeed2686934caf17daeb0ff8b3caab2248f9
+  a11a/ST-24-PCA-A11-APPENDIX.xlsx: 057481d0b4d2c3a3fa691deaa08cca178fd8b1dbf2201c9dc8018a409428cb4a
+  a11a/ST-25-PCA-A11-APPENDIX.xlsx: b4c32d9c78b8a67bb296152587637c62622374978f240aeebeb2fc9e2a1d8e06
+  a11a/ST-26-PCA-A11-APPENDIX.xlsx: cc242168bf467ff4e1aea8c7fab420a025ef84d34c02e8f0582697d7ab85f90a
+  a11a/ST-27-PCA-A11-APPENDIX.xlsx: 9369431fd68d895a6bc08259faec2ba4a63448282b7fe1cac464ee81a257f2e0
+  a11a/ST-28-PCA-A11-APPENDIX.xlsx: 608b6287e306d0d9b5390dc936352a4796c4baefb54f8376ff2a379f5e34d830
+  a11a/ST-29-PCA-A11-APPENDIX.xlsx: 9f4ee0493a8c08a5c78215b72f59c2101a95157b2758dbcb3f47b77de63de098
+  a11a/ST-30-PCA-A11-APPENDIX.xlsx: 53d1bea36e60e037120b8a154b4b6b2211ea40eb9174e8ac035324f3600d929e
+  a11a/ST-31-PCA-A11-APPENDIX.xlsx: 4a783659bd71743d1bd4577df519f25bbc4d37273acd03995e2a2be371be2091
+  a11a/ST-32-PCA-A11-APPENDIX.xlsx: 86b840eb1e30b2c2b536f18541e043c47e1276e8d1f4c4253d73543de3c7fb80
+  a11a/ST-33-PCA-A11-APPENDIX.xlsx: 890e9a9384807023a538ba7107ddc8fe52137eaa314bb7f58a01c281340a36f3
+  a11a/ST-35-PCA-A11-APPENDIX.xlsx: c4487bcfc6b96ff73e586f27f4f0ab17520c45b4944b4a712f7b0a97d8ae8e80
+  pca/2011-IndiaStateDistSbDist-0000.xlsx: 7dabc0b33e6459e8bbbe6475970c7bc86a3a0fa157d483719c367e879e7480dd
+  bound/shrug-subdistrict-pc11.parquet: bd9c5ed27206f8c9a12eb7b56c4e3a69afc976e5d2cc507ab7e886ad0aae5ca8
+  bound/shrug-readme.md: 4b39b5ce2af9d91138ae93dd48980df7e055c39baf1c7db7dc17784feafb29a4

@@ -354,7 +354,7 @@ MT|121001,Zeliang,tbu.naga.zeliang,1.0,language,high,
 MT|122003,Zemi,tbu.naga.zeliang,1.0,language,high,Zemi
 MT|122999,122 Others,tbu.naga.zeliang,1.0,language,low,
 MT|123001,Zou,tbu.zou,1.0,language,high,
-MT|124000,124 OTHERS,unk.unclassifiable,1.0,language,low,"""124 Others"": languages outside the 122 listed (each under 10,000 speakers nationally)"
+MT|124000,124 OTHERS,unk.other_unspecified,1.0,language,low,"""124 Others"": languages outside the 122 listed (each under 10,000 speakers nationally)"
 MT|01|006439,Pahari,sas.pahari_pothwari,1.0,language,medium,Pahari in Jammu & Kashmir (Poonch/Rajouri)
 MT|05|006439,Pahari,sas.unspecified,1.0,language,low,Pahari in Uttarakhand (Garhwali or Kumaoni)
 MT|12|124000,124 OTHERS,tbu.unspecified,1.0,language,low,"""124 Others"" in Arunachal Pradesh: small Tibeto-Burman languages"
