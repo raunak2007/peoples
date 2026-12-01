@@ -92,7 +92,9 @@ function drillColour(l1gid: number): ExpressionSpecification {
 }
 function radius(): ExpressionSpecification {
   const s = dotScale;
-  return ["interpolate", ["exponential", 1.6], ["zoom"], 0, 0.9 * s, 6, 1.1 * s, 10, 1.4 * s, 12, 1.9 * s, 14, 3.2 * s];
+  // Low and mid zooms keep few dots (1 per 2^(12-z) x 100 people), so they are drawn larger to
+  // read as a density field; full detail (z12+) uses small dots.
+  return ["interpolate", ["linear"], ["zoom"], 1, 1.1 * s, 4, 1.7 * s, 7, 2.1 * s, 10, 1.8 * s, 12, 2.0 * s, 14, 3.2 * s];
 }
 function filter(): ExpressionSpecification | null {
   const conds: unknown[] = [];
@@ -124,7 +126,7 @@ function style(): StyleSpecification {
       { id: "borders", type: "line", source: "base", "source-layer": "boundaries", paint: { "line-color": "#3a4655", "line-width": ["interpolate", ["linear"], ["zoom"], 1, 0.4, 8, 1.1] } },
       { id: "disputed", type: "line", source: "base", "source-layer": "disputed", paint: { "line-color": "#3a4655", "line-width": 0.8, "line-dasharray": [3, 3] } },
       { id: "dots", type: "circle", source: "dots", "source-layer": "dots",
-        paint: { "circle-color": l1Colour(), "circle-radius": radius(), "circle-opacity": 0.9, "circle-stroke-width": 0 } },
+        paint: { "circle-color": l1Colour(), "circle-radius": radius(), "circle-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.8, 9, 0.9], "circle-stroke-width": 0 } },
       { id: "borders-top", type: "line", source: "base", "source-layer": "boundaries", minzoom: 3,
         paint: { "line-color": "#6b7786", "line-opacity": 0.35, "line-width": 0.6 } },
       { id: "country-labels", type: "symbol", source: "base", "source-layer": "countries", minzoom: 2, maxzoom: 6,
