@@ -1,0 +1,585 @@
+greg_name,iso3,group_id,share,confidence,note
+Eskimos,GRL,ind.inuit,1.0,high,Kalaallit
+Eskimos,CAN,ind.inuit,1.0,high,
+Eskimos,USA,ind.yupik,0.55,low,Alaskan Eskimo polygon split by US census Yup'ik/Inupiat counts
+Eskimos,USA,ind.inupiat,0.45,low,Alaskan Eskimo polygon split by US census Yup'ik/Inupiat counts
+Eskimos,RUS,ind.yupik,1.0,medium,Siberian Yupik
+Aleuts,*,ind.unangan,1.0,high,
+Tlinkit,*,ind.tlingit,1.0,high,
+Haida,*,ind.haida,1.0,high,
+Tsimshian,CAN,ind.tsimshian,0.45,low,GREG lumps the Tsimshianic nations; split by Canadian census counts
+Tsimshian,CAN,ind.nisgaa,0.3,low,GREG lumps the Tsimshianic nations; split by Canadian census counts
+Tsimshian,CAN,ind.gitxsan,0.25,low,GREG lumps the Tsimshianic nations; split by Canadian census counts
+Tsimshian,USA,ind.yakama,0.6,low,"US polygon lies on the Columbia Plateau (Yakama/Warm Springs area), not Tsimshian territory; GREG label kept"
+Tsimshian,USA,ind.other_north_american,0.4,low,"US polygon lies on the Columbia Plateau (Yakama/Warm Springs area), not Tsimshian territory; GREG label kept"
+Wakash,CAN,ind.kwakwakawakw,0.5,low,Wakash: Nootka and Kwakiutl
+Wakash,CAN,ind.nuu_chah_nulth,0.5,low,Wakash: Nootka and Kwakiutl
+Kwakiutl,*,ind.kwakwakawakw,1.0,high,
+Nootka,*,ind.nuu_chah_nulth,1.0,high,
+Salish,*,ind.salish,1.0,medium,
+Athapaskans,*,ind.dene,1.0,medium,"Northern Athabaskan peoples (Alaskan Athabascan, Dene)"
+Algonquins,CAN,ind.cree,0.55,low,Umbrella for Algonquian peoples of the boreal shield; split by approximate Canadian census ancestry counts
+Algonquins,CAN,ind.ojibwe,0.2,low,Umbrella for Algonquian peoples of the boreal shield; split by approximate Canadian census ancestry counts
+Algonquins,CAN,ind.oji_cree,0.07,low,Umbrella for Algonquian peoples of the boreal shield; split by approximate Canadian census ancestry counts
+Algonquins,CAN,ind.innu,0.08,low,Umbrella for Algonquian peoples of the boreal shield; split by approximate Canadian census ancestry counts
+Algonquins,CAN,ind.algonquin,0.06,low,Umbrella for Algonquian peoples of the boreal shield; split by approximate Canadian census ancestry counts
+Algonquins,CAN,ind.atikamekw,0.04,low,Umbrella for Algonquian peoples of the boreal shield; split by approximate Canadian census ancestry counts
+Cree,*,ind.cree,1.0,high,
+Montagnais,*,ind.innu,1.0,high,
+Ojibway,CAN,ind.ojibwe,1.0,high,
+Ojibway,USA,ind.ojibwe,0.8,low,"Ojibway (Chippewa), Menominee, Shawnee"
+Ojibway,USA,ind.menominee,0.1,low,"Ojibway (Chippewa), Menominee, Shawnee"
+Ojibway,USA,ind.shawnee,0.1,low,"Ojibway (Chippewa), Menominee, Shawnee"
+Iroquois,*,ind.haudenosaunee.unspecified,1.0,medium,Nations not distinguished in GREG
+Arapahos,CAN,ind.blackfoot,1.0,medium,Canadian polygon is Siksika/Kainai/Piikani territory
+Arapahos,USA,ind.blackfoot,0.35,low,"Arapahos, Cheyennes, Siksik (Blackfeet); split by US census counts"
+Arapahos,USA,ind.cheyenne,0.35,low,"Arapahos, Cheyennes, Siksik (Blackfeet); split by US census counts"
+Arapahos,USA,ind.arapaho,0.3,low,"Arapahos, Cheyennes, Siksik (Blackfeet); split by US census counts"
+Sioux,USA,ind.lakota_dakota,0.7,low,"Sioux: Dakotas, Assiniboins, Crow, Osages; split by US census counts"
+Sioux,USA,ind.crow,0.11,low,"Sioux: Dakotas, Assiniboins, Crow, Osages; split by US census counts"
+Sioux,USA,ind.osage,0.11,low,"Sioux: Dakotas, Assiniboins, Crow, Osages; split by US census counts"
+Sioux,USA,ind.nakoda,0.08,low,"Sioux: Dakotas, Assiniboins, Crow, Osages; split by US census counts"
+Shoshones,USA,ind.shoshone,0.35,low,"Shoshones: Utah, Comanches, etc. (Numic peoples)"
+Shoshones,USA,ind.ute,0.25,low,"Shoshones: Utah, Comanches, etc. (Numic peoples)"
+Shoshones,USA,ind.paiute,0.2,low,"Shoshones: Utah, Comanches, etc. (Numic peoples)"
+Shoshones,USA,ind.comanche,0.2,low,"Shoshones: Utah, Comanches, etc. (Numic peoples)"
+Apaches,*,ind.apache,1.0,high,
+Navahos,*,ind.navajo,1.0,high,
+Hopi,*,ind.hopi,1.0,high,
+Muscogee,*,ind.muscogee,1.0,high,
+Papago,*,ind.tohono_oodham,1.0,high,
+Pima,*,ind.pima,1.0,high,
+Kikapoo,*,ind.kickapoo,1.0,high,
+Yaqui,*,ind.yaqui,1.0,high,
+Mayo,*,ind.mayo,1.0,high,
+Opata,*,ind.other_mesoamerican,1.0,medium,Opata: no living group with a census count
+Tarahumara,*,ind.raramuri,1.0,high,
+Tepehuanos,MEX,ind.tepehuano_sur,0.8,low,Split by INEGI speaker counts
+Tepehuanos,MEX,ind.tepehuano_norte,0.2,low,Split by INEGI speaker counts
+Huichol,*,ind.wixarika,1.0,high,
+Cora,*,ind.cora,1.0,high,
+Kilihui,*,ind.yuman,1.0,medium,Kiliwa
+Aztecs,*,ind.nahua,1.0,high,
+Mayas,MEX,ind.yucatec_maya,1.0,high,
+Mayas,BLZ,ind.mopan,0.5,low,Western Belize polygon
+Mayas,BLZ,ind.yucatec_maya,0.3,low,Western Belize polygon
+Mayas,BLZ,ind.qeqchi,0.2,low,Western Belize polygon
+Tseltal,*,ind.tseltal,1.0,high,
+Choli,*,ind.chol,1.0,high,
+Tojolabali,MEX,ind.tojolabal,1.0,high,
+Tojolabali,GTM,ind.qanjobal,1.0,medium,Tojolabali (Kanjobali): Guatemalan polygon is Q'anjob'al
+Lacandons,*,ind.lacandon,1.0,high,
+Huaztec,*,ind.teenek,1.0,high,
+Mixtec,*,ind.mixtec,1.0,high,
+Zapotecs,*,ind.zapotec,1.0,high,
+Otomi,*,ind.otomi,1.0,high,
+Matlatzincans,*,ind.matlatzinca,1.0,high,
+Mazatecs,*,ind.mazatec,1.0,high,
+Chinantecs,*,ind.chinantec,1.0,high,
+Cuicatecs,*,ind.cuicatec,1.0,high,
+Popolocs of Puebla State,*,ind.popoloca,1.0,high,
+Popolocs of Veracruz State,*,ind.popoluca,1.0,high,
+Amusgo,*,ind.amuzgo,1.0,high,
+Tlapanecs,*,ind.mephaa,1.0,high,
+Mixe,*,ind.mixe,1.0,high,
+Zoque,*,ind.zoque,1.0,high,
+Chontal of Oaxaca State,*,ind.chontal_oaxaca,1.0,high,
+Totonacos,*,ind.totonac,1.0,high,
+Tepehua,*,ind.tepehua,1.0,high,
+Tarascans,*,ind.purepecha,1.0,high,
+Quiche,*,ind.kiche,1.0,high,
+Kekchi,*,ind.qeqchi,1.0,high,
+Kakchiquels,*,ind.kaqchikel,1.0,high,
+Mame,*,ind.mam,1.0,high,
+Ixil,*,ind.ixil,1.0,high,
+Tsutujil,*,ind.tzutujil,1.0,high,
+Chuj,*,ind.chuj,1.0,high,
+Jalaltecs,*,ind.jakalteko,1.0,high,
+Aguatecs,*,ind.awakateko,1.0,high,
+Pocoman,*,ind.poqomam,1.0,high,
+Pocomchi,*,ind.poqomchi,1.0,high,
+Uspantecs,*,ind.uspanteko,1.0,high,
+Chorti,*,ind.chorti,1.0,high,
+Pipil,*,ind.pipil,1.0,high,
+Chorotegi-Mange,*,ind.chorotega,1.0,high,
+Lenca,*,ind.lenca,1.0,high,
+Matagalpa,*,ind.cacaopera_matagalpa,1.0,high,
+Miskitos,*,ind.miskitu,1.0,high,
+Sumu,*,ind.mayangna,1.0,high,
+Ulva,*,ind.other_isthmo_caribbean,1.0,medium,Ulwa: below the leaf threshold
+Paya,*,ind.pech,1.0,high,
+Torrupan,*,ind.tolupan,1.0,high,
+Guaymi,*,ind.ngabe,1.0,high,
+Cunas,*,ind.guna,1.0,high,
+Terraba,*,ind.naso,1.0,high,
+Bribri,*,ind.bribri,1.0,high,
+Cabecar,*,ind.cabecar,1.0,high,
+Boruca,*,ind.brunca,1.0,high,
+Guatuso,*,ind.maleku,1.0,high,
+Chocos,PAN,ind.embera,0.8,medium,Split by Panama census Emberá/Wounaan counts
+Chocos,PAN,ind.wounaan,0.2,medium,Split by Panama census Emberá/Wounaan counts
+Goajiro,*,ind.wayuu,1.0,high,
+Motilones,*,ind.yukpa,0.6,low,Motilones (Yuko) covers Yukpa and Barí of the Perijá
+Motilones,*,ind.bari,0.4,low,Motilones (Yuko) covers Yukpa and Barí of the Perijá
+Quechua,ARG,ind.quechua,1.0,medium,
+Quechua,BOL,ind.quechua,1.0,high,
+Quechua,CHL,ind.quechua,1.0,medium,
+Quechua,PER,ind.quechua,1.0,high,
+Quechua,COL,ind.inga,1.0,medium,Quechuan speakers of southern Colombia are Inga
+Quechua,ECU,ind.kichwa.unspecified,1.0,medium,Ecuadorian Kichwa; pueblo not distinguished
+Aymara,*,ind.aymara,1.0,high,
+"Muisca, Paese, Cofan, etc.",COL,ind.nasa,0.45,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",COL,ind.pastos,0.25,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",COL,ind.yanacona,0.08,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",COL,ind.misak,0.07,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",COL,ind.kokonuko,0.07,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",COL,ind.muisca,0.05,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",COL,ind.cofan,0.03,low,Southern Colombian Andes umbrella; split by Colombia 2018 census counts
+"Muisca, Paese, Cofan, etc.",ECU,ind.cofan,0.6,low,Sucumbíos polygon
+"Muisca, Paese, Cofan, etc.",ECU,ind.siona_secoya,0.4,low,Sucumbíos polygon
+Achaguas,*,ind.other_amazonian,1.0,medium,Achagua: below the leaf threshold
+Achuale,*,ind.achuar,1.0,high,
+Andoa,*,ind.other_amazonian,1.0,medium,Andoa/Sápara: below the leaf threshold
+Carijon,*,ind.other_amazonian,1.0,low,Karijona and neighbours: below the leaf threshold
+"Coreguaje, Sioni, etc.",COL,ind.tukano,0.4,low,Tukanoan peoples of Vaupés/Caquetá
+"Coreguaje, Sioni, etc.",COL,ind.cubeo,0.3,low,Tukanoan peoples of Vaupés/Caquetá
+"Coreguaje, Sioni, etc.",COL,ind.korebaju,0.1,low,Tukanoan peoples of Vaupés/Caquetá
+"Coreguaje, Sioni, etc.",COL,ind.other_amazonian,0.2,low,Tukanoan peoples of Vaupés/Caquetá
+"Coreguaje, Sioni, etc.",ECU,ind.siona_secoya,0.7,low,
+"Coreguaje, Sioni, etc.",ECU,ind.cofan,0.3,low,
+"Coreguaje, Sioni, etc.",PER,ind.siona_secoya,0.4,low,Airo Pai and neighbours
+"Coreguaje, Sioni, etc.",PER,ind.other_amazonian,0.6,low,Airo Pai and neighbours
+"Coreguaje, Sioni, etc.",BRA,ind.tukano,0.6,low,Upper Rio Negro Tukanoan peoples
+"Coreguaje, Sioni, etc.",BRA,ind.other_amazonian,0.4,low,Upper Rio Negro Tukanoan peoples
+Cueretu,*,ind.other_amazonian,1.0,low,Extinct Tukanoan group; Mirití-Apaporis area
+Yure,PER,ind.kukama,0.3,low,Loreto lowlands; extinct Yuri name; split by Peru 2017 counts
+Yure,PER,ind.yagua,0.25,low,Loreto lowlands; extinct Yuri name; split by Peru 2017 counts
+Yure,PER,ind.uitoto,0.15,low,Loreto lowlands; extinct Yuri name; split by Peru 2017 counts
+Yure,PER,ind.bora,0.05,low,Loreto lowlands; extinct Yuri name; split by Peru 2017 counts
+Yure,PER,ind.other_amazonian,0.25,low,Loreto lowlands; extinct Yuri name; split by Peru 2017 counts
+Yure,COL,ind.uitoto,0.5,low,
+Yure,COL,ind.tikuna,0.5,low,
+Yure,BRA,ind.tikuna,1.0,low,
+Pase,COL,ind.other_amazonian,1.0,low,Extinct Passé; no successor with a count
+Pase,BRA,ind.other_amazonian,1.0,low,Extinct Passé; middle Solimões
+Bora,*,ind.bora,1.0,high,
+Yukuna,*,ind.yukuna,1.0,high,
+Baniwe,COL,ind.baniwa,0.7,low,
+Baniwe,COL,ind.puinave,0.3,low,
+Baniwe,VEN,ind.baniwa,1.0,medium,
+Baniwe,GUY,ind.wapishana,1.0,low,Guyanese polygon is south Rupununi
+Baniwe,BRA,ind.baniwa,0.4,low,
+Baniwe,BRA,ind.bare,0.4,low,
+Baniwe,BRA,ind.other_amazonian,0.2,low,
+Guayupe and Marawa,*,ind.other_amazonian,1.0,low,Extinct groups; no successor with a count
+Yaruro,VEN,ind.pume,0.5,low,
+Yaruro,VEN,ind.sikuani,0.5,low,
+Yaruro,COL,ind.sikuani,0.6,low,Large Llanos-Guaviare polygon
+Yaruro,COL,ind.other_amazonian,0.4,low,Large Llanos-Guaviare polygon
+Panare,VEN,ind.pemon,0.45,low,Cariban peoples of Bolívar state
+Panare,VEN,ind.yekuana,0.25,low,Cariban peoples of Bolívar state
+Panare,VEN,ind.enepa,0.15,low,Cariban peoples of Bolívar state
+Panare,VEN,ind.kalina,0.15,low,Cariban peoples of Bolívar state
+Panare,GUY,ind.kapon,0.5,low,Pakaraima highlands
+Panare,GUY,ind.makushi,0.3,low,Pakaraima highlands
+Panare,GUY,ind.pemon,0.2,low,Pakaraima highlands
+Panare,BRA,ind.makushi,0.7,low,Raposa Serra do Sol
+Panare,BRA,ind.pemon,0.15,low,Raposa Serra do Sol
+Panare,BRA,ind.kapon,0.15,low,Raposa Serra do Sol
+Macu,VEN,ind.yanomami,0.7,low,
+Macu,VEN,ind.other_amazonian,0.3,low,
+Macu,BRA,ind.other_amazonian,1.0,low,"Hupda, Yuhup, Nadëb"
+Tirio,SUR,ind.tiriyo,1.0,medium,
+Tirio,BRA,ind.tiriyo,0.5,low,
+Tirio,BRA,ind.wai_wai,0.3,low,
+Tirio,BRA,ind.other_amazonian,0.2,low,
+Tirio,GUY,ind.wai_wai,1.0,low,Guyanese polygon is Wai-Wai territory
+Tirio,FRA,ind.other_amazonian,1.0,low,Wayana of French Guiana
+Maopitians,*,ind.wai_wai,1.0,low,"Mawayana/Mapidian, now within Wai-Wai villages"
+Macapai,*,ind.other_amazonian,1.0,low,Unidentified Guiana group
+Galibis,*,ind.kalina,1.0,high,
+Oyampi,*,ind.wayampi,1.0,high,
+Warrau,*,ind.warao,1.0,high,
+Arumas,*,ind.other_amazonian,1.0,low,Upper Xingu group
+Custenaus,*,ind.other_amazonian,1.0,low,Upper Xingu group (extinct Kustenau)
+Tsuva,*,ind.other_amazonian,1.0,low,"Suyá/Kisêdjê, Xingu"
+Arikem,BRA,ind.munduruku,0.4,low,Madeira-Tapajós interfluve; Munduruku largest people with a count
+Arikem,BRA,ind.other_amazonian,0.6,low,Madeira-Tapajós interfluve; Munduruku largest people with a count
+Bacairis,*,ind.other_amazonian,1.0,medium,Bakairi: below the leaf threshold
+Caritiana,*,ind.other_amazonian,1.0,medium,Karitiana: below the leaf threshold
+Araras,*,ind.other_amazonian,1.0,medium,Arara: below the leaf threshold
+Pacaja,*,ind.other_amazonian,1.0,low,"Asurini, Parakanã and Araweté area"
+Amoipia,*,ind.xakriaba,1.0,low,Polygon centred on the Xakriabá territory (Minas Gerais)
+Botocudos,*,ind.other_amazonian,1.0,medium,Krenak (Botocudo descendants): below the leaf threshold
+Caingangs,*,ind.kaingang,1.0,high,
+Caingua,BRA,ind.guarani.kaiowa,0.5,low,Old name for Kaiowá/Nhandeva Guaraní
+Caingua,BRA,ind.guarani.ava,0.5,low,Old name for Kaiowá/Nhandeva Guaraní
+Caingua,PRY,ind.guarani.kaiowa,0.5,low,Paĩ Tavyterã and Avá Guaraní
+Caingua,PRY,ind.guarani.ava,0.5,low,Paĩ Tavyterã and Avá Guaraní
+Caingua,ARG,ind.guarani.mbya,1.0,medium,Misiones Mbyá
+Caraja,*,ind.karaja,1.0,high,
+Cayapo,*,ind.kayapo,1.0,high,
+Tenetehara,*,ind.tenetehara,1.0,high,
+Mura,*,ind.mura,1.0,high,
+Cocamas,*,ind.kukama,1.0,high,
+Catukinas,BRA,ind.kanamari,0.6,low,Katukinan peoples; Kanamari largest
+Catukinas,BRA,ind.other_amazonian,0.4,low,Katukinan peoples; Kanamari largest
+Yamamadis,*,ind.other_amazonian,1.0,medium,Jamamadi: below the leaf threshold
+Maniteneris,*,ind.yine,1.0,medium,Manchineri/Piro
+Mayorunas,*,ind.matses,1.0,high,
+Nambikwara,*,ind.nambikwara,1.0,high,
+Bororo,*,ind.bororo,1.0,high,
+Guato,*,ind.other_southern_cone,1.0,medium,Guató: below the leaf threshold
+Paiconecas,BOL,ind.chiquitano,1.0,low,Chiquitania
+Paiconecas,BRA,ind.other_amazonian,1.0,low,Guaporé valley
+More (Itene),*,ind.other_amazonian,1.0,medium,Moré: below the leaf threshold
+Chane,BOL,ind.tacana,0.5,low,Northern La Paz polygon (Apolo); GREG label does not match the Chaco Chané
+Chane,BOL,ind.leco,0.5,low,Northern La Paz polygon (Apolo); GREG label does not match the Chaco Chané
+Chane,PER,ind.other_amazonian,1.0,low,Madre de Dios
+Chane,BRA,ind.other_amazonian,1.0,low,Rondônia
+Baure,*,ind.baure,1.0,high,
+"Cayubaba, Yuracare",BOL,ind.itonama,0.45,low,"Cayubaba, Yuracaré, Churapa, Itonama; split by Bolivia 2012 counts"
+"Cayubaba, Yuracare",BOL,ind.yuracare,0.2,low,"Cayubaba, Yuracaré, Churapa, Itonama; split by Bolivia 2012 counts"
+"Cayubaba, Yuracare",BOL,ind.movima,0.15,low,"Cayubaba, Yuracaré, Churapa, Itonama; split by Bolivia 2012 counts"
+"Cayubaba, Yuracare",BOL,ind.other_amazonian,0.2,low,"Cayubaba, Yuracaré, Churapa, Itonama; split by Bolivia 2012 counts"
+Mojo,*,ind.mojeno,1.0,high,
+Toromonas,*,ind.tacana,1.0,low,Toromona (isolated) in Tacana territory
+Guarañoco,*,ind.ayoreo,1.0,medium,Old name for the Ayoreo
+Araucanians,*,ind.mapuche,1.0,high,
+Tehuelche and Óna,ARG,ind.tehuelche,0.8,low,Split by Argentina 2010 census counts
+Tehuelche and Óna,ARG,ind.selknam,0.2,low,Split by Argentina 2010 census counts
+Alacaluf,*,ind.kawesqar,1.0,high,
+Yamana,*,ind.yagan,1.0,high,
+Toba,ARG,ind.qom,1.0,high,
+Toba,PRY,ind.qom,0.5,low,Toba Qom and Toba Maskoy of the Paraguayan Chaco
+Toba,PRY,ind.toba_maskoy,0.5,low,Toba Qom and Toba Maskoy of the Paraguayan Chaco
+Toba,BOL,ind.qom,1.0,low,
+Toba,BRA,ind.kadiweu,1.0,low,Brazilian polygon is the Kadiwéu (Guaicuruan) territory
+"Ashluslay, Choroti, Mataco, Maca",ARG,ind.wichi,0.85,low,
+"Ashluslay, Choroti, Mataco, Maca",ARG,ind.chorote,0.1,low,
+"Ashluslay, Choroti, Mataco, Maca",ARG,ind.nivacle,0.05,low,
+"Ashluslay, Choroti, Mataco, Maca",BOL,ind.wichi,1.0,medium,Weenhayek
+"Ashluslay, Choroti, Mataco, Maca",PRY,ind.nivacle,0.75,low,
+"Ashluslay, Choroti, Mataco, Maca",PRY,ind.maka,0.15,low,
+"Ashluslay, Choroti, Mataco, Maca",PRY,ind.chorote,0.1,low,
+Guana,BRA,ind.terena,1.0,high,
+Guana,PRY,ind.terena,1.0,low,"Paraguayan Guaná, merged with Terena node"
+Lengua,PRY,ind.enxet,0.5,low,Lengua = Enxet Sur and Enlhet Norte; split by Paraguay 2012 counts
+Lengua,PRY,ind.enlhet,0.5,low,Lengua = Enxet Sur and Enlhet Norte; split by Paraguay 2012 counts
+Paraguayans-Guarani,*,mix.mestizo_pry,1.0,medium,"Guaraní-speaking mestizo majority, not Indigenous Guaraní"
+US Americans,*,edn.american,1.0,low,"National label; USA uses Tier 1 census, so this row is only a fallback"
+English Canadians,*,edn.canadian,1.0,low,National label for English-speaking Canada
+French Canadians,*,edn.french_canadian,1.0,medium,
+Australians,*,edn.australian,1.0,low,National label; Australia uses census ancestry
+New Zealanders,*,edn.nz_european,1.0,high,
+Afrikaners,*,edn.afrikaner,1.0,high,
+Falkland Islanders,*,edn.falkland_islander,1.0,high,
+Argentinians,ARG,edn.argentine,1.0,medium,
+Argentinians,CHL,mix.mestizo_chl,1.0,low,Border polygon on the Chilean side
+Chileans,CHL,mix.mestizo_chl,1.0,medium,
+Chileans,ARG,edn.argentine,1.0,low,Border polygon on the Argentine side
+Uruguayans,URY,edn.blanco_ury,0.94,medium,Uruguay 2011 census principal ancestry
+Uruguayans,URY,afd.afro_uruguayan,0.06,medium,Uruguay 2011 census principal ancestry
+Brazilians,*,mix.pardo_bra,0.457,medium,IBGE 2022 cor ou raça shares (excluding Indigenous and amarela)
+Brazilians,*,edn.branco_bra,0.44,medium,IBGE 2022 cor ou raça shares (excluding Indigenous and amarela)
+Brazilians,*,afd.afro_brazilian,0.103,medium,IBGE 2022 cor ou raça shares (excluding Indigenous and amarela)
+Bolivians,*,mix.mestizo_bol,1.0,medium,
+Peruvians,PER,mix.mestizo_per,0.86,medium,Peru 2017 census shares excluding Indigenous categories
+Peruvians,PER,edn.blanco_per,0.08,medium,Peru 2017 census shares excluding Indigenous categories
+Peruvians,PER,afd.afro_peruvian,0.06,medium,Peru 2017 census shares excluding Indigenous categories
+Ecuadorians,ECU,mix.mestizo_ecu,0.84,medium,Ecuador 2022 census shares excluding Indigenous
+Ecuadorians,ECU,mix.montubio,0.08,medium,Ecuador 2022 census shares excluding Indigenous
+Ecuadorians,ECU,edn.blanco_ecu,0.03,medium,Ecuador 2022 census shares excluding Indigenous
+Ecuadorians,ECU,afd.afro_ecuadorian,0.03,medium,Ecuador 2022 census shares excluding Indigenous
+Ecuadorians,ECU,mix.mulato_ecu,0.02,medium,Ecuador 2022 census shares excluding Indigenous
+Ecuadorians,PER,mix.mestizo_per,1.0,low,Border polygon on the Peruvian side
+Columbians,COL,mix.mestizo_col,0.9,medium,Colombia 2018 census: NARP about 9% (GREG has no Afro-Colombian polygon)
+Columbians,COL,afd.afro_colombian,0.1,medium,Colombia 2018 census: NARP about 9% (GREG has no Afro-Colombian polygon)
+Venezuelans,VEN,mix.moreno_ven,0.52,medium,Venezuela 2011 census shares excluding Indigenous
+Venezuelans,VEN,edn.blanco_ven,0.44,medium,Venezuela 2011 census shares excluding Indigenous
+Venezuelans,VEN,afd.afro_venezuelan,0.04,medium,Venezuela 2011 census shares excluding Indigenous
+Venezuelans,COL,mix.mestizo_col,1.0,low,Border polygon on the Colombian side
+Panamans,PAN,mix.mestizo_pan,1.0,medium,
+Costa Ricans,*,mix.mestizo_cri,1.0,medium,Census category 'blanco o mestizo'
+Nicaraguans,NIC,mix.mestizo_nic,1.0,medium,
+Nicaraguans,HND,mix.mestizo_hnd,1.0,low,
+Hondurans,HND,mix.mestizo_hnd,1.0,medium,
+Hondurans,NIC,mix.mestizo_nic,1.0,low,
+Hondurans,SLV,mix.mestizo_slv,1.0,low,
+Salvadorians,SLV,mix.mestizo_slv,0.87,medium,El Salvador 2007 census shares excluding Indigenous
+Salvadorians,SLV,edn.blanco_slv,0.13,medium,El Salvador 2007 census shares excluding Indigenous
+Guatemalians,*,mix.ladino_gtm,1.0,medium,
+Mexicans,*,mix.mestizo_mex,1.0,medium,Same node for the US Southwest polygon (rule 5)
+Cubans,*,edn.blanco_cub,0.64,medium,Cuba 2012 census color de la piel
+Cubans,*,mix.mulato_cub,0.27,medium,Cuba 2012 census color de la piel
+Cubans,*,afd.afro_cuban,0.09,medium,Cuba 2012 census color de la piel
+Dominicans,DOM,mix.mestizo_dom,0.7,low,Approximate self-identification shares (ENI/LAPOP)
+Dominicans,DOM,afd.afro_dominican,0.16,low,Approximate self-identification shares (ENI/LAPOP)
+Dominicans,DOM,edn.blanco_dom,0.14,low,Approximate self-identification shares (ENI/LAPOP)
+Puerto Ricans,*,mix.puerto_rican,1.0,medium,Puerto Rico uses the US census; fallback only
+Haitians,*,afd.haitian,1.0,high,
+Jamaicans,JAM,afd.jamaican,1.0,high,
+Jamaicans,CRI,afd.afro_costa_rican,1.0,medium,Limón Creoles of Jamaican descent
+Jamaicans,PAN,afd.afro_panamanian.antillean,1.0,medium,
+Jamaicans,NIC,afd.nicaraguan_creole,1.0,medium,
+Jamaicans,CYM,afd.afro_caribbean,0.5,low,"Cayman census: about 40% mixed, 40% Black"
+Jamaicans,CYM,mix.mixed_caribbean,0.5,low,"Cayman census: about 40% mixed, 40% Black"
+Bahama Islanders,BHS,afd.bahamian,1.0,medium,
+Bahama Islanders,BMU,afd.bermudian,1.0,low,
+Bahama Islanders,TCA,afd.turks_caicos,1.0,medium,
+Trinidad Islanders,TTO,afd.afro_trinidadian,0.45,low,"Partial (0.65): remaining 0.35 is Indo-Trinidadian (group 8, other agent)"
+Trinidad Islanders,TTO,mix.mixed_tto,0.2,low,"Partial (0.65): remaining 0.35 is Indo-Trinidadian (group 8, other agent)"
+English-speaking population of the Lesser Antilles,AIA,afd.anguillian,1.0,medium,
+English-speaking population of the Lesser Antilles,ATG,afd.antiguan,1.0,medium,
+English-speaking population of the Lesser Antilles,DMA,afd.dominica,1.0,medium,
+English-speaking population of the Lesser Antilles,GRD,afd.grenadian,1.0,medium,
+English-speaking population of the Lesser Antilles,KNA,afd.kittitian,1.0,medium,
+English-speaking population of the Lesser Antilles,LCA,afd.saint_lucian,1.0,medium,
+English-speaking population of the Lesser Antilles,MSR,afd.montserratian,1.0,medium,
+English-speaking population of the Lesser Antilles,TTO,afd.afro_trinidadian,1.0,medium,
+English-speaking population of the Lesser Antilles,VCT,afd.vincentian,1.0,medium,
+English-speaking population of the Lesser Antilles,VGB,afd.virgin_islander,1.0,medium,
+English-speaking population of the Lesser Antilles,VIR,afd.virgin_islander,1.0,medium,
+English-speaking population of the Lesser Antilles,FRA,afd.sint_maartener,1.0,medium,FRA polygon is Saint-Martin
+French-speaking population of the Lesser Antilles,FRA,afd.guadeloupean,0.51,low,Guadeloupe and Martinique; split by population
+French-speaking population of the Lesser Antilles,FRA,afd.martinican,0.49,low,Guadeloupe and Martinique; split by population
+French-speaking population of Guiana,*,afd.guianese_creole,1.0,medium,
+English-speaking population of Guiana,GUY,afd.afro_guyanese,0.35,low,"Partial (0.55): remaining 0.45 is Indo-Guyanese (group 8, other agent); Guyana 2012 census"
+English-speaking population of Guiana,GUY,mix.mixed_guy,0.2,low,"Partial (0.55): remaining 0.45 is Indo-Guyanese (group 8, other agent); Guyana 2012 census"
+Dutch-speaking population of Guiana,SUR,afd.surinamese_creole,0.3,low,"Partial (0.65): remaining 0.35 is Hindustani (group 8, other agent); coastal Suriname shares"
+Dutch-speaking population of Guiana,SUR,aun.javanese,0.2,low,"Partial (0.65): remaining 0.35 is Hindustani (group 8, other agent); coastal Suriname shares"
+Dutch-speaking population of Guiana,SUR,mix.mixed_sur,0.15,low,"Partial (0.65): remaining 0.35 is Hindustani (group 8, other agent); coastal Suriname shares"
+English-speaking population of British Honduras,*,afd.belizean_kriol,1.0,medium,
+Garifs (Black Caribs),*,afd.garifuna,1.0,high,
+Curaçao Islanders,CUW,afd.curacaoan,1.0,medium,
+Curaçao Islanders,ABW,mix.aruban,1.0,medium,
+Pitcairners,*,mix.pitcairn_norfolk,1.0,high,
+Kaoshan,TWN,aun.amis,0.37,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.paiwan,0.18,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.atayal,0.16,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.bunun,0.1,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.truku,0.06,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.puyuma,0.03,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.rukai,0.03,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.seediq,0.02,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.saisiyat,0.01,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.tsou,0.01,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.tao,0.01,medium,Council of Indigenous Peoples register shares
+Kaoshan,TWN,aun.other_formosan,0.02,medium,Council of Indigenous Peoples register shares
+Aeta and Battaks,PHL,aun.aeta,0.9,medium,Batak (Palawan) below threshold
+Aeta and Battaks,PHL,aun.other_philippine_highland,0.1,medium,Batak (Palawan) below threshold
+Apayo,*,aun.isnag,1.0,high,
+Ata,*,aun.manobo,1.0,medium,Ata Manobo
+Bagobo,*,aun.bagobo,1.0,high,
+Bikol,*,aun.bikol,1.0,high,
+Bilaan,*,aun.blaan,1.0,high,
+Bisaya,PHL,aun.bisaya,1.0,medium,Visayan umbrella (R17 unspecified leaf)
+Bisaya,MYS,aun.other_borneo,1.0,medium,Bisaya of Sabah/Sarawak
+Bontok,*,aun.bontoc,1.0,high,
+Bukidnon,*,aun.bukidnon,1.0,high,
+Gaddangs,*,aun.gaddang,1.0,high,
+Ibanag,*,aun.ibanag,1.0,high,
+Ifugao,*,aun.ifugao,1.0,high,
+Iloko,*,aun.ilocano,1.0,high,
+Ilongot,*,aun.bugkalot,1.0,high,
+Kalinga,*,aun.kalinga,1.0,high,
+Kankanai,*,aun.kankanaey,1.0,high,
+Kuyonon,*,aun.cuyonon,1.0,high,
+Lanao,*,aun.maranao,1.0,high,
+Magindanao,*,aun.maguindanao,1.0,high,
+Mandaya,*,aun.mandaya,1.0,high,
+Mangguangan,*,aun.manobo,1.0,medium,Manobo sub-group
+Mangyan,*,aun.mangyan,1.0,high,
+Manobo,*,aun.manobo,1.0,high,
+Nabaloi,*,aun.ibaloi,1.0,high,
+Pampangan,*,aun.kapampangan,1.0,high,
+Pangasinan,*,aun.pangasinan,1.0,high,
+Sambal,*,aun.sambal,1.0,high,
+Subanon,*,aun.subanen,1.0,high,
+Sulu-Samal,*,aun.sama_bajau,1.0,medium,
+Tagakoolo,*,aun.blaan,1.0,low,Tagakaulo (B'laan-related)
+Tagalog,*,aun.tagalog,1.0,high,
+Tagbanuwa and Palawan,PHL,aun.tagbanwa,0.5,low,
+Tagbanuwa and Palawan,PHL,aun.palawan,0.5,low,
+Tinggian,*,aun.tingguian,1.0,high,
+"Tirurai, Dulangan, Tagabili",PHL,aun.teduray,0.4,low,"Teduray, Dulangan Manobo, T'boli"
+"Tirurai, Dulangan, Tagabili",PHL,aun.tboli,0.4,low,"Teduray, Dulangan Manobo, T'boli"
+"Tirurai, Dulangan, Tagabili",PHL,aun.manobo,0.2,low,"Teduray, Dulangan Manobo, T'boli"
+Yakan,*,aun.yakan,1.0,high,
+Sea Nomads or Sea Gipsies (Orang-Laut),MYS,aun.sama_bajau,0.7,low,"Bajau, Suluk and Illanun named in the GREG label"
+Sea Nomads or Sea Gipsies (Orang-Laut),MYS,aun.tausug,0.15,low,"Bajau, Suluk and Illanun named in the GREG label"
+Sea Nomads or Sea Gipsies (Orang-Laut),MYS,aun.iranun,0.15,low,"Bajau, Suluk and Illanun named in the GREG label"
+Sea Nomads or Sea Gipsies (Orang-Laut),IDN,aun.sama_bajau,1.0,medium,Bajo
+Malays of Malaya,*,aun.malay,1.0,high,
+"Riau, Palembang",IDN,aun.malay,0.65,low,"Riau, Palembang, Jambi, Kalimantan Malays, Djakartans; split by BPS 2010 counts"
+"Riau, Palembang",IDN,aun.palembang,0.2,low,"Riau, Palembang, Jambi, Kalimantan Malays, Djakartans; split by BPS 2010 counts"
+"Riau, Palembang",IDN,aun.betawi,0.1,low,"Riau, Palembang, Jambi, Kalimantan Malays, Djakartans; split by BPS 2010 counts"
+"Riau, Palembang",IDN,aun.other_malayic,0.05,low,"Riau, Palembang, Jambi, Kalimantan Malays, Djakartans; split by BPS 2010 counts"
+"Riau, Palembang",MYS,aun.malay,1.0,medium,Sarawak Malays
+"Riau, Palembang",BRN,aun.malay,1.0,medium,Brunei Malays
+Semangs,*,aun.orang_asli,1.0,high,
+Senoi,*,aun.orang_asli,1.0,high,
+Jakun,*,aun.orang_asli,1.0,high,
+Dusuns,*,aun.kadazan_dusun,1.0,high,
+Ibans,*,aun.iban,1.0,high,
+Kadayans,*,aun.kedayan,1.0,high,
+Melanaus,*,aun.melanau,1.0,high,
+Kayans,*,aun.kayan,1.0,high,
+Kenyahs,*,aun.kenyah,1.0,high,
+Klemantans,MYS,aun.bidayuh,1.0,medium,Land Dayaks of Sarawak
+Klemantans,IDN,aun.kanayatn,1.0,low,Land Dayaks of West Kalimantan
+Muruts and Kelabits,*,aun.murut,0.6,low,In Sarawak 'Murut' meant Lun Bawang; Kelabit below threshold
+Muruts and Kelabits,*,aun.lun_bawang,0.3,low,In Sarawak 'Murut' meant Lun Bawang; Kelabit below threshold
+Muruts and Kelabits,*,aun.other_borneo,0.1,low,In Sarawak 'Murut' meant Lun Bawang; Kelabit below threshold
+"Punans, Beketans",*,aun.punan,1.0,high,
+Ngadju,IDN,aun.ngaju,0.75,low,Ngadju (incl. Otdanum)
+Ngadju,IDN,aun.ot_danum,0.25,low,Ngadju (incl. Otdanum)
+Bahau,*,aun.kayan,1.0,medium,Bahau are a Kayan group
+Buginese,*,aun.bugis,1.0,high,
+Achinese,*,aun.acehnese,1.0,high,
+Alas,*,aun.alas,1.0,high,
+Amboinese,*,aun.ambonese,1.0,high,
+Aru,*,aun.aru,1.0,high,
+Atonis,*,aun.atoni,1.0,high,
+Badui,*,aun.badui,1.0,high,
+Bakian,*,aun.other_eastern_indonesia,1.0,low,Polygon on Bacan island (South Halmahera)
+Balinese,*,aun.balinese,1.0,high,
+Banggai,*,aun.banggai,1.0,high,
+Banjarese,*,aun.banjar,1.0,high,
+Bataks,IDN,aun.batak_toba,0.45,low,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola); split by BPS 2010 sub-group counts"
+Bataks,IDN,aun.mandailing,0.17,low,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola); split by BPS 2010 sub-group counts"
+Bataks,IDN,aun.karo,0.15,low,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola); split by BPS 2010 sub-group counts"
+Bataks,IDN,aun.simalungun,0.1,low,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola); split by BPS 2010 sub-group counts"
+Bataks,IDN,aun.angkola,0.08,low,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola); split by BPS 2010 sub-group counts"
+Bataks,IDN,aun.pakpak,0.05,low,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola); split by BPS 2010 sub-group counts"
+Batins,*,aun.sakai,1.0,high,
+Benua,*,aun.other_malayic,1.0,low,Orang Laut/Benua of the Jambi-Riau coast
+Bima,*,aun.bima,1.0,high,
+Bolaang-Mongondou,*,aun.mongondow,1.0,high,
+Bungku,*,aun.bungku,1.0,high,
+Buru,*,aun.buru,1.0,high,
+Butung,*,aun.buton,1.0,high,
+Engganese,*,aun.enggano,1.0,high,
+Gayos,*,aun.gayo,1.0,high,
+Gorontalos,*,aun.gorontalo,1.0,high,
+Javanese,*,aun.javanese,1.0,high,Same node in Indonesia and Suriname
+Kai (and Bandanese),*,aun.kei,1.0,high,
+"Kisars, Babars, Wetars, Leti",*,aun.other_eastern_indonesia,1.0,medium,
+Koro,*,aun.kaili,1.0,low,Polygon in the Kulawi/Lindu area of Central Sulawesi
+Kubu and Akits,IDN,aun.orang_rimba,0.8,low,Akit below threshold
+Kubu and Akits,IDN,aun.other_malayic,0.2,low,Akit below threshold
+Kupangs,*,aun.other_eastern_indonesia,1.0,medium,Helong
+Laki,*,aun.tolaki,1.0,high,
+Lampongs,*,aun.lampung,1.0,high,
+Laruntuks,*,aun.lamaholot,1.0,medium,Larantuka
+Lio,*,aun.lio,1.0,high,
+Loinangs,*,aun.saluan,1.0,high,
+Lom,*,aun.other_malayic,1.0,medium,Orang Lom of Bangka
+Lubu,*,aun.other_sumatra,1.0,medium,
+Maba (incl. Masalit),IDN,aun.other_eastern_indonesia,1.0,low,Indonesian polygon is the Maba of Halmahera; Chad/Sudan polygons (Masalit) belong to group 17
+Madurese,*,aun.madurese,1.0,high,
+Makassarese,*,aun.makassarese,1.0,high,
+Mambai,*,aun.mambai,1.0,high,
+Mandars,*,aun.mandar,1.0,high,
+Manggarai,*,aun.manggarai,1.0,high,
+Mentawei,*,aun.mentawai,1.0,high,
+Minahasa,*,aun.minahasa,1.0,high,
+Minangkabaus,*,aun.minangkabau,1.0,high,
+Mori,*,aun.mori,1.0,high,
+Muna,*,aun.muna,1.0,high,
+Nageh,*,aun.ngada,1.0,medium,Nage of central Flores
+Ngada,*,aun.ngada,1.0,high,
+Niassans,*,aun.nias,1.0,high,
+Palu,*,aun.kaili,1.0,high,
+Poso,*,aun.pamona,1.0,high,
+Redjang-Lebongs,IDN,aun.rejang,0.6,low,"Redjang-Lebongs, Ampat-Lawans, Semendos, Paminggs"
+Redjang-Lebongs,IDN,aun.serawai,0.3,low,"Redjang-Lebongs, Ampat-Lawans, Semendos, Paminggs"
+Redjang-Lebongs,IDN,aun.other_sumatra,0.1,low,"Redjang-Lebongs, Ampat-Lawans, Semendos, Paminggs"
+Rotinese,*,aun.rote,1.0,high,
+Sadang,*,aun.toraja,1.0,high,
+Sangirese,*,aun.sangir,1.0,high,
+Sasaks and Bodhas,*,aun.sasak,1.0,high,
+Savu,*,aun.sabu,1.0,high,
+Seran Islanders,*,aun.seram,1.0,high,
+Sikka,*,aun.sikka,1.0,high,
+Simalur,*,aun.simeulue,1.0,high,
+Solor,*,aun.lamaholot,1.0,high,
+Sula,*,aun.sula,1.0,high,
+Sumbanese,*,aun.sumba,1.0,high,
+Sumbawanese,*,aun.samawa,1.0,high,
+Sundanese,*,aun.sundanese,1.0,high,
+Talaud,*,aun.talaud,1.0,high,
+Tanimbar Islanders,*,aun.tanimbar,1.0,high,
+Tenggerese,*,aun.tengger,1.0,high,
+Tetum,*,aun.tetum,1.0,high,
+Toala,*,aun.other_sulawesi,1.0,medium,
+Tokode,*,aun.tokodede,1.0,high,
+Tominis,*,aun.tomini,1.0,high,
+Utan,*,aun.other_malayic,1.0,low,Riau forest group
+Cham,*,aun.cham,1.0,high,
+Jarai,*,aun.jarai,1.0,high,
+Ede,*,aun.rade,1.0,high,
+Raglai,VNM,aun.raglai,0.86,medium,Raglai (incl. Churu); split by Viet Nam 2019 census
+Raglai,VNM,aun.churu,0.14,medium,Raglai (incl. Churu); split by Viet Nam 2019 census
+Selung,*,aun.moken,1.0,high,
+Malagasy,MDG,aun.merina,0.25,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.betsimisaraka,0.15,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.betsileo,0.12,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.tsimihety,0.07,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.sakalava,0.06,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antaisaka,0.05,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antandroy,0.05,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.tanala,0.04,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antaimoro,0.035,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.bara,0.035,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antanosy,0.03,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.sihanaka,0.025,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.mahafaly,0.02,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antaifasy,0.015,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.makoa,0.015,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.bezanozano,0.01,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antankarana,0.01,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.antambahoaka,0.005,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Malagasy,MDG,aun.malagasy_unspecified,0.01,low,Single GREG polygon; split by commonly cited foko shares (no census since colonial times)
+Maoris,*,aun.maori,1.0,high,
+Samoans,*,aun.samoan,1.0,high,
+Tongans,*,aun.tongan,1.0,high,
+Hawaiians,*,aun.native_hawaiian,1.0,high,
+Tahitians,*,aun.tahitian,1.0,high,
+Marquesans,*,aun.marquesan,1.0,high,
+Cook Islanders or Cook,*,aun.cook_islands_maori,1.0,high,
+Niueans,*,aun.niuean,1.0,high,
+Outliers (Polynesians of Melanesia),*,aun.outlier_polynesian,1.0,high,
+Chamorros,*,aun.chamorro,1.0,high,
+Ponapeans,*,aun.pohnpeian,1.0,high,
+Kusaieans,*,aun.kosraean,1.0,high,
+Marshallese,*,aun.marshallese,1.0,high,
+Nauruans,*,aun.nauruan,1.0,high,
+Australian aborigines,*,pma.aboriginal,1.0,high,
+Torres Strait Islanders,*,pma.torres_strait_islander,1.0,high,
+Fijians,*,pma.itaukei,1.0,high,
+Melanesians of New Caledonia,*,pma.kanak,1.0,high,
+Melanesians of Banks Isls.,*,pma.ni_vanuatu,1.0,high,
+Melanesians of southern New Hebrides,*,pma.ni_vanuatu,1.0,high,
+Melanesians of Santa Cruz Isls.,*,pma.solomon_islander,1.0,high,
+Melanesians of Solomon Isls.,SLB,pma.solomon_islander,1.0,high,
+Melanesians of Solomon Isls.,PNG,pma.bougainvillean,1.0,medium,Bougainville and Buka
+Papuans of Solomon Isls.,SLB,pma.solomon_islander,1.0,medium,
+Papuans of Solomon Isls.,PNG,pma.bougainvillean,1.0,medium,Papuan-speaking Bougainvilleans (Nasioi etc.)
+Papuans of New Guinea,*,pma.papua_new_guinean,1.0,medium,No ethnic count in PNG (rule 8)
+Melanesians of New Guinea,*,pma.papua_new_guinean,1.0,medium,No ethnic count in PNG (rule 8)
+Melanesians of Bismarck Archipelago,*,pma.papua_new_guinean,1.0,medium,No ethnic count in PNG (rule 8)
+Papuans of New Britain and New Ireland,*,pma.papua_new_guinean,1.0,medium,No ethnic count in PNG (rule 8)
+"Marind-anim, Sentani",*,pma.papuan_idn,1.0,medium,Umbrella for most of Indonesian Papua; not split without counts (rule 8)
+"Salawati, Mairassi, Madiki",*,pma.papuan_idn,1.0,medium,Bird's Head umbrella
+"Sobei, Yamna, Bonggo, Tobati a",*,pma.other_papuan,1.0,medium,Sarmi coast groups
+Noemfoor,*,pma.biak,1.0,high,
+Wandama,*,pma.wandamen,1.0,high,
+Waropens,*,pma.waropen,1.0,high,
+Ternate,*,pma.ternate,1.0,high,
+"Galelos, Lolod, Ibu (Ibo)",*,pma.galela,1.0,high,
+Tobelo,*,pma.tobelo,1.0,high,
+Alors,*,pma.alor,1.0,high,
+Dagada,*,pma.fataluku,1.0,high,
+Macassai,*,pma.makasae,1.0,high,
+Mare,*,pma.bunak,1.0,high,Mare (Bunaks)

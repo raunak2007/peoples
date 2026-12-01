@@ -1,0 +1,910 @@
+# L3/L4 staging nodes for 'afd' (taxonomy seeding, milestone 2).
+# 64 nodes, 63 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/afd.yaml
+- id: afd.african_american
+  name: African American
+  level: 3
+  parent: afd.north_america
+  endonym: null
+  alt_names:
+  - Black American
+  - Black or African American
+  - African Americans
+  - Afro-American
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US race 'Black or African American' with no more specific origin (brief section 5). Recent African immigrants who
+    name an origin go to that origin's leaf.
+- id: afd.black_canadian
+  name: Black Canadian, unspecified
+  level: 3
+  parent: afd.north_america
+  endonym: null
+  alt_names:
+  - Black (Canada)
+  - African Canadian
+  - Black Nova Scotian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canada's 'Black' population group with no specific ethnic origin; Black Nova Scotians and other long-settled Black
+    Canadians.
+- id: afd.afro_caribbean
+  name: Afro-Caribbean, unspecified
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Black Caribbean
+  - West Indian
+  - Caribbean (ancestry)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: UK 'Black Caribbean', US/Canadian 'West Indian' and other answers with no Caribbean country.
+- id: afd.jamaican
+  name: Jamaican
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Jamaicans
+  - Afro-Jamaican
+  - Jamaican Maroon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Jamaica census 'Black/African' and diaspora ancestry 'Jamaican'.
+- id: afd.haitian
+  name: Haitian
+  level: 3
+  parent: afd.caribbean
+  endonym: Ayisyen
+  alt_names:
+  - Ayisyen
+  - Haïtien
+  - Haitians
+  - Dominican Haitians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Includes Haitians in the Dominican Republic (EPR 'Dominican Haitians').
+- id: afd.afro_trinidadian
+  name: Afro-Trinidadian and Tobagonian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - African (Trinidad and Tobago)
+  - Trinidadian
+  - Tobagonian
+  - Blacks (EPR)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Trinidad and Tobago census 'African'.
+- id: afd.barbadian
+  name: Barbadian
+  level: 3
+  parent: afd.caribbean
+  endonym: Bajan
+  alt_names:
+  - Bajan
+  - Barbadians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Barbados census 'Black/African'.
+- id: afd.bahamian
+  name: Bahamian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Afro-Bahamian
+  - Bahama Islanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bahamas census 'Black'.
+- id: afd.grenadian
+  name: Grenadian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Grenadians
+  - Afro-Grenadian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Grenada census 'African descent'.
+- id: afd.vincentian
+  name: Vincentian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Vincy
+  - Afro-Vincentian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: St Vincent and the Grenadines census 'African/Black'.
+- id: afd.saint_lucian
+  name: Saint Lucian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Lucian
+  - Afro-Saint Lucian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Saint Lucia census 'African descent'.
+- id: afd.antiguan
+  name: Antiguan and Barbudan
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Antiguan
+  - Barbudan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Antigua and Barbuda census 'African descendent'.
+- id: afd.kittitian
+  name: Kittitian and Nevisian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Kittitian
+  - Nevisian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: afd.dominica
+  name: Dominican (Dominica)
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Dominica Islander
+  - Afro-Dominican (Dominica)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Black majority of the Commonwealth of Dominica; not the Dominican Republic.
+- id: afd.virgin_islander
+  name: Virgin Islander
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - US Virgin Islander
+  - British Virgin Islander
+  - Crucian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Black majority of the US and British Virgin Islands.
+- id: afd.bermudian
+  name: Black Bermudian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Bermudian (Black)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bermuda census 'Black'.
+- id: afd.turks_caicos
+  name: Turks and Caicos Islander
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Belonger
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: afd.anguillian
+  name: Anguillian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - Anguillan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: afd.montserratian
+  name: Montserratian
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: afd.curacaoan
+  name: Afro-Curaçaoan
+  level: 3
+  parent: afd.caribbean
+  endonym: Yu di Kòrsou
+  alt_names:
+  - Curaçao Islanders
+  - Curaçaoan
+  - Yu di Kòrsou
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Black majority of Curaçao and Bonaire (birthplace proxy only).
+- id: afd.sint_maartener
+  name: Sint Maartener
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - St. Martiner
+  - Saint-Martinois
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Black majority of Sint Maarten and Saint-Martin.
+- id: afd.afro_guyanese
+  name: Afro-Guyanese
+  level: 3
+  parent: afd.caribbean
+  endonym: null
+  alt_names:
+  - African (Guyana)
+  - Black Guyanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guyana census 'African/Black'.
+- id: afd.surinamese_creole
+  name: Surinamese Creole
+  level: 3
+  parent: afd.caribbean
+  endonym: Kriori
+  alt_names:
+  - Creool
+  - Creoles (Suriname)
+  - Afro-Surinamese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Suriname census 'Creool'.
+- id: afd.guadeloupean
+  name: Guadeloupean
+  level: 3
+  parent: afd.caribbean
+  endonym: Gwadloupéyen
+  alt_names:
+  - Guadeloupéen
+  - Antillais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Per-territory leaf (R5); France does not count ethnicity.
+- id: afd.martinican
+  name: Martinican
+  level: 3
+  parent: afd.caribbean
+  endonym: Matinitjé
+  alt_names:
+  - Martiniquais
+  - Antillais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Per-territory leaf (R5).
+- id: afd.guianese_creole
+  name: French Guianese Creole
+  level: 3
+  parent: afd.caribbean
+  endonym: Kréyòl gwiyanè
+  alt_names:
+  - Guyanais
+  - Créole guyanais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Per-territory leaf (R5).
+- id: afd.afro_cuban
+  name: Afro-Cuban
+  level: 3
+  parent: afd.caribbean
+  endonym: Afrocubano
+  alt_names:
+  - Negro (Cuba)
+  - Afro-Cubans
+  - Black Cuban
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cuban census 'negro'.
+- id: afd.afro_dominican
+  name: Afro-Dominican
+  level: 3
+  parent: afd.caribbean
+  endonym: Afrodominicano
+  alt_names:
+  - Negro (República Dominicana)
+  - Moreno (Dominican Republic)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dominican self-identified 'negro'/'moreno'.
+- id: afd.afro_puerto_rican
+  name: Afro-Puerto Rican
+  level: 3
+  parent: afd.caribbean
+  endonym: Afropuertorriqueño
+  alt_names:
+  - Black (Puerto Rico)
+  - Negro (Puerto Rico)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census race 'Black' in Puerto Rico.
+- id: afd.afro_brazilian
+  name: Afro-Brazilian (preto)
+  level: 3
+  parent: afd.latin_america
+  endonym: Preto
+  alt_names:
+  - Preto
+  - Pretos
+  - Black Brazilian
+  - Afrobrazilians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: IBGE cor ou raça 'preta' (brief section 5). Quilombola is a tag, not a leaf (D-005).
+- id: afd.afro_colombian
+  name: Afro-Colombian
+  level: 3
+  parent: afd.latin_america
+  endonym: Afrocolombiano
+  alt_names:
+  - Negro, mulato, afrodescendiente, afrocolombiano
+  - Afrodescendiente (Colombia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia census NARP category excluding Raizal and Palenquero.
+- id: afd.raizal
+  name: Raizal
+  level: 3
+  parent: afd.latin_america
+  endonym: Raizal
+  alt_names:
+  - Raizales
+  - San Andrés islander
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia census 'Raizal del Archipiélago de San Andrés, Providencia y Santa Catalina'.
+- id: afd.palenquero
+  name: Palenquero
+  level: 3
+  parent: afd.latin_america
+  endonym: Palenkero
+  alt_names:
+  - Palenquero de San Basilio
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia census 'Palenquero(a) de San Basilio'.
+- id: afd.afro_ecuadorian
+  name: Afro-Ecuadorian
+  level: 3
+  parent: afd.latin_america
+  endonym: Afroecuatoriano
+  alt_names:
+  - Afroecuatoriano/a
+  - Negro/a (Ecuador)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census 'afroecuatoriano/afrodescendiente' and 'negro/a'; 'mulato/a' goes to group 22.
+- id: afd.afro_peruvian
+  name: Afro-Peruvian
+  level: 3
+  parent: afd.latin_america
+  endonym: Afroperuano
+  alt_names:
+  - Negro, moreno, zambo, mulato / pueblo afroperuano
+  - Afroperuvians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census single Afro-descendant category.
+- id: afd.afro_venezuelan
+  name: Afro-Venezuelan
+  level: 3
+  parent: afd.latin_america
+  endonym: Afrovenezolano
+  alt_names:
+  - Negra/Negro (Venezuela)
+  - Afrodescendiente (Venezuela)
+  - Afrovenezuelans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census 'negra/negro' and 'afrodescendiente'.
+- id: afd.afro_mexican
+  name: Afro-Mexican
+  level: 3
+  parent: afd.latin_america
+  endonym: Afromexicano
+  alt_names:
+  - Afromexicano
+  - Afrodescendiente (México)
+  - Afromexicans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: INEGI 2020 Afro-descendant self-identification.
+- id: afd.afro_bolivian
+  name: Afro-Bolivian
+  level: 3
+  parent: afd.latin_america
+  endonym: Afroboliviano
+  alt_names:
+  - Afroboliviano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census pueblo afroboliviano.
+- id: afd.afro_uruguayan
+  name: Afro-Uruguayan
+  level: 3
+  parent: afd.latin_america
+  endonym: Afrouruguayo
+  alt_names:
+  - Afro o negra (Uruguay)
+  - Afro-Uruguayans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uruguay 2011 census ascendencia 'afro o negra'.
+- id: afd.afro_argentine
+  name: Afro-Argentine
+  level: 3
+  parent: afd.latin_america
+  endonym: Afroargentino
+  alt_names:
+  - Afrodescendiente (Argentina)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Afro-descendant question.
+- id: afd.afro_paraguayan
+  name: Afro-Paraguayan
+  level: 3
+  parent: afd.latin_america
+  endonym: Afroparaguayo
+  alt_names:
+  - Kamba Kua
+  - Afrodescendiente (Paraguay)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: afd.afro_chilean
+  name: Afro-Chilean
+  level: 3
+  parent: afd.latin_america
+  endonym: Afrochileno
+  alt_names:
+  - Afrodescendiente chileno
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Recognised as a tribal people in Chile (2019 law).
+- id: afd.afro_costa_rican
+  name: Afro-Costa Rican
+  level: 3
+  parent: afd.latin_america
+  endonym: Afrocostarricense
+  alt_names:
+  - Negro(a) o afrodescendiente (Costa Rica)
+  - Limonense Creole
+  - Afro-Costa Ricans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica census 'negro(a) o afrodescendiente'.
+- id: afd.afro_panamanian
+  name: Afro-Panamanian
+  level: 3
+  parent: afd.latin_america
+  endonym: Afropanameño
+  alt_names:
+  - Afropanamanians
+  - Afrodescendiente (Panamá)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama census counts sub-categories (L4).
+- id: afd.afro_panamanian.colonial
+  name: Afro-colonial Panamanian
+  level: 4
+  parent: afd.afro_panamanian
+  endonym: Negro colonial
+  alt_names:
+  - Negro(a) colonial
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama census 'negro(a) colonial'.
+- id: afd.afro_panamanian.antillean
+  name: Afro-Antillean Panamanian
+  level: 4
+  parent: afd.afro_panamanian
+  endonym: Negro antillano
+  alt_names:
+  - Negro(a) antillano(a)
+  - West Indian Panamanian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama census 'negro(a) antillano(a)'.
+- id: afd.afro_panamanian.unspecified
+  name: Afro-Panamanian, unspecified
+  level: 4
+  parent: afd.afro_panamanian
+  endonym: null
+  alt_names:
+  - Negro(a) (Panamá)
+  - Otro afrodescendiente (Panamá)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama census 'negro(a)' and 'otro' Afro-descendant answers.
+- id: afd.afro_guatemalan
+  name: Afro-Guatemalan
+  level: 3
+  parent: afd.latin_america
+  endonym: Afroguatemalteco
+  alt_names:
+  - Afrodescendiente/Creole/Afromestizo (Guatemala)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census combined category.
+- id: afd.afro_salvadoran
+  name: Afro-Salvadoran
+  level: 3
+  parent: afd.latin_america
+  endonym: Afrosalvadoreño
+  alt_names:
+  - Negro (El Salvador)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: El Salvador 2007 census 'negro'.
+- id: afd.garifuna
+  name: Garifuna
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Garínagu
+  alt_names:
+  - Garínagu
+  - Black Carib
+  - Garifs (Black Caribs)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted in Belize, Guatemala, Honduras and Nicaragua; US diaspora.
+- id: afd.belizean_kriol
+  name: Belizean Kriol
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Kriol
+  alt_names:
+  - Creole (Belize)
+  - Creoles (Belize)
+  - English-speaking population of British Honduras
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Belize census 'Creole'.
+- id: afd.nicaraguan_creole
+  name: Nicaraguan Creole
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Kriol
+  alt_names:
+  - Creole (Kriol) (Nicaragua)
+  - Afronicaraguans
+  - Miskito Coast Creole
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nicaragua 2005 census 'Creole (Kriol)'.
+- id: afd.bay_islander
+  name: Bay Islander Creole
+  level: 3
+  parent: afd.creole_maroon
+  endonym: null
+  alt_names:
+  - Negro de habla inglesa
+  - English-speaking Black (Honduras)
+  - Afro-Honduran (English-speaking)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Honduras 2013 census 'Negro de habla inglesa'.
+- id: afd.ndyuka
+  name: Ndyuka
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Okanisi
+  alt_names:
+  - Aukan
+  - Djuka
+  - Okanisi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Maroon nation of Suriname and French Guiana; Suriname's census counts only 'Marron', so this leaf is for sources
+    that name the nation.
+- id: afd.saamaka
+  name: Saamaka
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Saamaka
+  alt_names:
+  - Saramaka
+  - Saramacca
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Maroon nation (see Ndyuka).
+- id: afd.paamaka
+  name: Paamaka
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Paamaka
+  alt_names:
+  - Paramaka
+  - Pamaka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Maroon nation (see Ndyuka).
+- id: afd.aluku
+  name: Aluku
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Aluku
+  alt_names:
+  - Boni
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Maroon nation, mainly in French Guiana.
+- id: afd.matawai
+  name: Matawai
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Matawai
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Maroon nation of Suriname.
+- id: afd.maroon_unspecified
+  name: Maroon, unspecified
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Marron
+  alt_names:
+  - Marron
+  - Marrons
+  - Bushinengue
+  - Maroons (Suriname)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Suriname census ''Marron'' and French Guiana ''Bushinengue'' answers with no nation named (rule 8: not split).'
+- id: afd.americo_liberian
+  name: Americo-Liberian
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Congau
+  alt_names:
+  - Congo people (Liberia)
+  - Americo-Liberians
+  - Congau
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (groups.yaml): placed with the African diaspora of the Americas by descent.'
+- id: afd.krio
+  name: Krio
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Krio
+  alt_names:
+  - Creole (Sierra Leone)
+  - Sierra Leone Creole
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (groups.yaml). Sierra Leone census 'Krio'.
+- id: afd.fernandino
+  name: Fernandino
+  level: 3
+  parent: afd.creole_maroon
+  endonym: Fernandino
+  alt_names:
+  - Fernandinos
+  - Krio (Bioko)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'EPR group in Equatorial Guinea: creole descendants of Krio, liberated Africans and Cuban deportees on Bioko.'
+- id: afd.unspecified
+  name: African diaspora of the Americas, unspecified
+  level: 3
+  parent: afd.nfs
+  endonym: null
+  alt_names:
+  - Afro-descendant, unspecified
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual for this L1.
+- id: afd.other
+  name: Other African diaspora of the Americas
+  level: 3
+  parent: afd.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).

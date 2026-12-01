@@ -1,0 +1,166 @@
+# L3/L4 staging nodes for 'unk' (taxonomy seeding, milestone 2).
+# 11 nodes, 11 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/unk.yaml
+- id: unk.no_response
+  name: Not stated
+  level: 3
+  parent: unk.not_stated
+  endonym: null
+  alt_names:
+  - No response
+  - Not reported
+  - Ignorado
+  - Não declarado
+  - Non déclaré
+  - Sin información
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Item non-response: the question was asked but left blank (rule 7).'
+- id: unk.refused
+  name: Refused or objected
+  level: 3
+  parent: unk.not_stated
+  endonym: null
+  alt_names:
+  - Prefer not to say
+  - Object to answering
+  - No quiso responder
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Explicit refusal where the source counts it separately from non-response.
+- id: unk.not_asked
+  name: Question not asked
+  level: 3
+  parent: unk.not_stated
+  endonym: null
+  alt_names:
+  - Not applicable
+  - Not collected
+  - Population not covered by the question
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: People the source never asked, e.g. institutional population, under-age respondents of an adult-only question, or
+    a short-form census.
+- id: unk.not_enumerated
+  name: Not enumerated
+  level: 3
+  parent: unk.not_stated
+  endonym: null
+  alt_names:
+  - Imputed population
+  - Population not counted by the source
+  - Grid surplus
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Population present in the grid or national total but absent from the ethnic table (non-enumerated areas, imputed
+    persons, total minus table).
+- id: unk.unclassifiable_response
+  name: Unclassifiable response
+  level: 3
+  parent: unk.unclassifiable
+  endonym: null
+  alt_names:
+  - Uncodable
+  - Inadequately described
+  - Unknown write-in
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: An answer the source records but no crosswalk can place.
+- id: unk.other_unspecified
+  name: Other, not specified
+  level: 3
+  parent: unk.unclassifiable
+  endonym: null
+  alt_names:
+  - Other ethnic group (not specified)
+  - Otro
+  - Others
+  - Any other ethnic group
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: A census 'Other' category with no write-in detail and no known composition.
+- id: unk.national_identity_only
+  name: National identity only
+  level: 3
+  parent: unk.unclassifiable
+  endonym: null
+  alt_names:
+  - Kenyan
+  - Nationality given as ethnicity
+  - Citizen (no ethnic group)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Answers that give only a citizenship or national identity that spans several L1s (e.g. Kenya's 'Kenyan'; R17).
+- id: unk.foreign_unspecified
+  name: Foreign-born, origin not stated
+  level: 3
+  parent: unk.unclassifiable
+  endonym: null
+  alt_names:
+  - Extranjero
+  - Foreigner (unspecified)
+  - Foreign national, country not stated
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foreign residents whose origin the source does not give (e.g. Guatemala 'Extranjero').
+- id: unk.religious_answer
+  name: Religion given as ethnicity
+  level: 3
+  parent: unk.unclassifiable
+  endonym: null
+  alt_names:
+  - Religious answer
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Answers that name only a religion where religion is not an ethnic proxy for that source (brief section 5).
+- id: unk.unspecified
+  name: Unknown or not stated, unspecified
+  level: 3
+  parent: unk.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Generic residual when a source does not say whether the answer was missing or unclassifiable.
+- id: unk.other
+  name: Other unknown
+  level: 3
+  parent: unk.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Required residual leaf; expected to stay empty.

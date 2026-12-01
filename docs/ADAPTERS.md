@@ -67,3 +67,11 @@ countries (India, China, USA, Russia, Brazil) take several GB.
 Check afterwards, in `data/stats/<ISO3>.json` and against the source's published national
 totals: group totals within 1% of the source after scaling (MILESTONE_0 R13), `still_unlabelled_pop`
 small, and the largest groups plausible.
+
+## National totals only
+
+A country whose census publishes ethnic shares only nationally does not need an adapter. Put
+`sources/<ISO3>/national_targets.csv` (`group_id,share,source,year`) and a `source.yaml` (tier 4,
+basis self_id or official_category). The Tier 4 world model then fits the homeland map to these
+census shares instead of EPR's. Shares may sum to less than 1; the remainder keeps the homeland
+map's composition.

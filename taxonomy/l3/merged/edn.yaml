@@ -1,0 +1,581 @@
+# L3/L4 staging nodes for 'edn' (taxonomy seeding, milestone 2).
+# 39 nodes, 39 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/edn.yaml
+- id: edn.american
+  name: American
+  level: 3
+  parent: edn.north_america
+  endonym: null
+  alt_names:
+  - US American
+  - American (ancestry)
+  - US Americans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Self-reported 'American' ancestry (ACS, Canadian census). Kept as a leaf per brief section 5; not redistributed to
+    European groups.
+- id: edn.white_usa
+  name: White, no origin reported (United States)
+  level: 3
+  parent: edn.north_america
+  endonym: null
+  alt_names:
+  - White alone, no ancestry reported
+  - European (ancestry, US)
+  - White (US)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US respondents who report race White but no specific ancestry, or a generic 'European'/'White' ancestry (rule 7 residual).
+- id: edn.canadian
+  name: Canadian
+  level: 3
+  parent: edn.north_america
+  endonym: null
+  alt_names:
+  - Canadien
+  - English Canadian
+  - English Canadians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethnic origin 'Canadian' (Canadian census). GREG 'English Canadians' maps here.
+- id: edn.white_can
+  name: White, no origin reported (Canada)
+  level: 3
+  parent: edn.north_america
+  endonym: null
+  alt_names:
+  - White (population group, Canada)
+  - European, n.o.s. (Canada)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canada's 'White' population group or 'European, n.o.s.' origin with no specific origin.
+- id: edn.french_canadian
+  name: French Canadian
+  level: 3
+  parent: edn.north_america
+  endonym: Canadien français
+  alt_names:
+  - Canadien français
+  - French Canadians
+  - Franco-American
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (groups.yaml): colonial-era formation placed here rather than under French. Ethnic origin ''French Canadian''
+    in Canada and ancestry ''French Canadian'' in the US ACS.'
+- id: edn.quebecois
+  name: Québécois
+  level: 3
+  parent: edn.north_america
+  endonym: Québécois
+  alt_names:
+  - Quebecois
+  - Quebecker
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (groups.yaml): placed here rather than under French. Ethnic origin ''Québécois'' in the Canadian census.'
+- id: edn.acadian
+  name: Acadian
+  level: 3
+  parent: edn.north_america
+  endonym: Acadien
+  alt_names:
+  - Acadien
+  - Acadiens
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (groups.yaml). Ethnic origin 'Acadian' (Canada) and ACS ancestry.
+- id: edn.cajun
+  name: Cajun
+  level: 3
+  parent: edn.north_america
+  endonym: Cadien
+  alt_names:
+  - Cadien
+  - Louisiana French
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (groups.yaml). ACS ancestry 'Cajun'; descendants of deported Acadians in Louisiana.
+- id: edn.franco_ontarian
+  name: Franco-Ontarian
+  level: 3
+  parent: edn.north_america
+  endonym: Franco-Ontarien
+  alt_names:
+  - Franco-Ontarien
+  - Franco Ontarian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census ethnic origin; other provincial francophone origins (Franco-Manitoban, Brayon) map here or to French
+    Canadian.
+- id: edn.newfoundlander
+  name: Newfoundlander
+  level: 3
+  parent: edn.north_america
+  endonym: null
+  alt_names:
+  - Newfoundland
+  - Newfie
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census ethnic origin 'Newfoundlander'. Other provincial or regional origins (Nova Scotian, Ontarian…) map
+    to Canadian.
+- id: edn.pennsylvania_dutch
+  name: Pennsylvania Dutch
+  level: 3
+  parent: edn.north_america
+  endonym: Pennsilfaanisch Deitsch
+  alt_names:
+  - Pennsylvania German
+  - Pennsylvania Deitsch
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ACS ancestry 'Pennsylvania German'. German-speaking colonial-era settler community formed in America; Amish and Old
+    Order Mennonites in the US mostly belong here (religion does not split the group).
+- id: edn.branco_bra
+  name: White, no origin reported (Brazil)
+  level: 3
+  parent: edn.latin_america
+  endonym: Branco
+  alt_names:
+  - Branco
+  - White Brazilian
+  - brancos
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'IBGE cor ou raça ''branca''. Brief section 5: white with no origin reported, one leaf per country.'
+- id: edn.blanco_cub
+  name: White, no origin reported (Cuba)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanco (Cuba)
+  - White Cuban
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cuban census color de la piel 'blanco'.
+- id: edn.blanco_dom
+  name: White, no origin reported (Dominican Republic)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanco (República Dominicana)
+  - White Dominican
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dominican survey/census self-identified 'blanco'.
+- id: edn.white_pri
+  name: White, no origin reported (Puerto Rico)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - White (Puerto Rico)
+  - Blanco (Puerto Rico)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census race 'White' in Puerto Rico.
+- id: edn.blanco_ven
+  name: White, no origin reported (Venezuela)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanco (Venezuela)
+  - White Venezuelan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census 'blanca/blanco'.
+- id: edn.blanco_ecu
+  name: White, no origin reported (Ecuador)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanco (Ecuador)
+  - White Ecuadorian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census autoidentificación 'blanco/a'.
+- id: edn.blanco_per
+  name: White, no origin reported (Peru)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanco (Perú)
+  - White Peruvian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census autoidentificación étnica 'blanco'.
+- id: edn.blanco_slv
+  name: White, no origin reported (El Salvador)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanco (El Salvador)
+  - White Salvadoran
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: El Salvador 2007 census 'blanco'.
+- id: edn.blanco_ury
+  name: White, no origin reported (Uruguay)
+  level: 3
+  parent: edn.latin_america
+  endonym: Blanco
+  alt_names:
+  - Blanca (Uruguay)
+  - White Uruguayan
+  - Uruguayans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Uruguay 2011 census ascendencia 'blanca'.
+- id: edn.argentine
+  name: Argentine (no Indigenous or Afro-descendant identity)
+  level: 3
+  parent: edn.latin_america
+  endonym: Argentino
+  alt_names:
+  - Argentino
+  - Argentinians
+  - Argentines
+  - Criollo (Argentina)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Argentina''s census asks only Indigenous and Afro-descendant identity; this leaf is the residual majority. CONTESTED:
+    placed with European-descended new nations because the majority descends mainly from post-1850 European immigration; the
+    alternative is a mestizo leaf under group 22. Owner decision under R5.'
+- id: edn.white_west_indian
+  name: White, no origin reported (Caribbean)
+  level: 3
+  parent: edn.latin_america
+  endonym: null
+  alt_names:
+  - White Bahamian
+  - White Barbadian
+  - Bajan White
+  - Redlegs
+  - White Bermudian
+  - White (Belize)
+  - Caucasian (Cayman Islands)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: '''White'' answers in the censuses of English-speaking Caribbean territories (Bahamas, Barbados, Bermuda, Belize,
+    Cayman, Trinidad, Jamaica…); one shared leaf because each national count is small.'
+- id: edn.falkland_islander
+  name: Falkland Islander
+  level: 3
+  parent: edn.latin_america
+  endonym: null
+  alt_names:
+  - Falkland Islanders
+  - Kelper
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Falklands census national identity 'Falkland Islander'. British-descended settler community formed after 1833.
+- id: edn.australian
+  name: Australian
+  level: 3
+  parent: edn.oceania
+  endonym: null
+  alt_names:
+  - Australians
+  - Aussie
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ABS ancestry 'Australian'. Kept as a leaf; not redistributed to British/Irish (brief section 5).
+- id: edn.white_aus
+  name: White, no origin reported (Australia)
+  level: 3
+  parent: edn.oceania
+  endonym: null
+  alt_names:
+  - European, nfd (Australia)
+  - North-West European, nfd (Australia)
+  - Anglo-Celtic, nfd
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ABS ancestry codes 'European, nfd' and similar not-further-defined European answers that name no specific origin.
+- id: edn.nz_european
+  name: New Zealand European
+  level: 3
+  parent: edn.oceania
+  endonym: Pākehā
+  alt_names:
+  - Pākehā
+  - Pakeha
+  - New Zealanders (Pakehas)
+  - NZ European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Stats NZ level-4 ethnicity 'New Zealand European' (the largest NZ category).
+- id: edn.new_zealander
+  name: New Zealander
+  level: 3
+  parent: edn.oceania
+  endonym: null
+  alt_names:
+  - Kiwi
+  - New Zealander (ethnicity)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Stats NZ 'New Zealander' write-in answer (coded 'Other ethnicity' at level 1).
+- id: edn.white_nzl
+  name: White, no origin reported (New Zealand)
+  level: 3
+  parent: edn.oceania
+  endonym: null
+  alt_names:
+  - European nfd (New Zealand)
+  - Other European nfd (New Zealand)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Stats NZ 'European nfd'.
+- id: edn.caldoche
+  name: European (New Caledonia)
+  level: 3
+  parent: edn.oceania
+  endonym: Caldoche
+  alt_names:
+  - Caldoche
+  - Européen (Nouvelle-Calédonie)
+  - Communauté européenne
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: New Caledonia census community 'Européenne'; includes locally born Caldoches and metropolitan French residents (not
+    separable).
+- id: edn.caledonian
+  name: Caledonian
+  level: 3
+  parent: edn.oceania
+  endonym: Calédonien
+  alt_names:
+  - Calédonien
+  - Calédonienne
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'New Caledonia census answer ''Calédonien'' (a territorial identity chosen mostly by people of European descent).
+    CONTESTED: could be treated as unspecified.'
+- id: edn.afrikaner
+  name: Afrikaner
+  level: 3
+  parent: edn.africa
+  endonym: Afrikaner
+  alt_names:
+  - Boer
+  - Afrikaners (Boers)
+  - Afrikaans-speaking white South African
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Brief section 5 ruling. South Africa: race White x home language Afrikaans (R10 IPF); Namibia: Afrikaans-speaking
+    whites.'
+- id: edn.english_south_african
+  name: English-speaking white South African
+  level: 3
+  parent: edn.africa
+  endonym: null
+  alt_names:
+  - English South African
+  - Anglo-African
+  - English Speakers (EPR)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Africa race White x home language English. Language proxy; not the English (nwe) leaf, because language is
+    not ethnicity (brief section 3).
+- id: edn.white_zaf
+  name: White, no origin reported (South Africa)
+  level: 3
+  parent: edn.africa
+  endonym: null
+  alt_names:
+  - White (South Africa)
+  - Blanke
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South African race 'White' where no language split is available, or other home languages.
+- id: edn.white_nam
+  name: White, no origin reported (Namibia)
+  level: 3
+  parent: edn.africa
+  endonym: null
+  alt_names:
+  - White Namibian
+  - Whites (Namibia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Namibian whites (EPR); Afrikaans-speaking whites may go to Afrikaner where the source allows.
+- id: edn.white_zwe
+  name: White, no origin reported (Zimbabwe)
+  level: 3
+  parent: edn.africa
+  endonym: null
+  alt_names:
+  - White Zimbabwean
+  - European (Zimbabwe census)
+  - Rhodesian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Zimbabwe census 'European'/White.
+- id: edn.white_africa_other
+  name: White, no origin reported (other African countries)
+  level: 3
+  parent: edn.africa
+  endonym: null
+  alt_names:
+  - White Botswanan
+  - White Zambian
+  - White Kenyan
+  - Kenyan European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small settler-descended white populations in other African countries (Botswana, Zambia, Kenya, Malawi, Eswatini)
+    where a source counts 'White' or 'European'.
+- id: edn.franco_mauritian
+  name: Franco-Mauritian
+  level: 3
+  parent: edn.africa
+  endonym: Franco-Mauricien
+  alt_names:
+  - Franco-Mauricien
+  - Blancs (Maurice)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR group in Mauritius; European-descended community formed in the Mascarenes from the 18th century.
+- id: edn.unspecified
+  name: European-descended new nations, unspecified
+  level: 3
+  parent: edn.nfs
+  endonym: null
+  alt_names:
+  - White, no origin reported (unspecified country)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual for this L1 where no country leaf applies.
+- id: edn.other
+  name: Other European-descended new nations
+  level: 3
+  parent: edn.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).

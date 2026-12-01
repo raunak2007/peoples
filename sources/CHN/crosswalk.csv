@@ -1,0 +1,59 @@
+source_code,source_label,group_id,share,basis,confidence,note
+汉族,Han,eas.han.unspecified,1.0,official_category,high,Han sub-groups (Cantonese/Hakka/Hokkien...) are not counted by the census
+蒙古族,Mongol,tms.mongol.unspecified,1.0,official_category,high,
+回族,Hui,eas.hui,1.0,official_category,high,
+藏族,Tibetan (Zang),tbu.tibetan,1.0,official_category,high,official Zang category includes Gyalrong and other Tibetic-speaking groups
+维吾尔族,Uyghur,tms.uyghur,1.0,official_category,high,
+苗族,Miao,msea.hmong,1.0,official_category,high,official Miao category includes Hmong/A-Hmao/Hmu/Qo Xiong
+彝族,Yi,tbu.yi,1.0,official_category,high,
+壮族,Zhuang,msea.zhuang,1.0,official_category,high,
+布依族,Bouyei,msea.bouyei,1.0,official_category,high,
+朝鲜族,Korean (Chaoxian),eas.korean_people,1.0,official_category,high,
+满族,Manchu,tms.manchu,1.0,official_category,high,
+侗族,Dong (Kam),msea.dong,1.0,official_category,high,
+瑶族,Yao,msea.yao,1.0,official_category,high,official Yao category includes Mien/Kim Mun/Bunu
+白族,Bai,tbu.bai,1.0,official_category,high,
+土家族,Tujia,tbu.tujia,1.0,official_category,high,
+哈尼族,Hani,tbu.hani.unspecified,1.0,official_category,high,Hani category includes Akha (Aini) and Hani proper; no split counted
+哈萨克族,Kazakh,tms.kazakh,1.0,official_category,high,
+傣族,Dai,msea.dai.unspecified,1.0,official_category,high,Dai category includes Tai Lue and Tai Nuea; no split counted
+黎族,Li (Hlai),msea.li,1.0,official_category,high,
+傈僳族,Lisu,tbu.lisu,1.0,official_category,high,
+佤族,Wa,msea.wa,1.0,official_category,high,
+畲族,She,msea.she,1.0,official_category,high,
+高山族,Gaoshan,aun.formosan,1.0,official_category,high,Taiwanese indigenous peoples resident in the PRC
+拉祜族,Lahu,tbu.lahu,1.0,official_category,high,
+水族,Sui,msea.sui,1.0,official_category,high,
+东乡族,Dongxiang (Santa),tms.dongxiang,1.0,official_category,high,
+纳西族,Naxi,tbu.naxi,1.0,official_category,high,includes Mosuo
+景颇族,Jingpo,tbu.kachin,1.0,official_category,high,Jingpo category = Kachin (Jinghpaw/Zaiwa/Lhaovo)
+柯尔克孜族,Kyrgyz,tms.kyrgyz,1.0,official_category,high,
+土族,Tu (Monguor),tms.monguor,1.0,official_category,high,
+达斡尔族,Daur,tms.daur,1.0,official_category,high,
+仫佬族,Mulao (Mulam),msea.mulam,1.0,official_category,high,
+羌族,Qiang,tbu.qiang,1.0,official_category,high,
+布朗族,Blang,msea.blang,1.0,official_category,high,
+撒拉族,Salar,tms.salar,1.0,official_category,high,
+毛南族,Maonan,msea.maonan,1.0,official_category,high,
+仡佬族,Gelao,msea.gelao,1.0,official_category,high,
+锡伯族,Xibe,tms.xibe,1.0,official_category,high,
+阿昌族,Achang,tbu.achang,1.0,official_category,high,
+普米族,Pumi,tbu.pumi,1.0,official_category,high,
+塔吉克族,Tajik (China),iac.pamiri,1.0,official_category,high,China's 'Tajik' are Sarikoli and Wakhi (Pamiri) speakers
+怒族,Nu,tbu.nu,1.0,official_category,high,
+乌孜别克族,Uzbek,tms.uzbek,1.0,official_category,high,
+俄罗斯族,Russian,eeu.russian,1.0,official_category,high,
+鄂温克族,Ewenki,tms.evenk,1.0,official_category,high,
+德昂族,De'ang (Ta'ang),msea.palaung,1.0,official_category,high,
+保安族,Bonan,tms.bonan,1.0,official_category,high,
+裕固族,Yugur,tms.yugur,1.0,official_category,high,
+京族,Jing (Gin),msea.viet,1.0,official_category,high,
+塔塔尔族,Tatar,tms.tatar.unspecified,1.0,official_category,high,
+独龙族,Derung,tbu.derung,1.0,official_category,high,
+鄂伦春族,Oroqen,tms.oroqen,1.0,official_category,high,
+赫哲族,Hezhe (Nanai),tms.nanai,1.0,official_category,high,
+门巴族,Monba,tbu.monpa,1.0,official_category,high,
+珞巴族,Lhoba,tbu.lhoba,1.0,official_category,high,
+基诺族,Jino,tbu.jino,1.0,official_category,high,
+未定族称人口,Population of undetermined nationality,eas.unrecognised_chn,1.0,official_category,medium,'undistinguished' groups (Chuanqing; Gejia; Deng etc.) concentrated in Guizhou
+入籍,Naturalised foreigners,unk.unclassifiable,1.0,citizenship,low,foreigners who acquired PRC citizenship; origin not tabulated

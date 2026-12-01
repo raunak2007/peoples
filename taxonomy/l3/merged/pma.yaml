@@ -1,0 +1,901 @@
+# L3/L4 staging nodes for 'pma' (taxonomy seeding, milestone 2).
+# 61 nodes, 61 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/pma.yaml
+- id: pma.dani
+  name: Dani
+  level: 3
+  parent: pma.papuan
+  endonym: Hubula
+  alt_names:
+  - Hubula
+  - Baliem Dani
+  - Ndani
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.lani
+  name: Lani
+  level: 3
+  parent: pma.papuan
+  endonym: Lani
+  alt_names:
+  - Western Dani
+  - Dani Barat
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.yali
+  name: Yali
+  level: 3
+  parent: pma.papuan
+  endonym: Yali
+  alt_names:
+  - Yalimo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.mee
+  name: Mee
+  level: 3
+  parent: pma.papuan
+  endonym: Mee
+  alt_names:
+  - Ekari
+  - Ekagi
+  - Kapauku
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.moni
+  name: Moni
+  level: 3
+  parent: pma.papuan
+  endonym: Moni
+  alt_names:
+  - Migani
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.amungme
+  name: Amungme
+  level: 3
+  parent: pma.papuan
+  endonym: Amungme
+  alt_names:
+  - Damal
+  - Amung
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.kamoro
+  name: Kamoro
+  level: 3
+  parent: pma.papuan
+  endonym: Kamoro
+  alt_names:
+  - Mimika
+  - Mimikan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.asmat
+  name: Asmat
+  level: 3
+  parent: pma.papuan
+  endonym: Asmat
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.marind
+  name: Marind
+  level: 3
+  parent: pma.papuan
+  endonym: Marind-anim
+  alt_names:
+  - Marind-anim
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.muyu
+  name: Muyu
+  level: 3
+  parent: pma.papuan
+  endonym: Muyu
+  alt_names:
+  - Kati
+  - Yonggom
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Also in PNG as Yonggom.
+- id: pma.ngalum
+  name: Ngalum
+  level: 3
+  parent: pma.papuan
+  endonym: Ngalum
+  alt_names:
+  - Ok Sibil
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.sentani
+  name: Sentani
+  level: 3
+  parent: pma.papuan
+  endonym: Sentani
+  alt_names:
+  - Buyaka
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.biak
+  name: Biak
+  level: 3
+  parent: pma.papuan
+  endonym: Byak
+  alt_names:
+  - Biak-Numfor
+  - Numfor
+  - Noemfoor (Nuforese)
+  - Byak
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Austronesian-speaking but of mainly Papuan descent; placed with New Guinea groups (rule 4).
+- id: pma.waropen
+  name: Waropen
+  level: 3
+  parent: pma.papuan
+  endonym: Waropen
+  alt_names:
+  - Waropens
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Austronesian-speaking but of mainly Papuan descent; placed with New Guinea groups (rule 4).
+- id: pma.wandamen
+  name: Wandamen
+  level: 3
+  parent: pma.papuan
+  endonym: Wandamen
+  alt_names:
+  - Windesi
+  - Wondama
+  - Wandama
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Austronesian-speaking but of mainly Papuan descent; placed with New Guinea groups (rule 4).
+- id: pma.yapen
+  name: Yapen
+  level: 3
+  parent: pma.papuan
+  endonym: null
+  alt_names:
+  - Serui
+  - Ansus
+  - Ambai
+  - Yapen Islanders
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Austronesian-speaking but of mainly Papuan descent; placed with New Guinea groups (rule 4).
+- id: pma.arfak
+  name: Arfak
+  level: 3
+  parent: pma.papuan
+  endonym: null
+  alt_names:
+  - Hatam
+  - Meyah
+  - Sougb
+  - Moile
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Umbrella self-name of the Arfak mountain peoples (Hatam, Meyah, Sougb, Moile).
+- id: pma.moi
+  name: Moi
+  level: 3
+  parent: pma.papuan
+  endonym: Moi
+  alt_names:
+  - Malamoi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.maybrat
+  name: Maybrat
+  level: 3
+  parent: pma.papuan
+  endonym: Maybrat
+  alt_names:
+  - Ayamaru
+  - Mai Brat
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.tehit
+  name: Tehit
+  level: 3
+  parent: pma.papuan
+  endonym: Tehit
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.papuan_idn
+  name: Papuan, unspecified (Indonesia)
+  level: 3
+  parent: pma.papuan
+  endonym: Orang Papua
+  alt_names:
+  - Papuans (EPR)
+  - Suku asal Papua
+  - Orang Asli Papua
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Indonesian Papuans where the source gives no specific group (rule 7).
+- id: pma.enga
+  name: Enga
+  level: 3
+  parent: pma.papuan
+  endonym: Enga
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.huli
+  name: Huli
+  level: 3
+  parent: pma.papuan
+  endonym: Huli
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.melpa
+  name: Melpa
+  level: 3
+  parent: pma.papuan
+  endonym: Melpa
+  alt_names:
+  - Hagen
+  - Medlpa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.kuman
+  name: Kuman
+  level: 3
+  parent: pma.papuan
+  endonym: Kuman
+  alt_names:
+  - Chimbu
+  - Simbu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.wahgi
+  name: Wahgi
+  level: 3
+  parent: pma.papuan
+  endonym: Wahgi
+  alt_names:
+  - Middle Wahgi
+  - Jiwaka
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.kamano
+  name: Kamano
+  level: 3
+  parent: pma.papuan
+  endonym: Kamano
+  alt_names:
+  - Kamano-Kafe
+  - Kafe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.golin
+  name: Golin
+  level: 3
+  parent: pma.papuan
+  endonym: Golin
+  alt_names:
+  - Gollum
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.angal
+  name: Angal
+  level: 3
+  parent: pma.papuan
+  endonym: Angal
+  alt_names:
+  - Mendi
+  - Angal Heneng
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.kewa
+  name: Kewa
+  level: 3
+  parent: pma.papuan
+  endonym: Kewa
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.abelam
+  name: Abelam
+  level: 3
+  parent: pma.papuan
+  endonym: Abelam
+  alt_names:
+  - Ambulas
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.iatmul
+  name: Iatmul
+  level: 3
+  parent: pma.papuan
+  endonym: Iatmul
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.boiken
+  name: Boiken
+  level: 3
+  parent: pma.papuan
+  endonym: Boiken
+  alt_names:
+  - Yangoru
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.orokaiva
+  name: Orokaiva
+  level: 3
+  parent: pma.papuan
+  endonym: Orokaiva
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.kiwai
+  name: Kiwai
+  level: 3
+  parent: pma.papuan
+  endonym: Kiwai
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.gogodala
+  name: Gogodala
+  level: 3
+  parent: pma.papuan
+  endonym: Gogodala
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.motu
+  name: Motu-Koita
+  level: 3
+  parent: pma.papuan
+  endonym: Motu
+  alt_names:
+  - Motu
+  - Koita
+  - Motuan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Austronesian-speaking but of mainly Papuan descent; placed with New Guinea groups (rule 4).
+- id: pma.toaripi
+  name: Toaripi
+  level: 3
+  parent: pma.papuan
+  endonym: Toaripi
+  alt_names:
+  - Elema
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.ternate
+  name: Ternatean
+  level: 3
+  parent: pma.papuan
+  endonym: Ternate
+  alt_names:
+  - Ternate
+  - Orang Ternate
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (North Halmahera) language; placed under Papuan per the L2 note.
+- id: pma.tidore
+  name: Tidorese
+  level: 3
+  parent: pma.papuan
+  endonym: Tidore
+  alt_names:
+  - Tidore
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (North Halmahera) language; placed under Papuan per the L2 note.
+- id: pma.tobelo
+  name: Tobelo
+  level: 3
+  parent: pma.papuan
+  endonym: Tobelo
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (North Halmahera) language; placed under Papuan per the L2 note.
+- id: pma.galela
+  name: Galela
+  level: 3
+  parent: pma.papuan
+  endonym: Galela
+  alt_names:
+  - Galelos, Lolod, Ibu (Ibo)
+  - Loloda
+  - Ibu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (North Halmahera) language; placed under Papuan per the L2 note.
+- id: pma.makasae
+  name: Makasae
+  level: 3
+  parent: pma.papuan
+  endonym: Makasae
+  alt_names:
+  - Makassai
+  - Macassai
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (Timor-Alor-Pantar) language; placed under Papuan per the L2 note.
+- id: pma.fataluku
+  name: Fataluku
+  level: 3
+  parent: pma.papuan
+  endonym: Fataluku
+  alt_names:
+  - Dagada
+  - Dagaga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (Timor-Alor-Pantar) language; placed under Papuan per the L2 note.
+- id: pma.bunak
+  name: Bunak
+  level: 3
+  parent: pma.papuan
+  endonym: Bunak
+  alt_names:
+  - Mare (Bunaks)
+  - Marae
+  - Buna'
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (Timor-Alor-Pantar) language; placed under Papuan per the L2 note.
+- id: pma.makalero
+  name: Makalero
+  level: 3
+  parent: pma.papuan
+  endonym: Makalero
+  alt_names:
+  - Maklere
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (Timor-Alor-Pantar) language; placed under Papuan per the L2 note.
+- id: pma.alor
+  name: Alor
+  level: 3
+  parent: pma.papuan
+  endonym: null
+  alt_names:
+  - Alors
+  - Abui
+  - Kabola
+  - Kui
+  - Klon
+  - Kamang
+  - Orang Alor
+  - Alor-Pantar peoples
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan (Timor-Alor-Pantar) language; placed under Papuan per the L2 note. Umbrella for the Papuan-speaking peoples
+    of Alor and Pantar as BPS and GREG group them.
+- id: pma.other_papuan
+  name: Other Papuan
+  level: 3
+  parent: pma.papuan
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Papuan groups below the leaf threshold (R12).
+- id: pma.itaukei
+  name: iTaukei
+  level: 3
+  parent: pma.island_melanesian
+  endonym: iTaukei
+  alt_names:
+  - Fijian
+  - Fijians
+  - Indigenous Fijian
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Fijians placed with group 14.'
+- id: pma.kanak
+  name: Kanak
+  level: 3
+  parent: pma.island_melanesian
+  endonym: Kanak
+  alt_names:
+  - Melanesians of New Caledonia
+  - Kanak (communauté)
+  - Canaque
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: New Caledonia census community 'Kanak'.
+- id: pma.ni_vanuatu
+  name: Ni-Vanuatu
+  level: 3
+  parent: pma.island_melanesian
+  endonym: Ni-Vanuatu
+  alt_names:
+  - Ni-Van
+  - Melanesians of Banks Isls.
+  - Melanesians of southern New Hebrides
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Vanuatu census 'Ni-Vanuatu'; also a New Caledonia census community.
+- id: pma.solomon_islander
+  name: Solomon Islander
+  level: 3
+  parent: pma.island_melanesian
+  endonym: null
+  alt_names:
+  - Melanesian (Solomon Islands census)
+  - Malaitan
+  - Melanesians of Solomon Isls.
+  - Melanesians of Santa Cruz Isls.
+  - Papuans of Solomon Isls.
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Solomon Islands census 'Melanesian'. Island identities (Malaitan, Guadalcanal…) have no count (rule 8).
+- id: pma.bougainvillean
+  name: Bougainvillean
+  level: 3
+  parent: pma.island_melanesian
+  endonym: null
+  alt_names:
+  - Bougainvilleans
+  - Buka
+  - Nasioi
+  - Halia
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR group in Papua New Guinea.
+- id: pma.tolai
+  name: Tolai
+  level: 3
+  parent: pma.island_melanesian
+  endonym: Tolai
+  alt_names:
+  - Kuanua
+  - Tolai people
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: pma.australian_south_sea_islander
+  name: Australian South Sea Islander
+  level: 3
+  parent: pma.island_melanesian
+  endonym: null
+  alt_names:
+  - South Sea Islander (Australia)
+  - Kanaka (historical)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ABS ancestry code; descendants of Melanesian indentured labourers in Queensland.
+- id: pma.other_island_melanesian
+  name: Other Island Melanesian
+  level: 3
+  parent: pma.island_melanesian
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Island Melanesian groups below the leaf threshold.
+- id: pma.aboriginal
+  name: Aboriginal Australian
+  level: 3
+  parent: pma.aboriginal_australian
+  endonym: null
+  alt_names:
+  - Aboriginal
+  - Australian aborigines
+  - Aboriginal people (EPR)
+  - First Australians
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ABS Indigenous status 'Aboriginal'. Nations (Noongar, Wiradjuri, Yolŋu…) have no census count, so no L4 (rule 8).
+    'Both Aboriginal and Torres Strait Islander' is split 50/50 (brief section 5).
+- id: pma.torres_strait_islander
+  name: Torres Strait Islander
+  level: 3
+  parent: pma.torres_strait
+  endonym: null
+  alt_names:
+  - Torres Strait Islanders
+  - Zenadth Kes
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ABS Indigenous status 'Torres Strait Islander'.
+- id: pma.papua_new_guinean
+  name: Papua New Guinean, unspecified
+  level: 3
+  parent: pma.nfs
+  endonym: null
+  alt_names:
+  - Papua New Guineans
+  - Papuans of New Guinea
+  - Melanesians of New Guinea
+  - Papuans of New Britain and New Ireland
+  - Melanesians of Bismarck Archipelago
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Country-specific residual for Papua New Guinea, where no census or survey counts ethnicity; GREG's Papuan/Melanesian
+    split is linguistic and is not used to split people (rule 8).
+- id: pma.unspecified
+  name: Papuan, Melanesian and Aboriginal Australian, unspecified
+  level: 3
+  parent: pma.nfs
+  endonym: null
+  alt_names:
+  - Melanesian nfd
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual for this L1.
+- id: pma.other
+  name: Other Papuan, Melanesian and Aboriginal Australian
+  level: 3
+  parent: pma.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).

@@ -1,0 +1,41 @@
+tier: "1"
+publisher: Office for National Statistics; National Records of Scotland; Northern Ireland Statistics and Research Agency
+title: Census 2021 ethnic group (England and Wales TS021/TS022; Northern Ireland), Scotland's Census 2022 UV201
+url: https://www.nomisweb.co.uk/sources/census_2021_bulk
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+unit_level: Output Area (England, Wales ~188,900; Scotland 46,363); Data Zone in Northern Ireland (3,780)
+mix_level: MSOA (7,264) for the 288 detailed categories that split England and Wales broad categories
+boundary_vintage: OA 2021 BGC (ONS), OA 2022 MHW (NRS), DZ2021 (NISRA)
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - Three censuses with different years (2021, 2022) and classifications.
+  - Broad categories in England and Wales are split by the detailed mix of the surrounding MSOA (about 8,000 people).
+  - Scotland's "Other White" and undivided "Mixed" and Northern Ireland's "White" and "Mixed" have no further detail.
+  - National-origin answers such as "Indian", "Pakistani", "Nigerian" or "African unspecified" stay as unspecified leaves; they are not split into ethnic groups.
+  - Counts are scaled to the 2025 population grid by local authority; the split between output areas is the census's.
+stale: false
+sources_used:
+  - https://www.nomisweb.co.uk/output/census/2021/census2021-ts021.zip
+  - https://www.nomisweb.co.uk/output/census/2021/census2021-ts022.zip
+  - https://www.scotlandscensus.gov.uk/documents/2022-output-area-data
+  - https://nrscotland.gov.uk/publications/2022-census-geography-products
+  - https://build.nisra.gov.uk/en/custom/table.csv?d=PEOPLE&v=DZ21&v=ETHNIC_GROUP_INTERMEDIATE
+  - https://www.nisra.gov.uk/publications/data-zone-boundaries-gis-format
+  - ONS Open Geography Portal OA_2021_EW_BGC_V2_RUC and OA_LSOA_MSOA_EW_DEC_2021_LU_v3
+sha256:
+  ts021.zip: ca2301d72a2de7e91c495695b6dceddb4dd318b580ae530b61582f851144fc78
+  ts022.zip: 18885a23e72f928f53f4b1ea5fed7806cdad4b1dd06321b225fca99cbc667af5
+  sct/oa_data.zip: 6e1673bafa2d31a4342a767bb96872639697232706c0fa4cde5250da71afc58f
+  sct/oa_mhw.zip: aa5a77b6e4ad839ad06e3c23902ed2c5039a8c93389a8cde9a100a681c94e7f0
+  nir/dz21_ethnic.csv: 2d52b2ff1d7ae177c56863405655ce6d5d4b6aac1937841dbccec02ac7406f8b
+  nir/dz2021_geojson.zip: 3acb357ebdecae64dbc2fb645e62c68f529a00f7ae9c19684bd3b7a10e62676b
+  oa21_bgc.parquet: 391b1c84d7cc50f69eb8f6fae66902aad0ba54121f71581fa336732e4eca3db5
+  oa21_lookup.parquet: 6df3439904a628c2690817cf5d89ceb7f7e0699d474543366976d3441cdcb259

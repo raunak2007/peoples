@@ -1,0 +1,581 @@
+iso3,epr_group,gwgroupid,group_id,share,confidence,note
+USA,Whites,201000,edn.white_usa,0.2,low,ACS: about 10% report 'American' ancestry and about 20% of White people report none. Partial: the remaining share belongs to other L1s and is mapped by their agents. (European L1s)
+USA,Whites,201000,edn.american,0.1,low,ACS: about 10% report 'American' ancestry and about 20% of White people report none. Partial: the remaining share belongs to other L1s and is mapped by their agents. (European L1s)
+USA,Latinos,202000,mix.mestizo_mex,0.61,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.puerto_rican,0.1,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,edn.blanco_cub,0.04,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.mestizo_slv,0.04,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.mestizo_dom,0.035,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.ladino_gtm,0.025,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.mestizo_col,0.02,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.mestizo_hnd,0.018,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.mestizo_ecu,0.013,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.mestizo_per,0.012,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,Latinos,202000,mix.latino_unspecified,0.087,low,Split by 2020 US Hispanic origin shares; origin countries mapped to their national mestizo leaf (race detail ignored); Spaniards (seu) not separated
+USA,African Americans,203000,afd.african_american,1.0,high,
+USA,American Indians,205000,ind.navajo,0.09,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.cherokee,0.06,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.lakota_dakota,0.04,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.ojibwe,0.04,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.choctaw,0.03,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.apache,0.03,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.pueblo,0.02,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.lumbee,0.02,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.muscogee,0.015,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.mexican_indigenous_unspecified,0.08,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.central_american_indigenous_unspecified,0.03,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.south_american_indigenous_unspecified,0.02,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.yupik,0.01,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.inupiat,0.01,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.dene,0.005,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.tlingit,0.005,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.other_north_american,0.2,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+USA,American Indians,205000,ind.american_indian_unspecified,0.295,low,Approximate shares of the AIAN-alone population by tribal grouping (2010/2020 census)
+CAN,English speakers,2001000,edn.canadian,0.2,low,"Canadian census: 'Canadian' is the largest single ethnic origin among anglophones. Partial: the remaining share belongs to other L1s and is mapped by their agents. (European, Asian and other L1s)"
+CAN,English speakers,2001000,edn.white_can,0.02,low,"Canadian census: 'Canadian' is the largest single ethnic origin among anglophones. Partial: the remaining share belongs to other L1s and is mapped by their agents. (European, Asian and other L1s)"
+CAN,French speakers,2002000,edn.canadian,0.55,low,Francophone ethnic origins in the Canadian census. Partial: the remaining share belongs to other L1s and is mapped by their agents. (French under nwe)
+CAN,French speakers,2002000,edn.french_canadian,0.1,low,Francophone ethnic origins in the Canadian census. Partial: the remaining share belongs to other L1s and is mapped by their agents. (French under nwe)
+CAN,French speakers,2002000,edn.quebecois,0.05,low,Francophone ethnic origins in the Canadian census. Partial: the remaining share belongs to other L1s and is mapped by their agents. (French under nwe)
+CAN,French speakers,2002000,edn.acadian,0.02,low,Francophone ethnic origins in the Canadian census. Partial: the remaining share belongs to other L1s and is mapped by their agents. (French under nwe)
+CAN,Indigenous peoples,2004000,ind.first_nations_unspecified,0.25,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.cree,0.12,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.ojibwe,0.07,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.mikmaq,0.05,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.haudenosaunee.mohawk,0.02,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.dene,0.03,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.oji_cree,0.01,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.innu,0.01,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.saulteaux,0.01,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.blackfoot,0.01,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.salish,0.02,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.inuit,0.04,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,ind.other_north_american,0.06,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+CAN,Indigenous peoples,2004000,mix.metis,0.3,low,"Canadian 2021 Indigenous identity (First Nations about 58%, Métis 35%, Inuit 4%); First Nations split by approximate ancestry counts"
+MEX,Mestizos,7001000,mix.mestizo_mex,1.0,medium,R15: self-ascribed Indigenous are not in this group
+MEX,Maya,7002000,ind.yucatec_maya,1.0,medium,EPR 'Maya' = Yucatec Maya
+MEX,Other indigenous groups,7003000,ind.mexican_indigenous_unspecified,0.6,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.nahua,0.07,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.tseltal,0.025,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.tsotsil,0.025,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.mixtec,0.025,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.zapotec,0.025,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.otomi,0.015,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.totonac,0.012,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.chol,0.012,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.mazatec,0.011,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.teenek,0.008,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.mazahua,0.007,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.mephaa,0.007,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.chinantec,0.007,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.purepecha,0.007,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.mixe,0.006,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.raramuri,0.004,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Other indigenous groups,7003000,ind.other_mesoamerican,0.134,low,INEGI 2020: about 70% of self-ascribed Indigenous people speak no Indigenous language (R15); the rest split by speaker counts
+MEX,Afromexicans,7009000,afd.afro_mexican,1.0,high,
+GTM,Maya,9002000,ind.kiche,0.27,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.qeqchi,0.19,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.kaqchikel,0.17,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.mam,0.14,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.qanjobal,0.04,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.tzutujil,0.02,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.achi,0.03,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.ixil,0.02,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.poqomchi,0.02,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.chuj,0.01,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.jakalteko,0.01,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.chorti,0.01,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.poqomam,0.01,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.akateko,0.01,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Maya,9002000,ind.central_american_indigenous_unspecified,0.05,medium,Guatemala 2018 census Maya pueblo shares (approximate)
+GTM,Ladinos,9001000,mix.ladino_gtm,1.0,high,
+GTM,Xinca,9004000,ind.xinka,1.0,high,
+GTM,Garífuna,9003000,afd.garifuna,1.0,high,
+BLZ,Mestizos,8001000,mix.mestizo_blz,1.0,high,
+BLZ,Creoles,8002000,afd.belizean_kriol,1.0,high,
+BLZ,Maya,8003000,ind.qeqchi,0.6,medium,Belize census Maya sub-groups
+BLZ,Maya,8003000,ind.mopan,0.3,medium,Belize census Maya sub-groups
+BLZ,Maya,8003000,ind.yucatec_maya,0.1,medium,Belize census Maya sub-groups
+BLZ,Garifuna,8004000,afd.garifuna,1.0,high,
+HND,Whites/mestizos,9106000,mix.mestizo_hnd,1.0,medium,No white category in the Honduran census
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.lenca,0.7,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.miskitu,0.15,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.chorti,0.06,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.tolupan,0.03,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.pipil,0.03,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.pech,0.01,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.mayangna,0.01,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,"Indigenous peoples (Lenca, Maya-Chorti, Miskito, Tawahka/Sumu, Xicaque, Pech, Nahua)",9107000,ind.other_isthmo_caribbean,0.01,medium,Honduras 2013 census shares (Garífuna and English-speaking Black excluded)
+HND,Garifuna,9110000,afd.garifuna,1.0,high,
+SLV,Whites/mestizos,9201000,mix.mestizo_slv,0.87,medium,El Salvador 2007 census mestizo/blanco
+SLV,Whites/mestizos,9201000,edn.blanco_slv,0.13,medium,El Salvador 2007 census mestizo/blanco
+SLV,Indigenous peoples,9202000,ind.lenca,0.4,low,El Salvador 2007 census Indigenous sub-categories (approximate)
+SLV,Indigenous peoples,9202000,ind.pipil,0.3,low,El Salvador 2007 census Indigenous sub-categories (approximate)
+SLV,Indigenous peoples,9202000,ind.cacaopera_matagalpa,0.1,low,El Salvador 2007 census Indigenous sub-categories (approximate)
+SLV,Indigenous peoples,9202000,ind.central_american_indigenous_unspecified,0.2,low,El Salvador 2007 census Indigenous sub-categories (approximate)
+NIC,Whites/mestizos,9301000,mix.mestizo_nic,1.0,medium,
+NIC,Afronicaraguans,9302000,afd.nicaraguan_creole,0.85,medium,"Creole (Kriol) and Garífuna, Nicaragua 2005 census"
+NIC,Afronicaraguans,9302000,afd.garifuna,0.15,medium,"Creole (Kriol) and Garífuna, Nicaragua 2005 census"
+NIC,Miskitos,9303000,ind.miskitu,1.0,high,
+NIC,Sumus,9305000,ind.mayangna,1.0,high,
+CRI,Whites/mestizos,9401000,mix.mestizo_cri,1.0,high,Census category 'blanco o mestizo'
+CRI,Afro-Costa Ricans,9402000,afd.afro_costa_rican,0.85,low,EPR group appears to include mulatos; Costa Rica 2011 census
+CRI,Afro-Costa Ricans,9402000,mix.mulato_cri,0.15,low,EPR group appears to include mulatos; Costa Rica 2011 census
+CRI,Indigenous peoples,9403000,ind.cabecar,0.3,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.bribri,0.25,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.ngabe,0.15,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.brunca,0.08,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.huetar,0.07,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.chorotega,0.05,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.naso,0.03,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.maleku,0.02,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+CRI,Indigenous peoples,9403000,ind.unspecified,0.05,medium,Costa Rica 2011 census pueblo shares (Indigenous people living in territories)
+PAN,Whites/mestizos,9501000,mix.mestizo_pan,1.0,medium,
+PAN,Afropanamanians,9502000,afd.afro_panamanian.unspecified,0.45,low,Panama 2010 census Afro sub-categories (approximate)
+PAN,Afropanamanians,9502000,afd.afro_panamanian.colonial,0.3,low,Panama 2010 census Afro sub-categories (approximate)
+PAN,Afropanamanians,9502000,afd.afro_panamanian.antillean,0.25,low,Panama 2010 census Afro sub-categories (approximate)
+PAN,Ngäbe-Buglé,9503000,ind.ngabe,0.92,medium,Panama 2010 census
+PAN,Ngäbe-Buglé,9503000,ind.bugle,0.08,medium,Panama 2010 census
+PAN,Kuna,9504000,ind.guna,1.0,high,
+PAN,Choco (Embera-Wounan),9505000,ind.embera,0.8,medium,Panama 2010 census
+PAN,Choco (Embera-Wounan),9505000,ind.wounaan,0.2,medium,Panama 2010 census
+CUB,Whites,4001000,edn.blanco_cub,1.0,high,
+CUB,Afro-Cubans,4002000,mix.mulato_cub,0.74,medium,EPR group = census 'mestizo o mulato' plus 'negro' (2012)
+CUB,Afro-Cubans,4002000,afd.afro_cuban,0.26,medium,EPR group = census 'mestizo o mulato' plus 'negro' (2012)
+DOM,Dominicans,4201000,mix.mestizo_dom,0.7,low,Approximate self-identification shares
+DOM,Dominicans,4201000,afd.afro_dominican,0.16,low,Approximate self-identification shares
+DOM,Dominicans,4201000,edn.blanco_dom,0.14,low,Approximate self-identification shares
+DOM,Dominican Haitians,4202000,afd.haitian,1.0,high,
+HTI,Haitians,4101000,afd.haitian,1.0,high,
+JAM,Jamaicans,5101000,afd.jamaican,0.92,medium,Jamaica 2011 census Black/Mixed
+JAM,Jamaicans,5101000,mix.mixed_jam,0.06,medium,Jamaica 2011 census Black/Mixed
+JAM,Jamaicans,5101000,afd.other,0.02,medium,Jamaica 2011 census Black/Mixed
+BHS,Afro-Bahamians (Black),3101000,afd.bahamian,1.0,high,
+BHS,Whites,3102000,edn.white_west_indian,1.0,high,
+BRB,Barbadians,5301000,afd.barbadian,0.93,medium,"Barbados 2010 census race shares (Indo-Barbadians, under 1%, not separated)"
+BRB,Barbadians,5301000,mix.mixed_caribbean,0.03,medium,"Barbados 2010 census race shares (Indo-Barbadians, under 1%, not separated)"
+BRB,Barbadians,5301000,edn.white_west_indian,0.03,medium,"Barbados 2010 census race shares (Indo-Barbadians, under 1%, not separated)"
+BRB,Barbadians,5301000,unk.other_unspecified,0.01,medium,"Barbados 2010 census race shares (Indo-Barbadians, under 1%, not separated)"
+TTO,Blacks,5202000,afd.afro_trinidadian,1.0,high,
+GUY,Afro-Guyanese,11002000,afd.afro_guyanese,1.0,high,
+GUY,Indigenous peoples,11003000,ind.amerindian_guy,1.0,high,Guyana census counts one 'Amerindian' category
+SUR,Creoles,11501000,afd.surinamese_creole,1.0,high,
+SUR,Maroons,11506000,afd.maroon_unspecified,1.0,high,Suriname census 'Marron'; nations not counted
+SUR,Javanese,11505000,aun.javanese,1.0,high,
+SUR,Indigenous Peoples (Arawaks and Caribs),11504000,ind.inheemsen_sur,1.0,high,Suriname census 'Inheemsen'
+COL,Whites/mestizos,10001000,mix.mestizo_col,1.0,medium,Census 'ningún grupo étnico'
+COL,Afro-Colombian,10003000,afd.afro_colombian,0.98,medium,Colombia 2018 census NARP
+COL,Afro-Colombian,10003000,afd.raizal,0.01,medium,Colombia 2018 census NARP
+COL,Afro-Colombian,10003000,afd.palenquero,0.01,medium,Colombia 2018 census NARP
+COL,Indigenous peoples,10002000,ind.wayuu,0.2,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.zenu,0.16,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.nasa,0.13,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.pastos,0.09,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.embera,0.13,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.yanacona,0.025,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.mokana,0.03,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.pijao,0.03,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.sikuani,0.03,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.awa,0.02,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.misak,0.015,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.kokonuko,0.015,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.arhuaco,0.02,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.muisca,0.01,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.inga,0.01,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.other_amazonian,0.08,low,Colombia 2018 census pueblo shares (approximate)
+COL,Indigenous peoples,10002000,ind.unspecified,0.005,low,Colombia 2018 census pueblo shares (approximate)
+VEN,Whites/mestizos,10101000,mix.moreno_ven,0.54,medium,Venezuela 2011 census morena/blanca
+VEN,Whites/mestizos,10101000,edn.blanco_ven,0.46,medium,Venezuela 2011 census morena/blanca
+VEN,Afrovenezuelans,10102000,afd.afro_venezuelan,1.0,medium,EPR share exceeds the census 'negra/afrodescendiente' count; may include part of 'morena'
+VEN,Indigenous peoples,10103000,ind.wayuu,0.57,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.warao,0.07,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.kalina,0.05,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.pemon,0.04,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.anu,0.03,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.sikuani,0.03,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.kumanagoto,0.03,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.piaroa,0.02,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.yukpa,0.015,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.yanomami,0.015,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.pume,0.015,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.yekuana,0.01,low,Venezuela 2011 census pueblo shares (approximate)
+VEN,Indigenous peoples,10103000,ind.other_amazonian,0.105,low,Venezuela 2011 census pueblo shares (approximate)
+ECU,Whites/mestizos,13002000,mix.mestizo_ecu,0.86,medium,Ecuador 2022 census; montubio and mulato included in EPR's group
+ECU,Whites/mestizos,13002000,mix.montubio,0.09,medium,Ecuador 2022 census; montubio and mulato included in EPR's group
+ECU,Whites/mestizos,13002000,edn.blanco_ecu,0.03,medium,Ecuador 2022 census; montubio and mulato included in EPR's group
+ECU,Whites/mestizos,13002000,mix.mulato_ecu,0.02,medium,Ecuador 2022 census; montubio and mulato included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.kayambi,0.14,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.puruha,0.14,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.otavalo,0.07,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.panzaleo,0.06,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.saraguro,0.04,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.kanari,0.03,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.chibuleo,0.02,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.salasaka,0.01,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.kisapincha,0.02,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.karanki,0.01,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.waranka,0.02,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.tomabela,0.01,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.kitu_kara,0.02,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.natabuela,0.005,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.palta,0.005,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.kichwa.unspecified,0.39,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.awa,0.005,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,Indigenous highland peoples (Kichwa),13003000,ind.chachi,0.005,low,Ecuador 2010 census Kichwa pueblo shares (many Kichwa give no pueblo); coastal Awá/Chachi included in EPR's group
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.shuar,0.45,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.kichwa.amazonian,0.35,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.achuar,0.05,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.waorani,0.02,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.cofan,0.01,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.siona_secoya,0.01,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.tsachila,0.02,low,Ecuador 2010 census Amazonian nationalities
+ECU,"Indigenous lowland peoples (Shuar, Achuar etc.)",13004000,ind.other_amazonian,0.09,low,Ecuador 2010 census Amazonian nationalities
+ECU,Afro-Ecuadorians,13005000,afd.afro_ecuadorian,1.0,high,
+PER,Whites/mestizos,13502000,mix.mestizo_per,0.91,medium,Peru 2017 census mestizo/blanco
+PER,Whites/mestizos,13502000,edn.blanco_per,0.09,medium,Peru 2017 census mestizo/blanco
+PER,Indigenous peoples of the Andes,13501000,ind.quechua,0.9,high,Peru 2017 census
+PER,Indigenous peoples of the Andes,13501000,ind.aymara,0.1,high,Peru 2017 census
+PER,Afroperuvians,13504000,afd.afro_peruvian,1.0,high,
+PER,Indigenous peoples of the Amazon,13505000,ind.ashaninka,0.22,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.awajun,0.17,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.shipibo_konibo,0.1,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.shawi,0.06,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.kukama,0.05,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.matsigenka,0.04,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.yanesha,0.03,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.asheninka,0.03,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.achuar,0.02,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.wampis,0.03,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.kandozi,0.01,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.tikuna,0.02,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.yagua,0.02,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.yine,0.01,low,Peru 2017 census Amazonian peoples (approximate)
+PER,Indigenous peoples of the Amazon,13505000,ind.other_amazonian,0.19,low,Peru 2017 census Amazonian peoples (approximate)
+BOL,Whites/mestizos,14504000,mix.mestizo_bol,1.0,medium,No white category in Bolivia's census
+BOL,Quechua,14503000,ind.quechua,1.0,high,
+BOL,Aymara,14505000,ind.aymara,1.0,high,
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.chiquitano,0.45,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.guarani.chiriguano,0.18,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.mojeno,0.1,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.guarayo,0.04,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.movima,0.03,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.tacana,0.03,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.itonama,0.03,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.leco,0.03,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.moseten,0.03,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.wichi,0.015,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.ayoreo,0.01,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.uru,0.01,low,Bolivia 2012 census lowland nations (approximate)
+BOL,Guaraní and other eastern indigenous groups,14506000,ind.other_amazonian,0.045,low,Bolivia 2012 census lowland nations (approximate)
+CHL,Whites/mestizos,15501000,mix.mestizo_chl,1.0,medium,Residual of the Chilean census
+CHL,Mapuche,15502000,ind.mapuche,1.0,high,
+CHL,Other indigenous groups,15503000,ind.aymara,0.45,medium,Chile 2017 census
+CHL,Other indigenous groups,15503000,ind.diaguita,0.26,medium,Chile 2017 census
+CHL,Other indigenous groups,15503000,ind.quechua,0.1,medium,Chile 2017 census
+CHL,Other indigenous groups,15503000,ind.atacameno,0.09,medium,Chile 2017 census
+CHL,Other indigenous groups,15503000,ind.kolla,0.06,medium,Chile 2017 census
+CHL,Other indigenous groups,15503000,aun.rapa_nui,0.03,medium,Chile 2017 census
+CHL,Other indigenous groups,15503000,ind.kawesqar,0.01,medium,Chile 2017 census
+ARG,Whites/mestizos,16001000,edn.argentine,1.0,medium,Residual of the Argentine census; see CONTESTED note on edn.argentine
+ARG,Indigenous peoples,16002000,ind.mapuche,0.21,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.qom,0.13,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.guarani.chiriguano,0.02,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.guarani.mbya,0.01,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.guarani.unspecified,0.11,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.diaguita,0.07,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.kolla,0.07,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.quechua,0.06,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.wichi,0.05,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.comechingon,0.035,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.huarpe,0.035,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.tehuelche,0.03,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.moqoit,0.02,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.aymara,0.02,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.rankulche,0.015,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.charrua,0.015,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.atacameno,0.015,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.omaguaca,0.01,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.pilaga,0.005,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.chane,0.005,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.other_southern_cone,0.03,low,Argentina 2010 census peoples (approximate)
+ARG,Indigenous peoples,16002000,ind.unspecified,0.035,low,Argentina 2010 census peoples (approximate)
+PRY,Whites/mestizos,15001000,mix.mestizo_pry,1.0,medium,
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.guarani.mbya,0.18,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.guarani.ava,0.15,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.guarani.kaiowa,0.13,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.nivacle,0.14,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.enlhet,0.07,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.enxet,0.06,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.angaite,0.05,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.guarani.chiriguano,0.03,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.sanapana,0.025,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.toba_maskoy,0.025,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.ayoreo,0.02,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.guarani.nandeva,0.02,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.qom,0.02,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.guarani.ache,0.015,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.maka,0.015,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.ishir,0.015,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.chorote,0.005,medium,Paraguay 2012 Indigenous census shares
+PRY,Tupi-Guaraní and other indigenous groups,15005000,ind.other_southern_cone,0.03,medium,Paraguay 2012 Indigenous census shares
+URY,Whites/mestizos,16501000,edn.blanco_ury,1.0,medium,Uruguay 2011 census ascendencia blanca
+URY,Afro-Uruguayans,16502000,afd.afro_uruguayan,1.0,high,
+BRA,Whites,14001000,edn.branco_bra,1.0,high,
+BRA,Afrobrazilians,14002000,mix.pardo_bra,0.816,high,"IBGE 2022: parda 45.3%, preta 10.2%"
+BRA,Afrobrazilians,14002000,afd.afro_brazilian,0.184,high,"IBGE 2022: parda 45.3%, preta 10.2%"
+BRA,Indigenous peoples,14003000,ind.tikuna,0.04,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.guarani.kaiowa,0.03,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.guarani.ava,0.01,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.guarani.mbya,0.01,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.kaingang,0.03,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.makushi,0.03,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.terena,0.025,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.tenetehara,0.025,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.yanomami,0.015,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.potiguara,0.02,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.xavante,0.012,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.pataxo,0.012,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.satere_mawe,0.008,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.munduruku,0.008,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.mura,0.01,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.kukama,0.01,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.xukuru,0.007,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.bare,0.007,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.kayapo,0.006,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.pankararu,0.005,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.kaxinawa,0.005,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.atikum,0.004,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.wapishana,0.004,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.tukano,0.004,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.baniwa,0.004,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.tupinamba,0.004,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.fulnio,0.003,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.xakriaba,0.006,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.other_amazonian,0.27,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.other_southern_cone,0.01,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+BRA,Indigenous peoples,14003000,ind.bra_unspecified,0.366,low,Brazil census Indigenous persons by people (approximate); 2022 counted many Indigenous people outside territories without a people declared
+AUS,Whites,90003000,edn.australian,0.35,low,"ABS 2021 ancestry: 'Australian' about a third of responses. Partial: the remaining share belongs to other L1s and is mapped by their agents. (British, Irish and other European L1s)"
+AUS,Whites,90003000,edn.white_aus,0.02,low,"ABS 2021 ancestry: 'Australian' about a third of responses. Partial: the remaining share belongs to other L1s and is mapped by their agents. (British, Irish and other European L1s)"
+AUS,Aboriginal people,90001000,pma.aboriginal,0.935,high,"ABS 2021 Indigenous status: Aboriginal 91%, Torres Strait Islander 4%, both 5% (split 50/50)"
+AUS,Aboriginal people,90001000,pma.torres_strait_islander,0.065,high,"ABS 2021 Indigenous status: Aboriginal 91%, Torres Strait Islander 4%, both 5% (split 50/50)"
+NZL,New Zealanders,92002000,edn.nz_european,0.9,medium,"Stats NZ 2018. Partial: the remaining share belongs to other L1s and is mapped by their agents. (other European groups, about 0.07)"
+NZL,New Zealanders,92002000,edn.new_zealander,0.02,medium,"Stats NZ 2018. Partial: the remaining share belongs to other L1s and is mapped by their agents. (other European groups, about 0.07)"
+NZL,New Zealanders,92002000,edn.white_nzl,0.01,medium,"Stats NZ 2018. Partial: the remaining share belongs to other L1s and is mapped by their agents. (other European groups, about 0.07)"
+NZL,Maori,92001000,aun.maori,1.0,high,
+NZL,Pacific Islanders,92003000,aun.samoan,0.4477,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+NZL,Pacific Islanders,92003000,aun.tongan,0.2,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+NZL,Pacific Islanders,92003000,aun.cook_islands_maori,0.2,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+NZL,Pacific Islanders,92003000,aun.niuean,0.0762,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+NZL,Pacific Islanders,92003000,pma.itaukei,0.0476,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+NZL,Pacific Islanders,92003000,aun.tokelauan,0.019,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+NZL,Pacific Islanders,92003000,aun.tuvaluan,0.0095,medium,"Stats NZ 2018 Pacific ethnicities (shares of responses, rescaled)"
+PNG,Papua New Guineans,91001000,pma.papua_new_guinean,1.0,high,No ethnic count in PNG (rule 8)
+PNG,Bougainvilleans,91002000,pma.bougainvillean,1.0,high,
+SLB,Solomon Islanders,94001000,pma.solomon_islander,0.953,high,"Solomon Islands 2009 census: Melanesian, Polynesian, Micronesian"
+SLB,Solomon Islanders,94001000,aun.outlier_polynesian,0.031,high,"Solomon Islands 2009 census: Melanesian, Polynesian, Micronesian"
+SLB,Solomon Islanders,94001000,aun.i_kiribati,0.012,high,"Solomon Islands 2009 census: Melanesian, Polynesian, Micronesian"
+SLB,Solomon Islanders,94001000,unk.other_unspecified,0.004,high,"Solomon Islands 2009 census: Melanesian, Polynesian, Micronesian"
+FJI,Fijians,95001000,pma.itaukei,0.98,medium,Fiji census iTaukei and Rotuman
+FJI,Fijians,95001000,aun.rotuman,0.02,medium,Fiji census iTaukei and Rotuman
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.amis,0.37,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.paiwan,0.18,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.atayal,0.16,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.bunun,0.1,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.truku,0.06,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.puyuma,0.03,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.rukai,0.03,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.seediq,0.02,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.saisiyat,0.01,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.tsou,0.01,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.tao,0.01,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.kavalan,0.003,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.sakizaya,0.002,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.other_formosan,0.005,medium,Council of Indigenous Peoples register shares
+TWN,Indigenous/Aboriginal Taiwanese,71301000,aun.formosan_unspecified,0.01,medium,Council of Indigenous Peoples register shares
+PHL,Christian lowlanders,84001000,aun.tagalog,0.3,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.bisaya,0.16,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.cebuano,0.09,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.ilocano,0.09,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.hiligaynon,0.08,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.bikol,0.07,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.waray,0.04,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.kapampangan,0.03,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.pangasinan,0.02,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.boholano,0.015,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.masbateno,0.01,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.karay_a,0.01,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.aklanon,0.008,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.surigaonon,0.007,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.zamboangueno,0.005,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.ibanag,0.005,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.sambal,0.005,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.capiznon,0.005,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Christian lowlanders,84001000,aun.filipino_unspecified,0.05,medium,"PSA 2020 ethnicity shares, rescaled to the lowland Christian population"
+PHL,Indigenous,84002000,aun.manobo,0.12,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.kankanaey,0.07,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.blaan,0.06,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.subanen,0.07,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.ifugao,0.03,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.ibaloi,0.03,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.mangyan,0.03,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.tboli,0.03,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.kalinga,0.03,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.bontoc,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.higaonon,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.bukidnon,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.mandaya,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.bagobo,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.teduray,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.isnag,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.tingguian,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.aeta,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.palawan,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.kalagan,0.02,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.mansaka,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.talaandig,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.kalanguya,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.gaddang,0.01,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.bugkalot,0.005,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.ati,0.005,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.mamanwa,0.005,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.tagbanwa,0.005,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Indigenous,84002000,aun.other_philippine_highland,0.29,low,Indigenous Cultural Communities; approximate shares from PSA 2020 and NCIP estimates
+PHL,Moro,84003000,aun.maranao,0.3,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+PHL,Moro,84003000,aun.maguindanao,0.3,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+PHL,Moro,84003000,aun.tausug,0.25,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+PHL,Moro,84003000,aun.sama_bajau,0.08,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+PHL,Moro,84003000,aun.yakan,0.03,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+PHL,Moro,84003000,aun.iranun,0.03,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+PHL,Moro,84003000,aun.other_philippine_highland,0.01,medium,PSA 2020 ethnicity shares of the Muslim Moro groups
+MYS,Malays,82005000,aun.malay,1.0,high,
+MYS,Dayaks,82002000,aun.iban,0.6,medium,"Sarawak non-Malay bumiputera, Malaysia 2020 census"
+MYS,Dayaks,82002000,aun.bidayuh,0.17,medium,"Sarawak non-Malay bumiputera, Malaysia 2020 census"
+MYS,Dayaks,82002000,aun.melanau,0.07,medium,"Sarawak non-Malay bumiputera, Malaysia 2020 census"
+MYS,Dayaks,82002000,aun.other_borneo,0.16,medium,"Sarawak non-Malay bumiputera, Malaysia 2020 census"
+MYS,Kadazans,82004000,aun.kadazan_dusun,0.5,low,EPR 'Kadazans' read as Sabah non-Malay bumiputera; Malaysia 2020 census
+MYS,Kadazans,82004000,aun.sama_bajau,0.3,low,EPR 'Kadazans' read as Sabah non-Malay bumiputera; Malaysia 2020 census
+MYS,Kadazans,82004000,aun.murut,0.07,low,EPR 'Kadazans' read as Sabah non-Malay bumiputera; Malaysia 2020 census
+MYS,Kadazans,82004000,aun.other_borneo,0.13,low,EPR 'Kadazans' read as Sabah non-Malay bumiputera; Malaysia 2020 census
+MYS,Orang Asli,82006000,aun.orang_asli,1.0,high,
+BRN,Bumiputera (Muslims),83501000,aun.malay,0.85,low,"Brunei Malay, Kedayan, Tutong, Belait (puak jati)"
+BRN,Bumiputera (Muslims),83501000,aun.kedayan,0.12,low,"Brunei Malay, Kedayan, Tutong, Belait (puak jati)"
+BRN,Bumiputera (Muslims),83501000,aun.other_borneo,0.03,low,"Brunei Malay, Kedayan, Tutong, Belait (puak jati)"
+BRN,Bumiputera (other),83502000,aun.kadazan_dusun,0.5,low,"Dusun, Bisaya, Murut (non-Muslim puak jati)"
+BRN,Bumiputera (other),83502000,aun.murut,0.2,low,"Dusun, Bisaya, Murut (non-Muslim puak jati)"
+BRN,Bumiputera (other),83502000,aun.other_borneo,0.3,low,"Dusun, Bisaya, Murut (non-Muslim puak jati)"
+BRN,Non-Bumiputera (Indigenous),83503000,aun.iban,0.8,low,Iban and other indigenous non-puak groups
+BRN,Non-Bumiputera (Indigenous),83503000,aun.other_borneo,0.2,low,Iban and other indigenous non-puak groups
+SGP,Malays,83002000,aun.malay,0.85,medium,Singapore census Malay dialect groups
+SGP,Malays,83002000,aun.javanese,0.08,medium,Singapore census Malay dialect groups
+SGP,Malays,83002000,aun.bawean,0.05,medium,Singapore census Malay dialect groups
+SGP,Malays,83002000,aun.bugis,0.02,medium,Singapore census Malay dialect groups
+SGP,Eurasians and Others,83004000,mix.eurasian,0.15,low,"Census 2020: Eurasians are about 0.5% of residents, 'Others' about 2.7%"
+SGP,Eurasians and Others,83004000,unk.other_unspecified,0.85,low,"Census 2020: Eurasians are about 0.5% of residents, 'Others' about 2.7%"
+IDN,Javanese,85008000,aun.javanese,1.0,high,
+IDN,Sundanese,85014000,aun.sundanese,1.0,high,
+IDN,Madura,85009000,aun.madurese,1.0,high,
+IDN,Minangkabaus,85012000,aun.minangkabau,1.0,high,
+IDN,Malay,85017000,aun.malay,1.0,high,
+IDN,Bataks,85004000,aun.batak_toba,0.4,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Bataks,85004000,aun.mandailing,0.13,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Bataks,85004000,aun.karo,0.12,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Bataks,85004000,aun.simalungun,0.1,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Bataks,85004000,aun.angkola,0.06,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Bataks,85004000,aun.pakpak,0.03,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Bataks,85004000,aun.batak_unspecified,0.16,low,BPS 2010 Batak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.dayak_unspecified,0.4,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.ngaju,0.15,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.kanayatn,0.12,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.maanyan,0.05,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.bakumpai,0.05,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.benuaq,0.04,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.kenyah,0.03,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.kayan,0.02,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.iban,0.03,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.ot_danum,0.03,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.tidung,0.02,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.punan,0.01,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Dayak,85016000,aun.other_borneo,0.05,low,BPS 2010 Dayak sub-group counts (approximate)
+IDN,Acehnese,85001000,aun.acehnese,1.0,high,
+IDN,Balinese,85003000,aun.balinese,1.0,high,
+IDN,Makassarese and Bugis,85010000,aun.bugis,0.7,medium,"BPS 2010: Bugis 6.4M, Makassar 2.7M"
+IDN,Makassarese and Bugis,85010000,aun.makassarese,0.3,medium,"BPS 2010: Bugis 6.4M, Makassar 2.7M"
+IDN,Papuans,85013000,pma.papuan_idn,0.4,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.dani,0.08,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.lani,0.06,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.mee,0.05,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.biak,0.06,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.yali,0.03,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.moni,0.02,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.asmat,0.03,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.amungme,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.kamoro,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.marind,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.muyu,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.ngalum,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.sentani,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.yapen,0.02,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.waropen,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.wandamen,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.arfak,0.02,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.moi,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.maybrat,0.02,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.tehit,0.01,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Papuans,85013000,pma.other_papuan,0.11,low,BPS 2010 Papuan sub-group counts (approximate)
+IDN,Minahasa,85011000,aun.minahasa,1.0,high,
+IDN,Amboinese,85002000,aun.ambonese,1.0,high,
+IDN,Gorontalos,85007000,aun.gorontalo,1.0,high,
+IDN,Ternate,85015000,pma.ternate,1.0,high,Placed under Papuan (North Halmahera language)
+TLS,East Timorese,86001000,aun.tetum,0.37,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.mambai,0.13,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,pma.makasae,0.1,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.atoni,0.06,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.kemak,0.06,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,pma.bunak,0.05,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.tokodede,0.04,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,pma.fataluku,0.03,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.galoli,0.01,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.waimaa,0.01,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.naueti,0.01,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.idalaka,0.02,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,pma.makalero,0.01,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+TLS,East Timorese,86001000,aun.other_eastern_indonesia,0.1,low,Timor-Leste 2015 census mother tongue (basis: language); Tetum share reduced because Tetun Prasa is also a lingua franca
+KHM,Cham and Malays,81101000,aun.cham,0.9,low,Cham and Chvea
+KHM,Cham and Malays,81101000,aun.malay,0.1,low,Cham and Chvea
+THA,Malay Muslims,80001000,aun.malay,1.0,high,Pattani Malays (rule 5: Malay node)
+VNM,Gia Rai,81610000,aun.jarai,1.0,high,
+MDG,Highlanders,58002000,aun.merina,0.67,medium,Highlanders = Merina and Betsileo
+MDG,Highlanders,58002000,aun.betsileo,0.33,medium,Highlanders = Merina and Betsileo
+MDG,Côtiers,58001000,aun.betsimisaraka,0.24,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.tsimihety,0.11,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.sakalava,0.1,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antaisaka,0.08,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antandroy,0.08,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.tanala,0.06,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antaimoro,0.055,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.bara,0.055,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antanosy,0.05,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.sihanaka,0.04,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.mahafaly,0.03,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antaifasy,0.025,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.makoa,0.025,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.bezanozano,0.015,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antankarana,0.015,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.antambahoaka,0.01,low,Coastal foko by commonly cited shares
+MDG,Côtiers,58001000,aun.malagasy_unspecified,0.01,low,Coastal foko by commonly cited shares
+ZAF,Afrikaners,56001000,edn.afrikaner,1.0,high,
+ZAF,English Speakers,56004000,edn.english_south_african,1.0,high,
+ZAF,Coloreds,56003000,mix.coloured,1.0,high,
+NAM,Whites,56511000,edn.afrikaner,0.6,low,Most Namibian whites speak Afrikaans; German- and English-speaking whites stay in the country leaf
+NAM,Whites,56511000,edn.white_nam,0.4,low,Most Namibian whites speak Afrikaans; German- and English-speaking whites stay in the country leaf
+NAM,Coloreds,56503000,mix.coloured,1.0,high,
+NAM,Baster,56501000,mix.baster,1.0,high,
+ZWE,White Zimbabweans,55202000,edn.white_zwe,1.0,high,
+BWA,White,57105000,edn.white_africa_other,1.0,medium,
+MUS,Creoles,59003000,mix.mauritian_creole,1.0,high,
+MUS,Franco-Mauritians,59004000,edn.franco_mauritian,1.0,high,
+CPV,Cape Verdeans,40201000,mix.cape_verdean,1.0,high,
+GNB,Cape Verdean,40406000,mix.cape_verdean,1.0,high,
+GNQ,Fernandinos,41104000,afd.fernandino,1.0,high,
+GNQ,Annobon Islanders,41105000,mix.annobonese,1.0,high,
+LBR,Americo-Liberians,45001000,afd.americo_liberian,1.0,high,
+SLE,Creole,45101000,afd.krio,1.0,high,

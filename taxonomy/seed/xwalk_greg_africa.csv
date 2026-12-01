@@ -1,0 +1,436 @@
+greg_name,iso3,group_id,share,confidence,note
+Acholi,*,nsa.acholi,1,high,
+Agau,ERI,horn.bilen,1,medium,Agaw of Eritrea are the Bilen.
+Agau,ETH,horn.awi,0.59,medium,"Split by 2007 census counts (Awi 632k, Xamir 267k, Qimant 172k)."
+Agau,ETH,horn.xamir,0.25,medium,"Split by 2007 census counts (Awi 632k, Xamir 267k, Qimant 172k)."
+Agau,ETH,horn.qimant,0.16,medium,"Split by 2007 census counts (Awi 632k, Xamir 267k, Qimant 172k)."
+Akamba,*,bnt.kamba,1,high,
+Akan,GHA,waf.akan.unspecified,0.9,medium,GREG lists Gonja (Guan) inside Akan; Akan sub-groups not separable from the polygon.
+Akan,GHA,waf.guan,0.1,medium,GREG lists Gonja (Guan) inside Akan; Akan sub-groups not separable from the polygon.
+Akan,CIV,waf.akan.baoule,0.6,low,Baule-Anya and Abrong in Côte d'Ivoire; rough population split.
+Akan,CIV,waf.akan.anyi,0.25,low,Baule-Anya and Abrong in Côte d'Ivoire; rough population split.
+Akan,CIV,waf.akan.bono,0.1,low,Baule-Anya and Abrong in Côte d'Ivoire; rough population split.
+Akan,CIV,waf.akan.other,0.05,low,Baule-Anya and Abrong in Côte d'Ivoire; rough population split.
+Akan,TGO,waf.akan.unspecified,1,low,Small border fragment.
+Akikuyu,*,bnt.kikuyu,1,high,
+Amhara,*,horn.amhara,1,high,
+Angas,*,waf.ngas,0.5,low,"'Angas (incl. Ankwe, Sura)': Ngas, Goemai (Ankwe), Mwaghavul (Sura); rough split."
+Angas,*,waf.mwaghavul,0.25,low,"'Angas (incl. Ankwe, Sura)': Ngas, Goemai (Ankwe), Mwaghavul (Sura); rough split."
+Angas,*,waf.goemai,0.25,low,"'Angas (incl. Ankwe, Sura)': Ngas, Goemai (Ankwe), Mwaghavul (Sura); rough split."
+Angoni,*,bnt.ngoni,1,high,
+Anuak,*,nsa.anuak,1,high,
+Azande,*,waf.zande,1,high,
+Baboa,*,bnt.boa,1,high,
+Bade,*,waf.bade,0.15,low,"Umbrella 'Bade, Bolewa, Karekare, Tangale, Ngizim'; rough population split."
+Bade,*,waf.bole,0.2,low,"Umbrella 'Bade, Bolewa, Karekare, Tangale, Ngizim'; rough population split."
+Bade,*,waf.karekare,0.25,low,"Umbrella 'Bade, Bolewa, Karekare, Tangale, Ngizim'; rough population split."
+Bade,*,waf.tangale,0.25,low,"Umbrella 'Bade, Bolewa, Karekare, Tangale, Ngizim'; rough population split."
+Bade,*,waf.ngizim,0.15,low,"Umbrella 'Bade, Bolewa, Karekare, Tangale, Ngizim'; rough population split."
+Baganda,*,bnt.baganda,1,high,
+Bagirmi,TCD,nsa.sara,0.6,low,Large Murdock 'Bagirmi' polygon covers Sara-Bagirmi peoples of southern Chad.
+Bagirmi,TCD,nsa.bagirmi,0.4,low,Large Murdock 'Bagirmi' polygon covers Sara-Bagirmi peoples of southern Chad.
+Bagirmi,CAF,nsa.sara,1,low,CAR part of the Sara-Bagirmi polygon.
+Bagirmi,CMR,nsa.bagirmi,1,low,Border fragment.
+Bagirmi,SDS,nsa.bongo,1,low,Bongo-Bagirmi fragment in South Sudan.
+Bagirmi,SDN,nsa.other_central_sudanic,1,low,Border fragment.
+Baha,*,bnt.ha,1,high,
+Bakare,*,waf.other_adamawa_ubangi,1,low,"Small CAR polygon, probably the Kare (Ubangian)."
+Bakele,*,bnt.kele,1,high,
+Bakomo,*,bnt.kumu,0.6,medium,'Bakomo (incl. Mabudu)': Komo and Budu.
+Bakomo,*,bnt.budu,0.4,medium,'Bakomo (incl. Mabudu)': Komo and Budu.
+Bakongo,*,bnt.kongo,1,high,
+Bakonjo,UGA,bnt.bakonjo,1,high,
+Bakonjo,COD,bnt.nande,1,medium,Konzo of DR Congo identify as Nande.
+Bakota,*,bnt.kota,1,high,
+Bakuba,*,bnt.kuba,1,high,
+Balante,*,waf.balanta,1,high,
+Balozi,*,bnt.lozi,1,high,
+Baluba,*,bnt.luba_katanga,0.4,low,One very large polygon spanning Kasai and Katanga Luba-related peoples; rough split.
+Baluba,*,bnt.luba_kasai,0.3,low,One very large polygon spanning Kasai and Katanga Luba-related peoples; rough split.
+Baluba,*,bnt.lulua,0.1,low,One very large polygon spanning Kasai and Katanga Luba-related peoples; rough split.
+Baluba,*,bnt.songye,0.1,low,One very large polygon spanning Kasai and Katanga Luba-related peoples; rough split.
+Baluba,*,bnt.hemba,0.1,low,One very large polygon spanning Kasai and Katanga Luba-related peoples; rough split.
+Baluhya,KEN,bnt.luhya.unspecified,0.7,low,"'Baluhya (incl. Bagishu, Basamia, Bakisii, Bakuria…)'; Luhya sub-groups not separable from the polygon."
+Baluhya,KEN,bnt.gusii,0.2,low,"'Baluhya (incl. Bagishu, Basamia, Bakisii, Bakuria…)'; Luhya sub-groups not separable from the polygon."
+Baluhya,KEN,bnt.kuria,0.1,low,"'Baluhya (incl. Bagishu, Basamia, Bakisii, Bakuria…)'; Luhya sub-groups not separable from the polygon."
+Baluhya,UGA,bnt.bagisu,0.6,low,"Uganda part: Bagisu, Basamia, Banyole."
+Baluhya,UGA,bnt.luhya.samia,0.25,low,"Uganda part: Bagisu, Basamia, Banyole."
+Baluhya,UGA,bnt.banyole,0.15,low,"Uganda part: Bagisu, Basamia, Banyole."
+Baluhya,TZA,bnt.kuria,0.4,low,"Tanzania part: Kuria, Kwaya/Jita, Kerewe."
+Baluhya,TZA,bnt.jita,0.3,low,"Tanzania part: Kuria, Kwaya/Jita, Kerewe."
+Baluhya,TZA,bnt.kerewe,0.3,low,"Tanzania part: Kuria, Kwaya/Jita, Kerewe."
+Balunda,*,bnt.lunda,1,high,
+Bambundu,*,bnt.mbundu,1,medium,
+Bamileke,*,bnt.bamileke,1,high,
+Banda,*,waf.banda,1,high,
+Bankoya and Wambuela,*,bnt.nkoya,1,high,
+Bantu-speaking Pygmy tribes,CAF,ksf.aka,1,medium,
+Bantu-speaking Pygmy tribes,CMR,ksf.bakola,0.5,low,Bakola (Bagyeli) and Baka; Baka speak a Ubangian language despite the GREG label.
+Bantu-speaking Pygmy tribes,CMR,ksf.baka,0.5,low,Bakola (Bagyeli) and Baka; Baka speak a Ubangian language despite the GREG label.
+Bantu-speaking Pygmy tribes,COG,ksf.aka,0.6,low,
+Bantu-speaking Pygmy tribes,COG,ksf.baka,0.4,low,
+Bantu-speaking Pygmy tribes,GAB,ksf.bongo_gabon,0.7,low,Babongo and smaller forest groups.
+Bantu-speaking Pygmy tribes,GAB,ksf.other_forest,0.3,low,Babongo and smaller forest groups.
+Bantu-speaking Pygmy tribes,COD,ksf.twa,1,medium,Batwa.
+Bantu-speaking Pygmy tribes,RWA,ksf.twa,1,medium,Batwa.
+Bantu-speaking Pygmy tribes,CIV,waf.other_kwa,1,low,"West African 'Bakwe' polygons are the Kru-speaking Bakwé, not forest peoples."
+Bantu-speaking Pygmy tribes,LBR,waf.other_kwa,1,low,"West African 'Bakwe' polygons are the Kru-speaking Bakwé, not forest peoples."
+Banyaruanda,RWA,bnt.banyarwanda,1,high,
+Banyaruanda,COD,bnt.banyarwanda,1,high,
+Banyaruanda,UGA,bnt.banyarwanda,1,high,
+Banyaruanda,BDI,bnt.barundi,1,low,Border fragment inside Burundi.
+Banyoro,*,bnt.banyoro,1,medium,
+Barba,*,waf.bariba,1,high,
+Barea,*,nsa.nara,1,high,
+Barega,*,bnt.lega,1,high,
+Bari,SDS,nsa.bari,1,high,
+Bari,UGA,nsa.kakwa,1,medium,Bari-speaking Kakwa.
+Bari,COD,nsa.kakwa,1,medium,Bari-speaking Kakwa.
+Barundi,*,bnt.barundi,1,high,
+Basakata,*,bnt.sakata,1,high,
+Basoga,*,bnt.basoga,1,high,
+Basubia,*,bnt.subiya,1,high,
+Basuto,*,bnt.sotho,1,high,
+Bateke,*,bnt.teke,1,high,
+Bawenda,*,bnt.venda,1,high,
+Bechuanas,*,bnt.tswana,1,high,
+Beja,*,horn.beja,1,high,
+Bemba,*,bnt.bemba,1,high,
+Berta,*,nsa.berta,1,high,
+Bete,*,waf.bete,1,high,
+Biafada,*,waf.biafada,1,high,
+Bini,*,waf.edo,1,high,
+Birom and Jerawa,*,waf.berom,0.6,low,Berom and Jarawa (Afizere); rough split.
+Birom and Jerawa,*,waf.afizere,0.4,low,Berom and Jarawa (Afizere); rough split.
+Bobangi and Bangala,*,bnt.bangala,0.6,low,
+Bobangi and Bangala,*,bnt.bobangi,0.4,low,
+Bobo,*,waf.bwa,0.6,low,"GREG 'Bobo' covers both Bwa (Bobo-Oulé, Gur) and Bobo-Madaré (Mande)."
+Bobo,*,waf.bobo,0.4,low,"GREG 'Bobo' covers both Bwa (Bobo-Oulé, Gur) and Bobo-Madaré (Mande)."
+Bubi,*,bnt.bubi,1,high,
+"Bura, Bata and Tera",*,waf.bura,0.5,low,
+"Bura, Bata and Tera",*,waf.bata,0.25,low,
+"Bura, Bata and Tera",*,waf.tera,0.25,low,
+Busa,BEN,waf.busa,1,medium,
+Busa,NGA,waf.busa,1,medium,
+Busa,BFA,waf.bissa,1,low,West of Borgu the polygons cover the Bissa.
+Busa,GHA,waf.bissa,1,low,West of Borgu the polygons cover the Bissa.
+Busa,TGO,waf.bissa,1,low,West of Borgu the polygons cover the Bissa.
+Bushmen,*,ksf.san,1,high,'Bushmen' is an outside label; San (rule 9).
+Bute,*,waf.vute,1,high,
+Chamba,*,waf.chamba,1,high,
+Dago,*,nsa.daju,1,high,Daju (Dago).
+Danakil,*,horn.afar,1,high,
+Dinka,*,nsa.dinka,1,high,
+Diola,*,waf.jola,1,high,
+Dogon,*,waf.dogon,1,high,
+Duala,*,bnt.duala,1,high,
+Ewe,GHA,waf.ewe,1,high,
+Ewe,TGO,waf.ewe,0.7,low,
+Ewe,TGO,waf.ouatchi,0.2,low,
+Ewe,TGO,waf.mina,0.1,low,
+Ewe,BEN,waf.fon,0.7,low,"'Ewe (incl. Fon, Tofini, Makse)': Benin part is Fon and related Gbe peoples (Tofin, Mahi)."
+Ewe,BEN,waf.mahi,0.1,low,"'Ewe (incl. Fon, Tofini, Makse)': Benin part is Fon and related Gbe peoples (Tofin, Mahi)."
+Ewe,BEN,waf.aizo,0.1,low,"'Ewe (incl. Fon, Tofini, Makse)': Benin part is Fon and related Gbe peoples (Tofin, Mahi)."
+Ewe,BEN,waf.other_kwa,0.1,low,"'Ewe (incl. Fon, Tofini, Makse)': Benin part is Fon and related Gbe peoples (Tofin, Mahi)."
+Ewe,NGA,waf.gun,1,low,Gbe-speakers of Badagry are Gun (Egun).
+Fang,CMR,bnt.beti,0.5,low,"'Fang (incl. Bulu, Eton, Yaunde)': Cameroon part is mostly Beti (Ewondo, Eton) and Bulu."
+Fang,CMR,bnt.bulu,0.35,low,"'Fang (incl. Bulu, Eton, Yaunde)': Cameroon part is mostly Beti (Ewondo, Eton) and Bulu."
+Fang,CMR,bnt.fang,0.15,low,"'Fang (incl. Bulu, Eton, Yaunde)': Cameroon part is mostly Beti (Ewondo, Eton) and Bulu."
+Fang,GAB,bnt.fang,1,high,
+Fang,GNQ,bnt.fang,1,high,
+Fulbe,BEN,waf.fula,1,high,
+Fulbe,BFA,waf.fula,1,high,
+Fulbe,CMR,waf.fula,1,high,
+Fulbe,GIN,waf.fula,1,high,
+Fulbe,GNB,waf.fula,1,high,
+Fulbe,MLI,waf.fula,1,high,
+Fulbe,NER,waf.fula,1,high,
+Fulbe,NGA,waf.fula,1,high,
+Fulbe,TCD,waf.fula,1,high,
+Fulbe,TGO,waf.fula,1,high,
+Fulbe,MRT,waf.fula,0.6,low,'Fulbe (incl. Tukuler)': Senegal river valley polygons include the Toucouleur.
+Fulbe,MRT,waf.toucouleur,0.4,low,'Fulbe (incl. Tukuler)': Senegal river valley polygons include the Toucouleur.
+Fulbe,SEN,waf.fula,0.6,low,'Fulbe (incl. Tukuler)': Senegal river valley polygons include the Toucouleur.
+Fulbe,SEN,waf.toucouleur,0.4,low,'Fulbe (incl. Tukuler)': Senegal river valley polygons include the Toucouleur.
+Galla,ETH,horn.oromo_people,1,high,'Galla' is a rejected exonym for Oromo.
+Galla,KEN,horn.borana,0.6,low,Oromo-speaking groups of northern Kenya.
+Galla,KEN,horn.orma,0.25,low,Oromo-speaking groups of northern Kenya.
+Galla,KEN,horn.gabra,0.15,low,Oromo-speaking groups of northern Kenya.
+Gbaya,*,waf.gbaya,1,high,
+Gere,*,waf.krahn,1,high,Guéré = Krahn (Wee).
+Gola,LBR,waf.gola,1,high,
+Gola,SLE,waf.gola,1,high,
+Gola,NER,waf.gola,1,low,Spurious polygon in Niger; kept so the key maps.
+Grusi,BFA,waf.gurunsi,0.7,low,"'Grusi (incl. Kasena, Nunuma, Sisala, Kurumba)'."
+Grusi,BFA,waf.kurumba,0.2,low,"'Grusi (incl. Kasena, Nunuma, Sisala, Kurumba)'."
+Grusi,BFA,waf.sisaala,0.1,low,"'Grusi (incl. Kasena, Nunuma, Sisala, Kurumba)'."
+Grusi,GHA,waf.gurunsi,0.5,low,Kasena and Sisaala.
+Grusi,GHA,waf.sisaala,0.5,low,Kasena and Sisaala.
+Grusi,CIV,waf.gurunsi,1,low,
+Gurma,BFA,waf.gurma,1,high,
+Gurma,NER,waf.gurma,1,high,
+Gurma,GHA,waf.konkomba,0.7,low,"'Gurma (incl. Konkomba, Moba…)': Ghana part is Konkomba and Bimoba."
+Gurma,GHA,waf.moba,0.3,low,"'Gurma (incl. Konkomba, Moba…)': Ghana part is Konkomba and Bimoba."
+Gurma,TGO,waf.moba,0.5,low,
+Gurma,TGO,waf.gurma,0.3,low,
+Gurma,TGO,waf.konkomba,0.2,low,
+Hadzapi,*,ksf.hadza,1,high,
+Hausa,*,waf.hausa,1,high,
+Herero,NAM,bnt.herero,1,high,
+Herero,AGO,bnt.herero,0.5,low,Angolan Herero-speaking groups.
+Herero,AGO,bnt.kuvale,0.3,low,Angolan Herero-speaking groups.
+Herero,AGO,bnt.himba,0.2,low,Angolan Herero-speaking groups.
+Hottentots,NAM,ksf.nama,0.6,low,'Hottentots' is an outside label for Khoekhoe peoples.
+Hottentots,NAM,ksf.damara,0.4,low,'Hottentots' is an outside label for Khoekhoe peoples.
+Hottentots,ZAF,ksf.nama,0.5,low,"Only the Nama part is mapped here; most people of Khoekhoe descent in South Africa identify as Coloured (mix L1, mapped by that agent). Share deliberately < 1."
+Ibibio,*,waf.ibibio,0.6,low,Ibibio cluster; rough split.
+Ibibio,*,waf.annang,0.25,low,Ibibio cluster; rough split.
+Ibibio,*,waf.oron,0.15,low,Ibibio cluster; rough split.
+Ibo,*,waf.igbo,1,high,
+Ijo,*,waf.ijaw,1,high,
+Iraku,*,horn.iraqw,1,high,
+Irangi,*,bnt.rangi,1,high,
+Joluo,*,nsa.luo,1,high,
+Jukun and Idoma,NGA,waf.jukun,0.5,low,
+Jukun and Idoma,NGA,waf.idoma,0.5,low,
+Jukun and Idoma,CMR,waf.jukun,1,low,Border fragment.
+Kadugli-Krongo,*,nsa.nuba,1,high,
+Kambari,*,waf.kambari,1,high,
+Kanuri,CMR,nsa.kanuri,1,high,
+Kanuri,NER,nsa.kanuri,1,high,
+Kanuri,NGA,nsa.kanuri,1,high,
+Kanuri,TCD,nsa.kanembu,0.5,low,Chad part is Kanem.
+Kanuri,TCD,nsa.kanuri,0.5,low,Chad part is Kanem.
+Karamojo,UGA,nsa.karamojong,0.8,medium,
+Karamojo,UGA,nsa.jie,0.1,medium,
+Karamojo,UGA,nsa.dodoth,0.1,medium,
+Karamojo,SDS,nsa.toposa,1,low,South Sudan part of the Karamojong cluster.
+Katab,*,waf.atyap,0.6,low,
+Katab,*,waf.bajju,0.4,low,
+Kisi,*,waf.kissi,1,high,
+Koalib-Tagoi,*,nsa.nuba,1,high,
+Koma,*,nsa.komo,1,high,
+Kotoko,*,waf.kotoko,1,high,
+Kpelle,*,waf.kpelle,1,high,
+Kulango,*,waf.kulango,1,high,
+Kunama,*,nsa.kunama,1,high,
+Lagoon tribes,*,waf.attie,0.3,low,Lagoon peoples of Côte d'Ivoire; rough population split.
+Lagoon tribes,*,waf.abbey,0.15,low,Lagoon peoples of Côte d'Ivoire; rough population split.
+Lagoon tribes,*,waf.ebrie,0.15,low,Lagoon peoples of Côte d'Ivoire; rough population split.
+Lagoon tribes,*,waf.adioukrou,0.15,low,Lagoon peoples of Côte d'Ivoire; rough population split.
+Lagoon tribes,*,waf.other_kwa,0.25,low,Lagoon peoples of Côte d'Ivoire; rough population split.
+Lobi,*,waf.lobi,1,high,
+Loma,*,waf.loma,1,high,
+Lotuko,*,nsa.lotuko,1,high,
+Maba (incl. Masalit),TCD,nsa.maba,0.7,medium,
+Maba (incl. Masalit),TCD,nsa.masalit,0.3,medium,
+Maba (incl. Masalit),SDN,nsa.masalit,0.8,medium,
+Maba (incl. Masalit),SDN,nsa.maba,0.2,medium,
+Maka,*,bnt.maka,1,high,
+Makonde,*,bnt.makonde,1,high,
+Makua,MOZ,bnt.makhuwa,0.75,medium,'Makua (incl. Lomwe)'.
+Makua,MOZ,bnt.lomwe,0.25,medium,'Makua (incl. Lomwe)'.
+Makua,MWI,bnt.lomwe,1,medium,
+Makua,TZA,bnt.makhuwa,1,medium,
+Malavi,MWI,bnt.chewa,0.6,low,Maravi peoples.
+Malavi,MWI,bnt.nyanja,0.2,low,Maravi peoples.
+Malavi,MWI,bnt.manganja,0.2,low,Maravi peoples.
+Malavi,MOZ,bnt.chewa,0.5,low,
+Malavi,MOZ,bnt.nyanja,0.5,low,
+Malavi,ZMB,bnt.chewa,0.6,low,
+Malavi,ZMB,bnt.nsenga,0.4,low,
+Malavi,ZWE,bnt.chewa,1,low,Border fragment.
+Malavi,TZA,bnt.nyanja,1,low,
+Mandara,*,waf.mafa,0.5,low,"'Mandara (incl. Matakam, Gidar)'."
+Mandara,*,waf.mandara,0.35,low,"'Mandara (incl. Matakam, Gidar)'."
+Mandara,*,waf.other_chadic,0.15,low,"'Mandara (incl. Matakam, Gidar)'."
+Mandingo,GMB,waf.mandinka,1,high,
+Mandingo,SEN,waf.mandinka,1,high,
+Mandingo,GNB,waf.mandinka,1,high,
+Mandingo,GIN,waf.malinke,1,medium,
+Mandingo,SLE,waf.malinke,1,medium,
+Mandingo,MLI,waf.bambara,0.6,low,"'Mandingo (Malinke, Bambara, Diula)'."
+Mandingo,MLI,waf.malinke,0.4,low,"'Mandingo (Malinke, Bambara, Diula)'."
+Mandingo,CIV,waf.malinke,0.5,low,
+Mandingo,CIV,waf.dyula,0.5,low,
+Mandingo,BFA,waf.dyula,1,low,
+Mandingo,GHA,waf.dyula,1,low,
+Mandingo,MRT,waf.bambara,1,low,Border fragment.
+Mandjak,*,waf.manjak,1,high,
+Mano,*,waf.mano,1,high,
+Masa,*,waf.masa,1,high,
+Masai,KEN,nsa.maasai,1,high,
+Masai,TZA,nsa.maasai,0.8,medium,
+Masai,TZA,nsa.arusha,0.2,medium,
+Mashona,ZWE,bnt.shona,1,high,
+Mashona,MOZ,bnt.shona,0.5,low,
+Mashona,MOZ,bnt.ndau,0.5,low,
+Mashona,BWA,bnt.kalanga,1,medium,
+Matebele,*,bnt.ndebele_zimbabwe,1,high,
+Mba,*,waf.other_adamawa_ubangi,1,medium,'Mba (Dongo)': small Ubangian group.
+Mbum,*,waf.mbum,1,high,
+Mende,*,waf.mende,1,high,
+Mongo,*,bnt.mongo,1,high,
+Moru-Mangbetu,COD,nsa.mangbetu,0.5,low,
+Moru-Mangbetu,COD,nsa.mamvu,0.2,low,
+Moru-Mangbetu,COD,nsa.logo,0.15,low,
+Moru-Mangbetu,COD,nsa.other_central_sudanic,0.15,low,
+Moru-Mangbetu,SDS,nsa.moru,0.7,low,
+Moru-Mangbetu,SDS,nsa.other_central_sudanic,0.3,low,
+Moru-Mangbetu,UGA,nsa.madi,1,low,Border fragment.
+Moru-Mangbetu and Sere-Mundu-speaking Pygmy tribes,*,ksf.efe,0.6,medium,Efe and Basua (Mbuti).
+Moru-Mangbetu and Sere-Mundu-speaking Pygmy tribes,*,ksf.mbuti,0.4,medium,Efe and Basua (Mbuti).
+Mossi,BFA,waf.mossi,0.9,medium,"'Mossi (incl. Dagomba, Mamprusi, Nankanse and Dagari)'."
+Mossi,BFA,waf.dagaba,0.1,medium,"'Mossi (incl. Dagomba, Mamprusi, Nankanse and Dagari)'."
+Mossi,GHA,waf.dagomba,0.35,low,
+Mossi,GHA,waf.frafra,0.2,low,
+Mossi,GHA,waf.dagaba,0.2,low,
+Mossi,GHA,waf.mamprusi,0.15,low,
+Mossi,GHA,waf.kusasi,0.1,low,
+Mossi,TGO,waf.other_gur,1,low,Border fragment.
+Mpongwe,*,bnt.myene,1,high,Mpongwe are a Myene people.
+Mubi,*,waf.hadjerai,1,low,"Mubi (East Chadic, Guéra) counted with the Hadjerai in Chadian sources."
+Mumuye,*,waf.mumuye,1,high,
+Murle,*,nsa.murle,1,high,
+Nalu,*,waf.nalu,1,high,
+Nandi,KEN,nsa.kalenjin.kipsigis,0.35,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,KEN,nsa.kalenjin.nandi,0.2,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,KEN,nsa.kalenjin.tugen,0.12,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,KEN,nsa.kalenjin.keiyo,0.1,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,KEN,nsa.kalenjin.marakwet,0.08,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,KEN,nsa.kalenjin.terik,0.03,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,KEN,nsa.kalenjin.unspecified,0.12,low,Murdock's 'Nandi' cluster is the Kalenjin; split by approximate 2019 census proportions.
+Nandi,UGA,nsa.kalenjin.sabaot,1,medium,Sebei (Sabiny).
+Ndebele,*,bnt.ndebele_southafrica,1,high,
+Ngbandi,*,waf.ngbandi,1,high,
+Ngiri,*,bnt.other_congo_basin,1,medium,
+Ngombe,*,bnt.ngombe,1,high,
+Northern Lwo,SDS,nsa.shilluk,0.6,low,"Shilluk, Jur-Luo, Pari, Belanda Bor."
+Northern Lwo,SDS,nsa.luwo,0.3,low,"Shilluk, Jur-Luo, Pari, Belanda Bor."
+Northern Lwo,SDS,nsa.other_nilotic_west,0.1,low,"Shilluk, Jur-Luo, Pari, Belanda Bor."
+Northern Lwo,SDN,nsa.shilluk,1,low,
+Nuer,*,nsa.nuer,1,high,
+Nupe,*,waf.nupe,1,high,
+Ovambo,*,bnt.ovambo,1,high,
+Ovimbundu,*,bnt.ovimbundu,1,high,
+Pedi,*,bnt.pedi,1,high,
+Pepel,*,waf.papel,1,high,
+Saho,*,horn.saho,1,high,
+Sandawe,*,ksf.sandawe,1,high,
+Sanu,*,waf.samo,1,high,
+Senufo,MLI,waf.senufo,0.5,low,
+Senufo,MLI,waf.minyanka,0.5,low,
+Senufo,BFA,waf.senufo,1,high,
+Senufo,CIV,waf.senufo,1,high,
+Sere-Mundu,*,waf.other_adamawa_ubangi,1,medium,Ndogo-Sere and Mundu are small Ubangian groups.
+Serer,*,waf.serer,1,high,
+Sidamo,ETH,horn.sidama,0.2603,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.wolaita,0.1499,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.hadiya,0.1127,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.gamo,0.0972,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.gedeo,0.0867,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.kafficho,0.0765,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.kambaata,0.0554,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.dawro,0.0477,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.gofa,0.0319,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.bench,0.0311,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.konso,0.022,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.koore,0.0138,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.yem,0.009,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.mao,0.004,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.chara,0.0011,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,ETH,horn.shinasha,0.0007,low,"'Sidamo: Kambatta, Ometo, Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba' covers much of southern Ethiopia; split by 2007 census counts of the named and Sidama-cluster peoples."
+Sidamo,KEN,horn.dasenach,1,low,Kenyan fragment is Geleba (Daasanach).
+Somalis,*,horn.somali,1,high,
+"Somba (incl. Berba, Bilapila)",*,waf.betammaribe,0.8,medium,Berba included in Betammaribe; Bilapila = Pila (Yoa-Lokpa).
+"Somba (incl. Berba, Bilapila)",*,waf.yom_lokpa,0.2,medium,Berba included in Betammaribe; Bilapila = Pila (Yoa-Lokpa).
+Songai,MLI,waf.songhai_people,1,high,
+Songai,BFA,waf.songhai_people,1,high,
+Songai,NER,waf.zarma,0.6,low,Niger polygon covers Zarma and Songhai.
+Songai,NER,waf.songhai_people,0.4,low,Niger polygon covers Zarma and Songhai.
+Songai,BEN,waf.dendi,1,medium,
+Songai,NGA,waf.dendi,1,medium,
+Soninke,*,waf.soninke,1,high,
+Southern Lwo,*,nsa.alur,1,medium,
+Suk,*,nsa.kalenjin.pokot,1,high,'Suk' = Pokot.
+Susu,*,waf.susu,0.8,medium,'Susu (incl. Dyalonke)'.
+Susu,*,waf.jalonke,0.2,medium,'Susu (incl. Dyalonke)'.
+Swahili,KEN,bnt.swahili,1,high,
+Swahili,TZA,bnt.swahili,1,high,
+Swahili,MOZ,bnt.swahili,1,high,
+Swahili,SOM,bnt.bajuni,0.5,low,Bajuni and Barawani of the Somali coast.
+Swahili,SOM,bnt.swahili,0.5,low,Bajuni and Barawani of the Somali coast.
+Swahili,COM,bnt.comorian.unspecified,1,medium,
+Swahili,FRA,bnt.comorian.maore,1,medium,Mayotte.
+Swazi,*,bnt.swazi,1,high,
+Tama,*,nsa.tama,1,high,
+Tatog,*,nsa.datooga,1,high,
+Temaini,*,nsa.nuba,1,high,"Temein, a Nuba people."
+Tenda,*,waf.tenda,1,high,
+Tem,TGO,waf.kabye,0.6,low,"'Tem (incl. Kabre, Loso)'; Togo part is mostly Kabye."
+Tem,TGO,waf.tem,0.25,low,"'Tem (incl. Kabre, Loso)'; Togo part is mostly Kabye."
+Tem,TGO,waf.nawdm,0.15,low,"'Tem (incl. Kabre, Loso)'; Togo part is mostly Kabye."
+Tem,BEN,waf.tem,1,medium,
+Tem,GHA,waf.tem,1,medium,
+Teso,UGA,nsa.teso,1,high,
+Teso,KEN,nsa.teso,1,high,
+Teso,ETH,nsa.nyangatom,1,medium,
+Teso,SDS,nsa.toposa,1,medium,
+Tigrai,*,horn.tigrayan,1,high,
+Tigre,*,horn.tigre,1,high,
+Tikar,*,bnt.tikar,1,high,
+Tiv,NGA,waf.tiv,0.75,low,"'Tiv (incl. Ekoi, Boki, Jarawas)'."
+Tiv,NGA,waf.ekoi,0.1,low,"'Tiv (incl. Ekoi, Boki, Jarawas)'."
+Tiv,NGA,waf.boki,0.1,low,"'Tiv (incl. Ekoi, Boki, Jarawas)'."
+Tiv,NGA,waf.other_middle_belt,0.05,low,"'Tiv (incl. Ekoi, Boki, Jarawas)'."
+Tiv,CMR,waf.ekoi,0.6,low,Cameroon part is Ejagham and Bokyi.
+Tiv,CMR,waf.boki,0.4,low,Cameroon part is Ejagham and Bokyi.
+Togo tribes,*,waf.ghana_togo_mountain,1,high,
+Tonga,*,bnt.tonga_zambezi,1,high,
+Tsonga,ZAF,bnt.tsonga,1,high,
+Tsonga,ZWE,bnt.tsonga,1,high,
+Tsonga,SWZ,bnt.tsonga,1,high,
+Tsonga,MOZ,bnt.tsonga,0.6,low,
+Tsonga,MOZ,bnt.ronga,0.15,low,
+Tsonga,MOZ,bnt.tswa,0.15,low,
+Tsonga,MOZ,bnt.chopi,0.1,low,
+Tubu,*,nsa.toubou,1,high,
+Waboni,*,horn.aweer,1,high,Boni = Aweer.
+Wachokwe,*,bnt.chokwe,1,high,
+Wadjagga,*,bnt.chaga,1,high,
+Wafipa,TZA,bnt.fipa,1,high,
+Wafipa,ZMB,bnt.mambwe,0.5,low,Zambian part is Mambwe-Lungu.
+Wafipa,ZMB,bnt.lungu,0.5,low,Zambian part is Mambwe-Lungu.
+Wafipa,MWI,bnt.other_east_central,1,low,Border fragment.
+Wagogo,*,bnt.gogo,1,high,
+Wagosha,*,bnt.somali_bantu,1,high,Gosha = Somali Bantu.
+Wahehe,*,bnt.hehe,1,high,
+Wai,SLE,waf.kono,0.7,low,'Wai (incl. Kono)'.
+Wai,SLE,waf.vai,0.3,low,'Wai (incl. Kono)'.
+Wai,LBR,waf.vai,1,high,
+Wai,GIN,waf.kono,1,low,
+Wakinga,*,bnt.kinga,1,medium,
+Waluchazi,AGO,bnt.ngangela,0.7,low,"'Waluchazi (incl. Waluimbe, Wambundu)'."
+Waluchazi,AGO,bnt.luchazi,0.3,low,"'Waluchazi (incl. Waluimbe, Wambundu)'."
+Waluchazi,ZMB,bnt.luchazi,0.5,low,
+Waluchazi,ZMB,bnt.mbunda,0.5,low,
+Wanyamwezi,*,bnt.sukuma,0.75,medium,'Wanyamwezi (incl. Wasukuma)'; split by approximate population.
+Wanyamwezi,*,bnt.nyamwezi,0.25,medium,'Wanyamwezi (incl. Wasukuma)'; split by approximate population.
+Wanyaneka,*,bnt.nyaneka,1,high,
+Wanyaturu,*,bnt.nyaturu,1,high,
+Wanyika,KEN,bnt.mijikenda.unspecified,1,medium,'Wanyika' = Mijikenda.
+Wanyika,TZA,bnt.mijikenda.digo,1,medium,
+Wapare,*,bnt.pare,1,high,
+Wapokomo,*,bnt.pokomo,1,high,
+Wasagara,*,bnt.sagara,1,high,
+Washambala,*,bnt.shambaa,1,high,
+Wateita,*,bnt.taita,1,high,
+Wayao,*,bnt.yao,1,high,
+Wayeye,*,bnt.yeyi,1,high,
+Wazaramo,*,bnt.zaramo,1,high,
+Wolof,*,waf.wolof,1,high,
+Xosa,*,bnt.xhosa,1,high,
+Yoruba,*,waf.yoruba,1,high,
+Zagawa,*,nsa.zaghawa,1,high,
+Zulus,*,bnt.zulu,1,high,
+For,*,nsa.fur,1,high,

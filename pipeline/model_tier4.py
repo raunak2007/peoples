@@ -70,6 +70,19 @@ def epr_targets() -> dict[str, dict[str, float]]:
     return {k: dict(v) for k, v in out.items()}
 
 
+def national_targets(iso3: str) -> dict[str, float]:
+    """National shares: sources/<ISO3>/national_targets.csv (census totals) if present, else EPR 2021.
+
+    CSV columns: group_id, share (fractions of the national population; may sum to < 1, the rest
+    keeps the homeland-map composition), source, year.
+    """
+    f = ROOT / "sources" / iso3.upper() / "national_targets.csv"
+    if f.exists():
+        d = pd.read_csv(f, dtype={"group_id": str})
+        return d.groupby("group_id")["share"].sum().to_dict()
+    return epr_targets().get(iso3.upper(), {})
+
+
 def polygon_mix(row, iso3: str, xw, unmapped: set) -> dict[str, float]:
     names = [n for n in (row.G1SHORTNAM, row.G2SHORTNAM, row.G3SHORTNAM) if isinstance(n, str) and n.strip()]
     mix: dict[str, float] = defaultdict(float)
@@ -206,7 +219,9 @@ def model_country(iso3: str, targets: dict[str, float] | None = None) -> Adapter
         greg_comp[FALLBACK_GROUP] = 1.0
     tot = sum(greg_comp.values())
     greg_comp = {g: v / tot for g, v in greg_comp.items()}
-    targets = dict(targets if targets is not None else epr_targets().get(iso3, {}))
+    if targets is None:
+        targets = national_targets(iso3)
+    targets = dict(targets)
     groups = sorted(set(greg_comp) | set(targets))
     gi = {g: i for i, g in enumerate(groups)}
     nat = np.array([greg_comp.get(g, 0.0) for g in groups])

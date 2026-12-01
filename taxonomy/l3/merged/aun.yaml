@@ -1,0 +1,3463 @@
+# L3/L4 staging nodes for 'aun' (taxonomy seeding, milestone 2).
+# 241 nodes, 241 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/aun.yaml
+- id: aun.amis
+  name: Amis
+  level: 3
+  parent: aun.formosan
+  endonym: Pangcah
+  alt_names:
+  - Pangcah
+  - Ami
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.atayal
+  name: Atayal
+  level: 3
+  parent: aun.formosan
+  endonym: Tayal
+  alt_names:
+  - Tayal
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.paiwan
+  name: Paiwan
+  level: 3
+  parent: aun.formosan
+  endonym: Payuan
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.bunun
+  name: Bunun
+  level: 3
+  parent: aun.formosan
+  endonym: Bunun
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.truku
+  name: Truku
+  level: 3
+  parent: aun.formosan
+  endonym: Truku
+  alt_names:
+  - Taroko
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.puyuma
+  name: Puyuma
+  level: 3
+  parent: aun.formosan
+  endonym: Pinuyumayan
+  alt_names:
+  - Pinuyumayan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.rukai
+  name: Rukai
+  level: 3
+  parent: aun.formosan
+  endonym: Drekay
+  alt_names:
+  - Drekay
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.seediq
+  name: Seediq
+  level: 3
+  parent: aun.formosan
+  endonym: Seediq
+  alt_names:
+  - Sediq
+  - Sejiq
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.saisiyat
+  name: Saisiyat
+  level: 3
+  parent: aun.formosan
+  endonym: SaySiyat
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.tsou
+  name: Tsou
+  level: 3
+  parent: aun.formosan
+  endonym: Cou
+  alt_names:
+  - Cou
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.tao
+  name: Tao
+  level: 3
+  parent: aun.formosan
+  endonym: Tao
+  alt_names:
+  - Yami
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.kavalan
+  name: Kavalan
+  level: 3
+  parent: aun.formosan
+  endonym: Kebalan
+  alt_names:
+  - Kebalan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.sakizaya
+  name: Sakizaya
+  level: 3
+  parent: aun.formosan
+  endonym: Sakizaya
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Taiwan's 16 officially recognised Indigenous peoples (Council of Indigenous Peoples register).
+- id: aun.formosan_unspecified
+  name: Taiwanese Indigenous, people not declared
+  level: 3
+  parent: aun.formosan
+  endonym: null
+  alt_names:
+  - Kaoshan (unspecified)
+  - Indigenous/Aboriginal Taiwanese (EPR)
+  - 尚未申報
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Registered Indigenous people with no people declared (rule 7).
+- id: aun.other_formosan
+  name: Other Taiwanese Indigenous
+  level: 3
+  parent: aun.formosan
+  endonym: null
+  alt_names:
+  - Thao
+  - Hla'alua
+  - Kanakanavu
+  - Pingpu
+  - Siraya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Recognised peoples under 1,000 (Thao, Hla'alua, Kanakanavu) and unrecognised Plains (Pingpu) peoples (R12).
+- id: aun.tagalog
+  name: Tagalog
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Tagalog
+  alt_names:
+  - Katagalugan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.cebuano
+  name: Cebuano
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Sugbuanon
+  alt_names:
+  - Sugbuanon
+  - Sebwano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.bisaya
+  name: Bisaya, unspecified (Philippines)
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Bisaya
+  alt_names:
+  - Binisaya
+  - Visayan
+  - Bisaya/Binisaya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R17: the PSA''s ''Bisaya/Binisaya'' answer overlaps Cebuano, Boholano and other Visayan groups; kept as an explicit
+    unspecified leaf, never split by sibling shares.'
+- id: aun.ilocano
+  name: Ilocano
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Ilokano
+  alt_names:
+  - Iloko
+  - Ilokano
+  - Ilocans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.hiligaynon
+  name: Hiligaynon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Hiligaynon
+  alt_names:
+  - Ilonggo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.bikol
+  name: Bikol
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Bikolano
+  alt_names:
+  - Bicolano
+  - Bikolano
+  - Bicol
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.waray
+  name: Waray
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Waray
+  alt_names:
+  - Waray-Waray
+  - Samareño
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kapampangan
+  name: Kapampangan
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Kapampangan
+  alt_names:
+  - Pampangan
+  - Pampango
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.pangasinan
+  name: Pangasinan
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Pangasinan
+  alt_names:
+  - Pangasinense
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.boholano
+  name: Boholano
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Bol-anon
+  alt_names:
+  - Bol-anon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.masbateno
+  name: Masbateño
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Masbateño
+  alt_names:
+  - Masbatenyo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.aklanon
+  name: Aklanon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Akeanon
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.karay_a
+  name: Karay-a
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Kinaray-a
+  alt_names:
+  - Kinaray-a
+  - Hamtikanon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.capiznon
+  name: Capiznon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Capiznon
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.surigaonon
+  name: Surigaonon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Surigaonon
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.zamboangueno
+  name: Zamboangueño
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Zamboangueño
+  alt_names:
+  - Chavacano
+  - Chabacano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.ibanag
+  name: Ibanag
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Ibanag
+  alt_names:
+  - Ibanag (Kagayan)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.ivatan
+  name: Ivatan
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Ivatan
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.cuyonon
+  name: Cuyonon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Cuyonon
+  alt_names:
+  - Kuyonon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.romblomanon
+  name: Romblomanon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Romblomanon
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sambal
+  name: Sambal
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Sambal
+  alt_names:
+  - Zambal
+  - Zambales
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.butuanon
+  name: Butuanon
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Butuanon
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.maranao
+  name: Maranao
+  level: 3
+  parent: aun.moro
+  endonym: Mëranaw
+  alt_names:
+  - Lanao (Maronao)
+  - Meranao
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.maguindanao
+  name: Maguindanao
+  level: 3
+  parent: aun.moro
+  endonym: Magindanaw
+  alt_names:
+  - Magindanao
+  - Maguindanaon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tausug
+  name: Tausug
+  level: 3
+  parent: aun.moro
+  endonym: Tau Sūg
+  alt_names:
+  - Suluk
+  - Joloano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Same node in the Philippines and Sabah (Suluk).
+- id: aun.yakan
+  name: Yakan
+  level: 3
+  parent: aun.moro
+  endonym: Yakan
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sama_bajau
+  name: Sama-Bajau
+  level: 3
+  parent: aun.moro
+  endonym: Sama
+  alt_names:
+  - Bajau
+  - Badjao
+  - Samal
+  - Sama
+  - Bajo
+  - Sulu-Samal
+  - Orang Laut (Bajau)
+  - Jama Mapun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One node in the Philippines, Malaysia (Sabah 'Bajau') and Indonesia ('Bajo'), rule 5.
+- id: aun.iranun
+  name: Iranun
+  level: 3
+  parent: aun.moro
+  endonym: Iranun
+  alt_names:
+  - Illanun
+  - Ilanun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kankanaey
+  name: Kankanaey
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Kankanaey
+  alt_names:
+  - Kankanai
+  - Kankana-ey
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.ibaloi
+  name: Ibaloi
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Ibaloi
+  alt_names:
+  - Nabaloi
+  - Inibaloi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.ifugao
+  name: Ifugao
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Ifugao
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.bontoc
+  name: Bontoc
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Bontok
+  alt_names:
+  - Bontok
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.kalinga
+  name: Kalinga
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Kalinga
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.isnag
+  name: Isnag
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Isnag
+  alt_names:
+  - Apayao
+  - Apayo
+  - Isneg
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.tingguian
+  name: Itneg
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Itneg
+  alt_names:
+  - Tinggian
+  - Tingguian
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.kalanguya
+  name: Kalanguya
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Kalanguya
+  alt_names:
+  - Ikalahan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.bugkalot
+  name: Bugkalot
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Bugkalot
+  alt_names:
+  - Ilongot
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.gaddang
+  name: Gaddang
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Gaddang
+  alt_names:
+  - Gaddangs
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.aeta
+  name: Aeta
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Ayta
+  alt_names:
+  - Ayta
+  - Agta
+  - Dumagat
+  - Aeta and Battaks
+  - Negrito (Luzon)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (groups.yaml): Philippine Negrito peoples placed here. Ayta, Agta and Dumagat combined because PSA lists
+    overlap.'
+- id: aun.ati
+  name: Ati
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Ati
+  alt_names:
+  - Ati (Panay)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Negrito people of Panay and Negros (see Aeta).
+- id: aun.mamanwa
+  name: Mamanwa
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Mamanwa
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Negrito people of Mindanao (see Aeta).
+- id: aun.mangyan
+  name: Mangyan
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Mangyan
+  alt_names:
+  - Iraya
+  - Alangan
+  - Hanunuo
+  - Buhid
+  - Tadyawan
+  - Tawbuid
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.palawan
+  name: Palaw'an
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Palaw'an
+  alt_names:
+  - Palawano
+  - Palawan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.tagbanwa
+  name: Tagbanwa
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Tagbanwa
+  alt_names:
+  - Tagbanuwa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.manobo
+  name: Manobo
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Manobo
+  alt_names:
+  - Ata Manobo
+  - Ata
+  - Mangguangan
+  - Obo Manobo
+  - Dulangan Manobo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list). Manobo sub-groups are not split without a count.
+- id: aun.blaan
+  name: B'laan
+  level: 3
+  parent: aun.philippine_highland
+  endonym: B'laan
+  alt_names:
+  - Bilaan
+  - Blaan
+  - Tagakaulo
+  - Tagakoolo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.tboli
+  name: T'boli
+  level: 3
+  parent: aun.philippine_highland
+  endonym: T'boli
+  alt_names:
+  - Tagabili
+  - Tiboli
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.teduray
+  name: Teduray
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Teduray
+  alt_names:
+  - Tiruray
+  - Tirurai
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.subanen
+  name: Subanen
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Subanen
+  alt_names:
+  - Subanon
+  - Subanun
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.mandaya
+  name: Mandaya
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Mandaya
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.mansaka
+  name: Mansaka
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Mansaka
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.kalagan
+  name: Kalagan
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Kalagan
+  alt_names:
+  - Kagan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.bagobo
+  name: Bagobo
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Bagobo
+  alt_names:
+  - Tagabawa
+  - Giangan
+  - Klata
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.higaonon
+  name: Higaonon
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Higaonon
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.talaandig
+  name: Talaandig
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Talaandig
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.bukidnon
+  name: Bukidnon
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Bukidnon
+  alt_names:
+  - Binukid
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Philippine Indigenous Cultural Community (PSA 2020 ethnicity list).
+- id: aun.other_philippine_highland
+  name: Other Philippine Indigenous peoples
+  level: 3
+  parent: aun.philippine_highland
+  endonym: null
+  alt_names:
+  - Batak (Palawan)
+  - Isinai
+  - Tagbanua
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Indigenous Cultural Communities below the leaf threshold (R12).
+- id: aun.malay
+  name: Malay
+  level: 3
+  parent: aun.malayic
+  endonym: Melayu
+  alt_names:
+  - Melayu
+  - Malays
+  - Malays of Malaya
+  - Pattani Malay
+  - Malay Muslims (Thailand)
+  - Brunei Malay
+  - Chvea
+  - Cape Malay (where counted)
+  - Sri Lankan Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One node for Malays of Malaysia, Indonesia, Brunei, Singapore, southern Thailand, Cambodia (Chvea) and Sri Lanka
+    (rule 5). Indonesian Melayu sub-groups (Deli, Riau, Jambi…) are not split.
+- id: aun.minangkabau
+  name: Minangkabau
+  level: 3
+  parent: aun.malayic
+  endonym: Urang Minang
+  alt_names:
+  - Minang
+  - Minangkabaus
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.banjar
+  name: Banjar
+  level: 3
+  parent: aun.malayic
+  endonym: Urang Banjar
+  alt_names:
+  - Banjarese
+  - Banjarese Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.betawi
+  name: Betawi
+  level: 3
+  parent: aun.malayic
+  endonym: Orang Betawi
+  alt_names:
+  - Batavian
+  - Djakartans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.palembang
+  name: Palembang
+  level: 3
+  parent: aun.malayic
+  endonym: Wong Palembang
+  alt_names:
+  - Palembangese
+  - Musi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: BPS 'Palembang' and Musi Malay.
+- id: aun.kerinci
+  name: Kerinci
+  level: 3
+  parent: aun.malayic
+  endonym: Uhang Kincai
+  alt_names:
+  - Kerinchi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kutai
+  name: Kutai
+  level: 3
+  parent: aun.malayic
+  endonym: Urang Kutai
+  alt_names:
+  - Kutai Malay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kedayan
+  name: Kedayan
+  level: 3
+  parent: aun.malayic
+  endonym: Kedayan
+  alt_names:
+  - Kadayans (Kedayans)
+  - Kadayan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brunei puak jati; Sarawak and Sabah.
+- id: aun.orang_asli
+  name: Orang Asli
+  level: 3
+  parent: aun.malayic
+  endonym: Orang Asli
+  alt_names:
+  - Semang
+  - Semangs
+  - Senoi
+  - Jakun
+  - Temuan
+  - Proto-Malay
+  - Mani (Thailand)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (groups.yaml): Malaysia counts Orang Asli as one category spanning Negrito (Semang), Senoi and Proto-Malay
+    peoples; not split (rule 8).'
+- id: aun.orang_rimba
+  name: Orang Rimba
+  level: 3
+  parent: aun.malayic
+  endonym: Orang Rimba
+  alt_names:
+  - Kubu
+  - Suku Anak Dalam
+  - Kubu and Akits
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sakai
+  name: Sakai
+  level: 3
+  parent: aun.malayic
+  endonym: Batin
+  alt_names:
+  - Batins (Sakai)
+  - Batin
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Riau Sakai (not the Malaysian exonym for Orang Asli).
+- id: aun.other_malayic
+  name: Other Malayic
+  level: 3
+  parent: aun.malayic
+  endonym: null
+  alt_names:
+  - Akit
+  - Talang Mamak
+  - Orang Laut
+  - Duano
+  - Orang Lom
+  - Benua
+  - Utan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malayic-speaking groups below the leaf threshold (R12).
+- id: aun.javanese
+  name: Javanese
+  level: 3
+  parent: aun.java_bali
+  endonym: Wong Jawa
+  alt_names:
+  - Jawa
+  - Javanen
+  - Javanese Surinamese
+  - Tenggerese (where not split)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Same node in Indonesia, Suriname, Malaysia and New Caledonia (rule 5).
+- id: aun.sundanese
+  name: Sundanese
+  level: 3
+  parent: aun.java_bali
+  endonym: Urang Sunda
+  alt_names:
+  - Sunda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.madurese
+  name: Madurese
+  level: 3
+  parent: aun.java_bali
+  endonym: Oréng Madhurâ
+  alt_names:
+  - Madura
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.balinese
+  name: Balinese
+  level: 3
+  parent: aun.java_bali
+  endonym: Anak Bali
+  alt_names:
+  - Bali
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sasak
+  name: Sasak
+  level: 3
+  parent: aun.java_bali
+  endonym: Sasak
+  alt_names:
+  - Sasaks and Bodhas
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.bantenese
+  name: Bantenese
+  level: 3
+  parent: aun.java_bali
+  endonym: Urang Banten
+  alt_names:
+  - Banten
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: BPS 2010 category 'Banten'.
+- id: aun.cirebonese
+  name: Cirebonese
+  level: 3
+  parent: aun.java_bali
+  endonym: Wong Cirebon
+  alt_names:
+  - Cirebon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: BPS 2010 category 'Cirebon'.
+- id: aun.osing
+  name: Osing
+  level: 3
+  parent: aun.java_bali
+  endonym: Using
+  alt_names:
+  - Using
+  - Blambangan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tengger
+  name: Tengger
+  level: 3
+  parent: aun.java_bali
+  endonym: Wong Tengger
+  alt_names:
+  - Tenggerese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.badui
+  name: Baduy
+  level: 3
+  parent: aun.java_bali
+  endonym: Urang Kanekes
+  alt_names:
+  - Badui
+  - Kanekes
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.bawean
+  name: Bawean
+  level: 3
+  parent: aun.java_bali
+  endonym: Bawean
+  alt_names:
+  - Boyanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Singapore census 'Boyanese'.
+- id: aun.samawa
+  name: Sumbawan
+  level: 3
+  parent: aun.java_bali
+  endonym: Tau Samawa
+  alt_names:
+  - Samawa
+  - Sumbawanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bali-Sasak-Sumbawa language subgroup.
+- id: aun.acehnese
+  name: Acehnese
+  level: 3
+  parent: aun.sumatra
+  endonym: Ureuëng Acèh
+  alt_names:
+  - Achinese
+  - Aceh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chamic language; placed under Sumatra by homeland.
+- id: aun.gayo
+  name: Gayo
+  level: 3
+  parent: aun.sumatra
+  endonym: Urang Gayo
+  alt_names:
+  - Gayos
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.alas
+  name: Alas
+  level: 3
+  parent: aun.sumatra
+  endonym: Kalak Alas
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.batak_toba
+  name: Toba Batak
+  level: 3
+  parent: aun.sumatra
+  endonym: Halak Batak Toba
+  alt_names:
+  - Batak Toba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.karo
+  name: Karo
+  level: 3
+  parent: aun.sumatra
+  endonym: Kalak Karo
+  alt_names:
+  - Batak Karo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Many Karo reject the Batak label; kept as its own L3. Not the Karo of Ethiopia (horn.karo).
+- id: aun.mandailing
+  name: Mandailing
+  level: 3
+  parent: aun.sumatra
+  endonym: Halak Mandailing
+  alt_names:
+  - Batak Mandailing
+  - Mandailing-Angkola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Often reject the Batak label; kept as its own L3.
+- id: aun.angkola
+  name: Angkola
+  level: 3
+  parent: aun.sumatra
+  endonym: Halak Angkola
+  alt_names:
+  - Batak Angkola
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.simalungun
+  name: Simalungun
+  level: 3
+  parent: aun.sumatra
+  endonym: Halak Simalungun
+  alt_names:
+  - Batak Simalungun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.pakpak
+  name: Pakpak
+  level: 3
+  parent: aun.sumatra
+  endonym: Pakpak
+  alt_names:
+  - Dairi
+  - Batak Pakpak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.batak_unspecified
+  name: Batak, unspecified
+  level: 3
+  parent: aun.sumatra
+  endonym: Batak
+  alt_names:
+  - Batak
+  - Bataks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: BPS 'Batak' with no sub-group (rule 7).
+- id: aun.nias
+  name: Nias
+  level: 3
+  parent: aun.sumatra
+  endonym: Ono Niha
+  alt_names:
+  - Niassans
+  - Ono Niha
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.mentawai
+  name: Mentawai
+  level: 3
+  parent: aun.sumatra
+  endonym: Mentawai
+  alt_names:
+  - Mentawei
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.simeulue
+  name: Simeulue
+  level: 3
+  parent: aun.sumatra
+  endonym: Simeulue
+  alt_names:
+  - Simalur
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.enggano
+  name: Enggano
+  level: 3
+  parent: aun.sumatra
+  endonym: Enggano
+  alt_names:
+  - Engganese
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.lampung
+  name: Lampung
+  level: 3
+  parent: aun.sumatra
+  endonym: Ulun Lampung
+  alt_names:
+  - Lampongs
+  - Abung
+  - Pubian
+  - Pesisir
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.komering
+  name: Komering
+  level: 3
+  parent: aun.sumatra
+  endonym: Komering
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lampungic group of South Sumatra.
+- id: aun.rejang
+  name: Rejang
+  level: 3
+  parent: aun.sumatra
+  endonym: Tun Jang
+  alt_names:
+  - Redjang
+  - Redjang-Lebongs
+  - Rejang-Lebong
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.serawai
+  name: Serawai
+  level: 3
+  parent: aun.sumatra
+  endonym: Serawai
+  alt_names:
+  - Semendo
+  - Pasemah
+  - Besemah
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: South Sumatran Malayic highland groups (Serawai, Pasemah/Besemah, Semendo) as BPS groups them.
+- id: aun.other_sumatra
+  name: Other Sumatran
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names:
+  - Lubu
+  - Ogan
+  - Lembak
+  - Ampat Lawang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sumatran groups below the leaf threshold (R12).
+- id: aun.dayak_unspecified
+  name: Dayak, unspecified
+  level: 3
+  parent: aun.borneo
+  endonym: Dayak
+  alt_names:
+  - Dayak
+  - Dayaks
+  - Dyak
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: BPS 'Dayak' and EPR 'Dayaks' with no sub-group (rule 7).
+- id: aun.ngaju
+  name: Ngaju
+  level: 3
+  parent: aun.borneo
+  endonym: Dayak Ngaju
+  alt_names:
+  - Dayak Ngaju
+  - Ngadju
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
+- id: aun.ot_danum
+  name: Ot Danum
+  level: 3
+  parent: aun.borneo
+  endonym: Dohoi
+  alt_names:
+  - Dayak Ot Danum
+  - Otdanum
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
+- id: aun.kanayatn
+  name: Kanayatn
+  level: 3
+  parent: aun.borneo
+  endonym: Dayak Kanayatn
+  alt_names:
+  - Kendayan
+  - Land Dayak (Kalimantan)
+  - Klemantans
+  - Salako
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
+- id: aun.maanyan
+  name: Ma'anyan
+  level: 3
+  parent: aun.borneo
+  endonym: Dayak Maanyan
+  alt_names:
+  - Maanyan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
+- id: aun.bakumpai
+  name: Bakumpai
+  level: 3
+  parent: aun.borneo
+  endonym: Bakumpai
+  alt_names:
+  - Dayak Bakumpai
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
+- id: aun.benuaq
+  name: Benuaq
+  level: 3
+  parent: aun.borneo
+  endonym: Dayak Benuaq
+  alt_names:
+  - Dayak Benuaq
+  - Tunjung
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
+- id: aun.kayan
+  name: Kayan
+  level: 3
+  parent: aun.borneo
+  endonym: Kayan
+  alt_names:
+  - Kayans
+  - Bahau
+  - Dayak Kayan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Orang Ulu group of Sarawak and Kalimantan; Bahau included. Not the Kayan (Padaung) of Myanmar (tbu.kayan).
+- id: aun.kenyah
+  name: Kenyah
+  level: 3
+  parent: aun.borneo
+  endonym: Kenyah
+  alt_names:
+  - Kenyahs
+  - Dayak Kenyah
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Orang Ulu group of Sarawak and Kalimantan.
+- id: aun.punan
+  name: Punan and Penan
+  level: 3
+  parent: aun.borneo
+  endonym: Penan
+  alt_names:
+  - Penan
+  - Punan
+  - Punans, Beketans, Ukits and Basaps
+  - Bukitan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.iban
+  name: Iban
+  level: 3
+  parent: aun.borneo
+  endonym: Iban
+  alt_names:
+  - Ibans (Sea Dayaks)
+  - Sea Dayak
+  - Dayak Iban
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malaysia census 'Iban'; same node in Kalimantan and Brunei.
+- id: aun.bidayuh
+  name: Bidayuh
+  level: 3
+  parent: aun.borneo
+  endonym: Bidayuh
+  alt_names:
+  - Land Dayak
+  - Klemantans (Sarawak)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malaysia census 'Bidayuh'.
+- id: aun.melanau
+  name: Melanau
+  level: 3
+  parent: aun.borneo
+  endonym: A-Likou
+  alt_names:
+  - Melanaus
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malaysia census 'Melanau'.
+- id: aun.kadazan_dusun
+  name: Kadazan-Dusun
+  level: 3
+  parent: aun.borneo
+  endonym: Kadazandusun
+  alt_names:
+  - Kadazan
+  - Dusun
+  - Dusuns
+  - Kadazans (EPR)
+  - Rungus
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malaysia census 'Kadazan/Dusun'; Brunei Dusun.
+- id: aun.murut
+  name: Murut
+  level: 3
+  parent: aun.borneo
+  endonym: Murut
+  alt_names:
+  - Muruts and Kelabits
+  - Tagal
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Malaysia census 'Murut'.
+- id: aun.lun_bawang
+  name: Lun Bawang
+  level: 3
+  parent: aun.borneo
+  endonym: Lun Bawang
+  alt_names:
+  - Lundayeh
+  - Lun Dayeh
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tidung
+  name: Tidung
+  level: 3
+  parent: aun.borneo
+  endonym: Tidung
+  alt_names:
+  - Tidong
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.other_borneo
+  name: Other Bornean
+  level: 3
+  parent: aun.borneo
+  endonym: null
+  alt_names:
+  - Kelabit
+  - Bisaya (Borneo)
+  - Tutong
+  - Belait
+  - Other Sabah Bumiputera
+  - Other Sarawak Bumiputera
+  - Orang Sungai
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bornean groups below the leaf threshold, and Malaysia's 'Other Bumiputera' residuals for Sabah and Sarawak.
+- id: aun.bugis
+  name: Bugis
+  level: 3
+  parent: aun.sulawesi
+  endonym: To Ugi'
+  alt_names:
+  - Buginese
+  - Ugi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.makassarese
+  name: Makassarese
+  level: 3
+  parent: aun.sulawesi
+  endonym: Tu Mangkasara'
+  alt_names:
+  - Makassar
+  - Mangkasara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.toraja
+  name: Toraja
+  level: 3
+  parent: aun.sulawesi
+  endonym: To Raja
+  alt_names:
+  - Sadang
+  - Toraja Sa'dan
+  - Torajan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.mamasa
+  name: Mamasa
+  level: 3
+  parent: aun.sulawesi
+  endonym: Mamasa
+  alt_names:
+  - Toraja Mamasa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.massenrempulu
+  name: Massenrempulu
+  level: 3
+  parent: aun.sulawesi
+  endonym: Massenrempulu
+  alt_names:
+  - Duri
+  - Enrekang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.mandar
+  name: Mandar
+  level: 3
+  parent: aun.sulawesi
+  endonym: Mandar
+  alt_names:
+  - Mandars
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.selayar
+  name: Selayar
+  level: 3
+  parent: aun.sulawesi
+  endonym: Selayar
+  alt_names:
+  - Saleier
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.minahasa
+  name: Minahasa
+  level: 3
+  parent: aun.sulawesi
+  endonym: Minahasa
+  alt_names:
+  - Minahasan
+  - Manadonese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.mongondow
+  name: Mongondow
+  level: 3
+  parent: aun.sulawesi
+  endonym: Mongondow
+  alt_names:
+  - Bolaang Mongondow
+  - Bolaang-Mongondou
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.gorontalo
+  name: Gorontalo
+  level: 3
+  parent: aun.sulawesi
+  endonym: Hulondhalo
+  alt_names:
+  - Gorontalos
+  - Gorontaloan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sangir
+  name: Sangirese
+  level: 3
+  parent: aun.sulawesi
+  endonym: Sangihe
+  alt_names:
+  - Sangir
+  - Sangil
+  - Sangihe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Also in Mindanao (Sangil).
+- id: aun.talaud
+  name: Talaud
+  level: 3
+  parent: aun.sulawesi
+  endonym: Talaud
+  alt_names:
+  - Talaudese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kaili
+  name: Kaili
+  level: 3
+  parent: aun.sulawesi
+  endonym: To Kaili
+  alt_names:
+  - Palu
+  - Kulawi
+  - Koro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.pamona
+  name: Pamona
+  level: 3
+  parent: aun.sulawesi
+  endonym: Pamona
+  alt_names:
+  - Poso
+  - Bare'e
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tolaki
+  name: Tolaki
+  level: 3
+  parent: aun.sulawesi
+  endonym: Tolaki
+  alt_names:
+  - Laki
+  - Laki (Tolaki)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.moronene
+  name: Moronene
+  level: 3
+  parent: aun.sulawesi
+  endonym: Moronene
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.muna
+  name: Muna
+  level: 3
+  parent: aun.sulawesi
+  endonym: Wuna
+  alt_names:
+  - Wuna
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.buton
+  name: Butonese
+  level: 3
+  parent: aun.sulawesi
+  endonym: Wolio
+  alt_names:
+  - Buton
+  - Butung
+  - Wolio
+  - Cia-Cia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.mori
+  name: Mori
+  level: 3
+  parent: aun.sulawesi
+  endonym: Mori
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.bungku
+  name: Bungku
+  level: 3
+  parent: aun.sulawesi
+  endonym: Bungku
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.banggai
+  name: Banggai
+  level: 3
+  parent: aun.sulawesi
+  endonym: Banggai
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.saluan
+  name: Saluan
+  level: 3
+  parent: aun.sulawesi
+  endonym: Saluan
+  alt_names:
+  - Loinang
+  - Loinangs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tomini
+  name: Tomini
+  level: 3
+  parent: aun.sulawesi
+  endonym: Tomini
+  alt_names:
+  - Tominis
+  - Lauje
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.other_sulawesi
+  name: Other Sulawesi
+  level: 3
+  parent: aun.sulawesi
+  endonym: null
+  alt_names:
+  - Toala
+  - Balantak
+  - Bajo (Sulawesi, if not Sama-Bajau)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sulawesi groups below the leaf threshold (R12).
+- id: aun.bima
+  name: Bimanese
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Dou Mbojo
+  alt_names:
+  - Bima
+  - Mbojo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sumba
+  name: Sumbanese
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Tau Humba
+  alt_names:
+  - Sumba
+  - Sumbanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.manggarai
+  name: Manggarai
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Ata Manggarai
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.ngada
+  name: Ngada
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Ngada
+  alt_names:
+  - Nage
+  - Nageh
+  - Keo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.lio
+  name: Lio
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Ata Lio
+  alt_names:
+  - Ende-Lio
+  - Ende
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sikka
+  name: Sikka
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Ata Sikka
+  alt_names:
+  - Sika
+  - Krowe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.lamaholot
+  name: Lamaholot
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Lamaholot
+  alt_names:
+  - Solor
+  - Solorese
+  - Larantuka
+  - Laruntuks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.atoni
+  name: Atoni
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Atoin Meto
+  alt_names:
+  - Dawan
+  - Atonis
+  - Baikeno
+  - Meto
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Same node for West Timor Dawan and Timor-Leste Baikeno.
+- id: aun.tetum
+  name: Tetum
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Tetun
+  alt_names:
+  - Tetun
+  - Tetum (Belu)
+  - Tetun Prasa
+  - Tetun Terik
+  - Belu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language). Tetun Prasa and Tetun Terik not split.'
+- id: aun.rote
+  name: Rotenese
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Hataholi Rote
+  alt_names:
+  - Rote
+  - Roti
+  - Rotinese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sabu
+  name: Savunese
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Do Hawu
+  alt_names:
+  - Sabu
+  - Savu
+  - Hawu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kemak
+  name: Kemak
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Kemak
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.mambai
+  name: Mambai
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Mambae
+  alt_names:
+  - Mambae
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.tokodede
+  name: Tokodede
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Tokodede
+  alt_names:
+  - Tokode
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.galoli
+  name: Galoli
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Galolen
+  alt_names:
+  - Galolen
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.waimaa
+  name: Waima'a
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Waima'a
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.naueti
+  name: Naueti
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Naueti
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.idalaka
+  name: Idalaka
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Idalaka
+  alt_names:
+  - Idate
+  - Lakalei
+  - Isni
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Timor-Leste census mother-tongue group (basis: language).'
+- id: aun.ambonese
+  name: Ambonese
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Orang Ambon
+  alt_names:
+  - Amboinese
+  - Moluccan (Netherlands)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Includes Moluccans in the Netherlands.
+- id: aun.seram
+  name: Seram Islanders
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: null
+  alt_names:
+  - Seran Islanders
+  - Alune
+  - Wemale
+  - Nuaulu
+  - Manusela
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kei
+  name: Kei
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Evav
+  alt_names:
+  - Kai
+  - Kai (and Bandanese)
+  - Evav
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tanimbar
+  name: Tanimbarese
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: null
+  alt_names:
+  - Tanimbar Islanders
+  - Yamdena
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.aru
+  name: Aru Islanders
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: null
+  alt_names:
+  - Aru
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.buru
+  name: Buru
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Gebfuka
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.sula
+  name: Sula
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: Sula
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.other_eastern_indonesia
+  name: Other Nusa Tenggara and Maluku
+  level: 3
+  parent: aun.eastern_indonesia
+  endonym: null
+  alt_names:
+  - Helong
+  - Kupangs
+  - Kisar
+  - Babar
+  - Wetar
+  - Leti
+  - Bacan
+  - Maba (Halmahera)
+  - Midiki
+  - Kairui
+  - Habun
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).
+- id: aun.cham
+  name: Cham
+  level: 3
+  parent: aun.chamic
+  endonym: Urang Campa
+  alt_names:
+  - Chăm
+  - Cham and Malays (EPR)
+  - Khmer Islam
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Viet Nam census 'Chăm'; Cambodian Cham.
+- id: aun.jarai
+  name: Jarai
+  level: 3
+  parent: aun.chamic
+  endonym: Jarai
+  alt_names:
+  - Gia Rai
+  - Gia-rai
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Viet Nam census 'Gia Rai'.
+- id: aun.rade
+  name: Rade
+  level: 3
+  parent: aun.chamic
+  endonym: Êđê
+  alt_names:
+  - Ê Đê
+  - Ede
+  - Rhade
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Viet Nam census 'Ê Đê'.
+- id: aun.raglai
+  name: Raglai
+  level: 3
+  parent: aun.chamic
+  endonym: Ra Glai
+  alt_names:
+  - Ra Glai
+  - Roglai
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Viet Nam census 'Ra Glai'.
+- id: aun.churu
+  name: Chu Ru
+  level: 3
+  parent: aun.chamic
+  endonym: Chu Ru
+  alt_names:
+  - Churu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Viet Nam census 'Chu Ru'.
+- id: aun.moken
+  name: Moken
+  level: 3
+  parent: aun.chamic
+  endonym: Moken
+  alt_names:
+  - Selung
+  - Salone
+  - Moklen
+  - Urak Lawoi (where not split)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.merina
+  name: Merina
+  level: 3
+  parent: aun.malagasy
+  endonym: Merina
+  alt_names:
+  - Highlanders (EPR, part)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.betsileo
+  name: Betsileo
+  level: 3
+  parent: aun.malagasy
+  endonym: Betsileo
+  alt_names:
+  - Highlanders (EPR, part)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.betsimisaraka
+  name: Betsimisaraka
+  level: 3
+  parent: aun.malagasy
+  endonym: Betsimisaraka
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.tsimihety
+  name: Tsimihety
+  level: 3
+  parent: aun.malagasy
+  endonym: Tsimihety
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.sakalava
+  name: Sakalava
+  level: 3
+  parent: aun.malagasy
+  endonym: Sakalava
+  alt_names:
+  - Vezo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antaisaka
+  name: Antaisaka
+  level: 3
+  parent: aun.malagasy
+  endonym: Antesaka
+  alt_names:
+  - Antesaka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antandroy
+  name: Antandroy
+  level: 3
+  parent: aun.malagasy
+  endonym: Antandroy
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.tanala
+  name: Tanala
+  level: 3
+  parent: aun.malagasy
+  endonym: Tanala
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antaimoro
+  name: Antaimoro
+  level: 3
+  parent: aun.malagasy
+  endonym: Antemoro
+  alt_names:
+  - Antemoro
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.bara
+  name: Bara
+  level: 3
+  parent: aun.malagasy
+  endonym: Bara
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antanosy
+  name: Antanosy
+  level: 3
+  parent: aun.malagasy
+  endonym: Antanosy
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.sihanaka
+  name: Sihanaka
+  level: 3
+  parent: aun.malagasy
+  endonym: Sihanaka
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.mahafaly
+  name: Mahafaly
+  level: 3
+  parent: aun.malagasy
+  endonym: Mahafaly
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antaifasy
+  name: Antaifasy
+  level: 3
+  parent: aun.malagasy
+  endonym: Antefasy
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.makoa
+  name: Makoa
+  level: 3
+  parent: aun.malagasy
+  endonym: Makoa
+  alt_names:
+  - Makua (Madagascar)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.bezanozano
+  name: Bezanozano
+  level: 3
+  parent: aun.malagasy
+  endonym: Bezanozano
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antankarana
+  name: Antankarana
+  level: 3
+  parent: aun.malagasy
+  endonym: Antakarana
+  alt_names:
+  - Antakarana
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.antambahoaka
+  name: Antambahoaka
+  level: 3
+  parent: aun.malagasy
+  endonym: Antambahoaka
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Foko (L3 under the Malagasy L2; the L2 note suggested L4 under a Malagasy L3, but the L2 already plays that role).
+    One of Madagascar's 18 officially listed foko; no census has counted them since colonial times, so counts come from surveys
+    or estimates.
+- id: aun.malagasy_unspecified
+  name: Malagasy, foko unspecified
+  level: 3
+  parent: aun.malagasy
+  endonym: null
+  alt_names:
+  - Malagasy
+  - Malgache
+  - Côtiers (EPR, unsplit)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual.
+- id: aun.maori
+  name: Māori
+  level: 3
+  parent: aun.polynesian
+  endonym: Māori
+  alt_names:
+  - Maori
+  - Maoris
+  - New Zealand Māori
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Stats NZ 'Māori' ethnicity.
+- id: aun.samoan
+  name: Samoan
+  level: 3
+  parent: aun.polynesian
+  endonym: Sāmoa
+  alt_names:
+  - Samoans
+  - Tagata Sāmoa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tongan
+  name: Tongan
+  level: 3
+  parent: aun.polynesian
+  endonym: Tonga
+  alt_names:
+  - Tongans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.native_hawaiian
+  name: Native Hawaiian
+  level: 3
+  parent: aun.polynesian
+  endonym: Kānaka Maoli
+  alt_names:
+  - Kānaka ʻŌiwi
+  - Hawaiians
+  - Kanaka Maoli
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census 'Native Hawaiian'.
+- id: aun.tahitian
+  name: Tahitian
+  level: 3
+  parent: aun.polynesian
+  endonym: Mā'ohi
+  alt_names:
+  - Mā'ohi
+  - Maohi
+  - Tahitians
+  - Tahitienne (New Caledonia census)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.marquesan
+  name: Marquesan
+  level: 3
+  parent: aun.polynesian
+  endonym: Te Enata
+  alt_names:
+  - Marquesans
+  - Enana
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.cook_islands_maori
+  name: Cook Islands Māori
+  level: 3
+  parent: aun.polynesian
+  endonym: Kūki 'Āirani
+  alt_names:
+  - Cook Islanders
+  - Cook Islanders or Cook
+  - Rarotongan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.niuean
+  name: Niuean
+  level: 3
+  parent: aun.polynesian
+  endonym: Niue Fekai
+  alt_names:
+  - Niueans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tokelauan
+  name: Tokelauan
+  level: 3
+  parent: aun.polynesian
+  endonym: Tokelau
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.tuvaluan
+  name: Tuvaluan
+  level: 3
+  parent: aun.polynesian
+  endonym: Tuvalu
+  alt_names:
+  - Ellice Islander
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.wallisian
+  name: Wallisian
+  level: 3
+  parent: aun.polynesian
+  endonym: ʻUvea
+  alt_names:
+  - '''Uvean'
+  - Wallisienne (New Caledonia census)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.futunan
+  name: Futunan
+  level: 3
+  parent: aun.polynesian
+  endonym: Futuna
+  alt_names:
+  - Futunienne (New Caledonia census)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.rapa_nui
+  name: Rapa Nui
+  level: 3
+  parent: aun.polynesian
+  endonym: Rapa Nui
+  alt_names:
+  - Pascuense
+  - Easter Islander
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chile census 'Rapa Nui'.
+- id: aun.rotuman
+  name: Rotuman
+  level: 3
+  parent: aun.polynesian
+  endonym: Rotuma
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Fiji census 'Rotuman'.
+- id: aun.outlier_polynesian
+  name: Polynesian Outlier peoples
+  level: 3
+  parent: aun.polynesian
+  endonym: null
+  alt_names:
+  - Outliers (Polynesians of Melanesia)
+  - Polynesian (Solomon Islands census)
+  - Rennellese
+  - Bellonese
+  - Tikopia
+  - Kapingamarangi
+  - Nukuoro
+  - Fagauvea
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Solomon Islands and FSM census 'Polynesian' and the Polynesian outliers of Vanuatu and New Caledonia.
+- id: aun.other_polynesian
+  name: Other Polynesian
+  level: 3
+  parent: aun.polynesian
+  endonym: null
+  alt_names:
+  - Paumotu
+  - Mangarevan
+  - Austral Islander
+  - Polynesian nfd
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Polynesian groups below the leaf threshold (R12) and 'Other Polynesian' answers.
+- id: aun.chamorro
+  name: CHamoru
+  level: 3
+  parent: aun.micronesian
+  endonym: CHamoru
+  alt_names:
+  - Chamorro
+  - Chamorros
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.carolinian
+  name: Carolinian
+  level: 3
+  parent: aun.micronesian
+  endonym: Refaluwasch
+  alt_names:
+  - Refaluwasch
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CNMI census 'Carolinian'.
+- id: aun.chuukese
+  name: Chuukese
+  level: 3
+  parent: aun.micronesian
+  endonym: Chuuk
+  alt_names:
+  - Trukese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.pohnpeian
+  name: Pohnpeian
+  level: 3
+  parent: aun.micronesian
+  endonym: Pohnpei
+  alt_names:
+  - Ponapeans
+  - Ponapean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.kosraean
+  name: Kosraean
+  level: 3
+  parent: aun.micronesian
+  endonym: Kosrae
+  alt_names:
+  - Kusaieans
+  - Kusaiean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.yapese
+  name: Yapese
+  level: 3
+  parent: aun.micronesian
+  endonym: Waab
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.yap_outer_islander
+  name: Yap Outer Islander
+  level: 3
+  parent: aun.micronesian
+  endonym: null
+  alt_names:
+  - Ulithian
+  - Woleaian
+  - Satawalese
+  - Yap outer islands
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: FSM census 'Yap outer islands'.
+- id: aun.palauan
+  name: Palauan
+  level: 3
+  parent: aun.micronesian
+  endonym: Belau
+  alt_names:
+  - Belauan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.marshallese
+  name: Marshallese
+  level: 3
+  parent: aun.micronesian
+  endonym: Ri-Majeļ
+  alt_names:
+  - Marshall Islanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.i_kiribati
+  name: I-Kiribati
+  level: 3
+  parent: aun.micronesian
+  endonym: I-Kiribati
+  alt_names:
+  - Gilbertese
+  - Kiribati
+  - Micronesian (Solomon Islands census)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Includes Gilbertese resettled in the Solomon Islands.
+- id: aun.nauruan
+  name: Nauruan
+  level: 3
+  parent: aun.micronesian
+  endonym: Naoero
+  alt_names:
+  - Nauruans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: aun.other_micronesian
+  name: Other Micronesian
+  level: 3
+  parent: aun.micronesian
+  endonym: null
+  alt_names:
+  - Micronesian nfd
+  - Mortlockese
+  - Mokilese
+  - Pingelapese
+  - Banaban
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Micronesian groups below the leaf threshold (R12).
+- id: aun.filipino_unspecified
+  name: Filipino, unspecified
+  level: 3
+  parent: aun.nfs
+  endonym: Pilipino
+  alt_names:
+  - Filipino
+  - Pinoy
+  - Fil-Am (unspecified)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Diaspora answer 'Filipino' with no ethnic group; Philippine residents with no ethnicity reported.
+- id: aun.indonesian_unspecified
+  name: Indonesian, unspecified
+  level: 3
+  parent: aun.nfs
+  endonym: Orang Indonesia
+  alt_names:
+  - Indonesian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Diaspora answer 'Indonesian' with no ethnic group.
+- id: aun.pacific_islander_unspecified
+  name: Pacific Islander, unspecified
+  level: 3
+  parent: aun.nfs
+  endonym: null
+  alt_names:
+  - Other Pacific Islander
+  - Pacific Peoples nfd
+  - Pacific Islanders (EPR)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US/NZ/Australian answers naming no Pacific people; most are Polynesian or Micronesian.
+- id: aun.unspecified
+  name: Austronesian, unspecified
+  level: 3
+  parent: aun.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual for this L1.
+- id: aun.other
+  name: Other Austronesian
+  level: 3
+  parent: aun.nfs
+  endonym: null
+  alt_names:
+  - Urak Lawoi
+  - Utsul
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).

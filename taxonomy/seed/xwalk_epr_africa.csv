@@ -1,0 +1,560 @@
+iso3,epr_group,gwgroupid,group_id,share,confidence,note
+AGO,Ovimbundu-Ovambo,54005000,bnt.ovimbundu,0.94,medium,"Ovimbundu with the Kwanyama (Ovambo) of the south; split by approximate population (Ovimbundu ~37%, Ovambo ~2% of Angola)."
+AGO,Ovimbundu-Ovambo,54005000,bnt.ovambo,0.06,medium,"Ovimbundu with the Kwanyama (Ovambo) of the south; split by approximate population (Ovimbundu ~37%, Ovambo ~2% of Angola)."
+AGO,Mbundu-Mestico,54004000,bnt.mbundu,0.92,medium,"Mbundu; the mestiço part (~8% of this group) belongs to mix and is not mapped here, so shares sum to 0.92."
+AGO,Bakongo,54001000,bnt.kongo,1,high,
+AGO,Lunda-Chokwe,54003000,bnt.chokwe,0.6,low,Lunda-Chokwe; rough population split.
+AGO,Lunda-Chokwe,54003000,bnt.lunda,0.4,low,Lunda-Chokwe; rough population split.
+AGO,Cabindan Mayombe,54002000,bnt.yombe,0.6,low,"Cabindan peoples: Yombe (Mayombe), Vili (Fiote), Woyo/Kakongo (Kongo)."
+AGO,Cabindan Mayombe,54002000,bnt.vili,0.2,low,"Cabindan peoples: Yombe (Mayombe), Vili (Fiote), Woyo/Kakongo (Kongo)."
+AGO,Cabindan Mayombe,54002000,bnt.kongo,0.2,low,"Cabindan peoples: Yombe (Mayombe), Vili (Fiote), Woyo/Kakongo (Kongo)."
+BEN,South/Central (Fon),43401000,waf.fon,0.8,medium,"'South/Central (Fon)': Fon and related Gbe peoples, as Benin's census 'Fon et apparentés'."
+BEN,South/Central (Fon),43401000,waf.aizo,0.1,medium,"'South/Central (Fon)': Fon and related Gbe peoples, as Benin's census 'Fon et apparentés'."
+BEN,South/Central (Fon),43401000,waf.mahi,0.1,medium,"'South/Central (Fon)': Fon and related Gbe peoples, as Benin's census 'Fon et apparentés'."
+BEN,Southeastern (Yoruba/Nagot and Goun),43402000,waf.yoruba,0.6,medium,'Yoruba/Nagot and Goun'; split by approximate population.
+BEN,Southeastern (Yoruba/Nagot and Goun),43402000,waf.gun,0.4,medium,'Yoruba/Nagot and Goun'; split by approximate population.
+BEN,"Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",43403000,waf.bariba,0.35,medium,"Named Northern groups, split in proportion to Benin's 2013 census categories."
+BEN,"Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",43403000,waf.fula,0.25,medium,"Named Northern groups, split in proportion to Benin's 2013 census categories."
+BEN,"Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",43403000,waf.yom_lokpa,0.13,medium,"Named Northern groups, split in proportion to Benin's 2013 census categories."
+BEN,"Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",43403000,waf.betammaribe,0.12,medium,"Named Northern groups, split in proportion to Benin's 2013 census categories."
+BEN,"Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",43403000,waf.dendi,0.08,medium,"Named Northern groups, split in proportion to Benin's 2013 census categories."
+BEN,"Northern (Bariba, Peul, Ottamari, Yoa-Lokpa, Dendi, Gourmanchéma)",43403000,waf.gurma,0.07,medium,"Named Northern groups, split in proportion to Benin's 2013 census categories."
+BEN,Southwestern (Adja),43404000,waf.adja,0.85,medium,'Southwestern (Adja)' = census 'Adja et apparentés'.
+BEN,Southwestern (Adja),43404000,waf.mina,0.1,medium,'Southwestern (Adja)' = census 'Adja et apparentés'.
+BEN,Southwestern (Adja),43404000,waf.other_kwa,0.05,medium,'Southwestern (Adja)' = census 'Adja et apparentés'.
+BWA,Tswana,57101000,bnt.tswana,1,high,
+BWA,Kalanga,57102000,bnt.kalanga,1,high,
+BWA,Kgalagadi,57103000,bnt.kgalagadi,1,high,
+BWA,San,57111000,ksf.san,1,high,
+BWA,Herero/Mbanderu,57104000,bnt.herero,1,high,
+BWA,Yeyi,57106000,bnt.yeyi,1,high,
+BWA,Mbukushu,57107000,bnt.mbukushu,1,high,
+BWA,Birwa,57108000,bnt.birwa,1,high,
+BWA,Tswapong,57109000,bnt.tswapong,1,high,
+BFA,Gur,43901000,waf.mossi,0.72,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BFA,Gur,43901000,waf.gurma,0.1,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BFA,Gur,43901000,waf.gurunsi,0.07,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BFA,Gur,43901000,waf.senufo,0.03,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BFA,Gur,43901000,waf.lobi,0.03,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BFA,Gur,43901000,waf.dagaba,0.03,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BFA,Gur,43901000,waf.bwa,0.02,low,"'Gur' umbrella (Gur-speaking peoples), split in proportion to approximate population shares (Mossi ~52%, Gurma ~7%, Gurunsi ~5% of Burkina Faso)."
+BDI,Hutu,51601000,bnt.barundi,1,medium,Burundi publishes no Hutu/Tutsi breakdown and the taxonomy does not model one (L2 note); Hutu map to Barundi.
+BDI,Tutsi,51602000,bnt.barundi,1,medium,As for Hutu: Tutsi map to Barundi.
+CMR,Bamileke,47101000,bnt.bamileke,0.9,medium,EPR's West Region group; Bamum often counted with it.
+CMR,Bamileke,47101000,bnt.bamum,0.1,medium,EPR's West Region group; Bamum often counted with it.
+CMR,Beti (and related peoples),47103000,bnt.beti,0.5,low,"'Beti (and related peoples)': Beti (Ewondo, Eton), Bulu, Fang, East Region and Mbam peoples; rough split."
+CMR,Beti (and related peoples),47103000,bnt.bulu,0.25,low,"'Beti (and related peoples)': Beti (Ewondo, Eton), Bulu, Fang, East Region and Mbam peoples; rough split."
+CMR,Beti (and related peoples),47103000,bnt.maka,0.08,low,"'Beti (and related peoples)': Beti (Ewondo, Eton), Bulu, Fang, East Region and Mbam peoples; rough split."
+CMR,Beti (and related peoples),47103000,bnt.fang,0.05,low,"'Beti (and related peoples)': Beti (Ewondo, Eton), Bulu, Fang, East Region and Mbam peoples; rough split."
+CMR,Beti (and related peoples),47103000,bnt.kako,0.02,low,"'Beti (and related peoples)': Beti (Ewondo, Eton), Bulu, Fang, East Region and Mbam peoples; rough split."
+CMR,Beti (and related peoples),47103000,bnt.other_northwest,0.1,low,"'Beti (and related peoples)': Beti (Ewondo, Eton), Bulu, Fang, East Region and Mbam peoples; rough split."
+CMR,Fulani (and other northern Muslim peoples),47104000,waf.fula,0.45,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Fulani (and other northern Muslim peoples),47104000,waf.mandara,0.08,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Fulani (and other northern Muslim peoples),47104000,waf.mbum,0.08,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Fulani (and other northern Muslim peoples),47104000,nsa.kanuri,0.06,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Fulani (and other northern Muslim peoples),47104000,waf.hausa,0.05,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Fulani (and other northern Muslim peoples),47104000,waf.kotoko,0.04,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Fulani (and other northern Muslim peoples),47104000,waf.other_chadic,0.14,low,'Fulani (and other northern Muslim peoples)'; Shuwa Arabs (~0.1) belong to mena and are not mapped here.
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.ngemba,0.15,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.nso,0.15,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.kom,0.12,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.wimbum,0.08,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.meta,0.05,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.tikar,0.05,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Northwestern Anglophones (Grassfielders),47105000,bnt.other_grassfields,0.4,low,"Northwestern Anglophones (Grassfielders); rough split, most Grassfields chiefdoms are small."
+CMR,Bassa/Duala,47102000,bnt.basaa,0.55,low,Bassa/Duala and related Sawa peoples.
+CMR,Bassa/Duala,47102000,bnt.duala,0.25,low,Bassa/Duala and related Sawa peoples.
+CMR,Bassa/Duala,47102000,bnt.other_northwest,0.2,low,Bassa/Duala and related Sawa peoples.
+CMR,Southwestern Anglophones (Bakweri etc.),47106000,bnt.bakweri,0.2,low,Southwestern Anglophones; rough split.
+CMR,Southwestern Anglophones (Bakweri etc.),47106000,bnt.bakossi,0.2,low,Southwestern Anglophones; rough split.
+CMR,Southwestern Anglophones (Bakweri etc.),47106000,bnt.oroko,0.2,low,Southwestern Anglophones; rough split.
+CMR,Southwestern Anglophones (Bakweri etc.),47106000,waf.ekoi,0.1,low,Southwestern Anglophones; rough split.
+CMR,Southwestern Anglophones (Bakweri etc.),47106000,bnt.other_northwest,0.3,low,Southwestern Anglophones; rough split.
+CAF,Baya,48205020,waf.gbaya,1,high,Baya = Gbaya.
+CAF,Banda,48205030,waf.banda,1,high,
+CAF,Sara,48205070,nsa.sara,1,high,
+CAF,"Other Riverine groups (Banziri, Songo etc.)",48206010,waf.other_adamawa_ubangi,1,medium,"Riverine Ubangian groups (Banziri, Sango, Buraka…)."
+CAF,Ngbaka/Mbaka,48206040,waf.mbaka,1,high,
+CAF,Yakoma,48206080,waf.yakoma,1,high,
+CAF,Fulani,48205080,waf.fula,1,high,
+CAF,"Northern Muslim groups (Goula, Runga, Kara)",48205095,nsa.runga,0.5,low,"Goula, Runga, Kara; Gula counted with Kara."
+CAF,"Northern Muslim groups (Goula, Runga, Kara)",48205095,nsa.kara_car,0.5,low,"Goula, Runga, Kara; Gula counted with Kara."
+TCD,Sara,48304000,nsa.sara,1,high,
+TCD,Hadjerai,48302100,waf.hadjerai,1,high,
+TCD,Toubou,48306000,nsa.toubou,1,high,
+TCD,"Zaghawa, Bideyat",48302200,nsa.zaghawa,1,high,Zaghawa and Bideyat.
+TCD,Tama,48302300,nsa.tama,1,high,
+COM,Ngazidja Comorans,58103000,bnt.comorian.ngazidja,1,high,
+COM,Nzwani Comorans,58101000,bnt.comorian.nzwani,1,high,
+COM,Mwali Comorans,58102000,bnt.comorian.mwali,1,high,
+COG,Lari/Bakongo,48405000,bnt.kongo,1,high,Lari are a Kongo people.
+COG,Batéké,48402000,bnt.teke,1,high,
+COG,Mbochi (proper),48406070,bnt.mbochi,1,high,
+COG,Vili,48410000,bnt.vili,1,high,
+COG,Kouyou,48406050,bnt.kuyu,1,high,
+COG,Bembe,48403000,bnt.beembe,1,high,
+COD,Mongo,49004000,bnt.mongo,1,high,
+COD,Bakongo,49003000,bnt.kongo,1,high,
+COD,Tetela-Kusu,49012000,bnt.tetela,0.65,low,Tetela-Kusu; rough population split.
+COD,Tetela-Kusu,49012000,bnt.kusu,0.35,low,Tetela-Kusu; rough population split.
+COD,Luba Kasai,49005000,bnt.luba_kasai,1,high,
+COD,Lunda-Yeke,49011000,bnt.lunda,0.85,low,Lunda-Yeke; rough population split.
+COD,Lunda-Yeke,49011000,bnt.yeke,0.15,low,Lunda-Yeke; rough population split.
+COD,Luba Shaba,49007000,bnt.luba_katanga,1,high,
+COD,Lulua,49009000,bnt.lulua,1,high,
+COD,Other Kivu groups,49010000,bnt.nande,0.35,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.shi,0.25,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.lega,0.1,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.hunde,0.07,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.havu,0.05,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.bembe_kivu,0.05,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.fuliiru,0.05,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.nyanga,0.03,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.tembo,0.02,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Other Kivu groups,49010000,bnt.banyarwanda,0.03,low,'Other Kivu groups'; split by approximate population of the main Kivu peoples.
+COD,Mbandja,49002000,waf.mbandja,1,high,
+COD,Ngbaka,49006000,waf.ngbaka,1,high,
+COD,Ngbandi,49008000,waf.ngbandi,1,high,
+COD,Tutsi-Banyamulenge,49013000,bnt.banyarwanda,0.6,low,Tutsi of North Kivu (Banyarwanda) and South Kivu (Banyamulenge).
+COD,Tutsi-Banyamulenge,49013000,bnt.banyamulenge,0.4,low,Tutsi of North Kivu (Banyarwanda) and South Kivu (Banyamulenge).
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.senufo,0.32,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.malinke,0.3,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.dyula,0.15,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.kulango,0.07,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.lobi,0.06,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.other_mande,0.05,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Northerners (Mande and Voltaic/Gur),43703000,waf.other_gur,0.05,low,'Northerners (Mande and Voltaic/Gur)'; rough split.
+CIV,Other Akans,43704000,waf.akan.anyi,0.3,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.attie,0.15,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.akan.bono,0.1,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.abbey,0.06,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.ebrie,0.05,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.adioukrou,0.04,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.akan.nzema,0.03,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Other Akans,43704000,waf.other_kwa,0.27,low,'Other Akans' (Akan proper and the lagoon peoples Ivorian usage counts as Akan); rough split.
+CIV,Baule,43701000,waf.akan.baoule,1,high,
+CIV,Kru,43702000,waf.bete,0.45,low,Kru peoples of Côte d'Ivoire; Guéré/Wobé = Krahn.
+CIV,Kru,43702000,waf.krahn,0.2,low,Kru peoples of Côte d'Ivoire; Guéré/Wobé = Krahn.
+CIV,Kru,43702000,waf.dida,0.2,low,Kru peoples of Côte d'Ivoire; Guéré/Wobé = Krahn.
+CIV,Kru,43702000,waf.kru,0.05,low,Kru peoples of Côte d'Ivoire; Guéré/Wobé = Krahn.
+CIV,Kru,43702000,waf.other_kwa,0.1,low,Kru peoples of Côte d'Ivoire; Guéré/Wobé = Krahn.
+CIV,Southern Mande,43705000,waf.dan,0.45,low,"'Southern Mande': Dan (Yacouba), Guro, Gban, Toura, Mwan."
+CIV,Southern Mande,43705000,waf.guro,0.35,low,"'Southern Mande': Dan (Yacouba), Guro, Gban, Toura, Mwan."
+CIV,Southern Mande,43705000,waf.other_mande,0.2,low,"'Southern Mande': Dan (Yacouba), Guro, Gban, Toura, Mwan."
+DJI,Isaas (Somali),52201000,horn.somali,1,high,Issa Somali.
+DJI,Afar,52202000,horn.afar,1,high,
+GNQ,Fang,41101000,bnt.fang,1,high,
+GNQ,Bubi,41103000,bnt.bubi,1,high,
+GNQ,Ndowe,41102000,bnt.ndowe,1,high,
+ERI,Christians,53101000,horn.tigrinya,0.97,medium,'Christians' are overwhelmingly Tigrinya; part of the Bilen are Christian. Religion does not split groups; this only maps EPR's religious category to ethnic leaves.
+ERI,Christians,53101000,horn.bilen,0.03,medium,'Christians' are overwhelmingly Tigrinya; part of the Bilen are Christian. Religion does not split groups; this only maps EPR's religious category to ethnic leaves.
+ERI,Other Muslims,53102100,horn.tigre,0.78,low,"'Other Muslims': Tigre, Hedareb (Beja), Nara, Muslim Bilen and Jeberti (Muslim Tigrinya); rough split. Rashaida (~0.05) belong to mena and are not mapped here, so shares sum to 0.95."
+ERI,Other Muslims,53102100,horn.beja,0.06,low,"'Other Muslims': Tigre, Hedareb (Beja), Nara, Muslim Bilen and Jeberti (Muslim Tigrinya); rough split. Rashaida (~0.05) belong to mena and are not mapped here, so shares sum to 0.95."
+ERI,Other Muslims,53102100,nsa.nara,0.05,low,"'Other Muslims': Tigre, Hedareb (Beja), Nara, Muslim Bilen and Jeberti (Muslim Tigrinya); rough split. Rashaida (~0.05) belong to mena and are not mapped here, so shares sum to 0.95."
+ERI,Other Muslims,53102100,horn.bilen,0.04,low,"'Other Muslims': Tigre, Hedareb (Beja), Nara, Muslim Bilen and Jeberti (Muslim Tigrinya); rough split. Rashaida (~0.05) belong to mena and are not mapped here, so shares sum to 0.95."
+ERI,Other Muslims,53102100,horn.tigrinya,0.02,low,"'Other Muslims': Tigre, Hedareb (Beja), Nara, Muslim Bilen and Jeberti (Muslim Tigrinya); rough split. Rashaida (~0.05) belong to mena and are not mapped here, so shares sum to 0.95."
+ERI,Afar,53103000,horn.afar,1,high,
+ERI,Saho,53102300,horn.saho,1,high,
+ERI,Kunama,53102200,nsa.kunama,1,high,
+ETH,Oroma,53006000,horn.oromo_people,1,high,
+ETH,Amhara,53002000,horn.amhara,1,high,
+ETH,Other Southern Nations,53007000,horn.gurage,0.1437,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.wolaita,0.1312,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.hadiya,0.0987,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.gamo,0.0851,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.gedeo,0.0759,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.silte,0.0722,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.kafficho,0.0669,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.kambaata,0.0485,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.dawro,0.0417,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.gofa,0.0279,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.bench,0.0272,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.ari,0.0223,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.konso,0.0192,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.alaba,0.018,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.koore,0.0121,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,nsa.meen,0.0117,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.yem,0.0078,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.tembaro,0.0076,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.male,0.0076,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.konta,0.0065,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.basketo,0.0061,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.burji,0.0055,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.dirashe,0.0053,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.shekacho,0.0048,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.libido,0.0048,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.kebena,0.004,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.dasenach,0.0037,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.hamer,0.0036,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.sheko,0.0029,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.dizi,0.0028,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,nsa.suri,0.0026,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.gawwada,0.0025,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.dorze,0.0022,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.banna,0.0021,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.oyda,0.0021,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,nsa.nyangatom,0.0019,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.melo,0.0016,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.kusumie,0.0016,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.tsamai,0.0015,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.zeyse,0.0013,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.chara,0.001,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,nsa.mursi,0.0005,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,nsa.bodi,0.0005,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.dime,0.0005,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.arbore,0.0005,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Other Southern Nations,53007000,horn.other_omotic,0.0023,medium,'Other Southern Nations': split in proportion to the 2007 census counts of the SNNPR peoples other than Sidama.
+ETH,Somali (Ogaden),53008000,horn.somali,1,high,
+ETH,Tigry,53009000,horn.tigrayan,1,high,
+ETH,Sidama,53013000,horn.sidama,1,high,
+ETH,Afar,53001000,horn.afar,1,high,
+ETH,Beni-Shugal-Gumez,53003000,nsa.berta,0.45,medium,"Peoples of Benishangul-Gumuz; split by 2007 census counts (Berta 183k, Gumuz 159k, Mao, Shinasha, Komo)."
+ETH,Beni-Shugal-Gumez,53003000,nsa.gumuz,0.4,medium,"Peoples of Benishangul-Gumuz; split by 2007 census counts (Berta 183k, Gumuz 159k, Mao, Shinasha, Komo)."
+ETH,Beni-Shugal-Gumez,53003000,horn.mao,0.06,medium,"Peoples of Benishangul-Gumuz; split by 2007 census counts (Berta 183k, Gumuz 159k, Mao, Shinasha, Komo)."
+ETH,Beni-Shugal-Gumez,53003000,horn.shinasha,0.05,medium,"Peoples of Benishangul-Gumuz; split by 2007 census counts (Berta 183k, Gumuz 159k, Mao, Shinasha, Komo)."
+ETH,Beni-Shugal-Gumez,53003000,nsa.komo,0.04,medium,"Peoples of Benishangul-Gumuz; split by 2007 census counts (Berta 183k, Gumuz 159k, Mao, Shinasha, Komo)."
+ETH,Anuak,53012000,nsa.anuak,1,high,
+ETH,Harari,53005000,horn.harari,1,high,
+GAB,Fang,48103000,bnt.fang,1,high,
+GAB,Eshira/Bapounou,48101000,bnt.punu,0.55,low,
+GAB,Eshira/Bapounou,48101000,bnt.eshira,0.45,low,
+GAB,"Mbede (Nzebi, Bateke, Obamba)",48104000,bnt.nzebi,0.5,low,"'Mbede (Nzebi, Bateke, Obamba)'; rough split."
+GAB,"Mbede (Nzebi, Bateke, Obamba)",48104000,bnt.obamba,0.3,low,"'Mbede (Nzebi, Bateke, Obamba)'; rough split."
+GAB,"Mbede (Nzebi, Bateke, Obamba)",48104000,bnt.teke,0.2,low,"'Mbede (Nzebi, Bateke, Obamba)'; rough split."
+GAB,Myene,48105000,bnt.myene,1,high,
+GMB,Mandinka,42001000,waf.mandinka,1,high,
+GMB,Fula,42002000,waf.fula,1,high,"The Gambia's census joins Fula, Tukulur and Lorobo."
+GMB,Wolof,42003000,waf.wolof,1,high,
+GMB,Diola,42004000,waf.jola,1,high,
+GHA,Other Akans,45207000,waf.akan.fante,0.25,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.bono,0.12,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.akyem,0.11,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.wassa,0.07,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.kwahu,0.07,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.akuapem,0.06,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.nzema,0.05,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.sefwi,0.05,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.assin,0.04,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.ahanta,0.03,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.denkyira,0.03,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.ahafo,0.03,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.agona,0.03,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.aowin,0.02,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,Other Akans,45207000,waf.akan.other,0.04,medium,'Other Akans' (Akan other than Asante); split in proportion to the Akan sub-groups of Ghana's 2010 census (approximate).
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.dagomba,0.2,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.konkomba,0.12,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.frafra,0.1,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.dagaba,0.1,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.kusasi,0.08,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.mamprusi,0.06,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.gurunsi,0.04,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.sisaala,0.03,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.wala,0.03,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.builsa,0.03,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.nanumba,0.03,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.moba,0.03,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.gurma,0.02,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.bassar,0.02,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,"Northern Groups (Mole-Dagbani, Gurma, Grusi)",45206000,waf.other_gur,0.11,medium,"'Northern Groups (Mole-Dagbani, Gurma, Grusi)'; split in proportion to Ghana's 2010 census sub-groups (approximate)."
+GHA,Asante (Akan),45201000,waf.akan.asante,1,high,
+GHA,Ewe,45202000,waf.ewe,1,high,
+GHA,Ga-Adangbe,45203000,waf.ga,0.5,medium,Ga-Adangbe; roughly equal populations in Ghana's census.
+GHA,Ga-Adangbe,45203000,waf.dangme,0.5,medium,Ga-Adangbe; roughly equal populations in Ghana's census.
+GIN,Peul,43802000,waf.fula,1,high,
+GIN,Malinke,43801000,waf.malinke,1,high,
+GIN,Susu,43803000,waf.susu,1,high,
+GNB,Balanta,40401000,waf.balanta,1,high,
+GNB,Manjaco,40403000,waf.manjak,1,high,
+GNB,Papel,40405000,waf.papel,1,high,
+KEN,Kikuyu-Meru-Emb,50103000,bnt.kikuyu,0.73,high,Split by Kenya's 2019 census counts.
+KEN,Kikuyu-Meru-Emb,50103000,bnt.meru,0.18,high,Split by Kenya's 2019 census counts.
+KEN,Kikuyu-Meru-Emb,50103000,bnt.embu,0.04,high,Split by Kenya's 2019 census counts.
+KEN,Kikuyu-Meru-Emb,50103000,bnt.tharaka,0.03,high,Split by Kenya's 2019 census counts.
+KEN,Kikuyu-Meru-Emb,50103000,bnt.mbeere,0.02,high,Split by Kenya's 2019 census counts.
+KEN,Kalenjin-Masai-Turkana-Samburu,50101000,nsa.kalenjin.unspecified,0.71,medium,"Split by Kenya's 2019 census totals (Kalenjin 6.4M, Maasai 1.2M, Turkana 1.0M, Samburu 0.3M); Kalenjin sub-groups come from the census itself, not this row."
+KEN,Kalenjin-Masai-Turkana-Samburu,50101000,nsa.maasai,0.13,medium,"Split by Kenya's 2019 census totals (Kalenjin 6.4M, Maasai 1.2M, Turkana 1.0M, Samburu 0.3M); Kalenjin sub-groups come from the census itself, not this row."
+KEN,Kalenjin-Masai-Turkana-Samburu,50101000,nsa.turkana,0.12,medium,"Split by Kenya's 2019 census totals (Kalenjin 6.4M, Maasai 1.2M, Turkana 1.0M, Samburu 0.3M); Kalenjin sub-groups come from the census itself, not this row."
+KEN,Kalenjin-Masai-Turkana-Samburu,50101000,nsa.samburu,0.04,medium,"Split by Kenya's 2019 census totals (Kalenjin 6.4M, Maasai 1.2M, Turkana 1.0M, Samburu 0.3M); Kalenjin sub-groups come from the census itself, not this row."
+KEN,Luhya,50105000,bnt.luhya.unspecified,1,medium,"Luhya sub-groups come from the census, not this row."
+KEN,Luo,50106000,nsa.luo,1,high,
+KEN,Kamba,50102000,bnt.kamba,1,high,
+KEN,Kisii,50104000,bnt.gusii,1,high,
+KEN,Somali,50108000,horn.somali,1,high,
+KEN,Mijikenda,50107000,bnt.mijikenda.unspecified,1,medium,"Mijikenda sub-groups come from the census, not this row."
+LSO,Sotho,57001000,bnt.sotho,1,high,
+LBR,Gio,45003020,waf.dan,1,high,Gio = Dan.
+LBR,Mano,45003080,waf.mano,1,high,
+LBR,Kru,45003060,waf.kru,1,high,
+LBR,Krahn (Guere),45003050,waf.krahn,1,high,
+LBR,Mandingo,45003070,waf.malinke,1,high,Liberian Mandingo are Maninka/Konyanka.
+LBY,Toubou,62002000,nsa.toubou,1,high,
+MWI,"Southerners (Lomwe, Mang'anja, Nyanja, Yao)",55301000,bnt.lomwe,0.42,medium,"'Southerners (Lomwe, Mang'anja, Nyanja, Yao)'; split by Malawi's 2018 census shares (Sena added as a Southern Region group)."
+MWI,"Southerners (Lomwe, Mang'anja, Nyanja, Yao)",55301000,bnt.yao,0.3,medium,"'Southerners (Lomwe, Mang'anja, Nyanja, Yao)'; split by Malawi's 2018 census shares (Sena added as a Southern Region group)."
+MWI,"Southerners (Lomwe, Mang'anja, Nyanja, Yao)",55301000,bnt.sena,0.09,medium,"'Southerners (Lomwe, Mang'anja, Nyanja, Yao)'; split by Malawi's 2018 census shares (Sena added as a Southern Region group)."
+MWI,"Southerners (Lomwe, Mang'anja, Nyanja, Yao)",55301000,bnt.manganja,0.08,medium,"'Southerners (Lomwe, Mang'anja, Nyanja, Yao)'; split by Malawi's 2018 census shares (Sena added as a Southern Region group)."
+MWI,"Southerners (Lomwe, Mang'anja, Nyanja, Yao)",55301000,bnt.nyanja,0.06,medium,"'Southerners (Lomwe, Mang'anja, Nyanja, Yao)'; split by Malawi's 2018 census shares (Sena added as a Southern Region group)."
+MWI,"Southerners (Lomwe, Mang'anja, Nyanja, Yao)",55301000,bnt.other_east_central,0.05,medium,"'Southerners (Lomwe, Mang'anja, Nyanja, Yao)'; split by Malawi's 2018 census shares (Sena added as a Southern Region group)."
+MWI,Central (Chewa),55302000,bnt.chewa,0.8,medium,Central Region: Chewa and Central Ngoni (2018 census).
+MWI,Central (Chewa),55302000,bnt.ngoni,0.2,medium,Central Region: Chewa and Central Ngoni (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.tumbuka,0.6,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.tonga_malawi,0.12,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.ngoni,0.1,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.ngonde,0.08,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.lambya,0.04,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.sukwa,0.02,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.senga,0.02,medium,Northern Region groups (2018 census).
+MWI,"Northerners (Tumbuka, Tonga, Ngonde)",55303000,bnt.other_east_central,0.02,medium,Northern Region groups (2018 census).
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.bambara,0.3419,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.fula,0.1361,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.soninke,0.1003,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.malinke,0.0901,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.dogon,0.089,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.senufo,0.0614,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.minyanka,0.0368,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.songhai_people,0.0604,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.bozo,0.0164,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.khassonke,0.0154,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.bobo,0.0102,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.bwa,0.0113,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.other_mande,0.0205,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MLI,"Blacks (Mande, Peul, Voltaic etc.)",43201000,waf.other_gur,0.0102,medium,"'Blacks (Mande, Peul, Voltaic etc.)': split in proportion to the Mali DHS 2018 ethnic distribution excluding Tuareg and Moors."
+MRT,Black Africans,43503000,waf.toucouleur,0.35,low,"'Black Africans' (Halpulaar, Soninke, Wolof, Bambara); rough split."
+MRT,Black Africans,43503000,waf.fula,0.25,low,"'Black Africans' (Halpulaar, Soninke, Wolof, Bambara); rough split."
+MRT,Black Africans,43503000,waf.soninke,0.25,low,"'Black Africans' (Halpulaar, Soninke, Wolof, Bambara); rough split."
+MRT,Black Africans,43503000,waf.wolof,0.1,low,"'Black Africans' (Halpulaar, Soninke, Wolof, Bambara); rough split."
+MRT,Black Africans,43503000,waf.bambara,0.05,low,"'Black Africans' (Halpulaar, Soninke, Wolof, Bambara); rough split."
+MOZ,Tsonga-Chopi,54104000,bnt.tsonga,0.6,medium,"'Tsonga-Chopi': split by Mozambique's 2017 census mother tongues (Changana, Ronga, Tswa, Chopi, Bitonga)."
+MOZ,Tsonga-Chopi,54104000,bnt.ronga,0.13,medium,"'Tsonga-Chopi': split by Mozambique's 2017 census mother tongues (Changana, Ronga, Tswa, Chopi, Bitonga)."
+MOZ,Tsonga-Chopi,54104000,bnt.tswa,0.15,medium,"'Tsonga-Chopi': split by Mozambique's 2017 census mother tongues (Changana, Ronga, Tswa, Chopi, Bitonga)."
+MOZ,Tsonga-Chopi,54104000,bnt.chopi,0.07,medium,"'Tsonga-Chopi': split by Mozambique's 2017 census mother tongues (Changana, Ronga, Tswa, Chopi, Bitonga)."
+MOZ,Tsonga-Chopi,54104000,bnt.gitonga,0.05,medium,"'Tsonga-Chopi': split by Mozambique's 2017 census mother tongues (Changana, Ronga, Tswa, Chopi, Bitonga)."
+MOZ,Shona-Ndau,54103000,bnt.shona,0.4,medium,'Shona-Ndau': Ndau and Manyika/Shona speakers (2017 census mother tongue).
+MOZ,Shona-Ndau,54103000,bnt.ndau,0.6,medium,'Shona-Ndau': Ndau and Manyika/Shona speakers (2017 census mother tongue).
+MOZ,Makonde-Yao,54101000,bnt.makonde,0.55,medium,
+MOZ,Makonde-Yao,54101000,bnt.yao,0.45,medium,
+NAM,Ovambo,56509000,bnt.ovambo,1,high,
+NAM,Kavango,56506000,bnt.kavango,1,high,
+NAM,"Herero, Mbanderu",56505000,bnt.herero,1,high,
+NAM,Nama,56508000,ksf.nama,1,high,
+NAM,Damara,56504000,ksf.damara,1,high,
+NAM,Basubia,56502000,bnt.subiya,1,high,
+NAM,Mafwe,56507000,bnt.mafwe,1,high,
+NAM,San,56510000,ksf.san,1,high,
+NAM,Himba,56512000,bnt.himba,1,high,
+NER,Hausa,43602000,waf.hausa,1,high,
+NER,Djerma-Songhai,43601000,waf.zarma,0.8,low,Niger's census joins Djerma-Songhai; rough split.
+NER,Djerma-Songhai,43601000,waf.songhai_people,0.2,low,Niger's census joins Djerma-Songhai; rough split.
+NER,Kanouri,43603000,nsa.kanuri,1,high,Kanouri-Manga.
+NER,Toubou,43605000,nsa.toubou,1,high,
+NGA,Hausa-Fulani and Muslim Middle Belt,47501000,waf.hausa,0.66,low,'Hausa-Fulani and Muslim Middle Belt'; Kanuri included because EPR has no separate Kanuri group; rough split.
+NGA,Hausa-Fulani and Muslim Middle Belt,47501000,waf.fula,0.2,low,'Hausa-Fulani and Muslim Middle Belt'; Kanuri included because EPR has no separate Kanuri group; rough split.
+NGA,Hausa-Fulani and Muslim Middle Belt,47501000,nsa.kanuri,0.05,low,'Hausa-Fulani and Muslim Middle Belt'; Kanuri included because EPR has no separate Kanuri group; rough split.
+NGA,Hausa-Fulani and Muslim Middle Belt,47501000,waf.nupe,0.04,low,'Hausa-Fulani and Muslim Middle Belt'; Kanuri included because EPR has no separate Kanuri group; rough split.
+NGA,Hausa-Fulani and Muslim Middle Belt,47501000,waf.other_middle_belt,0.05,low,'Hausa-Fulani and Muslim Middle Belt'; Kanuri included because EPR has no separate Kanuri group; rough split.
+NGA,Yoruba,47506000,waf.yoruba,1,high,
+NGA,Igbo,47502000,waf.igbo,1,high,
+NGA,Ijaw,47503000,waf.ijaw,1,high,
+NGA,Tiv,47505000,waf.tiv,1,high,
+NGA,Ogoni,47504000,waf.ogoni,1,high,
+RWA,Hutu,51701000,bnt.banyarwanda,1,medium,Rwanda publishes no Hutu/Tutsi breakdown and the taxonomy does not model one (L2 note).
+RWA,Tutsi,51702000,bnt.banyarwanda,1,medium,As for Hutu.
+SEN,Wolof,43301000,waf.wolof,1,high,
+SEN,"Pulaar (Peul, Toucouleur)",43302000,waf.fula,0.6,low,"'Pulaar (Peul, Toucouleur)'; rough split."
+SEN,"Pulaar (Peul, Toucouleur)",43302000,waf.toucouleur,0.4,low,"'Pulaar (Peul, Toucouleur)'; rough split."
+SEN,Serer,43303000,waf.serer,1,high,
+SEN,Mandingue (and other eastern groups),43304000,waf.mandinka,0.6,low,'Mandingue (and other eastern groups)'.
+SEN,Mandingue (and other eastern groups),43304000,waf.soninke,0.25,low,'Mandingue (and other eastern groups)'.
+SEN,Mandingue (and other eastern groups),43304000,waf.bambara,0.05,low,'Mandingue (and other eastern groups)'.
+SEN,Mandingue (and other eastern groups),43304000,waf.tenda,0.05,low,'Mandingue (and other eastern groups)'.
+SEN,Mandingue (and other eastern groups),43304000,waf.other_mande,0.05,low,'Mandingue (and other eastern groups)'.
+SEN,Diola,43305000,waf.jola,1,high,
+SLE,Mende,45104000,waf.mende,1,high,
+SLE,Temne,45105060,waf.temne,1,high,
+SLE,Limba,45105030,waf.limba,1,high,
+SLE,Kono,45102000,waf.kono,1,high,
+SOM,Somali,52001000,horn.somali,1,high,EPR codes all of Somalia as Somali; Somali Bantu are not separated.
+ZAF,Zulu,56005100,bnt.zulu,1,high,
+ZAF,Xhosa,56005200,bnt.xhosa,1,high,
+ZAF,Pedi (North Sotho),56005310,bnt.pedi,1,high,
+ZAF,South Sotho,56005320,bnt.sotho,1,high,
+ZAF,Tswana,56005400,bnt.tswana,1,high,
+ZAF,Tsonga,56005500,bnt.tsonga,1,high,
+ZAF,Swazi,56005600,bnt.swazi,1,high,
+ZAF,Venda,56005700,bnt.venda,1,high,
+ZAF,Ndebele,56005800,bnt.ndebele_southafrica,1,high,
+ZAF,San,56005900,ksf.san,1,high,
+SSD,Dinka,62604000,nsa.dinka,1,high,
+SSD,Nuer,62608000,nsa.nuer,1,high,
+SSD,Azande,62601000,waf.zande,1,high,
+SSD,Toposa,62618000,nsa.toposa,1,high,
+SSD,Shilluk,62613000,nsa.shilluk,1,high,
+SSD,Murle,62617000,nsa.murle,1,high,
+SSD,Anyuak,62619000,nsa.anuak,1,high,
+SSD,Mundari,62620000,nsa.mundari,1,high,
+SSD,Bari,62602000,nsa.bari,1,high,
+SSD,Didinga,62621000,nsa.didinga,1,high,
+SDN,Beja,62503000,horn.beja,1,high,
+SDN,Nuba,62507000,nsa.nuba,1,high,
+SDN,Fur,62505000,nsa.fur,1,high,
+SDN,Masalit,62514000,nsa.masalit,1,high,
+SDN,Zaghawa,62515000,nsa.zaghawa,1,high,
+SWZ,Swazi,57201000,bnt.swazi,1,high,
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.sukuma,0.2619,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.nyamwezi,0.0273,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.chaga,0.0655,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.haya,0.0524,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.gogo,0.0655,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.ha,0.0484,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.hehe,0.0393,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.nyakyusa,0.0449,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.makonde,0.0255,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.luguru,0.0098,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.bena,0.0262,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.zaramo,0.0015,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.shambaa,0.0182,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,horn.iraqw,0.0276,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.makhuwa,0.0036,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.yao,0.0018,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.ngoni,0.0116,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.fipa,0.0164,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.pare,0.0109,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.zigua,0.0022,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.nyaturu,0.0204,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.rangi,0.0018,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.kuria,0.0242,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.jita,0.0138,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.kerewe,0.0069,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.zinza,0.0098,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.sumbwa,0.0076,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.iramba,0.0153,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,nsa.luo,0.0143,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,nsa.datooga,0.0036,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.mwera,0.0018,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.ndengereko,0.0004,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.ngindo,0.0011,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.matengo,0.0104,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.kinga,0.0069,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.safwa,0.0104,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.nyiha,0.0138,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.ndali,0.0069,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.sangu,0.0025,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.kaguru,0.0087,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.sagara,0.0015,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.kwere,0.0007,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.pogoro,0.0051,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.mijikenda.digo,0.0005,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.swahili,0.0004,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.bondei,0.0015,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.kimbu,0.0025,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,ksf.sandawe,0.0015,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,horn.gorowa,0.0016,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.other_great_lakes,0.0291,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Others Mainland (Christians and traditional religions),51001010,bnt.other_east_central,0.0145,low,"'Others Mainland (Christians and traditional religions)': EPR's religious category split over the main mainland peoples by approximate population (Ethnologue-type estimates), weighting each group by its majority religion. Tanzania has no census or survey ethnicity."
+TZA,Mainland Muslims,51001020,bnt.sukuma,0.0688,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.nyamwezi,0.0646,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.chaga,0.0172,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.haya,0.031,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.gogo,0.0172,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.ha,0.0491,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.hehe,0.0103,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.nyakyusa,0.0056,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.makonde,0.0603,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.luguru,0.0542,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.bena,0.0069,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.zaramo,0.0654,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.shambaa,0.043,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,horn.iraqw,0.0034,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.makhuwa,0.0344,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.yao,0.0387,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.ngoni,0.0069,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.fipa,0.0043,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.pare,0.0172,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.zigua,0.0465,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.nyaturu,0.0207,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.rangi,0.0387,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.kuria,0.003,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.jita,0.0017,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.kerewe,0.0009,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.zinza,0.0026,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.sumbwa,0.0077,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.iramba,0.0155,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,nsa.luo,0.0007,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,nsa.datooga,0.0002,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.mwera,0.0387,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.ndengereko,0.0164,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.ngindo,0.0232,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.matengo,0.0013,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.kinga,0.0009,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.safwa,0.0013,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.nyiha,0.0017,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.ndali,0.0009,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.sangu,0.0026,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.kaguru,0.0052,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.sagara,0.0052,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.kwere,0.0155,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.pogoro,0.0052,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.mijikenda.digo,0.0245,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.swahili,0.0422,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.bondei,0.0052,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.kimbu,0.0026,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,ksf.sandawe,0.0015,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,horn.gorowa,0.0004,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.other_great_lakes,0.0172,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Mainland Muslims,51001020,bnt.other_east_central,0.0516,low,"'Mainland Muslims': as above, mainly Muslim peoples."
+TZA,Shirazi (Zanzibar Africans),51002000,bnt.shirazi,1,high,
+TZA,Maasai,51004000,nsa.maasai,1,high,
+TGO,Ewe (and related groups),46101000,waf.ewe,0.6,low,'Ewe (and related groups)'; rough split.
+TGO,Ewe (and related groups),46101000,waf.ouatchi,0.2,low,'Ewe (and related groups)'; rough split.
+TGO,Ewe (and related groups),46101000,waf.mina,0.1,low,'Ewe (and related groups)'; rough split.
+TGO,Ewe (and related groups),46101000,waf.ghana_togo_mountain,0.1,low,'Ewe (and related groups)'; rough split.
+TGO,Kabré (and related groups),46102000,waf.kabye,0.7,low,'Kabré (and related groups)'.
+TGO,Kabré (and related groups),46102000,waf.nawdm,0.15,low,'Kabré (and related groups)'.
+TGO,Kabré (and related groups),46102000,waf.lamba,0.15,low,'Kabré (and related groups)'.
+UGA,Baganda,50002000,bnt.baganda,1,high,
+UGA,"South-Westerners (Ankole, Banyoro, Toro)",50011090,bnt.banyankole,0.6,medium,"'South-Westerners (Ankole, Banyoro, Toro)'; split by 2014 census shares."
+UGA,"South-Westerners (Ankole, Banyoro, Toro)",50011090,bnt.banyoro,0.2,medium,"'South-Westerners (Ankole, Banyoro, Toro)'; split by 2014 census shares."
+UGA,"South-Westerners (Ankole, Banyoro, Toro)",50011090,bnt.batoro,0.2,medium,"'South-Westerners (Ankole, Banyoro, Toro)'; split by 2014 census shares."
+UGA,Langi/Acholi,50009120,nsa.lango,0.6,medium,"Split by 2014 census shares (Langi 6.3%, Acholi 4.4%)."
+UGA,Langi/Acholi,50009120,nsa.acholi,0.4,medium,"Split by 2014 census shares (Langi 6.3%, Acholi 4.4%)."
+UGA,Basoga,50004000,bnt.basoga,1,high,
+UGA,Teso,50009210,nsa.teso,1,high,
+UGA,"Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)",50009110,nsa.lugbara,0.4,medium,"'Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)'; split by approximate 2014 census shares."
+UGA,"Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)",50009110,nsa.alur,0.3,medium,"'Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)'; split by approximate 2014 census shares."
+UGA,"Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)",50009110,nsa.madi,0.1,medium,"'Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)'; split by approximate 2014 census shares."
+UGA,"Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)",50009110,nsa.kakwa,0.1,medium,"'Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)'; split by approximate 2014 census shares."
+UGA,"Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)",50009110,nsa.aringa,0.05,medium,"'Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)'; split by approximate 2014 census shares."
+UGA,"Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)",50009110,nsa.nubi,0.05,medium,"'Far North-West Nile (Kakwa-Nubian, Madi, Lugbara, Alur)'; split by approximate 2014 census shares."
+UGA,Banyarwanda,50011030,bnt.banyarwanda,0.5,low,Uganda's census counts Banyarwanda and Bafumbira separately; EPR joins them.
+UGA,Banyarwanda,50011030,bnt.bafumbira,0.5,low,Uganda's census counts Banyarwanda and Bafumbira separately; EPR joins them.
+UGA,Karamojong,50007000,nsa.karamojong,0.8,medium,
+UGA,Karamojong,50007000,nsa.jie,0.1,medium,
+UGA,Karamojong,50007000,nsa.dodoth,0.1,medium,
+ZMB,Bemba speakers,55101000,bnt.bemba,0.62,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Bemba speakers,55101000,bnt.lala,0.08,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Bemba speakers,55101000,bnt.bisa,0.07,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Bemba speakers,55101000,bnt.lamba,0.07,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Bemba speakers,55101000,bnt.aushi,0.06,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Bemba speakers,55101000,bnt.tabwa,0.04,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Bemba speakers,55101000,bnt.other_luba_lunda,0.06,medium,"'Bemba speakers': Bemba-speaking peoples of Northern, Luapula, Muchinga and Copperbelt; split by approximate Zambian census shares."
+ZMB,Nyanja speakers (Easterners),55106000,bnt.chewa,0.3,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Nyanja speakers (Easterners),55106000,bnt.nsenga,0.25,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Nyanja speakers (Easterners),55106000,bnt.ngoni,0.2,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Nyanja speakers (Easterners),55106000,bnt.tumbuka,0.12,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Nyanja speakers (Easterners),55106000,bnt.kunda,0.05,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Nyanja speakers (Easterners),55106000,bnt.senga,0.05,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Nyanja speakers (Easterners),55106000,bnt.other_east_central,0.03,medium,'Nyanja speakers (Easterners)'; split by approximate Zambian census shares.
+ZMB,Tonga-Ila-Lenje (Southerners),55107000,bnt.tonga_zambezi,0.7,medium,'Tonga-Ila-Lenje (Southerners)'.
+ZMB,Tonga-Ila-Lenje (Southerners),55107000,bnt.lenje,0.12,medium,'Tonga-Ila-Lenje (Southerners)'.
+ZMB,Tonga-Ila-Lenje (Southerners),55107000,bnt.ila,0.08,medium,'Tonga-Ila-Lenje (Southerners)'.
+ZMB,Tonga-Ila-Lenje (Southerners),55107000,bnt.soli,0.06,medium,'Tonga-Ila-Lenje (Southerners)'.
+ZMB,Tonga-Ila-Lenje (Southerners),55107000,bnt.toka_leya,0.04,medium,'Tonga-Ila-Lenje (Southerners)'.
+ZMB,Lozi (Barotse),55103000,bnt.lozi,1,high,
+ZMB,Luanda (NW Province),55104000,bnt.lunda,1,high,
+ZMB,Kaonde (NW Province),55102000,bnt.kaonde,1,high,
+ZMB,Luvale (NW Province),55105000,bnt.luvale,1,high,
+ZWE,Shona,55201200,bnt.shona,0.95,medium,
+ZWE,Shona,55201200,bnt.ndau,0.05,medium,
+ZWE,Ndebele-Kalanga-(Tonga),55201100,bnt.ndebele_zimbabwe,0.75,medium,'Ndebele-Kalanga-(Tonga)'.
+ZWE,Ndebele-Kalanga-(Tonga),55201100,bnt.kalanga,0.12,medium,'Ndebele-Kalanga-(Tonga)'.
+ZWE,Ndebele-Kalanga-(Tonga),55201100,bnt.tonga_zambezi,0.08,medium,'Ndebele-Kalanga-(Tonga)'.
+ZWE,Ndebele-Kalanga-(Tonga),55201100,bnt.nambya,0.05,medium,'Ndebele-Kalanga-(Tonga)'.

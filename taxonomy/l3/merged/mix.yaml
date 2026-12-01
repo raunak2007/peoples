@@ -1,0 +1,837 @@
+# L3/L4 staging nodes for 'mix' (taxonomy seeding, milestone 2).
+# 56 nodes, 56 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/mix.yaml
+- id: mix.mestizo_mex
+  name: Mestizo (Mexico)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Mexican mestizo
+  - Mexicans
+  - Mexican (Hispanic origin)
+  - Chicano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Residual of Mexico's census after Indigenous self-ascription and Afro-Mexican identity (brief section 5, R15). Also
+    US Hispanic origin 'Mexican' where no race detail.
+- id: mix.ladino_gtm
+  name: Ladino (Guatemala)
+  level: 3
+  parent: mix.latin_america
+  endonym: Ladino
+  alt_names:
+  - Ladino
+  - Mestizo (Guatemala)
+  - Guatemalians
+  - Guatemalan (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census pueblo 'Ladino(a)'.
+- id: mix.mestizo_blz
+  name: Mestizo (Belize)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Mestizo/Hispanic (Belize)
+  - Belizean Mestizo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Belize census 'Mestizo/Hispanic/Latino'.
+- id: mix.mestizo_hnd
+  name: Mestizo (Honduras)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Hondurans
+  - Honduran (Hispanic origin)
+  - Otro (Honduras census)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Residual of the Honduran census after Indigenous and Afro-Honduran peoples.
+- id: mix.mestizo_slv
+  name: Mestizo (El Salvador)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Salvadorians
+  - Salvadoran (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: El Salvador 2007 census 'mestizo'.
+- id: mix.mestizo_nic
+  name: Mestizo (Nicaragua)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Nicaraguans
+  - Nicaraguan (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Residual of the Nicaraguan census after Indigenous and Afro-descendant peoples.
+- id: mix.mestizo_costa_caribe
+  name: Caribbean Coast Mestizo (Nicaragua)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo de la Costa Caribe
+  alt_names:
+  - Mestizo de la Costa Caribe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted separately in Nicaragua's 2005 census list of peoples and ethnic communities.
+- id: mix.mestizo_cri
+  name: White or mestizo (Costa Rica)
+  level: 3
+  parent: mix.latin_america
+  endonym: Blanco(a) o mestizo(a)
+  alt_names:
+  - Blanco o mestizo
+  - Costa Ricans
+  - Costa Rican (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica 2011 census asks one combined category 'blanco(a) o mestizo(a)'; not split (rule 8). Placed under group
+    22 by default.
+- id: mix.mulato_cri
+  name: Mulato (Costa Rica)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mulato
+  alt_names:
+  - Mulato(a) (Costa Rica)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica 2011 census 'mulato(a)'.
+- id: mix.mestizo_pan
+  name: Mestizo (Panama)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Panamans
+  - Panamanian (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Residual of the Panamanian census after Indigenous and Afro-descendant identity.
+- id: mix.mestizo_col
+  name: Mestizo (Colombia)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Ningún grupo étnico
+  - Columbians
+  - Colombian (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia's census answer 'ningún grupo étnico' (no ethnic group), the residual after Indigenous, Rrom, Raizal, Palenquero
+    and Afro-Colombian identity (brief section 5).
+- id: mix.moreno_ven
+  name: Moreno (Venezuela)
+  level: 3
+  parent: mix.latin_america
+  endonym: Moreno
+  alt_names:
+  - Morena/Moreno
+  - Pardo (Venezuela)
+  - Mestizo (Venezuela)
+  - Venezuelans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census 'morena/moreno'.
+- id: mix.mestizo_ecu
+  name: Mestizo (Ecuador)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Ecuadorians
+  - Ecuadorian (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census autoidentificación 'mestizo/a'.
+- id: mix.montubio
+  name: Montubio
+  level: 3
+  parent: mix.latin_america
+  endonym: Montubio
+  alt_names:
+  - Montuvio
+  - Montubio/a
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census category 'montubio/a' (coastal rural mestizo people), counted since 2010.
+- id: mix.mulato_ecu
+  name: Mulato (Ecuador)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mulato
+  alt_names:
+  - Mulato/a (Ecuador)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census 'mulato/a'.
+- id: mix.mestizo_per
+  name: Mestizo (Peru)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Peruvians
+  - Peruvian (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census autoidentificación 'mestizo'.
+- id: mix.mestizo_bol
+  name: Mestizo (Bolivia)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Bolivians
+  - Bolivian (Hispanic origin)
+  - No pertenece (Bolivia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Residual of Bolivia's census (people who belong to no Indigenous or Afro-Bolivian nation).
+- id: mix.mestizo_chl
+  name: Mestizo (Chile)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Chileans
+  - Chilean (non-Indigenous)
+  - Chilean (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Residual of Chile''s census after Indigenous peoples (and Afro-descendants where asked). CONTESTED: Chile''s non-Indigenous
+    majority is described both as mestizo and as white; the alternative is a new-nation leaf under group 4.'
+- id: mix.mestizo_pry
+  name: Mestizo (Paraguay)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Paraguayans-Guarani
+  - Paraguayan
+  - Paraguayan (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Residual of Paraguay's census after Indigenous and Afro-Paraguayan identity. Guaraní-speaking mestizos belong here,
+    not under Indigenous Guaraní.
+- id: mix.pardo_bra
+  name: Pardo (Brazil)
+  level: 3
+  parent: mix.latin_america
+  endonym: Pardo
+  alt_names:
+  - Pardo
+  - Pardos
+  - Brown Brazilian
+  - Caboclo
+  - Mulato (Brazil)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: IBGE cor ou raça 'parda' (brief section 5).
+- id: mix.mestizo_dom
+  name: Indio or mestizo (Dominican Republic)
+  level: 3
+  parent: mix.latin_america
+  endonym: Indio / Mestizo
+  alt_names:
+  - Indio (República Dominicana)
+  - Mestizo (Dominican Republic)
+  - Mulato (Dominican Republic)
+  - Dominicans
+  - Dominican (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dominican self-identified mixed categories. 'Indio' in Dominican usage is a colour term for mixed people, not Indigenous
+    identity.
+- id: mix.mulato_cub
+  name: Mestizo or mulato (Cuba)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo o mulato
+  alt_names:
+  - Mulato (Cuba)
+  - Mestizo (Cuba)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Cuban census 'mestizo o mulato'.
+- id: mix.puerto_rican
+  name: Puerto Rican
+  level: 3
+  parent: mix.latin_america
+  endonym: Boricua
+  alt_names:
+  - Boricua
+  - Puertorriqueño
+  - Puerto Ricans
+  - Puerto Rican (Hispanic origin)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Puerto Ricans with no race split, or race 'Some other race' / 'Two or more races' in Puerto Rico. White and Black
+    answers go to the country's edn and afd leaves.
+- id: mix.aruban
+  name: Aruban
+  level: 3
+  parent: mix.latin_america
+  endonym: null
+  alt_names:
+  - Arubans
+  - Arubiano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed Amerindian-European-African people of Aruba.
+- id: mix.latino_unspecified
+  name: Hispanic or Latino, unspecified
+  level: 3
+  parent: mix.latin_america
+  endonym: null
+  alt_names:
+  - Other Hispanic or Latino
+  - Spanish (US Hispanic origin)
+  - Latino
+  - Hispanic
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US and Canadian answers that name Hispanic/Latino origin without a country, and Latin American origins where no country
+    leaf applies.
+- id: mix.coloured
+  name: Coloured
+  level: 3
+  parent: mix.africa
+  endonym: Kleurling / Bruinmense
+  alt_names:
+  - Cape Coloured
+  - Coloreds
+  - Kleurling
+  - Bruin
+  - Coloured (Namibia)
+  - Coloured (Zimbabwe)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): South African race ''Coloured''; also Namibian and Zimbabwean Coloured communities. Cape Malay
+    and Griqua answers without a separate count stay here.'
+- id: mix.griqua
+  name: Griqua
+  level: 3
+  parent: mix.africa
+  endonym: Griekwa
+  alt_names:
+  - Griekwa
+  - Gri
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: No separate census count; leaf kept for surveys and self-identification (about 100,000 claimed).
+- id: mix.baster
+  name: Baster
+  level: 3
+  parent: mix.africa
+  endonym: Baster
+  alt_names:
+  - Rehoboth Baster
+  - Basters
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR group in Namibia.
+- id: mix.cape_verdean
+  name: Cape Verdean
+  level: 3
+  parent: mix.africa
+  endonym: Kabuverdianu
+  alt_names:
+  - Cabo-verdiano
+  - Cape Verdeans
+  - Kriolu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Creole people formed in Cape Verde; diaspora in US, Portugal, Guinea-Bissau, Senegal, São Tomé.
+- id: mix.mauritian_creole
+  name: Mauritian Creole
+  level: 3
+  parent: mix.africa
+  endonym: Kreol morisien
+  alt_names:
+  - Creoles (Mauritius)
+  - Rodriguan
+  - Chagossian
+  - Ilois
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR 'Creoles' in Mauritius; Rodriguans and Chagossians included.
+- id: mix.seychellois
+  name: Seychellois Creole
+  level: 3
+  parent: mix.africa
+  endonym: Seselwa
+  alt_names:
+  - Seselwa
+  - Seychellois
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mix.reunionese_creole
+  name: Réunion Creole
+  level: 3
+  parent: mix.africa
+  endonym: Kréol rényoné
+  alt_names:
+  - Créole réunionnais
+  - Réunionnais
+  - Cafre
+  - Zoreil (excluded)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Per-territory leaf (R5) for Réunion's creole majority; France does not count ethnicity.
+- id: mix.mestico_ago
+  name: Mestiço (Angola)
+  level: 3
+  parent: mix.africa
+  endonym: Mestiço
+  alt_names:
+  - Mestiço
+  - Mestico (Angola)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Part of EPR's 'Mbundu-Mestico' group in Angola.
+- id: mix.mestico_moz
+  name: Mestiço (Mozambique)
+  level: 3
+  parent: mix.africa
+  endonym: Mestiço
+  alt_names:
+  - Mestiço (Moçambique)
+  - Misto
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mozambique census 'mestiço/misto'.
+- id: mix.forro
+  name: Forro
+  level: 3
+  parent: mix.africa
+  endonym: Forro
+  alt_names:
+  - Santomean
+  - São Toméan creole
+  - Fôlô
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Creole people of São Tomé; Angolares and Tongas are not split without a count.
+- id: mix.annobonese
+  name: Annobonese
+  level: 3
+  parent: mix.africa
+  endonym: Annobonés
+  alt_names:
+  - Annobon Islanders
+  - Fá d'Ambô
+  - Ambô
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR group in Equatorial Guinea; Portuguese-creole speaking islanders.
+- id: mix.metis
+  name: Métis
+  level: 3
+  parent: mix.north_america
+  endonym: Métis
+  alt_names:
+  - Metis
+  - Michif
+  - Bois-Brûlés
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous identity 'Métis'; US Métis where reported.
+- id: mix.anglo_indian
+  name: Anglo-Indian
+  level: 3
+  parent: mix.asia
+  endonym: null
+  alt_names:
+  - Anglo-Indians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mix.burgher
+  name: Burgher
+  level: 3
+  parent: mix.asia
+  endonym: null
+  alt_names:
+  - Sri Lankan Burgher
+  - Dutch Burgher
+  - Portuguese Burgher
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Sri Lanka census 'Burgher'.
+- id: mix.eurasian
+  name: Eurasian
+  level: 3
+  parent: mix.asia
+  endonym: null
+  alt_names:
+  - Eurasians
+  - Singaporean Eurasian
+  - Malaysian Eurasian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Singapore census 'Eurasian'; Malaysian Eurasians.
+- id: mix.kristang
+  name: Kristang
+  level: 3
+  parent: mix.asia
+  endonym: Kristang
+  alt_names:
+  - Portuguese-Eurasian (Malacca)
+  - Serani
+  - Portugis
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mix.macanese
+  name: Macanese
+  level: 3
+  parent: mix.asia
+  endonym: Macaense
+  alt_names:
+  - Macaense
+  - Filhos da terra
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Macau by-census 'Macanese'.
+- id: mix.indo
+  name: Indo
+  level: 3
+  parent: mix.asia
+  endonym: Indo
+  alt_names:
+  - Indo-European (Dutch-Indonesian)
+  - Indische Nederlander
+  - Indo-Dutch
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mix.unspecified
+  name: Mixed, unspecified
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Mixed or multiple ethnic groups (unspecified)
+  - Multiracial, unspecified
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: R11 default for an unnamed 'Mixed' answer where no country leaf applies.
+- id: mix.other
+  name: Other mixed peoples
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).
+- id: mix.mixed_gbr
+  name: Mixed, unspecified (United Kingdom)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Mixed or multiple ethnic groups (Scotland)
+  - Mixed (Northern Ireland)
+  - Other Mixed or Multiple ethnic background
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R11: Scotland 2022 and Northern Ireland 2021 single ''Mixed'' categories and England and Wales ''Other Mixed''.'
+- id: mix.mixed_tto
+  name: Mixed, unspecified (Trinidad and Tobago)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Mixed-Other (Trinidad and Tobago)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: R11. 'Mixed - African/East Indian' (Dougla) is split 50/50 between its named groups instead (brief section 5).
+- id: mix.mixed_guy
+  name: Mixed, unspecified (Guyana)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Mixed (Guyana)
+  - Mixed race Guyanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R11: Guyana census ''Mixed''.'
+- id: mix.mixed_jam
+  name: Mixed, unspecified (Jamaica)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Mixed (Jamaica)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R11: Jamaica census ''Mixed''.'
+- id: mix.mixed_sur
+  name: Mixed, unspecified (Suriname)
+  level: 3
+  parent: mix.nfs
+  endonym: Gemengd
+  alt_names:
+  - Gemengd
+  - Mixed (Suriname)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R11: Suriname census ''Gemengd''.'
+- id: mix.mixed_caribbean
+  name: Mixed, unspecified (other Caribbean)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Mixed (Bahamas)
+  - Mixed (Barbados)
+  - Mixed (Bermuda)
+  - Mixed (Cayman Islands)
+  - Mixed (Belize)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R11: ''Mixed'' answers in other English-speaking Caribbean censuses, each too small for its own leaf.'
+- id: mix.mixed_ncl
+  name: Several communities (New Caledonia)
+  level: 3
+  parent: mix.nfs
+  endonym: Plusieurs communautés
+  alt_names:
+  - Plusieurs communautés
+  - Métis (Nouvelle-Calédonie)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: New Caledonia census answer 'Plusieurs communautés'. Pending an L2 for mixed Pacific peoples (none in the approved
+    tree); placed under mix.nfs meanwhile.
+- id: mix.demi
+  name: Demi
+  level: 3
+  parent: mix.nfs
+  endonym: Demi
+  alt_names:
+  - Demis
+  - Afa
+  - Mixed Polynesian-European (French Polynesia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed Polynesian-European people of French Polynesia (no census count). Pending an L2 for mixed Pacific peoples (none
+    in the approved tree); placed under mix.nfs meanwhile.
+- id: mix.part_european_fji
+  name: Part-European (Fiji)
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Part-European
+  - Kai Loma
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Fiji census 'Part-European'. Pending an L2 for mixed Pacific peoples (none in the approved tree); placed under mix.nfs
+    meanwhile.
+- id: mix.part_i_kiribati
+  name: Part I-Kiribati
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - I-Kiribati/mixed
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Kiribati census 'Part I-Kiribati'. Pending an L2 for mixed Pacific peoples (none in the approved tree); placed under
+    mix.nfs meanwhile.
+- id: mix.pitcairn_norfolk
+  name: Pitcairn and Norfolk Islander
+  level: 3
+  parent: mix.nfs
+  endonym: null
+  alt_names:
+  - Pitcairners
+  - Norfolk Islander
+  - Pitkern
+  - Norf'k
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Descendants of the Bounty mutineers and Tahitians. Pending an L2 for mixed Pacific peoples (none in the approved
+    tree); placed under mix.nfs meanwhile.

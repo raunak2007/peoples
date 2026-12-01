@@ -1,0 +1,5174 @@
+# L3/L4 staging nodes for 'ind' (taxonomy seeding, milestone 2).
+# 342 nodes, 339 leaves. Generated; validate with
+#   python3 -m pipeline.taxonomy_merge check taxonomy/l3/ind.yaml
+- id: ind.inuit
+  name: Inuit
+  level: 3
+  parent: ind.arctic
+  endonym: Inuit
+  alt_names:
+  - Kalaallit
+  - Greenlandic Inuit
+  - Inuvialuit
+  - Eskimos
+  - Esquimaux
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous identity 'Inuit'; Greenland (birthplace proxy only) maps the Greenland-born here.
+- id: ind.inupiat
+  name: Iñupiat
+  level: 3
+  parent: ind.arctic
+  endonym: Iñupiat
+  alt_names:
+  - Inupiat
+  - Inupiaq
+  - Alaskan Eskimo (north)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.yupik
+  name: Yup'ik
+  level: 3
+  parent: ind.arctic
+  endonym: Yupiit
+  alt_names:
+  - Yupik
+  - Central Alaskan Yup'ik
+  - Siberian Yupik
+  - Cup'ik
+  - Eskimos (Russia)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Includes Siberian Yupik (Russian census 'Eskimosy').
+- id: ind.unangan
+  name: Unangan
+  level: 3
+  parent: ind.arctic
+  endonym: Unangax̂
+  alt_names:
+  - Aleut
+  - Aleuts
+  - Unangax
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.sugpiaq
+  name: Sugpiaq
+  level: 3
+  parent: ind.arctic
+  endonym: Sugpiaq
+  alt_names:
+  - Alutiiq
+  - Pacific Yupik
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.alaska_native_unspecified
+  name: Alaska Native, unspecified
+  level: 3
+  parent: ind.arctic
+  endonym: null
+  alt_names:
+  - Alaska Native tribes, not specified
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census residual (rule 7).
+- id: ind.tlingit
+  name: Tlingit
+  level: 3
+  parent: ind.north_america
+  endonym: Lingít
+  alt_names:
+  - Tlinkit
+  - Tlingit-Haida (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.haida
+  name: Haida
+  level: 3
+  parent: ind.north_america
+  endonym: X̱aayda
+  alt_names:
+  - Tlingit-Haida (part)
+  - Kaigani
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Canadian census Indigenous ancestry.
+- id: ind.tsimshian
+  name: Tsimshian
+  level: 3
+  parent: ind.north_america
+  endonym: Ts'msyen
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Canadian census Indigenous ancestry.
+- id: ind.nisgaa
+  name: Nisga'a
+  level: 3
+  parent: ind.north_america
+  endonym: Nisg̱a'a
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.gitxsan
+  name: Gitxsan
+  level: 3
+  parent: ind.north_america
+  endonym: Gitxsan
+  alt_names:
+  - Gitksan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.kwakwakawakw
+  name: Kwakwaka'wakw
+  level: 3
+  parent: ind.north_america
+  endonym: Kwakwaka'wakw
+  alt_names:
+  - Kwakiutl
+  - Kwagiulth
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.nuu_chah_nulth
+  name: Nuu-chah-nulth
+  level: 3
+  parent: ind.north_america
+  endonym: Nuu-chah-nulth
+  alt_names:
+  - Nootka
+  - Nuuchahnulth
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.salish
+  name: Salish
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - Coast Salish
+  - Puget Sound Salish
+  - Stó:lō
+  - Secwepemc
+  - Shuswap
+  - Syilx
+  - Okanagan
+  - Interior Salish
+  - Salish, n.i.e.
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US grouping 'Puget Sound Salish' and Canadian 'Salish, n.i.e.'; Salish nations not split without counts.
+- id: ind.yakama
+  name: Yakama
+  level: 3
+  parent: ind.north_america
+  endonym: Mamachatpam
+  alt_names:
+  - Yakima
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.colville
+  name: Colville
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - Confederated Tribes of the Colville Reservation
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. A confederation of twelve tribes reported as one grouping.
+- id: ind.dene
+  name: Dene
+  level: 3
+  parent: ind.north_america
+  endonym: Dene
+  alt_names:
+  - Athabascan
+  - Alaskan Athabascan
+  - Athapaskans
+  - Denesuline
+  - Chipewyan
+  - Tłı̨chǫ
+  - Dogrib
+  - Slavey
+  - Gwich'in
+  - Dakelh
+  - Carrier
+  - Tsilhqot'in
+  - Dene Tha'
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Northern Athabaskan peoples of Canada and Alaska (US grouping 'Alaskan Athabascan', Canadian 'Dene' and nation origins).
+    Navajo and Apache are separate.
+- id: ind.cree
+  name: Cree
+  level: 3
+  parent: ind.north_america
+  endonym: Nēhiyawak
+  alt_names:
+  - Nehiyawak
+  - Eeyou
+  - Iyiyuu
+  - Swampy Cree
+  - Plains Cree
+  - Woods Cree
+  - Moose Cree
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry. Also a US grouping.
+- id: ind.oji_cree
+  name: Oji-Cree
+  level: 3
+  parent: ind.north_america
+  endonym: Anishininiw
+  alt_names:
+  - Anishininew
+  - Severn Ojibwa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.ojibwe
+  name: Ojibwe
+  level: 3
+  parent: ind.north_america
+  endonym: Anishinaabe
+  alt_names:
+  - Anishinaabe
+  - Chippewa
+  - Ojibway
+  - Ojibwa
+  - Mississauga
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'US grouping ''Chippewa'' and Canadian ''Ojibway'' (rule 5: one node).'
+- id: ind.saulteaux
+  name: Saulteaux
+  level: 3
+  parent: ind.north_america
+  endonym: Nakawē
+  alt_names:
+  - Plains Ojibwe
+  - Nakawe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry. Kept apart from Ojibwe because the Canadian census counts it.
+- id: ind.odawa
+  name: Odawa
+  level: 3
+  parent: ind.north_america
+  endonym: Odaawaa
+  alt_names:
+  - Ottawa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Canadian census Indigenous ancestry.
+- id: ind.potawatomi
+  name: Potawatomi
+  level: 3
+  parent: ind.north_america
+  endonym: Bodéwadmi
+  alt_names:
+  - Bodewadmi
+  - Pottawatomie
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.algonquin
+  name: Algonquin
+  level: 3
+  parent: ind.north_america
+  endonym: Anishinàbeg
+  alt_names:
+  - Omàmiwininiwak
+  - Algonkin
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.innu
+  name: Innu
+  level: 3
+  parent: ind.north_america
+  endonym: Innu
+  alt_names:
+  - Montagnais
+  - Naskapi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.atikamekw
+  name: Atikamekw
+  level: 3
+  parent: ind.north_america
+  endonym: Atikamekw Nehirowisiw
+  alt_names:
+  - Attikamek
+  - Tête-de-Boule
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.mikmaq
+  name: Mi'kmaq
+  level: 3
+  parent: ind.north_america
+  endonym: Mi'kmaq
+  alt_names:
+  - Micmac
+  - Mi'kmaw
+  - Qalipu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.wolastoqiyik
+  name: Wolastoqiyik
+  level: 3
+  parent: ind.north_america
+  endonym: Wolastoqiyik
+  alt_names:
+  - Maliseet
+  - Malecite
+  - Passamaquoddy (where combined)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.abenaki
+  name: Abenaki
+  level: 3
+  parent: ind.north_america
+  endonym: Wabanaki
+  alt_names:
+  - Abénaquis
+  - W8banaki
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.wendat
+  name: Wendat
+  level: 3
+  parent: ind.north_america
+  endonym: Wendat
+  alt_names:
+  - Huron-Wendat
+  - Huron
+  - Wyandot
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census Indigenous ancestry.
+- id: ind.haudenosaunee
+  name: Haudenosaunee
+  level: 3
+  parent: ind.north_america
+  endonym: Haudenosaunee
+  alt_names:
+  - Iroquois
+  - Six Nations
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Canadian census Indigenous ancestry. L4 = nations where counted.
+- id: ind.haudenosaunee.mohawk
+  name: Mohawk
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: Kanien'kehá:ka
+  alt_names:
+  - Kanienkehaka
+  - Agnier
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.haudenosaunee.oneida
+  name: Oneida
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: Onʌyota'a:ka
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.haudenosaunee.seneca
+  name: Seneca
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: 'Onödowá''ga:'
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.haudenosaunee.cayuga
+  name: Cayuga
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: Gayogo̱hó:nǫ'
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.haudenosaunee.onondaga
+  name: Onondaga
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: Onöñda'gega'
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.haudenosaunee.tuscarora
+  name: Tuscarora
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: Skarù:ręʔ
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.haudenosaunee.unspecified
+  name: Haudenosaunee, nation unspecified
+  level: 4
+  parent: ind.haudenosaunee
+  endonym: null
+  alt_names:
+  - Iroquois (unspecified)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual.
+- id: ind.lenape
+  name: Lenape
+  level: 3
+  parent: ind.north_america
+  endonym: Lenape
+  alt_names:
+  - Delaware
+  - Munsee
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.shawnee
+  name: Shawnee
+  level: 3
+  parent: ind.north_america
+  endonym: Shaawanwaki
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.menominee
+  name: Menominee
+  level: 3
+  parent: ind.north_america
+  endonym: Mamaceqtaw
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.ho_chunk
+  name: Ho-Chunk
+  level: 3
+  parent: ind.north_america
+  endonym: Hoocąk
+  alt_names:
+  - Winnebago
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.kickapoo
+  name: Kickapoo
+  level: 3
+  parent: ind.north_america
+  endonym: Kiikaapoa
+  alt_names:
+  - Kikapoo
+  - Kikapú
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US tribe and INEGI language group (Coahuila).
+- id: ind.lakota_dakota
+  name: Lakota / Dakota
+  level: 3
+  parent: ind.north_america
+  endonym: Oceti Sakowin
+  alt_names:
+  - Sioux
+  - Lakota
+  - Dakota
+  - Dakota Sioux
+  - Oceti Sakowin
+  - Yankton
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US grouping 'Sioux' and Canadian 'Dakota'. Exonym 'Sioux' kept as an alternative name (rule 9).
+- id: ind.nakoda
+  name: Nakoda
+  level: 3
+  parent: ind.north_america
+  endonym: Nakoda
+  alt_names:
+  - Assiniboine
+  - Stoney
+  - Stoney Nakoda
+  - Assiniboins
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US 'Assiniboine' and Canadian 'Stoney'.
+- id: ind.blackfoot
+  name: Blackfoot
+  level: 3
+  parent: ind.north_america
+  endonym: Niitsitapi
+  alt_names:
+  - Blackfeet
+  - Siksika
+  - Kainai
+  - Piikani
+  - Siksikaitsitapi
+  - Siksik
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Canadian census Indigenous ancestry.
+- id: ind.crow
+  name: Apsáalooke
+  level: 3
+  parent: ind.north_america
+  endonym: Apsáalooke
+  alt_names:
+  - Crow
+  - Apsarokas
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.cheyenne
+  name: Cheyenne
+  level: 3
+  parent: ind.north_america
+  endonym: Tsétsėhéstȧhese
+  alt_names:
+  - Tsitsistas
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.arapaho
+  name: Arapaho
+  level: 3
+  parent: ind.north_america
+  endonym: Hinono'eino
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.kiowa
+  name: Kiowa
+  level: 3
+  parent: ind.north_america
+  endonym: Ka'igwu
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.comanche
+  name: Comanche
+  level: 3
+  parent: ind.north_america
+  endonym: Nʉmʉnʉʉ
+  alt_names:
+  - Numunuu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.osage
+  name: Osage
+  level: 3
+  parent: ind.north_america
+  endonym: Ni-u-kon-ska
+  alt_names:
+  - Wazhazhe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.cherokee
+  name: Cherokee
+  level: 3
+  parent: ind.north_america
+  endonym: Aniyvwiya
+  alt_names:
+  - Tsalagi
+  - Aniyunwiya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.choctaw
+  name: Choctaw
+  level: 3
+  parent: ind.north_america
+  endonym: Chahta
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.chickasaw
+  name: Chickasaw
+  level: 3
+  parent: ind.north_america
+  endonym: Chikashsha
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.muscogee
+  name: Muscogee
+  level: 3
+  parent: ind.north_america
+  endonym: Mvskoke
+  alt_names:
+  - Creek
+  - Mvskoke
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.seminole
+  name: Seminole
+  level: 3
+  parent: ind.north_america
+  endonym: Simanó-li
+  alt_names:
+  - Miccosukee
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.lumbee
+  name: Lumbee
+  level: 3
+  parent: ind.north_america
+  endonym: Lumbee
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.houma
+  name: Houma
+  level: 3
+  parent: ind.north_america
+  endonym: Houma
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.navajo
+  name: Diné
+  level: 3
+  parent: ind.north_america
+  endonym: Diné
+  alt_names:
+  - Navajo
+  - Navaho
+  - Navahos
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.apache
+  name: Apache
+  level: 3
+  parent: ind.north_america
+  endonym: Ndé
+  alt_names:
+  - Ndee
+  - Apaches
+  - Mescalero
+  - Chiricahua
+  - Jicarilla
+  - White Mountain Apache
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.pueblo
+  name: Pueblo
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - Pueblo peoples
+  - Zuni
+  - Laguna
+  - Acoma
+  - Taos
+  - Tewa
+  - Keres
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Individual Pueblos are not split without counts.
+- id: ind.hopi
+  name: Hopi
+  level: 3
+  parent: ind.north_america
+  endonym: Hopituh Shi-nu-mu
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.tohono_oodham
+  name: Tohono O'odham
+  level: 3
+  parent: ind.north_america
+  endonym: Tohono O'odham
+  alt_names:
+  - Papago
+  - Pápago
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Also INEGI language group (Sonora).
+- id: ind.pima
+  name: Akimel O'odham
+  level: 3
+  parent: ind.north_america
+  endonym: Akimel O'odham
+  alt_names:
+  - Pima
+  - O'ob
+  - Pima Bajo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping. Mexican Pima (O'ob) included.
+- id: ind.yaqui
+  name: Yoeme
+  level: 3
+  parent: ind.north_america
+  endonym: Yoeme
+  alt_names:
+  - Yaqui
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'US grouping and INEGI language group (rule 5: one node). Placed under North America; Sonoran homeland.'
+- id: ind.yuman
+  name: Yuman peoples
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - Yuman
+  - Quechan
+  - Mohave
+  - Hualapai
+  - Havasupai
+  - Yavapai
+  - Kumeyaay
+  - Kumiai
+  - Paipai
+  - Cucapá
+  - Kiliwa
+  - Kilihui
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US grouping 'Yuman' and INEGI's Baja California Yuman language groups.
+- id: ind.paiute
+  name: Paiute
+  level: 3
+  parent: ind.north_america
+  endonym: Numu
+  alt_names:
+  - Numu
+  - Northern Paiute
+  - Southern Paiute
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.shoshone
+  name: Shoshone
+  level: 3
+  parent: ind.north_america
+  endonym: Newe
+  alt_names:
+  - Newe
+  - Shoshones
+  - Western Shoshone
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.ute
+  name: Ute
+  level: 3
+  parent: ind.north_america
+  endonym: Núuchi-u
+  alt_names:
+  - Nuuchiu
+  - Utah
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census AIAN tribal grouping.
+- id: ind.other_north_american
+  name: Other Native American and First Nations
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - Other American Indian tribes
+  - Nez Perce
+  - Pawnee
+  - Ponca
+  - Omaha
+  - Wampanoag
+  - Ktunaxa
+  - Nuxalk
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US and Canadian tribes and nations below the leaf threshold (R12); raw counts kept.
+- id: ind.american_indian_unspecified
+  name: American Indian, tribe not specified
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - American Indian (unspecified)
+  - American Indians (EPR)
+  - Native American, unspecified
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census residual (rule 7).
+- id: ind.first_nations_unspecified
+  name: First Nations, unspecified
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names:
+  - First Nations n.o.s.
+  - North American Indian n.o.s.
+  - Canadian and French American Indian
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Canadian census residual and the US grouping 'Canadian and French American Indian'.
+- id: ind.nahua
+  name: Nahua
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Nahuatlaca
+  alt_names:
+  - Nahuatl
+  - Náhuatl
+  - Aztecs
+  - Mexica
+  - Macehualli
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.yucatec_maya
+  name: Yucatec Maya
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Maaya
+  alt_names:
+  - Maya (Yucatán)
+  - Maya yucateco
+  - Mayas
+  - Maya (EPR, Mexico)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group). Also Belize census
+    ''Yucatec Maya''.'
+- id: ind.tseltal
+  name: Tseltal
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Winik atel
+  alt_names:
+  - Tzeltal
+  - Tseltal Maya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.tsotsil
+  name: Tsotsil
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Batsil winik
+  alt_names:
+  - Tzotzil
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.chol
+  name: Ch'ol
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Winik
+  alt_names:
+  - Chol
+  - Choli
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.tojolabal
+  name: Tojolabal
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Tojolwinik'otik
+  alt_names:
+  - Tojolabali
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.chontal_tabasco
+  name: Yokot'an
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Yokot'an
+  alt_names:
+  - Chontal de Tabasco
+  - Chontal Maya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.lacandon
+  name: Lacandón
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Hach Winik
+  alt_names:
+  - Lacandons
+  - Hach Winik
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.teenek
+  name: Teenek
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Teenek
+  alt_names:
+  - Huastec
+  - Huasteco
+  - Huaztec
+  - Wastek
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mixtec
+  name: Mixtec
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ñuu Savi
+  alt_names:
+  - Mixteco
+  - Ñuu Savi
+  - Tu'un Savi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.zapotec
+  name: Zapotec
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Binnizá
+  alt_names:
+  - Zapoteco
+  - Zapotecs
+  - Bene Xon
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.chatino
+  name: Chatino
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Kitse cha'tnio
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.otomi
+  name: Otomí
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Hñähñu
+  alt_names:
+  - Otomi
+  - Hñähñu
+  - Ñuhu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mazahua
+  name: Mazahua
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Jñatjo
+  alt_names:
+  - Jñatrjo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.matlatzinca
+  name: Matlatzinca
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Pjiekakjo
+  alt_names:
+  - Matlatzincans (Pirindas)
+  - Pirinda
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.pame
+  name: Xi'iuy
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Xi'iuy
+  alt_names:
+  - Pame
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.chichimeca_jonaz
+  name: Úza
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Úza
+  alt_names:
+  - Chichimeca Jonaz
+  - Ezar
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mazatec
+  name: Mazatec
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ha shuta enima
+  alt_names:
+  - Mazateco
+  - Mazatecs
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.chinantec
+  name: Chinantec
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Tsa ju jmí
+  alt_names:
+  - Chinanteco
+  - Chinantecs
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.cuicatec
+  name: Cuicatec
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Nduudu yu
+  alt_names:
+  - Cuicateco
+  - Cuicatecs
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.popoloca
+  name: Popoloca
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ngiwa
+  alt_names:
+  - Popolocs of Puebla State
+  - Ngiwa
+  - Chocholteco (where combined)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group). Oto-Manguean; not
+    the Mixe-Zoque Popoluca.'
+- id: ind.amuzgo
+  name: Amuzgo
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Tzjon Non
+  alt_names:
+  - Amuzgos
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.triqui
+  name: Triqui
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Tinujei
+  alt_names:
+  - Trique
+  - Driki
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mephaa
+  name: Me'phaa
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Me'phaa
+  alt_names:
+  - Tlapanec
+  - Tlapaneco
+  - Tlapanecs
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mixe
+  name: Ayuuk
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ayuuk
+  alt_names:
+  - Mixe
+  - Ayöök
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.zoque
+  name: Zoque
+  level: 3
+  parent: ind.mesoamerica
+  endonym: O'de püt
+  alt_names:
+  - Zoques
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.popoluca
+  name: Popoluca
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names:
+  - Popolucs of Veracruz State
+  - Popolocs of Veracruz State
+  - Sierra Popoluca
+  - Zoque-Popoluca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group). Mixe-Zoque peoples
+    of Veracruz.'
+- id: ind.huave
+  name: Ikoots
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ikoots
+  alt_names:
+  - Huave
+  - Mero Ikooc
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.chontal_oaxaca
+  name: Chontal of Oaxaca
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Slijuala xanuk
+  alt_names:
+  - Chontal de Oaxaca
+  - Tequistlatec
+  - Chontal of Oaxaca State
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.totonac
+  name: Totonac
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Tachiwín
+  alt_names:
+  - Totonaco
+  - Totonacos
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.tepehua
+  name: Tepehua
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Hamasipini
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.purepecha
+  name: P'urhépecha
+  level: 3
+  parent: ind.mesoamerica
+  endonym: P'urhépecha
+  alt_names:
+  - Purépecha
+  - Tarascan
+  - Tarascans
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.wixarika
+  name: Wixárika
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Wixárika
+  alt_names:
+  - Huichol
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.cora
+  name: Náayeri
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Náayeri
+  alt_names:
+  - Cora
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.tepehuano_sur
+  name: O'dam
+  level: 3
+  parent: ind.mesoamerica
+  endonym: O'dam
+  alt_names:
+  - Southern Tepehuán
+  - Tepehuano del sur
+  - Tepehuanos (south)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.tepehuano_norte
+  name: O'dami
+  level: 3
+  parent: ind.mesoamerica
+  endonym: O'dami
+  alt_names:
+  - Northern Tepehuán
+  - Tepehuano del norte
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.raramuri
+  name: Rarámuri
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Rarámuri
+  alt_names:
+  - Tarahumara
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.guarijio
+  name: Makurawe
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Makurawe
+  alt_names:
+  - Guarijío
+  - Warihó
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mayo
+  name: Yoreme
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Yoreme
+  alt_names:
+  - Mayo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
+- id: ind.mexican_indigenous_unspecified
+  name: Indigenous, no group specified (Mexico)
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names:
+  - Mexican American Indian
+  - Indígena (autoadscripción, sin lengua)
+  - Other indigenous groups (EPR, Mexico)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'R15: Mexicans who self-ascribe as Indigenous but speak no Indigenous language (about 16 million in 2020); also the
+    US grouping ''Mexican American Indian''.'
+- id: ind.other_mesoamerican
+  name: Other Mesoamerican and Mexican Indigenous
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names:
+  - Seri
+  - Comcaac
+  - Opata
+  - Tlahuica
+  - Ixcatec
+  - Ayapanec
+  - Chocholtec
+  - Kiliwa (if not Yuman)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mexican and Mesoamerican peoples below the leaf threshold (R12).
+- id: ind.kiche
+  name: K'iche'
+  level: 3
+  parent: ind.mesoamerica
+  endonym: K'iche'
+  alt_names:
+  - Quiché
+  - Quiche
+  - Kiche
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.qeqchi
+  name: Q'eqchi'
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Q'eqchi'
+  alt_names:
+  - Kekchí
+  - Kekchi
+  - Ketchi Maya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo. Also Belize ('Ketchi Maya') and Mexico.
+- id: ind.kaqchikel
+  name: Kaqchikel
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Kaqchikel
+  alt_names:
+  - Cakchiquel
+  - Kakchiquels
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.mam
+  name: Mam
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Mam
+  alt_names:
+  - Mame
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo. Also an INEGI language group.
+- id: ind.qanjobal
+  name: Q'anjob'al
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Q'anjob'al
+  alt_names:
+  - Kanjobal
+  - Kanjobali
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo. Also in Mexico.
+- id: ind.achi
+  name: Achi
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Achi
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.ixil
+  name: Ixil
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ixil
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.tzutujil
+  name: Tz'utujil
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Tz'utujil
+  alt_names:
+  - Tzutujil
+  - Tsutujil
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.chuj
+  name: Chuj
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Chuj
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo. Also in Mexico.
+- id: ind.jakalteko
+  name: Popti'
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Popti'
+  alt_names:
+  - Jakalteko
+  - Jacalteco
+  - Jalaltecs (Jacaltecs)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.akateko
+  name: Akateko
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Akateko
+  alt_names:
+  - Acateco
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.awakateko
+  name: Awakateko
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Awakateko
+  alt_names:
+  - Aguacateco
+  - Aguatecs
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.chalchiteko
+  name: Chalchiteko
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Chalchiteko
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.poqomam
+  name: Poqomam
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Poqomam
+  alt_names:
+  - Pocomam
+  - Pocoman
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.poqomchi
+  name: Poqomchi'
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Poqomchi'
+  alt_names:
+  - Pocomchí
+  - Pocomchi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.sakapulteko
+  name: Sakapulteko
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Sakapulteko
+  alt_names:
+  - Sacapulteco
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.sipakapense
+  name: Sipakapense
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Sipakapense
+  alt_names:
+  - Sipacapense
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.tektiteko
+  name: Tektiteko
+  level: 3
+  parent: ind.mesoamerica
+  endonym: B'a'aj
+  alt_names:
+  - Teco
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.uspanteko
+  name: Uspanteko
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Uspanteko
+  alt_names:
+  - Uspantecs
+  - Uspanteco
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.chorti
+  name: Ch'orti'
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Ch'orti'
+  alt_names:
+  - Chortí
+  - Chorti
+  - Maya Chortí
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo. Also Honduras census 'Maya Chortí'.
+- id: ind.mopan
+  name: Mopan
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Mopan
+  alt_names:
+  - Mopan Maya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo. Also Belize census 'Mopan Maya'.
+- id: ind.itza
+  name: Itza'
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Itza'
+  alt_names:
+  - Itzá
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census Maya pueblo.
+- id: ind.xinka
+  name: Xinka
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Xinka
+  alt_names:
+  - Xinca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guatemala 2018 census pueblo; non-Maya.
+- id: ind.pipil
+  name: Nahua-Pipil
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Nawat
+  alt_names:
+  - Pipil
+  - Nawat
+  - Nahua (El Salvador)
+  - Nahua (Honduras)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: El Salvador and Honduras census Nahua/Pipil.
+- id: ind.nicarao
+  name: Nahoa-Nicarao
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names:
+  - Nicarao
+  - Nahoa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nicaragua 2005 census.
+- id: ind.chorotega
+  name: Chorotega
+  level: 3
+  parent: ind.mesoamerica
+  endonym: Chorotega
+  alt_names:
+  - Chorotega-Nahua-Mange
+  - Chorotegi-Mange
+  - Mangue
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nicaragua and Costa Rica census.
+- id: ind.sutiava
+  name: Xiu-Sutiava
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names:
+  - Sutiaba
+  - Subtiaba
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nicaragua 2005 census.
+- id: ind.central_american_indigenous_unspecified
+  name: Central American Indigenous, unspecified
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names:
+  - Central American Indian
+  - Maya (unspecified)
+  - Maya (EPR, Guatemala/Belize)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US grouping 'Central American Indian' and Maya answers with no pueblo (rule 7).
+- id: ind.lenca
+  name: Lenca
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Lenca
+  alt_names:
+  - Lenka
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Honduras and El Salvador census.
+- id: ind.cacaopera_matagalpa
+  name: Cacaopera-Matagalpa
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: null
+  alt_names:
+  - Kakawira
+  - Cacaopera
+  - Matagalpa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: El Salvador 'Kakawira' and Nicaragua 'Cacaopera-Matagalpa' (one people).
+- id: ind.miskitu
+  name: Miskitu
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Miskitu
+  alt_names:
+  - Miskito
+  - Miskitos
+  - Mosquito
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Honduras and Nicaragua census.
+- id: ind.mayangna
+  name: Mayangna
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Mayangna
+  alt_names:
+  - Sumu
+  - Tawahka
+  - Sumus
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nicaragua 'Mayangna-Sumu' and Honduras 'Tawahka'.
+- id: ind.rama
+  name: Rama
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Rama
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Nicaragua 2005 census.
+- id: ind.pech
+  name: Pech
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Pech
+  alt_names:
+  - Paya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Honduras census.
+- id: ind.tolupan
+  name: Tolupan
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Tol
+  alt_names:
+  - Xicaque
+  - Jicaque
+  - Torrupan (Jikaque)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Honduras census.
+- id: ind.ngabe
+  name: Ngäbe
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Ngäbe
+  alt_names:
+  - Guaymí
+  - Guaymi
+  - Ngäbe-Buglé (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama and Costa Rica census.
+- id: ind.bugle
+  name: Buglé
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Buglé
+  alt_names:
+  - Bokotá
+  - Ngäbe-Buglé (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama census 'Buglé' and 'Bokota'.
+- id: ind.guna
+  name: Guna
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Dule
+  alt_names:
+  - Kuna
+  - Cuna
+  - Cunas
+  - Tule
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama and Colombia census.
+- id: ind.naso
+  name: Naso Tjërdi
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Naso
+  alt_names:
+  - Teribe
+  - Térraba
+  - Terraba
+  - Naso
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama and Costa Rica census.
+- id: ind.bribri
+  name: Bribri
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Bribri
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica and Panama census.
+- id: ind.cabecar
+  name: Cabécar
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Cabécar
+  alt_names:
+  - Cabecar
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica census.
+- id: ind.brunca
+  name: Brunca
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Brunka
+  alt_names:
+  - Boruca
+  - Brunka
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica census.
+- id: ind.maleku
+  name: Maleku
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Maleku
+  alt_names:
+  - Guatuso
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica census.
+- id: ind.huetar
+  name: Huetar
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Huetar
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Costa Rica census.
+- id: ind.embera
+  name: Emberá
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Emberá
+  alt_names:
+  - Embera
+  - Chocos
+  - Emberá Chamí
+  - Emberá Katío
+  - Emberá Dóbida
+  - Épera
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama and Colombia census; Colombian Emberá sub-groups not split here.
+- id: ind.wounaan
+  name: Wounaan
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Wounaan
+  alt_names:
+  - Waunana
+  - Noanamá
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Panama and Colombia census.
+- id: ind.wayuu
+  name: Wayuu
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Wayuu
+  alt_names:
+  - Guajiro
+  - Goajiro
+  - Wayú
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia and Venezuela census; largest Indigenous people of both.
+- id: ind.anu
+  name: Añu
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Añu
+  alt_names:
+  - Paraujano
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people.
+- id: ind.kogui
+  name: Kogui
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Kágaba
+  alt_names:
+  - Kogi
+  - Kággaba
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.arhuaco
+  name: Iku
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Iku
+  alt_names:
+  - Arhuaco
+  - Ijka
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.wiwa
+  name: Wiwa
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Wiwa
+  alt_names:
+  - Arsario
+  - Sanká
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.kankuamo
+  name: Kankuamo
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Kankuamo
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.ette_ennaka
+  name: Ette Ennaka
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Ette Ennaka
+  alt_names:
+  - Chimila
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.zenu
+  name: Zenú
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Zenú
+  alt_names:
+  - Senú
+  - Sinú
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.mokana
+  name: Mokaná
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Mokaná
+  alt_names:
+  - Mocaná
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.yukpa
+  name: Yukpa
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Yukpa
+  alt_names:
+  - Yuko
+  - Motilones (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Venezuela 2011 census Indigenous people.
+- id: ind.bari
+  name: Barí
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Barí
+  alt_names:
+  - Motilón
+  - Motilones (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Venezuela 2011 census Indigenous people.
+- id: ind.awa
+  name: Awá
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Awá
+  alt_names:
+  - Awá Kwaiker
+  - Coaiquer
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia and Ecuador census (Barbacoan).
+- id: ind.chachi
+  name: Chachi
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Chachi
+  alt_names:
+  - Cayapa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census nationality (Barbacoan).
+- id: ind.tsachila
+  name: Tsáchila
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Tsáchila
+  alt_names:
+  - Colorado
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census nationality (Barbacoan).
+- id: ind.kalinago
+  name: Kalinago
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Kalinago
+  alt_names:
+  - Island Carib
+  - Carib (Dominica)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Dominica census 'Kalinago/Carib'.
+- id: ind.taino
+  name: Taíno
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: Taíno
+  alt_names:
+  - Taino
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US census write-in tribe (mainly Puerto Ricans); a revived identity, counted where reported.
+- id: ind.other_isthmo_caribbean
+  name: Other Isthmo-Colombian and Caribbean Indigenous
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: null
+  alt_names:
+  - Ulwa
+  - Ulva
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).
+- id: ind.quechua
+  name: Quechua
+  level: 3
+  parent: ind.andean
+  endonym: Runa
+  alt_names:
+  - Runa
+  - Qhichwa
+  - Quichua
+  - Indigenous peoples of the Andes (EPR, Peru)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru and Bolivia census 'Quechua'; also Argentina and Chile. Ecuador's Kichwa is a separate L3 (below).
+- id: ind.kichwa
+  name: Kichwa
+  level: 3
+  parent: ind.andean
+  endonym: Runakuna
+  alt_names:
+  - Kichwa (Ecuador)
+  - Indigenous highland peoples (Kichwa)
+  - Quichua (Ecuador)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador's Kichwa nationality; kept apart from Quechua because Ecuador counts it as its own nationality with pueblos
+    (L4).
+- id: ind.kichwa.puruha
+  name: Puruhá
+  level: 4
+  parent: ind.kichwa
+  endonym: Puruhá
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.kayambi
+  name: Kayambi
+  level: 4
+  parent: ind.kichwa
+  endonym: Kayambi
+  alt_names:
+  - Cayambi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.otavalo
+  name: Otavalo
+  level: 4
+  parent: ind.kichwa
+  endonym: Otavalo
+  alt_names:
+  - Otavaleño
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.panzaleo
+  name: Panzaleo
+  level: 4
+  parent: ind.kichwa
+  endonym: Panzaleo
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.saraguro
+  name: Saraguro
+  level: 4
+  parent: ind.kichwa
+  endonym: Saraguro
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.kanari
+  name: Kañari
+  level: 4
+  parent: ind.kichwa
+  endonym: Kañari
+  alt_names:
+  - Cañari
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.karanki
+  name: Karanki
+  level: 4
+  parent: ind.kichwa
+  endonym: Karanki
+  alt_names:
+  - Caranqui
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.chibuleo
+  name: Chibuleo
+  level: 4
+  parent: ind.kichwa
+  endonym: Chibuleo
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.salasaka
+  name: Salasaka
+  level: 4
+  parent: ind.kichwa
+  endonym: Salasaka
+  alt_names:
+  - Salasaca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.kisapincha
+  name: Kisapincha
+  level: 4
+  parent: ind.kichwa
+  endonym: Kisapincha
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.tomabela
+  name: Tomabela
+  level: 4
+  parent: ind.kichwa
+  endonym: Tomabela
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.waranka
+  name: Waranka
+  level: 4
+  parent: ind.kichwa
+  endonym: Waranka
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.natabuela
+  name: Natabuela
+  level: 4
+  parent: ind.kichwa
+  endonym: Natabuela
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.kitu_kara
+  name: Kitu Kara
+  level: 4
+  parent: ind.kichwa
+  endonym: Kitu Kara
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.palta
+  name: Palta
+  level: 4
+  parent: ind.kichwa
+  endonym: Palta
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo.
+- id: ind.kichwa.amazonian
+  name: Amazonian Kichwa
+  level: 4
+  parent: ind.kichwa
+  endonym: Napo Runa
+  alt_names:
+  - Kichwa amazónico
+  - Napo Runa
+  - Canelos
+  - Kichwa (Peru, Amazon)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census Kichwa pueblo. Also Amazonian Kichwa of Peru and Colombia.
+- id: ind.kichwa.unspecified
+  name: Kichwa, pueblo unspecified
+  level: 4
+  parent: ind.kichwa
+  endonym: null
+  alt_names:
+  - Kichwa de la Sierra (sin pueblo)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual.
+- id: ind.aymara
+  name: Aymara
+  level: 3
+  parent: ind.andean
+  endonym: Aymara
+  alt_names:
+  - Aimara
+  - Jaqi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia, Peru, Chile and Argentina census.
+- id: ind.uru
+  name: Uru
+  level: 3
+  parent: ind.andean
+  endonym: Uru
+  alt_names:
+  - Uros
+  - Uru-Chipaya
+  - Uru-Murato
+  - Chipaya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people. Peru 2017 census Indigenous people.
+- id: ind.kolla
+  name: Kolla
+  level: 3
+  parent: ind.andean
+  endonym: Kolla
+  alt_names:
+  - Colla
+  - Coya
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina and Chile census (Chile 'Colla').
+- id: ind.diaguita
+  name: Diaguita
+  level: 3
+  parent: ind.andean
+  endonym: Diaguita
+  alt_names:
+  - Calchaquí
+  - Diaguita-Calchaquí
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chile and Argentina census.
+- id: ind.atacameno
+  name: Lickanantay
+  level: 3
+  parent: ind.andean
+  endonym: Lickanantay
+  alt_names:
+  - Atacameño
+  - Atacama
+  - Likan Antai
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chile and Argentina census.
+- id: ind.omaguaca
+  name: Omaguaca
+  level: 3
+  parent: ind.andean
+  endonym: Omaguaca
+  alt_names:
+  - Humahuaca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.nasa
+  name: Nasa
+  level: 3
+  parent: ind.andean
+  endonym: Nasa
+  alt_names:
+  - Páez
+  - Paez
+  - Paese
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.misak
+  name: Misak
+  level: 3
+  parent: ind.andean
+  endonym: Misak
+  alt_names:
+  - Guambiano
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.pastos
+  name: Pastos
+  level: 3
+  parent: ind.andean
+  endonym: Pasto
+  alt_names:
+  - Pasto
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Also Ecuador.
+- id: ind.yanacona
+  name: Yanacona
+  level: 3
+  parent: ind.andean
+  endonym: Yanacona
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.kokonuko
+  name: Kokonuko
+  level: 3
+  parent: ind.andean
+  endonym: Kokonuko
+  alt_names:
+  - Coconuco
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.totoro
+  name: Totoró
+  level: 3
+  parent: ind.andean
+  endonym: Totoró
+  alt_names:
+  - Polindara
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.kamentsa
+  name: Kamëntšá
+  level: 3
+  parent: ind.andean
+  endonym: Kamëntšá
+  alt_names:
+  - Kamsá
+  - Sibundoy
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.inga
+  name: Inga
+  level: 3
+  parent: ind.andean
+  endonym: Inga
+  alt_names:
+  - Ingano
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Quechuan-speaking.
+- id: ind.pijao
+  name: Pijao
+  level: 3
+  parent: ind.andean
+  endonym: Pijao
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.muisca
+  name: Muisca
+  level: 3
+  parent: ind.andean
+  endonym: Muysca
+  alt_names:
+  - Chibcha
+  - Muisca, Paese, Cofan, etc.
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.timoto_cuica
+  name: Timoto-Cuica
+  level: 3
+  parent: ind.andean
+  endonym: null
+  alt_names:
+  - Timote
+  - Cuica
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people.
+- id: ind.other_andean
+  name: Other Andean Indigenous
+  level: 3
+  parent: ind.andean
+  endonym: null
+  alt_names:
+  - Jaqaru
+  - Kawki
+  - Tonocoté
+  - Lule
+  - Sanavirón (if Andean)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).
+- id: ind.ashaninka
+  name: Asháninka
+  level: 3
+  parent: ind.amazonian
+  endonym: Asháninka
+  alt_names:
+  - Campa
+  - Ashaninca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people. Also Brazil.
+- id: ind.asheninka
+  name: Ashéninka
+  level: 3
+  parent: ind.amazonian
+  endonym: Ashéninka
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.matsigenka
+  name: Matsigenka
+  level: 3
+  parent: ind.amazonian
+  endonym: Matsigenka
+  alt_names:
+  - Machiguenga
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.nomatsigenga
+  name: Nomatsigenga
+  level: 3
+  parent: ind.amazonian
+  endonym: Nomatsigenga
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.yanesha
+  name: Yanesha
+  level: 3
+  parent: ind.amazonian
+  endonym: Yanesha
+  alt_names:
+  - Amuesha
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.yine
+  name: Yine
+  level: 3
+  parent: ind.amazonian
+  endonym: Yine
+  alt_names:
+  - Piro
+  - Manchineri
+  - Maniteneris
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people. Brazil 'Manchineri' (one people).
+- id: ind.shipibo_konibo
+  name: Shipibo-Konibo
+  level: 3
+  parent: ind.amazonian
+  endonym: Shipibo-Konibo
+  alt_names:
+  - Shipibo
+  - Conibo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.kakataibo
+  name: Kakataibo
+  level: 3
+  parent: ind.amazonian
+  endonym: Kakataibo
+  alt_names:
+  - Cashibo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.awajun
+  name: Awajún
+  level: 3
+  parent: ind.amazonian
+  endonym: Awajún
+  alt_names:
+  - Aguaruna
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.wampis
+  name: Wampis
+  level: 3
+  parent: ind.amazonian
+  endonym: Wampis
+  alt_names:
+  - Huambisa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.shuar
+  name: Shuar
+  level: 3
+  parent: ind.amazonian
+  endonym: Shuar
+  alt_names:
+  - Jívaro
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census nationality.
+- id: ind.achuar
+  name: Achuar
+  level: 3
+  parent: ind.amazonian
+  endonym: Achuar
+  alt_names:
+  - Achuale
+  - Achual
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador and Peru census.
+- id: ind.kandozi
+  name: Kandozi
+  level: 3
+  parent: ind.amazonian
+  endonym: Kandozi
+  alt_names:
+  - Candoshi
+  - Kandozi-Chapra
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.shawi
+  name: Shawi
+  level: 3
+  parent: ind.amazonian
+  endonym: Shawi
+  alt_names:
+  - Chayahuita
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.waorani
+  name: Waorani
+  level: 3
+  parent: ind.amazonian
+  endonym: Waorani
+  alt_names:
+  - Huaorani
+  - Auca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador census nationality.
+- id: ind.cofan
+  name: A'i Cofán
+  level: 3
+  parent: ind.amazonian
+  endonym: A'i
+  alt_names:
+  - Cofán
+  - Kofán
+  - A'i
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador and Colombia census.
+- id: ind.siona_secoya
+  name: Siona and Secoya
+  level: 3
+  parent: ind.amazonian
+  endonym: null
+  alt_names:
+  - Siona
+  - Secoya
+  - Airo Pai
+  - Siekopai
+  - Coreguaje, Sioni, etc.
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ecuador nationalities and Colombian/Peruvian Western Tukanoan peoples.
+- id: ind.korebaju
+  name: Korebaju
+  level: 3
+  parent: ind.amazonian
+  endonym: Korebaju
+  alt_names:
+  - Coreguaje
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.kukama
+  name: Kukama
+  level: 3
+  parent: ind.amazonian
+  endonym: Kukama-Kukamiria
+  alt_names:
+  - Cocama
+  - Cocama-Cocamilla
+  - Kokama
+  - Cocamas
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people. Brazil 'Kokama'.
+- id: ind.yagua
+  name: Yagua
+  level: 3
+  parent: ind.amazonian
+  endonym: Nihamwo
+  alt_names:
+  - Yahua
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Peru 2017 census Indigenous people.
+- id: ind.uitoto
+  name: Murui-Muinane
+  level: 3
+  parent: ind.amazonian
+  endonym: Murui
+  alt_names:
+  - Uitoto
+  - Huitoto
+  - Witoto
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Peru 2017 census Indigenous people.
+- id: ind.bora
+  name: Bora
+  level: 3
+  parent: ind.amazonian
+  endonym: Bora
+  alt_names:
+  - Miraña
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Peru 2017 census Indigenous people.
+- id: ind.tikuna
+  name: Tikuna
+  level: 3
+  parent: ind.amazonian
+  endonym: Magüta
+  alt_names:
+  - Ticuna
+  - Magüta
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Also Colombia and Peru.
+- id: ind.yukuna
+  name: Yukuna
+  level: 3
+  parent: ind.amazonian
+  endonym: Yukuna
+  alt_names:
+  - Matapí
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.tukano
+  name: Tukano
+  level: 3
+  parent: ind.amazonian
+  endonym: Ye'pâ-masa
+  alt_names:
+  - Tucano
+  - Dasea
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Brazil census Indigenous people (etnia).
+- id: ind.cubeo
+  name: Cubeo
+  level: 3
+  parent: ind.amazonian
+  endonym: Pamiwa
+  alt_names:
+  - Kubeo
+  - Pamiwa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.baniwa
+  name: Baniwa-Curripaco
+  level: 3
+  parent: ind.amazonian
+  endonym: Wakuénai
+  alt_names:
+  - Baniwa
+  - Curripaco
+  - Kurripako
+  - Baniva
+  - Baniwe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One people in Brazil, Colombia and Venezuela.
+- id: ind.bare
+  name: Baré
+  level: 3
+  parent: ind.amazonian
+  endonym: Baré
+  alt_names:
+  - Bare
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.puinave
+  name: Puinave
+  level: 3
+  parent: ind.amazonian
+  endonym: Wãnsöjöt
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.piapoco
+  name: Piapoco
+  level: 3
+  parent: ind.amazonian
+  endonym: Dzase
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people.
+- id: ind.sikuani
+  name: Sikuani
+  level: 3
+  parent: ind.amazonian
+  endonym: Sikuani
+  alt_names:
+  - Jivi
+  - Hiwi
+  - Guahibo
+  - Guajibo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Colombia 2018 census Indigenous people. Venezuela 2011 census Indigenous people. (Jivi).
+- id: ind.piaroa
+  name: Uwottüja
+  level: 3
+  parent: ind.amazonian
+  endonym: Uwottüja
+  alt_names:
+  - Piaroa
+  - Wóthïha
+  - De'aruwa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people. Colombia 2018 census Indigenous people.
+- id: ind.pume
+  name: Pumé
+  level: 3
+  parent: ind.amazonian
+  endonym: Pumé
+  alt_names:
+  - Yaruro
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people.
+- id: ind.yanomami
+  name: Yanomami
+  level: 3
+  parent: ind.amazonian
+  endonym: Yanomami
+  alt_names:
+  - Yanomamö
+  - Sanumá
+  - Ninam
+  - Yanomam
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Venezuela 2011 census Indigenous people.
+- id: ind.yekuana
+  name: Ye'kwana
+  level: 3
+  parent: ind.amazonian
+  endonym: Ye'kwana
+  alt_names:
+  - Ye'kuana
+  - Maquiritare
+  - Makiritare
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people. Brazil census Indigenous people (etnia).
+- id: ind.enepa
+  name: E'ñepa
+  level: 3
+  parent: ind.amazonian
+  endonym: E'ñepa
+  alt_names:
+  - Panare
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people.
+- id: ind.pemon
+  name: Pemón
+  level: 3
+  parent: ind.amazonian
+  endonym: Pemón
+  alt_names:
+  - Pemon
+  - Taurepang
+  - Arekuna
+  - Kamarakoto
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people. Brazil 'Taurepang'.
+- id: ind.kapon
+  name: Kapon
+  level: 3
+  parent: ind.amazonian
+  endonym: Kapon
+  alt_names:
+  - Akawaio
+  - Patamona
+  - Ingarikó
+  - Kapong
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guyana's Akawaio and Patamona and Brazil's Ingarikó.
+- id: ind.makushi
+  name: Makushi
+  level: 3
+  parent: ind.amazonian
+  endonym: Makushi
+  alt_names:
+  - Macuxi
+  - Macushi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Also Guyana.
+- id: ind.wapishana
+  name: Wapishana
+  level: 3
+  parent: ind.amazonian
+  endonym: Wapichan
+  alt_names:
+  - Wapixana
+  - Wapichan
+  - Maopitians
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Also Guyana.
+- id: ind.wai_wai
+  name: Wai-Wai
+  level: 3
+  parent: ind.amazonian
+  endonym: Wai-Wai
+  alt_names:
+  - Waiwai
+  - Mawayana
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guyana and Brazil.
+- id: ind.lokono
+  name: Lokono
+  level: 3
+  parent: ind.amazonian
+  endonym: Lokono
+  alt_names:
+  - Arawak
+  - Arawak (Guyana, Suriname)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guyana, Suriname, French Guiana.
+- id: ind.kalina
+  name: Kali'na
+  level: 3
+  parent: ind.amazonian
+  endonym: Kali'na
+  alt_names:
+  - Carib
+  - Galibi
+  - Galibis
+  - Kariña
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people. Also Suriname, French Guiana, Guyana, Brazil.
+- id: ind.kumanagoto
+  name: Kumanagoto
+  level: 3
+  parent: ind.amazonian
+  endonym: null
+  alt_names:
+  - Cumanagoto
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people.
+- id: ind.warao
+  name: Warao
+  level: 3
+  parent: ind.amazonian
+  endonym: Warao
+  alt_names:
+  - Warrau
+  - Guarao
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Venezuela 2011 census Indigenous people. Also Guyana and Suriname.
+- id: ind.tiriyo
+  name: Tiriyó
+  level: 3
+  parent: ind.amazonian
+  endonym: Tarëno
+  alt_names:
+  - Trio
+  - Tirio
+  - Tarëno
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Suriname and Brazil.
+- id: ind.wayampi
+  name: Wayampi
+  level: 3
+  parent: ind.amazonian
+  endonym: Wajãpi
+  alt_names:
+  - Wajãpi
+  - Oyampi
+  - Oyampik
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil and French Guiana.
+- id: ind.chiquitano
+  name: Chiquitano
+  level: 3
+  parent: ind.amazonian
+  endonym: Monkox
+  alt_names:
+  - Besiro
+  - Monkox
+  - Paiconecas (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people. Largest lowland Bolivian nation.
+- id: ind.mojeno
+  name: Mojeño
+  level: 3
+  parent: ind.amazonian
+  endonym: Mojeño
+  alt_names:
+  - Moxeño
+  - Mojo
+  - Trinitario
+  - Ignaciano
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.guarayo
+  name: Guarayo
+  level: 3
+  parent: ind.amazonian
+  endonym: Gwarayu
+  alt_names:
+  - Gwarayu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.movima
+  name: Movima
+  level: 3
+  parent: ind.amazonian
+  endonym: Movima
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.itonama
+  name: Itonama
+  level: 3
+  parent: ind.amazonian
+  endonym: Itonama
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.yuracare
+  name: Yuracaré
+  level: 3
+  parent: ind.amazonian
+  endonym: Yurakaré
+  alt_names:
+  - Yuracare
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.tacana
+  name: Tacana
+  level: 3
+  parent: ind.amazonian
+  endonym: Tacana
+  alt_names:
+  - Takana
+  - Toromonas (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.leco
+  name: Leco
+  level: 3
+  parent: ind.amazonian
+  endonym: Leco
+  alt_names:
+  - Lapa Lapa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.moseten
+  name: Mosetén
+  level: 3
+  parent: ind.amazonian
+  endonym: Mosetén
+  alt_names:
+  - Tsimane'
+  - Chimán
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people. Tsimane' included.
+- id: ind.baure
+  name: Baure
+  level: 3
+  parent: ind.amazonian
+  endonym: Baure
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia census nation or Indigenous people.
+- id: ind.kaxinawa
+  name: Huni Kuin
+  level: 3
+  parent: ind.amazonian
+  endonym: Huni Kuin
+  alt_names:
+  - Kaxinawá
+  - Cashinahua
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Also Peru.
+- id: ind.matses
+  name: Matsés
+  level: 3
+  parent: ind.amazonian
+  endonym: Matsés
+  alt_names:
+  - Mayoruna
+  - Mayorunas
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil and Peru.
+- id: ind.kanamari
+  name: Kanamari
+  level: 3
+  parent: ind.amazonian
+  endonym: Tüküná
+  alt_names:
+  - Canamari
+  - Catukinas (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.kulina
+  name: Madija
+  level: 3
+  parent: ind.amazonian
+  endonym: Madija
+  alt_names:
+  - Kulina
+  - Culina
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Also Peru.
+- id: ind.apurina
+  name: Apurinã
+  level: 3
+  parent: ind.amazonian
+  endonym: Popũkare
+  alt_names:
+  - Apurina
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.mura
+  name: Mura
+  level: 3
+  parent: ind.amazonian
+  endonym: Mura
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.munduruku
+  name: Munduruku
+  level: 3
+  parent: ind.amazonian
+  endonym: Wuyjuyu
+  alt_names:
+  - Mundurucu
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.satere_mawe
+  name: Sateré-Mawé
+  level: 3
+  parent: ind.amazonian
+  endonym: Sateré-Mawé
+  alt_names:
+  - Maué
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.tenetehara
+  name: Tenetehara
+  level: 3
+  parent: ind.amazonian
+  endonym: Tenetehara
+  alt_names:
+  - Guajajara
+  - Tembé
+  - Tenetehara (Guajajara, Tembe, etc.)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.kayapo
+  name: Mebêngôkre
+  level: 3
+  parent: ind.amazonian
+  endonym: Mebêngôkre
+  alt_names:
+  - Kayapó
+  - Cayapo
+  - Kaiapó
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.xavante
+  name: A'uwẽ
+  level: 3
+  parent: ind.amazonian
+  endonym: A'uwẽ Uptabi
+  alt_names:
+  - Xavante
+  - Shavante
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.xerente
+  name: Akwẽ
+  level: 3
+  parent: ind.amazonian
+  endonym: Akwẽ
+  alt_names:
+  - Xerente
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.kraho
+  name: Krahô
+  level: 3
+  parent: ind.amazonian
+  endonym: Mehin
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.karaja
+  name: Iny
+  level: 3
+  parent: ind.amazonian
+  endonym: Iny
+  alt_names:
+  - Karajá
+  - Caraja
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.bororo
+  name: Boe
+  level: 3
+  parent: ind.amazonian
+  endonym: Boe
+  alt_names:
+  - Bororo
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.paresi
+  name: Haliti
+  level: 3
+  parent: ind.amazonian
+  endonym: Haliti
+  alt_names:
+  - Paresí
+  - Pareci
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.nambikwara
+  name: Nambikwara
+  level: 3
+  parent: ind.amazonian
+  endonym: Anunsu
+  alt_names:
+  - Nambiquara
+  - Nambikwara (Navaite, Tagnani, etc.)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.potiguara
+  name: Potiguara
+  level: 3
+  parent: ind.amazonian
+  endonym: Potiguara
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.pataxo
+  name: Pataxó
+  level: 3
+  parent: ind.amazonian
+  endonym: Pataxó
+  alt_names:
+  - Pataxó Hã-Hã-Hãe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.tupinamba
+  name: Tupinambá
+  level: 3
+  parent: ind.amazonian
+  endonym: Tupinambá
+  alt_names:
+  - Tupinambá de Olivença
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.xukuru
+  name: Xukuru
+  level: 3
+  parent: ind.amazonian
+  endonym: Xukuru
+  alt_names:
+  - Xucuru
+  - Xukuru do Ororubá
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.pankararu
+  name: Pankararu
+  level: 3
+  parent: ind.amazonian
+  endonym: Pankararu
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.atikum
+  name: Atikum
+  level: 3
+  parent: ind.amazonian
+  endonym: Atikum
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.fulnio
+  name: Fulni-ô
+  level: 3
+  parent: ind.amazonian
+  endonym: Fulni-ô
+  alt_names:
+  - Yaathe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.xakriaba
+  name: Xakriabá
+  level: 3
+  parent: ind.amazonian
+  endonym: Xakriabá
+  alt_names:
+  - Amoipia (GREG)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.tremembe
+  name: Tremembé
+  level: 3
+  parent: ind.amazonian
+  endonym: Tremembé
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.kiriri
+  name: Kiriri
+  level: 3
+  parent: ind.amazonian
+  endonym: Kiriri
+  alt_names:
+  - Kariri
+  - Kariri-Xocó
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). North-eastern Brazil (Atlantic forest and caatinga) people; no lowland L2
+    outside Amazonia, so placed under Amazonian (see report).
+- id: ind.other_amazonian
+  name: Other Amazonian and lowland South American
+  level: 3
+  parent: ind.amazonian
+  endonym: null
+  alt_names:
+  - Xinguano peoples
+  - Kawaiwete
+  - Kisêdjê
+  - Hupda
+  - Nadëb
+  - Wayana
+  - Palikur
+  - Karipuna
+  - Arara
+  - Asurini
+  - Parakanã
+  - Karitiana
+  - Guató
+  - Bakairi
+  - Krenak
+  - Achagua
+  - Andoa
+  - Sápara
+  - Shiwiar
+  - Urarina
+  - Harakbut
+  - Cavineño
+  - Ese Ejja
+  - Cayubaba
+  - Moré
+  - Desano
+  - Nukak
+  - Hoti
+  - Mapoyo
+  - Chaima
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Amazonian, Guianan and eastern Brazilian peoples below the leaf threshold (R12). Country adapters add leaves through
+    sources/<ISO3>/new_groups.yaml when a census count reaches 1,000.
+- id: ind.amerindian_guy
+  name: Amerindian, unspecified (Guyana)
+  level: 3
+  parent: ind.amazonian
+  endonym: null
+  alt_names:
+  - Amerindian (Guyana census)
+  - Indigenous peoples (EPR, Guyana)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guyana's census counts one 'Amerindian' category (rule 7).
+- id: ind.inheemsen_sur
+  name: Indigenous, unspecified (Suriname)
+  level: 3
+  parent: ind.amazonian
+  endonym: Inheemsen
+  alt_names:
+  - Inheemsen
+  - Indigenous Peoples (Arawaks and Caribs) (EPR)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Suriname's census counts one 'Inheemsen' category (rule 7).
+- id: ind.mapuche
+  name: Mapuche
+  level: 3
+  parent: ind.southern_cone
+  endonym: Mapuche
+  alt_names:
+  - Araucanians
+  - Araucanians (Mapuche)
+  - Huilliche
+  - Williche
+  - Pehuenche
+  - Lafkenche
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chile and Argentina census; Mapuche sub-groups not split without counts.
+- id: ind.rankulche
+  name: Rankülche
+  level: 3
+  parent: ind.southern_cone
+  endonym: Rankülche
+  alt_names:
+  - Ranquel
+  - Ranquele
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.tehuelche
+  name: Aónikenk
+  level: 3
+  parent: ind.southern_cone
+  endonym: Aónikenk
+  alt_names:
+  - Tehuelche
+  - Tehuelche and Óna
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.selknam
+  name: Selk'nam
+  level: 3
+  parent: ind.southern_cone
+  endonym: Selk'nam
+  alt_names:
+  - Ona
+  - Óna
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.kawesqar
+  name: Kawésqar
+  level: 3
+  parent: ind.southern_cone
+  endonym: Kawésqar
+  alt_names:
+  - Alacaluf
+  - Alacalufe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chile census.
+- id: ind.yagan
+  name: Yagán
+  level: 3
+  parent: ind.southern_cone
+  endonym: Yagán
+  alt_names:
+  - Yámana
+  - Yamana (Yahgan)
+  - Yahgan
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chile census.
+- id: ind.huarpe
+  name: Huarpe
+  level: 3
+  parent: ind.southern_cone
+  endonym: Huarpe
+  alt_names:
+  - Warpe
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.comechingon
+  name: Comechingón
+  level: 3
+  parent: ind.southern_cone
+  endonym: Comechingón
+  alt_names:
+  - Henia-Kamiare
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.charrua
+  name: Charrúa
+  level: 3
+  parent: ind.southern_cone
+  endonym: Charrúa
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census; Uruguayan Indigenous ancestry.
+- id: ind.guarani
+  name: Guaraní
+  level: 3
+  parent: ind.southern_cone
+  endonym: Avá
+  alt_names:
+  - Guarani
+  - Tupí-Guaraní
+  - Guaraní and other eastern indigenous groups (EPR)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Guaraní peoples of Paraguay, Brazil, Bolivia and Argentina. L4 = Guaraní peoples counted by the Paraguayan, Brazilian
+    and Bolivian censuses.
+- id: ind.guarani.kaiowa
+  name: Kaiowá
+  level: 4
+  parent: ind.guarani
+  endonym: Paĩ Tavyterã
+  alt_names:
+  - Guarani Kaiowá
+  - Paĩ Tavyterã
+  - Pai Tavytera
+  - Caingua (part)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil 'Guarani Kaiowá' and Paraguay 'Paĩ Tavyterã' (one people).
+- id: ind.guarani.mbya
+  name: Mbyá
+  level: 4
+  parent: ind.guarani
+  endonym: Mbyá
+  alt_names:
+  - Guarani Mbya
+  - Mbyá Guaraní
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: ind.guarani.ava
+  name: Avá Guaraní
+  level: 4
+  parent: ind.guarani
+  endonym: Avá
+  alt_names:
+  - Nhandeva
+  - Ñandeva (Brazil)
+  - Chiripá
+  - Avá Chiripá
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay 'Avá Guaraní' and Brazil 'Guarani Nhandeva' (one people).
+- id: ind.guarani.chiriguano
+  name: Chaco Guaraní
+  level: 4
+  parent: ind.guarani
+  endonym: Ava-Izoceño
+  alt_names:
+  - Chiriguano
+  - Guaraní (Bolivia)
+  - Guaraní Occidental
+  - Isoseño
+  - Ava Guaraní (Argentina)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bolivia 'Guaraní', Paraguay 'Guaraní Occidental' and Argentine Ava Guaraní of the Chaco.
+- id: ind.guarani.nandeva
+  name: Guaraní Ñandeva
+  level: 4
+  parent: ind.guarani
+  endonym: Tapiete
+  alt_names:
+  - Tapieté
+  - Guaraní Ñandeva (Paraguay)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay 'Guaraní Ñandeva' and Bolivian/Argentine Tapieté.
+- id: ind.guarani.ache
+  name: Aché
+  level: 4
+  parent: ind.guarani
+  endonym: Aché
+  alt_names:
+  - Guayakí
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people. Tupi-Guaraní-speaking forest people.
+- id: ind.guarani.unspecified
+  name: Guaraní, people unspecified
+  level: 4
+  parent: ind.guarani
+  endonym: null
+  alt_names:
+  - Guaraní (unspecified)
+  - Tupí Guaraní (Argentina)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual.
+- id: ind.qom
+  name: Qom
+  level: 3
+  parent: ind.southern_cone
+  endonym: Qom
+  alt_names:
+  - Toba
+  - Toba Qom
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people. Paraguay census Indigenous people.
+- id: ind.moqoit
+  name: Moqoit
+  level: 3
+  parent: ind.southern_cone
+  endonym: Moqoit
+  alt_names:
+  - Mocoví
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.pilaga
+  name: Pilagá
+  level: 3
+  parent: ind.southern_cone
+  endonym: Pilagá
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people.
+- id: ind.kadiweu
+  name: Kadiwéu
+  level: 3
+  parent: ind.southern_cone
+  endonym: Ejiwajegi
+  alt_names:
+  - Caduveo
+  - Mbayá
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Guaicuruan.
+- id: ind.wichi
+  name: Wichí
+  level: 3
+  parent: ind.southern_cone
+  endonym: Wichí
+  alt_names:
+  - Mataco
+  - Weenhayek
+  - Wenhayek
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people. Bolivia 'Weenhayek'.
+- id: ind.chorote
+  name: Iyojwa'ja
+  level: 3
+  parent: ind.southern_cone
+  endonym: Iyojwa'ja
+  alt_names:
+  - Chorote
+  - Choroti
+  - Manjui
+  - Manjuy
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people. Paraguay census Indigenous people. (Manjui).
+- id: ind.nivacle
+  name: Nivaclé
+  level: 3
+  parent: ind.southern_cone
+  endonym: Nivaclé
+  alt_names:
+  - Chulupí
+  - Ashluslay
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people. Also Argentina.
+- id: ind.maka
+  name: Maká
+  level: 3
+  parent: ind.southern_cone
+  endonym: Maká
+  alt_names:
+  - Maca
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.enlhet
+  name: Enlhet
+  level: 3
+  parent: ind.southern_cone
+  endonym: Enlhet
+  alt_names:
+  - Enlhet Norte
+  - Lengua (north)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.enxet
+  name: Enxet
+  level: 3
+  parent: ind.southern_cone
+  endonym: Enxet
+  alt_names:
+  - Enxet Sur
+  - Lengua (south)
+  - Lengua
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.angaite
+  name: Angaité
+  level: 3
+  parent: ind.southern_cone
+  endonym: Angaité
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.sanapana
+  name: Sanapaná
+  level: 3
+  parent: ind.southern_cone
+  endonym: Sanapaná
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.toba_maskoy
+  name: Toba Maskoy
+  level: 3
+  parent: ind.southern_cone
+  endonym: Enenlhet
+  alt_names:
+  - Maskoy
+  - Enenlhet
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.ishir
+  name: Ishir
+  level: 3
+  parent: ind.southern_cone
+  endonym: Ishir
+  alt_names:
+  - Chamacoco
+  - Ybytoso
+  - Tomárãho
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people.
+- id: ind.ayoreo
+  name: Ayoreo
+  level: 3
+  parent: ind.southern_cone
+  endonym: Ayoreode
+  alt_names:
+  - Ayoreode
+  - Guarañoco
+  - Moro (Paraguay)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Paraguay census Indigenous people. Bolivia census nation or Indigenous people.
+- id: ind.chane
+  name: Chané
+  level: 3
+  parent: ind.southern_cone
+  endonym: Chané
+  alt_names:
+  - Chane
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Argentina census Indigenous people. Arawak-origin people of the Chaco foothills.
+- id: ind.terena
+  name: Terena
+  level: 3
+  parent: ind.southern_cone
+  endonym: Terena
+  alt_names:
+  - Guana (Kinikinao, Terena)
+  - Kinikinau
+  - Guaná
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia). Paraguay's Guaná included.
+- id: ind.kaingang
+  name: Kaingang
+  level: 3
+  parent: ind.southern_cone
+  endonym: Kanhgág
+  alt_names:
+  - Caingangs
+  - Kanhgág
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.xokleng
+  name: Laklãnõ
+  level: 3
+  parent: ind.southern_cone
+  endonym: Laklãnõ
+  alt_names:
+  - Xokleng
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous people (etnia).
+- id: ind.other_southern_cone
+  name: Other Chaco and Southern Cone Indigenous
+  level: 3
+  parent: ind.southern_cone
+  endonym: null
+  alt_names:
+  - Pampa
+  - Vilela
+  - Sanavirón
+  - Tonocoté
+  - Guató
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).
+- id: ind.bra_unspecified
+  name: Indigenous, people not declared (Brazil)
+  level: 3
+  parent: ind.nfs
+  endonym: null
+  alt_names:
+  - Etnia não declarada
+  - Indigenous peoples (EPR, Brazil)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil census Indigenous persons with no people declared or an ill-defined answer (rule 7).
+- id: ind.south_american_indigenous_unspecified
+  name: South American Indigenous, unspecified
+  level: 3
+  parent: ind.nfs
+  endonym: null
+  alt_names:
+  - South American Indian
+  - Spanish American Indian
+  - Indígena (sin pueblo)
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: US groupings 'South American Indian' and 'Spanish American Indian', and Latin American census answers with no people
+    named (rule 7).
+- id: ind.unspecified
+  name: Indigenous American, unspecified
+  level: 3
+  parent: ind.nfs
+  endonym: null
+  alt_names:
+  - Indigenous peoples (unspecified)
+  - Indígena
+  - Pueblo originario no especificado
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rule 7 residual for this L1.
+- id: ind.other
+  name: Other Indigenous American
+  level: 3
+  parent: ind.nfs
+  endonym: null
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Groups below the leaf threshold (R12).
