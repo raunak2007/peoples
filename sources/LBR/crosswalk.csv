@@ -1,0 +1,20 @@
+source_code,source_label,group_id,share,basis,confidence,note
+0,none/only english,unk.national_identity_only,1,residual,low,"no tribe given (English only); includes Americo-Liberians, resolved to each unit's stated composition"
+1,bassa,waf.bassa,1,self_id,medium,
+2,gbandi,waf.gbandi,1,self_id,medium,
+3,belle,waf.belle,1,self_id,medium,
+4,dey,waf.dey,1,self_id,medium,
+5,gio,waf.dan,1,self_id,medium,Gio = Dan
+6,gola,waf.gola,1,self_id,medium,
+7,grebo,waf.grebo,1,self_id,medium,
+8,kissi,waf.kissi,1,self_id,medium,
+9,kpelle,waf.kpelle,1,self_id,medium,
+10,krahn,waf.krahn,1,self_id,medium,
+11,kru,waf.kru,1,self_id,medium,
+12,lorma,waf.loma,1,self_id,medium,
+13,mandingo,waf.malinke,1,self_id,medium,Liberian Mandingo (Konyanka/Maninka)
+14,mano,waf.mano,1,self_id,medium,
+15,mende,waf.mende,1,self_id,medium,
+16,sarpo,waf.sapo,1,self_id,medium,
+17,vai,waf.vai,1,self_id,medium,
+96,other,unk.other_unspecified,1,residual,low,

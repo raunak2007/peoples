@@ -1,0 +1,24 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,bobo,waf.bobo,0.5,self_id,low,Bobo (Bobo-Madaré) and Bwa (Bobo-Oulé) not distinguished; split by homeland
+1,bobo,waf.bwa,0.5,self_id,low,split by homeland
+2,dioula,waf.dyula,1,self_id,medium,
+3,fulfulde/ peulh,waf.fula,1,self_id,medium,
+4,gourmantche,waf.gurma,1,self_id,medium,
+5,gourounsi,waf.gurunsi,1,self_id,medium,
+6,lobi,waf.lobi,1,self_id,medium,
+7,mossi,waf.mossi,1,self_id,medium,
+8,senoufo,waf.senufo,1,self_id,medium,
+9,touareg/ bella,mena.tuareg,1,self_id,medium,
+10,dagara,waf.dagaba,1,self_id,medium,
+11,bissa,waf.bissa,1,self_id,medium,
+16,other burkinabé,waf.samo,0.25,self_id,low,"split of ""other Burkinabè"" among groups without a survey code (approximate), placed by homeland"
+16,other burkinabé,waf.marka,0.2,self_id,low,split of other Burkinabè; within: Boucle du Mouhoun|Hauts-Bassins|Cascades|Centre
+16,other burkinabé,waf.kurumba,0.15,self_id,low,split of other Burkinabè; by homeland
+16,other burkinabé,waf.bwa,0.1,self_id,low,split of other Burkinabè; by homeland
+16,other burkinabé,waf.dogon,0.05,self_id,low,split of other Burkinabè; by homeland
+16,other burkinabé,waf.songhai_people,0.05,self_id,low,split of other Burkinabè; by homeland
+16,other burkinabé,waf.other_gur,0.1,self_id,low,split of other Burkinabè
+16,other burkinabé,waf.other_mande,0.1,self_id,low,split of other Burkinabè
+21,ecowas countries,unk.foreign_unspecified,1,residual,low,
+22,other african countries,unk.foreign_unspecified,1,residual,low,
+23,other nationality,unk.foreign_unspecified,1,residual,low,

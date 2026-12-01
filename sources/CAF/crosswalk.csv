@@ -1,0 +1,14 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,haoussa,waf.hausa,1,self_id,medium,
+2,sara,nsa.sara,1,self_id,medium,
+3,mboum,waf.mbum,1,self_id,medium,
+4,gbaya,waf.gbaya,1,self_id,medium,
+5,mandjia,waf.manza,1,self_id,medium,Mandja = Manza
+6,banda,waf.banda,1,self_id,medium,
+7,ngbaka-bantou,waf.ngbaka,0.5,self_id,low,"Ngbaka and Bantu peoples of the south-west (approximate split); within: Lobaye|Bangui|Ombella-M'Poko"
+7,ngbaka-bantou,bnt.other_congo_basin,0.5,self_id,low,Bantu peoples of Lobaye and Sangha; within: Lobaye|Sangha-Mbaéré|Mambéré-Kadéï|Bangui
+8,yakoma-sango,waf.yakoma,0.6,self_id,low,"Yakoma and Sango (Ngbandi group; approximate split); within: Basse-Kotto|Mbomou|Ouaka|Bangui"
+8,yakoma-sango,waf.ngbandi,0.4,self_id,low,Sango; within: Basse-Kotto|Ouaka|Kémo|Bangui
+9,zande-nzakara,waf.zande,0.8,self_id,low,split by homeland
+9,zande-nzakara,waf.other_adamawa_ubangi,0.2,self_id,low,Nzakara; within: Mbomou|Haut-Mbomou
+96,other,unk.other_unspecified,1,residual,low,

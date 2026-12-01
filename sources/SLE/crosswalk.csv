@@ -1,0 +1,16 @@
+source_code,source_label,group_id,share,basis,confidence,note
+11,creole,afd.krio,1,self_id,medium,
+12,fullah,waf.fula,1,self_id,medium,
+13,kono,waf.kono,1,self_id,medium,
+14,limba,waf.limba,1,self_id,medium,
+15,loko,waf.loko,1,self_id,medium,
+16,mandingo,waf.malinke,1,self_id,medium,Madingo/Mandingo = Maninka (as in national_targets.csv)
+17,mende,waf.mende,1,self_id,medium,
+18,sherbro,waf.sherbro,1,self_id,medium,
+19,temne,waf.temne,1,self_id,medium,
+20,korankoh,waf.kuranko,1,self_id,medium,
+95,other sierra leone,waf.susu,0.46,self_id,low,"census 2015 groups without a survey code, in census proportions; within: Kambia|Port Loko|Western Area Urban|Western Area Rural|Bombali"
+95,other sierra leone,waf.kissi,0.4,self_id,low,within: Kailahun|Kono|Kenema
+95,other sierra leone,waf.jalonke,0.11,self_id,low,within: Koinadugu|Bombali
+95,other sierra leone,waf.krim,0.03,self_id,low,within: Pujehun|Bonthe
+96,other foreign,unk.foreign_unspecified,1,residual,low,

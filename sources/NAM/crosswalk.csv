@@ -1,0 +1,17 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,afrikaans,mix.coloured,0.45,language,low,"Afrikaans home language: Coloured, Afrikaner and Baster (approximate split); within: Khomas|Erongo|Hardap|Karas|Otjozondjupa|Omaheke"
+1,afrikaans,edn.afrikaner,0.35,language,low,within: Khomas|Erongo|Hardap|Karas|Otjozondjupa|Omaheke|Oshana
+1,afrikaans,mix.baster,0.2,language,low,within: Hardap|Khomas
+2,damara/nama,ksf.damara,0.55,language,low,Khoekhoegowab speakers (approximate split); by homeland
+2,damara/nama,ksf.nama,0.45,language,low,by homeland
+3,english,unk.other_unspecified,1,residual,low,English home language: no ethnic language; resolved to the unit's composition
+4,herero,bnt.herero,0.9,language,medium,Otjiherero (approximate split with Himba)
+4,herero,bnt.himba,0.1,language,low,within: Kunene|Cunene
+5,kwangali,bnt.kavango,1,language,medium,Rukavango languages
+6,lozi,bnt.lozi,0.4,language,low,"Silozi, the Zambezi region's lingua franca (Lozi, Mafwe, Subiya, Yeyi; approximate split); within: Caprivi|Khomas"
+6,lozi,bnt.mafwe,0.3,language,low,within: Caprivi
+6,lozi,bnt.subiya,0.2,language,low,within: Caprivi
+6,lozi,bnt.yeyi,0.1,language,low,within: Caprivi
+7,oshiwambo,bnt.ovambo,1,language,medium,
+8,san,ksf.san,1,language,medium,
+96,other,unk.other_unspecified,1,residual,low,"other languages (German, Setswana, Portuguese, other African)"

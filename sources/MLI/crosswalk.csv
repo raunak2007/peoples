@@ -1,0 +1,20 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,bambara,waf.bambara,1,self_id,medium,
+2,malinke,waf.malinke,1,self_id,medium,
+3,peulh,waf.fula,1,self_id,medium,
+4,sarakole/soninke/marka,waf.soninke,0.75,self_id,low,split of Sarakolé/Soninké/Marka (approx.); by homeland
+4,sarakole/soninke/marka,waf.marka,0.25,self_id,low,split of Sarakolé/Soninké/Marka (approx.); by homeland
+5,kassonke,waf.khassonke,1,self_id,medium,
+6,sonraï,waf.songhai_people,1,self_id,medium,
+7,dogon,waf.dogon,1,self_id,medium,
+8,touareg/bella,mena.tuareg,1,self_id,medium,Bella (Iklan) counted with Tuareg as in the survey
+9,sénoufo/minianka,waf.senufo,0.5,self_id,low,split of Sénoufo/Minianka (approx.); by homeland
+9,sénoufo/minianka,waf.minyanka,0.5,self_id,low,split of Sénoufo/Minianka (approx.); by homeland
+10,bobo,waf.bwa,0.7,self_id,low,Bobo of Mali are mostly Bwa (Bobo-Oulé); by homeland
+10,bobo,waf.bobo,0.3,self_id,low,by homeland
+11,bozo,waf.bozo,1,self_id,medium,
+12,arabe/maure,mena.bidhan,1,self_id,medium,Arabs and Moors of Mali (Kounta and Berabiche Arabs included)
+16,other malian ethnicity,unk.other_unspecified,1,residual,low,
+21,ecowas countries,unk.foreign_unspecified,1,residual,low,
+22,other african countries,unk.foreign_unspecified,1,residual,low,
+23,other nationalities,unk.foreign_unspecified,1,residual,low,

@@ -1,0 +1,16 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,soussou,waf.susu,1,self_id,medium,
+2,peul,waf.fula,1,self_id,medium,
+3,malinke,waf.malinke,1,self_id,medium,
+4,kissi,waf.kissi,1,self_id,medium,
+5,toma,waf.loma,1,self_id,medium,Toma = Loma
+6,guerze,waf.kpelle,1,self_id,medium,Guerzé = Kpelle
+96,other ethnicity,waf.jalonke,0.2,self_id,low,"split of ""other"" among Guinean groups without a code (approximate); within: Mamou|Faranah|Labe|Kankan"
+96,other ethnicity,waf.baga,0.15,self_id,low,within: Boke|Conakry|Kindia
+96,other ethnicity,waf.nalu,0.05,self_id,low,within: Boke
+96,other ethnicity,waf.other_atlantic,0.15,self_id,low,Landouma and others; within: Boke|Kindia|Conakry
+96,other ethnicity,waf.tenda,0.05,self_id,low,Koniagui and Bassari; within: Boke|Labe
+96,other ethnicity,waf.kono,0.1,self_id,low,within: Nzerekore
+96,other ethnicity,waf.mano,0.15,self_id,low,within: Nzerekore
+96,other ethnicity,waf.other_mande,0.15,self_id,low,
+97,foreigners,unk.foreign_unspecified,1,residual,low,

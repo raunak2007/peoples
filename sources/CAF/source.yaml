@@ -1,0 +1,47 @@
+tier: 2b
+publisher: The DHS Program (ICF) / Division des Statistiques et des Études Économiques, Central African Republic
+title: 'Enquête Démographique et de Santé, République Centrafricaine 1994-95 (CF1994DHS): women''s (IR) and men''s (MR) individual
+  recodes, ethnicity v131/mv131; GPS cluster file CFGE33FL'
+url: https://dhsprogram.com/data/dataset/Central-African-Republic_Standard-DHS_1994.cfm
+mirror_url: null
+manual_fetch: false
+account_required: true
+licence: 'DHS terms of use: non-commercial, no redistribution of microdata; aggregated results only (https://dhsprogram.com/data/terms-of-use.cfm;
+  project 251087). Boundaries: geoBoundaries gbOpen (open licence per country, https://www.geoboundaries.org)'
+licence_risk: non_commercial
+licence_status: ok
+year: 1995
+retrieved: '2026-12-01'
+sha256:
+  CFIR31DT.ZIP: 97fa44c220d8541c7d71e5145c9ef27d3d29d2dca3905d54963a9dd4bf357880
+  CFMR31DT.ZIP: 3efb0fc6b65a7211f96af7c3e068f40648379be5aa900f41ac0521baf3f3530f
+  CFGE33FL.ZIP: 8a7dfdc3a02a063e89c022dc13a085e7bafaf9d4a0510cdb641670abea303895
+  ../caf/geoBoundaries-CAF-ADM1.geojson: a910e3704e7389b7e454df32f92e28d6c46a8396df1f536b29877a7d29171a87
+  ../caf/geoBoundaries-CAF-ADM2.geojson: 560198d9a7c8a42c67a871ef8aa507aae83e818a61850388a45f655a3da07071
+unit_level: sub-prefecture (geoBoundaries ADM2) where >= 50 respondents in >= 3 clusters (30 units); the other sub-prefectures
+  of each prefecture merged into 'rest of <prefecture>' (16 units); 46 units in all
+mix_level: null
+boundary_vintage: geoBoundaries gbOpen CAF ADM1/ADM2 (current release, retrieved 2026-12-01); not the survey frame's boundaries
+sample_fraction: 0.001404
+category_basis:
+- residual
+- self_id
+known_problems:
+- 'Survey sample: 7,612 respondents (women 15-49 and men 15-59); regional shares carry sampling error, especially for small
+  groups and for units near the 50-respondent minimum.'
+- Only adults of reproductive age are interviewed; children and older people are assumed to share the composition of respondents
+  in the same unit.
+- GPS cluster points are displaced up to 2 km (urban) and 5 km (rural; 1% up to 10 km), so clusters near unit boundaries can
+  fall in the neighbouring unit.
+- Unit totals are the 2025 population grid, not the survey's weighted population, so national shares differ from the survey
+  report where the grid distributes people between regions differently from the survey frame (see NOTES.md).
+- Placement inside each unit is modelled from GREG homelands (D-020); 'other'/'don't know' answers are resolved to the unit's
+  stated composition (D-033).
+- Data are 30 years old. The 2013-2014 civil war and later fighting displaced over a million people; much of the Muslim population
+  (Hausa, Fula, Arab and others) fled Bangui and the west. Treat as stale.
+- Fula/Mbororo and Arab groups have no code (they are in 'other' or 'Haoussa').
+- Ngbaka-Bantou, Yakoma-Sango and Zande-Nzakara are split with approximate proportions by prefecture.
+stale: true
+sources_used:
+- https://dhsprogram.com/data/dataset/Central-African-Republic_Standard-DHS_1994.cfm
+- https://www.geoboundaries.org/api/current/gbOpen/CAF/

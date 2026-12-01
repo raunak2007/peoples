@@ -1,0 +1,12 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,mandinka/jahanka,waf.mandinka,1,self_id,medium,Jahanka included
+2,wollof,waf.wolof,1,self_id,medium,
+3,jola/karoninka,waf.jola,1,self_id,medium,
+4,fula/tukulur/lorobo,waf.fula,1,self_id,medium,Tukulur and Lorobo included
+5,serere,waf.serer,1,self_id,medium,
+6,sarahule,waf.soninke,1,self_id,medium,
+7,creole/aku marabout,afd.krio,1,self_id,medium,Aku = Gambian Krio
+8,manjago,waf.manjak,1,self_id,medium,
+9,bambara,waf.bambara,1,self_id,medium,
+996,other,unk.other_unspecified,1,residual,low,
+997,non-gambian,unk.foreign_unspecified,1,residual,low,

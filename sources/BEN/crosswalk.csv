@@ -1,0 +1,19 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,adja and related,waf.adja,0.75,self_id,low,"split of ""Adja et apparentés"" (Adja, Sahouè, Xwla, Mina, ...; approximate); within: Kouffo|Mono|Atlanique|Littoral|Oueme"
+1,adja and related,waf.mina,0.1,self_id,low,within: Mono|Atlanique|Littoral
+1,adja and related,waf.other_kwa,0.15,self_id,low,Sahouè and Xwla; within: Mono|Kouffo|Atlanique
+2,bariba and related..,waf.bariba,0.85,self_id,low,"split of ""Bariba et apparentés""; by homeland"
+2,bariba and related..,waf.busa,0.15,self_id,low,Boko; by homeland
+3,dendi and related..,waf.dendi,1,self_id,medium,
+4,fon and related..,waf.fon,0.6,self_id,low,"split of ""Fon et apparentés"" (Fon, Goun, Mahi, Aïzo, Wémè, ...; approximate); by homeland"
+4,fon and related..,waf.gun,0.15,self_id,low,within: Oueme|Plateau|Littoral
+4,fon and related..,waf.mahi,0.1,self_id,low,by homeland
+4,fon and related..,waf.aizo,0.1,self_id,low,by homeland
+4,fon and related..,waf.other_kwa,0.05,self_id,low,by homeland
+5,"yoa, lokpa and related.",waf.yom_lokpa,1,self_id,medium,
+6,betamaribe and related,waf.betammaribe,0.75,self_id,low,"split of ""Otamari et apparentés"""
+6,betamaribe and related,waf.other_gur,0.25,self_id,low,Berba and Waama; within: Atakora
+7,peulh and related,waf.fula,1,self_id,medium,
+8,yoruba and related..,waf.yoruba,1,self_id,medium,Nago and other Yoruboid groups
+96,other beninois,unk.other_unspecified,1,residual,low,
+97,other nationalities,unk.foreign_unspecified,1,residual,low,

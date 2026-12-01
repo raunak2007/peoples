@@ -304,6 +304,7 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
         c, lab = fill_rest_with_model(iso3, c, lab, cells, need)
         info["national_mix_filled_by"] = "tier4_model"
     from .resolve import resolve
+    c = c.astype({k: "category" for k in ("unit_id", "group_id", "basis", "confidence", "source_id") if k in c.columns})
     c, rinfo2 = resolve(iso3, c, leaves)
     if rinfo2:
         info["resolved"] = rinfo2

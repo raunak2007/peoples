@@ -1,0 +1,47 @@
+tier: 2b
+publisher: The DHS Program (ICF) / Ministère du Plan (MPSMRM) and Ministère de la Santé Publique, DR Congo
+title: 'Enquête Démographique et de Santé RDC 2013-2014 (EDS-RDC II, CD2013DHS): women''s (IR) and men''s (MR) individual
+  recodes, ethnicity v131/mv131; GPS cluster file CDGE61FL'
+url: https://dhsprogram.com/data/dataset/Congo-Democratic-Republic_Standard-DHS_2013.cfm
+mirror_url: null
+manual_fetch: false
+account_required: true
+licence: 'DHS terms of use: non-commercial, no redistribution of microdata; aggregated results only (https://dhsprogram.com/data/terms-of-use.cfm;
+  project 251087). Boundaries: geoBoundaries gbOpen (open licence per country, https://www.geoboundaries.org)'
+licence_risk: non_commercial
+licence_status: ok
+year: 2014
+retrieved: '2026-12-01'
+sha256:
+  CDIR61DT.ZIP: f6c838cfe4f879f0bc0f78a351b1d41766c6a57f65109ec2da18fc284573e26f
+  CDMR61DT.ZIP: 9e008da191d7571d68487d12d6991f1fe5e292ea4b8a50e20202f32a0ab62bfa
+  CDGE61FL.ZIP: 73c714fc4c003cbfc9f81119c64f4d4d79102a065f5218f449728699eab7e460
+  ../cod/geoBoundaries-COD-ADM1.geojson: 10bfee8f65085203c466a63dc9d270b0bda1d7e14a51c2101f4f5fc37009520b
+  ../cod/geoBoundaries-COD-ADM2.geojson: 5623e0aba4250c8ac309ba7ee96b023ab8b6ca0fcc37a03b9b35d719db7f8399
+unit_level: territory (geoBoundaries ADM2) where >= 50 respondents in >= 3 clusters (81 units); the other territorys of each
+  province merged into 'rest of <province>' (24 units); 105 units in all
+mix_level: null
+boundary_vintage: geoBoundaries gbOpen COD ADM1/ADM2 (current release, retrieved 2026-12-01); not the survey frame's boundaries
+sample_fraction: 0.000247
+category_basis:
+- residual
+- self_id
+known_problems:
+- 'Survey sample: 27,468 respondents (women 15-49 and men 15-59); regional shares carry sampling error, especially for small
+  groups and for units near the 50-respondent minimum.'
+- Only adults of reproductive age are interviewed; children and older people are assumed to share the composition of respondents
+  in the same unit.
+- GPS cluster points are displaced up to 2 km (urban) and 5 km (rural; 1% up to 10 km), so clusters near unit boundaries can
+  fall in the neighbouring unit.
+- Unit totals are the 2025 population grid, not the survey's weighted population, so national shares differ from the survey
+  report where the grid distributes people between regions differently from the survey frame (see NOTES.md).
+- Placement inside each unit is modelled from GREG homelands (D-020); 'other'/'don't know' answers are resolved to the unit's
+  stated composition (D-033).
+- Ethnicity is recorded as 9 broad clusters; each is split into leaves with approximate national proportions (crosswalk shares,
+  low confidence) localised inside each unit by GREG homelands or, for groups GREG does not place, restricted to their provinces.
+- Data from 2013-14; conflict displacement since then (Kasai 2016-17, Ituri, North Kivu) is not reflected.
+- 2,104 respondents (7.7%) are in clusters without GPS coordinates and are left out of the regional shares.
+stale: false
+sources_used:
+- https://dhsprogram.com/data/dataset/Congo-Democratic-Republic_Standard-DHS_2013.cfm
+- https://www.geoboundaries.org/api/current/gbOpen/COD/

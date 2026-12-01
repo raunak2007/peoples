@@ -1,0 +1,15 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,wolof,waf.wolof,1,self_id,medium,includes Lebou
+2,poular,waf.fula,0.6,self_id,low,"Halpulaar: Fula and Toucouleur not distinguished; approximate split, Toucouleur restricted to the Senegal valley and Dakar"
+2,poular,waf.toucouleur,0.4,self_id,low,within: Saint Louis|Matam|Dakar|Thies|Tambacounda
+3,serer,waf.serer,1,self_id,medium,
+4,mandingue,waf.mandinka,1,self_id,medium,
+5,diola,waf.jola,1,self_id,medium,
+6,soninke,waf.soninke,1,self_id,medium,
+7,foreign ethnicity,unk.foreign_unspecified,1,residual,low,
+96,other,waf.manjak,0.2,self_id,low,"split of ""other"" among Senegalese groups without a code (approximate); within: Ziguinchor|Sedhiou|Kolda|Dakar"
+96,other,waf.mancanha,0.08,self_id,low,within: Ziguinchor|Sedhiou|Kolda
+96,other,waf.balanta,0.1,self_id,low,within: Ziguinchor|Sedhiou|Kolda
+96,other,waf.tenda,0.07,self_id,low,Bassari and Bedik; within: Kedougou|Tambacounda
+96,other,mena.bidhan,0.1,self_id,low,Maures; within: Saint Louis|Louga|Matam|Dakar
+96,other,unk.other_unspecified,0.45,residual,low,

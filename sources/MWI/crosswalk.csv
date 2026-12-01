@@ -1,0 +1,17 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,chewa,bnt.chewa,0.949,self_id,medium,"census 2018 lists Nyanja (1.9%) separately; the survey has no Nyanja code, so Chewa is split 94.9/5.1 with census proportions, by homeland"
+1,chewa,bnt.nyanja,0.051,self_id,low,split of Chewa answers (census proportion); by homeland
+2,tumbuka,bnt.tumbuka,1,self_id,medium,
+3,lomwe,bnt.lomwe,1,self_id,medium,
+4,tonga,bnt.tonga_malawi,1,self_id,medium,
+5,yao,bnt.yao,1,self_id,medium,
+6,sena,bnt.sena,1,self_id,medium,
+7,nkhonde,bnt.ngonde,1,self_id,medium,
+8,ngoni,bnt.ngoni,1,self_id,medium,
+9,mang'anja,bnt.manganja,1,self_id,medium,
+10,lambia,bnt.lambya,1,self_id,medium,
+11,ndali,bnt.ndali,1,self_id,medium,not listed in the census table (part of its 'other')
+94,other malawian,bnt.sukwa,0.6,self_id,low,"census lists Sukwa (0.5%), which has no survey code; within: Chitipa|Karonga"
+94,other malawian,unk.other_unspecified,0.4,residual,low,
+95,other countries ethnicity,unk.foreign_unspecified,1,residual,low,
+98,don't know,unk.other_unspecified,1,residual,low,

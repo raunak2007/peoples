@@ -19,6 +19,7 @@ from __future__ import annotations
 import csv
 from functools import lru_cache
 
+import numpy as np
 import pandas as pd
 
 from .paths import ROOT
@@ -46,111 +47,200 @@ def _macro() -> dict[str, str]:
     return macro_groups(raw)[1]
 
 
-def _spread(rows: pd.DataFrame, shares: pd.DataFrame, fallback: pd.Series | None) -> tuple[pd.DataFrame, pd.DataFrame]:
+def _mem(tag: str) -> None:
+    import os
+    if os.environ.get("WORLDDOTS_MEMDEBUG"):
+        rss = int(open("/proc/self/status").read().split("VmRSS:")[1].split()[0]) / 1e6
+        print(f"resolve {tag}: {rss:.2f} GB", flush=True)
+
+
+def _trim(s: pd.Series, cum: float = 0.995, cap: int = 40) -> pd.Series:
+    """Keep the largest groups of a mix (up to `cum` of its weight, at most `cap`), renormalised.
+
+    Spreading every unit over an origin's full mix (hundreds of leaves) multiplies the table by
+    hundreds and ran out of memory for Australia's 60,000 SA1s; the dropped tail is under 0.5%.
+    """
+    s = s[s > 0].sort_values(ascending=False)
+    if not len(s):
+        return s
+    k = int((s.cumsum() / s.sum()).searchsorted(cum)) + 1
+    s = s.iloc[: min(k, cap)]
+    return s / s.sum()
+
+
+def _spread(rows: pd.DataFrame, shares: pd.DataFrame, fallback: pd.Series | None,
+            tag: str = "") -> tuple[pd.DataFrame, pd.DataFrame]:
     """Spread `rows` (label, count) over per-label `shares` (label, group_id, w; w sums to 1 per label).
 
     Labels without shares use `fallback` (group_id -> w). Returns (new rows, rows left unresolved).
+
+    Whole dots, not fractions: each label's count is first rounded to dots of PEOPLE_PER_DOT
+    (random rounding), then every dot draws its group from the label's mix. This equals spreading
+    fractions in expectation, but Australia's fractional spread made 28 million rows of a few
+    people each and nearly exhausted memory. Deterministic: seeded by country and `tag`.
     """
+    from .build import PEOPLE_PER_DOT, _seed
+    rng = np.random.default_rng(_seed("resolve", _ISO[0], tag))
     tot = rows.groupby("label", as_index=False)["count"].sum()
-    have = tot[tot.label.isin(shares.label)]
-    out = have.merge(shares, on="label")
-    out["count"] = out["count"] * out["w"]
-    rest = tot[~tot.label.isin(shares.label)]
+    x = tot["count"].to_numpy() / PEOPLE_PER_DOT
+    k = (np.floor(x) + (rng.random(len(x)) < x - np.floor(x))).astype(np.int64)
+    tot = tot.assign(k=k)
+    out = []
+    has = tot.label.isin(shares.label)
+    have, rest = tot[has & (tot.k > 0)], tot[~has]
+    if len(have):
+        sh = shares[shares.label.isin(have.label)].sort_values(["label", "group_id"])
+        labs = sh.label.to_numpy()
+        starts = np.r_[0, np.flatnonzero(labs[1:] != labs[:-1]) + 1]
+        rank = np.zeros(len(sh), dtype=np.int64); rank[starts] = 1; rank = np.cumsum(rank) - 1
+        w = sh.w.to_numpy(dtype=float)
+        cs = np.cumsum(w)
+        lens = np.diff(np.r_[starts, len(w)])
+        cw = cs - np.repeat(np.r_[0.0, cs[starts[1:] - 1]], lens)    # cumulative weight within label
+        key = rank + np.minimum(cw, 1.0)
+        key[np.r_[starts[1:] - 1, len(w) - 1]] = rank[np.r_[starts[1:] - 1, len(w) - 1]] + 1.0  # last of each label closes at 1
+        lab_rank = {l: i for i, l in enumerate(labs[starts])}
+        d_lab = np.repeat(have.label.to_numpy(), have.k.to_numpy())
+        d_rank = np.array([lab_rank[l] for l in have.label], dtype=np.int64)
+        target = np.repeat(d_rank, have.k.to_numpy()) + rng.random(len(d_lab)) * (1 - 1e-12)
+        pos = np.searchsorted(key, target, side="right")
+        out.append(pd.DataFrame({"label": d_lab, "group_id": sh.group_id.to_numpy()[pos]}))
     if fallback is not None and len(fallback) and len(rest):
-        fb = pd.DataFrame({"group_id": fallback.index, "w": fallback.to_numpy()})
-        extra = rest.assign(_k=1).merge(fb.assign(_k=1), on="_k").drop(columns="_k")
-        extra["count"] = extra["count"] * extra["w"]
-        out = pd.concat([out, extra], ignore_index=True)
+        fb = _trim(fallback)
+        r = rest[rest.k > 0]
+        n = int(r.k.sum())
+        out.append(pd.DataFrame({"label": np.repeat(r.label.to_numpy(), r.k.to_numpy()),
+                                 "group_id": rng.choice(fb.index.to_numpy(), size=n, p=fb.to_numpy())}))
         rest = rest.iloc[0:0]
-    return out[["label", "group_id", "count"]], rest
+    if out:
+        d = pd.concat(out, ignore_index=True)
+        d = d.groupby(["label", "group_id"], as_index=False).size().rename(columns={"size": "count"})
+        d["count"] = d["count"].astype(float) * PEOPLE_PER_DOT
+    else:
+        d = pd.DataFrame(columns=["label", "group_id", "count"])
+    return d[["label", "group_id", "count"]], rest[["label", "count"]]
+
+
+_ISO = [""]
 
 
 def _shares(c: pd.DataFrame, keep) -> tuple[pd.DataFrame, pd.Series]:
-    s = c[c.group_id.map(keep)]
+    groups = pd.Series(c.group_id.unique())
+    ok = set(groups[groups.map(keep).astype(bool)])
+    s = c.loc[c.group_id.isin(ok), ["label", "group_id", "count"]]
     if not len(s):
         return pd.DataFrame(columns=["label", "group_id", "w"]), pd.Series(dtype=float)
-    per = s.groupby(["label", "group_id"], as_index=False)["count"].sum()
+    per = s.groupby(["label", "group_id"], as_index=False, observed=True)["count"].sum()
     per["w"] = per["count"] / per.groupby("label")["count"].transform("sum")
-    nat = s.groupby("group_id")["count"].sum()
+    nat = s.groupby("group_id", observed=True)["count"].sum()
     return per[["label", "group_id", "w"]], nat / nat.sum()
 
 
 def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """Large tables (Australia: 15 million unit-group rows) are split once, never copied per group."""
     from .migrants import migrant_groups
     from .origin import origin_mix
     info: dict[str, float] = {}
     iso3 = iso3.upper()
+    _ISO[0] = iso3
     macro = _macro()
-    meta_cols = ["basis", "confidence", "source_id", "year"]
     new_parts = []
+    # Text columns as categories: Australia's 15 million rows otherwise need ~4 GB per copy.
+    TEXT = [k for k in ("unit_id", "group_id", "basis", "confidence", "source_id") if k in c.columns]
+    c = c.astype({k: "category" for k in TEXT})
+    present = set(c.group_id.unique())
+    is_leaf = lambda g: g in leaves.index and bool(leaves.at[g, "leaf"])
 
-    def take(mask) -> pd.DataFrame:
-        nonlocal c
-        rows = c[mask]
-        c = c[~mask]
-        return rows
-
-    # 1. national-origin answers abroad
-    nat = national_origin()
+    nat = {leaf: o for leaf, o in national_origin().items() if o != iso3 and leaf in present}
+    mixes = {}
     for leaf, origin in nat.items():
-        if origin == iso3 or leaf not in set(c.group_id):
-            continue
         mix = origin_mix(origin, destination=iso3)
-        if not mix:
-            continue
-        rows = take(c.group_id == leaf)
-        info[f"origin:{leaf}"] = float(rows["count"].sum())
-        mix_s = pd.Series(mix)
-        mix_s = mix_s[[g in leaves.index and leaves.at[g, "leaf"] for g in mix_s.index]]
-        add, _ = _spread(rows[["label", "count"]], pd.DataFrame(columns=["label", "group_id", "w"]), mix_s / mix_s.sum())
-        new_parts.append(add)
-
-    # 2. foreign, origin not stated
+        if mix:
+            mix_s = pd.Series(mix)
+            mix_s = mix_s[[is_leaf(g) for g in mix_s.index]]
+            if mix_s.sum() > 0:
+                mixes[leaf] = mix_s / mix_s.sum()
     mig_total, mig = migrant_groups(iso3)
     mig_s = pd.Series(mig, dtype=float)
     if len(mig_s):
-        mig_s = mig_s[[g in leaves.index and leaves.at[g, "leaf"] for g in mig_s.index]]
+        mig_s = mig_s[[is_leaf(g) for g in mig_s.index]]
         mig_s = mig_s / mig_s.sum()
-    if FOREIGN in set(c.group_id) and len(mig_s):
-        rows = take(c.group_id == FOREIGN)
+    cont = {k: v for k, v in CONTINENT.items() if k in present}
+    moving = set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
+    if not moving:
+        return c, {}
+    m = c.group_id.isin(moving).to_numpy()
+    moved = c.loc[m, ["label", "group_id", "count"]]
+    c = c.loc[~m]
+    _mem("split")
+    by_group = dict(tuple(moved.groupby("group_id", observed=True)))
+    empty = pd.DataFrame(columns=["label", "group_id", "w"])
+
+    # 1. national-origin answers abroad
+    for leaf, mix_s in mixes.items():
+        rows = by_group[leaf]
+        info[f"origin:{leaf}"] = float(rows["count"].sum())
+        add, _ = _spread(rows[["label", "count"]], empty, mix_s, leaf)
+        new_parts.append(add.groupby(["label", "group_id"], as_index=False)["count"].sum())
+
+    _mem("origin")
+    # 2. foreign, origin not stated
+    if FOREIGN in by_group and len(mig_s):
+        rows = by_group[FOREIGN]
         info["foreign"] = float(rows["count"].sum())
-        add, _ = _spread(rows[["label", "count"]], pd.DataFrame(columns=["label", "group_id", "w"]), mig_s)
+        add, _ = _spread(rows[["label", "count"]], empty, mig_s, "foreign")
         new_parts.append(add)
 
+    _mem("foreign")
     # 3. continent-only answers
-    for leaf, macros in CONTINENT.items():
-        if leaf not in set(c.group_id):
-            continue
-        rows = take(c.group_id == leaf)
-        per, nat_s = _shares(c, lambda g, m=macros: macro.get(g) in m)
+    for leaf, macros in cont.items():
+        rows = by_group[leaf]
+        per, nat_s = _shares(c, lambda g, ms=macros: macro.get(g) in ms)
         if not len(nat_s) and len(mig_s):
             nat_s = mig_s[[macro.get(g) in macros for g in mig_s.index]]
             nat_s = nat_s / nat_s.sum() if nat_s.sum() > 0 else nat_s.iloc[0:0]
-        add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None)
+        add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None, leaf)
         info[f"continent:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())
         new_parts.append(add)
         if len(rest):
             new_parts.append(rest.assign(group_id=leaf)[["label", "group_id", "count"]])
 
+    _mem("continent")
     # 4. non-answers
-    na = c.group_id.isin(NON_ANSWERS)
-    if na.any():
-        rows = take(na)
-        per, nat_s = _shares(c, lambda g: not g.startswith("unk."))
-        add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None)
+    na = [g for g in by_group if g in NON_ANSWERS]
+    if na:
+        rows = pd.concat([by_group[g] for g in na], ignore_index=True)
+        per, nat_s = _shares(c, lambda g: not str(g).startswith("unk."))
+        add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None, "non_answers")
         info["non_answers"] = float(rows["count"].sum() - rest["count"].sum())
         new_parts.append(add)
         if len(rest):
             new_parts.append(rows[rows.label.isin(rest.label)][["label", "group_id", "count"]])
 
+    _mem("nonans")
     if new_parts:
         add = pd.concat(new_parts, ignore_index=True)
-        add = add[add["count"] > 0]
-        add["unit_id"] = add["label"].astype(str)
-        add["basis"] = "modelled"; add["confidence"] = "low"; add["source_id"] = "resolve"; add["year"] = None
+        add = add[add["count"] > 0].groupby(["label", "group_id"], as_index=False)["count"].sum()
+        # Add onto existing (label, group) rows where there are some, else append new rows.
+        c = c.reset_index(drop=True)
+        gcode = {g: i for i, g in enumerate(leaves.index)}
+        def key(df):
+            code = df["group_id"].map(gcode).to_numpy(dtype=np.int64)
+            return pd.Index(df["label"].to_numpy(dtype=np.int64) * 1_000_000 + code)
+        key_c, key_a = key(c), key(add)
+        _mem("keys")
+        if key_c.is_unique:
+            pos = key_c.get_indexer(key_a)
+            hit = pos >= 0
+            cnt = c["count"].to_numpy(dtype=float).copy()
+            np.add.at(cnt, pos[hit], add["count"].to_numpy()[hit])
+            c["count"] = cnt
+            add = add[~hit]
+        add = add.assign(unit_id=add["label"].astype(str), basis="modelled", confidence="low", source_id="resolve", year=None)
+        for k in TEXT:          # same categories on both sides so concat keeps them categorical
+            vals = pd.Index(pd.unique(add[k].astype(str)))
+            c[k] = c[k].cat.add_categories(vals.difference(c[k].cat.categories))
+            add[k] = pd.Categorical(add[k].astype(str), categories=c[k].cat.categories)
         c = pd.concat([c, add[c.columns]], ignore_index=True)
-        c = c.groupby(["label", "group_id"], as_index=False).agg(
-            unit_id=("unit_id", "first"), count=("count", "sum"),
-            **{k: (k, "first") for k in meta_cols})
     info = {k: round(v) for k, v in info.items() if v}
     return c, info

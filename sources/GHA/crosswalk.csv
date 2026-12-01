@@ -1,0 +1,25 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,akan,waf.akan.unspecified,1,self_id,medium,DHS records Akan without sub-group; GREG places Akan as one homeland
+2,ga/dangme,waf.ga,0.55,self_id,medium,split of Ga-Dangme (approx. census 2010 ratio); within: Greater Accra Region
+2,ga/dangme,waf.dangme,0.45,self_id,medium,split of Ga-Dangme; within: Greater Accra Region|Eastern Region
+3,ewe,waf.ewe,1,self_id,medium,
+4,guan,waf.guan,1,self_id,medium,
+5,mole-dagbani,waf.dagomba,0.33,self_id,low,split of Mole-Dagbani (approx. census proportions) localised by homelands
+5,mole-dagbani,waf.dagaba,0.17,self_id,low,split of Mole-Dagbani; by homeland
+5,mole-dagbani,waf.frafra,0.14,self_id,low,split of Mole-Dagbani; by homeland
+5,mole-dagbani,waf.kusasi,0.11,self_id,low,split of Mole-Dagbani; by homeland
+5,mole-dagbani,waf.mamprusi,0.08,self_id,low,split of Mole-Dagbani; by homeland
+5,mole-dagbani,waf.builsa,0.04,self_id,low,split of Mole-Dagbani; within: Upper East Region
+5,mole-dagbani,waf.nanumba,0.03,self_id,low,split of Mole-Dagbani; within: Northern Region
+5,mole-dagbani,waf.wala,0.03,self_id,low,split of Mole-Dagbani; within: Upper West Region
+5,mole-dagbani,waf.other_gur,0.07,self_id,low,split of Mole-Dagbani; within: Northern Region|Upper East Region|Upper West Region|North East Region|Savannah Region
+6,grusi,waf.gurunsi,0.6,self_id,low,split of Grusi; by homeland
+6,grusi,waf.sisaala,0.4,self_id,low,split of Grusi; by homeland
+7,gurma,waf.konkomba,0.6,self_id,low,split of Gurma; by homeland
+7,gurma,waf.moba,0.2,self_id,low,split of Gurma (Bimoba); by homeland
+7,gurma,waf.bassar,0.1,self_id,low,split of Gurma; within: Northern Region|Oti Region
+7,gurma,waf.gurma,0.1,self_id,low,split of Gurma; within: Northern Region|North East Region|Oti Region
+8,mande,waf.bissa,0.55,self_id,low,split of Mande (Busanga); by homeland
+8,mande,waf.dyula,0.25,self_id,low,split of Mande (Wangara/Dyula); by homeland
+8,mande,waf.other_mande,0.2,self_id,low,split of Mande; within: Upper East Region|Bono Region|Ashanti Region|Greater Accra Region
+96,other,unk.other_unspecified,1,residual,low,

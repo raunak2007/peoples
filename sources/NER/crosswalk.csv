@@ -1,0 +1,11 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,arab,mena.chadian_arab,1,self_id,medium,Arabs of Niger (Diffa: Shuwa and Mahamid)
+2,djerma/songhai,waf.zarma,0.85,self_id,medium,split of Djerma-Songhai (approx.); by homeland
+2,djerma/songhai,waf.songhai_people,0.15,self_id,low,split of Djerma-Songhai; within: Tillabéri|Niamey
+3,gourmantché,waf.gurma,1,self_id,medium,
+4,haoussa,waf.hausa,1,self_id,medium,
+5,kanouri,nsa.kanuri,1,self_id,medium,includes Manga
+6,peul,waf.fula,1,self_id,medium,
+7,touareg,mena.tuareg,1,self_id,medium,
+8,toubou,nsa.toubou,1,self_id,medium,
+96,other,unk.other_unspecified,1,residual,low,

@@ -1,0 +1,319 @@
+source_code,source_label,group_id,share,basis,confidence,note
+130,hausa,waf.hausa,1,self_id,medium,
+298,yoruba,waf.yoruba,1,self_id,medium,
+138,igbo/ibo,waf.igbo,1,self_id,medium,
+109,fulani,waf.fula,1,self_id,medium,
+237,nupe,waf.nupe,1,self_id,medium,
+276,tiv,waf.tiv,1,self_id,medium,
+179,kanuri/beriberi,nsa.kanuri,1,self_id,medium,
+133,ibibio,waf.ibibio,1,self_id,medium,
+137,igala,waf.igala,1,self_id,medium,
+996,others,unk.other_unspecified,1,residual,low,
+140,ijaw/izon,waf.ijaw,1,self_id,medium,
+283,urhobo,waf.urhobo,1,self_id,medium,
+91,ekoi,waf.ekoi,1,self_id,medium,
+136,idoma,waf.idoma,1,self_id,medium,
+241,ogoni,waf.ogoni,1,self_id,medium,
+83,ebira/igbira,waf.ebira,1,self_id,medium,
+54,bini/edo,waf.edo,1,self_id,medium,
+115,gbaju/gbagi,waf.gbagyi,1,self_id,medium,
+21,annang,waf.annang,1,self_id,medium,
+88,eggon,waf.eggon,1,self_id,medium,
+61,bura/babur,waf.bura,1,self_id,medium,
+305,gwari,waf.gbagyi,1,self_id,medium,
+181,karekare,waf.karekare,1,self_id,medium,
+211,marghi/mangi,waf.marghi,1,self_id,medium,
+313,fulfulde,waf.fula,1,self_id,medium,
+97,esan,waf.esan,1,self_id,medium,
+53,berom,waf.berom,1,self_id,medium,
+149,ikwere,waf.ikwerre,1,self_id,medium,
+272,tarok,waf.tarok,1,self_id,medium,
+217,mumuye,waf.mumuye,1,self_id,medium,
+323,angas,waf.ngas,1,self_id,medium,
+153,isoko,waf.isoko,1,self_id,medium,
+66,chamba,waf.chamba,1,self_id,medium,
+164,jukun,waf.jukun,1,self_id,medium,
+85,efik,waf.efik,1,self_id,medium,
+204,lunguda,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+261,sayawa/siyawa,waf.other_chadic,1,self_id,low,
+5,afemai,waf.afemai,1,self_id,medium,
+71,badakare/dakarkari,waf.lelna,1,self_id,medium,
+160,jarawa,waf.afizere,1,self_id,medium,
+172,kambari,waf.kambari,1,self_id,medium,
+299,zabarmawa,waf.zarma,1,self_id,medium,
+77,delta ibo,waf.igbo,1,self_id,medium,
+209,mandara,waf.mandara,1,self_id,medium,
+287,waja,waf.other_adamawa_ubangi,1,self_id,low,
+309,ogba,waf.other_lower_niger,1,self_id,low,
+15,alago,waf.alago,1,self_id,medium,
+131,higgi,waf.higi,1,self_id,medium,
+139,igede,waf.igede,1,self_id,medium,
+86,egba,waf.yoruba,1,self_id,medium,
+221,mwagavol,waf.mwaghavul,1,self_id,medium,
+206,mada,waf.mada,1,self_id,medium,
+196,kuteb,waf.kuteb,1,self_id,medium,
+307,okirika,waf.ijaw,1,self_id,medium,
+166,kadara,waf.adara,1,self_id,medium,
+180,manga,nsa.kanuri,1,self_id,medium,
+265,shuwa,mena.chadian_arab,1,self_id,medium,
+198,kwale/ukwuani,waf.ukwuani,1,self_id,medium,
+10,afo,waf.other_middle_belt,1,self_id,low,
+57,bolawa/bolewa,waf.bole,1,self_id,medium,
+246,oron,waf.oron,1,self_id,medium,
+335,kwalla,waf.other_chadic,1,self_id,low,
+155,jaba,waf.ham,1,self_id,medium,
+190,koro,waf.koro,1,self_id,medium,
+99,etsako,waf.afemai,1,self_id,medium,
+122,gobiri/gobirawa/bogobiri,waf.hausa,1,self_id,medium,
+55,bogom,waf.other_chadic,1,self_id,low,
+314,kabba/okun,waf.yoruba,1,self_id,medium,
+68,chibok(g),waf.bura,1,self_id,medium,
+291,warjawa,waf.other_chadic,1,self_id,low,
+90,eket,waf.ibibio,1,self_id,medium,
+220,mushere,waf.other_chadic,1,self_id,low,
+185,kilba,waf.kilba,1,self_id,medium,
+89,egun,waf.gun,1,self_id,medium,
+127,gwandara,waf.gwandara,1,self_id,medium,
+270,tangale,waf.tangale,1,self_id,medium,
+40,bajju,waf.bajju,1,self_id,medium,
+295,yandang,waf.other_adamawa_ubangi,1,self_id,low,
+92,ekpeye/afisa/epie,waf.ekpeye,1,self_id,medium,
+50,bassa,waf.basa_ng,1,self_id,medium,
+154,itsekiri,waf.itsekiri,1,self_id,medium,
+371,baruba/baruntin,waf.bariba,1,self_id,medium,
+234,numana,waf.other_middle_belt,1,self_id,low,
+64,calabar,waf.efik,1,self_id,medium,
+7,agatu,waf.idoma,1,self_id,medium,
+9,agbor,waf.igbo,1,self_id,medium,
+108,french,unk.foreign_unspecified,1,residual,low,
+293,wurkum,waf.other_middle_belt,1,self_id,low,
+282,ukwuani,waf.ukwuani,1,self_id,medium,
+111,gamaru,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+240,ogoja,waf.other_lower_niger,1,self_id,low,
+273,tera,waf.tera,1,self_id,medium,
+152,ishan,waf.esan,1,self_id,medium,
+134,ichen,waf.other_middle_belt,1,self_id,low,
+118,gizmawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+33,bade/badawe,waf.bade,1,self_id,medium,
+342,dukawa,waf.other_middle_belt,1,self_id,low,
+78,dibo,waf.nupe,1,self_id,medium,
+208,mambila,waf.mambila,1,self_id,medium,
+316,burmanch,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+143,ika,waf.igbo,1,self_id,medium,
+278,tula,waf.other_adamawa_ubangi,1,self_id,low,
+116,gede/gude/gai,waf.gude,1,self_id,medium,
+219,mupung,waf.other_chadic,1,self_id,low,
+165,kabawa,waf.hausa,1,self_id,medium,
+247,owan,waf.afemai,1,self_id,medium,
+178,kantanawa,waf.other_middle_belt,1,self_id,low,
+321,karimjo,waf.other_middle_belt,1,self_id,low,
+17,amo,waf.other_middle_belt,1,self_id,low,
+62,buzu,mena.tuareg,1,self_id,medium,
+28,auchi,waf.afemai,1,self_id,medium,
+195,kurama,waf.other_middle_belt,1,self_id,low,
+297,yonubi,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+6,afizire,waf.afizere,1,self_id,medium,
+361,zuru,waf.lelna,1,self_id,medium,
+231,ninzom,waf.other_middle_belt,1,self_id,low,
+87,egbado,waf.yoruba,1,self_id,medium,
+311,marwa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+65,chala,waf.other_middle_belt,1,self_id,low,
+341,rindre,waf.other_middle_belt,1,self_id,low,
+182,kataf/atyap,waf.atyap,1,self_id,medium,
+216,mtchiga/michika,waf.higi,1,self_id,medium,
+330,nyangdang,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+333,njanyi,waf.other_chadic,1,self_id,low,
+346,lala,waf.other_adamawa_ubangi,1,self_id,low,
+150,ilaje,waf.yoruba,1,self_id,medium,
+41,bambaro,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+392,andoni,waf.other_lower_niger,1,self_id,low,
+191,koto,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+163,jonjo,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+70,dadiya,waf.other_adamawa_ubangi,1,self_id,low,
+328,gwoza,waf.other_chadic,1,self_id,low,
+366,karekare,waf.karekare,1,self_id,medium,
+100,etulo,waf.other_lower_niger,1,self_id,low,
+47,barabaci,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+34,bafeke,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+226,ngamo,waf.other_chadic,1,self_id,low,
+20,ankwai,waf.goemai,1,self_id,medium,
+174,kamuku,waf.kamuku,1,self_id,medium,
+46,bchama,waf.bachama,1,self_id,medium,
+258,rukuba,waf.other_middle_belt,1,self_id,low,
+317,kalabari,waf.ijaw,1,self_id,medium,
+18,ana,waf.yoruba,1,self_id,medium,
+113,gana gana,waf.nupe,1,self_id,medium,
+395,iyala,waf.other_lower_niger,1,self_id,low,
+1,abua,waf.other_lower_niger,1,self_id,low,
+184,kibaku,waf.bura,1,self_id,medium,
+388,batala,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+289,wanu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+201,lantang,waf.tarok,1,self_id,medium,
+103,femawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+339,yungur,waf.other_adamawa_ubangi,1,self_id,low,
+379,basange,waf.basa_ng,1,self_id,medium,
+48,barawa,waf.other_chadic,1,self_id,low,
+105,filiya/fali,waf.fali,1,self_id,medium,
+175,kanakuru,waf.other_chadic,1,self_id,low,
+349,gaanda,waf.other_chadic,1,self_id,low,
+168,kagoro,waf.atyap,1,self_id,medium,
+19,anaguta,waf.other_middle_belt,1,self_id,low,
+257,pyem,waf.other_middle_belt,1,self_id,low,
+214,mirnang,waf.other_chadic,1,self_id,low,
+170,kakanda,waf.nupe,1,self_id,medium,
+37,bagunge/badagire,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+69,chip,waf.other_chadic,1,self_id,low,
+39,baji/biji,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+148,ikulu,waf.other_middle_belt,1,self_id,low,
+355,mushere,waf.other_chadic,1,self_id,low,
+294,yakurr,waf.yakurr,1,self_id,medium,
+377,bageri,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+255,pero,waf.other_chadic,1,self_id,low,
+110,gamaku,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+362,honna,waf.other_chadic,1,self_id,low,
+249,owo,waf.yoruba,1,self_id,medium,
+2,adra/adarawa,waf.hausa,1,self_id,medium,
+396,jibawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+998,don't know,unk.other_unspecified,1,residual,low,
+12,akpa,waf.other_lower_niger,1,self_id,low,
+344,cham,waf.other_adamawa_ubangi,1,self_id,low,
+27,attakar,waf.atyap,1,self_id,medium,
+310,moroa,waf.atyap,1,self_id,medium,
+95,eleme,waf.ogoni,1,self_id,medium,
+322,kwa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+369,bashama,waf.bachama,1,self_id,medium,
+360,verre/kila,waf.other_adamawa_ubangi,1,self_id,low,
+253,panya,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+51,bekworas,waf.bekwarra,1,self_id,medium,
+210,mangus/manju,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+284,uyo,waf.ibibio,1,self_id,medium,
+315,bakabe,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+23,arabo,mena.chadian_arab,1,self_id,medium,
+245,ora,waf.other_lower_niger,1,self_id,low,
+228,ngoshe,waf.other_chadic,1,self_id,low,
+235,nungu,waf.other_middle_belt,1,self_id,low,
+32,badarare,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+243,okori/ogori,waf.other_lower_niger,1,self_id,low,
+121,gomo/gamoyaya,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+358,ugeb,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+381,batunu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+167,kagoma,waf.other_middle_belt,1,self_id,low,
+117,gerawa,waf.other_chadic,1,self_id,low,
+107,foron,waf.other_middle_belt,1,self_id,low,
+169,kaka,waf.other_middle_belt,1,self_id,low,
+336,yeskwa and mubula,waf.other_middle_belt,1,self_id,low,
+213,mingo,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+288,waka,waf.other_adamawa_ubangi,1,self_id,low,
+151,irigwe,waf.irigwe,1,self_id,medium,
+177,kaninko,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+393,obolo,waf.other_lower_niger,1,self_id,low,
+383,ohari,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+320,miship,waf.other_chadic,1,self_id,low,
+43,bandawa,waf.other_middle_belt,1,self_id,low,
+238,obubua,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+207,mafa/maka/maga,waf.mafa,1,self_id,medium,
+332,hanbagda,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+98,etina,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+225,ndola,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+368,beteer,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+101,hadejawa,waf.hausa,1,self_id,medium,
+367,kulere,waf.other_chadic,1,self_id,low,
+218,munga,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+230,ninnma,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+26,aten/atam,waf.other_middle_belt,1,self_id,low,
+386,guruma,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+347,laru,waf.other_middle_belt,1,self_id,low,
+200,lagelu,waf.yoruba,1,self_id,medium,
+173,kambu/kangu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+254,pasama,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+374,kanum,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+125,gumbarawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+119,glauda,waf.other_chadic,1,self_id,low,
+326,bakenga,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+233,nnebe,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+49,bargawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+232,nkoroo,waf.ijaw,1,self_id,medium,
+345,kamo,waf.other_adamawa_ubangi,1,self_id,low,
+188,kofyar,waf.other_chadic,1,self_id,low,
+364,jere,waf.other_middle_belt,1,self_id,low,
+176,kanawa,waf.hausa,1,self_id,medium,
+224,ndokwa,waf.ukwuani,1,self_id,medium,
+327,agazawa,waf.hausa,1,self_id,medium,
+84,ebu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+30,awo,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+329,zalidva,waf.other_chadic,1,self_id,low,
+382,sanga,unk.other_unspecified,1,residual,low,
+267,sullubawa,waf.fula,1,self_id,medium,
+171,kamantam,waf.other_middle_belt,1,self_id,low,
+22,arab,mena.chadian_arab,1,self_id,medium,
+242,ogugu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+398,okobo,waf.ibibio,1,self_id,medium,
+126,gunganchi,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+263,sharawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+73,dangula,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+59,buduma,waf.buduma,1,self_id,medium,
+203,loh,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+285,uzaurue,waf.afemai,1,self_id,medium,
+324,bobari,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+343,ningi,waf.hausa,1,self_id,medium,
+159,jara,waf.other_chadic,1,self_id,low,
+124,guemai,waf.goemai,1,self_id,medium,
+304,migili,waf.koro,1,self_id,medium,
+31,ayetoro gbede,waf.yoruba,1,self_id,medium,
+38,bahnake,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+334,dumak,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+365,gizi yobe,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+141,ijede,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+390,egbema,waf.ijaw,1,self_id,medium,
+75,defaka,waf.ijaw,1,self_id,medium,
+56,boiyawa/bozaya,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+72,dakka/doka,waf.other_middle_belt,1,self_id,low,
+354,buh,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+112,gamuni,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+312,toff,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+296,yendre,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+378,ahu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+212,mbwa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+114,ganawuri,waf.other_middle_belt,1,self_id,low,
+24,arbar,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+104,fer,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+94,ekulu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+13,akwai,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+391,dara,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+256,piya,waf.other_chadic,1,self_id,low,
+274,teskwa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+356,chakeem,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+352,gusu,waf.other_middle_belt,1,self_id,low,
+162,jibu,waf.jukun,1,self_id,medium,
+129,hankwe,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+350,ezza,waf.igbo,1,self_id,medium,
+36,baggara,mena.chadian_arab,1,self_id,medium,
+135,idanre,waf.yoruba,1,self_id,medium,
+275,tiguni,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+303,okori/ogori,waf.other_lower_niger,1,self_id,low,
+74,daurawa/dagarawa,waf.hausa,1,self_id,medium,
+325,yarimawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+42,bambuka,waf.other_adamawa_ubangi,1,self_id,low,
+215,montor,waf.other_middle_belt,1,self_id,low,
+223,namoen,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+128,gwantu,waf.other_middle_belt,1,self_id,low,
+227,ukale,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+158,jaku,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+186,kirdi,waf.other_chadic,1,self_id,low,
+385,tangale,waf.tangale,1,self_id,medium,
+389,ogbo,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+45,bankalawa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+290,wari,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+302,igbanko,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+202,lemoro,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+132,ibariba,waf.bariba,1,self_id,medium,
+44,banguji,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+351,kubasawa.,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+359,koma,waf.other_adamawa_ubangi,1,self_id,low,
+348,lisa,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+146,ikpeshi,waf.afemai,1,self_id,medium,
+96,emu,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+60,buko,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+3,adun,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+376,muryan,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition
+387,otuwo,unk.other_unspecified,1,residual,low,unidentified small category; resolved to the unit composition

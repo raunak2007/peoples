@@ -1,0 +1,65 @@
+source_code,source_label,group_id,share,basis,confidence,note
+11,bakongo nord & sud,bnt.kongo,1,self_id,medium,
+12,bas-kasai et kwilu-kwngo,bnt.yaka,0.22,self_id,low,split of a survey cluster (approximate national split); within: Kwango|Kwilu|Kinshasa|Kongo-Central
+12,bas-kasai et kwilu-kwngo,bnt.pende,0.14,self_id,low,split of a survey cluster; within: Kwilu|Kasai|Kinshasa
+12,bas-kasai et kwilu-kwngo,bnt.mbala,0.12,self_id,low,split of a survey cluster; within: Kwilu|Kwango|Kinshasa
+12,bas-kasai et kwilu-kwngo,bnt.yansi,0.1,self_id,low,split of a survey cluster; within: Kwilu|Mai-Ndombe|Kinshasa
+12,bas-kasai et kwilu-kwngo,bnt.suku,0.06,self_id,low,split of a survey cluster; within: Kwango|Kinshasa
+12,bas-kasai et kwilu-kwngo,bnt.mbun,0.06,self_id,low,split of a survey cluster; within: Kwilu|Kinshasa
+12,bas-kasai et kwilu-kwngo,bnt.sakata,0.08,self_id,low,split of a survey cluster (GREG homeland)
+12,bas-kasai et kwilu-kwngo,bnt.teke,0.07,self_id,low,split of a survey cluster (GREG homeland)
+12,bas-kasai et kwilu-kwngo,bnt.other_kongo_mbundu,0.15,self_id,low,split of a survey cluster; within: Kwango|Kwilu|Mai-Ndombe|Kinshasa|Kasai
+13,cuvette central,bnt.mongo,0.8,self_id,low,split of a survey cluster (GREG homeland)
+13,cuvette central,bnt.tetela,0.1,self_id,low,split of a survey cluster; within: Sankuru|Kasai-Oriental|Maniema|Kinshasa
+13,cuvette central,bnt.other_congo_basin,0.1,self_id,low,split of a survey cluster (GREG homeland)
+14,ubangi et itimbiri,bnt.ngombe,0.25,self_id,low,split of a survey cluster (GREG homeland)
+14,ubangi et itimbiri,waf.ngbaka,0.25,self_id,low,split of a survey cluster; within: Sud-Ubangi|Nord-Ubangi|Équateur|Kinshasa
+14,ubangi et itimbiri,waf.ngbandi,0.12,self_id,low,split of a survey cluster (GREG homeland)
+14,ubangi et itimbiri,waf.mbandja,0.1,self_id,low,split of a survey cluster; within: Nord-Ubangi|Sud-Ubangi
+14,ubangi et itimbiri,bnt.budja,0.1,self_id,low,split of a survey cluster; within: Mongala
+14,ubangi et itimbiri,waf.yakoma,0.03,self_id,low,split of a survey cluster; within: Nord-Ubangi
+14,ubangi et itimbiri,bnt.bangala,0.05,self_id,low,split of a survey cluster (GREG homeland)
+14,ubangi et itimbiri,waf.other_adamawa_ubangi,0.1,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,waf.zande,0.25,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,nsa.mangbetu,0.12,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,nsa.lendu,0.12,self_id,low,split of a survey cluster; within: Ituri
+15,uele lac albert,bnt.hema,0.08,self_id,low,split of a survey cluster; within: Ituri
+15,uele lac albert,nsa.lugbara,0.1,self_id,low,split of a survey cluster; within: Ituri
+15,uele lac albert,nsa.alur,0.1,self_id,low,split of a survey cluster; within: Ituri
+15,uele lac albert,nsa.logo,0.05,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,bnt.budu,0.06,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,bnt.boa,0.06,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,nsa.mamvu,0.03,self_id,low,split of a survey cluster (GREG homeland)
+15,uele lac albert,nsa.ngiti,0.03,self_id,low,split of a survey cluster; within: Ituri
+16,"basele-k , man. et kivu",bnt.nande,0.24,self_id,low,split of a survey cluster (GREG homeland)
+16,"basele-k , man. et kivu",bnt.shi,0.14,self_id,low,split of a survey cluster; within: South Kivu
+16,"basele-k , man. et kivu",bnt.banyarwanda,0.14,self_id,low,split of a survey cluster (GREG homeland)
+16,"basele-k , man. et kivu",bnt.lega,0.1,self_id,low,split of a survey cluster (GREG homeland)
+16,"basele-k , man. et kivu",bnt.bembe_kivu,0.06,self_id,low,split of a survey cluster; within: South Kivu
+16,"basele-k , man. et kivu",bnt.hunde,0.05,self_id,low,split of a survey cluster; within: North Kivu
+16,"basele-k , man. et kivu",bnt.kumu,0.06,self_id,low,split of a survey cluster (GREG homeland)
+16,"basele-k , man. et kivu",bnt.fuliiru,0.03,self_id,low,split of a survey cluster; within: South Kivu
+16,"basele-k , man. et kivu",bnt.havu,0.03,self_id,low,split of a survey cluster; within: South Kivu|North Kivu
+16,"basele-k , man. et kivu",bnt.tembo,0.02,self_id,low,split of a survey cluster; within: South Kivu|North Kivu
+16,"basele-k , man. et kivu",bnt.kusu,0.04,self_id,low,split of a survey cluster; within: Maniema|Sankuru
+16,"basele-k , man. et kivu",bnt.lokele,0.03,self_id,low,split of a survey cluster; within: Tshopo
+16,"basele-k , man. et kivu",bnt.other_great_lakes,0.06,self_id,low,split of a survey cluster; within: North Kivu|South Kivu|Maniema
+17,"kasai, katanga, tanganika",bnt.luba_kasai,0.33,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.luba_katanga,0.15,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.lulua,0.12,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.songye,0.1,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.tetela,0.05,self_id,low,split of a survey cluster; within: Sankuru|Kasai-Oriental|Maniema
+17,"kasai, katanga, tanganika",bnt.kuba,0.04,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.hemba,0.04,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.bemba,0.04,self_id,low,split of a survey cluster (GREG homeland)
+17,"kasai, katanga, tanganika",bnt.tabwa,0.03,self_id,low,split of a survey cluster; within: Tanganyika|Haut-Katanga
+17,"kasai, katanga, tanganika",bnt.kanyok,0.03,self_id,low,split of a survey cluster; within: Lomami|Kasai-Oriental
+17,"kasai, katanga, tanganika",bnt.sanga,0.02,self_id,low,split of a survey cluster; within: Haut-Katanga|Lualaba
+17,"kasai, katanga, tanganika",bnt.other_luba_lunda,0.05,self_id,low,split of a survey cluster; within: Kasai|Central Kasai|Kasai-Oriental|Lomami|Sankuru|Haut-Lomami|Haut-Katanga|Lualaba|Tanganyika
+18,lunda,bnt.lunda,0.7,self_id,medium,split by homeland
+18,lunda,bnt.chokwe,0.3,self_id,low,split by homeland (Lunda-Chokwe cluster)
+19,pygmy,ksf.twa,0.5,self_id,low,split by homeland
+19,pygmy,ksf.mbuti,0.3,self_id,low,split by homeland
+19,pygmy,ksf.efe,0.2,self_id,low,split by homeland
+96,other,unk.other_unspecified,1,residual,low,
+97,foreign/non-congolese,unk.foreign_unspecified,1,residual,low,

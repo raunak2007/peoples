@@ -1,0 +1,34 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,gorane,nsa.toubou,1,self_id,medium,Gorane = Daza/Teda (Toubou)
+2,arab,mena.chadian_arab,1,self_id,medium,
+3,baguirmi / barma,nsa.bagirmi,1,self_id,medium,
+4,kanembou / bornou / boudouma,nsa.kanembu,0.6,self_id,low,split of a combined code (approximate); by homeland
+4,kanembou / bornou / boudouma,nsa.kanuri,0.2,self_id,low,split of a combined code; by homeland
+4,kanembou / bornou / boudouma,waf.buduma,0.2,self_id,low,split of a combined code; within: Lac
+5,boulala / médégo / kouka,nsa.bilala,1,self_id,medium,Medogo and Kuka are Bilala-related
+6,ouadaï / maba / massalit / mimi,nsa.maba,0.65,self_id,low,split of a combined code; by homeland
+6,ouadaï / maba / massalit / mimi,nsa.masalit,0.25,self_id,low,split of a combined code; by homeland
+6,ouadaï / maba / massalit / mimi,nsa.other_sudanic_other,0.1,self_id,low,Mimi; within: Ouaddaï|Wadi Fira|Batha
+7,zaghawa / bideyat / kobé,nsa.zaghawa,1,self_id,medium,
+8,dadajo / kibet / mouro,nsa.daju,0.6,self_id,low,split of a combined code; by homeland
+8,dadajo / kibet / mouro,nsa.other_sudanic_other,0.4,self_id,low,Kibet and Mouro; within: Sila|Ouaddaï|Guéra|Salamat
+9,bidio / migami / kenga / dangléat,waf.hadjerai,1,self_id,medium,Hadjerai peoples of Guéra
+10,moundang,waf.mundang,1,self_id,medium,
+11,massa / mousseye / mousgoume,waf.masa,0.6,self_id,low,split of a combined code; by homeland
+11,massa / mousseye / mousgoume,waf.musgum,0.2,self_id,low,split of a combined code; within: Mayo-Kebbi-Est|Chari-Baguirmi
+11,massa / mousseye / mousgoume,waf.other_chadic,0.2,self_id,low,Mousseye; within: Mayo-Kebbi-Est|Tandjilé
+12,toupouri / kéra,waf.tupuri,0.75,self_id,low,split of a combined code; within: Mayo-Kebbi-Est|Ville de Ndjamena
+12,toupouri / kéra,waf.kera,0.25,self_id,low,split of a combined code; within: Mayo-Kebbi-Est
+13,sara (ngambaye/sara madjin-gaye/mbaye),nsa.sara,1,self_id,medium,
+14,peul / foulbé / bodoré,waf.fula,1,self_id,medium,
+15,tama / assongori / mararit,nsa.tama,1,self_id,medium,
+16,gabri / kabalaye / nangtchéré / soumraye,waf.other_chadic,1,self_id,medium,East Chadic peoples of Tandjilé
+17,marba / lélé / mesmé,waf.other_chadic,1,self_id,medium,Chadic peoples of Tandjilé and Mayo-Kebbi
+18,mesmedjé / massalat / kadjaksé,nsa.other_sudanic_other,1,self_id,low,
+19,karo / zimé / pévé,waf.other_chadic,1,self_id,medium,
+20,other chad ethnic (achit/banda/kim),waf.other_chadic,0.4,self_id,low,Kim and others; within: Mayo-Kebbi-Est|Tandjilé|Chari-Baguirmi
+20,other chad ethnic (achit/banda/kim),waf.banda,0.2,self_id,low,within: Moyen-Chari|Salamat|Mandoul
+20,other chad ethnic (achit/banda/kim),unk.other_unspecified,0.4,residual,low,
+21,other ethnic groups of foreign origin (bambara/haoussa/tower),waf.hausa,0.6,self_id,low,Chadians of Hausa and other West African origin
+21,other ethnic groups of foreign origin (bambara/haoussa/tower),unk.other_unspecified,0.4,residual,low,
+22,other nationalities,unk.foreign_unspecified,1,residual,low,

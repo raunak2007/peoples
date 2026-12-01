@@ -1,0 +1,21 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,emakhuwa,bnt.makhuwa,1,language,medium,first language learned
+2,português,unk.national_identity_only,1,residual,low,Portuguese as first language: no ethnic language; resolved to the unit's composition
+3,xichangana,bnt.tsonga,1,language,medium,Changana = Tsonga
+4,cisena,bnt.sena,1,language,medium,
+5,elomwe,bnt.lomwe,1,language,medium,
+6,echuwabo,bnt.chuwabo,1,language,medium,
+7,cinyanja,bnt.nyanja,1,language,medium,
+8,cindau,bnt.ndau,1,language,medium,
+9,xitswa,bnt.tswa,1,language,medium,
+10,cinyungwe,bnt.nyungwe,1,language,medium,
+11,ciyao,bnt.yao,1,language,medium,
+12,shona,bnt.shona,1,language,medium,
+96,other,bnt.chewa,0.48,language,low,"split of ""other"" with the 2011 DHS shares of languages not listed in 2022 (Cicewa 7.9%, Cichopi 1.6, Bitonga 1.5, Chitewe 1.5, Shimakonde 1.2, Cibalke 0.7, Xirhonga 0.5, Kimwani 0.4, other 1.0), localised by homelands"
+96,other,bnt.chopi,0.1,language,low,split of other (2011 DHS shares); by homeland
+96,other,bnt.gitonga,0.095,language,low,split of other (2011 DHS shares); within: Inhambane
+96,other,bnt.other_shona_tsonga,0.133,language,low,"split of other: Chitewe and Cibalke (Shona-related, Manica); within: Manica|Sofala"
+96,other,bnt.makonde,0.074,language,low,split of other (2011 DHS shares); by homeland
+96,other,bnt.ronga,0.028,language,low,split of other (2011 DHS shares); by homeland
+96,other,bnt.mwani,0.024,language,low,split of other (2011 DHS shares); within: Cabo Delgado
+96,other,unk.other_unspecified,0.066,residual,low,"split of other: ""outra"" in 2011"

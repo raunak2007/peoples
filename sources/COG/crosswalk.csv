@@ -1,0 +1,19 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,kongo,bnt.kongo,0.75,self_id,low,"Kongo family (Lari, Sundi, Vili, Beembe, Yombe, ...); approximate split by department"
+1,kongo,bnt.vili,0.1,self_id,low,within: Kouilou|Pointe-Noire
+1,kongo,bnt.beembe,0.1,self_id,low,within: Bouenza|Brazzaville|Pointe-Noire
+1,kongo,bnt.yombe,0.05,self_id,low,within: Kouilou|Niari|Pointe-Noire
+2,punu,bnt.punu,1,self_id,medium,
+3,duma,bnt.other_northwest,1,self_id,medium,Duma (Nzebi-Duma family)
+4,mbéré/mbéti/kélé,bnt.obamba,0.6,self_id,low,Mbede/Mbete (approximate split)
+4,mbéré/mbéti/kélé,bnt.kele,0.4,self_id,low,
+5,téké,bnt.teke,1,self_id,medium,
+6,mbochi,bnt.mbochi,0.8,self_id,low,Mbochi family incl. Kouyou (approximate split)
+6,mbochi,bnt.kuyu,0.2,self_id,low,within: Cuvette|Cuvette-Ouest|Brazzaville
+7,sangha,bnt.other_northwest,1,self_id,medium,Sangha family (Ngando and others)
+8,kota,bnt.kota,1,self_id,medium,
+9,makaa,bnt.maka,1,self_id,medium,
+10,oubanguiens,waf.other_adamawa_ubangi,1,self_id,medium,Ubangian peoples of Likouala
+11,pygmée,ksf.aka,1,self_id,medium,Aka (Bayaka) and other forest peoples
+12,etranger,unk.foreign_unspecified,1,residual,low,
+996,other,unk.other_unspecified,1,residual,low,

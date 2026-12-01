@@ -306,3 +306,23 @@ build, and they are placed inside regions by the regional model (D-020). Where a
 totals (Kenya, Malawi, Sierra Leone), regional shares are fitted to them. Raw DHS files stay in
 `data/raw/dhs/`, which is never committed. DHS asks for a PDF of any resulting publication, sent to
 references@dhsprogram.com.
+
+**Implemented (2026-12-01).** 24 countries: NGA, COD, GHA, KEN, CIV, CMR, MOZ, NER, MLI, BFA, MWI,
+ZMB, TCD, SEN, GIN, BEN, TGO, SLE, LBR, CAF, NAM, COG, GAB, GMB. Shared code: `sources/_dhs/dhs_regional.py`
+(writes only unit totals; respondent records and cluster coordinates never leave it). A unit stands
+alone only with ≥ 50 respondents in ≥ 3 clusters, else it is merged within its first-level region.
+Departures: Mozambique and Namibia never ask ethnicity, so first or home language stands in (tier 3
+in substance); Zambia, Liberia and Niger use older surveys that still ask; Niger 2006 and Congo have
+no GPS (survey regions only); the Central African Republic survey is from 1994-95 and marked stale;
+coarse survey categories (DR Congo, Benin, Togo, Ghana …) are split by homeland with estimated
+proportions, low confidence. Ghana's 2021 census tables would beat the DHS there (future work).
+
+## D-037 Resolve step allocates whole dots (2026-12-01)
+
+Spreading vague answers as fractions over each unit's mix (D-033) turned Australia's 15 million
+unit-group rows into 43 million, mostly of a few people each, and the build ran out of memory
+(15 GB). `pipeline/resolve.py` now rounds each unit's vague count to dots of 100 people (random
+rounding) and draws every dot's group from the unit's mix; this equals the fractional spread in
+expectation. Fixed mixes (origin country, migrants, national fallback) keep their largest groups up
+to 99.5% of the weight, at most 40. The table is split once rather than copied per group, and text
+columns are categorical. Australia: resolve 14 s, peak memory 6.6 GB (in its adapter).

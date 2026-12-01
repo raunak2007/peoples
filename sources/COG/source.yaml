@@ -1,0 +1,41 @@
+tier: 2b
+publisher: The DHS Program (ICF) / Centre National de la Statistique et des Études Économiques (CNSEE), Republic of the Congo
+title: 'Enquête Démographique et de Santé du Congo 2011-12 (CG2011DHS): women''s (IR) and men''s (MR) individual recodes,
+  ethnicity v131/mv131, by department (no GPS)'
+url: https://dhsprogram.com/data/dataset/Congo_Standard-DHS_2011.cfm
+mirror_url: null
+manual_fetch: false
+account_required: true
+licence: 'DHS terms of use: non-commercial, no redistribution of microdata; aggregated results only (https://dhsprogram.com/data/terms-of-use.cfm;
+  project 251087). Boundaries: geoBoundaries gbOpen (open licence per country, https://www.geoboundaries.org)'
+licence_risk: non_commercial
+licence_status: ok
+year: 2012
+retrieved: '2026-12-01'
+sha256:
+  CGIR61DT.ZIP: a26a28f43e72979c12adc286649161f00ad1fd227a416e3f85dfed6e3c9436bf
+  CGMR61DT.ZIP: 7e43000acb292ff0ec4822fe083f2200fcf8d51f074faae151c856f227f75845
+  ../cog/geoBoundaries-COG-ADM1.geojson: 4e2f9a2195c6365192c3356e373c3b9814a521980443e24b06e8fa3f445d0738
+unit_level: survey region (v024) = department (12 units); the survey has no GPS file
+mix_level: null
+boundary_vintage: geoBoundaries gbOpen COG ADM1 (current release, retrieved 2026-12-01); not the survey frame's boundaries
+sample_fraction: 0.00249
+category_basis:
+- residual
+- self_id
+known_problems:
+- 'Survey sample: 15,959 respondents (women 15-49 and men 15-59); regional shares carry sampling error, especially for small
+  groups and for units near the 50-respondent minimum.'
+- Only adults of reproductive age are interviewed; children and older people are assumed to share the composition of respondents
+  in the same unit.
+- Unit totals are the 2025 population grid, not the survey's weighted population, so national shares differ from the survey
+  report where the grid distributes people between regions differently from the survey frame (see NOTES.md).
+- Placement inside each unit is modelled from GREG homelands (D-020); 'other'/'don't know' answers are resolved to the unit's
+  stated composition (D-033).
+- Only 12 departments are known; placement inside each department is entirely the homeland model.
+- Kongo (54%) is split into Kongo, Vili, Beembe and Yombe with approximate proportions by department; Mbochi into Mbochi and
+  Kouyou.
+stale: false
+sources_used:
+- https://dhsprogram.com/data/dataset/Congo_Standard-DHS_2011.cfm
+- https://www.geoboundaries.org/api/current/gbOpen/COG/

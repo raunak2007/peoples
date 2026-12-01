@@ -1,0 +1,16 @@
+source_code,source_label,group_id,share,basis,confidence,note
+1,fang,bnt.fang,1,self_id,medium,
+2,kota-kele,bnt.kota,0.6,self_id,low,Kota-Kele family (approximate split); by homeland
+2,kota-kele,bnt.kele,0.4,self_id,low,by homeland
+3,mbede-teke,bnt.obamba,0.7,self_id,low,Mbede (Obamba) - Teke family (approximate split); by homeland
+3,mbede-teke,bnt.teke,0.3,self_id,low,within: Haut-Ogooué
+4,myene,bnt.myene,1,self_id,medium,
+5,nzabi-duma,bnt.nzebi,0.85,self_id,low,Nzebi-Duma family (approximate split)
+5,nzabi-duma,bnt.other_northwest,0.15,self_id,low,Duma; within: Haut-Ogooué|Ogooué-Lolo
+6,okande-tsogho,bnt.other_northwest,1,self_id,medium,"Okandé, Tsogo and related (no leaf)"
+7,shira-punu/vili,bnt.punu,0.55,self_id,low,Shira-Punu/Vili family (approximate split); by homeland
+7,shira-punu/vili,bnt.eshira,0.35,self_id,low,by homeland
+7,shira-punu/vili,bnt.vili,0.1,self_id,low,within: Nyanga|Ogooué-Maritime
+8,pygmée,ksf.bongo_gabon,1,self_id,medium,
+9,other,unk.other_unspecified,1,residual,low,other Gabonese groups
+997,not asked,unk.foreign_unspecified,1,residual,low,"ethnicity was asked only of Gabonese; non-Gabonese (s123 nationality, 14% of weighted respondents) have no ethnicity"
