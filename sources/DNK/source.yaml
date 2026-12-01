@@ -1,0 +1,31 @@
+tier: '3'
+publisher: Danmarks Statistik (Statistics Denmark)
+title: 'FOLK1C: Population on the first day of the quarter by region, sex, age, ancestry and country of origin, 2025Q1'
+url: https://api.statbank.dk/v1/data (table FOLK1C)
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'CC BY 4.0 (Statistics Denmark), https://www.dst.dk/en/OmDS/lovgivning; GISCO LAU: © EuroGeographics for administrative
+  boundaries; © European Union (reuse with acknowledgement)'
+licence_risk: null
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  LAU_RG_01M_2024_4326.gpkg: f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
+  statbank_FOLK1C_2025K1.csv: 7c5f4cc82ee0c2861af0c6334679bb23c1f39adfbca1bfd0f246557a14d21ba5
+  statbank_FOLK1C_tableinfo.json: 122e535a8edab4ac98f5f795db9a37e50dad9b032979122e1fe95e3077b4681e
+unit_level: kommune (98 + Christiansø)
+mix_level: null
+boundary_vintage: GISCO LAU 2024
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+known_problems:
+- Descendants counted by parents' country of origin; third generation in the residual.
+- Municipalities are large (avg 60,000 people); within-municipality placement follows the grid.
+- Greenlanders and Faroese get their own builds' mix (Kalaallit, Faroese).
+stale: false
+sources_used:
+- https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

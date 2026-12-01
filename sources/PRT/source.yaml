@@ -1,0 +1,31 @@
+tier: '3'
+publisher: Eurostat (Census 2021 grid, Portuguese data from INE)
+title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), Version 3; national country-of-birth split
+url: https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright'
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: '2026-12-01'
+sha256:
+  census_grid_2021_PT_birthplace.csv: c4201a690a3f59404c7051df0445dd383eba869fb10b8a4a3f0e0ddc3865bd64
+  eurostat_migr_pop1ctz_PT_2021.json: e457333cad395baf2a3fcf0ebb4ca509e5ba8f4f7e33e1926e3b10862ef52200
+  eurostat_migr_pop3ctb_PT_2021.json: f8e6f77a08dc879f747bd54eaffe2c247d2149e5695433fd70db9518affd1232
+  Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
+unit_level: 1 km census grid cell
+mix_level: national foreign CITIZENS by country (Eurostat migr_pop1ctz PT 2021) as proxy for the foreign-born mix
+boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
+sample_fraction: null
+category_basis:
+- birthplace
+- citizenship
+- residual
+known_problems:
+- Portugal reports no country-of-birth detail to Eurostat; the foreign-born are split by the foreign-citizen mix.
+- 'Retornados and emigrants'' children (Portuguese born in Angola, Mozambique, France, Venezuela, Brazil...) are in the foreign-born
+  count and get the foreign mix: Portuguese undercounted by up to ~3 points.'
+- Second generation invisible.
+stale: false

@@ -71,6 +71,8 @@ def mix_for(iso3: str) -> tuple[dict[str, float], str, str]:
     sys.path.insert(0, str(ROOT))
     from pipeline.origin import origin_mix
     m = origin_mix(iso3, destination=ISO3)
+    if m and iso3 == "IDN":
+        return m, "taxonomy/diaspora_overrides.csv NLD/IDN (Indo-Dutch, Moluccan)", "low"
     if m:
         return m, f"origin_mix({iso3})", "medium"
     if iso3 in FALLBACK:

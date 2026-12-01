@@ -1,0 +1,47 @@
+tier: '3'
+publisher: Institut national de la statistique et des études économiques (INSEE); IGN (Contours IRIS)
+title: 'Recensement de la population 2022: base infracommunale IRIS (population, immigrés); tableaux détaillés IMG1B V1/V2
+  (immigrés par pays de naissance)'
+url: https://www.insee.fr/fr/statistiques/8647014 ; https://www.insee.fr/fr/statistiques/8582054?sommaire=8582058
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Licence Ouverte / Open Licence 2.0 (Etalab), ''Source : Insee''; IGN Contours IRIS: Licence Ouverte 2.0; Eurostat:
+  © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright'
+licence_risk: null
+licence_status: ok
+year: 2022
+retrieved: '2026-12-01'
+sha256:
+  CONTOURS-IRIS_3-0__GPKG_LAMB93_FXX_2024-01-01.7z: e7f385d4a52414c65c69bdb436da1fee7825696d88466c8563b3f39c15fa2c5f
+  TD_IMG1A_2022_csv.zip: a1e0a395d5e398bc25d8a0a4ff3d3738ccd8a6ad5d3a7bde38487b651f956581
+  TD_IMG1B_V1_2022.zip: 493d6e0de9aee305478f22fa1ad94d7eddbf9566a7b1ddef0447d4490fb8eb67
+  TD_IMG1B_V2_2022.zip: 02a12c5ff74e3553fe8da12f7197bcbfa1bee5e51eefcbd3c91a030ede5d9449
+  base-ic-evol-struct-pop-2022_csv.zip: f42c155e14d32c6ca9697f74795a56c046c1b4e5404279cf70a173b210eb0bc5
+  eurostat_migr_pop3ctb_FR_2022.json: b9c7b8c3bdc1b0b68fb96c87533c3a6ed453071eddcad809974b95f1462e72a4
+  table-appartenance-geo-communes-2024.zip: 37968938be5bcb12805935c1e9a4e31d713bd55164705a2e77042be4f843ebad
+unit_level: IRIS (48,569 in metropolitan France; communes not split into IRIS count as one)
+mix_level: smallest enclosing territory of 50,000+ with IMG1B V1 (commune/arrondissement, EPCI, bassin de vie, unité urbaine,
+  zone d'emploi, aire d'attraction, département); V2 47-country split at the smallest enclosing territory of 500,000+
+boundary_vintage: IGN Contours IRIS 2024 (géographie au 1er janvier 2024, as the 2022 IRIS data)
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+known_problems:
+- Country of birth only for territories of 50,000+ (11 groups) and 500,000+ (47 groups); IRIS gives immigrant totals only
+  (DECISIONS D-011).
+- 'Second generation invisible: French-born children of immigrants are in the French residual.'
+- '''Autres pays d''Afrique / d''Asie / d''Amérique / d''Europe'' remainders go to unspecified leaves (rule 7); ''Other EU''
+  is split by Eurostat migr_pop3ctb FR 2022.'
+- INSEE immigrés = born abroad as foreigners, so pieds-noirs and other French-at-birth people born abroad are in the residual
+  (no override needed).
+- Overseas departments are separate WorldPop countries and are not in this build; they need per-territory residual leaves
+  (R5).
+- Sample-based rolling census (2020-2024 surveys); IRIS counts are weighted estimates.
+- Counts under 0.1 person per IRIS and group (0.3% of the population) are pooled to the EPCI's IRIS with most immigrants.
+stale: false
+sources_used:
+- https://data.geopf.fr/telechargement/download/CONTOURS-IRIS/CONTOURS-IRIS_3-0__GPKG_LAMB93_FXX_2024-01-01/CONTOURS-IRIS_3-0__GPKG_LAMB93_FXX_2024-01-01.7z
+- https://www.insee.fr/fr/statistiques/fichier/7671844/table-appartenance-geo-communes-2024.zip
+- https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb?geo=FR&time=2022&sex=T&age=TOTAL

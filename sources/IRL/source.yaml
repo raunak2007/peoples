@@ -1,0 +1,36 @@
+tier: '1'
+publisher: Central Statistics Office (CSO); Tailte Éireann (boundaries)
+title: Census 2022 Small Area Population Statistics, Theme 2 Table 2 (ethnic or cultural background) and Table 1 (citizenship);
+  F5066 ethnicity x citizenship
+url: https://www.cso.ie/en/media/csoie/census/census2022/SAPS_2022_Small_Area_UR_171024.csv ; https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/F5066/CSV/1.0/en
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: CC BY 4.0 (CSO), https://www.cso.ie/en/aboutus/lgdp/csodatapolicies/dataprotection/ ; boundaries CC BY 4.0 Tailte
+  Éireann
+licence_risk: null
+licence_status: ok
+year: 2022
+retrieved: '2026-12-01'
+sha256:
+  Glossary_Saps_2022_REVISED_21102024.xlsx: 014a3c74a538bfc41fd4f522d3dd6b355c01e5b192fdb76d40f52086cc042b5d
+  SAPS_2022_Small_Area_UR_171024.csv: 15f30f13a7ec638c02877b3909fba9256d218bd47b63c764312bf9ccd113e935
+  SAPS_2022_county_270923.csv: 32250e98c48a4f0b62fba72d864fdbbc2eef392c9b46ef30f937f9a56a0f65fc
+  cso_F5007.csv: 6e93c2f44d773859df29b2237bf232fbc1957dbdba67f0944b54518642f3ad40
+  cso_F5066.csv: ae29cd68663146320ef0105c610c0f07777857cf9688dde6fe1a389a229c4775
+  sa2022_gen20m.geojson: 536e3962ce394252ae4eda6a20953e6c60f77c37a009396f23cc4cf7d503a2a3
+unit_level: Small Area (18,919)
+mix_level: State (F5066) cross-tab, weighted by each SA's citizenship counts
+boundary_vintage: CSO Small Areas 2022, generalised 20 m (Tailte Éireann)
+sample_fraction: null
+category_basis:
+- self_id
+known_problems:
+- SAPS publishes 8 categories; 'Other White', 'Black', 'Asian' and 'Other' are split by the national ethnicity x citizenship
+  table weighted by SA citizenship (rule 8, same census).
+- 'Black African and other Asian have no country detail: unspecified leaves (rule 7).'
+- '''Not stated'' (6.2%) goes to unk.unspecified.'
+- Indian/Pakistani/Bangladeshi with non-Indian citizenship -> sas.unspecified.
+stale: false
+sources_used:
+- https://data-osi.opendata.arcgis.com/api/download/v1/items/9472cff586d74f2ba3c240d4344c5720/geojson?layers=0

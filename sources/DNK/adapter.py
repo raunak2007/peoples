@@ -109,7 +109,7 @@ def run():
     d = d[(d.HERKOMST == "Total")]
     area = {v["text"]: v["id"] for v in info()["OMRÅDE"]["values"]}
     d["unit"] = d["OMRÅDE"].map(area)
-    d = d[d.unit.str.fullmatch(r"\d{3}") & (d.unit != "000")]
+    d = d[d.unit.fillna("").str.fullmatch(r"\d{3}") & (d.unit >= "100")]   # municipalities, not regions 081-085
     pop = d[d.IELAND == "Total"].set_index("unit").INDHOLD
     long = d[d.IELAND != "Total"].assign(source_code=lambda x: "DK|" + x.IELAND, n=lambda x: x.INDHOLD)
     long = long[long.n > 0]

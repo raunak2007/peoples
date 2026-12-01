@@ -1,0 +1,36 @@
+tier: '3'
+publisher: Tilastokeskus (Statistics Finland)
+title: StatFin 11rv Origin and background country by municipality; 11rm Language by municipality, 31.12.2025
+url: https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak/11rv.px ; https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak/11rm.px
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'CC BY 4.0 (Statistics Finland), https://stat.fi/org/lainsaadanto/copyright_en.html; GISCO LAU: © EuroGeographics
+  for administrative boundaries; © European Union (reuse with acknowledgement)'
+licence_risk: null
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  LAU_RG_01M_2024_4326.gpkg: f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
+  statfin_11rm_2025.csv: d10cf6d243675d30a85f9f6ad4334b5c6627e23420b08ad9c09566065c74856c
+  statfin_11rm_meta.json: 8c3f0c210a81ac5f34ad0ef62d051bdbec78e8457988879b21f4eacbef067305
+  statfin_11rs_meta.json: 2adbdd30106d2ae6851d71a8494028426e9e965a7f3a97169a158689b781ecf5
+  statfin_11rv_2025.csv: 095bd59188f926abaa7cc7510ba68cb373f35e8c9500861e741fda22da4255b6
+  statfin_11rv_meta.json: 6bd63f052bb5e203fe0161b1aa6e7576afe5cfcda2ace2639a5e0f310511542c
+unit_level: kunta (292 mainland)
+mix_level: null
+boundary_vintage: GISCO LAU 2024
+sample_fraction: null
+category_basis:
+- birthplace
+- language
+- residual
+known_problems:
+- Finnish-background people are split into Finnish / Finland Swede / Sámi by the municipality's registered mother tongue (national
+  languages only).
+- 'Former Soviet Union background (2% of the population: Russians, Estonians, Ingrian Finns) -> eeu.unspecified (rule 8).'
+- Åland is a separate WorldPop country (ALA) and is excluded.
+stale: false
+sources_used:
+- https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

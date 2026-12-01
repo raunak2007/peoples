@@ -1,0 +1,39 @@
+tier: '3'
+publisher: Statistiska centralbyrån (SCB)
+title: Population per region (DeSO) by region of birth (BE0101Y/FolkmDesoLandKon) and population by municipality and country
+  of birth (BE0101E/FolkmRegFlandKCKM), 2025
+url: https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101Y/FolkmDesoLandKon ; https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101E/FolkmRegFlandKCKM
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: CC0 (SCB open data), https://www.scb.se/en/services/open-data-api/
+licence_risk: null
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  deso_2025_p0.geojson: 9387d57e0d5c00d6e3afa697ac63ac93a29dfcecd354d43b98a9cb8eadbdf9de
+  deso_2025_p1000.geojson: cbedb7894a51b2008cef25ae1c8f35163f185feb474ec47bceba0b05117a9f36
+  deso_2025_p2000.geojson: f609cb0a965e6c5493688f92fe971c086d1bea3222e74bfb83bc66cc7f1d5433
+  deso_2025_p3000.geojson: fba19f21071056a6a0d2fa7c566ed7fc01deaa3d6ba220c0d45b064da06acee0
+  deso_2025_p4000.geojson: e4919e9f31603e6c6897104b7dcbb830b6b9001b83d389bb1cf118e4ba65c2c5
+  deso_2025_p5000.geojson: 41bab700c15b87de5c20d1feda64fc61624f8df5f57419c471ffa8c584f97053
+  deso_2025_p6000.geojson: b9aa760f62fdbddb124ae53293fcc99843b0aa4fcd8240fdf044e3e8eb98476e
+  scb_FolkmDesoLandKon_2025.csv: 512fdb69aec91a312d706a3976c2ba38fcbf035051518cdb597640c73e3e198a
+  scb_FolkmRegFlandKCKM_2025.csv: 62294585167c67f6a46cdf6859b77589d0e5b6868df41b67c47aae74ee5085a2
+  scb_FolkmRegFlandKCKM_fodelseregion.json: a630a72160353623783eac831fc14a03aba04f1955e04b8031f746538a20b5da
+unit_level: DeSO 2025 (6,160)
+mix_level: kommun (290) country of birth
+boundary_vintage: SCB DeSO 2025 (WFS geodata.scb.se)
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+known_problems:
+- Second generation invisible (Swedish-born children of immigrants in the residual).
+- Sámi and Sweden Finns born in Sweden are not counted (rule 8).
+- SCB suppresses small municipal country counts ('..'), treated as zero.
+- Former Yugoslavia / Soviet Union / Czechoslovakia -> unspecified leaves.
+stale: false
+sources_used:
+- https://geodata.scb.se/geoserver/stat/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=stat:DeSO_2025&outputFormat=application/json

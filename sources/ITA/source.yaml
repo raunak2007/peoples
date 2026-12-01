@@ -1,0 +1,33 @@
+tier: '3'
+publisher: Istituto Nazionale di Statistica (ISTAT)
+title: Popolazione residente al 1° gennaio 2025 per sesso, comune e singola cittadinanza (RCS); Confini delle unità amministrative
+  2025 (generalizzati)
+url: https://demo.istat.it/data/rcs/Dati_RCS_cittadinanza_2025.zip
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: CC BY 4.0 (ISTAT note legali), https://www.istat.it/note-legali/
+licence_risk: null
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  Dati_RCS_cittadinanza_2025.zip: c9c38b139ede112976d11eceabea280a59f53ca64567ca6f62e71fa8e24fa62a
+  Dati_RCS_nascita_2025.zip: 9bf5b19409dda069cbaf68aa516a3800df147ebd012c58fb6d8ec5c67244364b
+  Limiti01012025_g.zip: d3bbf80b316a801405f6b2f6b0cb6f27daf10b070e83f99e6545acca878eca39
+unit_level: comune (7,896)
+mix_level: null
+boundary_vintage: ISTAT Limiti01012025_g (comuni 1 Jan 2025, generalised)
+sample_fraction: null
+category_basis:
+- citizenship
+- residual
+known_problems:
+- 'Citizenship, not ethnicity: about 1.6M naturalised Italians since 2002 are in the Italian residual; oriundi with Italian
+  citizenship are correctly Italian.'
+- Historic minorities (South Tyrolean Germans, Ladins, Slovenes, Sardinians, Friulians, Arbëreshë) are not counted (rule 8);
+  South Tyrol's language-group declarations (ASTAT) could add them later.
+- Register-based (anagrafe), not self-identification; Roma/Sinti not counted.
+stale: false
+sources_used:
+- https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2025/Limiti01012025_g.zip

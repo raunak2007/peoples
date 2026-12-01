@@ -10,12 +10,15 @@ DE|Griechenland,Griechenland,eeu.roma,0.0185,citizenship,medium,origin_mix(GRC)
 DE|Griechenland,Griechenland,eeu.macedonian,0.013,citizenship,medium,origin_mix(GRC)
 DE|Griechenland,Griechenland,iac.turkish,0.005,citizenship,medium,origin_mix(GRC)
 DE|Griechenland,Griechenland,eeu.pomak,0.0035,citizenship,medium,origin_mix(GRC)
-DE|Italien,Italien,seu.italian_people,0.93920348,citizenship,medium,origin_mix(ITA)
-DE|Italien,Italien,seu.sardinian,0.02008991,citizenship,medium,origin_mix(ITA)
-DE|Italien,Italien,seu.greek_people,0.01346648,citizenship,medium,origin_mix(ITA)
-DE|Italien,Italien,seu.friulian,0.01205395,citizenship,medium,origin_mix(ITA)
-DE|Italien,Italien,seu.arbereshe,0.0101637,citizenship,medium,origin_mix(ITA)
-DE|Italien,Italien,nwe.south_tyrolean,0.00502248,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,seu.italian_people,0.95336048,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,eeu.romanian,0.01705679,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,seu.albanian_people,0.00681939,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,eas.han.unspecified,0.00517843,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,mena.moroccan_arab,0.00435494,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,eeu.ukrainian,0.00423589,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,sas.bengali,0.00401539,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,mena.egyptian.unspecified,0.00281587,citizenship,medium,origin_mix(ITA)
+DE|Italien,Italien,mena.tunisian_arab,0.00216282,citizenship,medium,origin_mix(ITA)
 DE|Kasachstan,Kasachstan,tms.kazakh,0.71886523,citizenship,medium,origin_mix(KAZ)
 DE|Kasachstan,Kasachstan,eeu.russian,0.15673313,citizenship,medium,origin_mix(KAZ)
 DE|Kasachstan,Kasachstan,tms.uzbek,0.03306949,citizenship,medium,origin_mix(KAZ)
@@ -38,21 +41,63 @@ DE|Kroatien,Kroatien,eeu.bosniak,0.00730006,citizenship,medium,origin_mix(HRV)
 DE|Kroatien,Kroatien,seu.italian_people,0.00420005,citizenship,medium,origin_mix(HRV)
 DE|Kroatien,Kroatien,eeu.roma,0.00400003,citizenship,medium,origin_mix(HRV)
 DE|Kroatien,Kroatien,eeu.hungarian_people,0.00330003,citizenship,medium,origin_mix(HRV)
-DE|Niederlande,Niederlande,nwe.dutch_people,0.95128904,citizenship,medium,origin_mix(NLD)
-DE|Niederlande,Niederlande,iac.turkish,0.01752375,citizenship,medium,origin_mix(NLD)
-DE|Niederlande,Niederlande,mena.moroccan_unspecified,0.01752375,citizenship,medium,origin_mix(NLD)
-DE|Niederlande,Niederlande,nwe.frisian,0.01366346,citizenship,medium,origin_mix(NLD)
-DE|Oesterreich,Oesterreich,nwe.austrian,0.93059859,citizenship,medium,origin_mix(AUT)
-DE|Oesterreich,Oesterreich,eeu.hungarian_people,0.02017302,citizenship,medium,origin_mix(AUT)
-DE|Oesterreich,Oesterreich,eeu.croat,0.01974935,citizenship,medium,origin_mix(AUT)
-DE|Oesterreich,Oesterreich,nwe.german_people,0.01518348,citizenship,medium,origin_mix(AUT)
-DE|Oesterreich,Oesterreich,nwe.swiss_german,0.01129363,citizenship,medium,origin_mix(AUT)
-DE|Oesterreich,Oesterreich,eeu.slovene,0.00300193,citizenship,medium,origin_mix(AUT)
-DE|Polen,Polen,eeu.polish,0.96331164,citizenship,medium,origin_mix(POL)
-DE|Polen,Polen,eeu.czech,0.01260556,citizenship,medium,origin_mix(POL)
-DE|Polen,Polen,eeu.ukrainian,0.0100345,citizenship,medium,origin_mix(POL)
-DE|Polen,Polen,eeu.belarusian,0.00702415,citizenship,medium,origin_mix(POL)
-DE|Polen,Polen,nwe.german_people,0.00702415,citizenship,medium,origin_mix(POL)
+DE|Niederlande,Niederlande,nwe.dutch_people,0.78299966,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,iac.turkish,0.02202289,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,nwe.german_people,0.01962754,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,mix.indo,0.01777279,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,mena.moroccan_arab,0.01577616,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.polish,0.0148818,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.unspecified,0.01329747,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,mena.syrian,0.01026111,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,afd.curacaoan,0.00912643,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eas.han.unspecified,0.00664971,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,iac.kurd,0.0065913,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,afd.surinamese_creole,0.00654894,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.slavic_unspecified,0.00631177,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,sas.indo_caribbean,0.0061791,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.ukrainian,0.0054924,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,nwe.flemish,0.00492344,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,afd.maroon_unspecified,0.00489366,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,seu.italian_people,0.00416305,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,nwe.british_unspecified,0.00399228,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,mena.iraqi_arab,0.00375919,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,mena.shilha,0.00373657,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,mena.amazigh_unspecified,0.00353865,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.russian,0.0035299,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,nwe.walloon,0.00333792,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.romanian,0.00324465,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,nwe.french_people,0.00317473,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,aun.javanese,0.00308955,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,eeu.bulgarian,0.00299349,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,horn.somali,0.00297457,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,aun.ambonese,0.00278369,citizenship,medium,origin_mix(NLD)
+DE|Niederlande,Niederlande,seu.spanish,0.00232559,citizenship,medium,origin_mix(NLD)
+DE|Oesterreich,Oesterreich,nwe.austrian,0.82695863,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,nwe.german_people,0.02741259,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.serb,0.0232732,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,iac.turkish,0.01628182,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.romanian,0.0152585,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.hungarian_people,0.01178703,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.bosniak,0.01158369,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.croat,0.0097949,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.polish,0.00942788,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,mena.syrian,0.00610554,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.slovak,0.00572003,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,seu.albanian_people,0.00545905,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.russian,0.00462476,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,seu.italian_people,0.00449064,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,iac.kurd,0.00448395,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.czech,0.00376498,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.bulgarian,0.00362689,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.slovene,0.00265513,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eas.han.unspecified,0.00255231,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,iac.pashtun,0.00238098,citizenship,medium,origin_mix(AUT)
+DE|Oesterreich,Oesterreich,eeu.macedonian,0.0023575,citizenship,medium,origin_mix(AUT)
+DE|Polen,Polen,eeu.polish,0.97659867,citizenship,medium,origin_mix(POL)
+DE|Polen,Polen,eeu.silesian,0.01380711,citizenship,medium,origin_mix(POL)
+DE|Polen,Polen,eeu.kashubian,0.00391959,citizenship,medium,origin_mix(POL)
+DE|Polen,Polen,nwe.german_people,0.00352377,citizenship,medium,origin_mix(POL)
+DE|Polen,Polen,eeu.ukrainian,0.00215086,citizenship,medium,origin_mix(POL)
 DE|Rumaenien,Rumaenien,eeu.romanian,0.90102813,citizenship,medium,origin_mix(ROU)
 DE|Rumaenien,Rumaenien,eeu.hungarian_people,0.06134679,citizenship,medium,origin_mix(ROU)
 DE|Rumaenien,Rumaenien,eeu.roma,0.03480766,citizenship,medium,origin_mix(ROU)
@@ -100,185 +145,194 @@ DE|Ukraine,Ukraine,eeu.romanian,0.00341366,citizenship,medium,origin_mix(UKR)
 DE|Ukraine,Ukraine,eeu.polish,0.00300977,citizenship,medium,origin_mix(UKR)
 DE|Ukraine,Ukraine,mena.jewish_unspecified,0.00225677,citizenship,medium,origin_mix(UKR)
 DE|Ukraine,Ukraine,iac.armenian_people,0.00208953,citizenship,medium,origin_mix(UKR)
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.bulgarian,0.24172023,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.hungarian_people,0.13273389,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,seu.portuguese,0.09246431,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.french_people,0.08664267,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,seu.spanish,0.08418286,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.czech,0.03933409,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.slovak,0.03889468,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.lithuanian,0.03455124,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,iac.turkish,0.02926436,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.roma,0.0222272,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,seu.catalan,0.02143123,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.latvian,0.01743676,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.slovene,0.01650341,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.swedish,0.01448424,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.danish,0.01359684,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.flemish,0.01190321,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.russian,0.01165773,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.irish,0.01119372,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.luxembourger,0.00885851,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.german_people,0.0087454,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.walloon,0.00842846,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.finnish,0.00841058,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,seu.galician,0.0074279,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,seu.basque_people,0.00703973,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.pomak,0.00495089,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.polish,0.00446915,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.ukrainian,0.004111,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.croat,0.00360992,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.estonian,0.00349853,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.moravian,0.00250588,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.gitano,0.00235217,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,mena.moroccan_arab,0.00211409,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.belarusian,0.00168355,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|EU27_Land|rest,EU27_Land other than the named countries,seu.greek_cypriot,0.00157157,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.serb,0.33579132,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.albanian_people,0.28199628,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.macedonian,0.08950399,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.british_unspecified,0.05426803,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.moldovan,0.02906941,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.swiss_german,0.02813914,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.belarusian,0.02096991,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.slovak,0.01517488,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.bosniak,0.01320125,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.hungarian_people,0.01299349,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.montenegrin,0.01166453,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.aromanian,0.01156563,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.romand,0.01013373,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.romanian,0.00848155,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.norwegian,0.00788018,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.greek_people,0.00749449,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,iac.turkish,0.00671173,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.roma,0.00629432,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.croat,0.00509128,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.scottish,0.00487491,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.russian,0.00366573,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.swiss_italian,0.003616,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.ukrainian,0.00348987,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.bulgarian,0.00320311,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,sas.indian_unspecified,0.00234071,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.romansh,0.00218693,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.white_nir,0.00215694,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.icelandic,0.00211487,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,sas.pakistani_unspecified,0.00200343,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.ashkali,0.00188915,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.vlach,0.00185621,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.muslim_nationality,0.0018056,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,iac.gagauz,0.00178055,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.polish,0.00162837,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.balkan_egyptian,0.00145807,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.european_unspecified,0.00132371,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.gorani,0.00111761,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,afd.afro_caribbean,0.00106309,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.syrian,0.24859809,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.iraqi_arab,0.06701227,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.han.unspecified,0.04708004,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.pashtun,0.04254928,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.american,0.04156694,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.kurd,0.03953663,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.viet,0.02956072,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.tajik,0.02532524,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.persian_people,0.02125531,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.azerbaijani,0.0187285,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.somali,0.01660541,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.hindi,0.01589642,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.moroccan_arab,0.01577641,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.tunisian_arab,0.01264894,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.egyptian.unspecified,0.01206624,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.armenian_people,0.01179102,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.tigrinya,0.01161294,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.korean_people,0.01159209,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.punjabi,0.01080258,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.uzbek,0.01070674,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.japanese,0.01033569,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.hazara,0.01018157,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.bengali,0.01002699,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.druze,0.00950211,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.pardo_bra,0.00794751,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.palestinian,0.00789802,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.georgian,0.00776981,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.branco_bra,0.00767744,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.tigre,0.00746231,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_col,0.00669936,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.thai,0.00646487,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.fula,0.00594642,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.sinhalese,0.0058867,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.yoruba,0.00556412,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.isan,0.00522286,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_mex,0.0051671,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.hausa,0.00504531,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.urdu,0.00464204,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.aimaq,0.00451446,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.igbo,0.00447885,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.algerian_arab,0.0042098,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.lebanese.shia,0.00418461,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.marathi,0.00412425,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.amazigh_unspecified,0.00401022,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.telugu,0.00377318,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.shilha,0.00376075,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.sindhi,0.00362087,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.libyan_arab,0.00355593,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.javanese,0.00337386,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.tamil,0.00333026,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.tagalog,0.00320785,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.assyrian,0.0030259,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.saraiki,0.0029655,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_chl,0.00294296,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.turkmen,0.00291678,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.argentine,0.00290585,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.yemeni,0.00278633,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.mandinka,0.00274854,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.bhojpuri,0.0027426,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.ewe,0.00265868,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.lebanese.sunni,0.00261538,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.gujarati,0.00255676,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.ijaw,0.00248825,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_per,0.00245365,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.oromo_people,0.00233937,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.malay,0.00231931,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.han.hokkien,0.00229692,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.pashai,0.00219091,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.kannadiga,0.00212832,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.lebanese.maronite,0.0020923,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.central_atlas_amazigh,0.00208931,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.malinke,0.00202438,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.kyrgyz,0.00202123,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.jordanian,0.00199269,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.akan.asante,0.00199134,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.other,0.00194401,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.baloch,0.00192027,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,bnt.bamileke,0.00190556,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,nwe.english,0.0018768,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.northern_thai,0.00184552,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,afd.afro_brazilian,0.00177404,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.blanco_cub,0.00175481,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.bisaya,0.00171085,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.wolof,0.00169938,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.sudanese_arab,0.00167,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.malayali,0.00162593,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_ecu,0.00159403,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.circassian,0.00152149,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.rajasthani,0.00147468,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.moreno_ven,0.0014526,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.amhara,0.00144691,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.mongol.khalkh,0.00144331,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.ashkenazi,0.00143635,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_dom,0.00142187,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.southern_thai,0.0013828,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.nepali,0.0013627,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.odia,0.00135978,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.afar,0.00134032,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.other,0.00131508,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.tigrayan,0.00130687,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.khmer,0.0012735,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.mizrahi,0.00125651,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.blanco_ven,0.0012374,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eeu.russian,0.00121912,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.arab_irn,0.00119464,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.egyptian.copt,0.00119196,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,ind.quechua,0.00115781,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.susu,0.00114789,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
-DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.akan.fante,0.00114502,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.bulgarian,0.2546182,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.hungarian_people,0.13945491,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,seu.spanish,0.11655451,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,seu.portuguese,0.08746563,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.french_people,0.08596072,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.slovak,0.03947617,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.czech,0.03752828,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.lithuanian,0.03441201,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,iac.turkish,0.02602676,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.latvian,0.01941284,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.roma,0.01757072,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.belgian,0.01756372,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.slovene,0.01663428,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.swedish,0.01261439,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.danish,0.01238752,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.russian,0.01106153,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.german_people,0.01063537,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.irish,0.0096589,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.luxembourger,0.00892875,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.finnish,0.00831398,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.polish,0.00411983,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.croat,0.00367203,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.estonian,0.00358744,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.moravian,0.00322785,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.romanian,0.0028053,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,mena.moroccan_arab,0.00253813,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.ukrainian,0.00232003,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,seu.italian_people,0.00174228,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,seu.greek_cypriot,0.00158403,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,mix.pardo_bra,0.00148039,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eeu.belarusian,0.00147758,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,edn.branco_bra,0.00146169,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,nwe.british_unspecified,0.00145589,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,eas.han.unspecified,0.00122494,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|EU27_Land|rest,EU27_Land other than the named countries,mena.algerian_arab,0.0010234,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: BG 0.29, HU 0.14, ES 0.12, PT 0.09, FR 0.09, CZ 0.04"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.serb,0.33681185,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.albanian_people,0.28310375,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.macedonian,0.08991784,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.british_unspecified,0.05457409,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.swiss,0.03359454,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.moldovan,0.0302878,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.belarusian,0.02099957,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.slovak,0.01532848,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.bosniak,0.01341491,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.hungarian_people,0.01321406,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.montenegrin,0.01168103,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.aromanian,0.01158199,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.romanian,0.00864305,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.greek_people,0.00760974,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,iac.turkish,0.0071843,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.norwegian,0.00681687,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.roma,0.00644778,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.croat,0.00529198,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.scottish,0.00488181,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.russian,0.0036826,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.bulgarian,0.00310586,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.ukrainian,0.0029259,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,sas.indian_unspecified,0.00234402,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.white_nir,0.00215999,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.polish,0.0021231,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.icelandic,0.00211786,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.german_people,0.00203236,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,sas.pakistani_unspecified,0.00200626,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.ashkali,0.00189182,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.vlach,0.00185884,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.muslim_nationality,0.00180816,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.italian_people,0.00178052,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,iac.gagauz,0.00154556,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.balkan_egyptian,0.00146013,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.european_unspecified,0.00132558,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,seu.portuguese,0.00124862,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,eeu.gorani,0.00111919,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,afd.afro_caribbean,0.0010646,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstiges_Europa|rest,Sonstiges_Europa other than the named countries,nwe.french_people,0.00101359,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: RS 0.21, XK 0.19, RS_ME 0.16, MK 0.14, AL 0.09, UK 0.07"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.syrian,0.24932005,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.iraqi_arab,0.06713886,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.han.unspecified,0.05050198,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.pashtun,0.04268626,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.kurd,0.03964913,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.viet,0.02996888,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.tajik,0.0253973,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.persian_people,0.02131579,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.azerbaijani,0.01878179,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.somali,0.01665266,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.hindi,0.0159722,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.moroccan_arab,0.0158213,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.tunisian_arab,0.01268493,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.egyptian.unspecified,0.01215258,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.korean_people,0.0118578,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.armenian_people,0.01182458,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.tigrinya,0.01164599,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.punjabi,0.01086143,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.uzbek,0.01073721,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eas.japanese,0.01050091,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.hazara,0.01021054,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.bengali,0.01016466,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_mex,0.01015904,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.druze,0.00948305,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.pardo_bra,0.00797013,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.georgian,0.00779192,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.branco_bra,0.00769929,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,nwe.english,0.00752727,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.tigre,0.00748354,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_col,0.00689219,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.thai,0.00648326,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.fula,0.00596334,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.palestinian,0.0059107,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.sinhalese,0.00590402,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.yoruba,0.00557995,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,nwe.german_people,0.0055022,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.isan,0.00523772,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.hausa,0.00505966,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,nwe.irish,0.0048512,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.urdu,0.0046664,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.aimaq,0.00452731,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.igbo,0.00449159,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.algerian_arab,0.00422178,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.lebanese.shia,0.00419652,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.marathi,0.00414285,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.amazigh_unspecified,0.00402163,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.jewish_unspecified,0.00382598,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.telugu,0.00378597,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.shilha,0.00377146,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.sindhi,0.00364241,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.libyan_arab,0.00356605,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.javanese,0.00341945,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.tamil,0.00324529,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.tagalog,0.0032246,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,afd.african_american,0.00318711,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.assyrian,0.00303451,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.saraiki,0.00298314,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_chl,0.00295133,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.turkmen,0.00292508,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.argentine,0.00291412,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.yemeni,0.00286223,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.mandinka,0.00275636,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.bhojpuri,0.00275533,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.white_usa,0.00272281,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.ewe,0.00266625,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.lebanese.sunni,0.00262282,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.gujarati,0.00256829,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.ijaw,0.00249533,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.malay,0.00247789,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_per,0.00234771,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.oromo_people,0.00234602,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,seu.italian_people,0.00232239,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.pashai,0.00219715,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.kannadiga,0.00213792,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.lebanese.maronite,0.00209826,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.central_atlas_amazigh,0.00209525,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.blanco_cub,0.00208099,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.malinke,0.00203014,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.kyrgyz,0.00202698,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.jordanian,0.0020019,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.akan.asante,0.00199701,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.other,0.00194992,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,afd.unspecified,0.00194447,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.baloch,0.00192574,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,bnt.bamileke,0.00191098,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.northern_thai,0.00185078,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,afd.afro_brazilian,0.00177909,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.bisaya,0.00171956,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_dom,0.0017149,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.wolof,0.00170421,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.sudanese_arab,0.00169052,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,dsa.malayali,0.00162999,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,nwe.scottish,0.00160276,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.mestizo_ecu,0.00154991,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.circassian,0.00152582,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.rajasthani,0.0014795,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mix.moreno_ven,0.00145674,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.amhara,0.00145102,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,tms.mongol.khalkh,0.00144742,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,nwe.french_people,0.00141985,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,eeu.russian,0.0014139,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.southern_thai,0.00138673,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.nepali,0.00137135,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.odia,0.00136423,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.afar,0.00134413,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,iac.other,0.00131883,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.arab_unspecified,0.00131849,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,horn.tigrayan,0.00131058,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,aun.filipino_unspecified,0.00128806,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,msea.khmer,0.00127712,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,edn.blanco_ven,0.00124092,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,sas.indian_unspecified,0.00121575,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.egyptian.copt,0.00120034,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,mena.arab_irn,0.00119804,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.susu,0.00115115,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
+DE|Sonstige_Welt|rest,Sonstige_Welt other than the named countries,waf.akan.fante,0.00114828,citizenship,low,"Eurostat migr_pop1ctz DE 2022 split: SY 0.26, AF 0.08, IQ 0.07, IN 0.05, CN 0.04, US 0.04"
 DE|Sonstige,"Stateless, unknown or unclear citizenship",unk.foreign_unspecified,1.0,citizenship,low,rule 7

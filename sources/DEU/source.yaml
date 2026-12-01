@@ -1,0 +1,37 @@
+tier: '3'
+publisher: Statistische Ämter des Bundes und der Länder (Destatis), Zensus 2022
+title: 'Zensus 2022 Gitterdaten: Staatsangehörigkeit (Gruppen); Staatsangehörigkeit nach ausgewählten Ländern (1 km)'
+url: https://www.destatis.de/static/DE/zensus/gitterdaten/Zensus2022_Staatsangehoerigkeit_Gruppen_in_Gitterzellen.zip ; https://www.destatis.de/static/DE/zensus/gitterdaten/Staatsangehoerigkeit_nach_ausgewaehlten_Laendern.zip
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0), https://www.govdata.de/dl-de/by-2-0; Eurostat:
+  © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright'
+licence_risk: null
+licence_status: ok
+year: 2022
+retrieved: '2026-12-01'
+sha256:
+  Staatsangehoerigkeit_nach_ausgewaehlten_Laendern.zip: 96befb95bc75445381286b2910ca646964418a4f9456889bbb07780530bbf233
+  Zensus2022_Geburtsland_Gruppen_in_Gitterzellen.zip: ee8444ce821f9aef443b06f906f4cf33c7e008de9d3de0d45c00d72c12e85242
+  Zensus2022_Staatsangehoerigkeit_Gruppen_in_Gitterzellen.zip: cd377ccd48eb26845fa4e7809a3e79299391d8e5462d871f55f62b708eb11fa2
+  eurostat_migr_pop1ctz_DE_2022.json: dce832e72856dab0a507cabc594a05ef5fae1cf364b7c7de2cf87826244908b0
+unit_level: INSPIRE 1 km grid cell (210,556 populated)
+mix_level: 1 km (10 km cell for cells under 50 people); group remainders split nationally by Eurostat migr_pop1ctz DE 2022
+boundary_vintage: INSPIRE grid (EPSG:3035), constructed from cell ids
+sample_fraction: null
+category_basis:
+- citizenship
+- residual
+known_problems:
+- 'Citizenship, not ethnicity: naturalised Germans (Turkish, Polish, Russian-German origin etc.) are in the German residual;
+  Aussiedler are German citizens and need no override.'
+- Only 12 countries are named on the grid; Syrians, Afghans, Iraqis, Bulgarians etc. come from the national split of the 'rest
+  of world/EU/Europe' remainders.
+- Secrecy procedure zeroes small values; cells under 50 people use their 10 km cell's composition (95,000 cells, 1.7M people).
+- Kurds among Turkish, Syrian, Iraqi citizens come only from the origin countries' builds.
+- The 100 m grid is not used (most foreign counts zeroed at 100 m).
+- Zensus reference date 15 May 2022 includes only part of the Ukrainian refugee arrivals.
+stale: false
+sources_used:
+- https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?geo=DE&time=2022&sex=T&age=TOTAL

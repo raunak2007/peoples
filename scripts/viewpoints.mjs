@@ -26,7 +26,7 @@ const VIEWS = [
   ["r-malaysia", 6, 3.5, 102.0], ["r-yunnan-myanmar", 5.5, 23.0, 99.5],
 ];
 
-const out = process.argv[2] ?? `docs/reports/viewpoints/${new Date().toISOString().slice(0, 10)}`;
+const out = process.argv[2] ?? `data/viewpoints/${new Date().toISOString().slice(0, 10)}`;   // large; not committed
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 const page = await browser.newPage({ viewport: { width: 1000, height: 700 }, deviceScaleFactor: 1 });

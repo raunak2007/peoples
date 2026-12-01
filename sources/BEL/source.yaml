@@ -1,0 +1,29 @@
+tier: '3'
+publisher: Eurostat (Census 2021 grid, Belgian data from Statbel)
+title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), Version 3; national country-of-birth split
+url: https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright'
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: '2026-12-01'
+sha256:
+  Eurostat_Census-GRID_2021_V3.zip: 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
+  census_grid_2021_BE_birthplace.csv: 1f69df52b12da9b9f4fb2ba2ef40b310bb17d2cbb1dd0827df80738115201ec9
+  eurostat_migr_pop3ctb_BE_2021.json: 11cd04672abefd105690abab44c0010b597afb96562fcacd26c2ed1006cda49a
+unit_level: 1 km census grid cell
+mix_level: national (Eurostat migr_pop3ctb BE 2021), separately for EU-born and non-EU-born
+boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+known_problems:
+- Statbel's open-data portal (nationality and origin by municipality/statistical sector) is behind a JavaScript bot wall from
+  this machine; only the Eurostat grid and national mix are used.
+- 'Second generation invisible: Belgian-born of Moroccan, Turkish, Congolese, Italian descent are in the Belgian residual.'
+- No Flemish/Walloon split of the residual (no count; rule 8).
+stale: false

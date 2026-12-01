@@ -1,0 +1,28 @@
+tier: '3'
+publisher: Eurostat (Census 2021 grid, Swiss data from the FSO, STATPOP 2021)
+title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), Version 3; national country-of-birth split
+url: https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright'
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: '2026-12-01'
+sha256:
+  census_grid_2021_CH_birthplace.csv: c18a0ac30774802db9481df4fc3810425df80ebb69e0a98f0a7ed03e68393095
+  eurostat_migr_pop3ctb_CH_2021.json: 70ee77b8f982d27fba9e715286356c0268c39adaed6f1562c457c98e977afe67
+  Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
+unit_level: 1 km census grid cell
+mix_level: national (Eurostat migr_pop3ctb CH 2021), separately for EU-born and non-EU-born
+boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+known_problems:
+- Swiss-born are one leaf (nwe.swiss); language regions need FSO structural-survey counts.
+- Origin mix is national.
+- Second generation invisible (about 40% of the population has a migration background).
+stale: false

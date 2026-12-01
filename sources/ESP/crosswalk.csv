@@ -43,7 +43,20 @@ ES|Polonia,Polonia,eeu.silesian,0.01380711,citizenship,medium,origin_mix(POL)
 ES|Polonia,Polonia,eeu.kashubian,0.00391959,citizenship,medium,origin_mix(POL)
 ES|Polonia,Polonia,nwe.german_people,0.00352377,citizenship,medium,origin_mix(POL)
 ES|Polonia,Polonia,eeu.ukrainian,0.00215086,citizenship,medium,origin_mix(POL)
-ES|Portugal,Portugal,seu.portuguese,1.0,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,seu.portuguese,0.92673487,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,mix.pardo_bra,0.01588448,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,edn.branco_bra,0.01534474,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,nwe.british_unspecified,0.00703774,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,mix.cape_verdean,0.00643763,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,eeu.ukrainian,0.00421239,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,eas.han.unspecified,0.00386665,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,seu.italian_people,0.00372254,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,afd.afro_brazilian,0.00354762,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,eeu.romanian,0.00354726,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,nwe.french_people,0.00316322,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,sas.bengali,0.00224365,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,nwe.german_people,0.00214724,citizenship,medium,origin_mix(PRT)
+ES|Portugal,Portugal,seu.spanish,0.00210997,citizenship,medium,origin_mix(PRT)
 ES|Reino Unido,Reino Unido,nwe.british_unspecified,0.73191513,citizenship,medium,origin_mix(GBR)
 ES|Reino Unido,Reino Unido,nwe.scottish,0.06574817,citizenship,medium,origin_mix(GBR)
 ES|Reino Unido,Reino Unido,sas.indian_unspecified,0.0315693,citizenship,medium,origin_mix(GBR)
@@ -260,49 +273,52 @@ ES|Pakistán,Pakistán,iac.brahui,0.01115788,citizenship,medium,origin_mix(PAK)
 ES|Pakistán,Pakistán,sas.mewati,0.00442099,citizenship,medium,origin_mix(PAK)
 ES|Pakistán,Pakistán,sas.kohistani,0.0043555,citizenship,medium,origin_mix(PAK)
 ES|Pakistán,Pakistán,sas.gujjar,0.00218874,citizenship,medium,origin_mix(PAK)
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.dutch_people,0.1928938,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.flemish,0.11009993,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swedish,0.09019071,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.irish,0.08017952,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.walloon,0.07464402,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.lithuanian,0.06614856,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.moldovan,0.06339734,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.norwegian,0.05678523,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finnish,0.05237168,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.danish,0.04461189,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swiss_german,0.0424221,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.romand,0.01528542,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.polish,0.01178462,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.russian,0.00868519,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.romanian,0.00787394,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.german_people,0.00756521,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.turkish,0.0058872,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.ukrainian,0.00580407,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.swiss_italian,0.00545427,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.indo,0.00437837,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.syrian,0.00424214,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.european_unspecified,0.0039092,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.moroccan_arab,0.0038865,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finland_swede,0.00329291,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.romansh,0.00327709,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.unspecified,0.00327586,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.gagauz,0.00323512,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eas.han.unspecified,0.00263872,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.british_unspecified,0.00230969,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.slavic_unspecified,0.00226537,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.curacaoan,0.00224832,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.kurd,0.00217796,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.iraqi_arab,0.0020918,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.bulgarian,0.00206601,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.latvian,0.00186131,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.italian_people,0.00163901,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.surinamese_creole,0.00161335,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,sas.indo_caribbean,0.00152223,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,horn.somali,0.00142454,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.maroon_unspecified,0.00120557,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.french_people,0.00119316,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.unspecified,0.00113788,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
-ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.belarusian,0.00102319,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.dutch_people,0.19539213,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.belgian,0.16323085,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swedish,0.09095607,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.irish,0.08040779,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.lithuanian,0.06692144,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.moldovan,0.06357783,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.swiss,0.05074552,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finnish,0.05021634,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.norwegian,0.04911245,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.danish,0.04052021,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.polish,0.01551618,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.german_people,0.01086782,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.romanian,0.01045979,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.russian,0.00992578,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.turkish,0.00905223,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.ukrainian,0.00696453,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.moroccan_arab,0.00681287,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.syrian,0.00592276,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.italian_people,0.00577065,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.french_people,0.0054648,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.unspecified,0.00446064,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.indo,0.00439084,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eas.han.unspecified,0.00404567,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.european_unspecified,0.00392033,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.gagauz,0.00324433,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,iac.kurd,0.00322348,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.iraqi_arab,0.00290621,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.british_unspecified,0.00288739,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.bulgarian,0.00281979,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.finland_swede,0.00266474,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.portuguese,0.00256805,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.slavic_unspecified,0.00254991,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,horn.somali,0.00238524,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.curacaoan,0.00225472,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.spanish,0.00198794,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.latvian,0.00186661,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.surinamese_creole,0.00161794,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.shilha,0.00160923,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mena.amazigh_unspecified,0.00157842,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.serb,0.00155069,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,sas.indo_caribbean,0.00152657,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,seu.albanian_people,0.00151065,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,nwe.flemish,0.00121635,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,afd.maroon_unspecified,0.001209,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,mix.unspecified,0.00114112,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
+ES|Europa (sin España)|rest,Europa (sin España): other nationalities,eeu.belarusian,0.0010261,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: NLD 0.24, BEL 0.18, SWE 0.10, IRL 0.09, MDA 0.08, LTU 0.08"
 ES|De Africa|rest,De Africa: other nationalities,waf.fula,0.13290212,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
 ES|De Africa|rest,De Africa: other nationalities,waf.mandinka,0.10180815,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"
 ES|De Africa|rest,De Africa: other nationalities,bnt.fang,0.09940689,citizenship,low,"Eurostat migr_pop1ctz ES 2022 split: MLI 0.29, GMB 0.21, GHA 0.19, GNQ 0.12, GIN 0.10, MRT 0.08"

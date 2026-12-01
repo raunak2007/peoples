@@ -1,17 +1,43 @@
 source_code,source_label,group_id,share,basis,confidence,note
-FR|01,Portugal,seu.portuguese,1.0,birthplace,medium,origin_mix(PRT)
-FR|02,Italie,seu.italian_people,0.93920348,birthplace,medium,origin_mix(ITA)
-FR|02,Italie,seu.sardinian,0.02008991,birthplace,medium,origin_mix(ITA)
-FR|02,Italie,seu.greek_people,0.01346648,birthplace,medium,origin_mix(ITA)
-FR|02,Italie,seu.friulian,0.01205395,birthplace,medium,origin_mix(ITA)
-FR|02,Italie,seu.arbereshe,0.0101637,birthplace,medium,origin_mix(ITA)
-FR|02,Italie,nwe.south_tyrolean,0.00502248,birthplace,medium,origin_mix(ITA)
-FR|03,Espagne,seu.spanish,0.6806283,birthplace,medium,origin_mix(ESP)
-FR|03,Espagne,seu.catalan,0.16915615,birthplace,medium,origin_mix(ESP)
-FR|03,Espagne,seu.galician,0.06005544,birthplace,medium,origin_mix(ESP)
-FR|03,Espagne,seu.basque_people,0.0540499,birthplace,medium,origin_mix(ESP)
-FR|03,Espagne,eeu.gitano,0.01901756,birthplace,medium,origin_mix(ESP)
-FR|03,Espagne,mena.moroccan_arab,0.01709265,birthplace,medium,origin_mix(ESP)
+FR|01,Portugal,seu.portuguese,0.92673487,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,mix.pardo_bra,0.01588448,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,edn.branco_bra,0.01534474,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,nwe.british_unspecified,0.00703774,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,mix.cape_verdean,0.00643763,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,eeu.ukrainian,0.00421239,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,eas.han.unspecified,0.00386665,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,seu.italian_people,0.00372254,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,afd.afro_brazilian,0.00354762,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,eeu.romanian,0.00354726,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,nwe.french_people,0.00316322,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,sas.bengali,0.00224365,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,nwe.german_people,0.00214724,birthplace,medium,origin_mix(PRT)
+FR|01,Portugal,seu.spanish,0.00210997,birthplace,medium,origin_mix(PRT)
+FR|02,Italie,seu.italian_people,0.95336048,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,eeu.romanian,0.01705679,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,seu.albanian_people,0.00681939,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,eas.han.unspecified,0.00517843,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,mena.moroccan_arab,0.00435494,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,eeu.ukrainian,0.00423589,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,sas.bengali,0.00401539,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,mena.egyptian.unspecified,0.00281587,birthplace,medium,origin_mix(ITA)
+FR|02,Italie,mena.tunisian_arab,0.00216282,birthplace,medium,origin_mix(ITA)
+FR|03,Espagne,seu.spanish,0.9309071,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,eeu.romanian,0.01278759,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,mena.moroccan_arab,0.01173688,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,mix.mestizo_col,0.00620219,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,seu.italian_people,0.00605324,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,nwe.british_unspecified,0.00482333,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,eas.han.unspecified,0.0047709,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,mix.mestizo_hnd,0.00331846,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,mena.shilha,0.00277954,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,mena.amazigh_unspecified,0.0027447,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,nwe.german_people,0.00259064,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,nwe.french_people,0.00248666,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,eeu.bulgarian,0.00224242,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,seu.portuguese,0.00221476,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,mix.moreno_ven,0.00219021,birthplace,medium,origin_mix(ESP)
+FR|03,Espagne,edn.argentine,0.00215138,birthplace,medium,origin_mix(ESP)
 FR|04,Royaume-Uni,nwe.british_unspecified,0.73191513,birthplace,medium,origin_mix(GBR)
 FR|04,Royaume-Uni,nwe.scottish,0.06574817,birthplace,medium,origin_mix(GBR)
 FR|04,Royaume-Uni,sas.indian_unspecified,0.0315693,birthplace,medium,origin_mix(GBR)
@@ -34,64 +60,143 @@ FR|04,Royaume-Uni,aun.filipino_unspecified,0.0029059,birthplace,medium,origin_mi
 FR|04,Royaume-Uni,eeu.unspecified,0.00280286,birthplace,medium,origin_mix(GBR)
 FR|04,Royaume-Uni,sas.sri_lankan_unspecified,0.00256511,birthplace,medium,origin_mix(GBR)
 FR|04,Royaume-Uni,seu.italian_people,0.00250194,birthplace,medium,origin_mix(GBR)
-FR|05,Allemagne,nwe.german_people,1.0,birthplace,medium,origin_mix(DEU)
-FR|06,Belgique,nwe.flemish,0.59,birthplace,medium,origin_mix(BEL)
-FR|06,Belgique,nwe.walloon,0.4,birthplace,medium,origin_mix(BEL)
-FR|06,Belgique,nwe.german_people,0.01,birthplace,medium,origin_mix(BEL)
-FR|07,Pologne,eeu.polish,0.96331164,birthplace,medium,origin_mix(POL)
-FR|07,Pologne,eeu.czech,0.01260556,birthplace,medium,origin_mix(POL)
-FR|07,Pologne,eeu.ukrainian,0.0100345,birthplace,medium,origin_mix(POL)
-FR|07,Pologne,eeu.belarusian,0.00702415,birthplace,medium,origin_mix(POL)
-FR|07,Pologne,nwe.german_people,0.00702415,birthplace,medium,origin_mix(POL)
-FR|08,Roumanie,eeu.romanian,0.90054069,birthplace,medium,origin_mix(ROU)
-FR|08,Roumanie,eeu.hungarian_people,0.06144607,birthplace,medium,origin_mix(ROU)
-FR|08,Roumanie,eeu.roma,0.03497749,birthplace,medium,origin_mix(ROU)
-FR|08,Roumanie,eeu.ukrainian,0.00303575,birthplace,medium,origin_mix(ROU)
-FR|09,Pays-Bas,nwe.dutch_people,0.95128904,birthplace,medium,origin_mix(NLD)
-FR|09,Pays-Bas,iac.turkish,0.01752375,birthplace,medium,origin_mix(NLD)
-FR|09,Pays-Bas,mena.moroccan_unspecified,0.01752375,birthplace,medium,origin_mix(NLD)
-FR|09,Pays-Bas,nwe.frisian,0.01366346,birthplace,medium,origin_mix(NLD)
-FR|10,Autres pays de l'UE( à 27),eeu.bulgarian,0.17611592,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),seu.greek_people,0.09247009,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|05,Allemagne,nwe.german_people,0.91041303,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,iac.turkish,0.01304709,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,mena.syrian,0.00992604,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.polish,0.0089566,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.romanian,0.00854781,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,seu.italian_people,0.00689772,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.ukrainian,0.00665781,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.croat,0.00519623,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.serb,0.00490895,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.russian,0.00436063,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,iac.kurd,0.00420748,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.bulgarian,0.004036,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,seu.greek_people,0.00391043,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,seu.albanian_people,0.00326918,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,eeu.hungarian_people,0.00298933,birthplace,medium,origin_mix(DEU)
+FR|05,Allemagne,mena.iraqi_arab,0.00267567,birthplace,medium,origin_mix(DEU)
+FR|06,Belgique,nwe.belgian,0.88194884,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,nwe.french_people,0.01702066,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,mena.moroccan_arab,0.01575165,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,seu.italian_people,0.01082241,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,nwe.dutch_people,0.00960991,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,iac.turkish,0.00944414,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,eeu.romanian,0.0090294,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,nwe.german_people,0.00790937,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,eeu.polish,0.00738979,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,seu.spanish,0.00453047,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,mena.amazigh_unspecified,0.00380475,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,mena.syrian,0.00372648,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,mena.shilha,0.00370702,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,seu.portuguese,0.00368473,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,eeu.bulgarian,0.00350293,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,eas.han.unspecified,0.00287153,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,iac.kurd,0.00277366,birthplace,medium,origin_mix(BEL)
+FR|06,Belgique,mena.algerian_arab,0.00247226,birthplace,medium,origin_mix(BEL)
+FR|07,Pologne,eeu.polish,0.97659867,birthplace,medium,origin_mix(POL)
+FR|07,Pologne,eeu.silesian,0.01380711,birthplace,medium,origin_mix(POL)
+FR|07,Pologne,eeu.kashubian,0.00391959,birthplace,medium,origin_mix(POL)
+FR|07,Pologne,nwe.german_people,0.00352377,birthplace,medium,origin_mix(POL)
+FR|07,Pologne,eeu.ukrainian,0.00215086,birthplace,medium,origin_mix(POL)
+FR|08,Roumanie,eeu.romanian,0.90102813,birthplace,medium,origin_mix(ROU)
+FR|08,Roumanie,eeu.hungarian_people,0.06134679,birthplace,medium,origin_mix(ROU)
+FR|08,Roumanie,eeu.roma,0.03480766,birthplace,medium,origin_mix(ROU)
+FR|08,Roumanie,eeu.ukrainian,0.00281742,birthplace,medium,origin_mix(ROU)
+FR|09,Pays-Bas,nwe.dutch_people,0.78299966,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,iac.turkish,0.02202289,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,nwe.german_people,0.01962754,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,mix.indo,0.01777279,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,mena.moroccan_arab,0.01577616,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.polish,0.0148818,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.unspecified,0.01329747,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,mena.syrian,0.01026111,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,afd.curacaoan,0.00912643,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eas.han.unspecified,0.00664971,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,iac.kurd,0.0065913,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,afd.surinamese_creole,0.00654894,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.slavic_unspecified,0.00631177,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,sas.indo_caribbean,0.0061791,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.ukrainian,0.0054924,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,nwe.flemish,0.00492344,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,afd.maroon_unspecified,0.00489366,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,seu.italian_people,0.00416305,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,nwe.british_unspecified,0.00399228,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,mena.iraqi_arab,0.00375919,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,mena.shilha,0.00373657,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,mena.amazigh_unspecified,0.00353865,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.russian,0.0035299,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,nwe.walloon,0.00333792,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.romanian,0.00324465,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,nwe.french_people,0.00317473,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,aun.javanese,0.00308955,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,eeu.bulgarian,0.00299349,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,horn.somali,0.00297457,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,aun.ambonese,0.00278369,birthplace,medium,origin_mix(NLD)
+FR|09,Pays-Bas,seu.spanish,0.00232559,birthplace,medium,origin_mix(NLD)
+FR|10,Autres pays de l'UE( à 27),eeu.bulgarian,0.18409655,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),seu.greek_people,0.09260951,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|10,Autres pays de l'UE( à 27),nwe.luxembourger,0.0733234,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.hungarian_people,0.06905268,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.irish,0.0662548,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.austrian,0.06188209,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.german_people,0.06066118,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.swedish,0.05886369,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.croat,0.05445281,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.czech,0.05341662,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.danish,0.0341184,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.slovak,0.03031861,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.finnish,0.02359265,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),iac.turkish,0.02226875,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.lithuanian,0.02178019,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.roma,0.01617037,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.latvian,0.01485704,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.slovene,0.01420442,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.russian,0.01058384,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.hungarian_people,0.07105205,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.german_people,0.06294263,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.irish,0.05672056,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.austrian,0.05489413,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.croat,0.05408445,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.czech,0.05085211,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.swedish,0.05080195,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.slovak,0.03271654,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.danish,0.03092929,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.finnish,0.02333667,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.lithuanian,0.02176856,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),iac.turkish,0.02098499,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.latvian,0.01643082,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.roma,0.01426691,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.slovene,0.0141814,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.russian,0.01072369,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.estonian,0.00637853,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|10,Autres pays de l'UE( à 27),seu.greek_cypriot,0.00631494,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.estonian,0.00604203,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.polish,0.00534262,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|10,Autres pays de l'UE( à 27),nwe.walloon,0.00434769,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.pomak,0.00394432,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.moravian,0.00432636,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.serb,0.00429162,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|10,Autres pays de l'UE( à 27),seu.maltese,0.00385796,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.polish,0.00371069,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.ukrainian,0.00348446,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.moravian,0.00338532,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.serb,0.00240232,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.finland_swede,0.00152211,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.belarusian,0.00137706,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.macedonian,0.0012522,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.european_unspecified,0.00295928,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.ukrainian,0.00229475,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.romanian,0.00218172,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),mena.syrian,0.00161821,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.bosniak,0.0014453,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.macedonian,0.00140869,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.finland_swede,0.00122824,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.belarusian,0.00117293,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eas.han.unspecified,0.00102512,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.british_unspecified,0.00098116,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|10,Autres pays de l'UE( à 27),nwe.french_people,0.00095409,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),mena.iraqi_arab,0.00094712,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|10,Autres pays de l'UE( à 27),iac.turkish_cypriot,0.00085252,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.swiss_german,0.00074968,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.bosniak,0.00040784,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.silesian,0.00028211,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),seu.italian_people,0.00023465,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),eeu.romanian,0.00016298,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.norwegian,0.00014227,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.other_finnic,0.00010698,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
-FR|10,Autres pays de l'UE( à 27),nwe.sami_people,7.823e-05,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),seu.italian_people,0.00081565,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),mix.unspecified,0.00080496,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),iac.kurd,0.0007465,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),horn.somali,0.00065476,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),sas.unspecified,0.00063501,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.slavic_unspecified,0.00055978,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.unspecified,0.0005418,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),seu.albanian_people,0.00050932,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.irish_traveller,0.0004796,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),msea.viet,0.00047256,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),iac.pashtun,0.00043986,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),nwe.norwegian,0.00035676,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),iac.persian_people,0.00035557,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.pomak,0.00033713,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),mena.arab_unspecified,0.00029539,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.silesian,0.00023804,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),sas.hindi,0.00023078,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),edn.branco_bra,0.00018554,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),eeu.rusyn,0.00015913,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),iac.azerbaijani,0.00014248,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),horn.tigrinya,0.00013359,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),mix.mestizo_chl,0.00013297,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),sas.bengali,7.006e-05,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
+FR|10,Autres pays de l'UE( à 27),mena.jewish_unspecified,5.77e-05,birthplace,low,"Eurostat migr_pop3ctb FR 2022 split: BGR 0.21, LUX 0.14, GRC 0.10, HUN 0.07, AUT 0.07, IRL 0.07"
 FR|11,Serbie,eeu.serb,0.83837423,birthplace,medium,origin_mix(SRB)
 FR|11,Serbie,eeu.slovak,0.04089417,birthplace,medium,origin_mix(SRB)
 FR|11,Serbie,eeu.hungarian_people,0.03501562,birthplace,medium,origin_mix(SRB)
@@ -105,14 +210,57 @@ FR|11,Serbie,eeu.montenegrin,0.00500223,birthplace,medium,origin_mix(SRB)
 FR|11,Serbie,eeu.vlach,0.00500223,birthplace,medium,origin_mix(SRB)
 FR|11,Serbie,eeu.roma,0.00400179,birthplace,medium,origin_mix(SRB)
 FR|11,Serbie,eeu.muslim_nationality,0.00299134,birthplace,medium,origin_mix(SRB)
-FR|12,Suisse,nwe.swiss_german,0.62999999,birthplace,medium,origin_mix(CHE)
-FR|12,Suisse,nwe.romand,0.227,birthplace,medium,origin_mix(CHE)
-FR|12,Suisse,seu.swiss_italian,0.081,birthplace,medium,origin_mix(CHE)
-FR|12,Suisse,seu.romansh,0.04866719,birthplace,medium,origin_mix(CHE)
-FR|12,Suisse,nwe.french_people,0.00610447,birthplace,medium,origin_mix(CHE)
-FR|12,Suisse,seu.italian_people,0.00493372,birthplace,medium,origin_mix(CHE)
-FR|12,Suisse,nwe.austrian,0.00229463,birthplace,medium,origin_mix(CHE)
-FR|13,Russie,eeu.russian,1.0,birthplace,medium,fallback for RUS (no build yet)
+FR|12,Suisse,nwe.swiss,0.75146958,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,nwe.german_people,0.04440263,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,seu.italian_people,0.03477116,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,seu.portuguese,0.02793022,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,nwe.french_people,0.02266145,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,seu.albanian_people,0.01514076,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.serb,0.01159851,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,iac.turkish,0.00969879,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,seu.spanish,0.00851334,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,nwe.austrian,0.00715338,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.polish,0.00654356,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.macedonian,0.00642578,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.romanian,0.00490452,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,nwe.british_unspecified,0.00466618,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.hungarian_people,0.00452282,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eas.han.unspecified,0.00449837,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.bosniak,0.00436166,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.croat,0.00432846,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.russian,0.00387039,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,sas.sinhalese,0.00359987,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,mena.syrian,0.00309236,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,eeu.slovak,0.0029559,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,mix.pardo_bra,0.00275184,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,edn.branco_bra,0.00265833,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,iac.kurd,0.00261365,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,nwe.dutch_people,0.00252557,birthplace,medium,origin_mix(CHE)
+FR|12,Suisse,seu.greek_people,0.00234092,birthplace,medium,origin_mix(CHE)
+FR|13,Russie,eeu.russian,0.84337068,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.tatar.unspecified,0.03812705,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.chechen,0.01448069,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.bashkir,0.0127662,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.chuvash,0.00844992,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.avar,0.00840964,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.armenian_people,0.00772017,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,eeu.ukrainian,0.00579028,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.dargin,0.00524567,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.kumyk,0.00475531,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.kazakh,0.00467936,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.ingush,0.00457982,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.kabardian,0.0043782,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.lezgin,0.00409829,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.ossetian,0.003929,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.sakha,0.00389586,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.azerbaijani,0.00387926,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.buryat,0.00368003,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,eeu.mari,0.00337373,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,eeu.mordvin.unspecified,0.00332249,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,eeu.udmurt,0.00309248,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,iac.tajik,0.00286228,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.uzbek,0.00262954,birthplace,medium,origin_mix(RUS)
+FR|13,Russie,tms.tuvan,0.00248405,birthplace,medium,origin_mix(RUS)
 FR|14,Autres pays d'Europe,eeu.unspecified,1.0,birthplace,low,"remainder category, no source splits it (rule 7)"
 FR|15,Algérie,mena.algerian_arab,0.72100941,birthplace,medium,origin_mix(DZA)
 FR|15,Algérie,mena.kabyle,0.14019628,birthplace,medium,origin_mix(DZA)
@@ -348,7 +496,19 @@ FR|31,Turquie,iac.georgian,0.00810013,birthplace,medium,origin_mix(TUR)
 FR|31,Turquie,eeu.roma,0.00661001,birthplace,medium,origin_mix(TUR)
 FR|31,Turquie,iac.circassian,0.00436946,birthplace,medium,origin_mix(TUR)
 FR|31,Turquie,iac.laz,0.00334468,birthplace,medium,origin_mix(TUR)
-FR|32,Chine (Rép.  Pop),eas.han.unspecified,1.0,birthplace,medium,fallback for CHN (no build yet)
+FR|32,Chine (Rép.  Pop),eas.han.unspecified,0.92264934,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),msea.zhuang,0.01410257,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),tms.uyghur,0.00852198,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),eas.hui,0.00820207,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),msea.hmong,0.00797798,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),tms.manchu,0.00744442,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),tbu.yi,0.00708488,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),tbu.tujia,0.0068839,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),tbu.tibetan,0.00511681,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),tms.mongol.unspecified,0.00452823,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),msea.bouyei,0.00258526,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),msea.dong,0.00251952,birthplace,medium,origin_mix(CHN)
+FR|32,Chine (Rép.  Pop),msea.yao,0.00238304,birthplace,medium,origin_mix(CHN)
 FR|33,Viêt-Nam,msea.viet,0.86868566,birthplace,medium,origin_mix(VNM)
 FR|33,Viêt-Nam,msea.tai_dam,0.01982011,birthplace,medium,origin_mix(VNM)
 FR|33,Viêt-Nam,msea.tay,0.01954593,birthplace,medium,origin_mix(VNM)
@@ -429,29 +589,79 @@ FR|37,Inde,dsa.munda_people,0.0025251,birthplace,medium,origin_mix(IND)
 FR|37,Inde,sas.surjapuri,0.00244618,birthplace,medium,origin_mix(IND)
 FR|37,Inde,sas.bagheli,0.00239482,birthplace,medium,origin_mix(IND)
 FR|37,Inde,sas.nepali,0.00231448,birthplace,medium,origin_mix(IND)
-FR|38,Pakistan,sas.punjabi,0.37182279,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,iac.pashtun,0.1819191,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.sindhi,0.14818584,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.saraiki,0.11976218,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.urdu,0.08815989,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,iac.baloch,0.03231358,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.hindko,0.02484545,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.unspecified,0.01323936,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,iac.brahui,0.01086845,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.mewati,0.00450823,birthplace,medium,origin_mix(PAK)
-FR|38,Pakistan,sas.kohistani,0.00437513,birthplace,medium,origin_mix(PAK)
-FR|39,Japon,eas.japanese,0.98797595,birthplace,medium,origin_mix(JPN)
-FR|39,Japon,eas.ryukyuan,0.01002004,birthplace,medium,origin_mix(JPN)
-FR|39,Japon,eas.korean_people,0.00200401,birthplace,medium,origin_mix(JPN)
+FR|38,Pakistan,sas.punjabi,0.36953756,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,iac.pashtun,0.18037343,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.sindhi,0.14624823,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.saraiki,0.11977754,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.urdu,0.09154678,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,iac.baloch,0.03207091,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.hindko,0.02533928,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.unspecified,0.01298316,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,iac.brahui,0.01115788,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.mewati,0.00442099,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.kohistani,0.0043555,birthplace,medium,origin_mix(PAK)
+FR|38,Pakistan,sas.gujjar,0.00218874,birthplace,medium,origin_mix(PAK)
+FR|39,Japon,eas.japanese,0.98673656,birthplace,medium,origin_mix(JPN)
+FR|39,Japon,eas.han.unspecified,0.00644714,birthplace,medium,origin_mix(JPN)
+FR|39,Japon,msea.viet,0.00389904,birthplace,medium,origin_mix(JPN)
+FR|39,Japon,eas.korean_people,0.00291726,birthplace,medium,origin_mix(JPN)
 FR|40,Autres pays d'Asie,unk.asian_unspecified,1.0,birthplace,low,"remainder category, no source splits it (rule 7)"
 FR|41,Haïti,afd.haitian,0.955,birthplace,medium,origin_mix(HTI)
 FR|41,Haïti,mix.mestizo_dom,0.0315,birthplace,medium,origin_mix(HTI)
 FR|41,Haïti,afd.afro_dominican,0.0072,birthplace,medium,origin_mix(HTI)
 FR|41,Haïti,edn.blanco_dom,0.0063,birthplace,medium,origin_mix(HTI)
-FR|42,Brésil,mix.pardo_bra,0.45757576,birthplace,medium,fallback for BRA (no build yet)
-FR|42,Brésil,edn.branco_bra,0.43939394,birthplace,medium,fallback for BRA (no build yet)
-FR|42,Brésil,afd.afro_brazilian,0.1030303,birthplace,medium,fallback for BRA (no build yet)
-FR|43,États-Unis d'Amérique,edn.american,1.0,birthplace,medium,fallback for USA (no build yet)
+FR|42,Brésil,mix.pardo_bra,0.45380613,birthplace,medium,origin_mix(BRA)
+FR|42,Brésil,edn.branco_bra,0.43838579,birthplace,medium,origin_mix(BRA)
+FR|42,Brésil,afd.afro_brazilian,0.10135379,birthplace,medium,origin_mix(BRA)
+FR|42,Brésil,eas.amarelo_bra,0.00425706,birthplace,medium,origin_mix(BRA)
+FR|42,Brésil,ind.bra_unspecified,0.00219723,birthplace,medium,origin_mix(BRA)
+FR|43,États-Unis d'Amérique,nwe.english,0.13552993,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.mestizo_mex,0.11949488,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.german_people,0.11853455,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.irish,0.09460359,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,afd.african_american,0.07651698,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,edn.white_usa,0.06536995,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,afd.unspecified,0.04668349,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,seu.italian_people,0.04538561,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eeu.polish,0.02152489,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.puerto_rican,0.01832673,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,edn.american,0.0180656,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.french_people,0.01801856,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.scottish,0.01793488,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,sas.indian_unspecified,0.01563769,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eas.han.unspecified,0.01545686,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.latino_unspecified,0.01471927,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,aun.filipino_unspecified,0.0128062,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.european_unspecified,0.01142756,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.norwegian,0.00899787,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.dutch_people,0.00841556,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.swedish,0.00830437,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,edn.blanco_cub,0.00771124,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.mestizo_slv,0.00766293,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,msea.viet,0.00702716,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.mestizo_dom,0.0069379,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eeu.russian,0.00632207,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,ind.american_indian_unspecified,0.0062361,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eas.korean_people,0.00558806,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.ladino_gtm,0.00536508,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.mestizo_col,0.00417179,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.welsh,0.00380127,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,seu.portuguese,0.00351992,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.ulster_scots,0.0035168,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.mestizo_hnd,0.00338723,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eas.japanese,0.00337671,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,ind.cherokee,0.00337631,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,seu.greek_people,0.00316881,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,afd.haitian,0.00306599,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,seu.spanish,0.00303462,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eeu.hungarian_people,0.00296377,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eeu.czech,0.00275312,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,afd.jamaican,0.00266975,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,eeu.ukrainian,0.00261605,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.scandinavian,0.00254025,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,nwe.danish,0.00252733,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,edn.french_canadian,0.0025042,birthplace,medium,origin_mix(USA)
+FR|43,États-Unis d'Amérique,mix.mestizo_ecu,0.00240052,birthplace,medium,origin_mix(USA)
 FR|44,Colombie,mix.mestizo_col,0.88328814,birthplace,medium,origin_mix(COL)
 FR|44,Colombie,afd.afro_colombian,0.08780334,birthplace,medium,origin_mix(COL)
 FR|44,Colombie,ind.wayuu,0.00854002,birthplace,medium,origin_mix(COL)
@@ -459,7 +669,51 @@ FR|44,Colombie,ind.zenu,0.00658912,birthplace,medium,origin_mix(COL)
 FR|44,Colombie,ind.nasa,0.00553823,birthplace,medium,origin_mix(COL)
 FR|44,Colombie,ind.embera,0.00449743,birthplace,medium,origin_mix(COL)
 FR|44,Colombie,ind.pastos,0.00374372,birthplace,medium,origin_mix(COL)
-FR|45,Canada,edn.canadian,1.0,birthplace,medium,fallback for CAN (no build yet)
+FR|45,Canada,edn.canadian,0.13801852,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.english,0.10442851,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.french_people,0.09272278,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.irish,0.08896116,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.scottish,0.08565714,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.german_people,0.05891338,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eas.han.unspecified,0.04263999,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,seu.italian_people,0.034377,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,sas.indian_unspecified,0.03150067,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,edn.quebecois,0.02683837,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eeu.ukrainian,0.02306668,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,edn.french_canadian,0.02128497,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,edn.white_can,0.02057091,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,aun.filipino_unspecified,0.02003483,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eeu.polish,0.01850404,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.dutch_people,0.01779961,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.british_unspecified,0.01734159,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,ind.first_nations_unspecified,0.01448465,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,sas.punjabi,0.00984436,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eeu.russian,0.00943918,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,mix.metis,0.00908541,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,seu.portuguese,0.00847015,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.norwegian,0.00739342,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.welsh,0.00717636,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,afd.black_canadian,0.00679966,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,sas.pakistani_unspecified,0.00583605,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,edn.acadian,0.00554215,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,seu.spanish,0.00543383,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,mena.jewish_unspecified,0.00530457,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,edn.american,0.00505946,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,msea.viet,0.00499305,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.swedish,0.00487746,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,mena.arab_unspecified,0.00471063,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,afd.jamaican,0.00463241,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eeu.hungarian_people,0.00454334,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,afd.haitian,0.00437959,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,seu.greek_people,0.004379,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,ind.cree,0.00425182,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,iac.iranian_unspecified,0.0036992,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eas.korean_people,0.00363173,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,mena.lebanese.unspecified,0.00353921,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,eeu.romanian,0.00289147,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,sas.sri_lankan_unspecified,0.00244313,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.danish,0.00231803,birthplace,medium,origin_mix(CAN)
+FR|45,Canada,nwe.austrian,0.00218053,birthplace,medium,origin_mix(CAN)
 FR|46,Autres pays d'Amérique,unk.foreign_unspecified,1.0,birthplace,low,"remainder category, no source splits it (rule 7)"
 FR|47,"Australie, Océanie",nwe.english,0.26917947,birthplace,medium,origin_mix(AUS)
 FR|47,"Australie, Océanie",edn.australian,0.24416894,birthplace,medium,origin_mix(AUS)

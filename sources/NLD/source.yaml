@@ -1,0 +1,36 @@
+tier: '3'
+publisher: Centraal Bureau voor de Statistiek (CBS)
+title: Bevolking; geslacht, herkomstland, geboorteland, PC4, 1 januari (85640NED) and Bevolking; herkomstland, geboorteland,
+  leeftijd, regio (85458NED), 1 January 2025
+url: https://opendata.cbs.nl/ODataFeed/odata/85640NED ; https://opendata.cbs.nl/ODataFeed/odata/85458NED
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: CC BY 4.0 (CBS open data), https://www.cbs.nl/en-gb/about-us/website/copyright
+licence_risk: null
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  2026-cbs_pc4_2025_v1.zip: d928b9836906c5c938e91b7d89022c86278d588dc516b1125875f0c5251ffcee
+  cbs_85458NED_2025.json: 18191e9c5f062dccdc6f340a1f7bfbef7c36c8afd673e1cd3eedb0ee3d78fa72
+  cbs_85458NED_herkomstland.json: 811efd581e76398e644b69dbc30f472f97855da2a6975d91abb2edadd86301a8
+  cbs_85640NED_2025.json: dcf2d97fae31f71fa823180e3638e27649d4e53aed443622ebcd1c993a97cd64
+  cbs_85640NED_herkomstland.json: 3321d5befeaa6777f6ae55c70c2c3c0eb83848e43d3b1a8afb7ac2e50bc8f05a
+unit_level: PC4 postcode area (4,067 populated)
+mix_level: gemeente (342) for remainder categories and the Dutch Caribbean
+boundary_vintage: CBS PC4 2025 v1; PC4-gemeente lookup from CBS pc6hnr 2026
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+known_problems:
+- Herkomstland covers the second generation (mother's, else father's, country of birth) but not the third.
+- 'Herkomst Indonesia is mostly Indo-Dutch and Moluccan: taxonomy/diaspora_overrides.csv NLD/IDN (low confidence shares).'
+- Former Yugoslavia, Soviet Union and Czechoslovakia are separate categories and go to unspecified Slavic/Eastern European
+  leaves.
+- Remainders after the ~50 named municipal countries go to unspecified leaves (rule 7).
+- Frisians are not counted (rule 8).
+stale: false
+sources_used:
+- https://download.cbs.nl/postcode/2026-cbs_pc4_2025_v1.zip
