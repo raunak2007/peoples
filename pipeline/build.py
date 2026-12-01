@@ -172,10 +172,14 @@ def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, 
         info["rescale_level"] = "rescale_group"
         rr = (g_rg / t_rg).dropna()
         info["rescale_ratio_p5_p50_p95"] = [round(float(rr.quantile(q)), 3) for q in (0.05, 0.5, 0.95)]
+        info["grid_pop_total"] = float(gpop.sum())
         have_counts = set(c["label"])
+        moved = 0.0
         for l in range(1, nlab):
             if l not in have_counts:
-                gpop[l] = 0.0  # grid people in units with no census residents are not drawn
+                moved += gpop[l]
+                gpop[l] = 0.0  # their grid people are drawn in the counted units of the same group
+        info["grid_pop_in_units_without_counts"] = moved
     else:
         tot = c.groupby("label")["count"].transform("sum")
         c["count"] = c["count"] * gpop[c["label"]] / tot
@@ -201,7 +205,7 @@ def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, 
         units["ratio"] = np.where(sp > 0, units["grid_pop"] / sp, np.nan)
         big = units[(units.unit_id == units.merged_into) & ((units.ratio > 1.15) | (units.ratio < 1 / 1.15))]
         info["units_ratio_off_15pct"] = int(len(big))
-    info["grid_pop"] = float(gpop.sum())
+    info["grid_pop"] = info.pop("grid_pop_total", float(gpop.sum()))
     info["counted_pop"] = float(c["count"].sum())
     return c, units, info, lab
 

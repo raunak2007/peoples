@@ -1,0 +1,29 @@
+# Norway (NOR)
+
+Source: SSB 09817 (immigrants and Norwegian-born to immigrant parents by country background) and 07459
+(population), 1 January 2024. Units: GISCO LAU 2024 (357 kommuner, 2024 codes).
+
+## Method
+- Country background counts per kommune (scaled to the published total, as SSB rounds 1s and 2s to 0 or 3);
+  everyone else -> `nwe.norwegian` (residual). Oslo bydeler exist in 09817 but have no boundaries here.
+
+## Decisions
+- Second generation counted; third generation and children of one Norwegian-born parent are residual.
+- Sámi and Kven not counted (rule 8).
+
+## Crosswalk
+
+`crosswalk.csv` is generated, not hand-written: `python3 sources/NOR/adapter.py crosswalk` writes one
+row per (source category, taxonomy leaf) with the origin country's ethnic mix from this project's own
+build of that country (`pipeline.origin.origin_mix`, which also applies `taxonomy/diaspora_overrides.csv`).
+Re-run it after origin countries are rebuilt (mixes change), then rebuild NOR. Origins with no build
+yet use a single leaf or a cited national split (FALLBACK in adapter.py; e.g. Brazil: IBGE 2022
+cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no build go to
+`unk.foreign_unspecified`.
+
+## Verification (build of 2026-12-01)
+
+- Dots: 55,934; grid population 5,600,242.
+- Largest groups, source share vs built share (%): `nwe.norwegian` 79.24 / 79.25; `eeu.polish` 2.33 / 2.33; `eeu.ukrainian` 0.99 / 0.99; `horn.somali` 0.81 / 0.81; `eeu.russian` 0.78 / 0.78; `eeu.lithuanian` 0.78 / 0.78; `mena.syrian` 0.73 / 0.73; `nwe.swedish` 0.63 / 0.63.
+- Largest differences (source vs built, %): `nwe.norwegian` 79.24 / 79.25; `eeu.polish` 2.33 / 2.33; `eeu.ukrainian` 0.99 / 0.99. All within 1 percentage point.
+- still_unlabelled_pop: 0.23952899873256683; units without cells: None; counts for unknown units: None; population given the national mix: 0.23952900037875224; unmatched source units: [].

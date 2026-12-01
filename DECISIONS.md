@@ -147,3 +147,41 @@ Where a census reports only provinces or regions (China online, Russia federal s
 provinces), the regional totals are placed inside each region by GREG homelands with IPF
 (`pipeline.model_tier4.model_regions`), not spread uniformly. Totals per region are exact.
 The placement inside each region is modelled, which the source panel states.
+
+## D-021 Model fill for territory no source unit counts (settled)
+
+Populated cells outside every source unit, and units published without counts (Pakistan's AJK
+and Gilgit-Baltistan, Moldova's Transnistria, US/UK non-residential units in no rescale group),
+get the Tier 4 model's local composition instead of the national mix, whenever they hold more
+than 0.2% of the country's grid population (`pipeline.build.fill_rest_with_model`). The source
+panel's year and tier describe the counted part.
+
+## D-022 Target groups missing from the homeland map borrow relatives' homelands (settled)
+
+In the Tier 4 model, a census or EPR group that GREG never names (e.g. Turkana in Kenya) takes the
+homeland of its siblings under the same parent, else of its L2 cluster, instead of being spread
+evenly across the country.
+
+## D-023 National census totals replace EPR shares where available (settled)
+
+`sources/<ISO3>/national_targets.csv` (Kenya, Uganda, Malawi, Sierra Leone, Oman, Qatar, UAE)
+replaces EPR 2021 as the model's national target. The source panel names the census.
+
+## D-024 Origin-country mixes come from this project's own builds (settled)
+
+The birthplace/citizenship proxy (brief section 5) uses the origin country's ethnic composition
+as built here (`pipeline/origin.py`), so it stays consistent with the map. Overrides for selective
+or co-ethnic emigration are rows in `taxonomy/diaspora_overrides.csv`, each with a citation:
+Japanese-descended Brazilians and Peruvians in Japan, Indonesian-origin people in the Netherlands.
+Proxy crosswalks must be regenerated after an origin country is rebuilt.
+
+## D-025 Preview without a tile server (settled)
+
+`scripts/build_preview.py` writes a group-blind 1-in-20 sample (4.1 M dots, 1 per ~2,000 people)
+for a self-contained WebGL preview page. It is published privately for the owner, and its link is
+not a public release.
+
+## D-026 Larger dots at low and mid zoom (settled)
+
+At regional zooms one dot is thousands of people, so 1-pixel dots read as empty land. The radius
+interpolates from 1.1 px (z1) to 2.1 px (z7), down to 1.8 px (z10) and up to 3.2 px (z14); the dot-size slider scales all of these.
