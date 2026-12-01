@@ -1,0 +1,11 @@
+iso3,group_id,region,mix,source
+BEL,nwe.belgian,Vlaams Gewest,nwe.flemish:1,"Flemish Region: Dutch-speaking (language law 1962-63)"
+BEL,nwe.belgian,Wallonne Gewest,nwe.walloon:0.98|nwe.german_people:0.02,"Walloon Region; German-speaking Community about 79,000 of 3.7M (Statbel 2024) shown as German"
+BEL,nwe.belgian,Brussels Hoofdstedelijk,nwe.walloon:0.85|nwe.flemish:0.15,"Brussels: French-speaking majority; Dutch at home about 15% (BRIO Taalbarometer 4, 2018), approximate"
+CHE,nwe.swiss,Aargau|Appenzell Ausserrhoden|Appenzell Innerrhoden|Basel-Landschaft|Basel-Stadt|Glarus|Luzern|Nidwalden|Obwalden|Schaffhausen|Schwyz|Solothurn|St. Gallen|Thurgau|Uri|Zug|Zürich,nwe.swiss_german:1,"German-speaking cantons (BFS Strukturerhebung, main language by canton)"
+CHE,nwe.swiss,Genève|Vaud|Neuchâtel|Jura,nwe.romand:1,"French-speaking cantons (BFS)"
+CHE,nwe.swiss,Ticino,seu.swiss_italian:1,"Italian-speaking canton (BFS)"
+CHE,nwe.swiss,Fribourg,nwe.romand:0.69|nwe.swiss_german:0.31,"Bilingual canton: French about 68%, German about 29% main language (BFS 2020), approximate"
+CHE,nwe.swiss,Valais,nwe.romand:0.68|nwe.swiss_german:0.32,"Bilingual canton: French about 62%, German about 28% main language (BFS 2020), approximate"
+CHE,nwe.swiss,Bern,nwe.swiss_german:0.90|nwe.romand:0.10,"Bilingual canton: German about 84%, French about 10% (BFS 2020), approximate"
+CHE,nwe.swiss,Graubünden,nwe.swiss_german:0.70|seu.romansh:0.18|seu.swiss_italian:0.12,"Trilingual canton: German about 74%, Romansh about 14%, Italian about 12% main language (BFS 2020), approximate"

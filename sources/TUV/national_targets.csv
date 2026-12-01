@@ -1,0 +1,4 @@
+group_id,share,source,year
+aun.tuvaluan,0.970000,"Tuvalu Central Statistics Division, Tuvalu 2022 Census of Population and Housing, Analytical report (March 2025), p. 11, ethnicity, as cited in Wikipedia 'Demographics of Tuvalu': Tuvaluan 94% + half of Tuvaluan/I-Kiribati 4% + Tuvaluan/other 1%",2022
+aun.i_kiribati,0.020000,"Tuvalu Central Statistics Division, Tuvalu 2022 Census of Population and Housing, Analytical report (March 2025), p. 11, ethnicity, as cited in Wikipedia 'Demographics of Tuvalu': half of Tuvaluan/I-Kiribati 4%",2022
+unk.foreign_unspecified,0.010000,"Tuvalu Central Statistics Division, Tuvalu 2022 Census of Population and Housing, Analytical report (March 2025), p. 11, ethnicity, as cited in Wikipedia 'Demographics of Tuvalu': other 1% (not stated <1% folded in); filled from UN DESA 2024 stock by the build",2022

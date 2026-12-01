@@ -40,6 +40,8 @@ OV = ROOT / "taxonomy" / "overlays"
 URBAN_CELL = 15.0          # people per 100 m cell (1,500 per km²): urban for spreading
 RURAL_WEIGHT = 0.1
 PEOPLE_PER_DOT_MIN = 100
+POST_CENSUS_ORIGINS = {"UKR", "VEN", "HKG"}
+POST_CENSUS_SKIP = {"RUS", "BLR", "KAZ", "UKR", "VEN"}
 RADIUS_KM = {"city": 20.0, "metro": 45.0, "admin1": 160.0}
 MAX_UNIT_SHARE = 0.6       # an overlay group may take at most this share of a unit
 
@@ -451,13 +453,15 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     when present, else where all the listed origins' groups live, else urban cells) and are taken
     from the other groups of the same unit, at most 60% of them. Whole dots, deterministic."""
     rows = list(second_gen_table().get(iso3, []))
-    # Census countries also get everyone who arrived after the census: each origin is at least
-    # its UN DESA 2024 migrant stock (Venezuelans in Colombia, Ukrainians in Poland …).
-    if (ROOT / "sources" / iso3 / "adapter.py").exists():
+    # Census countries also get the large flows that arrived after their census (audit 4, item 3):
+    # people born in Ukraine (since 2022), Venezuela and Hong Kong, raised to the UN DESA 2024 stock.
+    # Limited to those origins: for other origins, ancestry censuses already count the people under
+    # groups that a birthplace comparison cannot match, and adding stock double-counts them.
+    if (ROOT / "sources" / iso3 / "adapter.py").exists() and iso3 not in POST_CENSUS_SKIP:
         from .migrants import stock
         have_o = {o: n for o, n in rows}
         for o, n in (stock().get(iso3) or {}).items():
-            if n >= PEOPLE_PER_DOT_MIN and n > have_o.get(o, 0):
+            if o in POST_CENSUS_ORIGINS and n >= PEOPLE_PER_DOT_MIN and n > have_o.get(o, 0):
                 have_o[o] = n
         rows = list(have_o.items())
     if not rows:
@@ -535,8 +539,62 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     return c
 
 
+def region_split(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
+    """Split a national 'unspecified' group by first-level region (taxonomy/overlays/region_split.csv):
+    Belgians into Flemish/Walloon by region, Swiss into Swiss German/Romand/Italian/Romansh by canton.
+    Each unit is assigned the region containing the population-weighted centre of its cells."""
+    rules = [r for r in _rows("region_split.csv") if r["iso3"].upper() == iso3]
+    if not rules:
+        return c
+    import geopandas as gpd
+    reg = gpd.read_file(ROOT / "data" / "raw" / iso3.lower() / f"geoBoundaries-{iso3}-ADM1.geojson").to_crs(4326)
+    # population-weighted centre of each label's cells
+    W, t = cells.shape[1], cells.transform
+    rows_, cols_ = cells.idx // W, cells.idx % W
+    lon = t.c + (cols_ + 0.5) * t.a; lat = t.f + (rows_ + 0.5) * t.e
+    p = cells.pop.astype(np.float64)
+    n = int(lab.max()) + 1
+    sw = np.bincount(lab, weights=p, minlength=n)
+    cx = np.bincount(lab, weights=p * lon, minlength=n) / np.where(sw > 0, sw, 1)
+    cy = np.bincount(lab, weights=p * lat, minlength=n) / np.where(sw > 0, sw, 1)
+    labels = np.unique(c["label"].to_numpy())
+    pts = gpd.GeoDataFrame({"label": labels}, geometry=gpd.points_from_xy(cx[labels], cy[labels]), crs=4326)
+    j = gpd.sjoin_nearest(pts.to_crs(3857), reg[["shapeName", "geometry"]].to_crs(3857), how="left").drop_duplicates("label")
+    region_of = dict(zip(j["label"], j["shapeName"]))
+    moved = 0.0
+    for gid in {r["group_id"] for r in rules}:
+        mix_of = {}
+        for r in rules:
+            if r["group_id"] == gid:
+                for name in r["region"].split("|"):
+                    mix_of[name.strip()] = _mix(r["mix"])
+        m = _mask(c, lambda g: g == gid)
+        if not m.any():
+            continue
+        rows = c.loc[m, ["label", "count"]]
+        parts = []
+        for name, mix in mix_of.items():
+            sel = rows[rows["label"].map(region_of) == name]
+            if not len(sel):
+                continue
+            s = sum(mix.values())
+            for g, w in mix.items():
+                parts.append(pd.DataFrame({"label": sel["label"].to_numpy(), "group_id": g, "count": sel["count"].to_numpy() * w / s}))
+        if not parts:
+            continue
+        add = pd.concat(parts, ignore_index=True)
+        done = set(add["label"])
+        drop = m & c["label"].isin(done).to_numpy()
+        moved += float(c.loc[drop, "count"].sum())
+        c = _add_rows(c[~drop].reset_index(drop=True), add, "overlay:region_split")
+    if moved:
+        info["overlay_region_split"] = round(moved)
+    return c
+
+
 def apply(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
     iso3 = iso3.upper()
+    c = region_split(iso3, c, lab, cells, info)
     c = second_generation(iso3, c, lab, cells, info)
     c = jewish(iso3, c, lab, cells, info)
     c = white_latam(iso3, c, info)

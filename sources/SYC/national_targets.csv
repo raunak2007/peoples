@@ -1,0 +1,7 @@
+group_id,share,source,year
+mix.seychellois,0.840000,"CIA World Factbook, Seychelles: predominantly Creole (mixture of Asians, Africans and Europeans) with Indian, Chinese and Arab minorities (2023 archive); residual after the rows below (estimate)",2022
+unk.foreign_unspecified,0.105000,"UN DESA International Migrant Stock 2024: 12,797 foreign-born (India 6,735, Madagascar, Philippines, Sri Lanka, Mauritius …), about 10.5% of residents; filled from UN stock by the build",2024
+dsa.tamil,0.020000,"National Bureau of Statistics Seychelles 2022: Indian community 9.0% of the population (4.4% in 2010), as cited in Wikipedia 'Indo-Seychellois': Indo-Seychellois (citizens) about 3.5% = 9.0% minus Indian nationals; roots in Tamil Nadu and Kutch, Gujarat (Wikipedia 'Indo-Seychellois'); Tamil part (estimate)",2022
+sas.gujarati,0.015000,"National Bureau of Statistics Seychelles 2022: Indian community 9.0% of the population (4.4% in 2010), as cited in Wikipedia 'Indo-Seychellois': Indo-Seychellois, Gujarati/Kutchi part (estimate)",2022
+eas.han.unspecified,0.010000,"CIA World Factbook, Seychelles: predominantly Creole (mixture of Asians, Africans and Europeans) with Indian, Chinese and Arab minorities (2023 archive): Sino-Seychellois (estimate about 1%)",2022
+nwe.french_people,0.010000,"CIA World Factbook, Seychelles: predominantly Creole (mixture of Asians, Africans and Europeans) with Indian, Chinese and Arab minorities (2023 archive): Franco-Seychellois 'grands blancs' (estimate about 1%)",2022

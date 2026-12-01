@@ -1,0 +1,5 @@
+group_id,share,source,year
+aun.i_kiribati,0.962000,"Kiribati National Statistics Office, 2015 Population and Housing Census (110,136), ethnicity, as tabulated in Wikipedia 'Demographics of Kiribati': I-Kiribati 96.2%",2015
+mix.part_i_kiribati,0.018000,"Kiribati National Statistics Office, 2015 Population and Housing Census (110,136), ethnicity, as tabulated in Wikipedia 'Demographics of Kiribati': I-Kiribati/mixed 1.8%",2015
+unk.foreign_unspecified,0.018000,"Kiribati National Statistics Office, 2015 Population and Housing Census (110,136), ethnicity, as tabulated in Wikipedia 'Demographics of Kiribati': other 1.8%; filled from UN DESA 2024 stock by the build",2015
+aun.tuvaluan,0.002000,"Kiribati National Statistics Office, 2015 Population and Housing Census (110,136), ethnicity, as tabulated in Wikipedia 'Demographics of Kiribati': Tuvaluan 0.2%",2015

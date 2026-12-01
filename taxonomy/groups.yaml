@@ -2429,13 +2429,14 @@
   notes: Isle of Man census national identity.
 - id: nwe.jersey
   gid: 1006
-  name: Jersey
+  name: Jersey people
   level: 3
   parent: nwe.britain_ireland
   endonym: Jèrriais
   alt_names:
   - Jerseyman
   - Jersey people
+  - Jersey
   tags: []
   external:
     wikidata: null
@@ -3004,12 +3005,13 @@
   notes: Reports of 'European' with no country. Spans nwe, seu and eeu; placed under nwe as the largest.
 - id: nwe.swiss
   gid: 1043
-  name: Swiss, unspecified
+  name: Swiss (language region not split)
   level: 3
   parent: nwe.nfs
   endonym: null
   alt_names:
   - Swiss
+  - Swiss, unspecified
   tags: []
   external:
     wikidata: null
@@ -3018,12 +3020,13 @@
   notes: Swiss reported without a language region (e.g. ancestry 'Swiss'). Spans nwe.german, nwe.french and seu.italian.
 - id: nwe.belgian
   gid: 1044
-  name: Belgian, unspecified
+  name: Belgian (Flemish/Walloon not split)
   level: 3
   parent: nwe.nfs
   endonym: null
   alt_names:
   - Belgian
+  - Belgian, unspecified
   tags: []
   external:
     wikidata: null
@@ -4534,7 +4537,7 @@
   notes: 'CONTESTED (L2): Nubians placed with Nile valley neighbours.'
 - id: mena.chadian_arab
   gid: 1144
-  name: Chadian Arab
+  name: Shuwa (Chadian) Arab
   level: 3
   parent: mena.nile_valley
   endonym: null
@@ -4543,6 +4546,7 @@
   - Shoa-Arabs
   - Baggara (Chad)
   - Arabs (Chad)
+  - Chadian Arab
   tags: []
   external:
     wikidata: null
@@ -4624,7 +4628,7 @@
   notes: ''
 - id: mena.bidhan
   gid: 1150
-  name: Bidhan
+  name: Moor (Bidhan)
   level: 3
   parent: mena.arab_maghreb
   endonym: البيضان
@@ -4635,6 +4639,7 @@
   - Maures
   - Arabs/Moors (Mali)
   - Hassaniya Arabs
+  - Bidhan
   tags: []
   external:
     wikidata: null
@@ -6717,7 +6722,7 @@
   notes: China's 'Tu' nationality; own names Mongghul and Mangghuer.
 - id: tms.dongxiang
   gid: 1282
-  name: Santa
+  name: Dongxiang (Santa)
   level: 3
   parent: tms.mongolic
   endonym: null
@@ -6725,6 +6730,7 @@
   - Dongxiang
   - Sarta
   - Tunghsiang
+  - Santa
   tags: []
   external:
     wikidata: null
@@ -8259,13 +8265,14 @@
   notes: ''
 - id: sas.malbar
   gid: 1381
-  name: Malbar
+  name: Malbar (Tamil Réunionnais)
   level: 3
   parent: sas.indentured_diaspora
   endonym: null
   alt_names:
   - Malbars
   - Tamoul (Réunion)
+  - Malbar
   tags: []
   external:
     wikidata: null
@@ -8287,7 +8294,7 @@
   notes: ''
 - id: sas.other
   gid: 1383
-  name: Other Indo-Aryan South Asian
+  name: Other Indo-Aryan mother tongues
   level: 3
   parent: sas.nfs
   endonym: null
@@ -8297,6 +8304,7 @@
   - Dameli
   - Pawari
   - Kanauji
+  - Other Indo-Aryan South Asian
   tags: []
   external:
     wikidata: null
@@ -8806,13 +8814,14 @@
   notes: ''
 - id: dsa.malayali_st
   gid: 1416
-  name: Malayali (Tamil Nadu hill people)
+  name: Malayali Gounder (Tamil Nadu hills)
   level: 3
   parent: dsa.dravidian_adivasi
   endonym: null
   alt_names:
   - Malayali ST
   - Malayalee (ST)
+  - Malayali (Tamil Nadu hill people)
   tags:
   - indigenous
   external:
@@ -8822,7 +8831,7 @@
   notes: ''
 - id: dsa.kurumba
   gid: 1417
-  name: Kurumba
+  name: Kurumba (Nilgiris)
   level: 3
   parent: dsa.dravidian_adivasi
   endonym: null
@@ -8831,6 +8840,7 @@
   - Kurumans
   - Jenu Kuruba
   - Betta Kuruba
+  - Kurumba
   tags:
   - indigenous
   external:
@@ -9245,12 +9255,13 @@
   notes: ''
 - id: dsa.mina
   gid: 1444
-  name: Mina
+  name: Meena (India)
   level: 3
   parent: dsa.adivasi_other
   endonym: null
   alt_names:
   - Meena
+  - Mina
   tags:
   - indigenous
   external:
@@ -10899,13 +10910,14 @@
   notes: ''
 - id: tbu.kayan
   gid: 1548
-  name: Kayan
+  name: Kayan (Padaung, Myanmar)
   level: 3
   parent: tbu.karenic
   endonym: null
   alt_names:
   - Padaung
   - Kayan Lahwi
+  - Kayan
   tags: []
   external:
     wikidata: null
@@ -12541,7 +12553,7 @@
   notes: Lao-speaking people of northeast Thailand who mostly identify as Thai Isan; kept apart from Lao of Laos by self-identification.
 - id: msea.northern_thai
   gid: 1645
-  name: Khon Mueang
+  name: Northern Thai (Khon Mueang)
   level: 3
   parent: msea.tai
   endonym: คนเมือง
@@ -12552,6 +12564,7 @@
   - Nyouan
   - Lanna
   - Yuang
+  - Khon Mueang
   tags: []
   external:
     wikidata: null
@@ -12560,7 +12573,7 @@
   notes: ''
 - id: msea.southern_thai
   gid: 1646
-  name: Pak Tai
+  name: Southern Thai (Pak Tai)
   level: 3
   parent: msea.tai
   endonym: คนใต้
@@ -12568,6 +12581,7 @@
   - Southern Thai
   - Khon Tai
   - Dambro
+  - Pak Tai
   tags: []
   external:
     wikidata: null
@@ -12928,7 +12942,7 @@
     rarely use this leaf (rule 8).
 - id: msea.hmong
   gid: 1669
-  name: Hmong
+  name: Hmong and Miao
   level: 3
   parent: msea.hmong_mien
   endonym: Hmoob / 苗族
@@ -12940,6 +12954,7 @@
   - A-Hmao
   - Qo Xiong
   - Hmong (Miao)
+  - Hmong
   tags: []
   external:
     wikidata: null
@@ -12948,7 +12963,7 @@
   notes: China's Miao nationality and the Hmong are one node (groups.yaml).
 - id: msea.yao
   gid: 1670
-  name: Yao
+  name: Yao (Mien)
   level: 3
   parent: msea.hmong_mien
   endonym: Iu Mien / 瑶族
@@ -12959,6 +12974,7 @@
   - Dao
   - Kim Mun
   - Bunu
+  - Yao
   tags: []
   external:
     wikidata: null
@@ -13654,12 +13670,13 @@
   notes: ''
 - id: tbu.naga.mao
   gid: 1717
-  name: Mao
+  name: Mao Naga
   level: 4
   parent: tbu.naga
   endonym: null
   alt_names:
   - Memei
+  - Mao
   tags:
   - indigenous
   external:
@@ -15064,7 +15081,7 @@
   notes: Burkina Faso and Ghana. Ghana census 'Grusi' sub-groups other than Sisaala map here.
 - id: waf.kurumba
   gid: 1804
-  name: Kurumba
+  name: Kurumba (Burkina Faso)
   level: 3
   parent: waf.gur
   endonym: null
@@ -15073,6 +15090,7 @@
   - Koromba
   - Kouroumba
   - Akurumfe
+  - Kurumba
   tags: []
   external:
     wikidata: null
@@ -15501,7 +15519,7 @@
   notes: Southern Togo and Benin.
 - id: waf.mina
   gid: 1829
-  name: Mina
+  name: Mina (Gen, Togo)
   level: 3
   parent: waf.kwa
   endonym: Gɛn
@@ -15509,6 +15527,7 @@
   - Gen
   - Guin
   - Gẽ
+  - Mina
   tags: []
   external:
     wikidata: null
@@ -18669,7 +18688,7 @@
   notes: DR Congo (Mai-Ndombe).
 - id: bnt.kumu
   gid: 2023
-  name: Komo
+  name: Komo (DR Congo)
   level: 3
   parent: bnt.congo_basin
   endonym: Bakomo
@@ -18677,6 +18696,7 @@
   - Kumu
   - Bakumu
   - Bakomo
+  - Komo
   tags: []
   external:
     wikidata: null
@@ -20868,7 +20888,7 @@
   notes: Tanzania, Mozambique; Kenya census category (since 2017). EPR 'Makonde-Yao'.
 - id: bnt.yao
   gid: 2161
-  name: Yao
+  name: Yao (Malawi)
   level: 3
   parent: bnt.east_central
   endonym: Wayao
@@ -20877,6 +20897,7 @@
   - Wayao
   - Ajawa
   - Chiyao-speakers
+  - Yao
   tags: []
   external:
     wikidata: null
@@ -22951,7 +22972,7 @@
   notes: Sudan (Blue Nile); refugees in Ethiopia and South Sudan.
 - id: nsa.komo
   gid: 2288
-  name: Komo
+  name: Komo (Ethiopia–Sudan)
   level: 3
   parent: nsa.sudanic_other
   endonym: null
@@ -22959,6 +22980,7 @@
   - Koma
   - Kwama
   - Gokwom
+  - Komo
   tags: []
   external:
     wikidata: null
@@ -24319,13 +24341,14 @@
   notes: Ethiopia (2007 census 'Bena').
 - id: horn.karo
   gid: 2371
-  name: Karo
+  name: Karo (Ethiopia)
   level: 3
   parent: horn.omotic
   endonym: null
   alt_names:
   - Kara (Ethiopia)
   - Cherre
+  - Karo
   tags: []
   external:
     wikidata: null
@@ -24435,7 +24458,7 @@
   notes: Ethiopia (2007 census); EPR 'Beni-Shugal-Gumez'.
 - id: horn.mao
   gid: 2379
-  name: Mao
+  name: Mao (Ethiopia)
   level: 3
   parent: horn.omotic
   endonym: null
@@ -24444,6 +24467,7 @@
   - Hozo
   - Sezo
   - Bambassi
+  - Mao
   tags: []
   external:
     wikidata: null
@@ -26242,7 +26266,7 @@
   notes: Stats NZ 'European nfd'. Moved from edn.oceania to nwe.diaspora (D-031).
 - id: edn.caldoche
   gid: 2494
-  name: European (New Caledonia)
+  name: Caldoche and other European (New Caledonia)
   level: 3
   parent: nwe.french
   endonym: Caldoche
@@ -26250,6 +26274,7 @@
   - Caldoche
   - Européen (Nouvelle-Calédonie)
   - Communauté européenne
+  - European (New Caledonia)
   tags: []
   external:
     wikidata: null
@@ -27948,12 +27973,13 @@
   notes: ''
 - id: aun.karo
   gid: 2605
-  name: Karo
+  name: Karo (Sumatra)
   level: 3
   parent: aun.sumatra
   endonym: Kalak Karo
   alt_names:
   - Batak Karo
+  - Karo
   tags: []
   external:
     wikidata: null
@@ -28286,7 +28312,7 @@
   notes: Dayak sub-group counted by BPS 2010 (sub-ethnic codes).
 - id: aun.kayan
   gid: 2627
-  name: Kayan
+  name: Kayan (Borneo)
   level: 3
   parent: aun.borneo
   endonym: Kayan
@@ -28294,6 +28320,7 @@
   - Kayans
   - Bahau
   - Dayak Kayan
+  - Kayan
   tags:
   - indigenous
   external:
@@ -30863,7 +30890,7 @@
   notes: Papuan groups below the leaf threshold (R12).
 - id: pma.itaukei
   gid: 2794
-  name: iTaukei
+  name: iTaukei (Indigenous Fijian)
   level: 3
   parent: pma.island_melanesian
   endonym: iTaukei
@@ -30871,6 +30898,7 @@
   - Fijian
   - Fijians
   - Indigenous Fijian
+  - iTaukei
   tags:
   - indigenous
   external:
@@ -34756,7 +34784,7 @@
   notes: Venezuela 2011 census Indigenous people. Brazil 'Taurepang'.
 - id: ind.kapon
   gid: 3034
-  name: Kapon
+  name: Kapon (Akawaio and Patamona)
   level: 3
   parent: ind.amazonian
   endonym: Kapon
@@ -34765,6 +34793,7 @@
   - Patamona
   - Ingarikó
   - Kapong
+  - Kapon
   tags:
   - indigenous
   external:
@@ -37036,12 +37065,13 @@
     from afd.creole_maroon to waf.creole_maroon (D-031).'
 - id: afd.unspecified
   gid: 3177
-  name: Black, origin not stated (Americas)
+  name: Black, ancestry not written in (Americas)
   level: 3
   parent: waf.african_american
   endonym: null
   alt_names:
   - Afro-descendant, unspecified
+  - Black, origin not stated (Americas)
   tags: []
   external:
     wikidata: null
@@ -37063,7 +37093,7 @@
   notes: Groups below the leaf threshold (R12). Moved from afd.nfs to waf.african_american (D-031).
 - id: mix.mestizo_mex
   gid: 3179
-  name: Mestizo (Mexico)
+  name: Mexican (mostly mestizo)
   level: 3
   parent: mix.latin_america
   endonym: Mestizo
@@ -37072,6 +37102,7 @@
   - Mexicans
   - Mexican (Hispanic origin)
   - Chicano
+  - Mestizo (Mexico)
   tags: []
   external:
     wikidata: null
@@ -37081,7 +37112,7 @@
     US Hispanic origin 'Mexican' where no race detail.
 - id: mix.ladino_gtm
   gid: 3180
-  name: Ladino (Guatemala)
+  name: Ladino (Guatemalan mestizo)
   level: 3
   parent: mix.latin_america
   endonym: Ladino
@@ -37090,6 +37121,7 @@
   - Mestizo (Guatemala)
   - Guatemalians
   - Guatemalan (Hispanic origin)
+  - Ladino (Guatemala)
   tags: []
   external:
     wikidata: null
@@ -37748,7 +37780,7 @@
   notes: Macau by-census 'Macanese'.
 - id: mix.indo
   gid: 3221
-  name: Indo
+  name: Indo-Dutch (Indo)
   level: 3
   parent: mix.asia
   endonym: Indo
@@ -37756,6 +37788,7 @@
   - Indo-European (Dutch-Indonesian)
   - Indische Nederlander
   - Indo-Dutch
+  - Indo
   tags: []
   external:
     wikidata: null
@@ -37884,13 +37917,14 @@
   notes: 'R11: ''Mixed'' answers in other English-speaking Caribbean censuses, each too small for its own leaf.'
 - id: mix.mixed_ncl
   gid: 3230
-  name: Several communities (New Caledonia)
+  name: Mixed, several communities (New Caledonia)
   level: 3
   parent: mix.nfs
   endonym: Plusieurs communautés
   alt_names:
   - Plusieurs communautés
   - Métis (Nouvelle-Calédonie)
+  - Several communities (New Caledonia)
   tags: []
   external:
     wikidata: null

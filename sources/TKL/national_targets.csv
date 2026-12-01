@@ -1,0 +1,5 @@
+group_id,share,source,year
+aun.tokelauan,0.840000,"Tokelau 2016 Census of Population and Dwellings, ethnicity (as cited by the CIA World Factbook and Wikipedia 'Tokelau'): wholly or partly Tokelauan about 84%, Samoan 6.7%, Tuvaluan 2.8%: Tokelauan (incl. part-Tokelauan) 84%",2016
+aun.samoan,0.067000,"Tokelau 2016 Census of Population and Dwellings, ethnicity (as cited by the CIA World Factbook and Wikipedia 'Tokelau'): wholly or partly Tokelauan about 84%, Samoan 6.7%, Tuvaluan 2.8%: Samoan 6.7%",2016
+unk.foreign_unspecified,0.065000,"Tokelau 2016 Census of Population and Dwellings, ethnicity (as cited by the CIA World Factbook and Wikipedia 'Tokelau'): wholly or partly Tokelauan about 84%, Samoan 6.7%, Tuvaluan 2.8%: other 6.5%; filled from UN DESA 2024 stock (Samoa, New Zealand, Tuvalu, Australia) by the build",2016
+aun.tuvaluan,0.028000,"Tokelau 2016 Census of Population and Dwellings, ethnicity (as cited by the CIA World Factbook and Wikipedia 'Tokelau'): wholly or partly Tokelauan about 84%, Samoan 6.7%, Tuvaluan 2.8%: Tuvaluan 2.8%",2016
