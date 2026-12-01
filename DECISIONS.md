@@ -202,3 +202,23 @@ The research description must say plainly that the output is a public, non-comme
 randomly placed dots from aggregated counts, and must ask IPUMS to confirm this counts as permitted
 publication of research results. IPUMS-derived countries stay `licence_status: pending` until
 IPUMS confirms.
+
+## D-029 Every group is a shade of its family colour; nested legend (settled, after owner feedback)
+
+The owner asked for nested selection like the ancestrydots reference map. Every leaf now has its
+own shade of its L1 colour (`pipeline/webdata.shade_colours`):
+
+- Each L2 cluster gets a hue offset of up to ±21°, and leaves step through lightness offsets of up to ±0.10.
+- The largest group of each family keeps the exact L1 colour.
+- Dots are coloured by shade by default; "Shade groups" turns it off for flat family colours.
+
+The legend nests family > cluster > group (> sub-group). Checkboxes show partial states, a
+swatch click opens a colour picker for that group, and hovering a dot names its group. The
+automated palette check still covers L1 colours only: shades stay close to their family hue by
+design.
+
+## D-030 DHS account created (2026-12-01)
+
+Registered at dhsprogram.com as Theo Jaffee, independent researcher, under D-028. The password
+is in the session scratchpad (`credentials.txt`), for the owner to change. The project request
+(step 2: description, countries, GPS datasets) waits for the owner to approve its wording.

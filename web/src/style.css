@@ -29,7 +29,7 @@ button:hover { border-color: var(--muted); }
 .brand .sub { margin: 0; color: var(--muted); font-size: 12.5px; }
 .brand b { color: var(--fg); font-family: var(--mono); font-weight: 500; }
 .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.tools .toggle { margin-left: auto; color: var(--muted); font-size: 13px; display: inline-flex; gap: 6px; align-items: center; }
+.tools .toggle {  color: var(--muted); font-size: 13px; display: inline-flex; gap: 6px; align-items: center; }
 .search { position: relative; }
 .search input { width: 100%; background: #0b0f14; color: var(--fg); border: 1px solid var(--line); border-radius: 5px; padding: 7px 9px; font: inherit; }
 .results { position: absolute; left: 0; right: 0; top: 100%; margin: 4px 0 0; padding: 4px; list-style: none; background: #0b0f14;
@@ -98,3 +98,17 @@ button:hover { border-color: var(--muted); }
 .drill-note select { background: #0b0f14; color: var(--fg); border: 1px solid var(--line); border-radius: 4px; font: inherit; }
 [hidden] { display: none !important; }
 .node.empty { opacity: .45; }
+
+.tools { row-gap: 6px; }
+.node .sw { border: 0; padding: 0; cursor: pointer; }
+.node .sw:hover { outline: 2px solid var(--fg); outline-offset: 1px; }
+/* Clear checked / unchecked / partial states on the dark panel */
+.panel input[type="checkbox"] { appearance: none; width: 14px; height: 14px; margin: 0; border: 1.5px solid #6b7786; border-radius: 3px;
+  display: inline-grid; place-content: center; background: transparent; cursor: pointer; }
+.panel input[type="checkbox"]:checked { background: #c9d2dc; border-color: #c9d2dc; }
+.panel input[type="checkbox"]:checked::after { content: ""; width: 7px; height: 4px; border: solid #0d1117; border-width: 0 0 2px 2px; transform: translateY(-1px) rotate(-45deg); }
+.panel input[type="checkbox"]:indeterminate { background: #c9d2dc; border-color: #c9d2dc; }
+.panel input[type="checkbox"]:indeterminate::after { content: ""; width: 8px; height: 2px; background: #0d1117; }
+.dot-tip .maplibregl-popup-content { background: #121820; color: var(--fg); border: 1px solid var(--line); padding: 6px 9px; font: 12.5px/1.35 var(--font); }
+.dot-tip .maplibregl-popup-content span { color: var(--muted); }
+.dot-tip .maplibregl-popup-tip { display: none; }

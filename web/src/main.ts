@@ -4,7 +4,7 @@ import { Protocol } from "pmtiles";
 
 // ---------------------------------------------------------------- data contract (pipeline/webdata.py)
 interface L1 { gid: number; id: string; name: string; hex: string }
-interface Node { g: number; id: string; n: string; lv: number; p: number | null; e?: string | null; a?: string[]; t?: string[]; c: number }
+interface Node { g: number; id: string; n: string; lv: number; p: number | null; e?: string | null; a?: string[]; t?: string[]; c: number; h?: string | null }
 interface Groups { l1: L1[]; nodes: Node[]; full_zoom: number; thin: number; people_per_dot: number }
 interface Country {
   name: string; tier: string; tier_label: string; year: string | number | null; title: string; publisher: string; url: string;
@@ -56,6 +56,8 @@ const hidden = new Set<number>();          // hidden leaf gids
 let drill: number | null = null;           // L1 gid being drilled into
 let drillMode: "cluster" | "group" = "cluster";
 let dotScale = 1;
+let shaded = true;                         // colour dots by group shade (D-029) or flat family colour
+const overrides = new Map<number, string>(); // user-picked colours per leaf gid
 let map: maplibregl.Map;
 
 async function load() {
@@ -70,6 +72,17 @@ async function load() {
 
 // ---------------------------------------------------------------- style
 function l1Colour(): ExpressionSpecification {
+  if (shaded || overrides.size) {
+    const pairs: (number | string)[] = [];
+    for (const n of G.nodes) {
+      if (n.c > 0 && !(kids.get(n.g)?.length)) {
+        const c = overrides.get(n.g) ?? (shaded ? n.h : null);
+        if (c) pairs.push(n.g, c);
+      }
+    }
+    const flat = ["match", ["get", "l1"], ...G.l1.flatMap(l => [l.gid, l.hex]), "#888888"];
+    return ["match", ["get", "gid"], ...pairs, flat] as unknown as ExpressionSpecification;
+  }
   return ["match", ["get", "l1"], ...G.l1.flatMap(l => [l.gid, l.hex]), "#888888"] as unknown as ExpressionSpecification;
 }
 function drillColour(l1gid: number): ExpressionSpecification {
@@ -152,8 +165,20 @@ function applyStyle() {
 
 // ---------------------------------------------------------------- legend
 function nodeColour(n: Node): string {
-  const l1 = G.l1.find(l => l.gid === l1Of.get(n.g))!;
-  return l1.hex;
+  const o = overrides.get(n.g);
+  if (o) return o;
+  if (shaded && n.h) return n.h;
+  return G.l1.find(l => l.gid === l1Of.get(n.g))!.hex;
+}
+let picker: HTMLInputElement | null = null;
+function pickColour(n: Node, sw: HTMLElement) {
+  if (!picker) { picker = document.createElement("input"); picker.type = "color"; picker.className = "visually-hidden"; document.body.appendChild(picker); }
+  picker.value = nodeColour(n);
+  picker.oninput = () => {
+    for (const leaf of leavesUnder.get(n.g)!) overrides.set(leaf, picker!.value);
+    sw.style.background = picker!.value; applyStyle();
+  };
+  picker.click();
 }
 function state(g: number): "on" | "off" | "mixed" {
   const ls = leavesUnder.get(g)!.filter(x => (byGid.get(x)?.c ?? 0) > 0);
@@ -183,7 +208,12 @@ function renderNode(n: Node): HTMLElement {
   const lbl = document.createElement("label");
   lbl.className = "lbl"; lbl.htmlFor = cb.id;
   lbl.title = [n.n, n.e, ...(n.a ?? [])].filter(Boolean).join(" · ");
-  lbl.innerHTML = `<span class="sw" style="background:${nodeColour(n)}"></span><span class="nm">${esc(n.n)}</span>`;
+  lbl.innerHTML = `<span class="nm">${esc(n.n)}</span>`;
+  const sw = document.createElement("button");
+  sw.type = "button"; sw.className = "sw"; sw.style.background = nodeColour(n);
+  sw.title = `Change the colour of ${n.n}`; sw.setAttribute("aria-label", sw.title);
+  sw.addEventListener("click", e => { e.preventDefault(); pickColour(n, sw); });
+  lbl.prepend(sw);
   const ct = document.createElement("span");
   ct.className = "ct"; ct.textContent = fmt(n.c);
   row.append(tw, cb, lbl, ct);
@@ -191,7 +221,7 @@ function renderNode(n: Node): HTMLElement {
   let box: HTMLElement | null = null;
   tw.addEventListener("click", () => {
     if (!ch.length) return;
-    if (!box) { box = document.createElement("div"); box.className = "children"; box.setAttribute("role", "group"); for (const k of ch) box.appendChild(renderNode(k)); wrap.appendChild(box); syncChecks(); }
+    if (!box) { box = document.createElement("div"); box.className = "children"; box.setAttribute("role", "group"); box.hidden = true; for (const k of ch) box.appendChild(renderNode(k)); wrap.appendChild(box); syncChecks(); }
     const open = box.hidden; box.hidden = !open; tw.textContent = open ? "▾" : "▸"; wrap.setAttribute("aria-expanded", String(open));
   });
   wrap.setAttribute("aria-expanded", "false");
@@ -319,6 +349,7 @@ function writeHash() {
   }
   if (drill !== null) p.set("drill", String(drill)); else p.delete("drill");
   if (drillMode === "group") p.set("by", "group"); else p.delete("by");
+  if (!shaded) p.set("flat", "1"); else p.delete("flat");
   if (($("quality") as HTMLInputElement).checked) p.set("quality", "1"); else p.delete("quality");
   history.replaceState(null, "", "#" + p.toString().replace(/%2F/g, "/"));
 }
@@ -328,6 +359,7 @@ function readHash() {
   if (p.get("show")) { const s = new Set(dec(p.get("show")!)); allLeaves.forEach(g => { if (!s.has(g)) hidden.add(g); }); }
   else dec(p.get("hide") ?? "").forEach(g => hidden.add(g));
   if (p.get("by") === "group") drillMode = "group";
+  if (p.get("flat") === "1") shaded = false;
   const d = Number(p.get("drill")); if (d) drill = d;
   if (p.get("quality") === "1") ($("quality") as HTMLInputElement).checked = true;
 }
@@ -352,6 +384,18 @@ async function main() {
     if (($("quality") as HTMLInputElement).checked) { map.setPaintProperty("quality", "fill-color", tierColour()); map.setLayoutProperty("quality", "visibility", "visible"); $("quality-legend").hidden = false; }
   });
   map.on("zoomend", updateRatio);
+  const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8, className: "dot-tip" });
+  map.on("mousemove", "dots", e => {
+    const f = e.features?.[0]; const n = f && byGid.get(Number(f.properties.gid));
+    if (!n) return;
+    const l1 = G.l1.find(l => l.gid === l1Of.get(n.g))!;
+    map.getCanvas().style.cursor = "default";
+    tip.setLngLat(e.lngLat).setHTML(`<b>${esc(n.n)}</b><br><span>${esc(l1.name)}</span>`).addTo(map);
+  });
+  map.on("mouseleave", "dots", () => { tip.remove(); map.getCanvas().style.cursor = ""; });
+  const shadeBox = $("shade") as HTMLInputElement;
+  shadeBox.checked = shaded;
+  shadeBox.addEventListener("change", () => { shaded = shadeBox.checked; renderLegend(); applyStyle(); });
   map.on("click", e => {
     const f = map.queryRenderedFeatures(e.point, { layers: ["country-hit"] })[0];
     if (f) showCountry(String(f.properties.iso3), String(f.properties.name));

@@ -21,14 +21,14 @@ from pipeline.build import _seed, _u01  # noqa: E402
 from pipeline.paths import DATA, DOTS  # noqa: E402
 
 SAMPLE = 20                 # 1 preview dot = 20 map dots = ~2,000 people
-CHUNK_DOTS = 1_000_000      # 9 MB raw, 12 MB as base64 text (artifact hosting serves text, not raw binary)
+CHUNK_DOTS = 1_000_000      # 11 MB raw (lon f32, lat f32, gid u16, l1 u8), 14.7 MB as base64 text
 
 
 def main(out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
-    lons, lats, l1s, isos = [], [], [], []
+    lons, lats, l1s, gids = [], [], [], []
     for f in sorted(DOTS.glob("*.parquet")):
-        t = pq.read_table(f, columns=["lon", "lat", "l1"])
+        t = pq.read_table(f, columns=["lon", "lat", "l1", "gid"])
         n = t.num_rows
         if not n:
             continue
@@ -36,16 +36,17 @@ def main(out: Path) -> None:
         key = np.uint64(_seed("minzoom", iso) & 0xFFFFFFFFFFFF)
         keep = _u01(np.arange(n, dtype=np.uint64) ^ key) < 1 / SAMPLE
         lons.append(t.column("lon").to_numpy()[keep]); lats.append(t.column("lat").to_numpy()[keep])
-        l1s.append(t.column("l1").to_numpy()[keep])
-    lon = np.concatenate(lons).astype(np.float32); lat = np.concatenate(lats).astype(np.float32); l1 = np.concatenate(l1s).astype(np.uint8)
+        l1s.append(t.column("l1").to_numpy()[keep]); gids.append(t.column("gid").to_numpy()[keep])
+    lon = np.concatenate(lons).astype(np.float32); lat = np.concatenate(lats).astype(np.float32); l1 = np.concatenate(l1s).astype(np.uint8); gid = np.concatenate(gids).astype(np.uint16)
     perm = np.random.default_rng(7).permutation(len(lon))   # interleave countries so draw order is fair
-    lon, lat, l1 = lon[perm], lat[perm], l1[perm]
+    lon, lat, l1, gid = lon[perm], lat[perm], l1[perm], gid[perm]
     chunks = []
     for i, s in enumerate(range(0, len(lon), CHUNK_DOTS)):
         e = min(len(lon), s + CHUNK_DOTS)
-        buf = np.empty((e - s) * 9, dtype=np.uint8)
-        xy = np.empty((e - s) * 2, dtype=np.float32); xy[0::2] = lon[s:e]; xy[1::2] = lat[s:e]
-        buf[: (e - s) * 8] = xy.view(np.uint8); buf[(e - s) * 8:] = l1[s:e]
+        n = e - s
+        buf = np.empty(n * 11, dtype=np.uint8)                     # [xy f32 x2n][gid u16 xn][l1 u8 xn]
+        xy = np.empty(n * 2, dtype=np.float32); xy[0::2] = lon[s:e]; xy[1::2] = lat[s:e]
+        buf[: n * 8] = xy.view(np.uint8); buf[n * 8: n * 10] = gid[s:e].view(np.uint8); buf[n * 10:] = l1[s:e]
         name = f"dots_{i}.txt"
         import base64
         (out / name).write_bytes(base64.b64encode(buf.tobytes()))
@@ -60,7 +61,9 @@ def main(out: Path) -> None:
     countries = json.loads((DATA / "web" / "countries.json").read_text())
     l1tot = {n["g"]: n["c"] for n in groups["nodes"] if n["lv"] == 1}
     tiers = {iso: {"n": c["name"], "t": c["tier"], "e": c["estimated"]} for iso, c in countries.items()}
-    meta = {"sample": SAMPLE, "people_per_dot": 100 * SAMPLE, "chunks": chunks, "total": int(len(lon)),
+    nodes = [{"g": x["g"], "n": x["n"], "p": x["p"], "lv": x["lv"], "c": x["c"], "h": x.get("h"), "e": x.get("e")}
+             for x in groups["nodes"] if x["c"] > 0]
+    meta = {"sample": SAMPLE, "nodes": nodes, "people_per_dot": 100 * SAMPLE, "chunks": chunks, "total": int(len(lon)),
             "l1": [{**l, "people": l1tot.get(l["gid"], 0)} for l in groups["l1"]],
             "tiers": tiers}
     (out / "meta.json").write_text(json.dumps(meta, separators=(",", ":"), ensure_ascii=False))

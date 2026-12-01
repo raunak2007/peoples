@@ -56,6 +56,47 @@ def model_source(iso: str, st: dict) -> dict:
     }
 
 
+def shade_colours(raw: list[dict], people: dict[str, float], colours: dict) -> dict[str, str]:
+    """Per-node colours: every leaf a shade of its L1 colour (D-029).
+
+    The largest leaf of an L1 keeps the exact L1 colour. Each L2 cluster gets a small hue offset
+    (largest 0, then ±7°, ±14° …, capped at ±21°); within a cluster, leaves step through
+    lightness offsets. Offsets are small so families stay distinct (the palette check is on L1s).
+    """
+    from .palette import oklch_to_hex
+    kids: dict[str, list[str]] = defaultdict(list)
+    for n in raw:
+        if n["parent"]:
+            kids[n["parent"]].append(n["id"])
+    leaves_under: dict[str, list[str]] = {}
+    def leaves(x: str) -> list[str]:
+        if x not in leaves_under:
+            leaves_under[x] = [x] if not kids.get(x) else [l for k in kids[x] for l in leaves(k)]
+        return leaves_under[x]
+    out: dict[str, str] = {}
+    hue_steps = [0, 7, -7, 14, -14, 21, -21]
+    l_steps = [0, 0.06, -0.05, 0.10, -0.08, 0.03, -0.03, 0.08]
+    for l1 in (n["id"] for n in raw if n["level"] == 1):
+        L, C, h = colours["l1"][l1]["oklch"]
+        out[l1] = colours["l1"][l1]["hex"]
+        l2s = sorted(kids.get(l1, []), key=lambda k: -sum(people.get(x, 0) for x in leaves(k)))
+        for i, l2 in enumerate(l2s):
+            dh = hue_steps[i % len(hue_steps)]
+            out[l2] = oklch_to_hex(L, C, h + dh)
+            lv = sorted(leaves(l2), key=lambda x: -people.get(x, 0))
+            for j, leaf in enumerate(lv):
+                dl = l_steps[j % len(l_steps)]
+                out[leaf] = oklch_to_hex(min(0.92, max(0.56, L + dl)), C, h + dh)
+            for k in kids.get(l2, []):      # L3 parents of L4s: colour of their largest leaf
+                if kids.get(k):
+                    out[k] = out[max(leaves(k), key=lambda x: people.get(x, 0))]
+        # The largest leaf of the whole L1 is shown in the exact L1 colour.
+        big = max(leaves(l1), key=lambda x: people.get(x, 0))
+        if people.get(big, 0) > 0:
+            out[big] = colours["l1"][l1]["hex"]
+    return out
+
+
 def country_names() -> dict[str, str]:
     p = DATA / "tiles" / "basemap" / "countries.geojson"
     g = gpd.read_file(p)
@@ -95,11 +136,13 @@ def build() -> None:
             total[x] += v
             x = by_id[x]["parent"]
     gid = {n["id"]: n["gid"] for n in raw}
+    shade = shade_colours(raw, people_leaf, colours)
     nodes = []
     for n in raw:
         nodes.append({"g": n["gid"], "id": n["id"], "n": n["name"], "lv": n["level"],
                       "p": gid[n["parent"]] if n["parent"] else None, "e": n.get("endonym"),
-                      "a": n.get("alt_names") or [], "t": n.get("tags") or [], "c": round(total.get(n["id"], 0))})
+                      "a": n.get("alt_names") or [], "t": n.get("tags") or [], "c": round(total.get(n["id"], 0)),
+                      "h": shade.get(n["id"])})
     l1 = [{"gid": n["gid"], "id": n["id"], "name": n["name"], "hex": colours["l1"][n["id"]]["hex"]} for n in raw if n["level"] == 1]
     out = DATA / "web"
     out.mkdir(parents=True, exist_ok=True)
