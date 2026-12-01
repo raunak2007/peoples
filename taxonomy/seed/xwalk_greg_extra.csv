@@ -1,3 +1,8 @@
 greg_name,iso3,group_id,share,confidence,note
 Brahui,*,iac.brahui,1,high,missed by the regional crosswalks (each agent assigned it to another)
 Chaonam,*,aun.moken,1,medium,Chao Nam / Chao Lay sea peoples of the Andaman coast (Moken and Urak Lawoi); one leaf
+Komi,*,eeu.komi,1,high,missed by the regional crosswalks
+Komi-Permyaks,*,eeu.komi_permyak,1,high,missed by the regional crosswalks
+Mari,*,eeu.mari,1,high,missed by the regional crosswalks
+Mordva,*,eeu.mordvin.unspecified,1,high,missed by the regional crosswalks
+Udmurts,*,eeu.udmurt,1,high,missed by the regional crosswalks

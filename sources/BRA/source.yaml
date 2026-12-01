@@ -17,7 +17,7 @@ sha256:
   BR_setores_CD2022.gpkg: 7b961b05adaedd23ca4a4951bbf1e3bf98c3c2f68e99756e28394f9338d1ab8f
   Tabela_complementar_25.xlsx: f36bef71396e55defa595e8e336db068d40b76776e71f9a280fe3445e1e67502
   dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx: c2630e685e1156e4bd3a62c79c62b93a83d8a41bfa0da75f6e21b9404619c3f0
-unit_level: Setor censitário (468,099 sectors in the tables; 467,9xx polygons after merging multipart features)
+unit_level: Setor censitário (468,099 sectors; 472,780 polygon features merged to one per sector)
 mix_level: municipality (5,570) for the split of indigenous persons into etnias
 boundary_vintage: Malha de setores censitários 2022 (IBGE, with attributes), simplified to 5e-5 degrees for rasterising
 sample_fraction: null

@@ -1,0 +1,27 @@
+tier: 2a
+publisher: "Institutul Național de Statistică (INS), Romania"
+title: "Recensământul Populației și Locuințelor 2021, rezultate definitive, Tabel 2.02.2 'Populația rezidentă după etnie, pe județe, municipii, orașe, comune, la 1 decembrie 2021'"
+url: "https://www.recensamantromania.ro/wp-content/uploads/2023/06/Tabel-2.02.1-si-Tabel-2.02.2.xlsx"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found on the census site (INS publications; reuse with source citation is customary)"
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  Tabel-2.02.1-si-Tabel-2.02.2.xlsx: 82268e5c7b796b8b787f5c95b89d719c0c0079f31ff5008d83e4fab94fd466e1
+  geoBoundaries-ROU-ADM2.geojson: dc72d80d3d0cef7ba82bd765cd6822b5ea9630304fa7907c7dbf57e221562ccf
+  geoBoundaries-ROU-ADM1.geojson: 646f26fa9afc168ddc3575168102973c54cffcf5cb05cea84fc91c03497b31cb
+unit_level: "UAT: municipality, town or commune (3,181; mean ~6,000 people, ~9 km across); rescaled to the grid per county (D-014)"
+mix_level: null
+boundary_vintage: "geoBoundaries ROU ADM2 (ANCPI 2016, CC BY 4.0), matched by county and name; 3,181 of 3,181 census units matched"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "13.0% 'Informație nedisponibilă' (people enumerated from administrative records without the ethnic question) -> unk.no_response."
+  - "Small cells are suppressed ('*'); the row remainder is spread over the suppressed cells in proportion to national totals (affects only small groups)."
+  - "Only 21 named ethnicities at UAT level; others (Aromanians, Csángós, Lipovans are named; Moldovans, Chinese etc. are not) are in 'Alta etnie' -> unk.other_unspecified."
+  - "Roma (569,477 = 3.0%) are undercounted; independent estimates are far higher. Not rescaled."
+stale: false

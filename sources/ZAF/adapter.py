@@ -130,7 +130,6 @@ def units_table() -> gpd.GeoDataFrame:
         raise ValueError(f"unmatched geoBoundaries wards: {j[j.unit_id.isna()].shapeName.tolist()[:10]}")
     u = j.dissolve(by="unit_id", as_index=False, aggfunc={"shapeName": "first", "parent_code": "first"})
     u["name"] = np.where(u.unit_id == "NW372", "Madibeng (all wards)", u.shapeName)
-    u["rescale_group"] = u.parent_code
     return u, w
 
 

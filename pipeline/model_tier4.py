@@ -140,6 +140,12 @@ def ipf(W: np.ndarray, rows: np.ndarray, cols: np.ndarray, iters: int = IPF_ITER
 
 
 def model_regions(iso3: str, units: gpd.GeoDataFrame, counts: pd.DataFrame, max_km: float = 50.0) -> AdapterResult:
+    """Census region totals placed inside each region by homelands (D-020). See regions_lean."""
+    from .regions_lean import model_regions as lean
+    return lean(iso3, units, counts, max_km=max_km)
+
+
+def model_regions_reference(iso3: str, units: gpd.GeoDataFrame, counts: pd.DataFrame, max_km: float = 50.0) -> AdapterResult:
     """Census counts for large regions, placed within each region by GREG homelands.
 
     For Tier 2 sources whose units are provinces or regions. Each region's group totals are kept

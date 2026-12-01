@@ -38814,3 +38814,218 @@
     epr: null
   notes: Northern Ireland's census has one White category; Irish, British, Ulster-Scots and Northern Irish identities are
     not distinguished in it (national identity is a separate question and is not ethnicity).
+- id: eas.amarelo_bra
+  gid: 3284
+  name: East Asian Brazilian, origin not reported
+  level: 3
+  parent: eas.nfs
+  endonym: Amarelo
+  alt_names:
+  - Amarela
+  - Amarelos
+  - Asian Brazilian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Brazil's census colour 'amarela'. Mostly Japanese, Chinese and Korean descent, but the census does not split it (rule
+    8).
+- id: ind.tapeba
+  gid: 3285
+  name: Tapeba
+  level: 3
+  parent: ind.amazonian
+  endonym: Tapeba
+  alt_names:
+  - Tapebas
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 11,333 responses.'
+- id: ind.kambeba
+  gid: 3286
+  name: Kambeba
+  level: 3
+  parent: ind.amazonian
+  endonym: Kambeba
+  alt_names:
+  - Omagua
+  - Kambéba
+  - Cambeba
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 10,316 responses.'
+- id: ind.pankara
+  gid: 3287
+  name: Pankará
+  level: 3
+  parent: ind.amazonian
+  endonym: Pankará
+  alt_names:
+  - Pankara
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 10,160 responses.'
+- id: ind.tabajara
+  gid: 3288
+  name: Tabajara
+  level: 3
+  parent: ind.amazonian
+  endonym: Tabajara
+  alt_names: []
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 7,916 responses.'
+- id: ind.tupiniquim
+  gid: 3289
+  name: Tupiniquim
+  level: 3
+  parent: ind.amazonian
+  endonym: Tupiniquim
+  alt_names:
+  - Tupinikim
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 7,547 responses.'
+- id: ind.truka
+  gid: 3290
+  name: Truká
+  level: 3
+  parent: ind.amazonian
+  endonym: Truká
+  alt_names:
+  - Truka
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 6,999 responses.'
+- id: ind.pitaguari
+  gid: 3291
+  name: Pitaguary
+  level: 3
+  parent: ind.amazonian
+  endonym: Pitaguary
+  alt_names:
+  - Pitaguari
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 6,325 responses.'
+- id: ind.kaixana
+  gid: 3292
+  name: Kaixana
+  level: 3
+  parent: ind.amazonian
+  endonym: Kaixana
+  alt_names:
+  - Caixana
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 6,236 responses.'
+- id: ind.anace
+  gid: 3293
+  name: Anacé
+  level: 3
+  parent: ind.amazonian
+  endonym: Anacé
+  alt_names:
+  - Anace
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 5,497 responses.'
+- id: ind.kambiwa
+  gid: 3294
+  name: Kambiwá
+  level: 3
+  parent: ind.amazonian
+  endonym: Kambiwá
+  alt_names:
+  - Kambiwa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 5,183 responses.'
+- id: ind.xukuru_kariri
+  gid: 3295
+  name: Xukuru-Kariri
+  level: 3
+  parent: ind.amazonian
+  endonym: Xukuru-Kariri
+  alt_names:
+  - Xucuru-Kariri
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Etnia counted by IBGE Censo 2022 (Tabela complementar 25): 4,956 responses.'
+- id: ind.uwa
+  gid: 3296
+  name: U'wa
+  level: 3
+  parent: ind.andean
+  endonym: U'wa
+  alt_names:
+  - Tunebo
+  - U`Wa
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Pueblo counted by DANE CNPV 2018: 10,649 persons.'
+- id: ind.quillacinga
+  gid: 3297
+  name: Quillacinga
+  level: 3
+  parent: ind.andean
+  endonym: Quillacinga
+  alt_names:
+  - Quillasinga
+  - Killacinga
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Pueblo counted by DANE CNPV 2018: 7,333 persons.'

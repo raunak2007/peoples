@@ -1,0 +1,28 @@
+tier: 2a
+publisher: "State Statistics Committee of Ukraine (now State Statistics Service of Ukraine)"
+title: "All-Ukrainian Population Census 2001, table 5.1W 'Distribution of the population by nationality and native language', by region"
+url: "http://2001.ukrcensus.gov.ua/results/nationality_population/nationality_popul1/"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found (official statistics; no explicit licence on the census site)"
+licence_risk: unknown
+licence_status: ok
+year: 2001
+retrieved: 2026-12-01
+sha256:
+  "oblast/k<region>_n<1-6>.html (168 pages, concatenated in sorted order)": 5c2da8c1a336b62c3ef315724eda22a5bb2d7534dd3e86d4de7e8298b869b98a
+  geoBoundaries-UKR-ADM1.geojson: 4e6c81b636cbffb77bc731c5f70a8a614d7a5d22629f3bf159c3e12802a49f7e
+unit_level: "region (24 oblasts, Crimea, Kyiv city, Sevastopol; mean ~1.8 M people in 2001); placement inside regions modelled from GREG homelands (D-020)"
+mix_level: null
+boundary_vintage: "geoBoundaries UKR ADM1 (OpenStreetMap/Wambacher 2017, ODbL 1.0); same 27 regions as 2001"
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - "2001 census, 25 years old. Displacement and deaths since 2014 (Donbas, Crimea) and since 2022 (full-scale invasion, ~6 M refugees abroad, millions internally displaced, occupied territories) are not reflected; shares are stale."
+  - "Used for the whole Ukrainian grid including Crimea and Sevastopol (Russia's 2021 census also enumerated Crimea but is not used here; the RUS adapter excludes Crimea because WorldPop puts it in Ukraine's grid)."
+  - "Region level only: raion tables are in the census database (database.ukrcensus.gov.ua), which returns HTTP 503 from this machine."
+  - "A few implausible small counts (Oroks 959, Nivkh 584, Izhorians 812, Eskimos 153) are known coding artefacts of the 2001 census; kept as reported, low confidence."
+  - "Rusyns were not a separate nationality in the published table (counted with Ukrainians)."
+  - "Roma (47,587) are undercounted; no rescaling applied."
+stale: true

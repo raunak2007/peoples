@@ -91,3 +91,25 @@ indigenous persons). Taxonomy L2 "Amazonian" already holds the Northeastern Braz
 ## Checks
 
 See "Build result" below.
+
+## Build result (2026-12-01)
+
+- 2,123,597 dots. The grid holds 211.5M people against 203.1M in the 2022 census.
+- 468,099 units. All sectors with residents have a polygon. 9,350 sectors are too small to own a
+  populated 100 m cell and were merged into a neighbour.
+- 372,290 sectors differ from the grid by more than 15%. That is expected for sectors averaging about
+  430 people (D-014). The municipal rescale ratio has p5/p50/p95 of 0.94/1.04/1.09.
+- still_unlabelled_pop is 102 people. Counted people exceed the grid by 0.45%: sectors merged into a
+  neighbour in another municipality carry their counts into that municipality's rescale group.
+- National shares on the map, against IBGE 2022 cor ou raça:
+
+| Group | Map | IBGE |
+|---|---|---|
+| parda | 45.10% | 45.34% |
+| branca | 43.56% | 43.46% |
+| preta | 10.07% | 10.17% |
+| amarela | 0.42% | 0.42% |
+| indigenous | 0.85% (pessoa indígena basis) | 0.60% cor/raça; 0.83% pessoa indígena |
+
+All differences are under 1 percentage point. The indigenous figure is higher than the cor/raça
+figure by design: the pessoa indígena total is used.

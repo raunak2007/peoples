@@ -71,14 +71,16 @@ def rasterize_labels(cells: Cells, geoms, labels: np.ndarray) -> np.ndarray:
     """
     out = np.zeros(cells.idx.shape, dtype=np.uint32)
     width = cells.shape[1]
+    # Keep each rasterised block under ~60 M cells (Russia's grid is 432,000 columns wide).
+    block_rows = max(64, min(BLOCK_ROWS, 60_000_000 // max(width, 1)))
     t = cells.transform
     sidx = geoms.sindex
-    starts = np.searchsorted(cells.idx, np.arange(0, cells.shape[0] + BLOCK_ROWS, BLOCK_ROWS, dtype=np.int64) * width)
-    for b, r0 in enumerate(range(0, cells.shape[0], BLOCK_ROWS)):
+    starts = np.searchsorted(cells.idx, np.arange(0, cells.shape[0] + block_rows, block_rows, dtype=np.int64) * width)
+    for b, r0 in enumerate(range(0, cells.shape[0], block_rows)):
         lo, hi = starts[b], starts[b + 1]
         if lo == hi:
             continue
-        h = min(BLOCK_ROWS, cells.shape[0] - r0)
+        h = min(block_rows, cells.shape[0] - r0)
         # Narrow the block to the populated columns to keep rasterize cheap.
         local = cells.idx[lo:hi] - r0 * width
         rr, cc = local // width, local % width

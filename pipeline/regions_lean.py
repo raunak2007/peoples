@@ -1,4 +1,4 @@
-"""Memory-lean copy of pipeline.model_tier4.model_regions for very large grids (CHN, RUS).
+"""Memory-lean regional model (D-020), written for China and Russia and used for every country.
 
 Same method and same outputs as model_regions (D-020); only the bookkeeping differs, so that
 China's 160 M populated cells fit beside other jobs in the shared 15 GB:
@@ -9,7 +9,7 @@ China's 160 M populated cells fit beside other jobs in the shared 15 GB:
 - class ids come from a dense lookup over the bounded key space instead of
   np.unique(..., return_inverse=True) on an int64 key;
 - rasterisation uses smaller row blocks (Russia's grid is 432,000 columns wide).
-Delete this file once the pipeline version is lean enough.
+Now the pipeline implementation: pipeline.model_tier4.model_regions delegates here.
 """
 from __future__ import annotations
 

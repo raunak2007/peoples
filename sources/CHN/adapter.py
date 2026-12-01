@@ -107,7 +107,7 @@ def run():
     import sys
     if str(HERE) not in sys.path:
         sys.path.insert(0, str(HERE))
-    from lean_regions import model_regions  # memory-lean copy of pipeline.model_tier4.model_regions
+    from pipeline.model_tier4 import model_regions
     counts, pop = build_counts()
     units = provinces()
     units["admin_level"] = 1

@@ -18,6 +18,7 @@ municipality code (designated-city wards separate), matching the census codes on
 from __future__ import annotations
 
 import re
+from functools import lru_cache
 from pathlib import Path
 
 import geopandas as gpd
@@ -35,13 +36,19 @@ def crosswalk() -> pd.DataFrame:
     return pd.read_csv(HERE / "crosswalk.csv", dtype=str, keep_default_na=False).assign(share=lambda d: d.share.astype(float))
 
 
+@lru_cache(maxsize=1)
+def _leaves() -> frozenset:
+    from pipeline.build import leaf_table
+    lt = leaf_table()
+    return frozenset(lt.index[lt["leaf"]])
+
+
 def origin_shares(origin: str, dest: str) -> tuple[dict | None, str]:
     """Origin country's ethnic mix: its own build (with diaspora overrides), else EPR 2021 shares."""
-    from pipeline.build import leaf_table
     from pipeline.model_tier4 import epr_targets
     from pipeline.origin import origin_mix
-    leaves = leaf_table()
-    ok = lambda m: {g: s for g, s in m.items() if g in leaves.index and bool(leaves.at[g, "leaf"])}
+    leaves = _leaves()
+    ok = lambda m: {g: s for g, s in m.items() if g in leaves}
     m = origin_mix(origin, destination=dest)
     if m:
         m = ok(m)
