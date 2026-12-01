@@ -261,3 +261,48 @@ Now each output area's White British count is split by that area's national-iden
 - "British only" and other UK combinations → the home nation of the output area (English in England, Welsh in Wales).
 
 The "British only → home nation" step goes beyond what rule 8 strictly allows: no count says these people are English rather than British. It was made at the owner's request because, within one nation, it matches common usage. It is marked `confidence: medium`. Scotland is unchanged: White Scottish → Scottish, Other White British → British, unspecified.
+
+## D-033 Top-level groups; vague answers resolved (approved by the owner, 2026-12-01)
+
+The owner's second audit asked for selectable top-level groups, for less "unknown", and for diaspora groups
+(such as Dravidians in the US) to appear wherever they live.
+
+- **Top-level groups** (`taxonomy/macro.yaml`): European, Middle Eastern and North African,
+  Central Asian and Siberian, South Asian, East Asian, Southeast Asian, Pacific Islander and Aboriginal
+  Australian, African, Indigenous American, Mestizo and mixed, Unknown. They sit above the 21
+  families, and the legend nests top-level group > family > cluster > group. Polynesian and
+  Micronesian clusters are listed under Pacific, and Malagasy under African; colours still follow
+  the families.
+- **Vague answers are resolved within each source unit before dots are placed** (`pipeline/resolve.py`):
+  - National-origin answers abroad ("Indian", "Nigerian") take the origin country's mix (D-024). This replaces D-001-era single "unspecified" leaves abroad.
+  - "Foreign, origin not stated" takes the country's UN DESA migrant composition.
+  - Continent-only answers ("African/Asian/Black, origin not stated") take the unit's stated composition within that continent.
+  - Non-answers ("not stated", "other", national-identity-only) take the unit's stated composition.
+  - This reverses milestone 0 decision 6 (Russia's 11% "not stated" shown as Unknown), at the owner's request. Resolved rows are `basis: modelled`, `confidence: low`, and every country's build stats record how many people each rule moved.
+
+## D-034 Immigrants in modelled countries (settled)
+
+The Tier 4 model adds immigrants from the UN DESA International Migrant Stock 2024 (origin by
+destination). un.org blocks this machine, so the table was taken from Our World in Data's
+republication (`catalog.ourworldindata.org/garden/un/2025-03-12/migrant_stock`). Each origin
+country's stock gets that country's ethnic mix, as built here. Migrant groups with no homeland in the
+country are placed with weight 1 in urban cells and 0.2 elsewhere. A census "foreign, origin not
+stated" share is replaced by the migrant composition, which fixes the UAE and Qatar. Limitation: the
+UN table reflects each country's latest census of foreign-born people, so recent or temporary migrants
+can be missing; for example, it records no China-born residents in Nigeria.
+
+## D-035 Mobile performance (settled)
+
+- **Preview page:** on touch devices it starts with the first million dots and offers "Load all dots". It renders at 1× pixel density and turns off hover picking.
+- **Full app:** caps the pixel ratio at 1.5 on touch devices and turns off hover labels there.
+
+## D-036 DHS data approved; DHS-based adapters for Africa (2026-12-01)
+
+DHS approved survey and GPS access for project 251087. Approval email: GPS points are displaced up
+to 2 km (urban) or 5–10 km (rural), and microdata may not be shared or published. The adapters use
+the ethnicity variable of each country's latest survey to compute weighted shares per region (ADM2, or
+ADM1 where samples are thin, at least ~50 respondents per region). Only those aggregates enter the
+build, and they are placed inside regions by the regional model (D-020). Where a census gives national
+totals (Kenya, Malawi, Sierra Leone), regional shares are fitted to them. Raw DHS files stay in
+`data/raw/dhs/`, which is never committed. DHS asks for a PDF of any resulting publication, sent to
+references@dhsprogram.com.

@@ -143,10 +143,31 @@ def build() -> None:
                       "p": gid[n["parent"]] if n["parent"] else None, "e": n.get("endonym"),
                       "a": n.get("alt_names") or [], "t": n.get("tags") or [], "c": round(total.get(n["id"], 0)),
                       "h": shade.get(n["id"])})
+    # Top-level selectable groups (D-033): synthetic nodes above the L1 families. L2s listed as
+    # `extra` move under their top-level group; their family's count drops accordingly.
+    from .taxonomy import macro_groups
+    macros, _ = macro_groups(raw)
+    l1_of = {n["id"]: tax.l1_of(n["id"]) for n in raw}
+    for x in nodes:
+        x["l"] = gid[l1_of[x["id"]]]
+    node_by_id = {x["id"]: x for x in nodes}
+    for i, m in enumerate(macros):
+        mg = 70001 + i
+        members = [node_by_id[k] for k in m.get("members", [])]
+        extras = [node_by_id[k] for k in m.get("extra", [])]
+        for e in extras:
+            fam = node_by_id[l1_of[e["id"]]]
+            fam["c"] -= e["c"]
+            e["p"] = mg
+        for f in members:
+            f["p"] = mg
+        nodes.append({"g": mg, "id": "macro." + m["id"], "n": m["name"], "lv": 0, "p": None, "e": None, "a": [], "t": [],
+                      "c": sum(x["c"] for x in members) + sum(x["c"] for x in extras),
+                      "h": colours["l1"][m["members"][0]]["hex"], "l": gid[m["members"][0]]})
     l1 = [{"gid": n["gid"], "id": n["id"], "name": n["name"], "hex": colours["l1"][n["id"]]["hex"]} for n in raw if n["level"] == 1]
     out = DATA / "web"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "groups.json").write_text(json.dumps({"l1": l1, "nodes": nodes, "full_zoom": FULL_ZOOM, "thin": THIN,
+    (out / "groups.json").write_text(json.dumps({"l1": l1, "macro": [{"g": 70001 + i, "id": m["id"], "name": m["name"]} for i, m in enumerate(macros)], "nodes": nodes, "full_zoom": FULL_ZOOM, "thin": THIN,
                                                  "people_per_dot": PEOPLE_PER_DOT}, ensure_ascii=False, separators=(",", ":")))
     (out / "countries.json").write_text(json.dumps(countries, ensure_ascii=False, separators=(",", ":")))
     print(f"{len(nodes)} nodes, {len(countries)} countries -> {out}")

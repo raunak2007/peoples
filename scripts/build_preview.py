@@ -61,7 +61,7 @@ def main(out: Path) -> None:
     countries = json.loads((DATA / "web" / "countries.json").read_text())
     l1tot = {n["g"]: n["c"] for n in groups["nodes"] if n["lv"] == 1}
     tiers = {iso: {"n": c["name"], "t": c["tier"], "e": c["estimated"]} for iso, c in countries.items()}
-    nodes = [{"g": x["g"], "n": x["n"], "p": x["p"], "lv": x["lv"], "c": x["c"], "h": x.get("h"), "e": x.get("e")}
+    nodes = [{"g": x["g"], "n": x["n"], "p": x["p"], "lv": x["lv"], "c": x["c"], "h": x.get("h"), "e": x.get("e"), "l": x["l"]}
              for x in groups["nodes"] if x["c"] > 0]
     meta = {"sample": SAMPLE, "nodes": nodes, "people_per_dot": 100 * SAMPLE, "chunks": chunks, "total": int(len(lon)),
             "l1": [{**l, "people": l1tot.get(l["gid"], 0)} for l in groups["l1"]],

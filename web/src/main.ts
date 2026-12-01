@@ -4,8 +4,8 @@ import { Protocol } from "pmtiles";
 
 // ---------------------------------------------------------------- data contract (pipeline/webdata.py)
 interface L1 { gid: number; id: string; name: string; hex: string }
-interface Node { g: number; id: string; n: string; lv: number; p: number | null; e?: string | null; a?: string[]; t?: string[]; c: number; h?: string | null }
-interface Groups { l1: L1[]; nodes: Node[]; full_zoom: number; thin: number; people_per_dot: number }
+interface Node { g: number; id: string; n: string; lv: number; p: number | null; e?: string | null; a?: string[]; t?: string[]; c: number; h?: string | null; l: number }
+interface Groups { l1: L1[]; macro: { g: number; id: string; name: string }[]; nodes: Node[]; full_zoom: number; thin: number; people_per_dot: number }
 interface Country {
   name: string; tier: string; tier_label: string; year: string | number | null; title: string; publisher: string; url: string;
   licence: string; basis: string[]; problems: string[]; stale: boolean; estimated: boolean; unit_level: string; people: number;
@@ -65,7 +65,7 @@ async function load() {
   G = g; C = c;
   for (const n of G.nodes) { byGid.set(n.g, n); if (n.p !== null) { if (!kids.has(n.p)) kids.set(n.p, []); kids.get(n.p)!.push(n); } }
   for (const arr of kids.values()) arr.sort((a, b) => b.c - a.c || a.n.localeCompare(b.n));
-  for (const n of G.nodes) { let x = n; while (x.p !== null) x = byGid.get(x.p)!; l1Of.set(n.g, x.g); }
+  for (const n of G.nodes) l1Of.set(n.g, n.l);   // family (L1) gid, for colours
   const collect = (g: number): number[] => { const k = kids.get(g); if (!k || !k.length) return [g]; return k.flatMap(x => collect(x.g)); };
   for (const n of G.nodes) leavesUnder.set(n.g, collect(n.g));
 }
@@ -188,7 +188,7 @@ function state(g: number): "on" | "off" | "mixed" {
 function renderLegend() {
   const host = $("legend");
   host.innerHTML = "";
-  const roots = G.l1.map(l => byGid.get(l.gid)!).filter(Boolean);
+  const roots = G.nodes.filter(n => n.lv === 0);   // top-level groups (D-033)
   for (const r of roots) host.appendChild(renderNode(r));
   syncChecks();
 }
@@ -377,6 +377,8 @@ async function main() {
   map = new maplibregl.Map({
     container: "map", style: style(), center: [20, 25], zoom: 2, maxZoom: 14, minZoom: 1, hash: "map",
     attributionControl: { compact: true }, renderWorldCopies: false,
+    // Phones: cap the drawing resolution; millions of circles at 3x pixel density are slow.
+    pixelRatio: Math.min(window.devicePixelRatio || 1, matchMedia("(pointer: coarse)").matches ? 1.5 : 2), fadeDuration: 0,
   });
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
   map.on("load", () => {
@@ -385,7 +387,7 @@ async function main() {
   });
   map.on("zoomend", updateRatio);
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8, className: "dot-tip" });
-  map.on("mousemove", "dots", e => {
+  if (!matchMedia("(pointer: coarse)").matches) map.on("mousemove", "dots", e => {
     const f = e.features?.[0]; const n = f && byGid.get(Number(f.properties.gid));
     if (!n) return;
     const l1 = G.l1.find(l => l.gid === l1Of.get(n.g))!;
