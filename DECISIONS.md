@@ -375,3 +375,18 @@ Jews" moved from Mizrahi to Sephardi alt names (North African, Turkish, Balkan �
   `pipeline.world build --from-stage` reruns only resolve, overlays and dots.
 - **Website:** dark by default; OpenFreeMap street basemap; dots as three PMTiles files of a
   1-in-10 sample (scripts/site_tiles.py), loaded per tile; single-child legend levels collapsed.
+
+## D-040 Owner requests: White Hispanics, Orthodox centres, full detail, dark default (2026-12-01)
+
+- **US Hispanics who are White alone count as European (Spanish).** Per tract, the share of
+  Hispanics who are White alone (P1 White alone − P2 non-Hispanic White alone, over P2 Hispanic)
+  is moved from every Hispanic-origin row to `seu.spanish` (sources/USA/adapter.py
+  `white_hispanic`; also Puerto Rico). The rest keep their origin group (Mexican mestizo …).
+- **Jewish neighbourhood concentration:** an overlay group may now take up to 95% of a census
+  unit (was 60%), so Hasidic tracts (Borough Park, Williamsburg, Kiryas Joel, Lakewood) can reach
+  their real shares.
+- **Website full detail:** zoom 12 and closer shows every dot (1 = 100 people) from eight
+  longitude-band PMTiles (scripts/site_tiles.py `full_detail`), each under 100 MB; lower zooms
+  keep the 1-in-10 sample.
+- **Dark map by default** on every device; light only when chosen in Settings. Switching style
+  reloads it in full so the dot layers are re-added.

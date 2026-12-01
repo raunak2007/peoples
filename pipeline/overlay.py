@@ -43,7 +43,7 @@ PEOPLE_PER_DOT_MIN = 100
 POST_CENSUS_ORIGINS = {"UKR", "VEN", "HKG"}
 POST_CENSUS_SKIP = {"RUS", "BLR", "KAZ", "UKR", "VEN"}
 RADIUS_KM = {"city": 20.0, "metro": 45.0, "admin1": 160.0}
-MAX_UNIT_SHARE = 0.6       # an overlay group may take at most this share of a unit
+MAX_UNIT_SHARE = 0.95      # an overlay group may take at most this share of a unit (Hasidic tracts reach 90%+)
 
 
 # ---------------------------------------------------------------- inputs

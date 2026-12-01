@@ -1545,3 +1545,4 @@ ACS|Ukrainian,Ukrainian,eeu.ukrainian,1.0,ancestry,medium,"ACS 5-year ancestry s
 ACS|Welsh,Welsh,nwe.welsh,1.0,ancestry,medium,"ACS 5-year ancestry share, used only for White people with no write-in"
 ACS|Yugoslavian,Yugoslavian,eeu.unspecified,1.0,ancestry,medium,"ACS 5-year ancestry share, used only for White people with no write-in"
 ACS|Albanian,Albanian,seu.albanian_people,1.0,ancestry,medium,"ACS 5-year ancestry share, used only for White people with no write-in"
+WHITE_HISPANIC,"Hispanic or Latino, White alone",seu.spanish,1.0,self_id,medium,"Owner decision D-040: White-alone Hispanics counted as European (Spanish); share per tract from P1 White alone minus P2 non-Hispanic White alone"

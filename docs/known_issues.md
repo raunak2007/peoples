@@ -20,9 +20,9 @@ items listed here; do report anything that is still wrong in the data despite be
   are split by the area's stated mix, the origin country's mix or the country's migrants by
   origin. "Unknown" is near zero by design.
 - **Mixed-race categories** are kept where the census uses them (Coloured, Pardo, Métis, mixed).
-- **Sampling.** The website shows a random 1 in 10 of the map's dots (1 dot ≈ 1,000 people when
-  zoomed in, fewer dots when zoomed out). Groups under about 1,000 people in a country may show
-  no dot at all.
+- **Sampling.** At zoom 12 and closer the website shows every dot (1 dot = 100 people); zoomed
+  out it shows a random sample (1 in 10 or fewer). Groups under about 100 people in an area may
+  show no dot.
 - **Placement inside areas** is random among populated 100 m cells of the area the count comes
   from. In modelled countries the areas are 1960s homeland polygons, so local placement there is
   approximate by design.
@@ -62,4 +62,3 @@ items listed here; do report anything that is still wrong in the data despite be
   are not shown separately (open question for the owner).
 - Indians in Myanmar and Kenya use India's national language mix (no cited split found).
 - Post-census migrants are added only for people born in Ukraine, Venezuela and Hong Kong.
-- Full detail (1 dot = 100 people at street level) is not on the website yet (hosting).

@@ -427,7 +427,27 @@ def build(states: set[str], pr: bool = False):
         log.info("USA state %s: %s", st, info)
     out = pd.concat(outs, ignore_index=True)
     pl = pl_all[pl_all.geo.str[:2].isin(states)]
+    out = white_hispanic(out, pl)
     return out, summarise(infos), xw, pl
+
+
+def white_hispanic(out: pd.DataFrame, pl: pd.DataFrame) -> pd.DataFrame:
+    """Hispanic or Latino people who are White alone count as European (owner decision, D-040).
+
+    Per tract, the share of Hispanics who are White alone (P1 White alone minus P2 non-Hispanic
+    White alone, over P2 Hispanic total) is taken out of every Hispanic-origin row and given to
+    the code WHITE_HISPANIC (crosswalk: Spanish). The rest keep their origin (Mexican mestizo …)."""
+    p = pl.set_index("geo")
+    hw = (p["P1_3"] - p["P2_5"]).clip(lower=0)
+    f = (hw / p["P2_2"].where(p["P2_2"] > 0)).clip(0, 1).fillna(0.0)
+    m = out.code.astype(str).str.startswith("HISP|")
+    fr = out.loc[m, "geo"].map(f).fillna(0.0).to_numpy()
+    moved = out.loc[m, ["geo"]].assign(count=out.loc[m, "count"].to_numpy() * fr)
+    out = out.copy()
+    out.loc[m, "count"] = out.loc[m, "count"].to_numpy() * (1 - fr)
+    add = moved.groupby("geo", as_index=False)["count"].sum().assign(code="WHITE_HISPANIC")
+    log.info("USA white Hispanic: %.0f people moved to WHITE_HISPANIC", add["count"].sum())
+    return pd.concat([out, add[add["count"] > 0][["geo", "code", "count"]]], ignore_index=True)
 
 
 def summarise(infos: dict) -> dict:

@@ -66,6 +66,57 @@ def main(out: Path, sample: int = 10, thin: float = 1.25) -> None:
         if f.stat().st_size > 95e6:
             raise SystemExit(f"{f} is over GitHub's 100 MB file limit")
     print(f"{n_all:,} dots (1 in {sample}) -> {out}")
+    full_detail(out)
+
+
+FULL_BANDS = 8      # zoom 12+: every dot (1 = 100 people), in longitude bands of similar size
+
+
+def full_detail(out: Path) -> None:
+    """dots_full_<i>.pmtiles: all dots at zoom 12 (overzoomed beyond), one file per longitude band,
+    each under GitHub's 100 MB file limit. Band edges are population quantiles of longitude."""
+    lons = np.concatenate([pq.read_table(p, columns=["lon"]).column("lon").to_numpy() for p in sorted(DOTS.glob("*.parquet"))])
+    edges = [-180.0] + [float(x) for x in np.quantile(lons, np.linspace(0, 1, FULL_BANDS + 1)[1:-1])] + [180.0]
+    del lons
+    (out / "full_bands.txt").write_text(" ".join(f"{e:.4f}" for e in edges))
+    procs = []
+    for i in range(FULL_BANDS):
+        a, b = edges[i], edges[i + 1]
+        gj = out / f"full_{i}.geojsonl"
+        n = 0
+        with gj.open("w") as f:
+            for p in sorted(DOTS.glob("*.parquet")):
+                t = pq.read_table(p, columns=["lon", "lat", "gid"])
+                lon = t.column("lon").to_numpy()
+                m = (lon >= a) & (lon < b)
+                if not m.any():
+                    continue
+                lat = t.column("lat").to_numpy()[m]; gid = t.column("gid").to_numpy()[m]
+                f.writelines(f'{{"type":"Feature","properties":{{"g":{g}}},"geometry":{{"type":"Point","coordinates":[{x:.5f},{y:.5f}]}}}}\n'
+                             for g, x, y in zip(gid.tolist(), lon[m].tolist(), lat.tolist()))
+                n += int(m.sum())
+        cmd = ["tippecanoe", "-o", str(out / f"dots_full_{i}.pmtiles"), "-l", "dots", "-Z12", "-z12", "-r1", "-T", "g:int",
+               "--no-tile-size-limit", "--no-feature-limit", "--no-tile-stats", "-P", "--force", "--quiet",
+               "-n", f"World Ancestry Dots (full detail {i})", f"--clip-bounding-box={a:.5f},-85,{b:.5f},85", str(gj)]
+        procs.append((subprocess.Popen(cmd), gj, i, n))
+        if len(procs) >= 2:                       # two tippecanoe runs at a time; delete inputs as they finish
+            pr, g2, j, n2 = procs.pop(0)
+            if pr.wait() != 0:
+                raise RuntimeError("tippecanoe failed")
+            g2.unlink()
+            _report(out, j, n2)
+    for pr, g2, j, n2 in procs:
+        if pr.wait() != 0:
+            raise RuntimeError("tippecanoe failed")
+        g2.unlink()
+        _report(out, j, n2)
+
+
+def _report(out: Path, i: int, n: int) -> None:
+    f = out / f"dots_full_{i}.pmtiles"
+    print(f"dots_full_{i}: {n:,} dots, {f.stat().st_size / 1e6:.1f} MB")
+    if f.stat().st_size > 95e6:
+        raise SystemExit(f"{f} is over GitHub's 100 MB file limit: raise FULL_BANDS")
 
 
 if __name__ == "__main__":
