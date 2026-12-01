@@ -185,3 +185,20 @@ not a public release.
 
 At regional zooms one dot is thousands of people, so 1-pixel dots read as empty land. The radius
 interpolates from 1.1 px (z1) to 2.1 px (z7), down to 1.8 px (z10) and up to 3.2 px (z14); the dot-size slider scales all of these.
+
+## D-027 Non-commercial licence (approved by the owner, 2026-12-01)
+
+The published map data (dots, tiles, aggregate counts) will be licensed **CC BY-NC-SA 4.0**.
+Non-commercial is the owner's choice. Share-alike is forced by inputs already used (EPR 2021
+and the SHRUG India boundaries). Every non-commercial input (EPR, SHRUG, IPUMS, DHS, SIDE)
+is therefore compatible. GREG and several national sources state no licence, so they still need
+permission or confirmation before public release (`licence_risk` in each `source.yaml`). The code
+licence is not decided yet.
+
+## D-028 Data-access registrations in the owner's name (approved by the owner, 2026-12-01)
+
+The owner authorised registering with IPUMS International and the DHS Program in their name.
+The research description must say plainly that the output is a public, non-commercial web map of
+randomly placed dots from aggregated counts, and must ask IPUMS to confirm this counts as permitted
+publication of research results. IPUMS-derived countries stay `licence_status: pending` until
+IPUMS confirms.
