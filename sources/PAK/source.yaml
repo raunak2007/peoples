@@ -10,7 +10,7 @@ licence_risk: unknown
 licence_status: ok
 year: 2023
 retrieved: 2026-12-01
-unit_level: "tehsil / taluka / sub-division / sub-tehsil (591 in Table 11), drawn as 434 units: 418 matched tehsils, 10 district-remainder units, 35 whole districts where 2023 tehsils do not match the 2022 boundaries"
+unit_level: "tehsil / taluka / sub-division / sub-tehsil (591 in Table 11), drawn as 384 units: 328 matched tehsils, 7 district-remainder units, 49 whole districts where 2023 tehsils do not match the 2022 polygons"
 mix_level: null
 boundary_vintage: "OCHA COD-AB Pakistan adm3, valid on 2022-09-09 (v01); predates some 2023 tehsil and district changes"
 sample_fraction: null
@@ -20,7 +20,7 @@ known_problems:
   - Only 14 named mother tongues; 'Others' (1.4%) hides Khowar (most of Chitral), Gujari, Pahari/Pothwari, Torwali, Gujarati/Memoni and others, mapped to sas.unspecified (unk.other_unspecified in Balochistan, where 'Others' is largely Hazaragi/Dari).
   - The Punjabi/Saraiki/Hindko boundary is politically contested and self-reported; the 2023 census results were themselves disputed.
   - Mother tongue is a proxy for ethnicity (rule 6): e.g. Urdu speakers (Muhajirs) are a language community; Pashto speakers in Karachi are Pashtun.
-  - 68M people (28%) are drawn at district level (Lahore, Karachi's 7 districts, Quetta, Gujranwala, Muzaffargarh, Bahawalpur and 29 more) because 2023 tehsils could not be matched to 2022 polygons.
+  - 79M people (33%) are drawn at district level or in a district remainder (Lahore, Karachi, Hyderabad, Quetta, Peshawar, Gujranwala and others) because 2023 tehsils could not be matched to the 2022 polygons.
 stale: false
 sources_used:
   - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_kp_districts.xlsx

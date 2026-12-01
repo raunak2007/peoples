@@ -45,3 +45,10 @@
 - Cubans -> `edn.blanco_cub` (majority L1, low); national-origin answers (Americans, Afghans,
   Indians, Pakistanis, Chinese) to the country's unspecified leaves.
 - Leaves wanted: `tms.tatar.mishar`, `tms.tatar.nagaibak`, Andic/Tsezic peoples as L4 under Avar.
+
+## Build memory
+Russia's WorldPop grid is 48,924 x 432,000 cells (it spans the antimeridian), so the
+pipeline's 2,048-row blocks in `load_cells` and `rasterize_labels` allocate ~3.5 GB each; the
+first two builds were OOM-killed while loading cells. The adapter uses `lean_regions.py` (same
+file as sources/CHN; see CHN/NOTES.md) with 256-row blocks, which also writes the cell cache
+that `build_country` then reads. Pipeline fix: make `BLOCK_ROWS` depend on raster width.

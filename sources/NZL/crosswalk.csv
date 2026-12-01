@@ -1,0 +1,23 @@
+source_code,source_label,group_id,share,basis,confidence,note
+VAR_1_158,European,edn.nz_european,0.916104,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_158,European,nwe.british_unspecified,0.036224,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_158,European,edn.white_zaf,0.01446,self_id,medium,South African European; split by national counts
+VAR_1_158,European,nwe.dutch_people,0.009146,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_158,European,edn.australian,0.009041,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_158,European,nwe.european_unspecified,0.015025,self_id,medium,other European groups (remainder of the national European total)
+VAR_1_159,Māori,aun.maori,1.0,self_id,high,
+VAR_1_160,Pacific Peoples,aun.samoan,0.458163,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_160,Pacific Peoples,aun.tongan,0.210351,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_160,Pacific Peoples,aun.cook_islands_maori,0.202507,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_160,Pacific Peoples,aun.niuean,0.07514,self_id,medium,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_160,Pacific Peoples,pma.itaukei,0.053839,self_id,medium,Fijian (Fijian Indian is coded under Asian in NZ)
+VAR_1_161,Asian,sas.indian_unspecified,0.339021,self_id,low,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_161,Asian,eas.han.unspecified,0.32387,self_id,low,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_161,Asian,aun.filipino_unspecified,0.125696,self_id,low,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_161,Asian,eas.korean_people,0.045189,self_id,low,"split by Stats NZ 2023 national level-3 counts (as tabulated in Wikipedia, Demographics of New Zealand)"
+VAR_1_161,Asian,unk.other_unspecified,0.166224,self_id,low,other Asian groups (remainder of the national Asian total); no pan-Asian leaf
+VAR_1_162,Middle Eastern/Latin American/African,unk.other_unspecified,1.0,self_id,low,MELAA spans three L1s; no national split available keyless
+VAR_1_164,New Zealander,edn.new_zealander,1.0,self_id,high,
+VAR_1_165,Other Ethnicity nec,unk.other_unspecified,1.0,self_id,high,
+VAR_1_166,Not Elsewhere Included,unk.no_response,1.0,self_id,high,
+SUPPRESSED,SA2 with all ethnicity cells confidential,unk.no_response,1.0,self_id,low,

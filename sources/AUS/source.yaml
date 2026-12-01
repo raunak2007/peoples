@@ -1,0 +1,32 @@
+tier: "1"
+publisher: Australian Bureau of Statistics
+title: Census of Population and Housing 2021, General Community Profile DataPack (SA1) tables G01 (Indigenous status) and G08 (Ancestry); Cultural diversity data summary 2021 Table 4
+url: https://www.abs.gov.au/census/find-census-data/datapacks
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: Creative Commons Attribution 4.0 International (ABS copyright, https://www.abs.gov.au/website-privacy-copyright-and-disclaimer)
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+unit_level: Statistical Area Level 1 (61,845 units, about 400 people)
+mix_level: state/territory (Table 4) for the split of G08 "Other ancestry"
+boundary_vintage: ASGS Edition 3 SA1 2021 (GDA2020)
+sample_fraction: null
+category_basis: [ancestry, self_id]
+known_problems:
+  - Ancestry allows two responses per person; responses are scaled to persons per SA1 (1/k on average), so shares are response shares, not "% of people reporting".
+  - Indigenous persons come from G01 (self-identified Indigenous status); the rest are spread over G08 ancestries excluding "Australian Aboriginal". Other ancestries reported by Indigenous people (e.g. Australian, English) stay in the non-Indigenous mix, slightly inflating those groups in strongly Indigenous SA1s.
+  - G08 "Other ancestry" (3.5 M responses) is split by the state mix of the ~300 Table 4 ancestries outside the 30 G08 categories; within a state the split is uniform across SA1s.
+  - ABS perturbs small cells; 52,883 persons in "no usual address", migratory and offshore SA1s have no polygon and are dropped.
+  - National-origin answers spanning several L1s (South African, Mauritian, Singaporean, Brazilian, Cuban, Guyanese, Timorese) go to the majority or diaspora-majority leaf with low confidence.
+stale: false
+sources_used:
+  - https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SA1_for_AUS_short-header.zip
+  - https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files/SA1_2021_AUST_SHP_GDA2020.zip
+  - https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/2021/Cultural%20diversity%20data%20summary.xlsx
+sha256:
+  2021_GCP_SA1_for_AUS_short-header.zip: 307ecf390e90285529d14f5ad35f53a0f06bfb0df3d385d786c1c3a73168ab39
+  SA1_2021_AUST_SHP_GDA2020.zip: 177adac8fcc931355318984471e0e6ac76b42d1119acf3c4e3842a7c6f25ed18
+  cultural_diversity_data_summary_2021.xlsx: 6a1931dda67eab02c921547f4638e220f9ded3f341482c033d36dececa9d7094

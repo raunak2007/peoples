@@ -100,6 +100,14 @@ def counts_table(st: pd.DataFrame, xw: pd.DataFrame) -> pd.DataFrame:
     j["ec"] = j.ec.fillna("-")  # municipality with indigenous persons but no etnia row: not declared
     j["share"] = j.share.fillna(1.0)
     j["count"] = j.indigena * j.share
+    # Every sector x municipal etnia would be 7.3M rows (too much memory for the build). Fractions under
+    # one person are randomly rounded to 0 or 1 (seeded, expectation kept), as the dot sampler would do.
+    small = j["count"].to_numpy() < 1.0
+    rng = np.random.default_rng(20221)
+    c = j["count"].to_numpy().copy()
+    c[small] = (rng.random(int(small.sum())) < c[small]).astype(float)
+    j["count"] = c
+    j = j[j["count"] > 0]
     j["source_code"] = "ETNIA|" + j.ec
     long = pd.concat([col[["CD_SETOR", "source_code", "count"]], j[["CD_SETOR", "source_code", "count"]]], ignore_index=True)
     m = long.merge(xw[["source_code", "group_id", "share", "basis", "confidence"]], on="source_code", how="left")

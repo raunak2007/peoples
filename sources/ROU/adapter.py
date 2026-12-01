@@ -7,8 +7,8 @@ county by its representative point (geoBoundaries ROU ADM1) and matched on (coun
 Bucharest's six sectors are merged. Counts are rescaled to the grid per county (D-014).
 
 Suppressed cells ('*', small counts) are filled with the row's unexplained remainder (total minus
-the published cells), split equally between the row's suppressed cells, so every resident appears
-once. 'Informatie nedisponibila' (13%, mostly people enumerated from administrative records) goes to
+the published cells), split between the row's suppressed cells in proportion to the categories'
+national totals, so every resident appears once. 'Informatie nedisponibila' (13%, mostly people enumerated from administrative records) goes to
 unk.no_response.
 """
 from __future__ import annotations
@@ -55,14 +55,15 @@ def read_table() -> tuple[pd.DataFrame, pd.Series]:
     cats = [str(c).strip() for c in rows[3][2:25]]
     out, pops = [], {}
     county = None
+    national = None
     for r in rows[6:]:
         a = r[0]
         if a is None or r[1] is None:
             continue
         if not str(a).startswith(" "):
             county = norm(a)
-            continue
-        if county in ("ROMANIA",):
+            if county == "ROMANIA":
+                national = [int(v) for v in r[2:25]]
             continue
         uid = f"{county}|{norm(a)}"
         total = int(r[1])
@@ -72,8 +73,9 @@ def read_table() -> tuple[pd.DataFrame, pd.Series]:
         rest = total - known
         if rest < 0 or (rest > 0 and not sup):
             raise ValueError(f"{uid}: categories {known} vs total {total}")
+        w = sum(national[i] for i in sup)
         for i in sup:
-            vals[i] = rest / len(sup)
+            vals[i] = rest * national[i] / w
         if uid in pops:
             raise ValueError(f"duplicate unit {uid}")
         pops[uid] = total

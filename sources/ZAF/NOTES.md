@@ -1,0 +1,48 @@
+# South Africa (ZAF)
+
+**What was tried.**
+- DataFirst Census 2011 Community Profiles (SAL) and 10% sample (catalogs 517, 485, 982): download
+  needs a DataFirst login (free registration with a confidentiality declaration). No account here.
+- Stats SA (www.statssa.gov.za) and SuperWEB2 (superweb.statssa.gov.za): Incapsula JavaScript bot wall.
+- Census in brief 2011 via web.archive.org: blocked by the egress policy.
+- census2011.adrianfrith.com: main/sub place marginals behind a GraphQL app; not used.
+- **Used:** Code for South Africa's Wazimap database dump (git history of OpenUpSA/wazimap-za,
+  commit a9c28be, `sql/census/populationgroup.sql` and `language.sql`): Stats SA Census 2011
+  population group and first language for every ward, in two versions — 2011 wards (4,277) and
+  2016 wards (4,392, re-aggregated). The 2016 version matches geoBoundaries ZAF ADM4 (MDB wards).
+
+**Method (MILESTONE_0 R10, without the municipal cross-tab).** Each ward's 5 × 14 table of
+population group × first language is fitted by IPF to the ward's two marginals. Seed
+P(language | group):
+- Black African: national 2011 shares from Stats SA SuperWEB (quoted in Wikipedia): isiZulu 28.1,
+  isiXhosa 19.8, Sepedi 11.2, Setswana 9.7, Sesotho 9.3, Xitsonga 5.5, siSwati 3.1, Tshivenda 2.9,
+  English 2.8, isiNdebele 2.6, Afrikaans 1.5, "other" 3.4 (spread as Other 1.6, Not applicable 1.1,
+  Sign language 0.7).
+- White: Afrikaans 59.1, English 35.0, other 5.9 (Other 3.0, Not applicable 1.5, Sign 0.2, African
+  languages 1.2 in total).
+- Coloured and Indian/Asian: language mix of wards where the group is ≥ 90 % (91 and 4 wards; e.g.
+  Coloured Afrikaans 75.3 %, English 21.3 %).
+- Other: national language distribution.
+A floor of 1e-4 keeps every cell feasible. The 10%-sample municipal cross-tab (the preferred seed)
+needs the DataFirst login; with it, `seed()` could become per-municipality.
+
+**Crosswalk.** Black African × {isiZulu, isiXhosa, Sepedi, Setswana, Sesotho, Xitsonga, siSwati,
+Tshivenda, isiNdebele} → the Bantu leaves (`basis: language`); Black African × other languages →
+`bnt.black_south_african_unspecified`. White × Afrikaans → `edn.afrikaner`; White × English/other
+→ `edn.white_zaf` (coordinator's instruction; `edn.english_south_african` exists and is a one-line
+change). Coloured → `mix.coloured`; Indian or Asian → `sas.south_african_indian`; Other →
+`unk.other_unspecified`.
+
+**Boundaries.** geoBoundaries ZAF ADM4 names wards "<municipality> NNN"; matched on municipality
+name + ward number (7 renamed municipalities mapped by hand, Emalahleni MP/EC separated by
+province). All 41 Madibeng wards are named "Local Municipality of Madibeng 0" and are merged into
+one unit (NW372). 4,352 units, each rescaled to the 2025 grid on its own (wards average 12,000
+people, so no `rescale_group`).
+
+**Check.** National shares from the adapter vs published 2011 (group share × language share):
+Zulu 22.3 vs 22.5; Xhosa 15.6 vs 15.9; Pedi 8.9 vs 9.0; Tswana 7.8 vs 7.8; Sotho 7.4 vs 7.5;
+Tsonga 4.4 vs 4.4; Swazi 2.5 vs 2.5; Venda 2.3 vs 2.3; Ndebele 2.1 vs 2.1; Coloured 8.9 vs 8.9;
+Indian/Asian 2.5 vs 2.5; Afrikaner 5.1 vs 5.2 (59.1 % of 8.9 %). All within 1 pp.
+
+**Limits.** 2011 data (2022 has no public sub-municipal release and a 31 % undercount). Within each
+ward every group has the same spatial pattern.

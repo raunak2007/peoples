@@ -64,7 +64,38 @@
 
 ## Checks
 
-BUILD_CHECKS
+Build 2026-12-01: 14,574,425 dots; grid 1,457.4M (2025) vs census 1,210.9M (2011); 5,960 units
+(7 Lakshadweep islands own no grid cell and hand their counts to a neighbouring island unit);
+`still_unlabelled_pop` 18,193 (national mix). Build time 160 s.
+
+National shares, build (2025 grid) vs adapter output (2011, after R16) vs raw C-16 mother tongue:
+
+| leaf | build | 2011 after R16 | C-16 alone |
+|---|---|---|---|
+| sas.hindi (Hindi + Khari Boli) | 25.83 | 25.53 | 26.62 |
+| sas.bengali | 7.21 | 7.73 | 7.97 |
+| sas.marathi | 6.71 | 6.35 | 6.86 |
+| dsa.telugu | 6.13 | 6.45 | 6.70 |
+| dsa.tamil | 5.18 | 5.63 | 5.69 |
+| sas.bhojpuri | 4.21 | 4.09 | 4.18 |
+| sas.gujarati | 4.16 | 3.96 | 4.56 |
+| sas.urdu | 3.75 | 4.11 | 4.19 |
+| dsa.kannadiga | 3.46 | 3.57 | 3.60 |
+| sas.odia | 2.21 | 2.42 | 2.84 |
+| dsa.bhil | 1.44 | 1.43 | (ST Bhil 1.41) |
+| dsa.gond | 1.19 | 1.11 | (ST Gond 1.10) |
+
+No leaf differs from the source by more than 1 percentage point. The differences have two causes:
+(1) R16 takes 61.6M tribe members pro rata from other mother tongues (Hindi −1.1 pp before
+rescaling; Odia and Gujarati lose most in relative terms because tribes there mostly report the
+regional language); (2) rescaling to the 2025 grid per sub-district changes shares by differential
+growth (south and east lose, Hindi belt, Maharashtra and Rajasthan gain).
+
+Unit ratio grid/census has median 1.15 (2011→2025 growth); 4,089 units are off by more than 15%
+because of that growth, and 247 units (53M census people) have ratios below 0.5 or above 2.5:
+fast-growing urban fringes (Bangalore South 10.7, Faridpur-Durgapur 6.9) and a few polygons that do
+not fit the census unit (Vijayawada Urban 0.01, whose people are drawn in the surrounding rural unit's
+polygon with that unit's mix).
 
 ## Better leaves wanted (not added; existing leaves used)
 

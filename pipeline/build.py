@@ -205,6 +205,31 @@ def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, 
     return c, units, info, lab
 
 
+def fill_rest_with_model(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.Cells) -> tuple[pd.DataFrame, np.ndarray]:
+    """Populated cells no source unit covers (e.g. territory a census did not count) get the
+    Tier 4 model's local composition instead of the national mix."""
+    from .model_tier4 import model_country
+    rest_label = int(c.loc[c.unit_id == "_rest", "label"].iloc[0]) if (c.unit_id == "_rest").any() else int(lab.max())
+    mask = lab == rest_label
+    m = model_country(iso3)
+    mlab = m.labels[mask].astype(np.int64)
+    rest_pop = np.bincount(mlab, weights=cells.pop[mask].astype(np.float64), minlength=len(m.label_units) + 1)
+    lu = m.label_units.set_index("unit_id")
+    mc = m.counts.copy()
+    mc["mlabel"] = mc["unit_id"].map(lu["label"]).astype(np.int64)
+    mc["frac"] = rest_pop[mc["mlabel"]] / lu.loc[mc["unit_id"], "source_pop"].to_numpy()
+    mc = mc[mc["frac"] > 0]
+    base = int(max(lab.max(), c["label"].max())) + 1
+    mc["count"] = mc["count"] * mc["frac"]
+    mc["label"] = base + mc["mlabel"]
+    mc["unit_id"] = "_rest_" + mc["unit_id"]
+    new_lab = lab.copy()
+    new_lab[mask] = (base + mlab).astype(new_lab.dtype)
+    c = pd.concat([c[c.unit_id != "_rest"], mc[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year", "label"]]],
+                  ignore_index=True)
+    return c, new_lab
+
+
 def sample(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.Cells, leaves: pd.DataFrame) -> pd.DataFrame:
     """Counts -> dots (stage 6). Deterministic: identical inputs give identical dots."""
     ckey = np.uint64(_seed(iso3) & 0xFFFFFFFFFFFF)
@@ -268,6 +293,9 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
     lab, ut, info = label_units(iso3, res, cells)
     c, units, rinfo, lab = rescale(iso3, counts, lab, ut, cells)
     info.update(rinfo)
+    if res.labels is None and rinfo.get("rest_pop", 0) > 0.002 * rinfo["grid_pop"]:
+        c, lab = fill_rest_with_model(iso3, c, lab, cells)
+        info["rest_filled_by"] = "tier4_model"
     dots = sample(iso3, c, lab, cells, leaves)
     info["n_dots"] = int(len(dots))
     info["seconds"] = round(time.time() - t0, 1)

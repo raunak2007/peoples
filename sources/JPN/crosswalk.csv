@@ -1,0 +1,196 @@
+source_code,source_label,group_id,share,basis,confidence,note
+2_日本人,Japanese nationals,eas.japanese,1.0,residual,medium,"citizenship residual; includes naturalised citizens (Zainichi Koreans, Chinese), Ainu and Ryukyuans, who are not counted (rule 8)"
+3_日本人・外国人の別「不詳」,Japanese/foreign not stated,unk.unspecified,1.0,citizenship,low,census non-response on nationality (rule 7); the 不詳補完値 reference tables impute these
+101_韓国、朝鮮,South Korea and Chōsen (Korea),eas.korean_people,1.0,citizenship,high,韓国 and 朝鮮 (Zainichi with no confirmed nationality) are Korean by any source
+102_中国,"China (incl. Taiwan, Hong Kong, Macao in the census)",eas.han.unspecified,0.927,citizenship,medium,origin:CHN; group_id is the fallback leaf when no origin build exists
+102_中国,"China (incl. Taiwan, Hong Kong, Macao in the census)",eas.taiwanese,0.073,citizenship,medium,"origin:TWN; Taiwan share 73,256/(930,428+73,256) from ISA end-2025 table 25-12-01-1"
+103_フィリピン,フィリピン,aun.filipino_unspecified,1.0,citizenship,medium,origin:PHL; group_id is the fallback leaf when no origin build exists
+104_タイ,タイ,msea.thai,1.0,citizenship,medium,origin:THA; group_id is the fallback leaf when no origin build exists
+105_インドネシア,インドネシア,aun.indonesian_unspecified,1.0,citizenship,medium,origin:IDN; group_id is the fallback leaf when no origin build exists
+106_ベトナム,ベトナム,msea.viet,1.0,citizenship,medium,origin:VNM; group_id is the fallback leaf when no origin build exists
+107_インド,インド,sas.indian_unspecified,1.0,citizenship,medium,origin:IND; group_id is the fallback leaf when no origin build exists
+108_ネパール,ネパール,sas.nepalese_unspecified,1.0,citizenship,medium,origin:NPL; group_id is the fallback leaf when no origin build exists
+109_カンボジア,カンボジア,msea.khmer,1.0,citizenship,medium,origin:KHM; group_id is the fallback leaf when no origin build exists
+110_スリランカ,スリランカ,sas.sri_lankan_unspecified,1.0,citizenship,medium,origin:LKA; group_id is the fallback leaf when no origin build exists
+111_パキスタン,パキスタン,sas.pakistani_unspecified,1.0,citizenship,medium,origin:PAK; group_id is the fallback leaf when no origin build exists
+112_バングラデシュ,バングラデシュ,sas.bangladeshi_unspecified,1.0,citizenship,medium,origin:BGD; group_id is the fallback leaf when no origin build exists
+113_マレーシア,マレーシア,aun.malay,1.0,citizenship,medium,origin:MYS; group_id is the fallback leaf when no origin build exists
+114_ミャンマー,ミャンマー,tbu.burmese_unspecified,1.0,citizenship,medium,origin:MMR; group_id is the fallback leaf when no origin build exists
+115_モンゴル,モンゴル,tms.mongol.khalkh,1.0,citizenship,medium,origin:MNG; group_id is the fallback leaf when no origin build exists
+116_イギリス,イギリス,nwe.british_unspecified,1.0,citizenship,medium,origin:GBR; group_id is the fallback leaf when no origin build exists
+117_フランス,フランス,nwe.french_people,1.0,citizenship,medium,origin:FRA; group_id is the fallback leaf when no origin build exists
+118_ロシア,ロシア,eeu.russian,1.0,citizenship,medium,origin:RUS; group_id is the fallback leaf when no origin build exists
+119_アメリカ,アメリカ,edn.american,1.0,citizenship,medium,origin:USA; group_id is the fallback leaf when no origin build exists
+120_カナダ,カナダ,edn.canadian,1.0,citizenship,medium,origin:CAN; group_id is the fallback leaf when no origin build exists
+121_ブラジル,ブラジル,mix.pardo_bra,1.0,citizenship,medium,origin:BRA; group_id is the fallback leaf when no origin build exists; Nikkei share from taxonomy/diaspora_overrides.csv (JPN rows)
+122_ペルー,ペルー,mix.mestizo_per,1.0,citizenship,medium,origin:PER; group_id is the fallback leaf when no origin build exists; Nikkei share from taxonomy/diaspora_overrides.csv (JPN rows)
+123_オーストラリア,オーストラリア,edn.australian,1.0,citizenship,medium,origin:AUS; group_id is the fallback leaf when no origin build exists
+124_その他,Other: アゼルバイジャン,unk.foreign_unspecified,0.000599,citizenship,low,origin:AZE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アフガニスタン,unk.foreign_unspecified,0.017892,citizenship,low,origin:AFG; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アラブ首長国連邦,unk.foreign_unspecified,0.000237,citizenship,low,origin:ARE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アルメニア,unk.foreign_unspecified,0.000276,citizenship,low,origin:ARM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: イエメン,unk.foreign_unspecified,0.000836,citizenship,low,origin:YEM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: イスラエル,unk.foreign_unspecified,0.002719,citizenship,low,origin:ISR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: イラク,unk.foreign_unspecified,0.000607,citizenship,low,origin:IRQ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: イラン,unk.foreign_unspecified,0.014002,citizenship,low,origin:IRN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ウズベキスタン,unk.foreign_unspecified,0.019215,citizenship,low,origin:UZB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: オマーン,unk.foreign_unspecified,8.9e-05,citizenship,low,origin:OMN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: カザフスタン,unk.foreign_unspecified,0.002894,citizenship,low,origin:KAZ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: カタール,unk.foreign_unspecified,5.1e-05,citizenship,low,origin:QAT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: キプロス,unk.foreign_unspecified,0.000335,citizenship,low,origin:CYP; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: キルギス,unk.foreign_unspecified,0.002525,citizenship,low,origin:KGZ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: クウェート,unk.foreign_unspecified,0.000136,citizenship,low,origin:KWT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: サウジアラビア,unk.foreign_unspecified,0.000844,citizenship,low,origin:SAU; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ジョージア,unk.foreign_unspecified,0.00037,citizenship,low,origin:GEO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: シリア,unk.foreign_unspecified,0.004186,citizenship,low,origin:SYR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: シンガポール,unk.foreign_unspecified,0.012772,citizenship,low,origin:SGP; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: タジキスタン,unk.foreign_unspecified,0.000992,citizenship,low,origin:TJK; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: トルクメニスタン,unk.foreign_unspecified,0.00035,citizenship,low,origin:TKM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: トルコ,unk.foreign_unspecified,0.022817,citizenship,low,origin:TUR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: バーレーン,unk.foreign_unspecified,5.4e-05,citizenship,low,origin:BHR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: 東ティモール,unk.foreign_unspecified,0.000381,citizenship,low,origin:TLS; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ブータン,unk.foreign_unspecified,0.001521,citizenship,low,origin:BTN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ブルネイ,unk.foreign_unspecified,0.000362,citizenship,low,origin:BRN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モルディブ,unk.foreign_unspecified,0.000257,citizenship,low,origin:MDV; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ヨルダン,unk.foreign_unspecified,0.000731,citizenship,low,origin:JOR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ラオス,unk.foreign_unspecified,0.014091,citizenship,low,origin:LAO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: レバノン,unk.foreign_unspecified,0.000471,citizenship,low,origin:LBN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アンティグア・バーブーダ,unk.foreign_unspecified,3.5e-05,citizenship,low,origin:ATG; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エルサルバドル,unk.foreign_unspecified,0.00065,citizenship,low,origin:SLV; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: キューバ,unk.foreign_unspecified,0.000926,citizenship,low,origin:CUB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: グアテマラ,unk.foreign_unspecified,0.000712,citizenship,low,origin:GTM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: グレナダ,unk.foreign_unspecified,4.3e-05,citizenship,low,origin:GRD; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コスタリカ,unk.foreign_unspecified,0.000864,citizenship,low,origin:CRI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ジャマイカ,unk.foreign_unspecified,0.002867,citizenship,low,origin:JAM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: セントクリストファー・ネービス,unk.foreign_unspecified,9.7e-05,citizenship,low,origin:KNA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: セントビンセント・グレナディーン諸島,unk.foreign_unspecified,2.3e-05,citizenship,low,origin:VCT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: セントルシア,unk.foreign_unspecified,4.7e-05,citizenship,low,origin:LCA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ドミニカ国,unk.foreign_unspecified,8e-06,citizenship,low,origin:DMA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ドミニカ共和国,unk.foreign_unspecified,0.001934,citizenship,low,origin:DOM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: トリニダード・トバゴ,unk.foreign_unspecified,0.000891,citizenship,low,origin:TTO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ニカラグア,unk.foreign_unspecified,0.000362,citizenship,low,origin:NIC; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ハイチ,unk.foreign_unspecified,0.00014,citizenship,low,origin:HTI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: パナマ,unk.foreign_unspecified,0.000432,citizenship,low,origin:PAN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: バハマ,unk.foreign_unspecified,6.2e-05,citizenship,low,origin:BHS; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: バルバドス,unk.foreign_unspecified,0.000124,citizenship,low,origin:BRB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ベリーズ,unk.foreign_unspecified,7.8e-05,citizenship,low,origin:BLZ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ホンジュラス,unk.foreign_unspecified,0.000541,citizenship,low,origin:HND; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: メキシコ,unk.foreign_unspecified,0.013208,citizenship,low,origin:MEX; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アルゼンチン,unk.foreign_unspecified,0.011282,citizenship,low,origin:ARG; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ウルグアイ,unk.foreign_unspecified,0.000475,citizenship,low,origin:URY; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エクアドル,unk.foreign_unspecified,0.001023,citizenship,low,origin:ECU; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ガイアナ,unk.foreign_unspecified,4.3e-05,citizenship,low,origin:GUY; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コロンビア,unk.foreign_unspecified,0.008929,citizenship,low,origin:COL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スリナム,unk.foreign_unspecified,7e-05,citizenship,low,origin:SUR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: チリ,unk.foreign_unspecified,0.004209,citizenship,low,origin:CHL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: パラグアイ,unk.foreign_unspecified,0.007684,citizenship,low,origin:PRY; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ベネズエラ,unk.foreign_unspecified,0.00198,citizenship,low,origin:VEN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ボリビア,unk.foreign_unspecified,0.023051,citizenship,low,origin:BOL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アイスランド,unk.foreign_unspecified,0.000253,citizenship,low,origin:ISL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アイルランド,unk.foreign_unspecified,0.004602,citizenship,low,origin:IRL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アルバニア,unk.foreign_unspecified,0.000296,citizenship,low,origin:ALB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アンドラ,unk.foreign_unspecified,8e-06,citizenship,low,origin:AND; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: イタリア,unk.foreign_unspecified,0.019102,citizenship,low,origin:ITA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ウクライナ,unk.foreign_unspecified,0.013002,citizenship,low,origin:UKR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エストニア,unk.foreign_unspecified,0.000665,citizenship,low,origin:EST; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: オーストリア,unk.foreign_unspecified,0.002447,citizenship,low,origin:AUT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: オランダ,unk.foreign_unspecified,0.005785,citizenship,low,origin:NLD; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ギリシャ,unk.foreign_unspecified,0.001082,citizenship,low,origin:GRC; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: クロアチア,unk.foreign_unspecified,0.000498,citizenship,low,origin:HRV; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コソボ,unk.foreign_unspecified,5.8e-05,citizenship,low,origin:XKX; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: サンマリノ,unk.foreign_unspecified,2.7e-05,citizenship,low,origin:SMR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スイス,unk.foreign_unspecified,0.004474,citizenship,low,origin:CHE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スウェーデン,unk.foreign_unspecified,0.00638,citizenship,low,origin:SWE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スペイン,unk.foreign_unspecified,0.013737,citizenship,low,origin:ESP; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スロバキア,unk.foreign_unspecified,0.001229,citizenship,low,origin:SVK; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スロベニア,unk.foreign_unspecified,0.000451,citizenship,low,origin:SVN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: セルビア,unk.foreign_unspecified,0.000829,citizenship,low,origin:SRB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: チェコ,unk.foreign_unspecified,0.001934,citizenship,low,origin:CZE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: デンマーク,unk.foreign_unspecified,0.002657,citizenship,low,origin:DNK; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ドイツ,unk.foreign_unspecified,0.028396,citizenship,low,origin:DEU; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ノルウェー,unk.foreign_unspecified,0.002011,citizenship,low,origin:NOR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ハンガリー,unk.foreign_unspecified,0.002953,citizenship,low,origin:HUN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: フィンランド,unk.foreign_unspecified,0.003011,citizenship,low,origin:FIN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ブルガリア,unk.foreign_unspecified,0.001556,citizenship,low,origin:BGR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ベラルーシ,unk.foreign_unspecified,0.001447,citizenship,low,origin:BLR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ベルギー,unk.foreign_unspecified,0.004198,citizenship,low,origin:BEL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ポーランド,unk.foreign_unspecified,0.00652,citizenship,low,origin:POL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ボスニア・ヘルツェゴビナ,unk.foreign_unspecified,0.00016,citizenship,low,origin:BIH; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ポルトガル,unk.foreign_unspecified,0.002696,citizenship,low,origin:PRT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: 北マケドニア,unk.foreign_unspecified,0.000187,citizenship,low,origin:MKD; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: マルタ,unk.foreign_unspecified,0.000121,citizenship,low,origin:MLT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モナコ,unk.foreign_unspecified,1.6e-05,citizenship,low,origin:MCO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モルドバ,unk.foreign_unspecified,0.000556,citizenship,low,origin:MDA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モンテネグロ,unk.foreign_unspecified,4.7e-05,citizenship,low,origin:MNE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ラトビア,unk.foreign_unspecified,0.000533,citizenship,low,origin:LVA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: リトアニア,unk.foreign_unspecified,0.001159,citizenship,low,origin:LTU; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: リヒテンシュタイン,unk.foreign_unspecified,5.4e-05,citizenship,low,origin:LIE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ルーマニア,unk.foreign_unspecified,0.007267,citizenship,low,origin:ROU; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ルクセンブルク,unk.foreign_unspecified,0.000257,citizenship,low,origin:LUX; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アルジェリア,unk.foreign_unspecified,0.001066,citizenship,low,origin:DZA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: アンゴラ,unk.foreign_unspecified,0.000284,citizenship,low,origin:AGO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ウガンダ,unk.foreign_unspecified,0.003357,citizenship,low,origin:UGA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エジプト,unk.foreign_unspecified,0.007481,citizenship,low,origin:EGY; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エチオピア,unk.foreign_unspecified,0.002505,citizenship,low,origin:ETH; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エリトリア,unk.foreign_unspecified,0.000191,citizenship,low,origin:ERI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ガーナ,unk.foreign_unspecified,0.010096,citizenship,low,origin:GHA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: カーボベルデ,unk.foreign_unspecified,5.1e-05,citizenship,low,origin:CPV; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ガボン,unk.foreign_unspecified,0.000124,citizenship,low,origin:GAB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: カメルーン,unk.foreign_unspecified,0.004669,citizenship,low,origin:CMR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ガンビア,unk.foreign_unspecified,0.000514,citizenship,low,origin:GMB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ギニア,unk.foreign_unspecified,0.001844,citizenship,low,origin:GIN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ギニアビサウ,unk.foreign_unspecified,2.3e-05,citizenship,low,origin:GNB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ケニア,unk.foreign_unspecified,0.003575,citizenship,low,origin:KEN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コートジボワール,unk.foreign_unspecified,0.000657,citizenship,low,origin:CIV; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コモロ,unk.foreign_unspecified,4e-06,citizenship,low,origin:COM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コンゴ共和国,unk.foreign_unspecified,0.00021,citizenship,low,origin:COG; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: コンゴ民主共和国,unk.foreign_unspecified,0.00221,citizenship,low,origin:COD; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: サントメ・プリンシペ,unk.foreign_unspecified,2.7e-05,citizenship,low,origin:STP; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ザンビア,unk.foreign_unspecified,0.000673,citizenship,low,origin:ZMB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: シエラレオネ,unk.foreign_unspecified,0.000315,citizenship,low,origin:SLE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ジブチ,unk.foreign_unspecified,7e-05,citizenship,low,origin:DJI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ジンバブエ,unk.foreign_unspecified,0.002198,citizenship,low,origin:ZWE; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: スーダン,unk.foreign_unspecified,0.001338,citizenship,low,origin:SDN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: エスワティニ,unk.foreign_unspecified,3.9e-05,citizenship,low,origin:SWZ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: セーシェル,unk.foreign_unspecified,5.4e-05,citizenship,low,origin:SYC; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: 赤道ギニア,unk.foreign_unspecified,1.9e-05,citizenship,low,origin:GNQ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: セネガル,unk.foreign_unspecified,0.003307,citizenship,low,origin:SEN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ソマリア,unk.foreign_unspecified,0.000132,citizenship,low,origin:SOM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: タンザニア,unk.foreign_unspecified,0.001984,citizenship,low,origin:TZA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: チャド,unk.foreign_unspecified,1.9e-05,citizenship,low,origin:TCD; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: 中央アフリカ,unk.foreign_unspecified,4.7e-05,citizenship,low,origin:CAF; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: チュニジア,unk.foreign_unspecified,0.003229,citizenship,low,origin:TUN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: トーゴ,unk.foreign_unspecified,0.000195,citizenship,low,origin:TGO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ナイジェリア,unk.foreign_unspecified,0.014679,citizenship,low,origin:NGA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ナミビア,unk.foreign_unspecified,0.000187,citizenship,low,origin:NAM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ニジェール,unk.foreign_unspecified,7.4e-05,citizenship,low,origin:NER; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ブルキナファソ,unk.foreign_unspecified,0.000572,citizenship,low,origin:BFA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ブルンジ,unk.foreign_unspecified,0.000152,citizenship,low,origin:BDI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ベナン,unk.foreign_unspecified,0.000607,citizenship,low,origin:BEN; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ボツワナ,unk.foreign_unspecified,0.000303,citizenship,low,origin:BWA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: マダガスカル,unk.foreign_unspecified,0.000724,citizenship,low,origin:MDG; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: マラウイ,unk.foreign_unspecified,0.00084,citizenship,low,origin:MWI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: マリ,unk.foreign_unspecified,0.000879,citizenship,low,origin:MLI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: 南アフリカ,unk.foreign_unspecified,0.005762,citizenship,low,origin:ZAF; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: 南スーダン,unk.foreign_unspecified,0.000202,citizenship,low,origin:SSD; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モーリシャス,unk.foreign_unspecified,0.000319,citizenship,low,origin:MUS; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モーリタニア,unk.foreign_unspecified,8.9e-05,citizenship,low,origin:MRT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モザンビーク,unk.foreign_unspecified,0.000599,citizenship,low,origin:MOZ; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: モロッコ,unk.foreign_unspecified,0.002556,citizenship,low,origin:MAR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: リビア,unk.foreign_unspecified,0.00021,citizenship,low,origin:LBY; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: リベリア,unk.foreign_unspecified,0.000486,citizenship,low,origin:LBR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ルワンダ,unk.foreign_unspecified,0.000463,citizenship,low,origin:RWA; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: レソト,unk.foreign_unspecified,0.000109,citizenship,low,origin:LSO; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: キリバス,unk.foreign_unspecified,4.7e-05,citizenship,low,origin:KIR; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: サモア,unk.foreign_unspecified,0.000272,citizenship,low,origin:WSM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ソロモン諸島,unk.foreign_unspecified,0.000156,citizenship,low,origin:SLB; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ツバル,unk.foreign_unspecified,1.2e-05,citizenship,low,origin:TUV; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: トンガ,unk.foreign_unspecified,0.000646,citizenship,low,origin:TON; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ニュージーランド,unk.foreign_unspecified,0.011737,citizenship,low,origin:NZL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: バヌアツ,unk.foreign_unspecified,0.000311,citizenship,low,origin:VUT; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: パプアニューギニア,unk.foreign_unspecified,0.00035,citizenship,low,origin:PNG; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: パラオ,unk.foreign_unspecified,0.000117,citizenship,low,origin:PLW; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: フィジー,unk.foreign_unspecified,0.001117,citizenship,low,origin:FJI; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: マーシャル諸島,unk.foreign_unspecified,4.7e-05,citizenship,low,origin:MHL; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: ミクロネシア,unk.foreign_unspecified,0.000183,citizenship,low,origin:FSM; national share of その他 from census table 55 (mix_level national); group_id is the fallback leaf when no origin build exists
+124_その他,Other: stateless or country not stated,unk.foreign_unspecified,0.554623,citizenship,low,national share of その他 from census table 55

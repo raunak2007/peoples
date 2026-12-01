@@ -420,7 +420,7 @@ def build(states: set[str], pr: bool = False):
         sel = lambda x: x[x.geo.str[:2] == st]
         out, info = allocate(pl, sel(tract_all), sel(county_all), sel(state_all), nation)
         n0 = len(out)
-        out = stochastic_round(out)
+        out = stochastic_round(out, q=5.0)
         info["rows_before_after_rounding"] = [n0, len(out)]
         outs.append(out)
         infos[st] = info

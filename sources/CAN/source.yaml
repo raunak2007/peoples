@@ -1,0 +1,32 @@
+tier: "1"
+publisher: Statistics Canada
+title: Census Profile, 2021 Census of Population (98-401-X2021006), ethnic or cultural origin (characteristics 1698-1948), dissemination areas
+url: https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/download-telecharger.cfm
+mirror_url: https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/V8OZ4R (regional DA files 441550, 441554, 441560, 441561, 441564, 441568); boundaries https://ftp.maps.canada.ca/pub/statcan_statcan/Census_Recensement/dissemination_areas/
+manual_fetch: false
+account_required: false
+licence: Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+unit_level: Dissemination area (57,936 in 2021; 400-700 people)
+mix_level: census division mix for 627 DAs with suppressed origin data
+boundary_vintage: 2016 DA boundaries (NRCan mirror); 2021 DAs with new codes pooled per CSD (see NOTES.md)
+sample_fraction: 0.25
+category_basis: [ancestry]
+known_problems:
+  - www12/www150.statcan.gc.ca return 403 and the geo.statcan.gc.ca query service returned 503/504 ("website unavailable"), so 2021 DA polygons could not be fetched; 2016 DA polygons are used.
+  - 2,927 2021 DAs (3.28 M people) have codes not present in 2016; they are pooled per census subdivision onto the CSD's retired 2016 polygons, or spread over the CSD's DAs by population where none exist (60,618 people); 40,075 people in CSDs with no 2016 DA at all are dropped.
+  - Total responses (multiple origins per person, 25% sample, random rounding to 5) are scaled to the DA's 2021 population; only the 250 most frequent origins are published at DA, with no remainder.
+  - Religious answers (Christian, Hindu, Muslim, Buddhist) go to unk.religious_answer; Sikh and Jatt to Punjabi; Mennonite to German (low).
+  - Incompletely enumerated reserves have no counts and get no dots.
+stale: false
+sha256:
+  territories_da.zip: e3037967dcd9e0a8c069167dabd9a9265faaaa1231cd147deb8622be96a758cd
+  atlantic_da.zip: 2deaeeed034ea9b339504373a50ad8c1da3e3d4c6dc04ac43f66d1ce101fe8ff
+  quebec_da.zip: 53e445e593f189837a11566e9ac6c4aaf9c3ec8a946214598163980c6829c389
+  ontario_da.zip: 5d225076db335196bc44295f99b26f43e14eefd9b97771ae14d07e47b9da6b34
+  prairies_da.zip: af11404129e3fdeabd076e0361bec51cd9ed51c12de8e38d1d77ab74b978329e
+  bc_da.zip: 2875c1a5cd0263f0db66acc99ffa1f317ff0018081c8141e53b8d69095af508c
+  dissemination_areas_en.gdb.zip: 5429112040fbb45d8939d77f0da99892647401374ba436986569bbc0b1b84fba

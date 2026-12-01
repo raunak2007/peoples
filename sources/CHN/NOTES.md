@@ -31,9 +31,12 @@ province. Counties in Hong Kong/Macau/Taiwan are dropped.
 - 入籍 (16,595 naturalised foreigners) -> `unk.foreign_unspecified` (origin not tabulated).
 
 ## Build memory
-The first build was OOM-killed at 9.4 GB RSS (160.6 M populated cells; `model_regions` keeps a
-float64 copy of all cell coordinates while `fill_unlabelled` makes two more). `run()`
-temporarily swaps `Cells.xy` for a float32 version (about 1 m precision; the coordinates
-are only used for the bounding box and the nearest-labelled-cell fill) for the duration of
-the `model_regions` call. A pipeline-level fix (float32 coordinates, or not holding `x, y`
-across the function) would make this unnecessary.
+Two builds were OOM-killed at ~9.4 GB RSS inside `model_regions` (160.6 M populated cells:
+full-length float64 coordinates held across the function, two more copies plus a full-length
+int64 index in `fill_unlabelled`, and `np.unique(return_inverse=True)` on an int64 key).
+`lean_regions.py` is a copy of `model_regions` with the same method and outputs but lean
+bookkeeping (float32 coordinates only for the cells a step needs, stride subsample instead of
+`Generator.choice` for the KD-tree, dense class lookup instead of `np.unique`, 512-row
+raster blocks). Checked on Vietnam against the pipeline version: identical group totals and
+class counts; 13 of 10.4 M cells take a different (equidistant) neighbour in the fill.
+Delete it once the pipeline version is lean enough.

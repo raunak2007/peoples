@@ -1,0 +1,29 @@
+tier: "1"
+publisher: Statistics South Africa (Census 2011), re-aggregated to 2016 wards by Code for South Africa (Wazimap)
+title: Census 2011 population group and first language by ward (Wazimap tables populationgroup and language, geo_version 2016)
+url: https://www.statssa.gov.za/?page_id=3839
+mirror_url: https://github.com/OpenUpSA/wazimap-za (commit a9c28be8c48ea948c98871f48a2a21892caafa39, sql/census/populationgroup.sql and language.sql); boundaries https://www.geoboundaries.org/api/current/gbOpen/ZAF/ADM4/
+manual_fetch: false
+account_required: false
+licence: Stats SA census data, free use with attribution; Wazimap code MIT (data files carry no separate licence); geoBoundaries ZAF ADM4 CC BY 3.0 IGO
+licence_risk: unknown
+licence_status: ok
+year: 2011
+retrieved: 2026-12-01
+unit_level: Ward, 2016 boundaries (4,392 wards, about 12,000 people; Madibeng's 41 wards merged)
+mix_level: national P(first language | population group) seeds the ward IPF
+boundary_vintage: Municipal Demarcation Board wards 2016 (geoBoundaries "2020", OCHA ROSEA)
+sample_fraction: null
+category_basis: [race, language]
+known_problems:
+  - DataFirst (Community Profiles SAL, 10% sample) needs a login; Stats SA and SuperWEB sit behind an Incapsula bot wall; web.archive.org is blocked by the egress policy. Ward marginals from Wazimap are the finest open copy found.
+  - Population group and first language are separate ward marginals; the cross-tab is an IPF estimate (MILESTONE_0 R10) seeded by national distributions, not the municipal 10% sample cross-tab.
+  - 2011 counts (14.6% undercount adjusted); placed on the 2025 population grid per ward.
+  - White English speakers go to edn.white_zaf (coordinator's choice); edn.english_south_african is available as an alternative.
+stale: false
+sha256:
+  wazimap_populationgroup.sql: 2d987a88af92ab8686fa58343485034efa4f85bf0c7fe73ac0543629d5518fe1
+  wazimap_language.sql: 2499745b7e9d9c56bff6a33e2cfb34cd44167c49877df59cf5ce9d369bf61417
+  wazimap_geographies.json: 779b472d7f3d77daf236620caf01f30e6a42e8fd7fdf98df69ba0640a0b32d3f
+  geoBoundaries-ZAF-ADM4.geojson: 853cb43322758e2f9bf564ce5eafc6f7726e50fba05a90ea8ce2ad29b83dd496
+  geoBoundaries-ZAF-ADM1.geojson: f616d51b9cdb38b464cf1fa6144ab68f58c321b515054bcda1940f1b62273685

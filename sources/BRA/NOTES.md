@@ -50,6 +50,9 @@ gpd.GeoDataFrame(pd.concat(parts, ignore_index=True), crs=4326).to_parquet("seto
      `ind.bra_unspecified`.
    - Municipalities with indigenous persons but no etnia rows (144 sectors, 216 people) also go to
      `ind.bra_unspecified`.
+   - Sector × etnia shares below one person are randomly rounded to 0 or 1 (seeded, expectation kept).
+     The full table would have 7.3M rows, and the first build was killed for lack of memory. With the
+     rounding it has 0.4M rows. The national etnia totals are kept in expectation.
 4. **Colours.** branca → `edn.branco_bra`, preta → `afd.afro_brazilian`, parda → `mix.pardo_bra`,
    amarela → `eas.unspecified`.
    - `eas.japanese` would be wrong for many: amarela also includes Chinese and Korean Brazilians, and
