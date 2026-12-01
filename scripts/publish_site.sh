@@ -10,6 +10,7 @@ msg=${1:-"Update site data"}
 BIG='site/*.pmtiles site/dots_*.txt'
 keep=$(mktemp -d)                      # filter-branch rewrites the checkout too: keep the new files aside
 cp -a site index.html .nojekyll "$keep"/
+git checkout -q -- site index.html .nojekyll 2>/dev/null || true   # clean tree for filter-branch
 FILTER_BRANCH_SQUELCH_WARNING=1 git filter-branch -f -q --index-filter "git rm -q --cached --ignore-unmatch $BIG" -- main
 rm -rf .git/refs/original
 git reflog expire --expire=now --all
