@@ -1,0 +1,12 @@
+group_id,share,source,year
+eeu.montenegrin,0.411199,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.serb,0.329312,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.bosniak,0.094536,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+unk.no_response,0.057184,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'; others incl. regional affiliations (2.9%) and undeclared (2.9%) spread to the area's mix",2023
+seu.albanian_people,0.049673,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.russian,0.020563,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.muslim_nationality,0.016295,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.roma,0.009026,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.croat,0.008258,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.yugoslav,0.002617,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023
+eeu.macedonian,0.001337,"MONSTAT, Census 2023, ethnicity, as tabulated in Wikipedia 'Demographics of Montenegro'",2023

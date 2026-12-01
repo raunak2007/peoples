@@ -28,6 +28,9 @@ from .taxonomy import load_groups, macro_groups
 NON_ANSWERS = {"unk.no_response", "unk.refused", "unk.not_asked", "unk.not_enumerated", "unk.unspecified",
                "unk.unclassifiable_response", "unk.other_unspecified", "unk.national_identity_only",
                "unk.religious_answer", "unk.other"}
+# "Black, origin not stated" in the Americas (US: 15M with no write-in) -> the unit's
+# African-descended groups of the Americas (afd.*), else the country's, else African American.
+AMERICAS_BLACK = "afd.unspecified"
 CONTINENT = {"unk.african_unspecified": {"african"},
              "unk.asian_unspecified": {"south_asian", "east_asian", "southeast_asian", "central_asian"},
              "unk.black_unspecified": {"african"}}
@@ -212,7 +215,8 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
     cont = {k: v for k, v in CONTINENT.items() if k in present}
     settlers = {k: v for k, v in settler_rules().items() if k in present}
     arab = ARAB_VAGUE in present
-    moving = (set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
+    am_black = AMERICAS_BLACK in present
+    moving = ({AMERICAS_BLACK} if am_black else set()) | (set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
               | set(settlers) | ({ARAB_VAGUE} if arab else set()))
     if not moving:
         return c, {}
@@ -280,6 +284,14 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
             else:
                 add, rest = _spread(rows[["label", "count"]], empty, origin, leaf)
         info[f"settler:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())
+        new_parts.append(add)
+
+    # 3d. "Black, origin not stated (Americas)"
+    if am_black:
+        rows = by_group[AMERICAS_BLACK]
+        per, nat_s = _shares(c, lambda g: str(g).startswith("afd.") and str(g) != AMERICAS_BLACK)
+        add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else pd.Series({"afd.african_american": 1.0}), "am_black")
+        info["americas_black"] = float(rows["count"].sum() - rest["count"].sum())
         new_parts.append(add)
 
     # 3c. "Arab, origin not stated": the country's Arab immigrants by origin (UN DESA 2024);

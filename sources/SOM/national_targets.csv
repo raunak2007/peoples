@@ -1,0 +1,5 @@
+group_id,share,source,year
+horn.somali,0.85,"CIA World Factbook 2021 archive, Somalia: 'Somali 85%, Bantu and other non-Somali 15% (including 30,000 Arabs)' (https://www.cia.gov/the-world-factbook/about/archives/2021/countries/somalia)",2021
+bnt.somali_bantu,0.1425,"CIA World Factbook 2021 archive, Somalia: 'Somali 85%, Bantu and other non-Somali 15% (including 30,000 Arabs)' (https://www.cia.gov/the-world-factbook/about/archives/2021/countries/somalia); rest of 'Bantu and other non-Somali' (incl. Benadiri, no leaf)",2021
+bnt.bajuni,0.005,"CIA World Factbook 2021 archive, Somalia: 'Somali 85%, Bantu and other non-Somali 15% (including 30,000 Arabs)' (https://www.cia.gov/the-world-factbook/about/archives/2021/countries/somalia); Bajuni ~0.5% of the non-Somali 15% (author allocation; no cited size)",2021
+mena.yemeni,0.0025,"CIA World Factbook 2021 archive, Somalia: 'Somali 85%, Bantu and other non-Somali 15% (including 30,000 Arabs)' (https://www.cia.gov/the-world-factbook/about/archives/2021/countries/somalia); 30,000 Arabs of ~12M (CIA 2021 population) = 0.25%",2021

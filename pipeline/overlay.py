@@ -39,6 +39,7 @@ from .taxonomy import load_groups, macro_groups
 OV = ROOT / "taxonomy" / "overlays"
 URBAN_CELL = 15.0          # people per 100 m cell (1,500 per km²): urban for spreading
 RURAL_WEIGHT = 0.1
+PEOPLE_PER_DOT_MIN = 100
 RADIUS_KM = {"city": 20.0, "metro": 45.0, "admin1": 160.0}
 MAX_UNIT_SHARE = 0.6       # an overlay group may take at most this share of a unit
 
@@ -426,6 +427,10 @@ def second_gen_table() -> dict[str, list[tuple[str, float]]]:
     out: dict[str, list] = {}
     for r in _rows("second_generation.csv"):
         n = _f(r.get("people"))
+        note = (r.get("note") or "").upper()
+        # Rows for checking only: the source already counts the second generation.
+        if "ALREADY_IN_SOURCE" in note or "SAME_AS_SOURCE" in note:
+            continue
         if n and r.get("origin_iso3"):
             out.setdefault(r["iso3"].upper(), []).append((r["origin_iso3"].upper(), n))
     return out
@@ -439,7 +444,16 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     Never lowers a count. New people go where that group already lives (its own distribution
     when present, else where all the listed origins' groups live, else urban cells) and are taken
     from the other groups of the same unit, at most 60% of them. Whole dots, deterministic."""
-    rows = second_gen_table().get(iso3)
+    rows = list(second_gen_table().get(iso3, []))
+    # Census countries also get everyone who arrived after the census: each origin is at least
+    # its UN DESA 2024 migrant stock (Venezuelans in Colombia, Ukrainians in Poland …).
+    if (ROOT / "sources" / iso3 / "adapter.py").exists():
+        from .migrants import stock
+        have_o = {o: n for o, n in rows}
+        for o, n in (stock().get(iso3) or {}).items():
+            if n >= PEOPLE_PER_DOT_MIN and n > have_o.get(o, 0):
+                have_o[o] = n
+        rows = list(have_o.items())
     if not rows:
         return c
     from .origin import origin_mix

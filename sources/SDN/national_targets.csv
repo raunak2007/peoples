@@ -1,0 +1,19 @@
+group_id,share,source,year
+mena.sudanese_arab,0.697,"CIA World Factbook, Sudan, ethnic groups: 'Sudanese Arab (approximately 70%), Fur, Beja, Nuba, Ingessana, Uduk, Fallata, Masalit, Dajo, Gimir, Tunjur, Berti' (https://www.cia.gov/the-world-factbook/countries/sudan/); no census ethnic table since 1956 (Rashaida shown separately)",2021
+horn.beja,0.09,"EPR Core 2021 group size for Sudan (Vogt et al. 2015, ETH Zurich), used for groups the CIA names without a share: Beja 0.09 (audit 3 range 0.06-0.09)",2021
+nsa.nuba,0.07,"EPR Core 2021 group size for Sudan (Vogt et al. 2015, ETH Zurich), used for groups the CIA names without a share: Nuba 0.07",2021
+nsa.fur,0.03,"EPR Core 2021 group size for Sudan (Vogt et al. 2015, ETH Zurich), used for groups the CIA names without a share: Fur 0.03",2021
+unk.foreign_unspecified,0.025,"UN DESA International Migrant Stock 2024: 2.30M foreign-born in Sudan (4.5%; South Sudan 1.51M, Eritrea 0.38M); halved for 2023-26 war displacement and returns (LOW CONFIDENCE); filled from UN migrant data",2021
+mena.nubian,0.02,"Language proxy: Nobiin and Andaandi (Dongolawi) speakers in Sudan ~1M (Ethnologue, https://www.ethnologue.com/language/fia/ , /dgl/), ~2% (audit 3 item 3)",2021
+nsa.masalit,0.015,"EPR Core 2021 group size for Sudan (Vogt et al. 2015, ETH Zurich), used for groups the CIA names without a share: Masalit 0.015",2021
+waf.fula,0.01,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+waf.hausa,0.01,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+nsa.berti,0.008,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+nsa.zaghawa,0.005,"EPR Core 2021 group size for Sudan (Vogt et al. 2015, ETH Zurich), used for groups the CIA names without a share: Zaghawa 0.005",2021
+nsa.daju,0.005,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+nsa.tama,0.004,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+mena.rashaida,0.003,"EPR Core 2021 group size for Sudan (Vogt et al. 2015, ETH Zurich), used for groups the CIA names without a share: Rashaida 0.003",2021
+nsa.ingessana,0.003,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+nsa.maba,0.002,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+nsa.other_central_sudanic,0.002,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021
+nsa.uduk,0.001,LOW CONFIDENCE author allocation of the residual ~7% to smaller groups the CIA names (no cited size),2021

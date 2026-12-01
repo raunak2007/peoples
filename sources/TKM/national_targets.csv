@@ -1,0 +1,11 @@
+group_id,share,source,year
+tms.turkmen,0.867245,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+tms.uzbek,0.09103,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+eeu.russian,0.016216,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+iac.baloch,0.012398,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+unk.no_response,0.003998,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media); 'others' spread to the area's mix",2022
+iac.azerbaijani,0.003765,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+iac.armenian_people,0.002084,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+tms.kazakh,0.001675,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+tms.tatar.unspecified,0.001225,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022
+eeu.ukrainian,0.000364,"State Committee of Turkmenistan on Statistics, Census 2022 (stat.gov.tm), as tabulated in Wikipedia 'Demographics of Turkmenistan' (census quality disputed by independent media)",2022

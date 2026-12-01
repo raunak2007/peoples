@@ -1,0 +1,11 @@
+group_id,share,source,year
+sas.sinhalese,0.749043,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf)",2012
+dsa.sri_lankan_tamil,0.111542,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf)",2012
+dsa.sri_lankan_moor,0.09184,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf)",2012
+dsa.malaiyaha_tamil,0.041373,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf); Indian Tamil",2012
+aun.malay,0.001974,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf); Sri Lankan Malay",2012
+mix.burgher,0.00182,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf)",2012
+unk.no_response,0.001786,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf); rest of 'other' (total 20,359,439) spread to the area's mix",2012
+dsa.sri_lankan_chetty,0.000298,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf)",2012
+dsa.vedda,0.0002,Vedda not counted separately in 2012 (inside 'other'); a few thousand; 0.02% (audit 3 item 33),2012
+dsa.bharatha,0.000124,"Department of Census and Statistics Sri Lanka, Census of Population and Housing 2012, population by ethnicity (Statistical Abstract table 2.11, https://www.statistics.gov.lk/abstract2024/CHAP2/2.11.pdf)",2012

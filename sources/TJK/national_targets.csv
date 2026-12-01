@@ -1,0 +1,10 @@
+group_id,share,source,year
+iac.tajik,0.841002,"Agency on Statistics under the President of Tajikistan, Population and Housing Census 2020 (Rizoev 2020, 'Dissemination of the ... Census Data 2020'), as tabulated in Wikipedia 'Demographics of Tajikistan'; Pamiris are counted as Tajiks; 2% moved to iac.pamiri",2020
+tms.uzbek,0.112996,"Agency on Statistics under the President of Tajikistan, Population and Housing Census 2020 (Rizoev 2020, 'Dissemination of the ... Census Data 2020'), as tabulated in Wikipedia 'Demographics of Tajikistan'",2020
+iac.pamiri,0.02,"Pamiris are inside census 'Tajik'; ~2% (approx. GBAO population share), audit 3 item 7; low confidence",2020
+unk.no_response,0.015584,"Agency on Statistics under the President of Tajikistan, Population and Housing Census 2020 (Rizoev 2020, 'Dissemination of the ... Census Data 2020'), as tabulated in Wikipedia 'Demographics of Tajikistan'; rest of 'other' (Lakai, Kungrat and others) spread to the area's mix",2020
+tms.kyrgyz,0.003997,"Agency on Statistics under the President of Tajikistan, Population and Housing Census 2020 (Rizoev 2020, 'Dissemination of the ... Census Data 2020'), as tabulated in Wikipedia 'Demographics of Tajikistan'",2020
+eeu.russian,0.003003,"Agency on Statistics under the President of Tajikistan, Population and Housing Census 2020 (Rizoev 2020, 'Dissemination of the ... Census Data 2020'), as tabulated in Wikipedia 'Demographics of Tajikistan'",2020
+tms.turkmen,0.002006,"Census 2010 shares of total (Turkmen 15,171, Tatars 6,495, Arabs 4,184 of 7,564,502) applied to 2020 'other'",2020
+tms.tatar.unspecified,0.000859,"Census 2010 shares of total (Turkmen 15,171, Tatars 6,495, Arabs 4,184 of 7,564,502) applied to 2020 'other'",2020
+mena.central_asian_arab,0.000553,"Census 2010 shares of total (Turkmen 15,171, Tatars 6,495, Arabs 4,184 of 7,564,502) applied to 2020 'other'",2020

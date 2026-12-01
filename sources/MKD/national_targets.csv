@@ -1,0 +1,13 @@
+group_id,share,source,year
+eeu.macedonian,0.584359,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+seu.albanian_people,0.242958,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+unk.no_response,0.078027,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'; persons enumerated from administrative sources (132,260, 7.2%), not declared, regional and other (total 1,836,713) spread to the area's mix",2021
+iac.turkish,0.038635,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.roma,0.02528,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.serb,0.012984,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.bosniak,0.008734,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.aromanian,0.004744,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.bulgarian,0.001908,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.croat,0.001168,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.muslim_nationality,0.000646,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
+eeu.montenegrin,0.000557,"State Statistical Office of North Macedonia, Census 2021, ethnic affiliation, as tabulated in Wikipedia 'Demographics of North Macedonia'",2021
