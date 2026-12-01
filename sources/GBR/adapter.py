@@ -47,6 +47,38 @@ TS022_BLOCKS = ["Black, Black British, Black Welsh of African background", "Blac
                 "Asian, Asian British or Asian Welsh", "Mixed or Multiple ethnic groups", "White", "Other ethnic group"]
 
 
+WHITE_BRITISH = "White: English, Welsh, Scottish, Northern Irish or British"
+# TS027 national identity columns, by position after the total: British only, English only,
+# English and British, Welsh only, Welsh and British, other UK combination, Scottish only,
+# Scottish and British, Northern Irish only, Northern Irish and British, Cornish only,
+# Cornish and British, other UK combination.
+IDENTITY_TO_GROUP = ["HOME", "nwe.english", "nwe.english", "nwe.welsh", "nwe.welsh", "HOME",
+                     "nwe.scottish", "nwe.scottish", "nwe.british_unspecified", "nwe.british_unspecified",
+                     "nwe.cornish", "nwe.cornish", "HOME"]
+
+
+def split_white_british(wb: pd.DataFrame) -> pd.DataFrame:
+    ni = pd.read_csv(RAW / "ts027" / "census2021-ts027-oa.csv", header=None, skiprows=1)
+    ids = ni.iloc[:, 2].astype(str)
+    uk = ni.iloc[:, 4:4 + len(IDENTITY_TO_GROUP)].to_numpy(dtype=float)   # col 3 is the total
+    home = np.where(ids.str.startswith("W"), "nwe.welsh", "nwe.english")
+    rows = []
+    for j, g in enumerate(IDENTITY_TO_GROUP):
+        rows.append(pd.DataFrame({"oa": ids, "group_id": np.where(g == "HOME", home, g), "w": uk[:, j]}))
+    shares = pd.concat(rows, ignore_index=True).groupby(["oa", "group_id"], as_index=False)["w"].sum()
+    shares["w"] = shares["w"] / shares.groupby("oa")["w"].transform("sum")
+    shares = shares[shares["w"] > 0]
+    out = wb.merge(shares, on="oa", how="left")
+    # An output area with no UK-identity answers keeps its home nation.
+    nohit = out["group_id"].isna()
+    out.loc[nohit, "group_id"] = np.where(out.loc[nohit, "oa"].str.startswith("W"), "nwe.welsh", "nwe.english")
+    out.loc[nohit, "w"] = 1.0
+    out["count"] = out["n"] * out["w"]
+    out["basis"] = "self_id"
+    out["confidence"] = "medium"
+    return out[["oa", "group_id", "count", "basis", "confidence"]]
+
+
 def crosswalk() -> pd.DataFrame:
     return pd.read_csv(HERE / "crosswalk.csv", dtype=str, keep_default_na=False).assign(share=lambda d: d.share.astype(float))
 
@@ -99,6 +131,12 @@ def england_wales(xw: pd.DataFrame) -> tuple[gpd.GeoDataFrame, pd.DataFrame]:
     long = long[long.n > 0].rename(columns={"geography code": "oa"})
     lk = pd.read_parquet(RAW / "oa21_lookup.parquet")[["OA21CD", "MSOA21CD", "LAD22CD"]].rename(columns={"OA21CD": "oa", "MSOA21CD": "msoa", "LAD22CD": "lad"})
     long = long.merge(lk, on="oa", how="left")
+    # White British is one census category ("English, Welsh, Scottish, Northern Irish or British").
+    # It is split by the output area's national identity (TS027), with "British only" and other
+    # UK combinations assigned to the home nation (England -> English, Wales -> Welsh); D-032.
+    wb_mask = long.cat == WHITE_BRITISH
+    wb_rows = split_white_british(long[wb_mask][["oa", "n"]])
+    long = long[~wb_mask]
 
     msoa = ts022_long(RAW / "ts022" / "census2021-ts022-msoa.csv")
     ltla = ts022_long(RAW / "ts022" / "census2021-ts022-ltla.csv")
@@ -135,6 +173,7 @@ def england_wales(xw: pd.DataFrame) -> tuple[gpd.GeoDataFrame, pd.DataFrame]:
         j = sub.merge(mm2, on=["geo", "cat"])
         j["count"] = j.n * j.w
         parts.append(j[["oa", "group_id", "count", "basis", "confidence"]].astype({"group_id": str, "basis": str, "confidence": str}))
+    parts.append(wb_rows)
     counts = pd.concat(parts, ignore_index=True).groupby(["oa", "group_id"], as_index=False).agg(
         count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
     counts = counts.rename(columns={"oa": "unit_id"})

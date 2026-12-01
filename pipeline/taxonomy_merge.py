@@ -41,6 +41,12 @@ def normalise(n: dict) -> dict:
     return out
 
 
+def _l1_of(nodes: dict, nid: str | None) -> str | None:
+    while nid is not None and nodes.get(nid, {}).get("parent"):
+        nid = nodes[nid]["parent"]
+    return nid
+
+
 def check(files: list[Path]) -> tuple[list[dict], list[str], list[str]]:
     raw, tax = load_groups()
     existing = {n["id"]: n for n in raw}
@@ -90,8 +96,8 @@ def check(files: list[Path]) -> tuple[list[dict], list[str], list[str]]:
             errors.append(f"{f.name}:{nid}: parent {n['parent']!r} not found")
         elif p["level"] != n["level"] - 1:
             errors.append(f"{f.name}:{nid}: level {n['level']} under level-{p['level']} parent {n['parent']}")
-        if nid.split(".")[0] != (n["parent"] or "").split(".")[0]:
-            errors.append(f"{f.name}:{nid}: id prefix differs from parent's L1")
+        if p is not None and nid.split(".")[0] != _l1_of(allnodes, n["parent"]):
+            errors.append(f"{f.name}:{nid}: id prefix should be its family's L1 id ({_l1_of(allnodes, n['parent'])})")
     return [v[0] for v in staged.values()], errors, skipped
 
 

@@ -1,0 +1,73 @@
+# Nodes removed from the tree. Their ids and gids are never reused (brief section 4).
+- id: edn
+  gid: 4
+  name: European-descended new nations
+  level: 1
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: afd
+  gid: 21
+  name: African diaspora of the Americas
+  level: 1
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: edn.north_america
+  gid: 121
+  name: North American
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: edn.latin_america
+  gid: 122
+  name: Latin American white
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: edn.oceania
+  gid: 123
+  name: Australian and New Zealander
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: edn.africa
+  gid: 124
+  name: African settler-descended
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: afd.north_america
+  gid: 230
+  name: African American and Black Canadian
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: afd.caribbean
+  gid: 231
+  name: Afro-Caribbean
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: afd.latin_america
+  gid: 232
+  name: Afro-Latin American
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: afd.creole_maroon
+  gid: 233
+  name: Garifuna, Maroon and Atlantic return
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: edn.nfs
+  gid: 243
+  name: European-descended new nations, not further specified
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'
+- id: afd.nfs
+  gid: 260
+  name: African diaspora of the Americas, not further specified
+  level: 2
+  retired: '2026-12-01'
+  reason: 'D-031: family dissolved into European / West African clusters'

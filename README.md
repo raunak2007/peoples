@@ -9,7 +9,7 @@ in `DECISIONS.md`, and the current state is in `docs/STATUS.md`.
 
 | Path | What |
 |---|---|
-| `taxonomy/groups.yaml` | The group tree: 23 L1 descent groups → 162 clusters → ~2,100 groups → sub-groups. Frozen integer `gid`s. |
+| `taxonomy/groups.yaml` | The group tree: 21 L1 descent families → 158 clusters → ~2,100 groups → sub-groups. Frozen integer `gid`s. |
 | `taxonomy/colours.yaml` | L1 palette (OKLCH) and the neighbour pairs the colour check enforces |
 | `taxonomy/seed/` | GREG and EPR crosswalks for the Tier 4 world model |
 | `taxonomy/diaspora_overrides.csv` | Cited corrections for selective / co-ethnic emigration |

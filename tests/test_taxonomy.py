@@ -19,9 +19,9 @@ def test_repository_taxonomy_is_valid(loaded):
     assert taxonomy.validate_taxonomy(raw, colours) == []
 
 
-def test_23_top_level_groups(loaded):
+def test_21_top_level_groups(loaded):  # 23 in the brief; 2 dissolved by D-031
     _, tax, _ = loaded
-    assert sum(1 for n in tax.nodes.values() if n.level == 1) == 23
+    assert sum(1 for n in tax.nodes.values() if n.level == 1) == 21
 
 
 def test_every_l1_has_an_l2(loaded):
@@ -73,7 +73,7 @@ def test_crosswalk_validation(tmp_path, loaded):
     good = tmp_path / "good.csv"
     good.write_text(textwrap.dedent("""\
         source_code,source_label,group_id,share,basis,confidence,note
-        01,"White and Black Caribbean",afd.caribbean,0.5,self_id,medium,split of a mixed category
+        01,"White and Black Caribbean",afd.afro_caribbean,0.5,self_id,medium,split of a mixed category
         01,"White and Black Caribbean",nwe.britain_ireland,0.5,self_id,medium,split of a mixed category
         02,Indian,sas.northwest,1,self_id,high,
         """))
@@ -82,7 +82,7 @@ def test_crosswalk_validation(tmp_path, loaded):
     bad = tmp_path / "bad.csv"
     bad.write_text(textwrap.dedent("""\
         source_code,source_label,group_id,share,basis,confidence,note
-        01,X,afd.caribbean,0.5,self_id,medium,
+        01,X,afd.afro_caribbean,0.5,self_id,medium,
         02,Y,nope.nothing,1,vibes,certain,
         """))
     errs = taxonomy.validate_crosswalk(bad, tax)

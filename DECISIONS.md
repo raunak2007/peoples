@@ -234,3 +234,30 @@ IPUMS International: registered and email-verified on 2026-12-01, with the appro
 description. The institution is IPUMS's standard "Personal/Non-Professional Use" entry, and the title
 is "Independent researcher". Status: pending IPUMS approval. The description asks IPUMS whether
 a public web map of aggregated, randomly placed dots is permitted.
+
+## D-031 Diasporas sit with the family they descend from (approved by the owner, 2026-12-01)
+
+The owner found the two new-world families unintuitive, so both are dissolved. There are now 21 L1s.
+The ids `edn`, `afd` and their L2s are retired (`taxonomy/retired.yaml`).
+
+- **European-descended new nations → European families.**
+  - Afrikaner goes under Dutch. English-speaking white South Africans, Falkland Islanders and Newfoundlanders go under Britain and Ireland.
+  - French Canadians, Québécois, Acadians, Cajuns, Franco-Ontarians, Caldoches and Franco-Mauritians go under French. Pennsylvania Dutch go under German.
+  - "American", "Canadian", "Australian", "New Zealand European" and every "White, no origin reported" group outside Latin America go in a new L2, *European diaspora, origin not stated*, under Northern and Western European.
+  - Latin American white / blanco / branco groups and Argentines go in a new L2, *Latin American of European descent*, under Southern European.
+- **African diaspora of the Americas → West African**, as four L2s keeping the old clusters: African American and Black Canadian, Afro-Caribbean, Afro-Latin American, and Creole, Maroon and Atlantic return. West African is used because the transatlantic trade drew mostly on West and West-Central Africa. Bantu-speaking Central Africa (Kongo, Angola) is also a large share of that ancestry, especially in Brazil, so this placement is a simplification.
+- **Ids are not renamed:** moved groups keep their original ids (rule: ids are never renamed), so an id's prefix no longer always names its family. Only new nodes must use their family's prefix.
+- **Rebuild:** dots store the leaf gid, so the restructure needs only `python -m pipeline.relabel` and re-tiling, not country rebuilds.
+
+## D-032 England and Wales: White British split by national identity (approved by the owner, 2026-12-01)
+
+Previously the census category "White: English, Welsh, Scottish, Northern Irish or British" all went to *British, unspecified*. The "English" group therefore held mainly English Americans and almost none of England.
+
+Now each output area's White British count is split by that area's national-identity answers (TS027):
+
+- English (English only, English and British) → English.
+- Welsh → Welsh, Scottish → Scottish, Cornish → Cornish.
+- Northern Irish in Great Britain → British, unspecified.
+- "British only" and other UK combinations → the home nation of the output area (English in England, Welsh in Wales).
+
+The "British only → home nation" step goes beyond what rule 8 strictly allows: no count says these people are English rather than British. It was made at the owner's request because, within one nation, it matches common usage. It is marked `confidence: medium`. Scotland is unchanged: White Scottish → Scottish, Other White British → British, unspecified.

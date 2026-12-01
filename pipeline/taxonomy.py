@@ -111,9 +111,17 @@ def validate_taxonomy(raw: list[dict], colours: dict | None = None) -> list[str]
         else:
             if cur["level"] != 1:
                 errors.append(f"{r['id']}: chain ends at non-L1 node {cur['id']}")
-            elif r["level"] > 1 and r["id"].split(".")[0] != cur["id"]:
-                errors.append(f"{r['id']}: id prefix does not match its L1 {cur['id']}")
+            # Ids are stable and never renamed (brief section 4), so a node moved to another
+            # family keeps its old prefix (D-031); new nodes still get their family's prefix
+            # (enforced in pipeline.taxonomy_merge).
 
+    retired_file = ROOT / "taxonomy" / "retired.yaml"
+    if retired_file.exists():
+        for r in yaml.safe_load(retired_file.read_text()) or []:
+            if r["id"] in by_id:
+                errors.append(f"retired id {r['id']} is in use again")
+            if r["gid"] in {n["gid"] for n in raw}:
+                errors.append(f"retired gid {r['gid']} ({r['id']}) is in use again")
     if colours is not None:
         l1 = {r["id"] for r in raw if r["level"] == 1}
         missing = l1 - set(colours.get("l1", {}))

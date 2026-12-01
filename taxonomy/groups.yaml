@@ -42,20 +42,6 @@
     glottolog: null
     epr: null
   notes: ''
-- id: edn
-  gid: 4
-  name: European-descended new nations
-  level: 1
-  parent: null
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: Groups formed by European settlement after ~1500, and people reporting a new-nation identity (American, Canadian,
-    Australian) or 'white' with no origin.
 - id: mena
   gid: 5
   name: Middle Eastern and North African
@@ -254,19 +240,6 @@
 - id: ind
   gid: 20
   name: Indigenous American
-  level: 1
-  parent: null
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: ''
-- id: afd
-  gid: 21
-  name: African diaspora of the Americas
   level: 1
   parent: null
   endonym: null
@@ -568,59 +541,6 @@
     epr: null
   notes: 'Examples: Roma, Sinti, Kale, Romanichal; Dom and Lom. CONTESTED: Dom (Middle East) and Lom (Caucasus) share Romani
     descent but live outside Europe.'
-- id: edn.north_america
-  gid: 121
-  name: North American
-  level: 2
-  parent: edn
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: American, Canadian, white unspecified (US, Canada); Québécois, Acadian, Cajun. CONTESTED: Québécois, Acadian
-    and Cajun placed here as colonial-era formations rather than under French.'
-- id: edn.latin_america
-  gid: 122
-  name: Latin American white
-  level: 2
-  parent: edn
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Branco (Brazil), blanco/white unspecified per country, Criollo.'
-- id: edn.oceania
-  gid: 123
-  name: Australian and New Zealander
-  level: 2
-  parent: edn
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Australian, New Zealander, New Zealand European / Pākehā.'
-- id: edn.africa
-  gid: 124
-  name: African settler-descended
-  level: 2
-  parent: edn
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Afrikaner, white South African unspecified, white Zimbabwean, white Namibian.'
 - id: mena.arab_mashriq
   gid: 125
   name: Levantine and Iraqi Arab
@@ -2029,60 +1949,6 @@
     glottolog: null
     epr: null
   notes: 'Examples: Guaraní, Wichí, Qom, Mapuche, Tehuelche.'
-- id: afd.north_america
-  gid: 230
-  name: African American and Black Canadian
-  level: 2
-  parent: afd
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: African American, Black Canadian unspecified.'
-- id: afd.caribbean
-  gid: 231
-  name: Afro-Caribbean
-  level: 2
-  parent: afd
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Jamaican, Haitian, Trinidadian, Barbadian, Bahamian, Afro-Cuban, Afro-Dominican.'
-- id: afd.latin_america
-  gid: 232
-  name: Afro-Latin American
-  level: 2
-  parent: afd
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Afro-Brazilian (preto), Afro-Colombian, Raizal, Palenquero, Afro-Ecuadorian, Afro-Peruvian, Afro-Mexican.
-    Quilombola treated as a tag, not a leaf, because Brazil counts it across colour categories (rule 3).'
-- id: afd.creole_maroon
-  gid: 233
-  name: Garifuna, Maroon and Atlantic return
-  level: 2
-  parent: afd
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Garifuna, Ndyuka, Saramaka, Belizean Kriol, Americo-Liberian, Krio. CONTESTED: Americo-Liberians and Sierra
-    Leone Krio placed with the African diaspora of the Americas by descent, although they live in Africa.'
 - id: mix.latin_america
   gid: 234
   name: Latin American mestizo and pardo
@@ -2196,20 +2062,6 @@
   name: Eastern European, not further specified
   level: 2
   parent: eeu
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
-    groups below the leaf threshold.'
-- id: edn.nfs
-  gid: 243
-  name: European-descended new nations, not further specified
-  level: 2
-  parent: edn
   endonym: null
   alt_names: []
   tags: []
@@ -2434,20 +2286,6 @@
   name: Indigenous American, not further specified
   level: 2
   parent: ind
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
-    groups below the leaf threshold.'
-- id: afd.nfs
-  gid: 260
-  name: African diaspora of the Americas, not further specified
-  level: 2
-  parent: afd
   endonym: null
   alt_names: []
   tags: []
@@ -25932,7 +25770,7 @@
   gid: 2466
   name: American
   level: 3
-  parent: edn.north_america
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - US American
@@ -25944,12 +25782,12 @@
     glottolog: null
     epr: null
   notes: Self-reported 'American' ancestry (ACS, Canadian census). Kept as a leaf per brief section 5; not redistributed to
-    European groups.
+    European groups. Moved from edn.north_america to nwe.diaspora (D-031).
 - id: edn.white_usa
   gid: 2467
   name: White, no origin reported (United States)
   level: 3
-  parent: edn.north_america
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White alone, no ancestry reported
@@ -25961,11 +25799,12 @@
     glottolog: null
     epr: null
   notes: US respondents who report race White but no specific ancestry, or a generic 'European'/'White' ancestry (rule 7 residual).
+    Moved from edn.north_america to nwe.diaspora (D-031).
 - id: edn.canadian
   gid: 2468
   name: Canadian
   level: 3
-  parent: edn.north_america
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - Canadien
@@ -25976,12 +25815,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Ethnic origin 'Canadian' (Canadian census). GREG 'English Canadians' maps here.
+  notes: Ethnic origin 'Canadian' (Canadian census). GREG 'English Canadians' maps here. Moved from edn.north_america to nwe.diaspora
+    (D-031).
 - id: edn.white_can
   gid: 2469
   name: White, no origin reported (Canada)
   level: 3
-  parent: edn.north_america
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White (population group, Canada)
@@ -25991,12 +25831,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Canada's 'White' population group or 'European, n.o.s.' origin with no specific origin.
+  notes: Canada's 'White' population group or 'European, n.o.s.' origin with no specific origin. Moved from edn.north_america
+    to nwe.diaspora (D-031).
 - id: edn.french_canadian
   gid: 2470
   name: French Canadian
   level: 3
-  parent: edn.north_america
+  parent: nwe.french
   endonym: Canadien français
   alt_names:
   - Canadien français
@@ -26008,12 +25849,12 @@
     glottolog: null
     epr: null
   notes: 'CONTESTED (groups.yaml): colonial-era formation placed here rather than under French. Ethnic origin ''French Canadian''
-    in Canada and ancestry ''French Canadian'' in the US ACS.'
+    in Canada and ancestry ''French Canadian'' in the US ACS. Moved from edn.north_america to nwe.french (D-031).'
 - id: edn.quebecois
   gid: 2471
   name: Québécois
   level: 3
-  parent: edn.north_america
+  parent: nwe.french
   endonym: Québécois
   alt_names:
   - Quebecois
@@ -26023,12 +25864,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'CONTESTED (groups.yaml): placed here rather than under French. Ethnic origin ''Québécois'' in the Canadian census.'
+  notes: 'CONTESTED (groups.yaml): placed here rather than under French. Ethnic origin ''Québécois'' in the Canadian census.
+    Moved from edn.north_america to nwe.french (D-031).'
 - id: edn.acadian
   gid: 2472
   name: Acadian
   level: 3
-  parent: edn.north_america
+  parent: nwe.french
   endonym: Acadien
   alt_names:
   - Acadien
@@ -26038,12 +25880,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: CONTESTED (groups.yaml). Ethnic origin 'Acadian' (Canada) and ACS ancestry.
+  notes: CONTESTED (groups.yaml). Ethnic origin 'Acadian' (Canada) and ACS ancestry. Moved from edn.north_america to nwe.french
+    (D-031).
 - id: edn.cajun
   gid: 2473
   name: Cajun
   level: 3
-  parent: edn.north_america
+  parent: nwe.french
   endonym: Cadien
   alt_names:
   - Cadien
@@ -26053,12 +25896,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: CONTESTED (groups.yaml). ACS ancestry 'Cajun'; descendants of deported Acadians in Louisiana.
+  notes: CONTESTED (groups.yaml). ACS ancestry 'Cajun'; descendants of deported Acadians in Louisiana. Moved from edn.north_america
+    to nwe.french (D-031).
 - id: edn.franco_ontarian
   gid: 2474
   name: Franco-Ontarian
   level: 3
-  parent: edn.north_america
+  parent: nwe.french
   endonym: Franco-Ontarien
   alt_names:
   - Franco-Ontarien
@@ -26069,12 +25913,12 @@
     glottolog: null
     epr: null
   notes: Canadian census ethnic origin; other provincial francophone origins (Franco-Manitoban, Brayon) map here or to French
-    Canadian.
+    Canadian. Moved from edn.north_america to nwe.french (D-031).
 - id: edn.newfoundlander
   gid: 2475
   name: Newfoundlander
   level: 3
-  parent: edn.north_america
+  parent: nwe.britain_ireland
   endonym: null
   alt_names:
   - Newfoundland
@@ -26085,12 +25929,12 @@
     glottolog: null
     epr: null
   notes: Canadian census ethnic origin 'Newfoundlander'. Other provincial or regional origins (Nova Scotian, Ontarian…) map
-    to Canadian.
+    to Canadian. Moved from edn.north_america to nwe.britain_ireland (D-031).
 - id: edn.pennsylvania_dutch
   gid: 2476
   name: Pennsylvania Dutch
   level: 3
-  parent: edn.north_america
+  parent: nwe.german
   endonym: Pennsilfaanisch Deitsch
   alt_names:
   - Pennsylvania German
@@ -26101,12 +25945,13 @@
     glottolog: null
     epr: null
   notes: ACS ancestry 'Pennsylvania German'. German-speaking colonial-era settler community formed in America; Amish and Old
-    Order Mennonites in the US mostly belong here (religion does not split the group).
+    Order Mennonites in the US mostly belong here (religion does not split the group). Moved from edn.north_america to nwe.german
+    (D-031).
 - id: edn.branco_bra
   gid: 2477
   name: White, no origin reported (Brazil)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Branco
   alt_names:
   - Branco
@@ -26117,12 +25962,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'IBGE cor ou raça ''branca''. Brief section 5: white with no origin reported, one leaf per country.'
+  notes: 'IBGE cor ou raça ''branca''. Brief section 5: white with no origin reported, one leaf per country. Moved from edn.latin_america
+    to seu.latin_american (D-031).'
 - id: edn.blanco_cub
   gid: 2478
   name: White, no origin reported (Cuba)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanco (Cuba)
@@ -26132,12 +25978,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Cuban census color de la piel 'blanco'.
+  notes: Cuban census color de la piel 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_dom
   gid: 2479
   name: White, no origin reported (Dominican Republic)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanco (República Dominicana)
@@ -26147,12 +25993,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Dominican survey/census self-identified 'blanco'.
+  notes: Dominican survey/census self-identified 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.white_pri
   gid: 2480
   name: White, no origin reported (Puerto Rico)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - White (Puerto Rico)
@@ -26162,12 +26008,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: US census race 'White' in Puerto Rico.
+  notes: US census race 'White' in Puerto Rico. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_ven
   gid: 2481
   name: White, no origin reported (Venezuela)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanco (Venezuela)
@@ -26177,12 +26023,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Venezuela 2011 census 'blanca/blanco'.
+  notes: Venezuela 2011 census 'blanca/blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_ecu
   gid: 2482
   name: White, no origin reported (Ecuador)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanco (Ecuador)
@@ -26192,12 +26038,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Ecuador census autoidentificación 'blanco/a'.
+  notes: Ecuador census autoidentificación 'blanco/a'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_per
   gid: 2483
   name: White, no origin reported (Peru)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanco (Perú)
@@ -26207,12 +26053,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Peru 2017 census autoidentificación étnica 'blanco'.
+  notes: Peru 2017 census autoidentificación étnica 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_slv
   gid: 2484
   name: White, no origin reported (El Salvador)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanco (El Salvador)
@@ -26222,12 +26068,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: El Salvador 2007 census 'blanco'.
+  notes: El Salvador 2007 census 'blanco'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.blanco_ury
   gid: 2485
   name: White, no origin reported (Uruguay)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Blanco
   alt_names:
   - Blanca (Uruguay)
@@ -26238,12 +26084,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Uruguay 2011 census ascendencia 'blanca'.
+  notes: Uruguay 2011 census ascendencia 'blanca'. Moved from edn.latin_america to seu.latin_american (D-031).
 - id: edn.argentine
   gid: 2486
   name: Argentine (no Indigenous or Afro-descendant identity)
   level: 3
-  parent: edn.latin_america
+  parent: seu.latin_american
   endonym: Argentino
   alt_names:
   - Argentino
@@ -26257,12 +26103,13 @@
     epr: null
   notes: 'Argentina''s census asks only Indigenous and Afro-descendant identity; this leaf is the residual majority. CONTESTED:
     placed with European-descended new nations because the majority descends mainly from post-1850 European immigration; the
-    alternative is a mestizo leaf under group 22. Owner decision under R5.'
+    alternative is a mestizo leaf under group 22. Owner decision under R5. Moved from edn.latin_america to seu.latin_american
+    (D-031).'
 - id: edn.white_west_indian
   gid: 2487
   name: White, no origin reported (Caribbean)
   level: 3
-  parent: edn.latin_america
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White Bahamian
@@ -26278,12 +26125,13 @@
     glottolog: null
     epr: null
   notes: '''White'' answers in the censuses of English-speaking Caribbean territories (Bahamas, Barbados, Bermuda, Belize,
-    Cayman, Trinidad, Jamaica…); one shared leaf because each national count is small.'
+    Cayman, Trinidad, Jamaica…); one shared leaf because each national count is small. Moved from edn.latin_america to nwe.diaspora
+    (D-031).'
 - id: edn.falkland_islander
   gid: 2488
   name: Falkland Islander
   level: 3
-  parent: edn.latin_america
+  parent: nwe.britain_ireland
   endonym: null
   alt_names:
   - Falkland Islanders
@@ -26293,12 +26141,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Falklands census national identity 'Falkland Islander'. British-descended settler community formed after 1833.
+  notes: Falklands census national identity 'Falkland Islander'. British-descended settler community formed after 1833. Moved
+    from edn.latin_america to nwe.britain_ireland (D-031).
 - id: edn.australian
   gid: 2489
   name: Australian
   level: 3
-  parent: edn.oceania
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - Australians
@@ -26308,12 +26157,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: ABS ancestry 'Australian'. Kept as a leaf; not redistributed to British/Irish (brief section 5).
+  notes: ABS ancestry 'Australian'. Kept as a leaf; not redistributed to British/Irish (brief section 5). Moved from edn.oceania
+    to nwe.diaspora (D-031).
 - id: edn.white_aus
   gid: 2490
   name: White, no origin reported (Australia)
   level: 3
-  parent: edn.oceania
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - European, nfd (Australia)
@@ -26325,11 +26175,12 @@
     glottolog: null
     epr: null
   notes: ABS ancestry codes 'European, nfd' and similar not-further-defined European answers that name no specific origin.
+    Moved from edn.oceania to nwe.diaspora (D-031).
 - id: edn.nz_european
   gid: 2491
   name: New Zealand European
   level: 3
-  parent: edn.oceania
+  parent: nwe.diaspora
   endonym: Pākehā
   alt_names:
   - Pākehā
@@ -26341,12 +26192,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Stats NZ level-4 ethnicity 'New Zealand European' (the largest NZ category).
+  notes: Stats NZ level-4 ethnicity 'New Zealand European' (the largest NZ category). Moved from edn.oceania to nwe.diaspora
+    (D-031).
 - id: edn.new_zealander
   gid: 2492
   name: New Zealander
   level: 3
-  parent: edn.oceania
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - Kiwi
@@ -26356,12 +26208,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Stats NZ 'New Zealander' write-in answer (coded 'Other ethnicity' at level 1).
+  notes: Stats NZ 'New Zealander' write-in answer (coded 'Other ethnicity' at level 1). Moved from edn.oceania to nwe.diaspora
+    (D-031).
 - id: edn.white_nzl
   gid: 2493
   name: White, no origin reported (New Zealand)
   level: 3
-  parent: edn.oceania
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - European nfd (New Zealand)
@@ -26371,12 +26224,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Stats NZ 'European nfd'.
+  notes: Stats NZ 'European nfd'. Moved from edn.oceania to nwe.diaspora (D-031).
 - id: edn.caldoche
   gid: 2494
   name: European (New Caledonia)
   level: 3
-  parent: edn.oceania
+  parent: nwe.french
   endonym: Caldoche
   alt_names:
   - Caldoche
@@ -26388,12 +26241,12 @@
     glottolog: null
     epr: null
   notes: New Caledonia census community 'Européenne'; includes locally born Caldoches and metropolitan French residents (not
-    separable).
+    separable). Moved from edn.oceania to nwe.french (D-031).
 - id: edn.caledonian
   gid: 2495
   name: Caledonian
   level: 3
-  parent: edn.oceania
+  parent: nwe.french
   endonym: Calédonien
   alt_names:
   - Calédonien
@@ -26404,12 +26257,12 @@
     glottolog: null
     epr: null
   notes: 'New Caledonia census answer ''Calédonien'' (a territorial identity chosen mostly by people of European descent).
-    CONTESTED: could be treated as unspecified.'
+    CONTESTED: could be treated as unspecified. Moved from edn.oceania to nwe.french (D-031).'
 - id: edn.afrikaner
   gid: 2496
   name: Afrikaner
   level: 3
-  parent: edn.africa
+  parent: nwe.dutch
   endonym: Afrikaner
   alt_names:
   - Boer
@@ -26421,12 +26274,12 @@
     glottolog: null
     epr: null
   notes: 'Brief section 5 ruling. South Africa: race White x home language Afrikaans (R10 IPF); Namibia: Afrikaans-speaking
-    whites.'
+    whites. Moved from edn.africa to nwe.dutch (D-031).'
 - id: edn.english_south_african
   gid: 2497
   name: English-speaking white South African
   level: 3
-  parent: edn.africa
+  parent: nwe.britain_ireland
   endonym: null
   alt_names:
   - English South African
@@ -26438,12 +26291,12 @@
     glottolog: null
     epr: null
   notes: South Africa race White x home language English. Language proxy; not the English (nwe) leaf, because language is
-    not ethnicity (brief section 3).
+    not ethnicity (brief section 3). Moved from edn.africa to nwe.britain_ireland (D-031).
 - id: edn.white_zaf
   gid: 2498
   name: White, no origin reported (South Africa)
   level: 3
-  parent: edn.africa
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White (South Africa)
@@ -26453,12 +26306,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: South African race 'White' where no language split is available, or other home languages.
+  notes: South African race 'White' where no language split is available, or other home languages. Moved from edn.africa to
+    nwe.diaspora (D-031).
 - id: edn.white_nam
   gid: 2499
   name: White, no origin reported (Namibia)
   level: 3
-  parent: edn.africa
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White Namibian
@@ -26468,12 +26322,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Namibian whites (EPR); Afrikaans-speaking whites may go to Afrikaner where the source allows.
+  notes: Namibian whites (EPR); Afrikaans-speaking whites may go to Afrikaner where the source allows. Moved from edn.africa
+    to nwe.diaspora (D-031).
 - id: edn.white_zwe
   gid: 2500
   name: White, no origin reported (Zimbabwe)
   level: 3
-  parent: edn.africa
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White Zimbabwean
@@ -26484,12 +26339,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Zimbabwe census 'European'/White.
+  notes: Zimbabwe census 'European'/White. Moved from edn.africa to nwe.diaspora (D-031).
 - id: edn.white_africa_other
   gid: 2501
   name: White, no origin reported (other African countries)
   level: 3
-  parent: edn.africa
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White Botswanan
@@ -26502,12 +26357,12 @@
     glottolog: null
     epr: null
   notes: Small settler-descended white populations in other African countries (Botswana, Zambia, Kenya, Malawi, Eswatini)
-    where a source counts 'White' or 'European'.
+    where a source counts 'White' or 'European'. Moved from edn.africa to nwe.diaspora (D-031).
 - id: edn.franco_mauritian
   gid: 2502
   name: Franco-Mauritian
   level: 3
-  parent: edn.africa
+  parent: nwe.french
   endonym: Franco-Mauricien
   alt_names:
   - Franco-Mauricien
@@ -26517,12 +26372,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: EPR group in Mauritius; European-descended community formed in the Mascarenes from the 18th century.
+  notes: EPR group in Mauritius; European-descended community formed in the Mascarenes from the 18th century. Moved from edn.africa
+    to nwe.french (D-031).
 - id: edn.unspecified
   gid: 2503
   name: European-descended new nations, unspecified
   level: 3
-  parent: edn.nfs
+  parent: nwe.diaspora
   endonym: null
   alt_names:
   - White, no origin reported (unspecified country)
@@ -26531,12 +26387,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Rule 7 residual for this L1 where no country leaf applies.
+  notes: Rule 7 residual for this L1 where no country leaf applies. Moved from edn.nfs to nwe.diaspora (D-031).
 - id: edn.other
   gid: 2504
   name: Other European-descended new nations
   level: 3
-  parent: edn.nfs
+  parent: nwe.diaspora
   endonym: null
   alt_names: []
   tags: []
@@ -26544,7 +26400,7 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Groups below the leaf threshold (R12).
+  notes: Groups below the leaf threshold (R12). Moved from edn.nfs to nwe.diaspora (D-031).
 - id: aun.amis
   gid: 2505
   name: Amis
@@ -36255,7 +36111,7 @@
   gid: 3118
   name: African American
   level: 3
-  parent: afd.north_america
+  parent: waf.african_american
   endonym: null
   alt_names:
   - Black American
@@ -36268,12 +36124,12 @@
     glottolog: null
     epr: null
   notes: US race 'Black or African American' with no more specific origin (brief section 5). Recent African immigrants who
-    name an origin go to that origin's leaf.
+    name an origin go to that origin's leaf. Moved from afd.north_america to waf.african_american (D-031).
 - id: afd.black_canadian
   gid: 3119
   name: Black Canadian, unspecified
   level: 3
-  parent: afd.north_america
+  parent: waf.african_american
   endonym: null
   alt_names:
   - Black (Canada)
@@ -36285,12 +36141,12 @@
     glottolog: null
     epr: null
   notes: Canada's 'Black' population group with no specific ethnic origin; Black Nova Scotians and other long-settled Black
-    Canadians.
+    Canadians. Moved from afd.north_america to waf.african_american (D-031).
 - id: afd.afro_caribbean
   gid: 3120
   name: Afro-Caribbean, unspecified
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Black Caribbean
@@ -36301,12 +36157,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: UK 'Black Caribbean', US/Canadian 'West Indian' and other answers with no Caribbean country.
+  notes: UK 'Black Caribbean', US/Canadian 'West Indian' and other answers with no Caribbean country. Moved from afd.caribbean
+    to waf.afro_caribbean (D-031).
 - id: afd.jamaican
   gid: 3121
   name: Jamaican
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Jamaicans
@@ -36317,12 +36174,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Jamaica census 'Black/African' and diaspora ancestry 'Jamaican'.
+  notes: Jamaica census 'Black/African' and diaspora ancestry 'Jamaican'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.haitian
   gid: 3122
   name: Haitian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Ayisyen
   alt_names:
   - Ayisyen
@@ -36334,12 +36191,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Includes Haitians in the Dominican Republic (EPR 'Dominican Haitians').
+  notes: Includes Haitians in the Dominican Republic (EPR 'Dominican Haitians'). Moved from afd.caribbean to waf.afro_caribbean
+    (D-031).
 - id: afd.afro_trinidadian
   gid: 3123
   name: Afro-Trinidadian and Tobagonian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - African (Trinidad and Tobago)
@@ -36351,12 +36209,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Trinidad and Tobago census 'African'.
+  notes: Trinidad and Tobago census 'African'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.barbadian
   gid: 3124
   name: Barbadian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Bajan
   alt_names:
   - Bajan
@@ -36366,12 +36224,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Barbados census 'Black/African'.
+  notes: Barbados census 'Black/African'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.bahamian
   gid: 3125
   name: Bahamian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Afro-Bahamian
@@ -36381,12 +36239,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Bahamas census 'Black'.
+  notes: Bahamas census 'Black'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.grenadian
   gid: 3126
   name: Grenadian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Grenadians
@@ -36396,12 +36254,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Grenada census 'African descent'.
+  notes: Grenada census 'African descent'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.vincentian
   gid: 3127
   name: Vincentian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Vincy
@@ -36411,12 +36269,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: St Vincent and the Grenadines census 'African/Black'.
+  notes: St Vincent and the Grenadines census 'African/Black'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.saint_lucian
   gid: 3128
   name: Saint Lucian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Lucian
@@ -36426,12 +36284,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Saint Lucia census 'African descent'.
+  notes: Saint Lucia census 'African descent'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.antiguan
   gid: 3129
   name: Antiguan and Barbudan
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Antiguan
@@ -36441,12 +36299,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Antigua and Barbuda census 'African descendent'.
+  notes: Antigua and Barbuda census 'African descendent'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.kittitian
   gid: 3130
   name: Kittitian and Nevisian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Kittitian
@@ -36456,12 +36314,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: ''
+  notes: Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.dominica
   gid: 3131
   name: Dominican (Dominica)
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Dominica Islander
@@ -36471,12 +36329,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Black majority of the Commonwealth of Dominica; not the Dominican Republic.
+  notes: Black majority of the Commonwealth of Dominica; not the Dominican Republic. Moved from afd.caribbean to waf.afro_caribbean
+    (D-031).
 - id: afd.virgin_islander
   gid: 3132
   name: Virgin Islander
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - US Virgin Islander
@@ -36487,12 +36346,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Black majority of the US and British Virgin Islands.
+  notes: Black majority of the US and British Virgin Islands. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.bermudian
   gid: 3133
   name: Black Bermudian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Bermudian (Black)
@@ -36501,12 +36360,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Bermuda census 'Black'.
+  notes: Bermuda census 'Black'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.turks_caicos
   gid: 3134
   name: Turks and Caicos Islander
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Belonger
@@ -36515,12 +36374,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: ''
+  notes: Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.anguillian
   gid: 3135
   name: Anguillian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - Anguillan
@@ -36529,12 +36388,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: ''
+  notes: Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.montserratian
   gid: 3136
   name: Montserratian
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names: []
   tags: []
@@ -36542,12 +36401,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: ''
+  notes: Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.curacaoan
   gid: 3137
   name: Afro-Curaçaoan
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Yu di Kòrsou
   alt_names:
   - Curaçao Islanders
@@ -36558,12 +36417,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Black majority of Curaçao and Bonaire (birthplace proxy only).
+  notes: Black majority of Curaçao and Bonaire (birthplace proxy only). Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.sint_maartener
   gid: 3138
   name: Sint Maartener
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - St. Martiner
@@ -36573,12 +36432,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Black majority of Sint Maarten and Saint-Martin.
+  notes: Black majority of Sint Maarten and Saint-Martin. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.afro_guyanese
   gid: 3139
   name: Afro-Guyanese
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: null
   alt_names:
   - African (Guyana)
@@ -36588,12 +36447,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Guyana census 'African/Black'.
+  notes: Guyana census 'African/Black'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.surinamese_creole
   gid: 3140
   name: Surinamese Creole
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Kriori
   alt_names:
   - Creool
@@ -36604,12 +36463,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Suriname census 'Creool'.
+  notes: Suriname census 'Creool'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.guadeloupean
   gid: 3141
   name: Guadeloupean
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Gwadloupéyen
   alt_names:
   - Guadeloupéen
@@ -36619,12 +36478,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Per-territory leaf (R5); France does not count ethnicity.
+  notes: Per-territory leaf (R5); France does not count ethnicity. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.martinican
   gid: 3142
   name: Martinican
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Matinitjé
   alt_names:
   - Martiniquais
@@ -36634,12 +36493,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Per-territory leaf (R5).
+  notes: Per-territory leaf (R5). Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.guianese_creole
   gid: 3143
   name: French Guianese Creole
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Kréyòl gwiyanè
   alt_names:
   - Guyanais
@@ -36649,12 +36508,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Per-territory leaf (R5).
+  notes: Per-territory leaf (R5). Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.afro_cuban
   gid: 3144
   name: Afro-Cuban
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Afrocubano
   alt_names:
   - Negro (Cuba)
@@ -36665,12 +36524,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Cuban census 'negro'.
+  notes: Cuban census 'negro'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.afro_dominican
   gid: 3145
   name: Afro-Dominican
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Afrodominicano
   alt_names:
   - Negro (República Dominicana)
@@ -36680,12 +36539,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Dominican self-identified 'negro'/'moreno'.
+  notes: Dominican self-identified 'negro'/'moreno'. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.afro_puerto_rican
   gid: 3146
   name: Afro-Puerto Rican
   level: 3
-  parent: afd.caribbean
+  parent: waf.afro_caribbean
   endonym: Afropuertorriqueño
   alt_names:
   - Black (Puerto Rico)
@@ -36695,12 +36554,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: US census race 'Black' in Puerto Rico.
+  notes: US census race 'Black' in Puerto Rico. Moved from afd.caribbean to waf.afro_caribbean (D-031).
 - id: afd.afro_brazilian
   gid: 3147
   name: Afro-Brazilian (preto)
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Preto
   alt_names:
   - Preto
@@ -36712,12 +36571,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: IBGE cor ou raça 'preta' (brief section 5). Quilombola is a tag, not a leaf (D-005).
+  notes: IBGE cor ou raça 'preta' (brief section 5). Quilombola is a tag, not a leaf (D-005). Moved from afd.latin_america
+    to waf.afro_latin_american (D-031).
 - id: afd.afro_colombian
   gid: 3148
   name: Afro-Colombian
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afrocolombiano
   alt_names:
   - Negro, mulato, afrodescendiente, afrocolombiano
@@ -36727,12 +36587,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Colombia census NARP category excluding Raizal and Palenquero.
+  notes: Colombia census NARP category excluding Raizal and Palenquero. Moved from afd.latin_america to waf.afro_latin_american
+    (D-031).
 - id: afd.raizal
   gid: 3149
   name: Raizal
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Raizal
   alt_names:
   - Raizales
@@ -36742,12 +36603,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Colombia census 'Raizal del Archipiélago de San Andrés, Providencia y Santa Catalina'.
+  notes: Colombia census 'Raizal del Archipiélago de San Andrés, Providencia y Santa Catalina'. Moved from afd.latin_america
+    to waf.afro_latin_american (D-031).
 - id: afd.palenquero
   gid: 3150
   name: Palenquero
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Palenkero
   alt_names:
   - Palenquero de San Basilio
@@ -36756,12 +36618,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Colombia census 'Palenquero(a) de San Basilio'.
+  notes: Colombia census 'Palenquero(a) de San Basilio'. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_ecuadorian
   gid: 3151
   name: Afro-Ecuadorian
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afroecuatoriano
   alt_names:
   - Afroecuatoriano/a
@@ -36771,12 +36633,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Ecuador census 'afroecuatoriano/afrodescendiente' and 'negro/a'; 'mulato/a' goes to group 22.
+  notes: Ecuador census 'afroecuatoriano/afrodescendiente' and 'negro/a'; 'mulato/a' goes to group 22. Moved from afd.latin_america
+    to waf.afro_latin_american (D-031).
 - id: afd.afro_peruvian
   gid: 3152
   name: Afro-Peruvian
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afroperuano
   alt_names:
   - Negro, moreno, zambo, mulato / pueblo afroperuano
@@ -36786,12 +36649,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Peru 2017 census single Afro-descendant category.
+  notes: Peru 2017 census single Afro-descendant category. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_venezuelan
   gid: 3153
   name: Afro-Venezuelan
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afrovenezolano
   alt_names:
   - Negra/Negro (Venezuela)
@@ -36802,12 +36665,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Venezuela 2011 census 'negra/negro' and 'afrodescendiente'.
+  notes: Venezuela 2011 census 'negra/negro' and 'afrodescendiente'. Moved from afd.latin_america to waf.afro_latin_american
+    (D-031).
 - id: afd.afro_mexican
   gid: 3154
   name: Afro-Mexican
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afromexicano
   alt_names:
   - Afromexicano
@@ -36818,12 +36682,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: INEGI 2020 Afro-descendant self-identification.
+  notes: INEGI 2020 Afro-descendant self-identification. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_bolivian
   gid: 3155
   name: Afro-Bolivian
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afroboliviano
   alt_names:
   - Afroboliviano
@@ -36832,12 +36696,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Bolivia census pueblo afroboliviano.
+  notes: Bolivia census pueblo afroboliviano. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_uruguayan
   gid: 3156
   name: Afro-Uruguayan
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afrouruguayo
   alt_names:
   - Afro o negra (Uruguay)
@@ -36847,12 +36711,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Uruguay 2011 census ascendencia 'afro o negra'.
+  notes: Uruguay 2011 census ascendencia 'afro o negra'. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_argentine
   gid: 3157
   name: Afro-Argentine
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afroargentino
   alt_names:
   - Afrodescendiente (Argentina)
@@ -36861,12 +36725,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Argentina census Afro-descendant question.
+  notes: Argentina census Afro-descendant question. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_paraguayan
   gid: 3158
   name: Afro-Paraguayan
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afroparaguayo
   alt_names:
   - Kamba Kua
@@ -36876,12 +36740,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: ''
+  notes: Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_chilean
   gid: 3159
   name: Afro-Chilean
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afrochileno
   alt_names:
   - Afrodescendiente chileno
@@ -36890,12 +36754,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Recognised as a tribal people in Chile (2019 law).
+  notes: Recognised as a tribal people in Chile (2019 law). Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_costa_rican
   gid: 3160
   name: Afro-Costa Rican
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afrocostarricense
   alt_names:
   - Negro(a) o afrodescendiente (Costa Rica)
@@ -36906,12 +36770,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Costa Rica census 'negro(a) o afrodescendiente'.
+  notes: Costa Rica census 'negro(a) o afrodescendiente'. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_panamanian
   gid: 3161
   name: Afro-Panamanian
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afropanameño
   alt_names:
   - Afropanamanians
@@ -36921,12 +36785,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Panama census counts sub-categories (L4).
+  notes: Panama census counts sub-categories (L4). Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_guatemalan
   gid: 3162
   name: Afro-Guatemalan
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afroguatemalteco
   alt_names:
   - Afrodescendiente/Creole/Afromestizo (Guatemala)
@@ -36935,12 +36799,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Guatemala 2018 census combined category.
+  notes: Guatemala 2018 census combined category. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.afro_salvadoran
   gid: 3163
   name: Afro-Salvadoran
   level: 3
-  parent: afd.latin_america
+  parent: waf.afro_latin_american
   endonym: Afrosalvadoreño
   alt_names:
   - Negro (El Salvador)
@@ -36949,12 +36813,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: El Salvador 2007 census 'negro'.
+  notes: El Salvador 2007 census 'negro'. Moved from afd.latin_america to waf.afro_latin_american (D-031).
 - id: afd.garifuna
   gid: 3164
   name: Garifuna
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Garínagu
   alt_names:
   - Garínagu
@@ -36965,12 +36829,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Counted in Belize, Guatemala, Honduras and Nicaragua; US diaspora.
+  notes: Counted in Belize, Guatemala, Honduras and Nicaragua; US diaspora. Moved from afd.creole_maroon to waf.creole_maroon
+    (D-031).
 - id: afd.belizean_kriol
   gid: 3165
   name: Belizean Kriol
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Kriol
   alt_names:
   - Creole (Belize)
@@ -36981,12 +36846,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Belize census 'Creole'.
+  notes: Belize census 'Creole'. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.nicaraguan_creole
   gid: 3166
   name: Nicaraguan Creole
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Kriol
   alt_names:
   - Creole (Kriol) (Nicaragua)
@@ -36997,12 +36862,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Nicaragua 2005 census 'Creole (Kriol)'.
+  notes: Nicaragua 2005 census 'Creole (Kriol)'. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.bay_islander
   gid: 3167
   name: Bay Islander Creole
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: null
   alt_names:
   - Negro de habla inglesa
@@ -37013,12 +36878,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Honduras 2013 census 'Negro de habla inglesa'.
+  notes: Honduras 2013 census 'Negro de habla inglesa'. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.ndyuka
   gid: 3168
   name: Ndyuka
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Okanisi
   alt_names:
   - Aukan
@@ -37030,12 +36895,12 @@
     glottolog: null
     epr: null
   notes: Maroon nation of Suriname and French Guiana; Suriname's census counts only 'Marron', so this leaf is for sources
-    that name the nation.
+    that name the nation. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.saamaka
   gid: 3169
   name: Saamaka
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Saamaka
   alt_names:
   - Saramaka
@@ -37045,12 +36910,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Maroon nation (see Ndyuka).
+  notes: Maroon nation (see Ndyuka). Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.paamaka
   gid: 3170
   name: Paamaka
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Paamaka
   alt_names:
   - Paramaka
@@ -37060,12 +36925,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Maroon nation (see Ndyuka).
+  notes: Maroon nation (see Ndyuka). Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.aluku
   gid: 3171
   name: Aluku
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Aluku
   alt_names:
   - Boni
@@ -37074,12 +36939,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Maroon nation, mainly in French Guiana.
+  notes: Maroon nation, mainly in French Guiana. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.matawai
   gid: 3172
   name: Matawai
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Matawai
   alt_names: []
   tags: []
@@ -37087,12 +36952,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Maroon nation of Suriname.
+  notes: Maroon nation of Suriname. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.maroon_unspecified
   gid: 3173
   name: Maroon, unspecified
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Marron
   alt_names:
   - Marron
@@ -37104,12 +36969,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'Suriname census ''Marron'' and French Guiana ''Bushinengue'' answers with no nation named (rule 8: not split).'
+  notes: 'Suriname census ''Marron'' and French Guiana ''Bushinengue'' answers with no nation named (rule 8: not split). Moved
+    from afd.creole_maroon to waf.creole_maroon (D-031).'
 - id: afd.americo_liberian
   gid: 3174
   name: Americo-Liberian
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Congau
   alt_names:
   - Congo people (Liberia)
@@ -37120,12 +36986,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'CONTESTED (groups.yaml): placed with the African diaspora of the Americas by descent.'
+  notes: 'CONTESTED (groups.yaml): placed with the African diaspora of the Americas by descent. Moved from afd.creole_maroon
+    to waf.creole_maroon (D-031).'
 - id: afd.krio
   gid: 3175
   name: Krio
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Krio
   alt_names:
   - Creole (Sierra Leone)
@@ -37135,12 +37002,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: CONTESTED (groups.yaml). Sierra Leone census 'Krio'.
+  notes: CONTESTED (groups.yaml). Sierra Leone census 'Krio'. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.fernandino
   gid: 3176
   name: Fernandino
   level: 3
-  parent: afd.creole_maroon
+  parent: waf.creole_maroon
   endonym: Fernandino
   alt_names:
   - Fernandinos
@@ -37150,12 +37017,13 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'EPR group in Equatorial Guinea: creole descendants of Krio, liberated Africans and Cuban deportees on Bioko.'
+  notes: 'EPR group in Equatorial Guinea: creole descendants of Krio, liberated Africans and Cuban deportees on Bioko. Moved
+    from afd.creole_maroon to waf.creole_maroon (D-031).'
 - id: afd.unspecified
   gid: 3177
-  name: African diaspora of the Americas, unspecified
+  name: Black, origin not stated (Americas)
   level: 3
-  parent: afd.nfs
+  parent: waf.african_american
   endonym: null
   alt_names:
   - Afro-descendant, unspecified
@@ -37164,12 +37032,12 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Rule 7 residual for this L1.
+  notes: Rule 7 residual for this L1. Moved from afd.nfs to waf.african_american (D-031).
 - id: afd.other
   gid: 3178
   name: Other African diaspora of the Americas
   level: 3
-  parent: afd.nfs
+  parent: waf.african_american
   endonym: null
   alt_names: []
   tags: []
@@ -37177,7 +37045,7 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: Groups below the leaf threshold (R12).
+  notes: Groups below the leaf threshold (R12). Moved from afd.nfs to waf.african_american (D-031).
 - id: mix.mestizo_mex
   gid: 3179
   name: Mestizo (Mexico)
@@ -39029,3 +38897,83 @@
     glottolog: null
     epr: null
   notes: 'Pueblo counted by DANE CNPV 2018: 7,333 persons.'
+- id: nwe.diaspora
+  gid: 263
+  name: European diaspora, origin not stated
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'People of European descent in the Americas, Oceania and Africa who report no specific European origin: American,
+    Canadian, Australian, New Zealand European, and "White, no origin reported" categories.'
+- id: seu.latin_american
+  gid: 264
+  name: Latin American of European descent
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: '"White / blanco / branco" census categories in Latin America, with no specific European origin; mostly Iberian and
+    Italian descent.'
+- id: waf.african_american
+  gid: 265
+  name: African American and Black Canadian
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'African diaspora of the Americas (D-031): descent mainly West and West-Central African.'
+- id: waf.afro_caribbean
+  gid: 266
+  name: Afro-Caribbean
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: African diaspora of the Americas (D-031).
+- id: waf.afro_latin_american
+  gid: 267
+  name: Afro-Latin American
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: African diaspora of the Americas (D-031).
+- id: waf.creole_maroon
+  gid: 268
+  name: Creole, Maroon and Atlantic return
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Garifuna, Maroon peoples, Belizean and Nicaraguan Creoles, and the Krio and Americo-Liberians of West Africa (D-031).

@@ -8,7 +8,6 @@ l1:
   nwe:  {family: blue,      oklch: [0.70, 0.13, 255], hex: "#64a1ee"}
   seu:  {family: blue,      oklch: [0.78, 0.12, 210], hex: "#3ecce2"}
   eeu:  {family: blue,      oklch: [0.62, 0.17, 275], hex: "#6b79ea"}
-  edn:  {family: blue-grey, oklch: [0.90, 0.025, 250], hex: "#d2e0ee"}
   mena: {family: purple,    oklch: [0.58, 0.18, 315], hex: "#a151c2"}
   iac:  {family: purple,    oklch: [0.84, 0.08, 300], hex: "#d2bff8"}
   tms:  {family: magenta,   oklch: [0.66, 0.22, 340], hex: "#e34cbb"}
@@ -25,7 +24,6 @@ l1:
   horn: {family: green,     oklch: [0.66, 0.12, 118], hex: "#8c9c3f"}
   ksf:  {family: green,     oklch: [0.92, 0.06, 150], hex: "#c9f1d0"}
   ind:  {family: orange,    oklch: [0.72, 0.17, 55],  hex: "#f3821d"}
-  afd:  {family: teal,      oklch: [0.60, 0.11, 200], hex: "#009298"}
   mix:  {family: yellow,    oklch: [0.90, 0.16, 100], hex: "#f7e04f"}
   unk:  {family: grey,      oklch: [0.62, 0.00, 0],   hex: "#868686"}
 
@@ -35,15 +33,7 @@ neighbours:
   - [nwe, seu]
   - [nwe, eeu]
   - [seu, eeu]
-  - [nwe, edn]
-  - [seu, edn]
-  - [eeu, edn]
-  - [edn, ind]
-  - [edn, afd]
-  - [edn, mix]
-  - [ind, afd]
   - [ind, mix]
-  - [afd, mix]
   - [seu, mix]
   - [mena, iac]
   - [mena, nwe]
@@ -67,8 +57,6 @@ neighbours:
   - [dsa, aun]
   - [sas, pma]
   - [aun, pma]
-  - [pma, edn]
-  - [aun, edn]
   - [waf, bnt]
   - [waf, nsa]
   - [waf, mena]
@@ -79,27 +67,16 @@ neighbours:
   - [horn, mena]
   - [bnt, ksf]
   - [bnt, mix]
-  - [bnt, edn]
-  - [mix, edn]
   - [aun, bnt]
-  - [eas, edn]
-  - [sas, edn]
   # Diaspora overlaps in US, Canadian, UK and Gulf cities
-  - [nwe, afd]
-  - [seu, afd]
-  - [eeu, afd]
   - [nwe, mix]
   - [nwe, ind]
   - [seu, ind]
-  - [eas, afd]
   - [eas, mix]
-  - [sas, afd]
-  - [aun, afd]
   - [aun, mix]
   - [eeu, mena]
   - [iac, nwe]
   - [waf, nwe]
-  - [waf, afd]
   - [horn, nwe]
   - [sas, msea]
   - [mena, msea]
