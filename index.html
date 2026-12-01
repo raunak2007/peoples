@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="/site/">
+<meta name="description" content="Every person on Earth as coloured dots by ancestry group, from censuses, surveys and a homeland model.">
+<title>World Ancestry Dots</title>
+<meta property="og:image" content="https://peoples.theojaffee.net/site/thumb.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%224%22 cy=%225%22 r=%222.5%22 fill=%22%236ea8fe%22/%3E%3Ccircle cx=%2211%22 cy=%224%22 r=%222.5%22 fill=%22%23f0614a%22/%3E%3Ccircle cx=%228%22 cy=%2211%22 r=%222.5%22 fill=%22%2340c463%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: full-bleed map; one floating panel (bottom sheet on phones); sources open as a full page over the map. */
+:root {
+  --bg: #cdd6de;          /* ocean */
+  --land: #eef0f1;
+  --line: #c9cfd6;
+  --surface: rgba(250, 251, 252, 0.96);
+  --raised: #ffffff;
+  --fg: #1b232c;
+  --muted: #5d6874;
+  --check: #2c3946;
+  --mark: #b0761a;
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0d1117; --land: #171d25; --line: #2a3441; --surface: rgba(17, 22, 29, 0.95); --raised: #121820;
+  --fg: #e4e8ee; --muted: #8d98a6; --check: #c9d2dc; --mark: #f2d58a; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0d1117; --land: #171d25; --line: #2a3441; --surface: rgba(17, 22, 29, 0.95); --raised: #121820;
+  --fg: #e4e8ee; --muted: #8d98a6; --check: #c9d2dc; --mark: #f2d58a; color-scheme: dark; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.45 var(--font); overflow: hidden; }
+#map { position: absolute; inset: 0; }
+.panel { position: absolute; top: max(12px, env(safe-area-inset-top, 0px)); left: max(12px, env(safe-area-inset-left, 0px));
+  bottom: max(12px, env(safe-area-inset-bottom, 0px)); width: 340px; display: flex; flex-direction: column; gap: 10px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; z-index: 2; backdrop-filter: blur(6px); }
+h1 { font-size: 17px; margin: 0; font-weight: 600; letter-spacing: -0.01em; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+button { font: inherit; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 5px; padding: 4px 10px; cursor: pointer; }
+button:hover { border-color: var(--muted); }
+:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+.toggle { color: var(--muted); font-size: 13px; display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+
+/* search */
+.search { position: relative; }
+.search input { width: 100%; box-sizing: border-box; font: inherit; color: var(--fg); background: var(--raised); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 10px; }
+.search input::placeholder { color: var(--muted); }
+.results { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 5; margin: 0; padding: 4px; list-style: none;
+  background: var(--raised); border: 1px solid var(--line); border-radius: 6px; max-height: 300px; overflow: auto; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+.results li { display: grid; grid-template-columns: 11px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 5px 6px; border-radius: 4px; cursor: pointer; }
+.results li[aria-selected="true"], .results li:hover { background: var(--line); }
+.results .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.results .in { color: var(--muted); font-size: 12px; }
+.results .ct, .item .ct { font-family: var(--mono); font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.results .empty { color: var(--muted); cursor: default; display: block; }
+.focus { font-size: 12.5px; color: var(--muted); }
+.focus b { color: var(--fg); font-weight: 500; }
+
+/* checkboxes with clear checked / unchecked / partial states */
+input[type="checkbox"] { appearance: none; width: 14px; height: 14px; margin: 0; border: 1.5px solid var(--muted); border-radius: 3px;
+  display: inline-grid; place-content: center; background: transparent; cursor: pointer; flex: none; }
+input[type="checkbox"]:checked, input[type="checkbox"]:indeterminate { background: var(--check); border-color: var(--check); }
+input[type="checkbox"]:checked::after { content: ""; width: 7px; height: 4px; border: solid var(--surface); border-width: 0 0 2px 2px; transform: translateY(-1px) rotate(-45deg); }
+input[type="checkbox"]:indeterminate::after { content: ""; width: 8px; height: 2px; background: var(--surface); }
+
+/* nested legend: top-level group > family > cluster > group */
+.legend { overflow: auto; flex: 1; margin: 0 -6px; padding: 0 6px; }
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+.item { display: grid; grid-template-columns: 12px 14px 11px minmax(0, 1fr) auto; gap: 7px; align-items: center; padding: 3px 0; min-width: 0; border-radius: 4px; }
+.item .arrow { color: var(--muted); font-size: 10px; transition: transform .15s; }
+details[open] > summary .arrow { transform: rotate(90deg); }
+summary.item { cursor: pointer; }
+.item .sw { width: 11px; height: 11px; border-radius: 50%; }
+.item .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item.hit { background: color-mix(in srgb, var(--mark) 22%, transparent); }
+.top > summary .nm { font-weight: 600; }
+.kids { padding-left: 19px; }
+.leaf .arrow { visibility: hidden; }
+.sub4 { padding-left: 19px; }
+
+/* footer: settings + about */
+.foot { border-top: 1px solid var(--line); padding-top: 8px; display: flex; flex-direction: column; gap: 8px; }
+.foot .row { justify-content: space-between; }
+.linkish { border: 0; padding: 2px 0; color: var(--muted); font-size: 13px; }
+.linkish:hover { color: var(--fg); }
+.settings { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
+.settings label { display: flex; gap: 8px; align-items: center; }
+.settings input[type=range] { flex: 1; }
+
+.status { position: absolute; left: 50%; top: max(14px, env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 3;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 12px; font-size: 12.5px; color: var(--muted); white-space: nowrap;
+  transition: opacity .3s; }
+.status.gone { opacity: 0; pointer-events: none; }
+.tip { position: absolute; z-index: 4; pointer-events: none; background: var(--raised); border: 1px solid var(--line); border-radius: 6px;
+  padding: 5px 9px; font-size: 12.5px; line-height: 1.35; transform: translate(12px, 12px); }
+.tip span { color: var(--muted); }
+.handle { display: none; }
+[hidden] { display: none !important; }
+
+/* sources page */
+.page { position: absolute; inset: 0; z-index: 10; background: var(--bg); overflow: auto; }
+.page .inner { max-width: 860px; margin: 0 auto; padding-block: max(20px, env(safe-area-inset-top, 0px)) 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.page header { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: 0; background: var(--bg); padding-block: 8px; z-index: 1; }
+.page h2 { font-size: 22px; margin: 0; text-wrap: balance; }
+.page h3 { font-size: 15px; margin: 28px 0 8px; }
+.page p { max-width: 68ch; margin: 0 0 10px; }
+.page a { color: inherit; text-decoration-color: var(--muted); }
+.src { border-top: 1px solid var(--line); padding: 10px 0; display: grid; gap: 3px; }
+.src .k { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.src .meta { font-size: 12.5px; color: var(--muted); }
+.src ul { margin: 4px 0 0; padding-left: 18px; font-size: 12.5px; color: var(--muted); }
+.src details summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
+.tier { display: inline-block; font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-right: 6px; color: var(--fg); }
+.tier.est { border-style: dashed; color: var(--muted); }
+#cfilter { font: inherit; color: var(--fg); background: var(--raised); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; width: min(320px, 100%); box-sizing: border-box; }
+
+@media (max-width: 700px) {
+  .panel { top: auto; left: 0; right: 0; bottom: 0; width: auto; max-height: 72%; border-radius: 12px 12px 0 0;
+    padding: 6px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); transition: transform .2s; }
+  .panel[data-open="false"] { transform: translateY(calc(100% - 40px)); }
+  .handle { display: flex; justify-content: center; border: 0; padding: 4px 0 6px; color: var(--muted); font-size: 12.5px; }
+  .tip { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .panel, .item .arrow, .status { transition: none; } }
+</style>
+
+</head>
+<body>
+<div id="map" role="img" aria-label="World map of ancestry groups; each dot about 2,000 people"></div>
+<div class="status" id="status" aria-live="polite">Loading dots…</div>
+<div class="tip" id="tip" hidden></div>
+<aside class="panel" id="panel" data-open="true">
+  <button class="handle" id="handle" type="button" aria-expanded="true">Groups</button>
+  <h1>World Ancestry Dots</h1>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search groups, e.g. Tamil, Hausa, Ashkenazi" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-label="Search groups">
+    <ul class="results" id="results" role="listbox" hidden></ul>
+  </div>
+  <div class="row">
+    <button type="button" id="all">Show all</button><button type="button" id="none">Hide all</button>
+    <span class="focus" id="focus" hidden></span>
+  </div>
+  <div class="legend" id="legend" role="tree" aria-label="Groups"></div>
+  <div class="foot">
+    <div class="row">
+      <button type="button" class="linkish" id="setbtn" aria-expanded="false" aria-controls="settings">Settings</button>
+      <button type="button" class="linkish" id="aboutbtn">About and sources</button>
+    </div>
+    <div class="settings" id="settings" hidden>
+      <label for="size">Dot size <input id="size" type="range" min="0.4" max="3" step="0.1" value="1"></label>
+      <label for="shade"><input type="checkbox" id="shade" checked> Shade groups within each family</label>
+      <div id="loadmore" hidden><button type="button" id="more">Load all dots</button> <span id="loadnote"></span></div>
+    </div>
+  </div>
+</aside>
+
+<section class="page" id="about" hidden aria-labelledby="about-h">
+  <div class="inner">
+    <header><h2 id="about-h">About and sources</h2><button type="button" id="aboutclose">Back to map</button></header>
+    <p>Each dot stands for about 2,000 people (a random 1 in 20 of the full map's dots, which are 100 people each). Dots are placed at random among the populated 100 m cells of the area the count comes from, so a dot shows the area a group lives in, not an address. Colours mark ancestry families; groups within a family are shades of its colour. Colours do not describe skin colour.</p>
+    <p>Where a census counts ethnicity or ancestry for small areas, the map uses it. Elsewhere it uses district tables or surveys, a stand-in such as language or citizenship, or, failing those, an estimate from a 1960s homeland map fitted to national shares. Vague answers ("not stated", "Indian" abroad, "foreign") are split by the area's stated mix, the origin country's mix or the migrant mix. Every country's method and known problems are listed below.</p>
+    <h3>Sources used everywhere</h3>
+    <div id="gsrc"></div>
+    <h3>Sources by country</h3>
+    <p><input id="cfilter" type="search" placeholder="Filter countries" aria-label="Filter countries"></p>
+    <div id="csrc"></div>
+  </div>
+</section>
+
+<script src="https://unpkg.com/deck.gl@9.4.0/dist.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = n => n >= 1e9 ? (n / 1e9).toFixed(2) + "B" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const hexRGB = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const coarse = matchMedia("(pointer: coarse)").matches || innerWidth < 700;
+
+let meta, deckgl, low = null, places = [], tileList = new Set(), size = 1, shaded = true, zoom = 1.6, startZoom = 1.6;
+const chunks = [];
+const visible = new Uint8Array(65536).fill(1);       // by leaf gid
+const palette = new Uint8Array(65536 * 3);           // current colour per leaf gid
+const byGid = new Map(), kids = new Map(), l1Of = new Map(), leavesUnder = new Map();
+
+// ---- basemap colours follow the device theme ----
+const darkQ = matchMedia("(prefers-color-scheme: dark)");
+const isDark = () => document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : darkQ.matches;
+const theme = () => isDark()
+  ? { ocean: [13, 17, 23], land: [23, 29, 37], lake: [13, 17, 23], border: [72, 86, 104], adm1: [44, 54, 67], road: [48, 56, 66], roadMajor: [64, 72, 82], text: [214, 220, 228], halo: [13, 17, 23], dotA: 230 }
+  : { ocean: [205, 214, 222], land: [238, 240, 241], lake: [205, 214, 222], border: [150, 160, 172], adm1: [204, 209, 215], road: [221, 214, 200], roadMajor: [214, 196, 160], text: [40, 48, 58], halo: [250, 251, 252], dotA: 235 };
+
+function buildTree() {
+  for (const n of meta.nodes) { byGid.set(n.g, n); if (n.p != null) { if (!kids.has(n.p)) kids.set(n.p, []); kids.get(n.p).push(n); } }
+  for (const a of kids.values()) a.sort((x, y) => y.c - x.c);
+  for (const n of meta.nodes) l1Of.set(n.g, n.l);
+  const collect = g => { const k = kids.get(g); return k && k.length ? k.flatMap(x => collect(x.g)) : [g]; };
+  for (const n of meta.nodes) leavesUnder.set(n.g, collect(n.g));
+}
+const l1Hex = g => meta.l1.find(l => l.gid === l1Of.get(g))?.hex ?? "#888888";
+const colourOf = n => (shaded && n.h) ? n.h : l1Hex(n.g);
+function setPalette() { for (const n of meta.nodes) if (!(kids.get(n.g)?.length)) palette.set(hexRGB(colourOf(n)), n.g * 3); }
+
+function colourChunk(c) {
+  const col = c.colors, gid = c.gid, a = theme().dotA;
+  for (let i = 0, n = gid.length; i < n; i++) {
+    const g = gid[i], o = i * 4, p = g * 3;
+    col[o] = palette[p]; col[o + 1] = palette[p + 1]; col[o + 2] = palette[p + 2]; col[o + 3] = visible[g] ? a : 0;
+  }
+  c.version++;
+}
+
+// ---- layers ----
+const DETAIL = 3.5;                                   // below: small-scale world; above: 1:10m tiles
+const dotRadius = () => size * Math.min(2.1, Math.max(0.5, 0.5 + 0.24 * (zoom - 1)));
+const placeMinZoom = r => r <= 1 ? 0 : 1.2 + r * 0.55;   // Natural Earth scalerank 0 (world cities) .. 10
+function layers() {
+  const t = theme(), detail = zoom >= DETAIL, out = [];
+  if (low) {
+    out.push(new deck.GeoJsonLayer({ id: "land-low", data: low.land, visible: !detail, filled: true, stroked: false, getFillColor: t.land, updateTriggers: { getFillColor: t.land } }));
+    out.push(new deck.GeoJsonLayer({ id: "lakes-low", data: low.lakes, visible: !detail, filled: true, stroked: false, getFillColor: t.lake, updateTriggers: { getFillColor: t.lake } }));
+    out.push(new deck.GeoJsonLayer({ id: "borders-low", data: low.borders, visible: !detail, stroked: true, filled: false, lineWidthUnits: "pixels", getLineWidth: 0.8, getLineColor: t.border, updateTriggers: { getLineColor: t.border } }));
+  }
+  if (detail) for (const [key, d] of tiles) {
+    if (!d) continue;
+    const id = "t" + key;
+    if (d.land) out.push(new deck.GeoJsonLayer({ id: id + "-land", data: d.land, filled: true, stroked: false, getFillColor: t.land, updateTriggers: { getFillColor: t.land } }));
+    if (d.lakes) out.push(new deck.GeoJsonLayer({ id: id + "-lakes", data: d.lakes, filled: true, stroked: false, getFillColor: t.lake, updateTriggers: { getFillColor: t.lake } }));
+  }
+  if (detail) for (const [key, d] of tiles) {     // lines above every tile's land
+    if (!d) continue;
+    const id = "t" + key;
+    if (d.adm1) out.push(new deck.GeoJsonLayer({ id: id + "-adm1", data: d.adm1, visible: zoom >= 4.5, stroked: true, filled: false, lineWidthUnits: "pixels", getLineWidth: 0.6, getLineColor: t.adm1, updateTriggers: { getLineColor: t.adm1 } }));
+    if (d.roads) out.push(new deck.GeoJsonLayer({ id: id + "-roads", data: d.roads, visible: zoom >= 5.5, stroked: true, filled: false, lineWidthUnits: "pixels",
+      getLineWidth: f => f.properties.major ? 1.1 : 0.6, getLineColor: f => f.properties.major ? t.roadMajor : t.road, updateTriggers: { getLineColor: t.road } }));
+    if (d.borders) out.push(new deck.GeoJsonLayer({ id: id + "-borders", data: d.borders, stroked: true, filled: false, lineWidthUnits: "pixels", getLineWidth: 1, getLineColor: t.border, updateTriggers: { getLineColor: t.border } }));
+  }
+  for (const c of chunks) {
+    out.push(new deck.ScatterplotLayer({
+      id: "dots-" + c.i, data: { length: c.n, attributes: { getPosition: { value: c.pos, size: 2 }, getFillColor: { value: c.colors, size: 4, normalized: true } } },
+      radiusUnits: "pixels", getRadius: 1, radiusScale: dotRadius(), radiusMinPixels: 0.4, stroked: false, pickable: !coarse,
+      updateTriggers: { getFillColor: c.version }, parameters: { depthTest: false },
+    }));
+  }
+  const shown = placeLabels();
+  out.push(new deck.TextLayer({
+    id: "places", data: shown, getPosition: p => [p[1], p[2]], getText: p => p[0], characterSet: "auto",
+    fontFamily: "IBM Plex Sans, system-ui, sans-serif", fontWeight: 500, fontSettings: { sdf: true, fontSize: 64, buffer: 6 },
+    getSize: labelSize, getColor: t.text, outlineWidth: 4, outlineColor: [...t.halo, 235],
+    getTextAnchor: "start", getAlignmentBaseline: "center", getPixelOffset: [5, 0],
+    updateTriggers: { getColor: t.text, outlineColor: t.halo },
+  }));
+  out.push(new deck.ScatterplotLayer({ id: "place-pts", data: shown, getPosition: p => [p[1], p[2]], radiusUnits: "pixels", getRadius: 2,
+    getFillColor: t.text, stroked: true, getLineColor: t.halo, lineWidthUnits: "pixels", getLineWidth: 1, updateTriggers: { getFillColor: t.text, getLineColor: t.halo } }));
+  return out;
+}
+// City labels: biggest places first; a label is kept only if its box is clear of those already kept.
+let labelKey = null, labelShown = [];
+const labelSize = p => p[5] || p[3] <= 1 ? 13 : 11.5;
+function placeLabels() {
+  const key = Math.round(zoom * 4) / 4;
+  if (key === labelKey) return labelShown;
+  labelKey = key;
+  const W = 512 * 2 ** key, cell = 96, grid = new Map(), out = [];
+  for (const p of places) {                     // places.json is sorted by rank, then population
+    if (placeMinZoom(p[3]) > key || Math.abs(p[2]) > 84) continue;
+    const r = p[2] * Math.PI / 180;
+    const x = (p[1] + 180) / 360 * W, y = (1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * W;
+    const fs = labelSize(p), b = [x - 4, y - fs * 0.75, x + 7 + p[0].length * fs * 0.58, y + fs * 0.75];
+    let clear = true;
+    for (let gx = Math.floor(b[0] / cell); gx <= Math.floor(b[2] / cell) && clear; gx++)
+      for (let gy = Math.floor(b[1] / cell); gy <= Math.floor(b[3] / cell) && clear; gy++)
+        for (const o of grid.get(gx + "," + gy) ?? []) if (b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]) { clear = false; break; }
+    if (!clear) continue;
+    out.push(p);
+    for (let gx = Math.floor(b[0] / cell); gx <= Math.floor(b[2] / cell); gx++)
+      for (let gy = Math.floor(b[1] / cell); gy <= Math.floor(b[3] / cell); gy++) { const k = gx + "," + gy; if (!grid.has(k)) grid.set(k, []); grid.get(k).push(b); }
+  }
+  return (labelShown = out);
+}
+const redraw = () => deckgl && deckgl.setProps({ layers: layers(), parameters: { clearColor: [...theme().ocean.map(v => v / 255), 1] } });
+const recolour = () => { chunks.forEach(colourChunk); redraw(); syncChecks(); };
+
+// ---- legend ----
+function row(n) {
+  const id = "cb" + n.g;
+  return `<span class="arrow" aria-hidden="true">▶</span><input type="checkbox" id="${id}" data-g="${n.g}" aria-label="Show ${esc(n.n)}">` +
+    `<span class="sw" style="background:${colourOf(n)}" aria-hidden="true"></span>` +
+    `<span class="nm" title="${esc([n.n, n.e].filter(Boolean).join(" · "))}">${esc(n.n)}</span><span class="ct">${fmt(n.c)}</span>`;
+}
+function leafHtml(n, depth) {
+  const sub = kids.get(n.g) ?? [];
+  if (!sub.length) return `<label class="item leaf${depth ? " sub4" : ""}" for="cb${n.g}" data-row="${n.g}">${row(n)}</label>`;
+  return `<details class="grp" data-g="${n.g}"><summary class="item" data-row="${n.g}">${row(n)}</summary><div class="kids">${sub.map(k => leafHtml(k, 1)).join("")}</div></details>`;
+}
+function branch(n, cls) {
+  const sub = kids.get(n.g) ?? [];
+  if (!sub.length) return leafHtml(n, 0);
+  return `<details class="${cls}" data-g="${n.g}"><summary class="item" data-row="${n.g}">${row(n)}</summary><div class="kids">` +
+    sub.map(k => k.lv >= 3 ? leafHtml(k, 0) : branch(k, "grp")).join("") + `</div></details>`;
+}
+function renderLegend() { $("legend").innerHTML = meta.nodes.filter(n => n.lv === 0).map(m => branch(m, "top")).join(""); syncChecks(); }
+function state(g) {
+  const ls = leavesUnder.get(g); let on = 0;
+  for (const x of ls) on += visible[x];
+  return on === 0 ? "off" : on === ls.length ? "on" : "mixed";
+}
+function syncChecks() {
+  document.querySelectorAll("#legend input[type=checkbox]").forEach(cb => {
+    const s = state(+cb.dataset.g); cb.checked = s !== "off"; cb.indeterminate = s === "mixed";
+  });
+}
+function setupLegend() {
+  const lg = $("legend");
+  lg.addEventListener("click", e => {
+    const cb = e.target.closest("summary input[type=checkbox]");   // toggles without opening or closing the section
+    if (cb) { e.preventDefault(); toggle(cb); }
+  });
+  lg.addEventListener("change", e => { const cb = e.target; if (cb.matches("input[type=checkbox]")) toggle(cb, true); });
+  const setAll = v => { visible.fill(v); setFocus(null); recolour(); };
+  $("all").addEventListener("click", () => setAll(1)); $("none").addEventListener("click", () => setAll(0));
+  $("shade").addEventListener("change", e => { shaded = e.target.checked; setPalette(); renderLegend(); chunks.forEach(colourChunk); redraw(); });
+}
+function toggle(cb, fromChange) {
+  const g = +cb.dataset.g;
+  const on = fromChange ? cb.checked : state(g) === "off";
+  for (const x of leavesUnder.get(g)) visible[x] = on ? 1 : 0;
+  setFocus(null); recolour();
+  if (!fromChange) setTimeout(syncChecks, 0);   // the cancelled click restores the box's old state after this handler
+}
+
+// ---- search ----
+let hits = [], sel = 0;
+const norm = s => String(s ?? "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+function pathOf(n) { const out = []; let p = byGid.get(n.p); while (p) { out.unshift(p.n); p = byGid.get(p.p); } return out; }
+function search(q) {
+  q = norm(q).trim();
+  if (!q) return [];
+  const scored = [];
+  for (const n of meta.nodes) {
+    const names = [n.n, n.e, ...(n.a ?? [])].filter(Boolean).map(norm);
+    let s = -1;
+    for (const nm of names) {
+      if (nm === q) s = Math.max(s, 3);
+      else if (nm.startsWith(q)) s = Math.max(s, 2);
+      else if (nm.split(/[\s,()/-]+/).some(w => w.startsWith(q))) s = Math.max(s, 1);
+      else if (q.length >= 3 && nm.includes(q)) s = Math.max(s, 0);
+    }
+    if (s >= 0) scored.push([s, n]);
+  }
+  scored.sort((a, b) => b[0] - a[0] || b[1].c - a[1].c);
+  return scored.slice(0, 12).map(x => x[1]);
+}
+function showResults() {
+  const ul = $("results"), q = $("q").value;
+  hits = search(q); sel = 0;
+  if (!q.trim()) { ul.hidden = true; $("q").setAttribute("aria-expanded", "false"); return; }
+  ul.innerHTML = hits.length ? hits.map((n, i) => {
+    const path = pathOf(n); const where = path.length ? path[path.length - 1] : "Top-level group";
+    return `<li role="option" id="r${i}" data-i="${i}" aria-selected="${i === sel}"><span class="sw" style="width:11px;height:11px;border-radius:50%;background:${colourOf(n)}"></span>` +
+      `<span class="nm">${esc(n.n)} <span class="in">in ${esc(where)}</span></span><span class="ct">${fmt(n.c)}</span></li>`;
+  }).join("") : `<li class="empty">No group matches “${esc(q)}”.</li>`;
+  ul.hidden = false; $("q").setAttribute("aria-expanded", "true");
+}
+function pick(n) {
+  visible.fill(0);
+  for (const x of leavesUnder.get(n.g)) visible[x] = 1;
+  recolour(); setFocus(n);
+  $("results").hidden = true; $("q").setAttribute("aria-expanded", "false"); $("q").value = n.n;
+  // open the legend down to this group and mark it
+  let p = byGid.get(n.p);
+  while (p) { const d = document.querySelector(`details[data-g="${p.g}"]`); if (d) d.open = true; p = byGid.get(p.p); }
+  document.querySelectorAll(".item.hit").forEach(e => e.classList.remove("hit"));
+  const r = document.querySelector(`[data-row="${n.g}"]`);
+  if (r) { r.classList.add("hit"); r.scrollIntoView({ block: "center" }); }
+}
+function setFocus(n) {
+  const f = $("focus");
+  if (!n) { f.hidden = true; document.querySelectorAll(".item.hit").forEach(e => e.classList.remove("hit")); return; }
+  f.innerHTML = `Showing <b>${esc(n.n)}</b> only`; f.hidden = false;
+}
+$("q").addEventListener("input", showResults);
+$("q").addEventListener("focus", showResults);
+$("q").addEventListener("keydown", e => {
+  if ($("results").hidden) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault(); if (!hits.length) return;
+    sel = (sel + (e.key === "ArrowDown" ? 1 : hits.length - 1)) % hits.length;
+    document.querySelectorAll("#results li[role=option]").forEach((li, i) => li.setAttribute("aria-selected", String(i === sel)));
+    $("q").setAttribute("aria-activedescendant", "r" + sel);
+  } else if (e.key === "Enter") { e.preventDefault(); if (hits[sel]) pick(hits[sel]); }
+  else if (e.key === "Escape") { $("results").hidden = true; }
+});
+$("results").addEventListener("mousedown", e => { const li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); pick(hits[+li.dataset.i]); } });
+document.addEventListener("click", e => { if (!e.target.closest(".search")) $("results").hidden = true; });
+
+// ---- hover: name the group under the cursor ----
+function onHover(info) {
+  const tip = $("tip");
+  if (!info.picked || info.index < 0 || !info.layer || !info.layer.id.startsWith("dots-")) { tip.hidden = true; return; }
+  const c = chunks.find(x => x.i === +info.layer.id.split("-")[1]);
+  const n = c && byGid.get(c.gid[info.index]);
+  if (!n || !visible[n.g]) { tip.hidden = true; return; }
+  const l1 = meta.l1.find(l => l.gid === l1Of.get(n.g));
+  tip.innerHTML = `<b>${esc(n.n)}</b><br><span>${esc(l1?.name ?? "")}</span>`;
+  tip.style.left = info.x + "px"; tip.style.top = info.y + "px"; tip.hidden = false;
+}
+
+// ---- about and sources ----
+let srcLoaded = false;
+async function openAbout() {
+  $("about").hidden = false; $("aboutclose").focus();
+  if (srcLoaded) return;
+  const s = await (await fetch("sources.json")).json(); srcLoaded = true;
+  const link = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
+  $("gsrc").innerHTML = s.global.map(g => `<div class="src"><span class="k">${esc(g.name)}</span><div>${link(g.url, g.title)}</div>` +
+    `<div class="meta">${esc(g.publisher)} · ${esc(g.licence)}</div><div>${esc(g.use)}</div></div>`).join("");
+  const render = q => {
+    q = norm(q);
+    $("csrc").innerHTML = s.countries.filter(c => !q || norm(c.name).includes(q) || norm(c.iso).includes(q)).map(c =>
+      `<div class="src"><div><span class="tier${c.tier === "4" ? " est" : ""}">Tier ${esc(c.tier)}</span><b>${esc(c.name)}</b> <span class="meta">${fmt(c.people)} people${c.stale ? " · predates recent displacement" : ""}</span></div>` +
+      `<div>${link(c.url, c.title)}</div><div class="meta">${esc([c.pub, c.year, c.lic].filter(Boolean).join(" · "))}</div>` +
+      (c.probs?.length ? `<details><summary>Known problems (${c.probs.length})</summary><ul>${c.probs.map(p => `<li>${esc(p)}</li>`).join("")}</ul></details>` : "") +
+      `</div>`).join("") || `<p class="meta">No country matches.</p>`;
+  };
+  render(""); $("cfilter").addEventListener("input", e => render(e.target.value));
+}
+$("aboutbtn").addEventListener("click", () => openAbout().catch(e => { $("csrc").textContent = "Could not load the source list: " + e.message; }));
+$("aboutclose").addEventListener("click", () => { $("about").hidden = true; $("aboutbtn").focus(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("about").hidden) $("aboutclose").click(); });
+$("setbtn").addEventListener("click", () => { const s = $("settings"); s.hidden = !s.hidden; $("setbtn").setAttribute("aria-expanded", String(!s.hidden)); });
+
+// ---- detail tiles: the zoom-3 web-mercator tiles on screen, fetched once each ----
+const tiles = new Map();          // "x_y" -> tile data (null while loading)
+function needTiles(vs) {
+  if (vs.zoom < DETAIL - 0.3) return;
+  const vp = new deck.WebMercatorViewport({ ...vs, width: innerWidth, height: innerHeight });
+  const [w, s, e, n] = vp.getBounds();
+  const tx = lon => Math.floor((Math.max(-180, Math.min(179.999, lon)) + 180) / 360 * 8);
+  const ty = lat => { const r = Math.max(-85, Math.min(85, lat)) * Math.PI / 180; return Math.floor((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * 8); };
+  for (let x = tx(w); x <= tx(e); x++) for (let y = ty(n); y <= ty(s); y++) {
+    const key = `${x}_${y}`;
+    if (!tileList.has(key) || tiles.has(key)) continue;
+    tiles.set(key, null);
+    fetch(`base/${key}.json`).then(r => r.json()).then(d => { tiles.set(key, d); redraw(); }).catch(() => tiles.delete(key));
+  }
+}
+
+// ---- view: dot size follows zoom; the dot-count note leaves at the first zoom ----
+let lastBucket = null, pillGone = false;
+function onView({ viewState }) {
+  zoom = viewState.zoom;
+  needTiles(viewState);
+  if (!pillGone && loadedOnce && Math.abs(zoom - startZoom) > 0.15) { pillGone = true; $("status").classList.add("gone"); }
+  const bucket = [Math.round(zoom * 8), zoom >= DETAIL, zoom >= 4.5, zoom >= 5.5].join();
+  if (bucket !== lastBucket) { lastBucket = bucket; redraw(); }
+  return viewState;
+}
+
+async function main() {
+  startZoom = zoom = innerWidth < 700 ? 0.6 : 1.6;
+  deckgl = new deck.DeckGL({ useDevicePixels: coarse ? 1 : true, container: "map", initialViewState: { longitude: 30, latitude: 22, zoom, minZoom: 0.5, maxZoom: 10 },
+    controller: true, views: new deck.MapView({ repeat: false }), layers: [], onHover: coarse ? null : onHover, pickingRadius: 3, onViewStateChange: onView,
+    getCursor: ({ isDragging }) => isDragging ? "grabbing" : "grab", parameters: { clearColor: [...theme().ocean.map(v => v / 255), 1] } });
+  meta = await (await fetch("meta.json")).json();
+  buildTree(); setPalette(); renderLegend(); setupLegend();
+  const [lo, pl] = await Promise.all([fetch("base/low.json").then(r => r.json()), fetch("base/places.json").then(r => r.json())]);
+  low = lo; places = pl.places; tileList = new Set(pl.tiles); labelKey = null;
+  redraw();
+  // Phones start with the first million dots (a random quarter); Settings > Load all dots fetches the rest.
+  const lite = location.hash === "#lite" || (coarse && location.hash !== "#full");
+  await loadChunks(lite ? meta.chunks.slice(0, 1) : meta.chunks);
+}
+let loaded = 0, loadedOnce = false;
+async function loadChunks(list) {
+  for (const ch of list) {
+    const i = meta.chunks.indexOf(ch);
+    if (chunks.some(c => c.i === i)) continue;
+    const b64 = await (await fetch(ch.file)).text();
+    let bytes;
+    if (Uint8Array.fromBase64) bytes = Uint8Array.fromBase64(b64);
+    else { const bin = atob(b64); bytes = new Uint8Array(bin.length); for (let k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k); }
+    const n = ch.n, buf = bytes.buffer;
+    const c = { i, n, pos: new Float32Array(buf, 0, n * 2), gid: new Uint16Array(buf, n * 8, n), colors: new Uint8Array(n * 4), version: 0 };
+    colourChunk(c); chunks.push(c); loaded += n; redraw();
+    if (!pillGone) $("status").textContent = `Loaded ${fmt(loaded)} of ${fmt(meta.total)} dots`;
+    await new Promise(r => setTimeout(r, 0));
+  }
+  const per = Math.round(meta.people_per_dot * meta.total / loaded / 100) * 100;
+  $("status").textContent = `${fmt(loaded)} dots · 1 dot ≈ ${per.toLocaleString("en")} people`;
+  loadedOnce = true;
+  $("loadmore").hidden = loaded >= meta.total;
+  $("loadnote").textContent = loaded < meta.total ? `(showing ${fmt(loaded)} of ${fmt(meta.total)}; 1 dot ≈ ${per.toLocaleString("en")} people)` : "";
+}
+$("more").addEventListener("click", () => { $("loadnote").textContent = "Loading…"; loadChunks(meta.chunks); });
+$("size").addEventListener("input", e => { size = +e.target.value; redraw(); });
+$("handle").addEventListener("click", () => { const p = $("panel"), o = p.dataset.open !== "true"; p.dataset.open = String(o); $("handle").setAttribute("aria-expanded", String(o)); });
+if (innerWidth < 700) { $("panel").dataset.open = "false"; $("handle").setAttribute("aria-expanded", "false"); }
+const retheme = () => { chunks.forEach(colourChunk); redraw(); };
+darkQ.addEventListener("change", retheme);
+new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+main().catch(e => { $("status").textContent = "Could not load the map data: " + e.message; });
+</script>
+
+</body>
+</html>
