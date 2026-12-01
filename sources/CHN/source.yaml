@@ -1,0 +1,29 @@
+tier: 2a
+publisher: "National Bureau of Statistics of China / Office of the Leading Group of the State Council for the Seventh National Population Census (online edition (c) China Statistics Press)"
+title: "China Population Census Yearbook 2020 (中国人口普查年鉴-2020), table 1-4 各地区分性别、民族的人口 (population by province, sex and nationality)"
+url: "https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/A0104.xls"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found; online yearbook carries (c) China Statistics Press"
+licence_risk: unknown
+licence_status: ok
+year: 2020
+retrieved: 2026-12-01
+sha256:
+  A0104.xls: 4a0eb3fd0c77fdc7f7bd659bf710f0304d0c64f4e230860d6cd216839d7c000b
+  geoBoundaries-CHN-ADM3.geojson: cb9824d80ec658c07f04e134f1991e3e160da10778198b829b6cd4292a58c746
+  geoBoundaries-CHN-ADM1.geojson: db0a9a5cc036a9edd285b48f2faa27bf2b55eb7c2802774f96642c8909e27033
+  ne_10m_admin_1_states_provinces.zip (shared, data/raw/ne): efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05
+unit_level: "province (31 mainland provinces, mean ~45 M people); placement inside provinces modelled from GREG homelands (D-020)"
+mix_level: null
+boundary_vintage: "geoBoundaries CHN ADM3 (OSM, 2017; ODbL 1.0) dissolved to provinces by Natural Earth 10m admin-1 (public domain); geoBoundaries ADM1 (Wikimedia SVG) not used, too coarse"
+sample_fraction: null
+category_basis: [official_category, citizenship]
+known_problems:
+  - "Province level only; county tables with 56 groups exist only in print provincial yearbooks."
+  - "Within-province placement is modelled (GREG homelands + urban blending), not observed."
+  - "Minzu is an administratively registered category, not free self-identification; Han sub-groups are not counted."
+  - "Provincial totals exclude ~2 M active-duty military (national 1,411,778,724 vs provincial sum 1,409,778,724)."
+  - "Hong Kong, Macau and Taiwan are separate WorldPop countries and not in this table."
+stale: false

@@ -38753,3 +38753,64 @@
     glottolog: null
     epr: null
   notes: Panama census 'negro(a)' and 'otro' Afro-descendant answers.
+- id: unk.african_unspecified
+  gid: 3280
+  name: Black African, origin not stated
+  level: 3
+  parent: unk.nfs
+  endonym: null
+  alt_names:
+  - African unspecified
+  - Black African
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Census answers of 'African' with no country or group. Their top-level group cannot be known (rule 7); several sub-Saharan
+    L1s are possible.
+- id: unk.black_unspecified
+  gid: 3281
+  name: Black, origin not stated
+  level: 3
+  parent: unk.nfs
+  endonym: null
+  alt_names:
+  - Black British
+  - Other Black
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Answers such as 'Black British' or 'Other Black' that name neither an African nor a Caribbean origin.
+- id: unk.asian_unspecified
+  gid: 3282
+  name: Asian, origin not stated
+  level: 3
+  parent: unk.nfs
+  endonym: null
+  alt_names:
+  - Other Asian
+  - Asian unspecified
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Answers of 'Asian' or 'Other Asian' with no country or group.
+- id: nwe.white_nir
+  gid: 3283
+  name: White, Northern Ireland
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: null
+  alt_names:
+  - White Northern Irish
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Northern Ireland's census has one White category; Irish, British, Ulster-Scots and Northern Irish identities are
+    not distinguished in it (national identity is a separate question and is not ethnicity).

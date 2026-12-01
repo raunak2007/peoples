@@ -1,0 +1,32 @@
+tier: '4'
+publisher: Uganda Bureau of Statistics (UBOS)
+title: 'The National Population and Housing Census 2014 - Main Report, Appendix Table A8: Population by Ethnicity/Citizenship
+  by Sex and Residence'
+url: https://www.ubos.org/
+mirror_url: https://unstats.un.org/unsd/demographic/sources/census/wphc/Uganda/UGA-2016-05-23.pdf
+manual_fetch: false
+account_required: false
+licence: not found
+licence_risk: unknown
+licence_status: ok
+year: 2014
+retrieved: '2026-12-01'
+sha256:
+  UGA-2016-05-23.pdf: 869ad031bb2e44db8d3936fdd6d112c6a1c9ce3a5e2266d61a9b75209b57aec4
+unit_level: national total only
+mix_level: null
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- self_id
+known_problems:
+- National totals only (sub-county ethnicity exists only in the IPUMS 10% sample, non-commercial licence).
+- The 2024 census national tribe table was withdrawn and reissued in Oct 2024 after errors; not used.
+- Small groups without a taxonomy leaf (Aliba, Banyaruguru, Gimara, Mening, Napore, Ngikutio, Reli, Shana, Vonoma) and non-African
+  citizens are left to the homeland model.
+- '"Sudan" citizens (118,836, 2014) are mostly South Sudanese refugees and go to nsa.south_sudanese_unspecified.'
+- Refugee numbers have grown greatly since 2014 (South Sudan, DR Congo).
+stale: false
+national_targets_only: true
+sources_used:
+- https://www.ubos.org/

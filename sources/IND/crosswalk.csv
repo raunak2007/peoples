@@ -1,0 +1,1168 @@
+source_code,source_label,group_id,share,basis,confidence,note
+MT|001002,Assamese,sas.assamese,1.0,language,high,
+MT|001999,1 Others,sas.assamese,1.0,language,low,other mother tongues grouped under Assamese
+MT|002007,Bengali,sas.bengali,1.0,language,high,
+MT|002011,Chakma,tbu.chakma,1.0,language,high,
+MT|002015,Haijong/Hajong,tbu.hajong,1.0,language,high,
+MT|002044,Rajbangsi,sas.rajbanshi,1.0,language,high,
+MT|002999,2 Others,sas.bengali,1.0,language,low,other mother tongues grouped under Bengali
+MT|003001,Bodo/Boro,tbu.bodo,1.0,language,high,
+MT|003003,Kachari,tbu.bodo,1.0,language,medium,Kachari (Bodo-Kachari)
+MT|003004,Mech/Mechhia,tbu.bodo,1.0,language,high,Mech
+MT|003999,3 Others,tbu.bodo,1.0,language,low,other mother tongues grouped under Bodo
+MT|004001,Dogri,sas.dogri,1.0,language,high,
+MT|004999,4 Others,sas.dogri,1.0,language,low,
+MT|005018,Gujarati,sas.gujarati,1.0,language,high,
+MT|005019,Gujrao/Gujrau,sas.gujarati,1.0,language,medium,"Gujrao/Gujrau, Gujarati group"
+MT|005052,Pattani,sas.gujarati,1.0,language,medium,"Pattani, Gujarati dialect"
+MT|005054,Ponchi,sas.gujarati,1.0,language,medium,"Ponchi, Gujarati group"
+MT|005057,Saurashtra/Saurashtri,sas.saurashtra,1.0,language,high,
+MT|005999,5 Others,sas.gujarati,1.0,language,low,
+MT|006030,Awadhi,sas.awadhi,1.0,language,high,
+MT|006040,Baghati/Baghati Pahari,sas.himachali,1.0,language,high,Western Pahari
+MT|006042,Bagheli/Baghel Khandi,sas.bagheli,1.0,language,high,
+MT|006045,Bagri Rajasthani,sas.bagri,1.0,language,high,
+MT|006066,Banjari,sas.lambadi,1.0,language,high,Banjari
+MT|006086,Bhadrawahi,sas.himachali,1.0,language,medium,"Bhadrawahi, Western Pahari (J&K)"
+MT|006089,Bhagoria,sas.other,1.0,language,low,"Bhagoria, Hindi group"
+MT|006096,Bharmauri/Gaddi,sas.gaddi,1.0,language,high,Bharmauri/Gaddi
+MT|006102,Bhojpuri,sas.bhojpuri,1.0,language,high,
+MT|006119,Bishnoi,sas.rajasthani,1.0,language,low,"Bishnoi, Rajasthani dialect"
+MT|006123,Brajbhasha,sas.braj,1.0,language,high,
+MT|006125,Bundeli/Bundel khandi,sas.bundeli,1.0,language,high,
+MT|006133,Chambeali/Chamrali,sas.himachali,1.0,language,high,Chambeali
+MT|006142,Chhattisgarhi,sas.chhattisgarhi,1.0,language,high,
+MT|006149,Churahi,sas.himachali,1.0,language,high,Churahi
+MT|006173,Dhundhari,sas.dhundhari,1.0,language,high,
+MT|006195,Garhwali,sas.garhwali,1.0,language,high,
+MT|006198,Gawari,sas.other,1.0,language,low,Gawari/Gowari
+MT|006207,Gojri/Gujjari/Gujar,sas.gujjar,1.0,language,high,Gojri
+MT|006231,Handuri,sas.himachali,1.0,language,high,Handuri
+MT|006232,Hara/Harauti,sas.harauti,1.0,language,high,
+MT|006235,Haryanvi,sas.haryanvi,1.0,language,high,
+MT|006240,Hindi,sas.hindi,1.0,language,high,
+MT|006265,Jaunpuri/Jaunsari,sas.jaunsari,1.0,language,high,
+MT|006291,Kangri,sas.himachali,1.0,language,high,Kangri
+MT|006311,Khari Boli,sas.hindi,1.0,language,high,Khari Boli
+MT|006320,Khortha/Khotta,sas.khortha,1.0,language,high,
+MT|006336,Kulvi,sas.himachali,1.0,language,high,Kulvi
+MT|006340,Kumauni,sas.kumaoni,1.0,language,high,
+MT|006345,Kurmali Thar,sas.kurmali,1.0,language,high,
+MT|006353,Lamani/Lambadi,sas.lambadi,1.0,language,high,
+MT|006355,Laria,sas.chhattisgarhi,1.0,language,medium,"Laria, Chhattisgarhi dialect"
+MT|006358,Lodhi,sas.other,1.0,language,low,Lodhi
+MT|006376,Magadhi/Magahi,sas.magahi,1.0,language,high,
+MT|006391,Malvi,sas.malvi,1.0,language,high,
+MT|006394,Mandeali,sas.himachali,1.0,language,high,Mandeali
+MT|006400,Marwari,sas.marwari,1.0,language,high,
+MT|006408,Mewari,sas.mewari,1.0,language,high,
+MT|006409,Mewati,sas.mewati,1.0,language,high,
+MT|006420,Nagpuria,sas.nagpuri,1.0,language,high,Nagpuria
+MT|006432,Nimadi,sas.nimadi,1.0,language,high,
+MT|006438,Padari,sas.himachali,1.0,language,medium,"Padari, Western Pahari (J&K)"
+MT|006439,Pahari,sas.himachali,1.0,language,medium,Pahari; Himachal default
+MT|006449,Palmuha,sas.other,1.0,language,low,Palmuha
+MT|006451,Panch Pargania,sas.panchpargania,1.0,language,high,
+MT|006452,Pando/Pandwani,sas.other,1.0,language,low,Pando/Pandwani
+MT|006454,Pangwali,sas.himachali,1.0,language,high,Pangwali
+MT|006466,Pawari/Powari,sas.other,1.0,language,medium,Pawari/Powari
+MT|006476,Puran/Puran Bhasha,sas.other,1.0,language,low,Puran
+MT|006489,Rajasthani,sas.rajasthani,1.0,language,high,
+MT|006503,Sadan/Sadri,sas.nagpuri,1.0,language,high,Sadan/Sadri
+MT|006530,Sirmauri,sas.himachali,1.0,language,high,Sirmauri
+MT|006535,Sondwari,sas.malvi,1.0,language,medium,Sondwari
+MT|006541,Sugali,sas.lambadi,1.0,language,high,Sugali
+MT|006547,Surgujia,sas.surgujia,1.0,language,high,
+MT|006548,Surjapuri,sas.surjapuri,1.0,language,high,
+MT|006999,6 Others,sas.other,1.0,language,medium,other mother tongues grouped under Hindi (14.9M in Bihar); not split (rule 8)
+MT|007002,Badaga,dsa.badaga,1.0,language,high,
+MT|007016,Kannada,dsa.kannadiga,1.0,language,high,
+MT|007027,Kuruba/Kurumba,dsa.kurumba,1.0,language,high,
+MT|007041,Prakritha/Prakritha Bhasha,dsa.kannadiga,1.0,language,low,"Prakritha, grouped under Kannada"
+MT|007999,7 Others,dsa.kannadiga,1.0,language,low,
+MT|008005,Kashmiri,sas.kashmiri,1.0,language,high,
+MT|008010,Kishtwari,sas.kashmiri,1.0,language,medium,Kishtwari
+MT|008018,Siraji,sas.kashmiri,1.0,language,medium,Siraji
+MT|008019,Dardi,sas.shina,1.0,language,low,Dardi
+MT|008999,8 Others,sas.kashmiri,1.0,language,low,
+MT|009011,Konkani,sas.konkani,1.0,language,high,
+MT|009013,Kudubi/Kudumbi,sas.konkani,1.0,language,medium,Kudubi
+MT|009016,Malwani,sas.konkani,1.0,language,medium,Malwani
+MT|009020,Nawait,sas.konkani,1.0,language,medium,Nawait
+MT|009028,Gorboli/Goru/Gorwani,sas.lambadi,1.0,language,medium,Gorboli/Goru (Gor Banjara speech)
+MT|009999,9 Others,sas.konkani,1.0,language,low,
+MT|010008,Maithili,sas.maithili,1.0,language,high,
+MT|010011,Purbi Maithili,sas.maithili,1.0,language,high,
+MT|010013,Thati,sas.maithili,1.0,language,medium,Thati/Thethi
+MT|010014,Tharu,dsa.tharu,1.0,language,high,
+MT|010999,10 Others,sas.maithili,1.0,language,low,
+MT|011016,Malayalam,dsa.malayali,1.0,language,high,
+MT|011023,Pania,dsa.paniya,1.0,language,high,
+MT|011026,Yerava,dsa.other_dravidian_adivasi,1.0,language,medium,Yerava
+MT|011999,11 Others,dsa.malayali,1.0,language,low,
+MT|012003,Manipuri,tbu.meitei,1.0,language,high,
+MT|012999,12 Others,tbu.meitei,1.0,language,low,
+MT|013004,Are,sas.marathi,1.0,language,medium,Are
+MT|013060,Koli,sas.marathi,1.0,language,medium,Koli (Marathi group)
+MT|013071,Marathi,sas.marathi,1.0,language,high,
+MT|013999,13 Others,sas.marathi,1.0,language,low,
+MT|014011,Nepali,sas.nepali,1.0,language,high,
+MT|014999,14 Others,sas.nepali,1.0,language,low,
+MT|015006,Bhatri,dsa.bhatra,1.0,language,high,Bhatri
+MT|015007,Bhuiya/Bhuyan[Ori],dsa.bhuiya,1.0,language,high,
+MT|015010,Bhumijali,dsa.bhumij,1.0,language,medium,Bhumijali
+MT|015014,Desia,sas.odia,1.0,language,medium,Desia (Koraput Odia)
+MT|015043,Odia,sas.odia,1.0,language,high,
+MT|015051,Proja (Ori),dsa.paroja,1.0,language,high,Proja
+MT|015055,Relli,sas.odia,1.0,language,low,Relli
+MT|015058,Sambalpuri,sas.sambalpuri,1.0,language,high,
+MT|015999,15 Others,sas.odia,1.0,language,low,
+MT|016002,Bagri,sas.bagri,1.0,language,high,
+MT|016005,Bhateali,sas.himachali,1.0,language,medium,Bhateali
+MT|016006,Bilaspuri Kahluri,sas.himachali,1.0,language,high,Bilaspuri
+MT|016038,Punjabi,sas.punjabi,1.0,language,high,
+MT|016999,16 Others,sas.punjabi,1.0,language,low,
+MT|017002,Sanskrit,sas.indian_unspecified,1.0,language,low,Sanskrit
+MT|017999,17 Others,sas.indian_unspecified,1.0,language,low,"Sanskrit group, others"
+MT|018010,Karmali,dsa.other_munda,1.0,language,medium,Karmali
+MT|018011,Mahili,dsa.mahali,1.0,language,high,Mahili
+MT|018040,Santali,dsa.santal,1.0,language,high,
+MT|018999,18 Others,dsa.santal,1.0,language,low,
+MT|019002,Bhatia,sas.sindhi,1.0,language,medium,Bhatia
+MT|019008,Kachchhi,sas.kutchi,1.0,language,high,
+MT|019014,Sindhi,sas.sindhi,1.0,language,high,
+MT|019999,19 Others,sas.sindhi,1.0,language,low,
+MT|020006,Irula/Irular Mozhi,dsa.irula,1.0,language,high,
+MT|020009,Kaikadi,dsa.other,1.0,language,low,Kaikadi
+MT|020015,Korava,dsa.yerukula,1.0,language,medium,Korava
+MT|020027,Tamil,dsa.tamil,1.0,language,high,
+MT|020029,Yerukala/Yerukula,dsa.yerukula,1.0,language,high,
+MT|020999,20 Others,dsa.tamil,1.0,language,low,
+MT|021046,Telugu,dsa.telugu,1.0,language,high,
+MT|021048,Vadari,dsa.telugu,1.0,language,medium,Vadari
+MT|021999,21 Others,dsa.telugu,1.0,language,low,
+MT|022015,Urdu,sas.urdu,1.0,language,high,
+MT|022016,Bhansari,sas.urdu,1.0,language,low,Bhansari
+MT|022999,22 Others,sas.urdu,1.0,language,low,
+MT|023003,Adi,tbu.adi,1.0,language,high,
+MT|023006,Adi Gallong/Gallong,tbu.galo,1.0,language,high,
+MT|023010,Adi Miniyong/Miniyong,tbu.adi,1.0,language,high,Minyong
+MT|023040,Talgalo,tbu.galo,1.0,language,medium,Talgalo
+MT|023999,23 Others,tbu.adi,1.0,language,low,
+MT|024001,Afghani/Kabuli/Pashto,iac.pashtun,1.0,language,high,
+MT|024999,24 Others,iac.pashtun,1.0,language,low,
+MT|025001,Anal,tbu.naga.anal,1.0,language,high,
+MT|025999,25 Others,tbu.naga.anal,1.0,language,low,
+MT|026002,Angami,tbu.naga.angami,1.0,language,high,
+MT|026999,26 Others,tbu.naga.unspecified,1.0,language,low,other mother tongues grouped under Angami (112k in Nagaland)
+MT|027001,Ao,tbu.naga.ao,1.0,language,high,
+MT|027003,Chungli,tbu.naga.ao,1.0,language,high,Chungli
+MT|027005,Mongsen,tbu.naga.ao,1.0,language,high,Mongsen
+MT|027999,27 Others,tbu.naga.ao,1.0,language,low,
+MT|028001,Arabic/Arbi,mena.arab_unspecified,1.0,language,low,Arabic as mother tongue
+MT|028999,28 Others,mena.arab_unspecified,1.0,language,low,
+MT|029002,Balti,tbu.balti,1.0,language,high,
+MT|029999,29 Others,tbu.balti,1.0,language,low,
+MT|030002,Baori,dsa.bhil,1.0,language,low,"Baori, Bhili group"
+MT|030003,Barel,dsa.bhil,1.0,language,high,Barel
+MT|030006,Bhilali,dsa.bhilala,1.0,language,high,Bhilali
+MT|030007,Bhili/Bhilodi,dsa.bhil,1.0,language,high,
+MT|030011,Chodhari,dsa.chaudhri,1.0,language,high,
+MT|030015,Dhodia,dsa.dhodia,1.0,language,high,
+MT|030020,Gamti/Gavit,dsa.gamit,1.0,language,high,
+MT|030021,Garasia,dsa.bhil,1.0,language,medium,Garasia
+MT|030035,Kokna/Kokni/Kukna,dsa.kokna,1.0,language,high,
+MT|030049,Mawchi,dsa.gamit,1.0,language,high,Mawchi
+MT|030066,Paradhi,dsa.other_adivasi_other,1.0,language,medium,Paradhi
+MT|030068,Pawri,dsa.bhil,1.0,language,medium,Pawri
+MT|030070,Rathi,dsa.rathwa,1.0,language,medium,Rathi
+MT|030073,Tadavi,dsa.bhil,1.0,language,medium,Tadavi
+MT|030075,Varli,dsa.warli,1.0,language,high,
+MT|030076,Vasava,dsa.bhil,1.0,language,high,Vasava
+MT|030078,Wagdi,dsa.bhil,1.0,language,high,Wagdi
+MT|030999,30 Others,dsa.bhil,1.0,language,low,
+MT|031001,Bhotia,tbu.bhutia,1.0,language,high,
+MT|031011,Bauti,tbu.ladakhi,1.0,language,medium,"Bauti (Bhoti, Ladakh)"
+MT|031999,31 Others,tbu.bhutia,1.0,language,low,
+MT|032002,Bhumij,dsa.bhumij,1.0,language,high,
+MT|032999,32 Others,dsa.bhumij,1.0,language,low,
+MT|033003,Bishnupriya Manipuri/Manipuri Bishnupriya,sas.bishnupriya,1.0,language,high,
+MT|033999,33 Others,sas.bishnupriya,1.0,language,low,
+MT|034001,Chakhesang,tbu.naga.chakhesang,1.0,language,high,
+MT|035001,Chakru/Chokri,tbu.naga.chakhesang,1.0,language,high,Chokri
+MT|036001,Chang,tbu.naga.chang,1.0,language,high,
+MT|037001,Coorgi/Kodagu,dsa.kodava,1.0,language,high,
+MT|037003,Kodava,dsa.kodava,1.0,language,high,
+MT|038001,Deori,tbu.deori,1.0,language,high,
+MT|039002,Dimasa,tbu.dimasa,1.0,language,high,
+MT|039999,39 Others,tbu.dimasa,1.0,language,low,
+MT|040001,English,sas.indian_unspecified,1.0,language,low,English as mother tongue
+MT|041001,Gadaba,dsa.gadaba,1.0,language,high,
+MT|041999,41 Others,dsa.gadaba,1.0,language,low,
+MT|042001,Gangte,tbu.gangte,1.0,language,high,
+MT|043005,Garo,tbu.garo,1.0,language,high,
+MT|043999,43 Others,tbu.garo,1.0,language,low,
+MT|044002,Dorli,dsa.gond,1.0,language,medium,Dorli
+MT|044007,Gondi,dsa.gond,1.0,language,high,
+MT|044013,Kalari,dsa.gond,1.0,language,medium,Kalari
+MT|044017,Maria/ Muria,dsa.gond,1.0,language,high,Maria/Muria
+MT|044999,44 Others,dsa.gond,1.0,language,low,
+MT|045001,Halabi,dsa.halba,1.0,language,high,
+MT|045999,45 Others,dsa.halba,1.0,language,low,
+MT|046003,Halam,tbu.kuki,1.0,language,high,Halam
+MT|046999,46 Others,tbu.kuki,1.0,language,low,
+MT|047001,Hmar,tbu.hmar,1.0,language,high,
+MT|048004,Ho,dsa.ho,1.0,language,high,
+MT|048007,Lohara,dsa.other_munda,1.0,language,medium,Lohara
+MT|049002,Jatapu,dsa.other_dravidian_adivasi,1.0,language,medium,Jatapu
+MT|049999,49 Others,dsa.other_dravidian_adivasi,1.0,language,low,
+MT|050001,Juang,dsa.juang,1.0,language,high,
+MT|051003,Kabui,tbu.naga.rongmei,1.0,language,high,Kabui
+MT|051005,Rongmei,tbu.naga.rongmei,1.0,language,high,
+MT|051999,51 Others,tbu.naga.rongmei,1.0,language,low,
+MT|052002,Karbi/Mikir,tbu.karbi,1.0,language,high,
+MT|053002,Ahirani,sas.khandeshi,1.0,language,high,Ahirani
+MT|053004,Dangi,sas.khandeshi,1.0,language,medium,Dangi
+MT|053005,Gujari,sas.khandeshi,1.0,language,low,Gujari (Khandesh)
+MT|053006,Khandeshi,sas.khandeshi,1.0,language,high,
+MT|053999,53 Others,sas.khandeshi,1.0,language,low,
+MT|054005,Kharia,dsa.kharia,1.0,language,high,
+MT|054999,54 Others,dsa.kharia,1.0,language,low,
+MT|055007,Khasi,msea.khasi,1.0,language,high,
+MT|055009,Lyngngam,msea.khasi,1.0,language,high,Lyngngam
+MT|055012,Pnar/Synteng,msea.khasi,1.0,language,high,Pnar
+MT|055015,War,msea.khasi,1.0,language,high,War
+MT|055999,55 Others,msea.khasi,1.0,language,low,
+MT|056003,Khezha,tbu.naga.chakhesang,1.0,language,high,Khezha
+MT|056999,56 Others,tbu.naga.chakhesang,1.0,language,low,
+MT|057001,Khiemnungan,tbu.naga.khiamniungan,1.0,language,high,
+MT|057999,57 Others,tbu.naga.khiamniungan,1.0,language,low,
+MT|058001,Khond/Kondh,dsa.khond,1.0,language,high,
+MT|058006,Kuvi,dsa.khond,1.0,language,high,Kuvi
+MT|059003,Kinnauri,tbu.kinnaura,1.0,language,high,
+MT|059999,59 Others,tbu.kinnaura,1.0,language,low,
+MT|060002,Kisan,dsa.kisan,1.0,language,high,
+MT|061002,Koch,tbu.koch,1.0,language,high,
+MT|061999,61 Others,tbu.koch,1.0,language,low,
+MT|062003,Koda/Kora,dsa.koda,1.0,language,high,
+MT|062999,62 Others,dsa.koda,1.0,language,low,
+MT|063001,Kolami,dsa.kolam,1.0,language,high,
+MT|064001,Kom,tbu.other_kuki_chin_naga,1.0,language,high,Kom
+MT|065002,Kodu,dsa.khond,1.0,language,medium,Kodu/Kodi
+MT|065003,Konda,dsa.konda_dora,1.0,language,high,Konda
+MT|065999,65 Others,dsa.konda_dora,1.0,language,low,
+MT|066001,Konyak,tbu.naga.konyak,1.0,language,high,
+MT|067001,Korku,dsa.korku,1.0,language,high,
+MT|067004,Muwasi,dsa.korku,1.0,language,medium,Muwasi
+MT|067999,67 Others,dsa.korku,1.0,language,low,
+MT|068003,Koraku,dsa.korwa,1.0,language,medium,Koraku
+MT|068999,68 Others,dsa.korwa,1.0,language,low,
+MT|069002,Koya,dsa.koya,1.0,language,high,
+MT|070001,Kui,dsa.khond,1.0,language,high,Kui
+MT|070999,70 Others,dsa.khond,1.0,language,low,
+MT|071008,Kuki,tbu.kuki,1.0,language,high,
+MT|071999,71 Others,tbu.kuki,1.0,language,low,
+MT|072024,Kurukh/Oraon,dsa.oraon,1.0,language,high,
+MT|072999,72 Others,dsa.oraon,1.0,language,low,
+MT|073003,Ladakhi,tbu.ladakhi,1.0,language,high,
+MT|074002,Lahauli,tbu.lahauli,1.0,language,high,
+MT|074999,74 Others,tbu.lahauli,1.0,language,low,
+MT|075001,Bahawal Puri,sas.saraiki,1.0,language,high,Bahawalpuri
+MT|075006,Hindi Multani,sas.saraiki,1.0,language,high,Hindi Multani
+MT|075999,75 Others,sas.saraiki,1.0,language,low,"Lahnda, others"
+MT|076002,Mara,tbu.mara,1.0,language,high,
+MT|076999,76 Others,tbu.mara,1.0,language,low,
+MT|077001,Lalung,tbu.tiwa,1.0,language,high,
+MT|078001,Lepcha,tbu.lepcha,1.0,language,high,
+MT|079002,Liangmei,tbu.naga.zeliang,1.0,language,high,Liangmei
+MT|079999,79 Others,tbu.naga.zeliang,1.0,language,low,
+MT|080002,Limbu,tbu.limbu,1.0,language,high,
+MT|080999,80 Others,tbu.limbu,1.0,language,low,
+MT|081001,Lotha,tbu.naga.lotha,1.0,language,high,
+MT|082005,Lushai/Mizo,tbu.mizo,1.0,language,high,
+MT|082999,82 Others,tbu.mizo,1.0,language,low,
+MT|083002,Pahariya,dsa.malto,1.0,language,high,Pahariya (Malto)
+MT|083004,Kulehiya,dsa.malto,1.0,language,medium,Kulehiya
+MT|083999,83 Others,dsa.malto,1.0,language,low,
+MT|084001,Mao,tbu.naga.mao,1.0,language,high,
+MT|084003,Paola,tbu.naga.other,1.0,language,medium,Paola (Poumai Naga)
+MT|084999,84 Others,tbu.naga.mao,1.0,language,low,
+MT|085001,Maram,tbu.naga.maram,1.0,language,high,
+MT|086001,Maring,tbu.naga.maring,1.0,language,high,
+MT|087003,Miri/Mishing,tbu.mising,1.0,language,high,
+MT|088007,Mishmi,tbu.mishmi,1.0,language,high,
+MT|088999,88 Others,tbu.mishmi,1.0,language,low,
+MT|089004,Mogh,tbu.marma,1.0,language,high,Mogh
+MT|089999,89 Others,tbu.marma,1.0,language,low,
+MT|090003,Monpa,tbu.monpa,1.0,language,high,
+MT|091006,Kol,dsa.kol,1.0,language,high,
+MT|091009,Munda,dsa.munda_people,1.0,language,high,
+MT|091999,91 Others,dsa.munda_people,1.0,language,low,
+MT|092005,Mundari,dsa.munda_people,1.0,language,high,Mundari
+MT|092999,92 Others,dsa.munda_people,1.0,language,low,
+MT|093001,Nicobarese,msea.nicobarese,1.0,language,high,
+MT|094001,Apatani,tbu.apatani,1.0,language,high,
+MT|094007,Nissi/Dafla,tbu.nyishi,1.0,language,high,
+MT|094008,Tagin,tbu.tagin,1.0,language,high,
+MT|094999,94 Others,tbu.nyishi,1.0,language,low,
+MT|095003,Nocte,tbu.nocte,1.0,language,high,
+MT|095999,95 Others,tbu.nocte,1.0,language,low,
+MT|096002,Paite,tbu.paite,1.0,language,high,
+MT|096999,96 Others,tbu.paite,1.0,language,low,
+MT|097001,Dhurwa,dsa.paroja,1.0,language,medium,Dhurwa
+MT|097999,97 Others,dsa.paroja,1.0,language,low,
+MT|098001,Pawi,tbu.chin,1.0,language,medium,Pawi (Lai)
+MT|100001,Phom,tbu.naga.phom,1.0,language,high,
+MT|101006,Pochury,tbu.naga.pochury,1.0,language,high,
+MT|101999,101 Others,tbu.naga.pochury,1.0,language,low,
+MT|102002,Rabha,tbu.rabha,1.0,language,high,
+MT|102999,102 Others,tbu.rabha,1.0,language,low,
+MT|103003,Rai,tbu.rai,1.0,language,high,
+MT|103999,103 Others,tbu.rai,1.0,language,low,
+MT|104001,Rengma,tbu.naga.rengma,1.0,language,high,
+MT|105004,Sangtam,tbu.naga.sangtam,1.0,language,high,
+MT|105999,105 Others,tbu.naga.sangtam,1.0,language,low,
+MT|106004,Savara,dsa.sora,1.0,language,high,Savara
+MT|106999,106 Others,dsa.sora,1.0,language,low,
+MT|107002,Sema,tbu.naga.sumi,1.0,language,high,Sema
+MT|108001,Sherpa,tbu.sherpa,1.0,language,high,
+MT|109005,Shina,sas.shina,1.0,language,high,
+MT|109999,109 Others,sas.shina,1.0,language,low,
+MT|111001,Tamang,tbu.tamang,1.0,language,high,
+MT|112008,Tangkhul,tbu.naga.tangkhul,1.0,language,high,
+MT|112999,112 Others,tbu.naga.tangkhul,1.0,language,low,
+MT|113024,Tutcha Tangsa,tbu.tangsa,1.0,language,high,
+MT|113999,113 Others,tbu.tangsa,1.0,language,low,
+MT|114015,Thado,tbu.thadou,1.0,language,high,
+MT|114999,114 Others,tbu.thadou,1.0,language,low,
+MT|115008,Tibetan,tbu.tibetan,1.0,language,high,
+MT|115011,Purkhi,tbu.purigpa,1.0,language,high,Purkhi
+MT|115999,115 Others,tbu.other_tibetic,1.0,language,low,other mother tongues grouped under Tibetan
+MT|116007,Kokbarak,tbu.tripuri,1.0,language,high,Kokborok
+MT|116011,Reang,tbu.reang,1.0,language,high,
+MT|116014,Tripuri,tbu.tripuri,1.0,language,high,
+MT|116999,116 Others,tbu.tripuri,1.0,language,low,
+MT|117009,Tulu,dsa.tulu,1.0,language,high,
+MT|117999,117 Others,dsa.tulu,1.0,language,low,
+MT|118002,Vaiphei,tbu.vaiphei,1.0,language,high,
+MT|119001,Wancho,tbu.wancho,1.0,language,high,
+MT|120001,Chirr,tbu.naga.yimkhiung,1.0,language,high,Chirr
+MT|120004,Tikhir,tbu.naga.yimkhiung,1.0,language,high,Tikhir
+MT|120005,Yimchungre,tbu.naga.yimkhiung,1.0,language,high,
+MT|120999,120 Others,tbu.naga.yimkhiung,1.0,language,low,
+MT|121001,Zeliang,tbu.naga.zeliang,1.0,language,high,
+MT|122003,Zemi,tbu.naga.zeliang,1.0,language,high,Zemi
+MT|122999,122 Others,tbu.naga.zeliang,1.0,language,low,
+MT|123001,Zou,tbu.zou,1.0,language,high,
+MT|124000,124 OTHERS,unk.unclassifiable,1.0,language,low,"""124 Others"": languages outside the 122 listed (each under 10,000 speakers nationally)"
+MT|01|006439,Pahari,sas.pahari_pothwari,1.0,language,medium,Pahari in Jammu & Kashmir (Poonch/Rajouri)
+MT|05|006439,Pahari,sas.unspecified,1.0,language,low,Pahari in Uttarakhand (Garhwali or Kumaoni)
+MT|12|124000,124 OTHERS,tbu.unspecified,1.0,language,low,"""124 Others"" in Arunachal Pradesh: small Tibeto-Burman languages"
+MT|13|124000,124 OTHERS,tbu.unspecified,1.0,language,low,"""124 Others"" in Nagaland: small Tibeto-Burman (mostly Naga) languages"
+ST|01|501,Bakarwal,sas.gujjar,1.0,official_category,high,
+ST|01|502,Balti,tbu.balti,1.0,official_category,high,
+ST|01|503,Beda,tbu.other_tibetic,1.0,official_category,medium,
+ST|01|504,"Bot, Boto",tbu.ladakhi,1.0,official_category,high,
+ST|01|505,"Brokpa, Drokpa, Dard, Shin",sas.shina,1.0,official_category,medium,
+ST|01|506,Changpa,tbu.other_tibetic,1.0,official_category,medium,
+ST|01|507,Gaddi,sas.gaddi,1.0,official_category,high,
+ST|01|508,Garra,tbu.other_tibetic,1.0,official_category,medium,
+ST|01|509,Gujjar,sas.gujjar,1.0,official_category,high,
+ST|01|510,Mon,tbu.other_tibetic,1.0,official_category,medium,
+ST|01|511,Purigpa,tbu.purigpa,1.0,official_category,high,
+ST|01|512,Sippi,sas.indian_unspecified,1.0,language,low,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|02|501,"Bhot, Bodh",tbu.other_tibetic,1.0,official_category,medium,
+ST|02|502,Gaddi,sas.gaddi,1.0,official_category,high,
+ST|02|503,Gujjar,sas.gujjar,1.0,official_category,high,
+ST|02|504,"Jad, Lamba, Khampa",tbu.other_himalayan,1.0,official_category,medium,
+ST|02|505,"Kanaura, Kinnara",tbu.kinnaura,1.0,official_category,high,
+ST|02|506,Lahaula,tbu.lahauli,1.0,official_category,medium,
+ST|02|507,Pangwala,sas.himachali,1.0,official_category,medium,
+ST|02|508,Swangla,tbu.lahauli,1.0,official_category,medium,
+ST|02|509,"Beta, Beda",tbu.other_tibetic,1.0,official_category,low,
+ST|02|510,"Domba, Gara, Zoba",tbu.other_tibetic,1.0,official_category,low,
+ST|05|501,Bhotia,tbu.bhutia,1.0,official_category,high,
+ST|05|502,Buksa,dsa.other_adivasi_other,1.0,official_category,medium,
+ST|05|503,Jannsari,sas.jaunsari,1.0,official_category,high,
+ST|05|504,Raji,tbu.raji,1.0,official_category,high,
+ST|05|505,Tharu,dsa.tharu,1.0,official_category,high,
+ST|08|501,"Bhil, Bhil Garasia, Dholi Bhil, Dungri Bhil, Dungri Garasia, Mewasi Bhil, Rawal Bhil, Tadvi Bhil, Bhagalia, Bhilala, Pawra, Vasava, Vasave",dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|08|502,Bhil Mina,dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|08|503,"Damor, Damaria",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|08|504,"Dhanka, Tadvi, Tetaria, Valvi",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|08|505,Garasia (excluding Rajput Garasia),dsa.bhil,1.0,official_category,medium,
+ST|08|506,"Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari",dsa.katkari,1.0,official_category,high,
+ST|08|507,"Kokna, Kokni, Kukna",dsa.kokna,1.0,official_category,high,
+ST|08|508,"Koli Dhor, Tokre Koli, Kolcha, Kolgha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|08|509,Mina,dsa.mina,1.0,official_category,high,
+ST|08|510,"Naikda, Nayaka, Cholivala Nayaka, Kapadia Nayaka, Mota Nayaka, Nana Nayaka",dsa.other_adivasi_other,1.0,official_category,medium,
+ST|08|511,Patelia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|08|512,"Seharia, Sehria, Sahariya",dsa.saharia,1.0,official_category,high,
+ST|09|501,Bhotia,tbu.bhutia,1.0,official_category,high,
+ST|09|502,Buksa,dsa.other_adivasi_other,1.0,official_category,medium,
+ST|09|503,Jaunsari,sas.jaunsari,1.0,official_category,high,
+ST|09|504,Raji,tbu.raji,1.0,official_category,high,
+ST|09|505,Tharu,dsa.tharu,1.0,official_category,high,
+ST|09|506,"Gond, Dhuria, Nayak, Ojha, Pathari, Raj Gond (in the districts of Mehrajganj, Sidharth Nagar, Basti, Gorakhpur, Deoria, Mau, Azamgarh, Jonpur, Balia, Gazipur, Varanasi, Mirzapur and Sonbhadra)",dsa.gond,1.0,official_category,high,
+ST|09|507,"Kharwar, Khairwar (in the districts of Deoria, Balia, Ghazipur, Varanasi and Sonbhadra)",dsa.kharwar,1.0,official_category,high,
+ST|09|508,Saharya (in the district of Lalitpur),dsa.saharia,1.0,official_category,high,
+ST|09|509,Parahiya (in the district of Sonbhadra),dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|09|510,Baiga (in the district of Sonbhadra),dsa.baiga,1.0,official_category,high,
+ST|09|511,"Pankha, Panika (in the districts of Sonbhadra and Mirzapur)",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|09|512,Agariya (in the district of Sonbhadra),dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|09|513,Patari (in the district of Sonbhadra),dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|09|514,Chero (in the districts of Sonbhadra and Varanasi),dsa.chero,1.0,official_category,high,
+ST|09|515,"Bhuiya, Bhuinya (in the district of Sonbhadra)",dsa.bhuiya,1.0,official_category,high,
+ST|10|501,"Asur, Agaria",dsa.asur,1.0,official_category,high,
+ST|10|502,Baiga,dsa.baiga,1.0,official_category,high,
+ST|10|503,Banjara,sas.lambadi,1.0,official_category,high,
+ST|10|504,Bathudi,dsa.bathudi,1.0,official_category,high,
+ST|10|505,Bedia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|10|506,Binjhia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|10|507,Birhor,dsa.birhor,1.0,official_category,high,
+ST|10|508,Birjia,dsa.other_munda,1.0,official_category,medium,
+ST|10|509,Chero,dsa.chero,1.0,official_category,high,
+ST|10|510,Chik Baraik,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|10|511,Gond,dsa.gond,1.0,official_category,high,
+ST|10|512,Gorait,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|10|513,Ho,dsa.ho,1.0,official_category,high,
+ST|10|514,Karmali,dsa.other_munda,1.0,official_category,medium,
+ST|10|515,"Kharia, Dhelki Kharia, Dudh Kharia, Hill Kharia",dsa.kharia,1.0,official_category,high,
+ST|10|516,Kharwar,dsa.kharwar,1.0,official_category,high,
+ST|10|517,Khond,dsa.khond,1.0,official_category,high,
+ST|10|518,"Kisan, Nagesia",dsa.kisan,1.0,official_category,high,
+ST|10|519,"Kora, Mudi-kora",dsa.koda,1.0,official_category,high,
+ST|10|520,Korwa,dsa.korwa,1.0,official_category,high,
+ST|10|521,"Lohara, Lohra",dsa.other_munda,1.0,official_category,medium,
+ST|10|522,Mahli,dsa.mahali,1.0,official_category,high,
+ST|10|523,"Mal Paharia, Kumarbhag Paharia",dsa.mal_paharia,1.0,official_category,high,
+ST|10|524,"Munda, Patar",dsa.munda_people,1.0,official_category,high,
+ST|10|525,"Oraon, Dhangar (Oraon)",dsa.oraon,1.0,official_category,high,
+ST|10|526,Parhaiya,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|10|527,Santal,dsa.santal,1.0,official_category,high,
+ST|10|528,Sauria Paharia,dsa.malto,1.0,official_category,high,
+ST|10|529,Savar,dsa.sora,1.0,official_category,high,
+ST|10|530,Kawar,dsa.kawar,1.0,official_category,high,
+ST|10|531,Kol,dsa.kol,1.0,official_category,high,
+ST|10|532,Tharu,dsa.tharu,1.0,official_category,high,
+ST|11|501,"Bhutia (including Chumbipa, Dopthapa, Dukpa, Kagatey, Sherpa, Tibetan, Tromopa, Yolmo)",tbu.bhutia,1.0,official_category,high,
+ST|11|502,Lepcha,tbu.lepcha,1.0,official_category,high,
+ST|11|503,Limboo,tbu.limbu,1.0,official_category,high,
+ST|11|504,Tamang,tbu.tamang,1.0,official_category,high,
+ST|12|501,Abor,tbu.adi,1.0,official_category,medium,
+ST|12|502,Aka,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|503,Apatani,tbu.apatani,1.0,official_category,high,
+ST|12|504,Nyishi,tbu.nyishi,1.0,official_category,high,
+ST|12|505,Galong,tbu.galo,1.0,official_category,high,
+ST|12|506,"Khampti, Kamti",msea.khamti,1.0,official_category,medium,
+ST|12|507,"Khowa, Bugun",tbu.other_himalayan,1.0,official_category,medium,
+ST|12|508,"Mishmi, Idu, Taroan",tbu.mishmi,1.0,official_category,high,
+ST|12|509,"Momba, Memba",tbu.monpa,1.0,official_category,high,
+ST|12|510,Any Naga tribes,tbu.naga.unspecified,1.0,official_category,medium,
+ST|12|511,Sherdukpen,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|512,Singpho,tbu.kachin,1.0,official_category,high,
+ST|12|513,Hrusso,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|514,Tagin,tbu.tagin,1.0,official_category,high,
+ST|12|515,Khamba,tbu.tibetan,1.0,official_category,low,
+ST|12|516,Adi,tbu.adi,1.0,official_category,medium,
+ST|12|517,Adi bori,tbu.adi,1.0,official_category,medium,
+ST|12|518,Adi gallong,tbu.galo,1.0,official_category,high,
+ST|12|519,Adi minyong,tbu.adi,1.0,official_category,medium,
+ST|12|520,Adi padam,tbu.adi,1.0,official_category,medium,
+ST|12|521,Adi pasi,tbu.adi,1.0,official_category,medium,
+ST|12|522,Ashing,tbu.adi,1.0,official_category,medium,
+ST|12|523,Bagi,tbu.adi,1.0,official_category,medium,
+ST|12|524,Bangni,tbu.nyishi,1.0,official_category,high,
+ST|12|526,Bogum,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|527,Bokar,tbu.adi,1.0,official_category,medium,
+ST|12|528,Bomdo,tbu.adi,1.0,official_category,medium,
+ST|12|529,Bori,tbu.adi,1.0,official_category,medium,
+ST|12|530,But Monpa,tbu.monpa,1.0,official_category,high,
+ST|12|532,Darok Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|533,Deori,tbu.deori,1.0,official_category,high,
+ST|12|534,Degaru/Taraon Mishmi,tbu.mishmi,1.0,official_category,high,
+ST|12|535,Dirang Monpa,tbu.monpa,1.0,official_category,high,
+ST|12|536,Haisa Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|537,Havi Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|538,Hill Miri,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|539,Hotang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|540,Kaman / Miju Mishmi,tbu.mishmi,1.0,official_category,high,
+ST|12|541,Karka,tbu.adi,1.0,official_category,medium,
+ST|12|542,Kemsing Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|543,Khamiyang,msea.khamti,1.0,official_category,medium,
+ST|12|544,Komkar,tbu.adi,1.0,official_category,medium,
+ST|12|545,Korang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|546,Langkai Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|547,Libo,tbu.adi,1.0,official_category,medium,
+ST|12|548,Lichi Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|549,Liju Nocte,tbu.nocte,1.0,official_category,high,
+ST|12|550,Lish Monpa,tbu.monpa,1.0,official_category,high,
+ST|12|551,Longchang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|552,Longin Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|553,Longphi Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|554,Longri Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|555,Longsang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|556,Lowang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|557,Meyor,tbu.other_tibetic,1.0,official_category,medium,
+ST|12|558,Miji,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|559,Mikir,tbu.karbi,1.0,official_category,high,
+ST|12|560,Millang,tbu.adi,1.0,official_category,medium,
+ST|12|561,Miniyong,tbu.adi,1.0,official_category,medium,
+ST|12|562,Mishing / Miri,tbu.mising,1.0,official_category,high,
+ST|12|563,Mishmi,tbu.mishmi,1.0,official_category,high,
+ST|12|564,Moglum Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|565,Monpa,tbu.monpa,1.0,official_category,high,
+ST|12|566,Morang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|567,Mossang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|568,Muktum,tbu.unspecified,1.0,official_category,low,no specific leaf; default
+ST|12|569,Namsang Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|570,Ngimong Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|571,Nishang,tbu.nyishi,1.0,official_category,high,
+ST|12|572,Nissi,tbu.nyishi,1.0,official_category,high,
+ST|12|573,Nocte,tbu.nocte,1.0,official_category,high,
+ST|12|574,Laju,tbu.nocte,1.0,official_category,high,
+ST|12|575,Nonong,tbu.unspecified,1.0,official_category,low,no specific leaf; default
+ST|12|576,Padam,tbu.adi,1.0,official_category,medium,
+ST|12|577,Dalbing,tbu.adi,1.0,official_category,medium,
+ST|12|578,Pailibo,tbu.adi,1.0,official_category,medium,
+ST|12|579,Panchen monpa,tbu.monpa,1.0,official_category,high,
+ST|12|580,Pangi,tbu.adi,1.0,official_category,medium,
+ST|12|581,Pasi,tbu.adi,1.0,official_category,medium,
+ST|12|582,Phong tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|583,Ponthai nocte,tbu.nocte,1.0,official_category,high,
+ST|12|584,Ramo,tbu.adi,1.0,official_category,medium,
+ST|12|585,Adiramo,tbu.adi,1.0,official_category,medium,
+ST|12|586,Rangai tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|587,Rongrang tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|588,Sanke tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|589,Simong,tbu.adi,1.0,official_category,medium,
+ST|12|590,Siram,tbu.adi,1.0,official_category,medium,
+ST|12|591,Sulung,tbu.other_himalayan,1.0,official_category,medium,
+ST|12|593,Sulung Bangni,tbu.nyishi,1.0,official_category,high,
+ST|12|594,Tagin Bangni,tbu.nyishi,1.0,official_category,high,
+ST|12|595,Taisen Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|596,Tangam,tbu.adi,1.0,official_category,medium,
+ST|12|597,Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|598,Jugli,tbu.tangsa,1.0,official_category,high,
+ST|12|599,Taram,tbu.adi,1.0,official_category,medium,
+ST|12|600,Tawang Monpa,tbu.monpa,1.0,official_category,high,
+ST|12|601,Thai Khampi,msea.khamti,1.0,official_category,medium,
+ST|12|602,Tikhak Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|603,Tutcha Nocte,tbu.nocte,1.0,official_category,high,
+ST|12|604,Wancho,tbu.wancho,1.0,official_category,high,
+ST|12|605,Yobin,tbu.lisu,1.0,official_category,high,
+ST|12|606,Yongkuk Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|12|607,Yougli Tangsa,tbu.tangsa,1.0,official_category,high,
+ST|13|501,Garo,tbu.garo,1.0,official_category,high,
+ST|13|502,Kachari,tbu.dimasa,1.0,official_category,medium,
+ST|13|503,Kuki,tbu.kuki,1.0,official_category,medium,
+ST|13|504,Mikir,tbu.karbi,1.0,official_category,high,
+ST|13|505002,Angami,tbu.naga.angami,1.0,official_category,high,
+ST|13|505003,Ao,tbu.naga.ao,1.0,official_category,high,
+ST|13|505004,Chakhesang,tbu.naga.chakhesang,1.0,official_category,high,
+ST|13|505005,Chang,tbu.naga.chang,1.0,official_category,high,
+ST|13|505006,Chirr,tbu.naga.yimkhiung,1.0,official_category,high,
+ST|13|505007,Khiemnungan,tbu.naga.khiamniungan,1.0,official_category,high,
+ST|13|505008,Konyak,tbu.naga.konyak,1.0,official_category,high,
+ST|13|505009,Lotha,tbu.naga.lotha,1.0,official_category,high,
+ST|13|505010,Makware,tbu.naga.other,1.0,official_category,high,
+ST|13|505011,Phom,tbu.naga.phom,1.0,official_category,high,
+ST|13|505012,Rengma,tbu.naga.rengma,1.0,official_category,high,
+ST|13|505013,Sangtam,tbu.naga.sangtam,1.0,official_category,high,
+ST|13|505014,Sema,tbu.naga.sumi,1.0,official_category,high,
+ST|13|505015,Tikhir,tbu.naga.yimkhiung,1.0,official_category,high,
+ST|13|505016,Yimchaungre,tbu.naga.yimkhiung,1.0,official_category,high,
+ST|13|505017,Zeliang,tbu.naga.zeliang,1.0,official_category,high,
+ST|13|505018,Pochury,tbu.naga.pochury,1.0,official_category,high,
+ST|13|505001,Naga *,tbu.naga.unspecified,1.0,official_category,medium,
+ST|13|505019,Unclassified Naga**,tbu.naga.unspecified,1.0,official_category,medium,
+ST|14|501,Aimol,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|502,Anal,tbu.naga.anal,1.0,official_category,high,
+ST|14|503,Angami,tbu.naga.angami,1.0,official_category,high,
+ST|14|504,Chiru,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|505,Chothe,tbu.naga.other,1.0,official_category,high,
+ST|14|506,Gangte,tbu.gangte,1.0,official_category,high,
+ST|14|507,Hmar,tbu.hmar,1.0,official_category,high,
+ST|14|508,Kabui,tbu.naga.rongmei,1.0,official_category,high,
+ST|14|509,Kacha Naga,tbu.naga.zeliang,1.0,official_category,high,
+ST|14|510,Koirao,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|511,Koireng,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|512,Kom,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|513,Lamgang,tbu.naga.other,1.0,official_category,high,
+ST|14|514,Mao,tbu.naga.mao,1.0,official_category,high,
+ST|14|515,Maram,tbu.naga.maram,1.0,official_category,high,
+ST|14|516,Maring,tbu.naga.maring,1.0,official_category,high,
+ST|14|517,Any Mizo (Lushai) tribes,tbu.mizo,1.0,official_category,high,
+ST|14|518,Monsang,tbu.naga.other,1.0,official_category,high,
+ST|14|519,Moyon,tbu.naga.other,1.0,official_category,high,
+ST|14|520,Paite,tbu.paite,1.0,official_category,high,
+ST|14|521,Purum,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|522,Ralte,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|523,Sema,tbu.naga.sumi,1.0,official_category,high,
+ST|14|524,Simte,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|525,Suhte,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|526,Tangkhul,tbu.naga.tangkhul,1.0,official_category,high,
+ST|14|527,Thadou,tbu.thadou,1.0,official_category,high,
+ST|14|528,Vaiphei,tbu.vaiphei,1.0,official_category,high,
+ST|14|529,Zou,tbu.zou,1.0,official_category,high,
+ST|14|530,Poumai Naga,tbu.naga.other,1.0,official_category,high,
+ST|14|531,Tarao,tbu.naga.other,1.0,official_category,high,
+ST|14|532,Kharam,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|14|533,Any Kuki tribes,tbu.kuki,1.0,official_category,medium,
+ST|15|501,Chakma,tbu.chakma,1.0,official_category,high,
+ST|15|502,Dimasa (Kachari),tbu.dimasa,1.0,official_category,medium,
+ST|15|503,Garo,tbu.garo,1.0,official_category,high,
+ST|15|504,Hajong,tbu.hajong,1.0,official_category,high,
+ST|15|505,Hmar,tbu.hmar,1.0,official_category,high,
+ST|15|506,"Khasi and Jaintia (including Khasi Synteng or Pnar, War, Bhoi or Lyngngam)",msea.khasi,1.0,official_category,high,
+ST|15|507,"Any Kuki Tribes, including:**",tbu.kuki,1.0,official_category,medium,
+ST|15|508,Lakher,tbu.mara,1.0,official_category,high,
+ST|15|509,Man (Tai speaking),msea.khamti,1.0,official_category,medium,
+ST|15|510,Any Mizo (Lushai) tribes,tbu.mizo,1.0,official_category,high,
+ST|15|511,Mikir,tbu.karbi,1.0,official_category,high,
+ST|15|512,Any Naga tribes,tbu.naga.unspecified,1.0,official_category,medium,
+ST|15|513,Pawi,tbu.chin,1.0,official_category,medium,
+ST|15|514,Synteng,msea.khasi,1.0,official_category,high,
+ST|15|515,Paite,tbu.paite,1.0,official_category,high,
+ST|16|501,Bhil,dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|16|502,Bhutia,tbu.bhutia,1.0,official_category,high,
+ST|16|503,Chaimal,tbu.other_kuki_chin_naga,1.0,official_category,medium,
+ST|16|504,Chakma,tbu.chakma,1.0,official_category,high,
+ST|16|505,Garoo,tbu.garo,1.0,official_category,high,
+ST|16|506,"Halam, Bengshel, Dub, Kaipeng, Kalai, Karbong, Lengui, Mussum, Rupini, Sukuchep, Thangchep",tbu.kuki,1.0,official_category,medium,
+ST|16|507,Jamatia,tbu.jamatia,1.0,official_category,high,
+ST|16|508,Khasia,msea.khasi,1.0,official_category,high,
+ST|16|509,"Kuki, including the following sub-tribes *",tbu.kuki,1.0,official_category,medium,
+ST|16|510,Lepcha,tbu.lepcha,1.0,official_category,high,
+ST|16|511,Lushai,tbu.mizo,1.0,official_category,high,
+ST|16|512,Mag,tbu.marma,1.0,official_category,high,
+ST|16|513,"Munda, Kaur",dsa.munda_people,1.0,official_category,high,
+ST|16|514,"Noatia, Murashing",tbu.other,1.0,official_category,medium,
+ST|16|515,Orang,dsa.oraon,1.0,official_category,high,
+ST|16|516,Riang,tbu.reang,1.0,official_category,high,
+ST|16|517,Santal,dsa.santal,1.0,official_category,high,
+ST|16|518,"Tripura, Tripuri, Tippera",tbu.tripuri,1.0,official_category,high,
+ST|16|519,Uchai,tbu.other,1.0,official_category,low,
+ST|17|501,Boro Kacharis,tbu.bodo,1.0,official_category,high,
+ST|17|502,Chakma,tbu.chakma,1.0,official_category,high,
+ST|17|503,"Dimasa, Kachari",tbu.dimasa,1.0,official_category,medium,
+ST|17|504,Garo,tbu.garo,1.0,official_category,high,
+ST|17|505,Hajong,tbu.hajong,1.0,official_category,high,
+ST|17|506,Hmar,tbu.hmar,1.0,official_category,high,
+ST|17|507,"Khasi, Jaintia, Synteng, Pnar, War, Bhoi, Lyngngam",msea.khasi,1.0,official_category,high,
+ST|17|508,Koch,tbu.koch,1.0,official_category,high,
+ST|17|509,"Any Kuki Tribes, including:**",tbu.kuki,1.0,official_category,medium,
+ST|17|510,Lakher,tbu.mara,1.0,official_category,high,
+ST|17|511,Man (Tai speaking),msea.khamti,1.0,official_category,medium,
+ST|17|512,Any Mizo (Lushai) tribes,tbu.mizo,1.0,official_category,high,
+ST|17|513,Mikir,tbu.karbi,1.0,official_category,high,
+ST|17|514,Any Naga tribes,tbu.naga.unspecified,1.0,official_category,medium,
+ST|17|515,Pawi,tbu.chin,1.0,official_category,medium,
+ST|17|516,"Raba, Rava",tbu.rabha,1.0,official_category,high,
+ST|17|517,Synteng,msea.khasi,1.0,official_category,high,
+ST|18|501,Chakma,tbu.chakma,1.0,official_category,high,
+ST|18|502,"Dimasa, Kachari",tbu.dimasa,1.0,official_category,medium,
+ST|18|503,Garo,tbu.garo,1.0,official_category,high,
+ST|18|504,Hajong,tbu.hajong,1.0,official_category,high,
+ST|18|505,Hmar,tbu.hmar,1.0,official_category,high,
+ST|18|506,"Khasi, Jaintia, Synteng, Pnar, War, Bhoi, Lyngngam",msea.khasi,1.0,official_category,high,
+ST|18|507,"Any Kuki Tribes, including:**",tbu.kuki,1.0,official_category,medium,
+ST|18|508,Lakher,tbu.mara,1.0,official_category,high,
+ST|18|509,Man (Tai speaking),msea.khamti,1.0,official_category,medium,
+ST|18|510,Any Mizo (Lushai) tribes,tbu.mizo,1.0,official_category,high,
+ST|18|511,Karbi,tbu.karbi,1.0,official_category,high,
+ST|18|512,Any Naga tribes,tbu.naga.unspecified,1.0,official_category,medium,
+ST|18|513,Pawi,tbu.chin,1.0,official_category,medium,
+ST|18|514,Syntheng,msea.khasi,1.0,official_category,high,
+ST|18|515,Lalung,tbu.tiwa,1.0,official_category,high,
+ST|18|516,Barmans in Cachar,tbu.dimasa,1.0,official_category,medium,
+ST|18|517,"Boro, Borokachari",tbu.bodo,1.0,official_category,high,
+ST|18|518,Deori,tbu.deori,1.0,official_category,high,
+ST|18|519,Hojai,tbu.dimasa,1.0,official_category,medium,
+ST|18|520,"Kachari, Sonwal",tbu.sonowal,1.0,official_category,high,
+ST|18|521,Lalung,tbu.tiwa,1.0,official_category,high,
+ST|18|522,Mech,tbu.bodo,1.0,official_category,high,
+ST|18|523,Miri,tbu.mising,1.0,official_category,high,
+ST|18|524,Rabha,tbu.rabha,1.0,official_category,high,
+ST|18|525,Dimasa,tbu.dimasa,1.0,official_category,medium,
+ST|18|526,Hajong,tbu.hajong,1.0,official_category,high,
+ST|18|527,Singhpho,tbu.kachin,1.0,official_category,high,
+ST|18|528,Khampti,msea.khamti,1.0,official_category,medium,
+ST|18|529,Garo,tbu.garo,1.0,official_category,high,
+ST|19|501,Asur,dsa.asur,1.0,official_category,high,
+ST|19|502,Baiga,dsa.baiga,1.0,official_category,high,
+ST|19|503,"Bedia, Bediya",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|19|504,Bhumij,dsa.bhumij,1.0,official_category,high,
+ST|19|505,"Bhutia, Sherpa, Toto, Dukpa, Kagatay, Tibetan, Yolmo",tbu.bhutia,1.0,official_category,high,
+ST|19|506,Birhor,dsa.birhor,1.0,official_category,high,
+ST|19|507,Birjia,dsa.other_munda,1.0,official_category,medium,
+ST|19|508,Chakma,tbu.chakma,1.0,official_category,high,
+ST|19|509,Chero,dsa.chero,1.0,official_category,high,
+ST|19|510,Chik Baraik,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|19|511,Garo,tbu.garo,1.0,official_category,high,
+ST|19|512,Gond,dsa.gond,1.0,official_category,high,
+ST|19|513,Gorait,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|19|514,Hajang,tbu.hajong,1.0,official_category,high,
+ST|19|515,Ho,dsa.ho,1.0,official_category,high,
+ST|19|516,Karmali,dsa.other_munda,1.0,official_category,medium,
+ST|19|517,Kharwar,dsa.kharwar,1.0,official_category,high,
+ST|19|518,Khond,dsa.khond,1.0,official_category,high,
+ST|19|519,Kisan,dsa.kisan,1.0,official_category,high,
+ST|19|520,Kora,dsa.koda,1.0,official_category,high,
+ST|19|521,Korwa,dsa.korwa,1.0,official_category,high,
+ST|19|522,Lepcha,tbu.lepcha,1.0,official_category,high,
+ST|19|523,"Lodha, Kheria, Kharia",dsa.lodha,1.0,official_category,high,also_own:dsa.kharia
+ST|19|524,"Lohara, Lohra",dsa.other_munda,1.0,official_category,medium,
+ST|19|525,Magh,tbu.marma,1.0,official_category,high,
+ST|19|526,Mahali,dsa.mahali,1.0,official_category,high,
+ST|19|527,Mahli,dsa.mahali,1.0,official_category,high,
+ST|19|528,Mal Pahariya,dsa.mal_paharia,1.0,official_category,high,
+ST|19|529,Mech,tbu.bodo,1.0,official_category,high,
+ST|19|530,Mru,tbu.mru,1.0,official_category,high,
+ST|19|531,Munda,dsa.munda_people,1.0,official_category,high,
+ST|19|532,Nagesia,dsa.kisan,1.0,official_category,high,
+ST|19|533,Oraon,dsa.oraon,1.0,official_category,high,
+ST|19|534,Parhaiya,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|19|535,Rabha,tbu.rabha,1.0,official_category,high,
+ST|19|536,Santal,dsa.santal,1.0,official_category,high,
+ST|19|537,Sauria Paharia,dsa.malto,1.0,official_category,high,
+ST|19|538,Savar,dsa.sora,1.0,official_category,high,
+ST|19|539,Limbu (Subba),tbu.limbu,1.0,official_category,high,
+ST|19|540,Tamang,tbu.tamang,1.0,official_category,high,
+ST|20|501,"Asur, Agaria",dsa.asur,1.0,official_category,high,
+ST|20|502,Baiga,dsa.baiga,1.0,official_category,high,
+ST|20|503,Banjara,sas.lambadi,1.0,official_category,high,
+ST|20|504,Bathudi,dsa.bathudi,1.0,official_category,high,
+ST|20|505,Bedia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|20|506,Binjhia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|20|507,Birhor,dsa.birhor,1.0,official_category,high,
+ST|20|508,Birjia,dsa.other_munda,1.0,official_category,medium,
+ST|20|509,Chero,dsa.chero,1.0,official_category,high,
+ST|20|510,Chik Baraik,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|20|511,Gond,dsa.gond,1.0,official_category,high,
+ST|20|512,Gorait,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|20|513,Ho,dsa.ho,1.0,official_category,high,
+ST|20|514,Karmali,dsa.other_munda,1.0,official_category,medium,
+ST|20|515,"Kharia, Dhelki Kharia, Dudh Kharia, Hill Kharia",dsa.kharia,1.0,official_category,high,
+ST|20|516,Kharwar,dsa.kharwar,1.0,official_category,high,
+ST|20|517,Khond,dsa.khond,1.0,official_category,high,
+ST|20|518,"Kisan, Nagesia",dsa.kisan,1.0,official_category,high,
+ST|20|519,"Kora, Mudi -Kora",dsa.koda,1.0,official_category,high,
+ST|20|520,Korwa,dsa.korwa,1.0,official_category,high,
+ST|20|521,Lohra,dsa.other_munda,1.0,official_category,medium,
+ST|20|522,Mahli,dsa.mahali,1.0,official_category,high,
+ST|20|523,"Mal Paharia, Kumarbhag Paharia",dsa.mal_paharia,1.0,official_category,high,
+ST|20|524,"Munda, Patar",dsa.munda_people,1.0,official_category,high,
+ST|20|525,"Oraon, Dhangar (Oraon)",dsa.oraon,1.0,official_category,high,
+ST|20|526,Parhaiya,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|20|527,Santal,dsa.santal,1.0,official_category,high,
+ST|20|528,Sauria Paharia,dsa.malto,1.0,official_category,high,
+ST|20|529,Savar,dsa.sora,1.0,official_category,high,
+ST|20|530,Bhumij,dsa.bhumij,1.0,official_category,high,
+ST|20|531,Kawar,dsa.kawar,1.0,official_category,high,
+ST|20|532,Kol,dsa.kol,1.0,official_category,high,
+ST|21|501,"Bagata, Bhakta",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|502,Baiga,dsa.baiga,1.0,official_category,high,
+ST|21|503,"Banjara, Banjari",sas.lambadi,1.0,official_category,high,
+ST|21|504,"Bathudi, Bathuri",dsa.bathudi,1.0,official_category,high,
+ST|21|505,"Bhottada, Dhotada, Bhotra, Bhatra, Bhattara, Bhotora, Bhatara",dsa.bhatra,1.0,official_category,high,
+ST|21|506,"Bhuiya, Bhuyan",dsa.bhuiya,1.0,official_category,high,
+ST|21|507,Bhumia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|508,"Bhumij, Teli Bhumij, Haladipokhria Bhumij, Haladi Pokharia Bhumija, Desi Bhumij, Desia Bhumij, Tamaria Bhumij",dsa.bhumij,1.0,official_category,high,
+ST|21|509,Bhunjia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|510,"Binjhal, Binjhwar",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|511,"Binjhia, Binjhoa",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|512,Birhor,dsa.birhor,1.0,official_category,high,
+ST|21|513,"Bondo Poraja, Bonda Paroja, Banda Paroja",dsa.bonda,1.0,official_category,high,
+ST|21|514,Chenchu,dsa.chenchu,1.0,official_category,high,
+ST|21|515,Dal,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|516,Desua Bhumij,dsa.bhumij,1.0,official_category,high,
+ST|21|517,"Dharua, Dhuruba, Dhurva",dsa.paroja,1.0,official_category,high,
+ST|21|518,"Didayi, Didai Paroja, Didai",dsa.other_munda,1.0,official_category,medium,
+ST|21|519,"Gadaba, Bodo Gadaba, Gutob Gadaba, Kapu Gadaba, Ollara Gadaba, Parenga Gadaba, Sano Gadaba",dsa.gadaba,1.0,official_category,high,
+ST|21|520,Gandia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|521,Ghara,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|522,"Gond, Gondo, Rajgond, Maria Gond, Dhur Gond",dsa.gond,1.0,official_category,high,
+ST|21|523,Ho,dsa.ho,1.0,official_category,high,
+ST|21|524,Holva,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|525,Jatapu,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|526,Juang,dsa.juang,1.0,official_category,high,
+ST|21|527,Kandha Gauda,dsa.khond,1.0,official_category,high,
+ST|21|528,"Kawar, Kanwar",dsa.kawar,1.0,official_category,high,
+ST|21|529,"Kharia, Kharian, Berga Kharia, Dhelki Kharia, Dudh Kharia, Erenga Kharia, Munda Kharia, Oraon Kharia, Khadia, Pahari Kharia",dsa.kharia,1.0,official_category,high,
+ST|21|530,Kharwar,dsa.kharwar,1.0,official_category,high,
+ST|21|531,"Khond, Kond, Kandha, Nanguli Kandha, Sitha Kandha, Kondh, Kui, Buda Kondh, Bura Kandha, Desia Kandha, Dungaria Kondh, Kutia Kandha, Kandha Gauda, Muli Kondh, Malua Kondh, Pengo Kandha, Raja Kondh, Raj Khond",dsa.khond,1.0,official_category,high,
+ST|21|532,"Kisan, Nagesar, Nagesia",dsa.kisan,1.0,official_category,high,
+ST|21|533,Kol,dsa.kol,1.0,official_category,high,
+ST|21|534,"Kolah Loharas, Kol Loharas",dsa.other_munda,1.0,official_category,medium,
+ST|21|535,Kolha,dsa.ho,1.0,official_category,medium,
+ST|21|536,"Koli, Malhar",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|537,Kondadora,dsa.konda_dora,1.0,official_category,high,
+ST|21|538,"Kora, Khaira, Khayara",dsa.koda,1.0,official_category,high,
+ST|21|539,Korua,dsa.korwa,1.0,official_category,high,
+ST|21|540,Kotia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|541,"Koya, Gumba Koya, Koitur Koya, Kamar Koya, Musara Koya",dsa.koya,1.0,official_category,high,
+ST|21|542,Kulis,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|543,"Lodha, Nodh, Nodha, Lodh",dsa.lodha,1.0,official_category,high,also_own:dsa.kharia
+ST|21|544,Madia,dsa.gond,1.0,official_category,high,
+ST|21|545,Mahali,dsa.mahali,1.0,official_category,high,
+ST|21|546,Mankidi,dsa.birhor,1.0,official_category,high,
+ST|21|547,"Mankirdia, Mankria, Mankidi",dsa.birhor,1.0,official_category,high,
+ST|21|548,"Matya, Matia",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|549,"Mirdhas, Kuda, Koda",dsa.koda,1.0,official_category,high,
+ST|21|550,"Munda, Munda Lohara, Munda Mahalis, Nagabanshi Munda, Oriya Munda",dsa.munda_people,1.0,official_category,high,
+ST|21|551,Mundari,dsa.munda_people,1.0,official_category,high,
+ST|21|552,"Omanatya, Omanatyo, Amanatya",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|553,"Oraon, Dhangar, Uran",dsa.oraon,1.0,official_category,high,
+ST|21|554,Parenga,dsa.other_munda,1.0,official_category,medium,
+ST|21|555,"Paroja, Parja, Bodo Paroja, Barong Jhodia Paroja, Chhelia Paroja, Jhodia Paroja, Konda Paroja, Paraja, Ponga Paroja, Sodia Paroja, Sano Paroja, Solia Paroja",dsa.paroja,1.0,official_category,high,
+ST|21|556,Pentia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|557,Rajuar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|558,Santal,dsa.santal,1.0,official_category,high,
+ST|21|559,"Saora, Savar, Saura, Sahara, Arsi Saora, Based Saora, Bhima Saora, Bhimma Saora, Chumura Saora, Jara Savar, Jadu Saora, Jati Saora, Juari Saora, Kampu Saora, Kampa Soura, Kapo Saora, Kindal Saora, Kumbi Kancher Saora, Kalapithia Saora, Kirat Saora, Lanjia Saora, Lamba Lanjia Saora, Luara Saora, Luar Saora, Laria Savar, Malia Saora, Malla Saora, Uriya Saora, Raika Saora, Sudda Saora, Sarda Saora, Tankala Saora, Patro Saora, Vesu Saora",dsa.sora,1.0,official_category,high,
+ST|21|560,"Shabar, Lodha",dsa.sora,1.0,official_category,high,
+ST|21|561,Sounti,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|21|562,"Tharua, Tharua Bindhani",dsa.tharu,1.0,official_category,high,
+ST|22|501,Agariya,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|502,Andh,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|503,Baiga,dsa.baiga,1.0,official_category,high,
+ST|22|504,Bhaina,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|505,"Bharia Bhumia, Bhuinhar Bhumia, Bhumiya, Bharia, Paliha, Pando",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|506,Bhattra,dsa.bhatra,1.0,official_category,high,
+ST|22|507,"Bhil, Bhilala, Barela, Patelia",dsa.bhil,1.0,official_category,medium,also_own:dsa.bhilala
+ST|22|508,Bhil Mina,dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|22|509,Bhunjia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|510,"Biar, Biyar",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|511,Binjhwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|512,"Birhul, Birhor",dsa.birhor,1.0,official_category,high,
+ST|22|513,"Damor, Damaria",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|514,Dhanwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|515,"Gadaba, Gadba",dsa.gadaba,1.0,official_category,high,
+ST|22|516,"Gond, Arakh, Arrakh, Agaria, Asur, Badi Maria, Bada Maria, Bhatola, Bhimma, Bhuta, Koilabhuta, Koliabhuti, Bhar, Bisonhorn Maria, Chota Maria, Dandami Maria, Dhuru, Dhurwa, Dhoba, Dhulia, Dorla, Gaiki, Gatta, Gatti, Gaita, Gond Gowari, Hill Maria, Kandra, Kalanga, Khatola, Koitar, Koya, Khirwar, Khirwara, Kucha Maria, Kuchaki Maria, Madia, Maria, Mana, Mannewar, Moghya, Mogia, Monghya, Mudia, Muria, Nagarchi, Nagwanshi, Ojha, Raj, Sonjhari, Jhareka, Thatia, Thotya, Wade Maria, Vade Maria, Daroi",dsa.gond,1.0,official_category,high,
+ST|22|517,"Halba,Halbi",dsa.halba,1.0,official_category,high,
+ST|22|518,Kamar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|519,Karku,dsa.korku,1.0,official_category,high,
+ST|22|520,"Kawar, Kanwar, Kaur, Cherwa, Rathia, Tanwar, Chattri",dsa.kawar,1.0,official_category,high,
+ST|22|521,"Khairwar, Kondar",dsa.kharwar,1.0,official_category,high,
+ST|22|522,Kharia,dsa.kharia,1.0,official_category,high,
+ST|22|523,"Kondh, Khond, Kandh",dsa.khond,1.0,official_category,high,
+ST|22|524,Kol,dsa.kol,1.0,official_category,high,
+ST|22|525,Kolam,dsa.kolam,1.0,official_category,high,
+ST|22|526,"Korku, Bopchi, Mouasi, Nihal, Nahul, Bondhi, Bondeya",dsa.korku,1.0,official_category,high,
+ST|22|527,"Korwa, Kodaku",dsa.korwa,1.0,official_category,high,
+ST|22|528,Majhi,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|529,Majhwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|530,Mawasi,dsa.korku,1.0,official_category,medium,
+ST|22|531,Munda,dsa.munda_people,1.0,official_category,high,
+ST|22|532,"Nagesia, Nagasia",dsa.kisan,1.0,official_category,high,
+ST|22|533,"Oraon, Dhanka, Dhangad",dsa.oraon,1.0,official_category,high,
+ST|22|534,Pao,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|535,"Pardhan, Pathari, Saroti",dsa.pardhan,1.0,official_category,high,
+ST|22|536,"Pardhi, Bahelia, Bahellia, Chita Pardhi, Langoli Pardhi, Phans Pardhi, Shikari, Takankar, Takia [in (i) Bastar, Dantewara, Kanker, Raigarh, Jashpurnagar, Surguja and Koria district, (ii) Katghora, Pali, Kartala and Korba tahsils of Korba district, (iii) Bilaspur, Pendra, Kota and Takhatpur tahsils of Bilaspur district, (iv) Durg, Patan, Gunderdehi, Dhamdha, Balod, Gurur and Dondilohara tahsils of Durg district, (v) Chowki, Manpur and Mohala Revenue Inspector Circles of Rajnandgaon district, (vi) Mahasamund, Saraipali and Basna tahsils of Mahasamund district, (vii) Bindra-Navagarh Rajim and Deobhog tahsils of Raipur district, and (viii) Dhamtari, Kurud and Sihava tahsils of Dhamtari district]a",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|537,Parja,dsa.paroja,1.0,official_category,high,
+ST|22|538,"Sahariya, Saharia, Seharia, Sehria, Sosia, Sor",dsa.saharia,1.0,official_category,high,
+ST|22|539,"Saonta, Saunta",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|540,Saur,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|22|541,"Sawar, Sawara",dsa.sora,1.0,official_category,high,
+ST|22|542,Sonr,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|501,Agariya,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|502,Andh,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|503,Baiga,dsa.baiga,1.0,official_category,high,
+ST|23|504,Bhaina,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|505,"Bharia Bhumia, Bhuinhar Bhumia, Bhumiya, Bharia, Paliha, Pando",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|506,Bhattra,dsa.bhatra,1.0,official_category,high,
+ST|23|507,"Bhil, Bhilala, Barela, Patelia",dsa.bhil,1.0,official_category,medium,also_own:dsa.bhilala
+ST|23|508,Bhil Mina,dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|23|509,Bhunjia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|510,"Biar, Biyar",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|511,Binjhwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|512,"Birhul, Birhor",dsa.birhor,1.0,official_category,high,
+ST|23|513,"Damor, Damaria",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|514,Dhanwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|515,"Gadaba, Gadba",dsa.gadaba,1.0,official_category,high,
+ST|23|516,"Gond, Arakh, Arrakh, Agaria, Asur, Badi Maria, Bada Maria, Bhatola, Bhimma, Bhuta, Koilabhuta, Koliabhuti, Bhar, Bisonhorn Maria, Chota Maria, Dandami Maria, Dhuru, Dhurwa, Dhoba, Dhulia, Dorla, Gaiki, Gatta, Gatti, Gaita, Gond Gowari, Hill Maria, Kandra, Kalanga, Khatola, Koitar, Koya, Khirwar, Khirwara, Kucha Maria, Kuchaki Maria, Madia, Maria, Mana, Mannewar, Moghya, Mogia, Monghya, Mudia, Muria, Nagarchi, Nagwanshi, Ojha, Raj, Sonjhari, Jhareka, Thatia, Thotya, Wade Maria, Vade Maria, Daroi",dsa.gond,1.0,official_category,high,
+ST|23|517,"Halba,Halbi",dsa.halba,1.0,official_category,high,
+ST|23|518,Kamar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|519,Karku,dsa.korku,1.0,official_category,high,
+ST|23|520,"Kawar, Kanwar, Kaur, Cherwa, Rathia, Tanwar, Chattri",dsa.kawar,1.0,official_category,high,
+ST|23|521,"Khairwar, Kondar",dsa.kharwar,1.0,official_category,high,
+ST|23|522,Kharia,dsa.kharia,1.0,official_category,high,
+ST|23|523,"Kondh, Khond, Kandh",dsa.khond,1.0,official_category,high,
+ST|23|524,Kol,dsa.kol,1.0,official_category,high,
+ST|23|525,Kolam,dsa.kolam,1.0,official_category,high,
+ST|23|526,"Korku, Bopchi, Mouasi, Nihal, Nahul, Bondhi, Bondeya",dsa.korku,1.0,official_category,high,
+ST|23|527,"Korwa, Kodaku",dsa.korwa,1.0,official_category,high,
+ST|23|528,Majhi,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|529,Majhwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|530,Mawasi,dsa.korku,1.0,official_category,medium,
+ST|23|531,Munda,dsa.munda_people,1.0,official_category,high,
+ST|23|532,"Nagesia, Nagasia",dsa.kisan,1.0,official_category,high,
+ST|23|533,"Oraon, Dhanka, Dhangad",dsa.oraon,1.0,official_category,high,
+ST|23|534,"Panika [in (i)Chhatarpur, Panna, Rewa, Satna, Shahdol, Umaria, Sidhi and Tikamgarh districts c , and (ii) Sevda and Datia tehsils of Datia district)]",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|535,Pao,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|536,"Pardhan, Pathari, Saroti",dsa.pardhan,1.0,official_category,high,
+ST|23|537,"Pardhi, Bahelia, Bahellia, Chita Pardhi, Langoli Pardhi, Phans Pardhi, Shikari, Takankar, Takia [in (i) Chhindwara, Mandla, Dindori and Seoni districts, (ii) Baihar tehsil of Balaghat district, (iii) Betul, Bhainsdehi and Shahpur tahsils of Betul district, (iv) Patan tahsil and Sihora and Majholi blocks of Jabalpur disitrict, (v) Katni (Murwara) and Vijaya Raghogarh tahsils and Bahoriband and Dhemerkheda blocks of Katni district, (vi) Hoshangabad, Babai, Sohagpur, Pipariya and Bankhedi tahsils and Kesla block of Hoshangabad district, (vii) Narsinghpur district, and (viii) Harsud tahsil of Khandwa district]d",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|538,Parja,dsa.paroja,1.0,official_category,high,
+ST|23|539,"Sahariya, Saharia, Seharia, Sehria, Sosia, Sor",dsa.saharia,1.0,official_category,high,
+ST|23|540,"Saonta, Saunta",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|541,Saur,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|23|542,"Sawar, Sawara",dsa.sora,1.0,official_category,high,
+ST|23|543,Sonr,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|501,Barda,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|502,"Bavacha, Bamcha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|503,"Bharwad (in the Nesses of the forests of Alech, Barada and Gir)a",sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|24|504,"Bhil, Bhil Garasia, Dholi Bhil, Dungri Bhil, Dungri Garasia, Mewasi Bhil, Rawal Bhil, Tadvi Bhil, Bhagalia, Bhilala, Pawra, Vasava, Vasave",dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|24|505,"Charan (in the Nesses of the forests of Alech, Barada and Gir)a",sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|24|506,Chaudhri (in Surat and Valsad districts),dsa.chaudhri,1.0,official_category,high,
+ST|24|507,Chodhara,dsa.chaudhri,1.0,official_category,high,
+ST|24|508,"Dhanka, Tadvi, Tetaria, Valvi",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|509,"Dhodia, Dhodi",dsa.dhodia,1.0,official_category,high,
+ST|24|510,"Dubla, Talavia, Halpati",dsa.dubla,1.0,official_category,high,
+ST|24|511,"Gamit, Gamta, Gavit, Mavchi, Padvi",dsa.gamit,1.0,official_category,high,
+ST|24|512,"Gond, Rajgond",dsa.gond,1.0,official_category,high,
+ST|24|513,"Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari",dsa.katkari,1.0,official_category,high,
+ST|24|514,"Kokna, Kokni, Kukna",dsa.kokna,1.0,official_category,high,
+ST|24|515,"Koli Dhor, Tokre Koli, Kolcha, Kolgha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|516,Kunbi (in the Dangs district),dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|517,"Naikda, Nayaka, Cholivala Nayaka, Kapadia Nayaka, Mota Nayaka, Nana Nayaka",dsa.other_adivasi_other,1.0,official_category,medium,
+ST|24|518,Padhar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|519,"Pardhi, Advichincher, Phanse Pardhi (excluding Amreli, Bhavnagar, Jamnagar, Junagadh, Kutch, Rajkot and Surendranagar districts)",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|520,Patelia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|521,Pomla,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|522,"Rabari (in the Nesses of the forests of Alech, Barada and Gir)a",sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|24|523,Rathawa,dsa.rathwa,1.0,official_category,high,
+ST|24|524,"Siddi, Siddi- Badshan (in Amreli, Bhavnagar, Jamnagar, Junagadh, Rajkot and Surendranagar districts)",bnt.unspecified,1.0,official_category,low,
+ST|24|525,Varli,dsa.warli,1.0,official_category,high,
+ST|24|526,"Vitola, Kotwalia, Barodia",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|24|527,"Bhil, Bhilala, Barela, Patelia",dsa.bhil,1.0,official_category,medium,also_own:dsa.bhilala
+ST|24|528,"Tadvi Bhil, Bawra, Vasave",dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|24|529,Padvi,dsa.gamit,1.0,official_category,high,
+ST|25|501,Dhodia,dsa.dhodia,1.0,official_category,high,
+ST|25|502,Dubla (Halpati),dsa.dubla,1.0,official_category,high,
+ST|25|503,Naikda (Talavia),dsa.other_adivasi_other,1.0,official_category,medium,
+ST|25|504,Siddi (Nayaka),bnt.unspecified,1.0,official_category,low,
+ST|25|505,Varli,dsa.warli,1.0,official_category,high,
+ST|26|501,Dhodia,dsa.dhodia,1.0,official_category,high,
+ST|26|502,Dubla including Halpati,dsa.dubla,1.0,official_category,high,
+ST|26|503,Kathodi,dsa.katkari,1.0,official_category,high,
+ST|26|504,Kokna,dsa.kokna,1.0,official_category,high,
+ST|26|505,Koli Dhor including Kolgha,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|26|506,Naikda or Nayaka,dsa.other_adivasi_other,1.0,official_category,medium,
+ST|26|507,Varli,dsa.warli,1.0,official_category,high,
+ST|27|501,Andh,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|502,Baiga,dsa.baiga,1.0,official_category,high,
+ST|27|503,Barda,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|504,"Bavacha, Bamcha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|505,Bhaina,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|506,"Bharia Bhumia, Bhuinhar Bhumia, Pando",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|507,Bhattra,dsa.bhatra,1.0,official_category,high,
+ST|27|508,"Bhil, Bhil Garasia, Dholi Bhil, Dungri Bhil, Dungri Garasia, Mewasi Bhil, Rawal Bhil, Tadvi Bhil, Bhagalia, Bhilala, Pawra, Vasava, Vasave",dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|27|509,Bhunjia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|510,Binjhwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|511,"Birhul, Birhor",dsa.birhor,1.0,official_category,high,
+ST|27|512,"Dhanka, Tadvi, Tetaria, Valvi",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|513,Dhanwar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|514,Dhodia,dsa.dhodia,1.0,official_category,high,
+ST|27|515,"Dubla, Talavia, Halpati",dsa.dubla,1.0,official_category,high,
+ST|27|516,"Gamit, Gamta, Gavit, Mavchi, Padvi",dsa.gamit,1.0,official_category,high,
+ST|27|517,"Gond, Rajgond, Arakh, Arrakh, Agaria, Asur, Badi Maria , Bada Maria, Bhatola, Bhimma, Bhuta, Koilabhuta, Koilabhuti, Bhar, Bisonhorn Maria, Chota Maria, Dandami Maria, Dhuru, Dhurwa, Dhoba, Dhulia, Dorla, Gaiki, Gatta, Gatti, Gaita, Gond Gowari, Hill Maria, Kandra, Kalanga, Khatola, Koitar, Koya, Khirwar, Khirwara, Kucha Maria, Kuchaki Maria, Madia, Maria, Mana, Mannewar, Moghya, Mogia, Monghya, Mudia, Muria, Nagarchi, Naikpod, Nagwanshi, Ojha, Raj, Sonjhari Jhareka, Thatia, Thotya, Wade Maria, Vade Maria",dsa.gond,1.0,official_category,high,
+ST|27|518,"Halba, Halbi",dsa.halba,1.0,official_category,high,
+ST|27|519,Kamar,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|520,"Kathodi, Katkari, Dhor Kathodi, Dhor Kathkari, Son Kathodi, Son Katkari",dsa.katkari,1.0,official_category,high,
+ST|27|521,"Kawar, Kanwar, Kaur, Cherwa, Rathia, Tanwar, Chattri",dsa.kawar,1.0,official_category,high,
+ST|27|522,Khairwar,dsa.kharwar,1.0,official_category,high,
+ST|27|523,Kharia,dsa.kharia,1.0,official_category,high,
+ST|27|524,"Kokna, Kokni, Kukna",dsa.kokna,1.0,official_category,high,
+ST|27|525,Kol,dsa.kol,1.0,official_category,high,
+ST|27|526,"Kolam, Mannervarlu",dsa.kolam,1.0,official_category,high,
+ST|27|527,"Koli Dhor, Tokre Koli, Kolcha, Kolgha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|528,"Koli Mahadev, Dongar Koli",dsa.mahadev_koli,1.0,official_category,high,
+ST|27|529,Koli Malhar,dsa.mahadev_koli,1.0,official_category,medium,
+ST|27|530,"Kondh, Khond, Kandh",dsa.khond,1.0,official_category,high,
+ST|27|531,"Korku, Bopchi, Mouasi, Nihal, Nahul, Bondhi, Bondeya",dsa.korku,1.0,official_category,high,
+ST|27|532,"Koya, Bhine Koya, Rajkoya",dsa.koya,1.0,official_category,high,
+ST|27|533,"Nagesia, Nagasia",dsa.kisan,1.0,official_category,high,
+ST|27|534,"Naikda, Nayaka, Cholivala Nayaka, Kapadia Nayaka, Mota Nayaka, Nana Nayaka",dsa.other_adivasi_other,1.0,official_category,medium,
+ST|27|535,"Oraon, Dhangad",dsa.oraon,1.0,official_category,high,
+ST|27|536,"Pardhan, Pathari, Saroti",dsa.pardhan,1.0,official_category,high,
+ST|27|537,"Pardhi, Advichincher, Phans Pardhi, Phanse Pardhi, Langoli Pardhi, Bahelia, Bahellia, Chita Pardhi, Shikari, Takankar, Takia",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|538,Parja,dsa.paroja,1.0,official_category,high,
+ST|27|539,Patelia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|540,Pomla,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|27|541,Rathawa,dsa.rathwa,1.0,official_category,high,
+ST|27|542,"Sawar, Sawara",dsa.sora,1.0,official_category,high,
+ST|27|543,"Thakur, Thakar, Ka Thakur, Ka Thakar, Ma Thakur, Ma Thakar",dsa.thakar,1.0,official_category,high,
+ST|27|544,Varli,dsa.warli,1.0,official_category,high,
+ST|27|545,"Vitolia, Kotwalia, Barodia",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|501,"Andh, Sadhu Andh",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|502,Bagata,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|503,Bhil,dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|28|504,Chenchu,dsa.chenchu,1.0,official_category,high,
+ST|28|505,"Gadabas, Bodo Gadaba, Gutob Gadaba, Kallayi Gadaba, Parangi Gadaba, Kathera Gadaba, Kapu Gadaba",dsa.gadaba,1.0,official_category,high,
+ST|28|506,"Gond, Naikpod, Rajgond, Koitur",dsa.gond,1.0,official_category,high,
+ST|28|507,Goudu (in the Agency tracts)a,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|508,Hill Reddis,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|509,Jatapus,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|510,Kammara,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|511,Kattunayakan,dsa.kattunayakan,1.0,official_category,high,
+ST|28|512,"Kolam, Kolawar",dsa.kolam,1.0,official_category,high,
+ST|28|513,"Konda Dhoras, Kubi",dsa.konda_dora,1.0,official_category,high,
+ST|28|514,Konda Kapus,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|515,Kondareddis,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|516,"Kondhs, Kodi, Kodhu, Desaya Kondhs, Dongria Kondhs, Kuttiya Kondhs, Tikiria Kondhs, Yenity Kondhs, Kuvinga",dsa.khond,1.0,official_category,high,
+ST|28|517,"Kotia, Bentho Oriya, Bartika, Dulia, Holva, Sanrona, Sidhopaiko",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|518,"Koya, Doli Koya, Gutta Koya, Kammara Koya, Musara Koya, Oddi Koya, Pattidi Koya, Rajah, Rasha Koya, Lingadhari Koya (ordinary), Kottu Koya, Bhine Koya, Rajkoya",dsa.koya,1.0,official_category,high,
+ST|28|519,Kulia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|520,"Malis (excluding Adilabad, Hyderabad, Karimnagar, Khammam, Mahbubnagar, Medak, Nalgonda, Nizamabad and Warangal districts)",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|521,Manna Dhora,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|522,"Mukha Dhora, Nooka Dhora",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|523,Nayaks (in the Agency tracts)a,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|524,Pardhan,dsa.pardhan,1.0,official_category,high,
+ST|28|525,"Porja, Parangiperja",dsa.paroja,1.0,official_category,high,
+ST|28|526,Reddi Dhoras,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|28|527,"Rona, Rena",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|528,"Savaras, Kapu Savaras, Maliya Savaras, Khutto Savaras",dsa.sora,1.0,official_category,high,
+ST|28|529,"Sugalis, Lambadis, Banjara",sas.lambadi,1.0,official_category,high,
+ST|28|530,"Thoti (in Adilabad, Hyderabad, Karimnagar, Khammam, Mahbubnagar, Medak, Nalgonda, Nizamabad and Warangal districts)",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|531,"Valmiki (in the Scheduled Areas of Vishakhapatnam, Srikakulam, Vijayanagaram, East Godavari and West Godavari districts)",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|532,"Yenadis, Chella Yenadi, Kappala Yenadi, Manchi Yenadi, Reddi Yenadi",dsa.yanadi,1.0,official_category,high,
+ST|28|533,"Yerukulas, Koracha, Dabba Yerukula, Kunchapuri Yerukula, Uppu Yerukula",dsa.yerukula,1.0,official_category,high,
+ST|28|534,"Nakkala, Kurvikaran",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|28|535,"Dhulia, Paiko, Putiya (in the districts of Vishakhapatnam and Vijayanagaram)",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|501,Adiyan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|502,Barda,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|503,"Bavacha, Bamcha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|504,"Bhil, Bhil Garasia, Dholi Bhil, Dungri Bhil, Dungri Garasia, Mewasi Bhil, Rawal Bhil, Tadvi Bhil, Bhagalia, Bhilala, Pawra, Vasava, Vasave",dsa.bhil,1.0,official_category,high,also_own:dsa.bhilala
+ST|29|505,"Chenchu, Chenchwar",dsa.chenchu,1.0,official_category,high,
+ST|29|506,Chodhara,dsa.chaudhri,1.0,official_category,high,
+ST|29|507,"Dubla, Talavia, Halpati",dsa.dubla,1.0,official_category,high,
+ST|29|508,"Gamit, Gamta, Gavit, Mavchi, Padvi, Valvi",dsa.gamit,1.0,official_category,high,
+ST|29|509,"Gond, Naikpod, Rajgond",dsa.gond,1.0,official_category,high,
+ST|29|510,Gowdalu,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|511,Hakkipikki,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|512,Hasalaru,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|513,Irular,dsa.irula,1.0,official_category,high,
+ST|29|514,Iruliga,dsa.irula,1.0,official_category,high,
+ST|29|515,Jenu Kuruba,dsa.kurumba,1.0,official_category,high,
+ST|29|516,Kadu Kuruba,dsa.kurumba,1.0,official_category,high,
+ST|29|517,Kammara (in South Kanara disitrict and Kollegal taluk of Mysore district)c,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|518,"Kaniyan, Kanyan (in Kollegal taluk of Mysore district)d",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|519,"Kathodi, Katkari, Dhor Kathodi, Dhor Katkari, Son Kathodi, Son Katkari",dsa.katkari,1.0,official_category,high,
+ST|29|520,Kattunayakan,dsa.kattunayakan,1.0,official_category,high,
+ST|29|521,"Kokna, Kokni, Kukna",dsa.kokna,1.0,official_category,high,
+ST|29|522,"Koli Dhor, Tokre Koli, Kolcha, Kolgha",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|523,Konda Kapus,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|524,Koraga,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|525,Kota,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|526,"Koya, Bhine Koya, Rajkoya",dsa.koya,1.0,official_category,high,
+ST|29|527,"Kudiya, Melakudi",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|528,Kuruba (in Coorg district)a,dsa.kurumba,1.0,official_category,high,
+ST|29|529,Kurumans,dsa.kurumba,1.0,official_category,high,
+ST|29|530,Maha Malasar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|531,Malaikudi,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|532,Malasar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|533,Malayekandi,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|534,Maleru,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|535,Maratha (in Coorg district)a,sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|29|536,Marati (in South Kanara district)e,sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|29|537,"Meda, Medari, Gauriga, Burud",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|538,"Naikda, Nayaka, Cholivala Nayaka, Kapadia Nayaka, Mota Nayaka, Nana Nayaka, Naik, Nayak, Beda, Bedar and Valmiki",sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|29|539,Palliyan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|540,Paniyan,dsa.paniya,1.0,official_category,high,
+ST|29|541,"Pardhi, Advichincher, Phanse Pardhi, Haranshikari",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|542,Patelia,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|543,Rathawa,dsa.rathwa,1.0,official_category,high,
+ST|29|544,Sholaga,dsa.soliga,1.0,official_category,high,
+ST|29|545,Soligaru,dsa.soliga,1.0,official_category,high,
+ST|29|546,Toda,dsa.toda,1.0,official_category,high,
+ST|29|547,Varli,dsa.warli,1.0,official_category,high,
+ST|29|548,"Vitolia, Kotwalia, Barodia",dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|29|549,Yerava,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|29|550,Siddi (in Uttar Kannada district),bnt.unspecified,1.0,official_category,low,
+ST|30|501,Dhodia,dsa.dhodia,1.0,official_category,high,
+ST|30|502,Dubla (Halpati),dsa.dubla,1.0,official_category,high,
+ST|30|503,Naikda (Talavia),dsa.other_adivasi_other,1.0,official_category,medium,
+ST|30|504,Siddi (Nayaka),bnt.unspecified,1.0,official_category,low,
+ST|30|505,Varli,dsa.warli,1.0,official_category,high,
+ST|30|506,Kunbi,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|30|507,Gawda,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|30|508,Velip,dsa.other_adivasi_other,1.0,official_category,low,no specific leaf; default
+ST|31|501,"Inhabitants of the Laccadive, Minicoy and Amindivi Islands who, and both of whose parents, were born in those islands.a",sas.indian_unspecified,1.0,language,medium,not overridden: stays with its members' mother tongues (caste-like or non-Adivasi ST category without a taxonomy leaf); group_id unused
+ST|32|501,Adiyan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|502,"Arandan, Aranadan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|503,Eravallan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|504,"Hill Pulaya, Mala Pulayan, Kurumba Pulayan, Karavazhi Pulayan, Pamba Pulayan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|505,"Irular, Irulan",dsa.irula,1.0,official_category,high,
+ST|32|506,"Kadar, Wayanad Kadar",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|507,"Kanikaran, Kanikkar",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|508,Kattunayakan,dsa.kattunayakan,1.0,official_category,high,
+ST|32|509,Kochuvelan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|510,Koraga,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|511,"Kudiya, Melakudi",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|512,"Kurichchan, Kurichiyan",dsa.kurichiya,1.0,official_category,high,
+ST|32|513,"Kurumans, Mullu Kuruman, Mulla Kuruman, Mala Kuruman",dsa.kurumba,1.0,official_category,high,
+ST|32|514,"Kurumbas, Kurumbar, Kurumban",dsa.kurumba,1.0,official_category,high,
+ST|32|515,Maha Malasar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|516,"Malai Arayan, Mala Arayan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|517,Malai Pandaram,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|518,"Malai Vedan, Malavedan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|519,Malakkuravan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|520,Malasar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|521,"Malayan, Nattu Malayan, Konga Malayan (excluding the areas comprising the Kasargode, Connanore, Wayanad and Kozhikode districts)",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|522,Malayarayar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|523,Mannan (to be spelt in Malayalam script in parenthesis),dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|524,"Muthuvan, Mudugar, Muduvan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|525,"Palleyan, Palliyan, Palliyar, Paliyan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|526,Paniyan,dsa.paniya,1.0,official_category,high,
+ST|32|527,"Ulladan, Ullatan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|528,Uraly,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|529,Mala Vettuvan (in Kasargode and Kannur districts),dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|530,"Ten Kurumban, Jenu Kurumban",dsa.kurumba,1.0,official_category,high,
+ST|32|531,"Thachanadan, Thachanadan Moopan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|532,Cholanaickan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|533,Mavilan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|534,Karimpalan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|32|535,Vetta Kuruman,dsa.kurumba,1.0,official_category,high,
+ST|32|536,Mala Panickar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|501,Adiyan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|502,Aranadan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|503,Eravallan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|504,Irular,dsa.irula,1.0,official_category,high,
+ST|33|505,Kadar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|506,Kammara (excluding Kanyakumari district and Shenkottah taluk of Tirunelveli district)c,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|507,"Kanikaran, Kanikkar (in Kanyakumari district and Shenkottah and Ambasamudram taluks of Tirunelveli district)e",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|508,"Kaniyan, Kanyan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|509,Kattunayakan,dsa.kattunayakan,1.0,official_category,high,
+ST|33|510,Kochu Velan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|511,Konda Kapus,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|512,Kondareddis,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|513,Koraga,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|514,Kota (excluding Kanyakumari district and Shenkottah taluk of Tirunelveli district)c,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|515,"Kudiya, Melakudi",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|516,Kurichchan,dsa.kurichiya,1.0,official_category,high,
+ST|33|517,Kurumbas (in the Nilgiris district)b,dsa.kurumba,1.0,official_category,high,
+ST|33|518,Kurumans,dsa.kurumba,1.0,official_category,high,
+ST|33|519,Maha Malasar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|520,Malai Arayan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|521,Malai Pandaram,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|522,Malai Vedan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|523,Malakkuravan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|524,Malasar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|525,"Malayali (in Dharmapuri, North Arcot, Pudukottai, Salem, South Arcot and Tiruchirapalli districts)d",dsa.malayali_st,1.0,official_category,high,
+ST|33|526,Malayekandi,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|527,Mannan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|528,"Mudugar, Muduvan",dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|529,Muthuvan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|530,Palleyan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|531,Palliyan,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|532,Palliyar,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|33|533,Paniyan,dsa.paniya,1.0,official_category,high,
+ST|33|534,Sholaga,dsa.soliga,1.0,official_category,high,
+ST|33|535,Toda (excluding Kanyakumari district and Shenkottah taluk of Tirunelveli district)c,dsa.toda,1.0,official_category,high,
+ST|33|536,Uraly,dsa.other_dravidian_adivasi,1.0,official_category,medium,
+ST|35|501,"Andamanese, Chariar, Chari, Kora, Tabo, Bo, Yere, Kede, Bea, Balawa, Bojigiyab, Juwai, Kol",dsa.andamanese,1.0,official_category,high,
+ST|35|502,Jarawas,dsa.andamanese,1.0,official_category,high,
+ST|35|503,Nicobarese,msea.nicobarese,1.0,official_category,high,
+ST|35|504,Onges,dsa.andamanese,1.0,official_category,high,
+ST|35|505,Sentinelese,dsa.andamanese,1.0,official_category,high,
+ST|35|506,Shom Pens,msea.nicobarese,1.0,official_category,high,

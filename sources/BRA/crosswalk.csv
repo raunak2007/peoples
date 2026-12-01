@@ -1,0 +1,401 @@
+source_code,source_label,group_id,share,basis,confidence,note
+COR|branca,Cor ou raça: branca,edn.branco_bra,1.0,race,high,no origin reported (brief section 5)
+COR|preta,Cor ou raça: preta,afd.afro_brazilian,1.0,race,high,
+COR|parda,Cor ou raça: parda,mix.pardo_bra,1.0,race,high,
+COR|amarela,Cor ou raça: amarela,eas.unspecified,1.0,race,medium,"amarela not split into Japanese/Chinese/Korean (rule 8); wanted leaf: East Asian Brazilian, unspecified"
+ETNIA|6000000001,Não sabe,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
+ETNIA|-,Sem declaração,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
+ETNIA|2023650001,Tikúna,ind.tikuna,1.0,self_id,high,name match
+ETNIA|2022500001,Kokama,ind.kukama,1.0,self_id,high,name match
+ETNIA|2022750001,Makuxí,ind.makushi,1.0,self_id,medium,manual match
+ETNIA|2021740001,Guarani Kaiowá,ind.guarani.kaiowa,1.0,self_id,high,name match
+ETNIA|2022030001,Kaingang,ind.kaingang,1.0,self_id,high,name match
+ETNIA|2023640001,Terena,ind.terena,1.0,self_id,high,name match
+ETNIA|2023220001,Pataxó,ind.pataxo,1.0,self_id,high,name match
+ETNIA|2021720001,Guajajara,ind.tenetehara,1.0,self_id,high,name match
+ETNIA|2023330001,Potiguara,ind.potiguara,1.0,self_id,high,name match
+ETNIA|2022980001,Múra,ind.mura,1.0,self_id,high,name match
+ETNIA|2021440001,Baré,ind.bare,1.0,self_id,high,name match
+ETNIA|2022960001,Munduruku,ind.munduruku,1.0,self_id,high,name match
+ETNIA|2023440001,Sateré-Mawé,ind.satere_mawe,1.0,self_id,high,name match
+ETNIA|5000000000,Mal definida,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
+ETNIA|2024070001,Xavante,ind.xavante,1.0,self_id,high,name match
+ETNIA|2024140001,Xukuru,ind.xukuru,1.0,self_id,high,name match
+ETNIA|2021170001,Apurinã,ind.apurina,1.0,self_id,high,name match
+ETNIA|2023800001,Tupinambá,ind.tupinamba,1.0,self_id,high,name match
+ETNIA|2024180001,Yanomami/Yanomán,ind.yanomami,1.0,self_id,medium,manual match
+ETNIA|2023160001,Pankararú,ind.pankararu,1.0,self_id,high,name match
+ETNIA|2021340001,Atikum,ind.atikum,1.0,self_id,high,name match
+ETNIA|2121730001,Guarani,ind.guarani.unspecified,1.0,self_id,medium,manual match
+ETNIA|2023960001,Wapixana,ind.wapishana,1.0,self_id,high,name match
+ETNIA|4999999999,Não determinada,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
+ETNIA|2022410001,Kaxinawá,ind.kaxinawa,1.0,self_id,high,name match
+ETNIA|2024050001,Xacriabá,ind.xakriaba,1.0,self_id,medium,manual match
+ETNIA|2022430001,Kayapó,ind.kayapo,1.0,self_id,high,name match
+ETNIA|2023550001,Tapeba,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023730001,Tukano,ind.tukano,1.0,self_id,high,name match
+ETNIA|2022110001,Kambéba,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023130001,Pankará,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021750001,Guarani Mbya,ind.guarani.mbya,1.0,self_id,high,name match
+ETNIA|2021410001,Baniwa,ind.baniwa,1.0,self_id,high,name match
+ETNIA|2022620001,Kulina Madijá,ind.kulina,1.0,self_id,high,name match
+ETNIA|2023510001,Tabajara,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023230001,Pataxó Hã-Hã-Hãe,ind.pataxo,1.0,self_id,high,name match
+ETNIA|2021620001,Fulni-ô,ind.fulnio,1.0,self_id,high,name match
+ETNIA|2022930001,Miránha,ind.bora,1.0,self_id,medium,manual match
+ETNIA|2023820001,Tupiniquim,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021760001,Guarani Nhandeva,ind.guarani.ava,1.0,self_id,medium,manual match
+ETNIA|2023700001,Truká,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023690001,Tremembé,ind.tremembe,1.0,self_id,high,name match
+ETNIA|2023320001,Pitaguari,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022250001,Karajá,ind.karaja,1.0,self_id,high,name match
+ETNIA|2022160001,Kanamarí,ind.kanamari,1.0,self_id,high,name match
+ETNIA|2022040001,Kaixana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021110001,Anacé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022460001,Kiriri,ind.kiriri,1.0,self_id,high,name match
+ETNIA|2022120001,Kambiwá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024080001,Xerente,ind.xerente,1.0,self_id,high,name match
+ETNIA|2023970001,Warao,ind.warao,1.0,self_id,high,name match
+ETNIA|7000030001,Tupi-Guarani (**),ind.guarani.unspecified,1.0,self_id,medium,manual match
+ETNIA|2024150001,Xukuru-Kariri,ind.other_amazonian,1.0,self_id,medium,manual match
+ETNIA|2024620001,Mayoruna,ind.matses,1.0,self_id,high,name match
+ETNIA|2022540001,Krahô,ind.kraho,1.0,self_id,high,name match
+ETNIA|2021970001,Ka'apor,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023750001,Tumbalalá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022300001,Karipuna do Amapá,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023840001,Tuxá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023590001,Tariana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022320001,Kariri-Xocó,ind.kiriri,1.0,self_id,high,name match
+ETNIA|2024181002,Sanumá,ind.yanomami,1.0,self_id,high,name match
+ETNIA|2022230001,Kapinawá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2121770001,Avá-Guarani,ind.guarani.ava,1.0,self_id,medium,manual match
+ETNIA|2021570001,Desána,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022870001,Maxakali,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023620001,Tembé,ind.tenetehara,1.0,self_id,high,name match
+ETNIA|2024000001,Wassú,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024690001,Wai Wai,ind.wai_wai,1.0,self_id,high,name match
+ETNIA|2021470001,Bororo,ind.bororo,1.0,self_id,high,name match
+ETNIA|2023580001,Tapuia,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021150001,Apinayé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022010001,Kaiabi (Kawaiwete),ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023600001,Taurepang,ind.pemon,1.0,self_id,high,name match
+ETNIA|2023290001,Paresí,ind.paresi,1.0,self_id,high,name match
+ETNIA|2021200001,Arapium,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023150001,Pankararé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023240001,Paumarí,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021650001,Akroá-Gamela,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022310001,Kariri,ind.kiriri,1.0,self_id,high,name match
+ETNIA|2021940001,Jeripancó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022190001,Kanela Rankokamekrá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021540001,Cinta Larga,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023930001,Waimiri Atroari,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022820001,Marúbo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022431005,Xikrin,ind.kayapo,1.0,self_id,medium,manual match
+ETNIA|2021830001,Hupd'äh,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024130001,Xokléng,ind.xokleng,1.0,self_id,high,name match
+ETNIA|2021980001,Kadiwéu,ind.kadiweu,1.0,self_id,high,name match
+ETNIA|2021640001,Galibi Marwórno,ind.other_amazonian,1.0,self_id,medium,manual match
+ETNIA|2024170001,Yamináwa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3000270001,Aimara,ind.aymara,1.0,self_id,high,name match
+ETNIA|2023091005,Oro Náo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021920001,Javaé,ind.karaja,1.0,self_id,medium,manual match
+ETNIA|2023200001,Parakanã,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023270001,Pipipã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021500001,Catokin,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023300001,Piratapuia (Waikhana),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022660001,Kuripako,ind.baniwa,1.0,self_id,medium,manual match
+ETNIA|2021310001,Ashaninka,ind.ashaninka,1.0,self_id,high,name match
+ETNIA|2021560001,Dení,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022020001,Kaimbé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021460001,Borari,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024270001,Tiriyó,ind.tiriyo,1.0,self_id,high,name match
+ETNIA|2023910001,Wajãpi,ind.wayampi,1.0,self_id,high,name match
+ETNIA|2023380001,Rikbaktsa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022780001,Manchineri,ind.yine,1.0,self_id,high,name match
+ETNIA|2021850001,Ingarikó,ind.kapon,1.0,self_id,high,name match
+ETNIA|2023100001,Palikur,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2122170001,Kanela,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024750001,Suruí de Rondônia (Paiter Suruí),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024220001,Yudjá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021220001,Arara do Acre (Arara Shawãdawa),ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2021140001,Apiaká,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023530001,Tapajós,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024110001,Xipáya,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021880001,Jamamadi,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023170001,Karuazu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022270001,Karapotó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023860001,Tuyúca,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022800001,Maraguá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022580001,Krikati,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021390001,Bakairi,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023360001,Puri,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023050001,Nukiní,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022180001,Kanela Apanyekrá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022200001,Kanindé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023850001,Tuxi,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021820001,Hixkaryana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023210001,Parintintim,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024200001,Yawanawá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023350001,Poyanáwa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022670001,Kuruáya,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3000500001,Quechua,ind.quechua,1.0,self_id,high,name match
+ETNIA|2023950001,Wanano,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3999999999,Outra etnia das Américas,ind.other,1.0,self_id,medium,manual match
+ETNIA|4000120001,Tapuia-Tarairiús,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023560001,Tapirapé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023630001,Tenharim,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022560001,Krenák,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023040001,Noke Koi (Katukina pano),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000360001,Tapuya-Kariri,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021530001,Chiquitáno,ind.chiquitano,1.0,self_id,high,name match
+ETNIA|2024210001,Ye'kwana,ind.yekuana,1.0,self_id,high,name match
+ETNIA|2021600001,Enawenê-Nawê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025050001,Nambikwára,ind.nambikwara,1.0,self_id,high,name match
+ETNIA|2021130001,Apalai,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022070001,Kalapalo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022390001,Katxuyana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022990001,Nadëb,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2022590001,Kubeo,ind.cubeo,1.0,self_id,high,name match
+ETNIA|2123630001,Tenetehára,ind.tenetehara,1.0,self_id,high,name match
+ETNIA|2023280001,Pirahã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024260001,Zoró,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021690001,Gavião Pykopjê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021710001,Awa Guajá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022600001,Kuikuro,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022360001,Katukina do Rio Biá (Pedá Djapá),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023091004,Oro Mon,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022640001,Kumaruara,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022090001,Kamayurá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022400001,Kaxarari,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023460001,Shanenáwa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022490001,Koiupanká,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021660001,Gavião de Rondônia (Ikolen),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024230001,Yuhupdëh,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022740001,Makuráp,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023770001,Tupari,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022220001,Kantaruré,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023980001,Warekena,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021190001,Arapaso,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023110001,Panará,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023780001,Mayoruna do Marajaí,ind.matses,1.0,self_id,high,name match
+ETNIA|2024120001,Xocó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023091006,Oro Waram,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023810001,Tupinambarana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024040001,Witóto,ind.uitoto,1.0,self_id,medium,manual match
+ETNIA|2023760001,Tupaiu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024181003,Xiriana,ind.yanomami,1.0,self_id,medium,manual match
+ETNIA|2021320001,Asurini do Tocantins,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2024020001,Waura,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021160001,Apolima-Arara,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021840001,Ikpeng,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021780001,Guató,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2021680001,Gavião Parkatêjê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022431004,Mentuktire,ind.kayapo,1.0,self_id,medium,manual match
+ETNIA|2022840001,Matís,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023020001,Nawa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2124440001,Mura Pirahã,ind.other_amazonian,1.0,self_id,medium,manual match
+ETNIA|2024181005,Xirixana,ind.yanomami,1.0,self_id,medium,manual match
+ETNIA|2021180001,Aranã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024670001,Patamóna,ind.kapon,1.0,self_id,high,name match
+ETNIA|2022470001,Kisêdjê,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2021030001,Aikewara (Suruí do Pará),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024030001,Wayana,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2021260001,Araweté,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021330001,Asurini do Xingu,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2022060001,Kalankó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000410001,Arara do Amazonas,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023870001,Umutina,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2121780001,Arara da Volta Grande do Xingu,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2021240001,Arara do Pará,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023260001,Payayá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023680001,Torá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021930001,Jenipapo-Kanindé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021630001,Galibi Kali'na,ind.kalina,1.0,self_id,high,name match
+ETNIA|2024060001,Xambioá,ind.karaja,1.0,self_id,medium,manual match
+ETNIA|2021210001,Arara de Rondônia (Arara Karo),ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2021020001,Aikanã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022380001,Katwena,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022210001,Kanoé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023120001,Pankaiuká,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000310001,Kariri-Sapuyá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051011,Sabanê,ind.nambikwara,1.0,self_id,medium,manual match
+ETNIA|2023670001,Tingui Botó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024181001,Ninám,ind.yanomami,1.0,self_id,high,name match
+ETNIA|2022350001,Katawixí,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021860001,Irántxe,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051008,Mamaindê,ind.nambikwara,1.0,self_id,medium,manual match
+ETNIA|2021400001,Banawá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021670001,Gavião Kykatejê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023091002,Oro Eo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022330001,Karitiana,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023660001,Timbira,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023180001,Pankaru,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021520001,Charrua,ind.charrua,1.0,self_id,high,name match
+ETNIA|2022080001,Kamakã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021230001,Arara do Aripuanã,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023091007,Oro Waram Xijein,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022970001,Munduruku Carapreta,ind.munduruku,1.0,self_id,high,name match
+ETNIA|2021370001,Aweti,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022900001,Mehináku,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021120001,Anambé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022050001,Kalabaça,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024250001,Zo'é,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023710001,Trumái,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022130001,Kambiwá-Pipipã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022920001,Migueleno,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021050001,Ajuru,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022450001,Kinikinau,ind.terena,1.0,self_id,high,name match
+ETNIA|2021590001,Djeoromitxí-Jaboti,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023540001,Tapayuna,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023080001,Paiaku,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023091001,Oro At,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021090001,Amanayé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021480001,Botocudo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021900001,Jarawára,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022550001,Krahô-Kanela,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024190001,Yawalapití,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022650001,Kuntanawa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022260001,Karapanã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022770001,Manao,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023400001,Sakurabiat,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022730001,Makúna,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021990001,Kaeté,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024090001,Xereu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023370001,Puroborá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3000660001,Mapuche,ind.mapuche,1.0,self_id,high,name match
+ETNIA|2022890001,Maytapu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000890001,Ymboré,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022940001,Mirititapuia,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000350001,Kariú-Kariri,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051005,Kithaulu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022830001,Matipú,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022420001,Kaxixó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022860001,Mawayána,ind.wai_wai,1.0,self_id,high,name match
+ETNIA|2022630001,Kulina Pano,ind.other_amazonian,1.0,self_id,medium,manual match
+ETNIA|2023000001,Nahukuá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021300001,Aruá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021490001,Caboclos do Assu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021040001,Aimoré (*),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022530001,Korubo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000390001,Tubiba-Tapuia,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021420001,Bará,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022340001,Kassupá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001520001,Wayuu,ind.wayuu,1.0,self_id,high,name match
+ETNIA|2022610001,Kujubim,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023500001,Suruwaha,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022910001,Menkü (Myky Manoki),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051014,Tawandê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023890001,Uru-Eu-Wau-Wau,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051017,Wasusu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021890001,Jaraqui,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051010,Negarotê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024780001,Tunayana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024100001,Xetá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001200001,Kreepyn-Katejê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000010001,Karão-Jaguaribaras,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021550001,Dâw,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021100001,Amondáwa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021350001,Avá-Canoeiro,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000290001,Anapuru Muypurá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001020001,Faruk'woto,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021580001,Jiahui,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021250001,Arara Vermelha,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2023520001,Tamoio (*),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000080001,Kamakã Mongoió,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051003,Hahaintesu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023070001,Oro Win,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021950001,Juma,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000140001,Gueguê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023420001,Sapará,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2124450001,Tapuio,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022431003,Menkrangnoti,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023090001,Pakaa Nova (Wari'),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051002,Alantesú,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021010001,Aconã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023060001,Ofayé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023091003,Oro Jowin,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000040001,Katrimbó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000460001,Gavião do Ceará,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021770001,Guarasugwe,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001780001,Otavalenho,ind.kichwa.otavalo,1.0,self_id,medium,manual match
+ETNIA|2022570001,Krenyê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023480001,Siriano (Siriãmahsã),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001210001,Akawaio,ind.kapon,1.0,self_id,high,name match
+ETNIA|2025051009,Manduka,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022680001,Kwazá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000070001,Kixará-Tapuia,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021610001,Eñepá,ind.enepa,1.0,self_id,high,name match
+ETNIA|2022140001,Kampé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024530001,Cabixi,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001730001,Quíchua,ind.quechua,1.0,self_id,high,name match
+ETNIA|4000840001,Guerém,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000030001,Karaxuwanassu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022280001,Karijó (*),ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025030001,Mamuri,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021270001,Arikapú,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022950001,Mucurim,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021430001,Barasána,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000690001,Lanawa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025010001,Camasuri,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023470001,Sikiyana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024240001,Yuruti,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001150001,Arekuna,ind.pemon,1.0,self_id,high,name match
+ETNIA|2022850001,Matsés,ind.matses,1.0,self_id,high,name match
+ETNIA|4000660001,Kamarakoto,ind.pemon,1.0,self_id,high,name match
+ETNIA|2124460001,Mortigura,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023091008,Cao Oro Waje,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000980001,Karipuna de Rondônia,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|2025051007,Latundê,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000380001,Kariri-Quixelô,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001460001,Tatuyo,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3003230001,Kumanagoto,ind.kumanagoto,1.0,self_id,high,name match
+ETNIA|2021380001,Baenã,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000570001,Borum Krem,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023340001,Povo do Xinane,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3000850001,Bora,ind.bora,1.0,self_id,high,name match
+ETNIA|3003120001,Chaima,ind.other_amazonian,1.0,self_id,medium,name match
+ETNIA|4000720001,Kuiawi,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051015,Waikisu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022000001,Kahyana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021910001,Jaricuna,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023830001,Turiwára,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001230001,Matapi,ind.yukuna,1.0,self_id,high,name match
+ETNIA|3000790001,Andoke,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001560001,Yagua,ind.yagua,1.0,self_id,high,name match
+ETNIA|3000970001,Embera,ind.embera,1.0,self_id,high,name match
+ETNIA|3001270001,Muisca,ind.muisca,1.0,self_id,high,name match
+ETNIA|2025051004,Halotesu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022431001,Kararao,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001640001,Yucuna,ind.yukuna,1.0,self_id,medium,manual match
+ETNIA|3002280001,Amahuaca,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000050001,Catú-Awá-Arachás,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022240001,Karafawyana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021290001,Arikosé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001110001,Pïrëuyana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000500001,Fulkaxó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3001450001,Tanimuka,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024520001,Awuara,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023410001,Salamãy,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001160001,Akuriyó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022150001,Kanamanti,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|3002640001,Mastanawa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022100001,Kamba,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023900001,Uru-Pa-In,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022880001,Maya,ind.yucatec_maya,1.0,self_id,high,name match
+ETNIA|2023190001,Papavó,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051016,Wakalitesu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001120001,Aramayana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000870001,Pankariri,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000930001,Gueyah,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000060001,Kaxagós,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4001180001,Okoimoyána,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051013,Sawentesu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2025051018,Idalamare,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2021510001,Chamakóko,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023720001,Tsohom Djapá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2024160001,Yaipiyana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022431002,Mebêngôkre Kayapó,ind.kayapo,1.0,self_id,high,name match
+ETNIA|2021060001,Akuntsu,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023570001,Tapiuns,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022720001,Kakwa,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|4000180001,Piripkura,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American

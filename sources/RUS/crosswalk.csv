@@ -1,0 +1,198 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Абазины,Abaza,iac.abaza,1.0,self_id,high,
+Абхазы,Abkhaz,iac.abkhaz,1.0,self_id,high,
+Аварцы,Avars,iac.avar,1.0,self_id,high,
+Андийцы,Andi,iac.avar,1.0,self_id,high,census sub-group of Avars
+Арчинцы,Archi,iac.other_north_caucasian,1.0,self_id,high,census sub-group of Avars; taxonomy lists Archi under Other North Caucasian
+Ахвахцы,Akhvakh,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Багулалы,Bagulal,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Бежтинцы,Bezhta,iac.other_north_caucasian,1.0,self_id,high,census sub-group of Avars
+Ботлихцы,Botlikh,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Гинухцы,Ginukh,iac.other_north_caucasian,1.0,self_id,high,census sub-group of Avars
+Годоберинцы,Godoberi,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Гунзибцы,Hunzib,iac.other_north_caucasian,1.0,self_id,high,census sub-group of Avars
+Дидойцы,Didoi (Tsez),iac.avar,1.0,self_id,high,Tsez; Avar alt name
+Каратинцы,Karata,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Тиндалы,Tindi,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Хваршины,Khvarshi,iac.avar,1.0,self_id,high,Tsezic; census sub-group of Avars
+Чамалалы,Chamalal,iac.avar,1.0,self_id,high,Andic; census sub-group of Avars
+Агулы,Agul,iac.agul,1.0,self_id,high,
+Адыгейцы,Adyghe,iac.adyghe,1.0,self_id,high,
+Азербайджанцы,Azerbaijani,iac.azerbaijani,1.0,self_id,high,
+Алеуты,Aleut,ind.unangan,1.0,self_id,high,
+Алтайцы,Altai,tms.altai.unspecified,1.0,self_id,high,
+Теленгиты,Telengit,tms.altai.telengit,1.0,self_id,high,
+Тубалары,Tubalar,tms.altai.tubalar,1.0,self_id,high,
+Челканцы,Chelkan,tms.altai.chelkan,1.0,self_id,high,
+Американцы,Americans,edn.american,1.0,self_id,medium,national-origin answer
+Арабы,Arabs,mena.arab_unspecified,1.0,self_id,high,
+Армяне,Armenians,iac.armenian_people,1.0,self_id,high,
+Черкесогаи,Cherkesogai (Circassian Armenians),iac.armenian_people,1.0,self_id,high,census sub-group of Armenians
+Ассирийцы,Assyrians,mena.assyrian,1.0,self_id,high,
+Афганцы,Afghans,iac.afghan_unspecified,1.0,self_id,medium,national-origin answer
+Балкарцы,Balkar,iac.balkar,1.0,self_id,high,
+Башкиры,Bashkir,tms.bashkir,1.0,self_id,high,
+Белорусы,Belarusian,eeu.belarusian,1.0,self_id,high,
+Бесермяне,Besermyan,eeu.besermyan,1.0,self_id,high,
+Болгары,Bulgarian,eeu.bulgarian,1.0,self_id,high,
+Боснийцы,Bosniak,eeu.bosniak,1.0,self_id,high,
+Британцы,British,nwe.british_unspecified,1.0,self_id,high,
+Буряты,Buryat,tms.buryat,1.0,self_id,high,
+Венгры,Hungarian,eeu.hungarian_people,1.0,self_id,high,
+Вепсы,Veps,nwe.veps,1.0,self_id,high,
+Водь,Votes,nwe.other_finnic,1.0,self_id,high,
+Вьетнамцы,Vietnamese,msea.viet,1.0,self_id,high,
+Гагаузы,Gagauz,iac.gagauz,1.0,self_id,high,
+Горские евреи,Mountain Jews,mena.mountain_jewish,1.0,self_id,high,
+Греки,Greeks,seu.greek_people,1.0,self_id,high,
+Греки-урумы,Urum Greeks,seu.greek_people,1.0,self_id,high,census sub-group of Greeks
+Грузинские евреи,Georgian Jews,mena.georgian_jewish,1.0,self_id,high,
+Грузины,Georgians,iac.georgian,1.0,self_id,high,
+Аджарцы,Adjarians,iac.georgian,1.0,self_id,high,census sub-group of Georgians
+Ингилойцы,Ingiloy,iac.georgian,1.0,self_id,high,census sub-group of Georgians
+Лазы,Laz,iac.laz,1.0,self_id,high,
+Мегрелы,Mingrelians,iac.mingrelian,1.0,self_id,high,
+Сваны,Svans,iac.svan,1.0,self_id,high,
+Даргинцы,Dargin,iac.dargin,1.0,self_id,high,
+Кайтагцы,Kaitag,iac.dargin,1.0,self_id,high,census sub-group of Dargins
+Кубачинцы,Kubachi,iac.dargin,1.0,self_id,high,census sub-group of Dargins
+Долганы,Dolgan,tms.dolgan,1.0,self_id,high,
+Дунгане,Dungan,eas.hui,1.0,self_id,high,
+Евреи,Jews,mena.jewish_unspecified,1.0,self_id,high,overwhelmingly Ashkenazi but not split by the census (rule 8)
+Езиды,Yazidi,iac.yazidi,1.0,self_id,high,
+Ижорцы,Izhorians,nwe.other_finnic,1.0,self_id,high,
+Ингуши,Ingush,iac.ingush,1.0,self_id,high,
+Индийцы,Indians,sas.indian_unspecified,1.0,self_id,medium,national-origin answer
+Испанцы,Spanish,seu.spanish,1.0,self_id,high,
+Итальянцы,Italians,seu.italian_people,1.0,self_id,high,
+Ительмены,Itelmen,tms.itelmen,1.0,self_id,high,
+Кабардинцы,Kabardian,iac.kabardian,1.0,self_id,high,
+Казахи,Kazakh,tms.kazakh,1.0,self_id,high,
+Калмыки,Kalmyk,tms.kalmyk,1.0,self_id,high,
+Камчадалы,Kamchadal,tms.kamchadal,1.0,self_id,high,
+Караимы,Karaim,tms.other,1.0,self_id,high,
+Каракалпаки,Karakalpak,tms.karakalpak,1.0,self_id,high,
+Карачаевцы,Karachay,iac.karachay,1.0,self_id,high,
+Карелы,Karelian,nwe.karelian,1.0,self_id,high,
+Кереки,Kerek,tms.other_siberian_other,1.0,self_id,high,
+Кеты,Ket,tms.ket,1.0,self_id,high,
+Юги,Yugh,tms.other_siberian_other,1.0,self_id,high,census sub-group of Kets
+Киргизы,Kyrgyz,tms.kyrgyz,1.0,self_id,high,
+Китайцы,Chinese,eas.han.unspecified,1.0,self_id,medium,"'Chinese' answer; includes a few non-Han write-ins listed by the census (Miao, Tibetans)"
+Коми,Komi,eeu.komi,1.0,self_id,high,
+Коми-ижемцы,Izhma Komi,eeu.komi,1.0,self_id,high,census sub-group of Komi
+Коми-пермяки,Komi-Permyak,eeu.komi_permyak,1.0,self_id,high,
+Корейцы,Koreans (Koryo-saram),eas.korean_people,1.0,self_id,high,
+Коряки,Koryak,tms.koryak,1.0,self_id,high,
+Алюторцы,Alyutor,tms.other_siberian_other,1.0,self_id,high,census sub-group of Koryaks
+Крымские татары,Crimean Tatars,tms.crimean_tatar,1.0,self_id,high,
+Крымчаки,Krymchaks,mena.other_jewish,1.0,self_id,high,
+Кубинцы,Cubans,edn.blanco_cub,1.0,self_id,low,"national-origin answer; majority L1 leaf for Cuba (ADAPTERS rule), not split"
+Кумандинцы,Kumandin,tms.altai.kumandin,1.0,self_id,high,
+Кумыки,Kumyk,iac.kumyk,1.0,self_id,high,
+Курды,Kurds,iac.kurd,1.0,self_id,high,
+Курманч,Kurmanj,iac.kurd,1.0,self_id,high,census sub-group of Kurds
+Лакцы,Lak,iac.lak,1.0,self_id,high,
+Латыши,Latvian,eeu.latvian,1.0,self_id,high,
+Латгальцы,Latgalian,eeu.latgalian,1.0,self_id,high,census sub-group of Latvians
+Лезгины,Lezgin,iac.lezgin,1.0,self_id,high,
+Литовцы,Lithuanian,eeu.lithuanian,1.0,self_id,high,
+Македонцы,Macedonian,eeu.macedonian,1.0,self_id,high,
+Манси,Mansi,tms.mansi,1.0,self_id,high,
+Марийцы,Mari,eeu.mari,1.0,self_id,high,
+Горные марийцы,Hill Mari,eeu.mari,1.0,self_id,high,census sub-group of Mari
+Лугово-восточные марийцы,Meadow-Eastern Mari,eeu.mari,1.0,self_id,high,census sub-group of Mari
+Молдаване,Moldovan,eeu.moldovan,1.0,self_id,high,
+Монголы,Mongols,tms.mongol.unspecified,1.0,self_id,high,Khalkha and other Mongolian-state Mongols; sub-group not split
+Мордва,Mordvin,eeu.mordvin.unspecified,1.0,self_id,high,
+Мордва-мокша,Moksha,eeu.mordvin.moksha,1.0,self_id,high,
+Мордва-эрзя,Erzya,eeu.mordvin.erzya,1.0,self_id,high,
+Нагайбаки,Nagaibak,tms.tatar.kryashen,1.0,self_id,medium,Nagaibaks are a Kryashen (baptised Tatar) community counted separately; no own leaf
+Нанайцы,Nanai,tms.nanai,1.0,self_id,high,
+Нганасаны,Nganasan,tms.other_siberian_other,1.0,self_id,high,
+Негидальцы,Negidal,tms.other,1.0,self_id,high,
+Немцы,Germans,nwe.german_people,1.0,self_id,high,
+Меннониты,Mennonites,nwe.german_people,1.0,self_id,high,census sub-group of Germans
+Ненцы,Nenets,tms.nenets,1.0,self_id,high,
+Нивхи,Nivkh,tms.nivkh,1.0,self_id,high,
+Ногайцы,Nogai,tms.nogai,1.0,self_id,high,
+Карагаши,Karagash,tms.tatar.astrakhan,1.0,self_id,high,census sub-group of Nogais; taxonomy lists Karagash under Astrakhan Tatar
+Орочи,Oroch,tms.other,1.0,self_id,high,
+Осетины,Ossetians,iac.ossetian,1.0,self_id,high,
+Осетины-дигорцы,Digor,iac.ossetian,1.0,self_id,high,census sub-group of Ossetians
+Осетины-иронцы,Iron,iac.ossetian,1.0,self_id,high,census sub-group of Ossetians
+Пакистанцы,Pakistanis,sas.pakistani_unspecified,1.0,self_id,medium,national-origin answer
+Памирцы,Pamiri,iac.pamiri,1.0,self_id,high,
+Персы,Persians,iac.persian_people,1.0,self_id,high,
+Поляки,Poles,eeu.polish,1.0,self_id,high,
+Румыны,Romanians,eeu.romanian,1.0,self_id,high,
+Русины,Rusyns,eeu.rusyn,1.0,self_id,high,
+Русские,Russians,eeu.russian,1.0,self_id,high,
+Казаки,Cossacks,eeu.cossack,1.0,self_id,high,census sub-group of Russians
+Поморы,Pomors,eeu.pomor,1.0,self_id,high,census sub-group of Russians
+Рутульцы,Rutul,iac.rutul,1.0,self_id,high,
+Саамы,Sami,nwe.sami_people,1.0,self_id,high,
+Селькупы,Selkup,tms.selkup,1.0,self_id,high,
+Сербы,Serbs,eeu.serb,1.0,self_id,high,
+Словаки,Slovaks,eeu.slovak,1.0,self_id,high,
+Словенцы,Slovenes,eeu.slovene,1.0,self_id,high,
+Сойоты,Soyot,tms.soyot,1.0,self_id,high,
+Среднеазиатские евреи,Central Asian (Bukharan) Jews,mena.bukharan_jewish,1.0,self_id,high,
+Табасараны,Tabasaran,iac.tabasaran,1.0,self_id,high,
+Таджики,Tajiks,iac.tajik,1.0,self_id,high,
+Тазы,Taz,tms.other,1.0,self_id,high,
+Талыши,Talysh,iac.talysh,1.0,self_id,high,
+Татары,Tatars,tms.tatar.unspecified,1.0,self_id,high,Volga-Ural (Kazan) Tatars and unspecified Tatars
+Астраханские татары,Astrakhan Tatars,tms.tatar.astrakhan,1.0,self_id,high,census sub-group of Tatars
+Кряшены,Kryashens,tms.tatar.kryashen,1.0,self_id,high,census sub-group of Tatars
+Мишари,Mishars,tms.tatar.unspecified,1.0,self_id,high,census sub-group of Tatars; no Mishar leaf
+Сибирские татары,Siberian Tatars,tms.tatar.siberian,1.0,self_id,high,census sub-group of Tatars
+Таты,Tats,iac.tat,1.0,self_id,high,
+Телеуты,Teleut,tms.altai.teleut,1.0,self_id,high,
+Тофалары,Tofalar,tms.other,1.0,self_id,high,
+Тувинцы,Tuvan,tms.tuvan,1.0,self_id,high,
+Тувинцы-тоджинцы,Todzhin Tuvans,tms.tuvan,1.0,self_id,high,census sub-group of Tuvans
+Турки,Turks,iac.turkish,1.0,self_id,high,
+Турки-месхетинцы,Meskhetian Turks,iac.meskhetian_turk,1.0,self_id,high,
+Туркмены,Turkmen,tms.turkmen,1.0,self_id,high,
+Удины,Udi,iac.udi,1.0,self_id,high,
+Удмурты,Udmurt,eeu.udmurt,1.0,self_id,high,
+Удэгейцы,Udege,tms.udege,1.0,self_id,high,
+Узбеки,Uzbek,tms.uzbek,1.0,self_id,high,
+Уйгуры,Uyghur,tms.uyghur,1.0,self_id,high,
+Уйльта,Uilta,tms.other,1.0,self_id,high,
+Украинцы,Ukrainians,eeu.ukrainian,1.0,self_id,high,
+Ульчи,Ulch,tms.ulch,1.0,self_id,high,
+Финны,Finns,nwe.finnish,1.0,self_id,high,
+Финны-ингерманландцы,Ingrian Finns,nwe.finnish,1.0,self_id,high,census sub-group of Finns
+Французы,French,nwe.french_people,1.0,self_id,high,
+Хакасы,Khakas,tms.khakas,1.0,self_id,high,
+Ханты,Khanty,tms.khanty,1.0,self_id,high,
+Хемшилы,Hemshin,iac.hemshin,1.0,self_id,high,
+Хорваты,Croats,eeu.croat,1.0,self_id,high,
+Цахуры,Tsakhur,iac.tsakhur,1.0,self_id,high,
+Цыгане,Roma (Tsygane),eeu.roma,1.0,self_id,high,
+Цыгане среднеазиатские,Central Asian Gypsies (Lyuli),eeu.dom,1.0,self_id,low,Lyuli/Jugi; closest leaf Dom
+Черкесы,Cherkess,iac.cherkess,1.0,self_id,high,
+Черногорцы,Montenegrins,eeu.montenegrin,1.0,self_id,high,
+Чехи,Czechs,eeu.czech,1.0,self_id,high,
+Чеченцы,Chechens,iac.chechen,1.0,self_id,high,
+Чеченцы-аккинцы,Akkin Chechens,iac.chechen,1.0,self_id,high,census sub-group of Chechens
+Чуванцы,Chuvan,tms.other_siberian_other,1.0,self_id,high,
+Чуваши,Chuvash,tms.chuvash,1.0,self_id,high,
+Чукчи,Chukchi,tms.chukchi,1.0,self_id,high,
+Чулымцы,Chulym,tms.other,1.0,self_id,high,
+Шапсуги,Shapsug,iac.shapsug,1.0,self_id,high,
+Шорцы,Shor,tms.shor,1.0,self_id,high,
+Эвенки,Evenk,tms.evenk,1.0,self_id,high,
+Эвены,Even,tms.even,1.0,self_id,high,
+Энцы,Enets,tms.other_siberian_other,1.0,self_id,high,
+Эскимосы,Eskimos (Siberian Yupik),ind.yupik,1.0,self_id,high,
+Эстонцы,Estonians,nwe.estonian,1.0,self_id,high,
+Сету,Seto,nwe.other_finnic,1.0,self_id,high,census sub-group of Estonians
+Юкагиры,Yukaghir,tms.yukaghir,1.0,self_id,high,
+Якуты,Sakha (Yakuts),tms.sakha,1.0,self_id,high,
+Японцы,Japanese,eas.japanese,1.0,self_id,high,
+Указавшие другие ответы о национальной принадлежности,Other answers (not listed above),unk.unclassifiable_response,1.0,self_id,low,"1.39 M nationally: rare nationalities and non-ethnic answers, not itemised"
+Нет национальной принадлежности,No nationality,unk.national_identity_only,1.0,self_id,low,respondent declared having no nationality
+"Лица, в переписных листах которых национальная принадлежность не указана",Nationality not stated,unk.no_response,1.0,self_id,medium,16.6 M (11.3%); includes 7.0 M who refused and people counted from administrative records (decision 6 default: explicit leaf)

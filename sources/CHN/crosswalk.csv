@@ -21,7 +21,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 傈僳族,Lisu,tbu.lisu,1.0,official_category,high,
 佤族,Wa,msea.wa,1.0,official_category,high,
 畲族,She,msea.she,1.0,official_category,high,
-高山族,Gaoshan,aun.formosan,1.0,official_category,high,Taiwanese indigenous peoples resident in the PRC
+高山族,Gaoshan,aun.formosan_unspecified,1.0,official_category,high,Taiwanese indigenous peoples resident in the PRC
 拉祜族,Lahu,tbu.lahu,1.0,official_category,high,
 水族,Sui,msea.sui,1.0,official_category,high,
 东乡族,Dongxiang (Santa),tms.dongxiang,1.0,official_category,high,
@@ -56,4 +56,4 @@ source_code,source_label,group_id,share,basis,confidence,note
 珞巴族,Lhoba,tbu.lhoba,1.0,official_category,high,
 基诺族,Jino,tbu.jino,1.0,official_category,high,
 未定族称人口,Population of undetermined nationality,eas.unrecognised_chn,1.0,official_category,medium,'undistinguished' groups (Chuanqing; Gejia; Deng etc.) concentrated in Guizhou
-入籍,Naturalised foreigners,unk.unclassifiable,1.0,citizenship,low,foreigners who acquired PRC citizenship; origin not tabulated
+入籍,Naturalised foreigners,unk.foreign_unspecified,1.0,citizenship,low,foreigners who acquired PRC citizenship; origin not tabulated

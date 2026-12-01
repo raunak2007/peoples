@@ -1,0 +1,52 @@
+tier: "2a"
+publisher: Central Statistical Agency of Ethiopia (CSA, now Ethiopian Statistics Service)
+title: "2007 Population and Housing Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural Residence, Sex, and Ethnic Group: 2007"
+url: https://microdata.worldbank.org/catalog/2747/related-materials
+mirror_url: https://microdata.worldbank.org/catalog/2747/download/<id> (World Bank Microdata Library copies of the CSA reports; statsethiopia.gov.et and ess.gov.et unreachable from this machine)
+manual_fetch: false
+account_required: false
+licence: not found (CSA reports; World Bank catalog states no licence for the documents). Boundaries OCHA COD-AB Ethiopia, CC BY-IGO (https://data.humdata.org/dataset/cod-ab-eth)
+licence_risk: unknown
+licence_status: ok
+year: 2007
+retrieved: 2026-12-01
+sha256:
+  39211.pdf (national report): e21590781ec9843018369a590eaade3b9407ae87e492b2a52451675e69ff396f
+  39212.pdf (Addis Ababa): 095db51d6a3f476a947e81e7fd781f0a3ba561c00ca6471ca1d7ceded09d684b
+  39213.pdf (Dire Dawa): c5232046f0d7cf603a6cb9292ef09967df66ca3b8305cd662c11f78ccd20ffb6
+  39214.pdf (Harari): 8c73a96cc60cc6ccc29c07c5547cca978aa389a2a8e9b585387b8d977f683173
+  39215.pdf (Gambella): b6d689974b83f2990bfbc118f24bcccbaf91809dc32b76806717e6f273f188fa
+  39216.pdf (Benishangul-Gumuz): 40911d0594f43d7aa28cb6eac7502e31447319395328c4ed1fcae13e6dca92c7
+  39217.pdf (Somali): b03ccabae7cbf7fb9091b3cb7878a6744ce448848abece76ce887a95eacacfe7
+  39219.pdf (Afar): ade3b4e1776726f2851a8a64d4dfac0cf95feff6190f3e65bf8cce2343f9f7a4
+  39220.pdf (Amhara Part I): 765a4766edd42148cd3605fc011f54c41cec8283279e16c3367eba84cd1b8e3d
+  39224.pdf (Oromia Part I): ec7a76bb3411e86e4096eb1585139b029c61d5a7a917024eeb62077292e76ea3
+  39229.pdf (SNNPR Part I): 7f296a5c4ee627abfe45af942d28664c2d2382446509e79d78d199248439b10d
+  hdx/eth_admin_boundaries.gdb.zip: f3188048181135c5e189d58fe22ad65eb75384f03fc6c838e5a44ffa5e1b7ac0
+unit_level: zone / special wereda (2007); Addis Ababa sub-city; Tigray region only. 88 units after merges
+mix_level: null
+boundary_vintage: OCHA COD-AB Ethiopia woredas (2024/25 edition, 1,148 woredas) dissolved back to 2007 zones; not the 2007 boundaries
+sample_fraction: null
+category_basis: [self_id, citizenship]
+known_problems:
+  - Data are from 2007; no census since. Large conflict displacement since 2020 (Tigray, Amhara, Oromia, Benishangul) and the 2019-2023 regional reorganisation are not reflected.
+  - Tigray's regional report on the World Bank mirror is a zero-filled file, so Tigray uses the regional panel of the national report (one unit, placement inside the region modelled).
+  - Zone boundaries are rebuilt from current woredas; woredas that moved between zones since 2007 are assigned to their current zone's 2007 parent, so zone edges are approximate. Konso and Derashe special weredas are merged (Alle special woreda was cut from both); Bole and Yeka sub-cities are merged (Lemi Kura).
+  - Shager City woredas (except Burayu) are assigned to the 2007 Shewa zone they share the longest border with.
+  - The national report's "Especial Enumeration Area" panel (96,754 people, 0.13%) has no region and is left out.
+  - Placement inside each zone is modelled from GREG homelands (D-020); zone totals are exact up to scaling to the 2025 grid.
+  - A few small categories (Bacha, Donga, Gebato, Mashola, Mere, She, Werji, Guagu) have uncertain affiliation and go to "other" leaves.
+stale: true
+sources_used:
+  - https://microdata.worldbank.org/catalog/2747/download/39211
+  - https://microdata.worldbank.org/catalog/2747/download/39212
+  - https://microdata.worldbank.org/catalog/2747/download/39213
+  - https://microdata.worldbank.org/catalog/2747/download/39214
+  - https://microdata.worldbank.org/catalog/2747/download/39215
+  - https://microdata.worldbank.org/catalog/2747/download/39216
+  - https://microdata.worldbank.org/catalog/2747/download/39217
+  - https://microdata.worldbank.org/catalog/2747/download/39219
+  - https://microdata.worldbank.org/catalog/2747/download/39220
+  - https://microdata.worldbank.org/catalog/2747/download/39224
+  - https://microdata.worldbank.org/catalog/2747/download/39229
+  - https://data.humdata.org/dataset/cod-ab-eth (eth_admin_boundaries.gdb.zip)

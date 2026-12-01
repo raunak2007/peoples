@@ -1,0 +1,29 @@
+tier: '4'
+publisher: National Statistical Office of Malawi (NSO)
+title: 2018 Malawi Population and Housing Census Main Report, Table 3.5 Population distribution by tribe, 2018
+url: https://www.nsomalawi.mw/
+mirror_url: https://malawi.unfpa.org/sites/default/files/resource-pdf/2018%20Malawi%20Population%20and%20Housing%20Census%20Main%20Report%20(1).pdf
+manual_fetch: false
+account_required: false
+licence: not found
+licence_risk: unknown
+licence_status: ok
+year: 2018
+retrieved: '2026-12-01'
+sha256:
+  mw2018_main.pdf: 1a44ad127e84af4b016401861936e4099263badf3090a9795abe41e7c34d0cb2
+unit_level: national total only
+mix_level: null
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- self_id
+known_problems:
+- Denominator is the Malawian population (17,506,022); non-Malawians (about 58,000) are outside the table.
+- '"Other" tribes (1.1%) are left to the homeland model.'
+- Table 3.5 also gives tribe by region (Northern, Central, Southern) and appendix Table E3 by region and urban/rural; a regional
+  adapter (model_regions) would be possible.
+stale: false
+national_targets_only: true
+sources_used:
+- https://www.nsomalawi.mw/

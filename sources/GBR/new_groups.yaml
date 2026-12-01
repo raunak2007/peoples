@@ -1,0 +1,28 @@
+- id: unk.african_unspecified
+  name: Black African, origin not stated
+  level: 3
+  parent: unk.nfs
+  alt_names: [African unspecified, Black African]
+  tags: []
+  notes: "Census answers of 'African' with no country or group. Their top-level group cannot be known (rule 7); several sub-Saharan L1s are possible."
+- id: unk.black_unspecified
+  name: Black, origin not stated
+  level: 3
+  parent: unk.nfs
+  alt_names: [Black British, Other Black]
+  tags: []
+  notes: "Answers such as 'Black British' or 'Other Black' that name neither an African nor a Caribbean origin."
+- id: unk.asian_unspecified
+  name: Asian, origin not stated
+  level: 3
+  parent: unk.nfs
+  alt_names: [Other Asian, Asian unspecified]
+  tags: []
+  notes: "Answers of 'Asian' or 'Other Asian' with no country or group."
+- id: nwe.white_nir
+  name: White, Northern Ireland
+  level: 3
+  parent: nwe.britain_ireland
+  alt_names: [White Northern Irish]
+  tags: []
+  notes: "Northern Ireland's census has one White category; Irish, British, Ulster-Scots and Northern Irish identities are not distinguished in it (national identity is a separate question and is not ethnicity)."

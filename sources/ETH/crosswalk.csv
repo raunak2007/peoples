@@ -1,0 +1,95 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Affar,Affar,horn.afar,1,self_id,high,
+Agew-Awi,Agew-Awi,horn.awi,1,self_id,high,
+Agew Hamyra,Agew Hamyra,horn.xamir,1,self_id,high,
+Alaba,Alaba,horn.alaba,1,self_id,high,
+Amhara,Amhara,horn.amhara,1,self_id,high,
+Anyiwak,Anyiwak,nsa.anuak,1,self_id,high,
+Argoba,Argoba,horn.argobba,1,self_id,high,
+Ari,Ari,horn.ari,1,self_id,high,
+Arborie,Arborie,horn.arbore,1,self_id,high,
+Bacha,Bacha,horn.other_omotic,1,self_id,low,"Bacha: small group in Gamo Gofa and Konta; Omotic affiliation assumed from location, not verified"
+Basketo,Basketo,horn.basketo,1,self_id,high,
+Bench,Bench,horn.bench,1,self_id,high,
+Berta,Berta,nsa.berta,1,self_id,high,
+Bodi,Bodi,nsa.bodi,1,self_id,high,
+Brayle,Brayle,horn.other_cushitic_other,1,self_id,low,"Birale (Ongota); classification disputed, listed under other Cushitic in the taxonomy"
+Burji,Burji,horn.burji,1,self_id,high,
+Bena,Bena,horn.banna,1,self_id,high,
+Chara,Chara,horn.chara,1,self_id,high,
+Dasenech,Dasenech,horn.dasenach,1,self_id,high,
+Dawuro,Dawuro,horn.dawro,1,self_id,high,
+Debase/Gewada,Debase/Gewada,horn.gawwada,1,self_id,medium,Dobase/Gawwada (Dullay)
+Derashe,Derashe,horn.dirashe,1,self_id,high,
+Dime,Dime,horn.dime,1,self_id,high,
+Dizi,Dizi,horn.dizi,1,self_id,high,
+Donga,Donga,horn.other_cushitic_other,1,self_id,low,Donga: 96% in Kembata Timbaro zone; Highland East Cushitic affiliation assumed from location
+Fedashe,Fedashe,nsa.other_sudanic_other,1,self_id,medium,"Fadashi (Berta-related), Benishangul-Gumuz"
+Gamo,Gamo,horn.gamo,1,self_id,high,
+Gebato,Gebato,horn.other,1,self_id,low,Gebato: affiliation not established; dispersed (largest count in Addis Ababa)
+Gedeo,Gedeo,horn.gedeo,1,self_id,high,
+Gedicho,Gedicho,horn.other_omotic,1,self_id,medium,Gidicho (Koorete-related)
+Gidole,Gidole,horn.dirashe,1,self_id,medium,Gidole is the Dirashe people's town/alt name
+Goffa,Goffa,horn.gofa,1,self_id,high,
+Gumuz,Gumuz,nsa.gumuz,1,self_id,high,
+Guragie,Guragie,horn.gurage,1,self_id,high,
+Guagu,Guagu,horn.other,1,self_id,low,zero count everywhere in 2007
+Hadiya,Hadiya,horn.hadiya,1,self_id,high,
+Hareri,Hareri,horn.harari,1,self_id,high,
+Hamer,Hamer,horn.hamer,1,self_id,high,
+Irob,Irob,horn.saho,1,self_id,high,Irob are Saho-speaking
+Kefficho,Kefficho,horn.kafficho,1,self_id,high,
+Kembata,Kembata,horn.kambaata,1,self_id,high,
+Konta,Konta,horn.konta,1,self_id,high,
+Komo,Komo,nsa.komo,1,self_id,high,
+Konso,Konso,horn.konso,1,self_id,high,
+Kore,Kore,horn.koore,1,self_id,high,
+Koyego,Koyego,nsa.other_sudanic_other,1,self_id,medium,Koegu/Kwegu
+Kunama,Kunama,nsa.kunama,1,self_id,high,
+Karo,Karo,horn.karo,1,self_id,high,
+Kusumie,Kusumie,horn.kusumie,1,self_id,high,
+Malie,Malie,horn.male,1,self_id,high,
+Mao,Mao,horn.mao,1,self_id,high,
+Mareko,Mareko,horn.libido,1,self_id,high,
+Mashola,Mashola,horn.other_cushitic_other,1,self_id,low,Mashola/Mashile: 80% in Derashe special wereda; East Cushitic affiliation assumed from location
+Mere,Mere,horn.other,1,self_id,low,Mere: affiliation not established (mostly in Sidama zone)
+Me'enite,Me'enite,nsa.meen,1,self_id,high,
+Messengo,Messengo,nsa.majang,1,self_id,medium,Masongo is an alt name of Majang
+Mejenger,Mejenger,nsa.majang,1,self_id,high,
+Mossiye,Mossiye,horn.kusumie,1,self_id,medium,Mosiye/Mossiya listed as alt name of Kusume
+Mursi,Mursi,nsa.mursi,1,self_id,high,
+Murle,Murle,nsa.murle,1,self_id,high,
+Nao,Nao,horn.other_omotic,1,self_id,high,
+Nuwer,Nuwer,nsa.nuer,1,self_id,high,
+Nyangatom,Nyangatom,nsa.nyangatom,1,self_id,high,
+Oromo,Oromo,horn.oromo_people,1,self_id,high,
+Oida,Oida,horn.oyda,1,self_id,high,
+Qebena,Qebena,horn.kebena,1,self_id,high,
+Qechem,Qechem,horn.other_omotic,1,self_id,medium,"Kachama (Kachama-Ganjule), Lake Chamo, Gamo Gofa"
+Qewama,Qewama,nsa.komo,1,self_id,medium,Kwama is an alt name in the Komo leaf
+Shekecho,Shekecho,horn.shekacho,1,self_id,high,
+Sheko,Sheko,horn.sheko,1,self_id,high,
+Shinasha,Shinasha,horn.shinasha,1,self_id,high,
+Sidama,Sidama,horn.sidama,1,self_id,high,
+Silte,Silte,horn.silte,1,self_id,high,
+Somalie,Somalie,horn.somali,1,self_id,high,
+Surma,Surma,nsa.suri,1,self_id,high,
+She,She,horn.other,1,self_id,low,"She: 319 people, mostly urban; possibly the She dialect group of Bench, not verified"
+Tigrie,Tigrie,horn.tigrayan,1,self_id,high,
+Timebaro,Timebaro,horn.tembaro,1,self_id,high,
+Tsemay,Tsemay,horn.tsamai,1,self_id,high,
+Upo,Upo,nsa.opo,1,self_id,high,
+Welaita,Welaita,horn.wolaita,1,self_id,high,spelling in national and some regional reports
+Wolayita,Wolayita,horn.wolaita,1,self_id,high,spelling in SNNPR report
+Werji,Werji,horn.other,1,self_id,low,Werji/Wariji: Muslim trading community of Shewa; no taxonomy leaf
+Yem,Yem,horn.yem,1,self_id,high,
+Zeyese,Zeyese,horn.zeyse,1,self_id,high,
+Zelmam,Zelmam,nsa.other_sudanic_other,1,self_id,medium,"Zilmamu (Surmic), Bench Maji"
+Other Ethiopian National,Other Ethiopian National,horn.ethiopian_unspecified,1,self_id,high,other Ethiopian nations and nationalities
+From different Parents,From different Parents,horn.ethiopian_unspecified,1,self_id,medium,parents of different ethnic groups; better leaf would be a mixed-Ethiopian leaf
+Eritrean,Eritrean,horn.eritrean_unspecified,1,citizenship,high,citizenship category
+Djiboutian,Djiboutian,horn.djiboutian_unspecified,1,citizenship,high,citizenship category
+Somalian,Somalian,horn.somali,1,citizenship,medium,Somali citizens; overwhelmingly ethnic Somali
+Kenyan,Kenyan,bnt.kenyan_unspecified,1,citizenship,medium,citizenship category
+Sudanese,Sudanese,nsa.unspecified,1,citizenship,low,"Sudanese citizens (2007, before South Sudan), 63% in Benishangul-Gumuz and Gambella (refugees from Blue Nile and the south); no Sudanese-unspecified leaf"
+Other Foreigners,Other Foreigners,unk.foreign_unspecified,1,citizenship,medium,other foreign citizens

@@ -110,6 +110,7 @@ function tierColour(): ExpressionSpecification {
 function style(): StyleSpecification {
   return {
     version: 8,
+    glyphs: new URL(`${BASE}tiles/fonts/`, location.href).href + "{fontstack}/{range}.pbf",
     sources: {
       base: { type: "vector", url: `pmtiles://${BASEMAP_URL}`, attribution: "Basemap: Natural Earth" },
       dots: { type: "vector", url: `pmtiles://${DOTS_URL}`, attribution: "Population grid: WorldPop (CC BY 4.0) · Group data: national sources, see Sources" },
@@ -126,6 +127,15 @@ function style(): StyleSpecification {
         paint: { "circle-color": l1Colour(), "circle-radius": radius(), "circle-opacity": 0.9, "circle-stroke-width": 0 } },
       { id: "borders-top", type: "line", source: "base", "source-layer": "boundaries", minzoom: 3,
         paint: { "line-color": "#6b7786", "line-opacity": 0.35, "line-width": 0.6 } },
+      { id: "country-labels", type: "symbol", source: "base", "source-layer": "countries", minzoom: 2, maxzoom: 6,
+        layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Medium"], "text-size": ["interpolate", ["linear"], ["zoom"], 2, 10, 5, 13],
+          "text-transform": "uppercase", "text-letter-spacing": 0.08, "text-max-width": 8, "symbol-placement": "point" },
+        paint: { "text-color": "#aeb8c4", "text-halo-color": "#0d1117", "text-halo-width": 1.6, "text-opacity": 0.85 } },
+      { id: "place-labels", type: "symbol", source: "base", "source-layer": "places", minzoom: 4,
+        filter: ["<=", ["get", "rank"], ["step", ["zoom"], 2, 5, 4, 6, 6, 7, 8, 8, 10]],
+        layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": ["interpolate", ["linear"], ["zoom"], 4, 10, 10, 14],
+          "text-anchor": "top", "text-offset": [0, 0.3], "symbol-sort-key": ["get", "rank"] },
+        paint: { "text-color": "#e4e8ee", "text-halo-color": "#0d1117", "text-halo-width": 1.8 } },
     ],
   } as StyleSpecification;
 }

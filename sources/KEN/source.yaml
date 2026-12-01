@@ -1,0 +1,33 @@
+tier: '4'
+publisher: Kenya National Bureau of Statistics (KNBS)
+title: '2019 Kenya Population and Housing Census, Volume IV: Distribution of Population by Socio-Economic Characteristics,
+  Table 2.31 Distribution of Population by Ethnicity/Nationality'
+url: https://www.knbs.or.ke/download/2019-kenya-population-and-housing-census-volume-iv-distribution-of-population-by-socio-economic-characteristics/
+mirror_url: https://libraryir.parliament.go.ke/items/d36088cc-3aa9-4bee-9836-6014cfc371c9 (Parliament of Kenya library scan,
+  608 MB; bitstream fa796642-b71b-4044-a772-22ebdc23c638, sha256 b96352fec17e87d379a6ac9026ad7876247835902012f49ad91cd0ad7bb09ce2)
+manual_fetch: false
+account_required: false
+licence: not found
+licence_risk: unknown
+licence_status: ok
+year: 2019
+retrieved: '2026-12-01'
+sha256:
+  vol4_table2.31_pages422-424.pdf (PDF pages 435-436 extracted from the Parliament scan): 0d448614d4eb9c4c28ffaf779173dec5a96d2641ef8b4c117e0867e585eef5c5
+unit_level: national total only
+mix_level: null
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- self_id
+known_problems:
+- knbs.or.ke fails TLS verification from this machine; numbers transcribed from the Parliament library scan of the printed
+  report (sub-group sums checked against the printed Kalenjin, Luhya and Mijikenda totals).
+- National totals only; placement is the Tier 4 homeland model.
+- 'Unmapped remainder (0.6%): non-Kenyans other than East Africans, Kenyan Americans, Wayyu, not stated.'
+- Kalenjin sub-groups Arror, Endo, Endorois, Lembus, Samor, Senger go to nsa.kalenjin.other; Ogiek and Dorobo to nsa.ogiek;
+  Abakhenye and Batura to bnt.luhya.other.
+stale: false
+national_targets_only: true
+sources_used:
+- https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa796642-b71b-4044-a772-22ebdc23c638/content

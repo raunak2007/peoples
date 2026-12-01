@@ -1,0 +1,27 @@
+tier: 2a
+publisher: "General Statistics Office of Viet Nam (now National Statistics Office), Central Population and Housing Census Steering Committee"
+title: "Completed Results of the 2019 Viet Nam Population and Housing Census (Kết quả toàn bộ Tổng điều tra dân số và nhà ở năm 2019), Table 2: Population by ethnic group, urban/rural, sex, socio-economic region and province/city"
+url: "https://www.nso.gov.vn/wp-content/uploads/2019/12/Ket-qua-toan-bo-Tong-dieu-tra-dan-so-va-nha-o-2019.pdf"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found"
+licence_risk: unknown
+licence_status: ok
+year: 2019
+retrieved: 2026-12-01
+sha256:
+  Ket-qua-toan-bo-Tong-dieu-tra-dan-so-va-nha-o-2019.pdf: d0e12c5db9043ecfdb6cd2fff8b23a5e7f376204795c5a3dddc0bb19830cd0a3
+  geoBoundaries-VNM-ADM2.geojson: 05982368fc486fda2a73fac95a3db861bcc4cbda531011400f710990af24d52e
+  geoBoundaries-VNM-ADM1.geojson: 78ef56d20c555ec9ed39a9d8fb69004fb4eb02080ca26ec0ab08f45827a25eca
+unit_level: "province (63 pre-2025 provinces, mean ~1.5 M people); placement inside provinces modelled from GREG homelands (D-020)"
+mix_level: null
+boundary_vintage: "geoBoundaries VNM ADM2 (OCHA ROAP / Government of Viet Nam, 2020; CC BY 3.0 IGO) dissolved to the 63 provinces of 2019; district-to-province by census Table 1 district names, else overlap with geoBoundaries ADM1 (2008)"
+sample_fraction: null
+category_basis: [official_category, citizenship]
+known_problems:
+  - "Official ethnic table stops at province; district counts exist only in the IPUMS 2019 sample (not used: registration, no redistribution)."
+  - "Table parsed from PDF text (pdftotext -layout); every row and province total is checked."
+  - "Provinces merged 63 -> 34 on 1 July 2025; the map uses 2019 provinces."
+  - "Within-province placement is modelled."
+stale: false

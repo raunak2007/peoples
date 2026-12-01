@@ -1,0 +1,344 @@
+source_code,source_label,group_id,share,basis,confidence,note
+"EW|Asian, Asian British or Asian Welsh|Afghan",Afghan,iac.afghan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|African unspecified",African unspecified,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|African Asian",African Asian,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Anglo Indian",Anglo Indian,mix.anglo_indian,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Arab",Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Asian British",Asian British,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Bangladeshi, British Bangladeshi","Bangladeshi, British Bangladeshi",sas.bangladeshi_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Black and Asian",Black and Asian,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+"EW|Asian, Asian British or Asian Welsh|Black and Asian",Black and Asian,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+"EW|Asian, Asian British or Asian Welsh|Chinese",Chinese,eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|English/Welsh/Scottish/Northern Irish/British",English/Welsh/Scottish/Northern Irish/British,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Filipino",Filipino,aun.filipino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Indian or British Indian",Indian or British Indian,sas.indian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Indonesian",Indonesian,aun.indonesian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Iranian",Iranian,iac.iranian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Japanese",Japanese,eas.japanese,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Kashmiri",Kashmiri,sas.pahari_pothwari,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Korean",Korean,eas.korean_people,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Kurdish",Kurdish,iac.kurd,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Malaysian",Malaysian,aun.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian",Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,sas.indo_mauritian,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Mixed South Asian",Mixed South Asian,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Myanmar or Burmese",Myanmar or Burmese,tbu.burmese_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Nepali (includes Gurkha)",Nepali (includes Gurkha),sas.nepalese_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Other Asian, Asian unspecified","Other Asian, Asian unspecified",unk.asian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Other East Asian/ East Asian unspecified",Other East Asian/ East Asian unspecified,eas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Other Middle East",Other Middle East,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Other Mixed",Other Mixed,mix.mixed_gbr,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Pakistani or British Pakistani",Pakistani or British Pakistani,sas.pakistani_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Punjabi",Punjabi,sas.punjabi,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Sikh",Sikh,sas.punjabi,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Sinhalese",Sinhalese,sas.sinhalese,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Sri Lankan",Sri Lankan,sas.sri_lankan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Taiwanese",Taiwanese,eas.taiwanese,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Tajikistani/Kazakhstani/Kyrgystani/Turkmenistani/Uzbekistani",Tajikistani/Kazakhstani/Kyrgystani/Turkmenistani/Uzbekistani,tms.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Asian, Asian British or Asian Welsh|Tamil",Tamil,dsa.tamil,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Thai",Thai,msea.thai,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Turkish",Turkish,iac.turkish,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Vietnamese",Vietnamese,msea.viet,1.0,self_id,high,
+"EW|Asian, Asian British or Asian Welsh|Any other ethnic group",Any other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|African unspecified",African unspecified,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Angolan",Angolan,bnt.angolan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Arab",Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Black British",Black British,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Cameroonian",Cameroonian,bnt.cameroonian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Cote D'Ivoire",Cote D'Ivoire,waf.ivorian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Democratic Republic of the Congo",Democratic Republic of the Congo,bnt.congolese_drc_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|English/Welsh/Scottish/Northern Irish/British",English/Welsh/Scottish/Northern Irish/British,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Eritrean",Eritrean,horn.eritrean_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Ethiopian",Ethiopian,horn.ethiopian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Gambian",Gambian,waf.gambian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Ghanaian",Ghanaian,waf.ghanaian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Kenyan",Kenyan,bnt.kenyan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Malawian",Malawian,bnt.malawian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian",Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,mix.mauritian_creole,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh of African background|Mixed Black",Mixed Black,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Moroccan",Moroccan,mena.moroccan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Nigerian",Nigerian,waf.nigerian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Other Black, Black unspecified","Other Black, Black unspecified",unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Other Mixed",Other Mixed,mix.mixed_gbr,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh of African background|Other North African",Other North African,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Portuguese",Portuguese,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Sierra Leone",Sierra Leone,waf.sierra_leonean_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Somali",Somali,horn.somali,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh of African background|Somalilander",Somalilander,horn.somali,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh of African background|South African",South African,bnt.black_south_african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Sudanese",Sudanese,nsa.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Tanzanian",Tanzanian,bnt.tanzanian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Ugandan",Ugandan,bnt.ugandan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Zambian",Zambian,bnt.zambian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Zimbabwean",Zimbabwean,bnt.zimbabwean_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh of African background|Any other ethnic group",Any other ethnic group,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|African unspecified",African unspecified,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Black and European",Black and European,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+"EW|Black, Black British, Black Welsh or Caribbean background|Black and European",Black and European,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+"EW|Black, Black British, Black Welsh or Caribbean background|Black British",Black British,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Black/African American",Black/African American,afd.african_american,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh or Caribbean background|Caribbean",Caribbean,afd.afro_caribbean,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh or Caribbean background|English/Welsh/Scottish/Northern Irish/British",English/Welsh/Scottish/Northern Irish/British,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Ghanaian",Ghanaian,waf.ghanaian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian",Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,mix.mauritian_creole,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh or Caribbean background|Mixed Black",Mixed Black,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Nigerian",Nigerian,waf.nigerian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Other Black, Black unspecified","Other Black, Black unspecified",unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Other Mixed",Other Mixed,mix.mixed_gbr,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh or Caribbean background|Polynesian/Micronesian/Melanesian",Polynesian/Micronesian/Melanesian,aun.pacific_islander_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Black, Black British, Black Welsh or Caribbean background|Somali",Somali,horn.somali,1.0,self_id,high,
+"EW|Black, Black British, Black Welsh or Caribbean background|Any other ethnic group",Any other ethnic group,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|African unspecified,African unspecified,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|African Asian,African Asian,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|African/Arab,African/Arab,unk.african_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|African/Arab,African/Arab,mena.arab_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Anglo Indian,Anglo Indian,mix.anglo_indian,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Arab,Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Asian (unspecified) and European,Asian (unspecified) and European,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Asian (unspecified) and European,Asian (unspecified) and European,unk.asian_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black and Asian,Black and Asian,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black and Asian,Black and Asian,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black and European,Black and European,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black and European,Black and European,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black and White (unspecified),Black and White (unspecified),nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black and White (unspecified),Black and White (unspecified),unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Black British,Black British,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Brazilian,Brazilian,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Caribbean,Caribbean,mix.mixed_caribbean,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Caribbean Asian,Caribbean Asian,sas.indo_caribbean,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Chinese,Chinese,eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Chinese and other Asian,Chinese and other Asian,eas.han.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Chinese and other Asian,Chinese and other Asian,unk.asian_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Chinese and White,Chinese and White,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Chinese and White,Chinese and White,eas.han.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|English,English,nwe.english,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|English/Welsh/Scottish/Northern Irish/British,English/Welsh/Scottish/Northern Irish/British,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|European and Black African,European and Black African,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|European and Black African,European and Black African,unk.african_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|European and Black Caribbean,European and Black Caribbean,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|European and Black Caribbean,European and Black Caribbean,afd.afro_caribbean,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|European and North African or Middle Eastern,European and North African or Middle Eastern,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|European and North African or Middle Eastern,European and North African or Middle Eastern,mena.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+"EW|Mixed or Multiple ethnic groups|European Mixed, European unspecified, other European","European Mixed, European unspecified, other European",nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Greek Cypriot,Greek Cypriot,seu.greek_cypriot,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Hispanic or Latin American,Hispanic or Latin American,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Indian or British Indian,Indian or British Indian,sas.indian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Iranian,Iranian,iac.iranian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Italian,Italian,seu.italian_people,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Jewish,Jewish,mena.jewish_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,mix.mauritian_creole,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Mexican,Mexican,mix.mestizo_mex,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Mixed Black,Mixed Black,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Mixed Irish,Mixed Irish,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Mixed South Asian,Mixed South Asian,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Mixed White,Mixed White,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Moroccan,Moroccan,mena.moroccan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Mixed or Multiple ethnic groups|Other Asian, Asian unspecified","Other Asian, Asian unspecified",unk.asian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Other Middle East,Other Middle East,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Other Mixed,Other Mixed,mix.mixed_gbr,1.0,self_id,high,
+"EW|Mixed or Multiple ethnic groups|Other White, White unspecified","Other White, White unspecified",nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Pakistani or British Pakistani,Pakistani or British Pakistani,sas.pakistani_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Polynesian/Micronesian/Melanesian,Polynesian/Micronesian/Melanesian,aun.pacific_islander_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Portuguese,Portuguese,seu.portuguese,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|South African,South African,mix.mixed_gbr,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|South American,South American,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|South Asian and European,South Asian and European,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|South Asian and European,South Asian and European,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|Spanish,Spanish,seu.spanish,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Turkish,Turkish,iac.turkish,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Turkish Cypriot,Turkish Cypriot,iac.turkish_cypriot,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|White African,White African,edn.white_africa_other,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|White and Arab,White and Arab,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Arab,White and Arab,mena.arab_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Asian (unspecified),White and Asian (unspecified),nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Asian (unspecified),White and Asian (unspecified),sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Black African,White and Black African,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Black African,White and Black African,unk.african_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Black Caribbean,White and Black Caribbean,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and Black Caribbean,White and Black Caribbean,afd.afro_caribbean,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and East Asian,White and East Asian,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and East Asian,White and East Asian,eas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and North African or Middle Eastern,White and North African or Middle Eastern,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and North African or Middle Eastern,White and North African or Middle Eastern,mena.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and South Asian,White and South Asian,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White and South Asian,White and South Asian,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Mixed or Multiple ethnic groups|White Caribbean,White Caribbean,mix.mixed_caribbean,1.0,self_id,high,
+EW|Mixed or Multiple ethnic groups|Any other ethnic group,Any other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|African unspecified,African unspecified,edn.white_africa_other,1.0,self_id,high,
+EW|White|Albanian,Albanian,seu.albanian_people,1.0,self_id,high,
+EW|White|Algerian,Algerian,mena.algerian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Arab,Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Argentinian,Argentinian,edn.argentine,1.0,self_id,high,
+EW|White|Armenian,Armenian,iac.armenian_people,1.0,self_id,high,
+EW|White|Australian/New Zealander,Australian/New Zealander,edn.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Austrian,Austrian,nwe.austrian,1.0,self_id,high,
+EW|White|Belarusian,Belarusian,eeu.belarusian,1.0,self_id,high,
+EW|White|Belgian,Belgian,nwe.belgian,1.0,self_id,high,
+EW|White|Bosnian,Bosnian,eeu.bosniak,1.0,self_id,high,
+EW|White|Brazilian,Brazilian,edn.branco_bra,1.0,self_id,high,
+EW|White|Bulgarian,Bulgarian,eeu.bulgarian,1.0,self_id,high,
+EW|White|Colombian,Colombian,edn.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Cornish,Cornish,nwe.cornish,1.0,self_id,high,
+EW|White|Croatian,Croatian,eeu.croat,1.0,self_id,high,
+EW|White|Cypriot (part not stated),Cypriot (part not stated),seu.cypriot_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Czech,Czech,eeu.czech,1.0,self_id,high,
+EW|White|Danish,Danish,nwe.danish,1.0,self_id,high,
+EW|White|Dutch,Dutch,nwe.dutch_people,1.0,self_id,high,
+"EW|White|English, Welsh, Scottish, Northern Irish or British","English, Welsh, Scottish, Northern Irish or British",nwe.british_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Estonian,Estonian,nwe.estonian,1.0,self_id,high,
+EW|White|European Mixed,European Mixed,nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Finnish,Finnish,nwe.finnish,1.0,self_id,high,
+EW|White|French,French,nwe.french_people,1.0,self_id,high,
+EW|White|Georgian,Georgian,iac.georgian,1.0,self_id,high,
+EW|White|German,German,nwe.german_people,1.0,self_id,high,
+EW|White|Greek,Greek,seu.greek_people,1.0,self_id,high,
+EW|White|Greek Cypriot,Greek Cypriot,seu.greek_cypriot,1.0,self_id,high,
+EW|White|Gypsy or Irish Traveller,Gypsy or Irish Traveller,nwe.irish_traveller,0.5,self_id,low,one census category covers Romanichal Gypsies and Irish Travellers; split 50/50 without a count
+EW|White|Gypsy or Irish Traveller,Gypsy or Irish Traveller,eeu.romanichal,0.5,self_id,low,one census category covers Romanichal Gypsies and Irish Travellers; split 50/50 without a count
+EW|White|Hispanic or Latin American,Hispanic or Latin American,edn.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Hungarian,Hungarian,eeu.hungarian_people,1.0,self_id,high,
+EW|White|Iranian,Iranian,iac.iranian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Irish,Irish,nwe.irish,1.0,self_id,high,
+EW|White|Israeli,Israeli,mena.jewish_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Italian,Italian,seu.italian_people,1.0,self_id,high,
+EW|White|Jewish,Jewish,mena.jewish_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Kosovan,Kosovan,seu.albanian_people,1.0,self_id,high,
+EW|White|Kurdish,Kurdish,iac.kurd,1.0,self_id,high,
+EW|White|Latvian,Latvian,eeu.latvian,1.0,self_id,high,
+EW|White|Lithuanian,Lithuanian,eeu.lithuanian,1.0,self_id,high,
+EW|White|Maltese,Maltese,seu.maltese,1.0,self_id,high,
+EW|White|Mixed Irish,Mixed Irish,nwe.irish,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|White|Mixed Irish,Mixed Irish,nwe.british_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|White|Mixed White,Mixed White,nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Moldovan,Moldovan,eeu.moldovan,1.0,self_id,high,
+EW|White|North American,North American,edn.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|North Macedonian,North Macedonian,eeu.macedonian,1.0,self_id,high,
+EW|White|Norwegian,Norwegian,nwe.norwegian,1.0,self_id,high,
+EW|White|Other Eastern European,Other Eastern European,eeu.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Other Middle East,Other Middle East,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Other Mixed,Other Mixed,mix.mixed_gbr,1.0,self_id,high,
+EW|White|Other North African,Other North African,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Other Traveller,Other Traveller,nwe.irish_traveller,1.0,self_id,high,
+"EW|White|Other White, White unspecified","Other White, White unspecified",nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Polish,Polish,eeu.polish,1.0,self_id,high,
+EW|White|Portuguese,Portuguese,seu.portuguese,1.0,self_id,high,
+EW|White|Roma,Roma,eeu.roma,1.0,self_id,high,
+EW|White|Romanian,Romanian,eeu.romanian,1.0,self_id,high,
+EW|White|Russian,Russian,eeu.russian,1.0,self_id,high,
+EW|White|Serbian,Serbian,eeu.serb,1.0,self_id,high,
+EW|White|Slovakian,Slovakian,eeu.slovak,1.0,self_id,high,
+EW|White|Slovenian,Slovenian,eeu.slovene,1.0,self_id,high,
+EW|White|South African,South African,edn.white_zaf,1.0,self_id,high,
+EW|White|South American,South American,edn.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|White|Spanish,Spanish,seu.spanish,1.0,self_id,high,
+EW|White|Swedish,Swedish,nwe.swedish,1.0,self_id,high,
+EW|White|Swiss,Swiss,nwe.swiss,1.0,self_id,high,
+EW|White|Turkish,Turkish,iac.turkish,1.0,self_id,high,
+EW|White|Turkish Cypriot,Turkish Cypriot,iac.turkish_cypriot,1.0,self_id,high,
+EW|White|Ukrainian,Ukrainian,eeu.ukrainian,1.0,self_id,high,
+EW|White|White African,White African,edn.white_africa_other,1.0,self_id,high,
+EW|White|White and North African or Middle Eastern,White and North African or Middle Eastern,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|White|White and North African or Middle Eastern,White and North African or Middle Eastern,mena.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|White|White Caribbean,White Caribbean,edn.white_west_indian,1.0,self_id,high,
+EW|White|Zimbabwean,Zimbabwean,edn.white_zwe,1.0,self_id,high,
+EW|White|Any other ethnic group,Any other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Afghan,Afghan,iac.afghan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|African unspecified,African unspecified,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|African Asian,African Asian,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Albanian,Albanian,seu.albanian_people,1.0,self_id,high,
+EW|Other ethnic group|Algerian,Algerian,mena.algerian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Arab,Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Armenian,Armenian,iac.armenian_people,1.0,self_id,high,
+EW|Other ethnic group|Asian British,Asian British,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Other ethnic group|Bangladeshi, British Bangladeshi","Bangladeshi, British Bangladeshi",sas.bangladeshi_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Black and Asian,Black and Asian,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Other ethnic group|Black and Asian,Black and Asian,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
+EW|Other ethnic group|Brazilian,Brazilian,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Bulgarian,Bulgarian,eeu.bulgarian,1.0,self_id,high,
+EW|Other ethnic group|Caribbean,Caribbean,afd.afro_caribbean,1.0,self_id,high,
+EW|Other ethnic group|Caribbean Asian,Caribbean Asian,sas.indo_caribbean,1.0,self_id,high,
+EW|Other ethnic group|Chinese,Chinese,eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Colombian,Colombian,mix.mestizo_col,1.0,self_id,high,
+EW|Other ethnic group|Cornish,Cornish,nwe.cornish,1.0,self_id,high,
+EW|Other ethnic group|Cypriot (part not stated),Cypriot (part not stated),seu.cypriot_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Czech,Czech,eeu.czech,1.0,self_id,high,
+EW|Other ethnic group|East Asian/ East Asian unspecified,East Asian/ East Asian unspecified,eas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|English,English,nwe.english,1.0,self_id,high,
+EW|Other ethnic group|English/Welsh/Scottish/Northern Irish/British,English/Welsh/Scottish/Northern Irish/British,unk.national_identity_only,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Other ethnic group|European Mixed, European unspecified, other European","European Mixed, European unspecified, other European",nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Filipino,Filipino,aun.filipino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Greek,Greek,seu.greek_people,1.0,self_id,high,
+EW|Other ethnic group|Greek Cypriot,Greek Cypriot,seu.greek_cypriot,1.0,self_id,high,
+EW|Other ethnic group|Gypsy/Romany,Gypsy/Romany,eeu.romanichal,1.0,self_id,high,
+EW|Other ethnic group|Hispanic or Latin American,Hispanic or Latin American,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Indian or British Indian,Indian or British Indian,sas.indian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Iranian,Iranian,iac.iranian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Italian,Italian,seu.italian_people,1.0,self_id,high,
+EW|Other ethnic group|Japanese,Japanese,eas.japanese,1.0,self_id,high,
+EW|Other ethnic group|Jewish,Jewish,mena.jewish_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Kashmiri,Kashmiri,sas.pahari_pothwari,1.0,self_id,high,
+EW|Other ethnic group|Kurdish,Kurdish,iac.kurd,1.0,self_id,high,
+EW|Other ethnic group|Lithuanian,Lithuanian,eeu.lithuanian,1.0,self_id,high,
+EW|Other ethnic group|Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,Mauritian/Seychellois/Maldivian/Sao Tomean/St Helenian,mix.mauritian_creole,1.0,self_id,high,
+EW|Other ethnic group|Mexican,Mexican,mix.mestizo_mex,1.0,self_id,high,
+EW|Other ethnic group|Moroccan,Moroccan,mena.moroccan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Muslim,Muslim,unk.religious_answer,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Nepali (includes Gurkha),Nepali (includes Gurkha),sas.nepalese_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|North African,North African,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"EW|Other ethnic group|Other Asian, Asian unspecified","Other Asian, Asian unspecified",unk.asian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Other Eastern European,Other Eastern European,eeu.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Other Middle East,Other Middle East,mena.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Other Mixed,Other Mixed,mix.mixed_gbr,1.0,self_id,high,
+"EW|Other ethnic group|Other White, White unspecified","Other White, White unspecified",nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Pakistani or British Pakistani,Pakistani or British Pakistani,sas.pakistani_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Polish,Polish,eeu.polish,1.0,self_id,high,
+EW|Other ethnic group|Polynesia/Micronesia/Melanesia,Polynesia/Micronesia/Melanesia,aun.pacific_islander_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Portuguese,Portuguese,seu.portuguese,1.0,self_id,high,
+EW|Other ethnic group|Punjabi,Punjabi,sas.punjabi,1.0,self_id,high,
+EW|Other ethnic group|Roma,Roma,eeu.roma,1.0,self_id,high,
+EW|Other ethnic group|Romanian,Romanian,eeu.romanian,1.0,self_id,high,
+EW|Other ethnic group|Sikh,Sikh,sas.punjabi,1.0,self_id,high,
+EW|Other ethnic group|Slovakian,Slovakian,eeu.slovak,1.0,self_id,high,
+EW|Other ethnic group|Somali,Somali,horn.somali,1.0,self_id,high,
+EW|Other ethnic group|Somalilander,Somalilander,horn.somali,1.0,self_id,high,
+EW|Other ethnic group|South American,South American,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Spanish,Spanish,seu.spanish,1.0,self_id,high,
+EW|Other ethnic group|Sri Lankan,Sri Lankan,sas.sri_lankan_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Other ethnic group|Tamil,Tamil,dsa.tamil,1.0,self_id,high,
+EW|Other ethnic group|Thai,Thai,msea.thai,1.0,self_id,high,
+EW|Other ethnic group|Turkish,Turkish,iac.turkish,1.0,self_id,high,
+EW|Other ethnic group|Turkish Cypriot,Turkish Cypriot,iac.turkish_cypriot,1.0,self_id,high,
+EW|Other ethnic group|Vietnamese,Vietnamese,msea.viet,1.0,self_id,high,
+EW|Other ethnic group|White African,White African,edn.white_africa_other,1.0,self_id,high,
+EW|Other ethnic group|Any other ethnic group,Any other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+SC|White: White Scottish,White: White Scottish,nwe.scottish,1.0,self_id,high,
+SC|White: Other White British,White: Other White British,nwe.british_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+SC|White: White Irish,White: White Irish,nwe.irish,1.0,self_id,high,
+SC|White: Gypsy/ Traveller,White: Gypsy/ Traveller,nwe.irish_traveller,1.0,self_id,high,
+SC|White: White Polish,White: White Polish,eeu.polish,1.0,self_id,high,
+SC|Other White,Other White,nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+SC|Mixed or multiple ethnic group,Mixed or multiple ethnic group,mix.mixed_gbr,1.0,self_id,high,
+"SC|Asian, Asian Scottish or Asian British: Pakistani, Pakistani Scottish or Pakistani British","Asian, Asian Scottish or Asian British: Pakistani, Pakistani Scottish or Pakistani British",sas.pakistani_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|Asian, Asian Scottish or Asian British: Indian, Indian Scottish or Indian British","Asian, Asian Scottish or Asian British: Indian, Indian Scottish or Indian British",sas.indian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|Asian, Asian Scottish or Asian British: Bangladeshi, Bangladeshi Scottish or Bangladeshi British","Asian, Asian Scottish or Asian British: Bangladeshi, Bangladeshi Scottish or Bangladeshi British",sas.bangladeshi_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|Asian, Asian Scottish or Asian British: Chinese, Chinese Scottish or Chinese British","Asian, Asian Scottish or Asian British: Chinese, Chinese Scottish or Chinese British",eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|Asian, Asian Scottish or Asian British: Other Asian","Asian, Asian Scottish or Asian British: Other Asian",unk.asian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|African: African, African Scottish or African British","African: African, African Scottish or African British",unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+SC|African: Other African,African: Other African,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|Caribbean or Black: Caribbean, Caribbean Scottish or Caribbean British","Caribbean or Black: Caribbean, Caribbean Scottish or Caribbean British",afd.afro_caribbean,1.0,self_id,high,
+"SC|Caribbean or Black: Black, Black Scottish or Black British","Caribbean or Black: Black, Black Scottish or Black British",unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+SC|Caribbean or Black: Other Caribbean or Black,Caribbean or Black: Other Caribbean or Black,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+"SC|Other ethnic groups: Arab, Arab Scottish or Arab British","Other ethnic groups: Arab, Arab Scottish or Arab British",mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+SC|Other ethnic groups: Other ethnic group,Other ethnic groups: Other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|White,White,nwe.white_nir,1.0,self_id,high,
+NI|Irish Traveller,Irish Traveller,nwe.irish_traveller,1.0,self_id,high,
+NI|Roma,Roma,eeu.roma,1.0,self_id,high,
+NI|Indian,Indian,sas.indian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Chinese,Chinese,eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Filipino,Filipino,aun.filipino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Pakistani,Pakistani,sas.pakistani_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Arab,Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Other Asian,Other Asian,unk.asian_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Black African,Black African,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Black Other,Black Other,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+NI|Mixed,Mixed,mix.mixed_gbr,1.0,self_id,high,
+NI|Other ethnicities,Other ethnicities,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)

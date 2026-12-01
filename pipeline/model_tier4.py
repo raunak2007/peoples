@@ -32,7 +32,7 @@ URBAN_PER_CELL = 25.0      # people per 100 m cell = 2,500 per km²
 URBAN_MIX = 0.30
 EPSILON = 0.03
 IPF_ITER = 200
-FALLBACK_GROUP = "unk.unclassifiable"
+FALLBACK_GROUP = "unk.unspecified"   # leaf; GREG names with no crosswalk row anywhere
 
 
 @lru_cache(maxsize=1)
@@ -83,11 +83,29 @@ def national_targets(iso3: str) -> dict[str, float]:
     return epr_targets().get(iso3.upper(), {})
 
 
+@lru_cache(maxsize=None)
+def _by_name() -> dict[str, list]:
+    out: dict[str, list] = defaultdict(list)
+    for (name, iso), m in greg_xwalk().items():
+        out[name].append(m)
+    return out
+
+
+def _any_country(xw, name: str):
+    """A GREG name mapped only for other countries: use its most common mapping."""
+    ms = _by_name().get(name)
+    if not ms:
+        return None
+    from collections import Counter
+    key = Counter(tuple(sorted(m)) for m in ms).most_common(1)[0][0]
+    return list(key)
+
+
 def polygon_mix(row, iso3: str, xw, unmapped: set) -> dict[str, float]:
     names = [n for n in (row.G1SHORTNAM, row.G2SHORTNAM, row.G3SHORTNAM) if isinstance(n, str) and n.strip()]
     mix: dict[str, float] = defaultdict(float)
     for n in names:
-        m = xw.get((n.strip(), iso3)) or xw.get((n.strip(), "*"))
+        m = xw.get((n.strip(), iso3)) or xw.get((n.strip(), "*")) or _any_country(xw, n.strip())
         if not m:
             unmapped.add(n)
             m = [(FALLBACK_GROUP, 1.0)]

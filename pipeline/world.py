@@ -55,8 +55,11 @@ def build_all(isos: list[str], jobs: int, model_only: bool, skip_existing: bool)
         for f in as_completed(futs):
             iso, r = f.result(); results[iso] = r
             print(f"[{time.time()-t0:6.0f}s] {iso}: {'ERROR' if isinstance(r, str) else r.get('n_dots')}", flush=True)
+    import fcntl
     for i in big:
-        iso, r = build_one(i, model_only); results[iso] = r
+        with open("/tmp/worlddots-build.lock", "w") as lk:   # same lock as docs/ADAPTERS.md
+            fcntl.flock(lk, fcntl.LOCK_EX)
+            iso, r = build_one(i, model_only); results[iso] = r
         print(f"[{time.time()-t0:6.0f}s] {iso}: {'ERROR' if isinstance(r, str) else r.get('n_dots')}", flush=True)
     errs = {k: v for k, v in results.items() if isinstance(v, str)}
     (STATS.parent / "build_errors.json").write_text(json.dumps(errs, indent=1))
@@ -79,8 +82,11 @@ def main(argv=None) -> int:
     ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--model-only", action="store_true")
     ap.add_argument("--skip-existing", action="store_true")
+    ap.add_argument("--exclude", default="", help="comma-separated ISO3 codes to leave alone")
     a = ap.parse_args(argv)
     isos = [i.upper() for i in a.iso3] or countries()
+    ex = {x.strip().upper() for x in a.exclude.split(",") if x.strip()}
+    isos = [i for i in isos if i not in ex]
     if a.cmd == "build":
         build_all(isos, a.jobs, a.model_only, a.skip_existing)
     else:

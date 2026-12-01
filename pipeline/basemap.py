@@ -52,7 +52,7 @@ def build() -> None:
     layers = []
     for name, minz in [("land", 0), ("lakes", 2), ("countries", 0), ("boundaries", 0), ("disputed", 2), ("places", 2)]:
         layers += ["-L", f'{{"file":"{out / (name + ".geojson")}","layer":"{name}","minzoom":{minz}}}']
-    cmd = ["tippecanoe", "-o", str(TILES / "basemap.pmtiles"), "-Z0", "-z8", "--force", "--quiet",
+    cmd = ["tippecanoe", "-o", str(TILES / "basemap.pmtiles"), "-Z0", "-z8", "-r1", "--force", "--quiet",
            "--no-tile-size-limit", "--detect-shared-borders", "-n", "Natural Earth basemap", *layers]
     subprocess.run(cmd, check=True)
     # Place labels: keep larger places at low zoom.

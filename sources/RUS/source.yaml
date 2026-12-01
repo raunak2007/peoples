@@ -1,0 +1,28 @@
+tier: 2a
+publisher: "Federal State Statistics Service (Rosstat)"
+title: "All-Russian Population Census 2020 (held 2021), Volume 5 'National composition and language proficiency', table 1 'National composition of the population' (Tom5_tab1_VPN-2020.xlsx), by federal subject"
+url: "https://rosstat.gov.ru/storage/mediabank/Tom5_tab1_VPN-2020.xlsx"
+mirror_url: "https://raw.githubusercontent.com/advaitsridhar/DemographicMap/HEAD/data/raw/russia/Tom5_tab1_VPN-2020.xlsx (copy checked into a public GitHub repository of the Internet Archive capture https://web.archive.org/web/20250105165828id_/https://rosstat.gov.ru/storage/mediabank/Tom5_tab1_VPN-2020.xlsx)"
+manual_fetch: false
+account_required: false
+licence: "not found (Rosstat publications; no explicit licence located)"
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  Tom5_tab1_VPN-2020.xlsx: d4ada3910e33fc2322c5e8ab9fabc39c078841f043616bd6bbebd6964b28d6e1
+  geoBoundaries-RUS-ADM1.geojson: 84fe00c07d34d7d841ebe13ff17340469b72f8c8250167a7d892164288aebe74
+unit_level: "federal subject (83 used, mean ~1.7 M people); placement inside subjects modelled from GREG homelands (D-020)"
+mix_level: null
+boundary_vintage: "geoBoundaries RUS ADM1 (OpenStreetMap/Wambacher 2017, ODbL 1.0); 83 subjects, same set as the census minus Crimea and Sevastopol"
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - "Fetched from a mirror (GitHub copy of an Internet Archive capture); Rosstat itself unreachable from this machine. The file's internal metadata (Rosstat authors, created 2022-10-21) and national totals match published figures (147,182,123 total; 130,587,364 stated; Russians 80.85% of stated)."
+  - "16.6 M (11.3%) did not state a nationality, concentrated in large cities (administrative-record enumeration); kept as unk.no_response (decision 6 default)."
+  - "1.39 M 'other answers' not itemised by the table -> unk.unclassifiable_response."
+  - "Federal-subject level only; municipal tables are scattered across ~85 regional Rosstat sites, unreachable here."
+  - "Crimea and Sevastopol (2.48 M in the census) excluded: WorldPop puts them in Ukraine's grid."
+  - "Enumeration quality of the 2021 census is disputed (COVID timing, administrative-record imputation)."
+stale: false
