@@ -119,6 +119,9 @@ def jewish_places() -> dict[str, list[tuple[float, float, float | None, float]]]
     return out
 
 
+FINE_SCALE = {"USA": 6_300_000 / 7_731_850}
+
+
 @lru_cache(maxsize=1)
 def jewish_places_fine() -> dict[str, list[tuple[float, float, float, float]]]:
     """iso3 -> [(lon, lat, people, radius km)] from community studies (jewish_places_fine.csv)."""
@@ -139,8 +142,11 @@ def jewish_place_list(iso3: str, T: float) -> list[tuple[float, float, float | N
     taken out of the coarse place whose circle contains it, so nobody is placed twice."""
     coarse = [list(p) for p in jewish_places().get(iso3, [])]
     fine = []
+    # US community studies count a broader "Jewish community" (incl. partly Jewish) than the
+    # core population the national total uses: scale by core / community (6.30M / 7.73M).
+    scale = FINE_SCALE.get(iso3, 1.0)
     for lon, lat, n, rad in jewish_places_fine().get(iso3, []):
-        share = min(n / T, 1.0) if T > 0 else 0.0
+        share = min(n * scale / T, 1.0) if T > 0 else 0.0
         fine.append((lon, lat, share, rad))
         for p in coarse:
             if p[2] and _km(lon, lat, p[0], p[1]) <= p[3]:

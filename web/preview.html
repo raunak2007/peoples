@@ -518,12 +518,13 @@ async function main() {
   if (SITE) {
     const protocol = new pmtiles.Protocol();
     maplibregl.addProtocol("pmtiles", protocol.tile);
-    map = new maplibregl.Map({ container: "map", style: STYLE(), center: [30, 22], zoom, minZoom: 0.5, maxZoom: 17, renderWorldCopies: true,
-      attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, coarse ? 1.5 : 2), fadeDuration: 0 });
+    map = new maplibregl.Map({ container: "map", style: STYLE(), center: [30, 22], zoom, minZoom: -1, maxZoom: 17, renderWorldCopies: true,
+      attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, 3), fadeDuration: 0 });
     map.dragRotate.disable(); map.touchZoomRotate.disableRotation();
     // Start with the whole inhabited world in the space the menu leaves free.
     const wide = innerWidth >= 700;
-    map.fitBounds([[-170, -50], [180, 70]], { padding: { left: wide ? 370 : 8, right: 8, top: wide ? 8 : 40, bottom: wide ? 8 : 60 }, animate: false });
+    // Phones in portrait fit the width (Americas to Asia) and centre on the inhabited latitudes.
+    map.fitBounds(wide ? [[-170, -50], [180, 70]] : [[-150, -40], [165, 62]], { padding: { left: wide ? 370 : 4, right: 4, top: wide ? 8 : 50, bottom: wide ? 8 : 60 }, animate: false });
     startZoom = zoom = map.getZoom();
     map.on("style.load", siteAddDots);
     map.on("zoom", () => onView({ viewState: { zoom: map.getZoom() } }));
@@ -542,7 +543,9 @@ async function main() {
     meta = await (await fetch("meta.json")).json();
     buildTree(); setPalette(); renderLegend(); setupLegend();
     siteAddDots();
-    $("status").textContent = `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
+    $("status").textContent = innerWidth < 700
+      ? `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people`
+      : `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
     loadedOnce = true;
     return;
   }
