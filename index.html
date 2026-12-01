@@ -218,6 +218,7 @@ function siteFilter() {
 }
 function siteAddDots() {
   if (!map || !meta || map.getSource("dots-low")) return;
+  if (!map.isStyleLoaded()) { setTimeout(siteAddDots, 150); return; }   // style still loading: try again shortly
   const before = map.getLayer(LABELS_FROM()) ? LABELS_FROM() : undefined;
   for (const [k, file, minz, maxz] of SITE_TILES) {
     map.addSource("dots-" + k, { type: "vector", url: "pmtiles://" + new URL(file, document.baseURI).href });
@@ -548,7 +549,7 @@ async function main() {
     }
     meta = await (await fetch("meta.json")).json();
     buildTree(); setPalette(); renderLegend(); setupLegend();
-    if (map.isStyleLoaded()) siteAddDots();
+    siteAddDots();
     $("status").textContent = `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
     loadedOnce = true;
     return;
