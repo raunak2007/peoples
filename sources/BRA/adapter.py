@@ -121,8 +121,37 @@ def counts_table(st: pd.DataFrame, xw: pd.DataFrame) -> pd.DataFrame:
     return m[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]]
 
 
+SECTOR_GPKG = RAW / "BR_setores_CD2022.gpkg"
+SECTOR_CACHE = RAW / "setores_cd2022_4326_s5m.parquet"
+N_SECTOR_FEATURES = 472780
+
+
+def sector_cache() -> Path:
+    """Simplified sector polygons in EPSG:4326, made once from the 1.4 GB gpkg.
+
+    The full-detail gpkg takes about 8 GB of RAM to load, so it is read in chunks, simplified to
+    5e-5 degrees (about 5 m, far below the 100 m grid) and reprojected (SIRGAS 2000 -> WGS 84).
+    """
+    if SECTOR_CACHE.exists():
+        return SECTOR_CACHE
+    import pyogrio
+    parts = []
+    for s in range(0, N_SECTOR_FEATURES, 60000):
+        g = pyogrio.read_dataframe(SECTOR_GPKG, columns=["CD_SETOR", "CD_MUN", "NM_MUN", "CD_UF", "v0001"],
+                                   skip_features=s, max_features=60000)
+        g["geometry"] = g.geometry.simplify(0.00005, preserve_topology=True)
+        parts.append(g.to_crs(4326))
+    out = gpd.GeoDataFrame(pd.concat(parts, ignore_index=True), crs=4326)
+    if len(out) != N_SECTOR_FEATURES:
+        raise ValueError(f"expected {N_SECTOR_FEATURES} sector features, read {len(out)}")
+    tmp = SECTOR_CACHE.with_suffix(".tmp")
+    out.to_parquet(tmp)
+    tmp.rename(SECTOR_CACHE)
+    return SECTOR_CACHE
+
+
 def units_table(st: pd.DataFrame) -> gpd.GeoDataFrame:
-    g = gpd.read_parquet(RAW / "setores_cd2022_4326_s5m.parquet", columns=["CD_SETOR", "CD_MUN", "NM_MUN", "geometry"])
+    g = gpd.read_parquet(sector_cache(), columns=["CD_SETOR", "CD_MUN", "NM_MUN", "geometry"])
     dup = g.CD_SETOR.duplicated(keep=False)
     if dup.any():  # multipart sectors stored as several features
         d = g[dup].dissolve(by="CD_SETOR", as_index=False)[["CD_SETOR", "CD_MUN", "NM_MUN", "geometry"]]

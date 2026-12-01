@@ -56,7 +56,7 @@ Other|Sign language,"Other population group, first language Sign language",unk.o
 Other|Tshivenda,"Other population group, first language Tshivenda",unk.other_unspecified,1,race,high,
 Other|Xitsonga,"Other population group, first language Xitsonga",unk.other_unspecified,1,race,high,
 White|Afrikaans,"White, first language Afrikaans",edn.afrikaner,1,language,medium,race split by first language (ward IPF)
-White|English,"White, first language English",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
+White|English,"White, first language English",edn.english_south_african,1,race,medium,English-speaking white South Africans (rule 2: most specific leaf)
 White|IsiNdebele,"White, first language IsiNdebele",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
 White|IsiXhosa,"White, first language IsiXhosa",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)
 White|IsiZulu,"White, first language IsiZulu",edn.white_zaf,1,race,medium,English-speaking and other white South Africans; edn.english_south_african exists as an alternative for English (coordinator choice: unspecified)

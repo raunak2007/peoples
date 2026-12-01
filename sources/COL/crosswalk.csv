@@ -80,7 +80,7 @@ PUEBLO|530,Piratapuyo,ind.other_amazonian,1.0,self_id,medium,no leaf yet
 PUEBLO|540,Pisamira,ind.other_amazonian,1.0,self_id,medium,no leaf yet
 PUEBLO|550,Puinave,ind.puinave,1.0,self_id,high,name match
 PUEBLO|560,Pastos,ind.pastos,1.0,self_id,high,name match
-PUEBLO|565,Quillacinga,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|565,Quillacinga,ind.quillacinga,1.0,self_id,high,leaf added from this source
 PUEBLO|570,Sáliva,ind.other_amazonian,1.0,self_id,medium,no leaf yet
 PUEBLO|580,Sikuani,ind.sikuani,1.0,self_id,high,name match
 PUEBLO|585,Mapayerri,ind.other_amazonian,1.0,self_id,medium,no leaf yet
@@ -95,7 +95,7 @@ PUEBLO|650,Totoró,ind.totoro,1.0,self_id,high,name match
 PUEBLO|660,Tikuna,ind.tikuna,1.0,self_id,high,name match
 PUEBLO|670,Tsiripu,ind.other_amazonian,1.0,self_id,medium,no leaf yet
 PUEBLO|680,Tukano,ind.tukano,1.0,self_id,high,name match
-PUEBLO|690,U`Wa,ind.other_andean,1.0,self_id,medium,no leaf yet
+PUEBLO|690,U`Wa,ind.uwa,1.0,self_id,high,leaf added from this source
 PUEBLO|700,Tuyuca,ind.other_amazonian,1.0,self_id,medium,no leaf yet
 PUEBLO|710,Wounan,ind.wounaan,1.0,self_id,medium,manual match
 PUEBLO|720,Wayuu,ind.wayuu,1.0,self_id,high,name match

@@ -130,6 +130,7 @@ def units_table() -> gpd.GeoDataFrame:
         raise ValueError(f"unmatched geoBoundaries wards: {j[j.unit_id.isna()].shapeName.tolist()[:10]}")
     u = j.dissolve(by="unit_id", as_index=False, aggfunc={"shapeName": "first", "parent_code": "first"})
     u["name"] = np.where(u.unit_id == "NW372", "Madibeng (all wards)", u.shapeName)
+    u["rescale_group"] = u.parent_code   # local municipality: keep the census split between wards (D-014)
     return u, w
 
 
@@ -156,7 +157,7 @@ def run():
     pop = pg.sum(axis=1).groupby(pg.index.map(w.set_index("geo_code").unit_id)).sum()
     u["source_pop"] = u.unit_id.map(pop).fillna(0)
     u["admin_level"] = 4
-    units = u[["unit_id", "name", "admin_level", "source_pop", "geometry"]].set_crs(4326, allow_override=True)
+    units = u[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]].set_crs(4326, allow_override=True)
     seed_tab = pd.DataFrame(s, index=GROUPS, columns=LANGS).round(4)
     meta = {"sources": ["Stats SA Census 2011 via Wazimap (Code for South Africa), ward 2016", "geoBoundaries ZAF ADM4"],
             "units": int(len(units)), "source_persons": float(pg.values.sum()),

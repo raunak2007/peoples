@@ -37,3 +37,6 @@ other francophone DAs people report fewer origins each (often "Canadian" or "Fre
 response there stands for more people than in anglophone DAs where three or four British Isles
 origins per person are common. StatCan's "% of population reporting" (Canadian 15.6 %, English
 14.7 %) is higher again because it counts people once per origin.
+
+**Build (2026-12-01): 399,132 dots**; shares after rescaling equal the adapter shares above to 0.01 pp;
+still_unlabelled_pop = 13,923 (grid cells more than 5 km from any DA, mostly the far north).

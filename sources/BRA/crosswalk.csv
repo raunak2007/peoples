@@ -2,7 +2,7 @@ source_code,source_label,group_id,share,basis,confidence,note
 COR|branca,Cor ou raça: branca,edn.branco_bra,1.0,race,high,no origin reported (brief section 5)
 COR|preta,Cor ou raça: preta,afd.afro_brazilian,1.0,race,high,
 COR|parda,Cor ou raça: parda,mix.pardo_bra,1.0,race,high,
-COR|amarela,Cor ou raça: amarela,eas.unspecified,1.0,race,medium,"amarela not split into Japanese/Chinese/Korean (rule 8); wanted leaf: East Asian Brazilian, unspecified"
+COR|amarela,Cor ou raça: amarela,eas.amarelo_bra,1.0,race,high,leaf added from this source
 ETNIA|6000000001,Não sabe,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
 ETNIA|-,Sem declaração,ind.bra_unspecified,1.0,self_id,high,etnia not declared or not determined
 ETNIA|2023650001,Tikúna,ind.tikuna,1.0,self_id,high,name match
@@ -32,32 +32,32 @@ ETNIA|4999999999,Não determinada,ind.bra_unspecified,1.0,self_id,high,etnia not
 ETNIA|2022410001,Kaxinawá,ind.kaxinawa,1.0,self_id,high,name match
 ETNIA|2024050001,Xacriabá,ind.xakriaba,1.0,self_id,medium,manual match
 ETNIA|2022430001,Kayapó,ind.kayapo,1.0,self_id,high,name match
-ETNIA|2023550001,Tapeba,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023550001,Tapeba,ind.tapeba,1.0,self_id,high,leaf added from this source
 ETNIA|2023730001,Tukano,ind.tukano,1.0,self_id,high,name match
-ETNIA|2022110001,Kambéba,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
-ETNIA|2023130001,Pankará,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022110001,Kambéba,ind.kambeba,1.0,self_id,high,leaf added from this source
+ETNIA|2023130001,Pankará,ind.pankara,1.0,self_id,high,leaf added from this source
 ETNIA|2021750001,Guarani Mbya,ind.guarani.mbya,1.0,self_id,high,name match
 ETNIA|2021410001,Baniwa,ind.baniwa,1.0,self_id,high,name match
 ETNIA|2022620001,Kulina Madijá,ind.kulina,1.0,self_id,high,name match
-ETNIA|2023510001,Tabajara,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023510001,Tabajara,ind.tabajara,1.0,self_id,high,leaf added from this source
 ETNIA|2023230001,Pataxó Hã-Hã-Hãe,ind.pataxo,1.0,self_id,high,name match
 ETNIA|2021620001,Fulni-ô,ind.fulnio,1.0,self_id,high,name match
 ETNIA|2022930001,Miránha,ind.bora,1.0,self_id,medium,manual match
-ETNIA|2023820001,Tupiniquim,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023820001,Tupiniquim,ind.tupiniquim,1.0,self_id,high,leaf added from this source
 ETNIA|2021760001,Guarani Nhandeva,ind.guarani.ava,1.0,self_id,medium,manual match
-ETNIA|2023700001,Truká,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023700001,Truká,ind.truka,1.0,self_id,high,leaf added from this source
 ETNIA|2023690001,Tremembé,ind.tremembe,1.0,self_id,high,name match
-ETNIA|2023320001,Pitaguari,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2023320001,Pitaguari,ind.pitaguari,1.0,self_id,high,leaf added from this source
 ETNIA|2022250001,Karajá,ind.karaja,1.0,self_id,high,name match
 ETNIA|2022160001,Kanamarí,ind.kanamari,1.0,self_id,high,name match
-ETNIA|2022040001,Kaixana,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
-ETNIA|2021110001,Anacé,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022040001,Kaixana,ind.kaixana,1.0,self_id,high,leaf added from this source
+ETNIA|2021110001,Anacé,ind.anace,1.0,self_id,high,leaf added from this source
 ETNIA|2022460001,Kiriri,ind.kiriri,1.0,self_id,high,name match
-ETNIA|2022120001,Kambiwá,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American
+ETNIA|2022120001,Kambiwá,ind.kambiwa,1.0,self_id,high,leaf added from this source
 ETNIA|2024080001,Xerente,ind.xerente,1.0,self_id,high,name match
 ETNIA|2023970001,Warao,ind.warao,1.0,self_id,high,name match
 ETNIA|7000030001,Tupi-Guarani (**),ind.guarani.unspecified,1.0,self_id,medium,manual match
-ETNIA|2024150001,Xukuru-Kariri,ind.other_amazonian,1.0,self_id,medium,manual match
+ETNIA|2024150001,Xukuru-Kariri,ind.xukuru_kariri,1.0,self_id,high,leaf added from this source
 ETNIA|2024620001,Mayoruna,ind.matses,1.0,self_id,high,name match
 ETNIA|2022540001,Krahô,ind.kraho,1.0,self_id,high,name match
 ETNIA|2021970001,Ka'apor,ind.other_amazonian,1.0,self_id,medium,no leaf yet; pooled in Other Amazonian and lowland South American

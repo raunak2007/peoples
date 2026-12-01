@@ -1,0 +1,8 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Bulgarian,Bulgarian,eeu.bulgarian,1,self_id,high,
+Turkish,Turkish,iac.turkish,1,self_id,high,Bulgarian Turks
+Roma,Roma,eeu.roma,1,self_id,high,"census count (266,720); undercounted"
+Other,Other,unk.other_unspecified,1,self_id,medium,"itemised only nationally (Pomak 14,870; Russian 14,218; Bulgarian-Mohammedan 10,849; ...); not split at municipal level (rule 8)"
+Cannot determine,Cannot determine,unk.unclassifiable_response,1,self_id,high,
+Don't want to answer,Don't want to answer,unk.refused,1,self_id,high,
+Unknown,Unknown (added from administrative sources),unk.no_response,1,residual,high,"persons added from registers with no ethnic information (467,678; 7.2%)"

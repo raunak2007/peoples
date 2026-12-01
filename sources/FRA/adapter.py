@@ -36,6 +36,7 @@ ISO3 = "FRA"
 SOURCE_ID = "FRA"
 YEAR = 2022
 MAJORITY = "nwe.french_people"
+TINY = 0.1
 
 # V1 (11 categories, 50k+) -> V2 codes (47 categories, 500k+)
 V1_TO_V2 = {
@@ -183,7 +184,7 @@ def choose_level(iris: pd.DataFrame, tot: dict) -> pd.Series:
 
 
 def counts_and_units():
-    iris = _csv("base-ic-evol-struct-pop-2022.CSV", dtype={"IRIS": str, "COM": str},
+    iris = _csv("base-ic-evol-struct-pop-2022.CSV", dtype={"IRIS": str, "COM": str, "LAB_IRIS": str}, low_memory=False,
                 usecols=["IRIS", "COM", "LAB_IRIS", "P22_POP", "P22_POP_IMM"])
     iris = iris[~iris.COM.str.startswith("97")].reset_index(drop=True)
     lk = geo_lookup()
@@ -219,13 +220,30 @@ def counts_and_units():
     long = pd.concat([a[["IRIS", "source_code", "n"]], res], ignore_index=True)
 
     xw = crosswalk()
-    m = long.merge(xw[["source_code", "group_id", "share", "basis", "confidence"]], on="source_code", how="left")
-    missing = m[m.group_id.isna()].source_code.unique()
-    if len(missing):
-        raise ValueError(f"crosswalk.csv lacks {list(missing)}; run `python3 sources/FRA/adapter.py crosswalk`")
-    m["count"] = m.n * m.share
-    counts = m.groupby(["IRIS", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
-                                                                   confidence=("confidence", "first"))
+    missing = set(long.source_code) - set(xw.source_code)
+    if missing:
+        raise ValueError(f"crosswalk.csv lacks {sorted(missing)}; run `python3 sources/FRA/adapter.py crosswalk`")
+    xw = xw[["source_code", "group_id", "share", "basis", "confidence"]]
+    long["DEP"] = long.IRIS.map(iris.set_index("IRIS").DEP)
+    parts = []
+    for _, part in long.groupby("DEP"):   # by département, to bound memory
+        m = part.merge(xw, on="source_code")
+        m["count"] = m.n * m.share
+        parts.append(m.groupby(["IRIS", "group_id"], as_index=False).agg(
+            count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first")))
+    counts = pd.concat(parts, ignore_index=True)
+    # Rows under TINY people (0.3% of the population in ~15M of ~18M rows) are pooled per EPCI and
+    # group and given to the EPCI's IRIS with the most immigrants: group totals stay exact.
+    small = counts["count"] < TINY
+    anchor = iris.sort_values("P22_POP_IMM").groupby("EPCI").IRIS.last()
+    sm = counts[small].assign(EPCI=lambda d: d.IRIS.map(iris.set_index("IRIS").EPCI))
+    sm = sm.groupby(["EPCI", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
+                                                              confidence=("confidence", "first"))
+    sm["IRIS"] = sm.EPCI.map(anchor)
+    counts = pd.concat([counts[~small], sm.drop(columns="EPCI")], ignore_index=True)
+    counts = counts.groupby(["IRIS", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
+                                                                       confidence=("confidence", "first"))
+    pooled = float(sm["count"].sum())
     counts = counts.rename(columns={"IRIS": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
@@ -244,7 +262,7 @@ def counts_and_units():
     meta = {"sources": ["INSEE RP2022 base infracommunale IRIS (immigrés)", "INSEE RP2022 TD_IMG1B_V1/V2",
                         "IGN Contours IRIS 2024", "Eurostat migr_pop3ctb (FR 2022)"],
             "unit_level": "IRIS", "units": int(len(iris)), "unmatched_units": unmatched,
-            "immigrants": float(iris.P22_POP_IMM.sum()), "population": float(iris.P22_POP.sum()),
+            "immigrants": float(iris.P22_POP_IMM.sum()), "pooled_tiny_rows_pop": pooled, "population": float(iris.P22_POP.sum()),
             "mix_level_v1_share": {k: round(v / lvl1.sum(), 4) for k, v in lvl1.items()},
             "mix_level_v2_share": {k: round(v / lvl2.sum(), 4) for k, v in lvl2.items()}}
     return units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], counts, meta

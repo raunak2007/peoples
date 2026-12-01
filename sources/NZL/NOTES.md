@@ -31,3 +31,8 @@ representative point).
 **Limits.** The split is uniform inside each level-1 group: Indian and Chinese dots are mixed in the
 same proportion everywhere; Auckland's very different local Asian mixes are not shown. Treat this as
 an interim Tier 1 (level 1 local, level 3 national).
+
+**Check (build 2026-12-01: 52,290 dots).** Person shares after rescaling vs national response shares
+(level-1 responses / all responses, 5.72 M): European groups 59.5 vs 59.1; Māori 15.1 vs 15.5;
+Pacific 7.6 vs 7.7; Asian (Indian + Chinese + Filipino + Korean + other Asian) 15.1 vs 15.1;
+New Zealander 0.75 vs 0.75. All within 1 pp. still_unlabelled_pop = 0.

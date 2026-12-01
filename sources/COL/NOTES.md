@@ -37,7 +37,7 @@
   - Fourteen municipality names differ from the annex, for example "San José de Cúcuta" for "Cúcuta"
     and "Papunahua" for "Papunaua". They are matched through `ALIASES`.
 - Pueblos without a leaf are pooled:
-  - `ind.other_andean`: U'wa, Quillacinga, Kizgó, Ambaló, Cañamomo Lomaprieta, Dujos, Guane, Nutabe,
+  - `ind.other_andean`: Kizgó, Ambaló, Cañamomo Lomaprieta, Dujos, Guane, Nutabe,
     Calima, Quimbaya, Panches, Guanaca, Chitarero.
   - `ind.other_amazonian`: the Vaupés, Amazonas and Orinoquía peoples (Desano, Wanano, Siriano,
     Makuna, Tuyuca, Piratapuyo, Tatuyo, Carapana, Bara, Barasano, Tanimuka, Yurutí, Andoke, Ocaina,
@@ -53,8 +53,8 @@
 
 ## Leaves wanted
 
-- `ind.uwa` (U'wa, 10,649) and `ind.quillacinga` (Quillacinga, 7,333) are staged in `new_groups.yaml`.
-  The crosswalk uses `ind.other_andean` until they are merged.
+- `ind.uwa` (U'wa, 10,649) and `ind.quillacinga` (Quillacinga, 7,333) are merged from `new_groups.yaml`
+  and used in the crosswalk.
 - Other pueblos with more than 1,000 persons and no leaf (R12): Sáliva 4,783, Kizgó 3,974,
   Wanano 3,312, Ambaló 3,278, Guayabero/Jiw 2,960, Cañamomo Lomaprieta 2,225, Amorúa 2,211,
   Muinane 2,113, Makuna 1,962, Macahuan 1,764, Siriano 1,658, Tuyuca 1,467, Piratapuyo 1,106,

@@ -450,16 +450,120 @@ def summarise(infos: dict) -> dict:
     return tot
 
 
+def label_cells(iso3: str, units) -> tuple[np.ndarray, dict]:
+    """Label each populated grid cell with the tract containing its centre, in a memory-lean way.
+
+    The generic pipeline path (pipeline.cells.rasterize_labels + fill_unlabelled) needs well over
+    10 GB for the US grid: it is 430,706 columns wide (the Aleutians cross 180 degrees) and has
+    212 M populated cells. Same rules here, in 256-row blocks split into column clusters, with
+    unlabelled cells filled from the nearest labelled cell within 5 km found in nearby rows.
+    """
+    import rasterio
+    from rasterio import features
+    from scipy.spatial import cKDTree
+    from shapely.geometry import box
+    from pipeline.cells import load_cells
+    cells = load_cells(iso3)
+    width, t = cells.shape[1], cells.transform
+    lab = np.zeros(cells.idx.shape, dtype=np.uint32)
+    geoms = units.geometry.reset_index(drop=True)
+    labels = np.arange(1, len(units) + 1, dtype=np.uint32)
+    sidx = geoms.sindex
+    B = 256
+    starts = np.searchsorted(cells.idx, np.arange(0, cells.shape[0] + B, B, dtype=np.int64) * width)
+    for b, r0 in enumerate(range(0, cells.shape[0], B)):
+        lo, hi = starts[b], starts[b + 1]
+        if lo == hi:
+            continue
+        h = min(B, cells.shape[0] - r0)
+        local = cells.idx[lo:hi] - r0 * width
+        rr, cc = (local // width).astype(np.int32), (local % width).astype(np.int32)
+        order = np.argsort(cc, kind="stable")
+        cs = cc[order]
+        cuts = np.flatnonzero(np.diff(cs) > 4000) + 1
+        for grp in np.split(order, cuts):
+            c0, c1 = int(cc[grp].min()), int(cc[grp].max()) + 1
+            win_t = rasterio.Affine(t.a, t.b, t.c + c0 * t.a, t.d, t.e, t.f + r0 * t.e)
+            hits = sidx.query(box(win_t.c, win_t.f + h * t.e, win_t.c + (c1 - c0) * t.a, win_t.f))
+            if len(hits) == 0:
+                continue
+            blk = features.rasterize(((geoms.iloc[i], int(labels[i])) for i in hits), out_shape=(h, c1 - c0),
+                                     transform=win_t, fill=0, dtype="uint32")
+            lab[lo + grp] = blk[rr[grp], cc[grp] - c0]
+    miss = np.flatnonzero(lab == 0)
+    info = {"unlabelled_cells": int(len(miss)), "unlabelled_pop": float(cells.pop[miss].sum())}
+    # fill: nearest labelled cell within 5 km (about 50 rows), searched in a band of rows
+    filled = 0.0
+    band = 60
+    mrows = cells.idx[miss] // width
+    for r0 in range(int(mrows.min()) if len(miss) else 0, int(mrows.max()) + 1 if len(miss) else 0, 512):
+        m = miss[(mrows >= r0) & (mrows < r0 + 512)]
+        if len(m) == 0:
+            continue
+        lo, hi = np.searchsorted(cells.idx, np.array([max(r0 - band, 0), r0 + 512 + band]) * width)
+        cand = np.arange(lo, hi)
+        cand = cand[lab[cand] > 0]
+        if len(cand) == 0:
+            continue
+        def xy(ix):
+            r, c = ix // width, ix % width
+            lon, lat = t.c + (c + 0.5) * t.a, t.f + (r + 0.5) * t.e
+            return lon, lat
+        lon, lat = xy(cells.idx[cand])
+        k = np.cos(np.radians(lat.mean()))
+        tree = cKDTree(np.column_stack([lon * k, lat]))
+        mlon, mlat = xy(cells.idx[m])
+        d, j = tree.query(np.column_stack([mlon * k, mlat]), distance_upper_bound=5.0 / 111.0)
+        ok = np.isfinite(d)
+        lab[m[ok]] = lab[cand[j[ok]]]
+        filled += float(cells.pop[m[ok]].sum())
+    info["filled_pop"] = filled
+    info["still_unlabelled_pop"] = info["unlabelled_pop"] - filled
+    # units too small to own a populated cell: their counts go to the unit owning the cell
+    # nearest their representative point (as the pipeline does for polygon units)
+    owned = np.bincount(lab, minlength=len(units) + 1)[1:] > 0
+    merge = {}
+    if (~owned).any():
+        have = np.flatnonzero(lab > 0)
+        if len(have) > 5_000_000:
+            have = np.sort(np.random.default_rng(0).choice(have, 5_000_000, replace=False))
+        r, c = cells.idx[have] // width, cells.idx[have] % width
+        lon, lat = t.c + (c + 0.5) * t.a, t.f + (r + 0.5) * t.e
+        k = np.cos(np.radians(np.nanmean(lat)))
+        tree = cKDTree(np.column_stack([lon * k, lat]))
+        rp = geoms[~owned].representative_point()
+        _, j = tree.query(np.column_stack([rp.x.to_numpy() * k, rp.y.to_numpy()]))
+        tgt = lab[have[j]]
+        uid = units.unit_id.to_numpy()
+        merge = dict(zip(uid[~owned], uid[tgt.astype(np.int64) - 1]))
+        info["units_without_cells"] = int((~owned).sum())
+    del cells
+    return lab, merge, info
+
+
 def run():
     from pipeline.build import AdapterResult
+    import gc
     states = {f"{i:02d}" for i in range(1, 57)} - {"03", "07", "14", "43", "52"}
     out, info, xw, pl = build(states)
     out, ainfo = acs_split(out, xw)
     info["acs"] = ainfo
     counts = to_counts(out, xw)
+    del out
     units = tract_units(states, pl)
+    gc.collect()
+    lab, merge, linfo = label_cells("USA", units)
+    info["labelling"] = linfo
+    if merge:  # counts of cell-less tracts move to their neighbour (same county for rescaling purposes)
+        counts["unit_id"] = counts.unit_id.map(lambda u: merge.get(u, u))
+        counts = counts.groupby(["unit_id", "group_id"], as_index=False).agg(
+            count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"),
+            source_id=("source_id", "first"), year=("year", "first"))
+    ut = pd.DataFrame(units.drop(columns="geometry"))
+    ut["label"] = np.arange(1, len(ut) + 1, dtype=np.uint32)
+    ut["merged_into"] = ut.unit_id.map(lambda u: merge.get(u, u))
     log.info("USA allocation: %s", info)
-    return AdapterResult(counts=counts, units=units, meta={
+    return AdapterResult(counts=counts, labels=lab, label_units=ut, meta={
         "sources": ["2020 Census Detailed DHC-A T01001 (tract)", "2020 Census P.L. 94-171 P1/P2 (tract)",
                     "ACS 2020-2024 5-year B04006/B04007 (tract)"],
         "allocation": info})

@@ -16,17 +16,7 @@ a Cloudflare challenge.
     chunks, simplifying to 5e-5 degrees (about 5 m) and reprojecting to 4326. The full-detail gpkg
     alone took 8 GB of RAM.
   - 914 sector codes are stored as several features, which the adapter dissolves.
-  - The step that makes the cache is not in the adapter. Recreate it with the snippet below.
-
-```python
-parts = []
-for s in range(0, 472780, 60000):
-    g = pyogrio.read_dataframe("BR_setores_CD2022.gpkg", columns=["CD_SETOR", "CD_MUN", "NM_MUN", "CD_UF", "v0001"],
-                               skip_features=s, max_features=60000)
-    g["geometry"] = g.geometry.simplify(0.00005, preserve_topology=True)
-    parts.append(g.to_crs(4326))
-gpd.GeoDataFrame(pd.concat(parts, ignore_index=True), crs=4326).to_parquet("setores_cd2022_4326_s5m.parquet")
-```
+  - The adapter makes the cache itself (`sector_cache()`) when it is missing.
 
 ## Method
 
@@ -54,7 +44,7 @@ gpd.GeoDataFrame(pd.concat(parts, ignore_index=True), crs=4326).to_parquet("seto
      The full table would have 7.3M rows, and the first build was killed for lack of memory. With the
      rounding it has 0.4M rows. The national etnia totals are kept in expectation.
 4. **Colours.** branca → `edn.branco_bra`, preta → `afd.afro_brazilian`, parda → `mix.pardo_bra`,
-   amarela → `eas.unspecified`.
+   amarela → `eas.amarelo_bra`.
    - `eas.japanese` would be wrong for many: amarela also includes Chinese and Korean Brazilians, and
      some people of other origins.
    - A Brazil-specific leaf is staged.
@@ -72,16 +62,17 @@ corrected by hand. Corrections:
 - Xikrin and Mentuktire → `ind.kayapo` (IBGE code family 202243).
 - Mamaindê and Sabanê → `ind.nambikwara` (code family 202505).
 - Javaé and Xambioá → `ind.karaja`; Kuripako → `ind.baniwa`.
+- The 11 merged etnia leaves (Tapeba … Xukuru-Kariri) map directly.
 - Kulina Pano and Mura Pirahã → other (they are not Madija or Mura).
 
-About 290 etnias have no leaf. They are pooled in `ind.other_amazonian` (0.28M people, 16% of
-indigenous persons). Taxonomy L2 "Amazonian" already holds the Northeastern Brazilian peoples
+About 280 etnias have no leaf. They are pooled in `ind.other_amazonian` (about 0.19M people, 11% of
+indigenous persons, after the 11 leaves below were added). Taxonomy L2 "Amazonian" already holds the Northeastern Brazilian peoples
 (Potiguara, Pankararu and others).
 
-## Leaves wanted (staged in `new_groups.yaml`; not used until merged)
+## Leaves wanted (the `new_groups.yaml` leaves are merged and used in the crosswalk)
 
-- `eas.amarelo_bra`, East Asian Brazilian, origin not reported, to replace `eas.unspecified`.
-- Etnias with 5,000 or more responses and no leaf: Tapeba, Kambeba, Pankará, Tabajara, Tupiniquim,
+- `eas.amarelo_bra` (now merged and used for amarela).
+- Merged and used: etnias with about 5,000 or more responses: Tapeba, Kambeba, Pankará, Tabajara, Tupiniquim,
   Truká, Pitaguary, Kaixana, Anacé, Kambiwá, Xukuru-Kariri.
 - R12 would give a leaf to about 100 more etnias of 1,000 or more, for example Ka'apor, Tumbalalá,
   Tuxá, Tariana, Kapinawá, Desana, Maxakali, Wassú, Tapuia, Apinayé, Arapium, Pankararé, Paumari,

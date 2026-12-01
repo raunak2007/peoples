@@ -36,8 +36,10 @@ change). Coloured → `mix.coloured`; Indian or Asian → `sas.south_african_ind
 **Boundaries.** geoBoundaries ZAF ADM4 names wards "<municipality> NNN"; matched on municipality
 name + ward number (7 renamed municipalities mapped by hand, Emalahleni MP/EC separated by
 province). All 41 Madibeng wards are named "Local Municipality of Madibeng 0" and are merged into
-one unit (NW372). 4,352 units, each rescaled to the 2025 grid on its own (wards average 12,000
-people, so no `rescale_group`).
+one unit (NW372). 4,352 units; `rescale_group` = local municipality (213). A first build rescaled
+each ward to the 2025 grid on its own: WorldPop puts far more people (relative to 2011) into
+suburban, formerly white wards, and the White share rose from 8.9 % to 16.1 %. Rescaling per
+municipality keeps the census split between wards and only scales municipal totals.
 
 **Check.** National shares from the adapter vs published 2011 (group share × language share):
 Zulu 22.3 vs 22.5; Xhosa 15.6 vs 15.9; Pedi 8.9 vs 9.0; Tswana 7.8 vs 7.8; Sotho 7.4 vs 7.5;
@@ -46,3 +48,9 @@ Indian/Asian 2.5 vs 2.5; Afrikaner 5.1 vs 5.2 (59.1 % of 8.9 %). All within 1 pp
 
 **Limits.** 2011 data (2022 has no public sub-municipal release and a 31 % undercount). Within each
 ward every group has the same spatial pattern.
+
+**Build (2026-12-01, municipal rescale groups): 643,950 dots.** Shares after rescaling to the 2025
+grid: Zulu 22.4, Xhosa 15.0, Pedi 9.1, Coloured 9.1, Tswana 7.5, Sotho 7.1, Black language not
+stated 5.9, Afrikaner 5.2, Tsonga 4.6, white unspecified 3.8, Swazi 2.8, Indian 2.5, Venda 2.4,
+Ndebele 2.2 — each within 1 pp of the 2011 census figures above (Xhosa −0.9 pp: Eastern Cape
+municipalities grew less than the national grid). still_unlabelled_pop = 8.
