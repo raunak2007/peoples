@@ -70,6 +70,40 @@ def epr_targets() -> dict[str, dict[str, float]]:
     return {k: dict(v) for k, v in out.items()}
 
 
+FOREIGN_UNSPECIFIED = "unk.foreign_unspecified"
+MAX_MIGRANT_SHARE = 0.95
+
+
+def add_migrants(iso3: str, targets: dict[str, float], grid_pop: float, greg_comp: dict[str, float]) -> tuple[dict[str, float], set[str]]:
+    """Add immigrants (UN DESA 2024 stock by origin, each origin's own ethnic mix) to the targets.
+
+    A census share for "foreign, origin not stated" is replaced by the migrants' composition;
+    otherwise migrants are added and the native targets scaled down by the migrant share.
+    """
+    from .migrants import migrant_groups
+    total, comp = migrant_groups(iso3)
+    if total <= 0 or grid_pop <= 0:
+        return targets, set()
+    csum = sum(comp.values())
+    comp = {g: v / csum for g, v in comp.items()}
+    out = dict(targets)
+    if FOREIGN_UNSPECIFIED in out:
+        f = out.pop(FOREIGN_UNSPECIFIED)
+        for g, s in comp.items():
+            out[g] = out.get(g, 0.0) + f * s
+    else:
+        m = min(MAX_MIGRANT_SHARE, total / grid_pop)
+        if not out:
+            # No national shares: natives keep the homeland-map composition.
+            out = {g: (1 - m) * s for g, s in greg_comp.items()}
+        else:
+            out = {g: (1 - m) * s for g, s in out.items()}
+        for g, s in comp.items():
+            out[g] = out.get(g, 0.0) + m * s
+    migrant_only = {g for g in comp if g not in greg_comp}
+    return out, migrant_only
+
+
 def national_targets(iso3: str) -> dict[str, float]:
     """National shares: sources/<ISO3>/national_targets.csv (census totals) if present, else EPR 2021.
 
@@ -264,6 +298,7 @@ def model_country(iso3: str, targets: dict[str, float] | None = None) -> Adapter
     if targets is None:
         targets = national_targets(iso3)
     targets = dict(targets)
+    targets, migrant_only = add_migrants(iso3, targets, float(cells.pop.sum()), greg_comp)
     groups = sorted(set(greg_comp) | set(targets))
     gi = {g: i for i, g in enumerate(groups)}
     nat = np.array([greg_comp.get(g, 0.0) for g in groups])
@@ -273,6 +308,10 @@ def model_country(iso3: str, targets: dict[str, float] | None = None) -> Adapter
         m = mixes[p - 1] if p > 0 else greg_comp
         for g, s in m.items():
             M[k, gi[g]] += s
+    # Immigrant groups with no homeland here live mostly in towns (D-034).
+    for g in migrant_only:
+        if g in gi:
+            M[:, gi[g]] = np.where(is_urban, 1.0, 0.2)
     # Target groups the homeland map never names (e.g. a census group GREG folds into a
     # neighbour) borrow the homeland of their closest relatives: siblings under the same parent,
     # else groups in the same L2 cluster. Only if none is present do they spread evenly.

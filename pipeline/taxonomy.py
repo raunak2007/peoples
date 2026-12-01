@@ -173,3 +173,26 @@ def validate_all(root: Path = ROOT) -> list[str]:
     for cw in sorted((root / "sources").glob("*/crosswalk.csv")):
         errors += validate_crosswalk(cw, tax)
     return errors
+
+
+def macro_groups(raw: list[dict] | None = None) -> tuple[list[dict], dict[str, str]]:
+    """Top-level selectable groups (taxonomy/macro.yaml) and each node's macro id."""
+    if raw is None:
+        raw, _ = load_groups()
+    macros = yaml.safe_load((ROOT / "taxonomy" / "macro.yaml").read_text())
+    by_id = {n["id"]: n for n in raw}
+    direct: dict[str, str] = {}
+    for m in macros:
+        for x in m.get("members", []) + m.get("extra", []):
+            if x not in by_id:
+                raise ValueError(f"macro {m['id']}: unknown node {x}")
+            direct[x] = m["id"]
+    out: dict[str, str] = {}
+    for n in raw:
+        x = n["id"]
+        while x is not None and x not in direct:
+            x = by_id[x]["parent"]
+        if x is None:
+            raise ValueError(f"{n['id']} belongs to no macro group")
+        out[n["id"]] = direct[x]
+    return macros, out

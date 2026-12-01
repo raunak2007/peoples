@@ -1,0 +1,39 @@
+# Selectable top-level groups (owner request, D-033). A level above the L1 families, used for the
+# legend and for resolving continent-only census answers. Colours still come from the L1s.
+# `members` are L1 ids; `extra` are L2 ids taken from another family (they leave that family's
+# section in the legend).
+- id: european
+  name: European
+  members: [nwe, seu, eeu]
+- id: mena
+  name: Middle Eastern and North African
+  members: [mena, iac]
+- id: central_asian
+  name: Central Asian and Siberian
+  members: [tms]
+- id: south_asian
+  name: South Asian
+  members: [sas, dsa]
+- id: east_asian
+  name: East Asian
+  members: [eas]
+- id: southeast_asian
+  name: Southeast Asian
+  members: [msea, tbu, aun]
+- id: pacific
+  name: Pacific Islander and Aboriginal Australian
+  members: [pma]
+  extra: [aun.polynesian, aun.micronesian]
+- id: african
+  name: African
+  members: [waf, bnt, nsa, horn, ksf]
+  extra: [aun.malagasy]
+- id: indigenous_american
+  name: Indigenous American
+  members: [ind]
+- id: mixed
+  name: Mestizo and mixed
+  members: [mix]
+- id: unknown
+  name: Unknown or not stated
+  members: [unk]

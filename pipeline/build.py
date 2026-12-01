@@ -303,6 +303,10 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
     if res.labels is None and rinfo.get("pop_given_national_mix", 0) > 0.002 * rinfo["grid_pop"]:
         c, lab = fill_rest_with_model(iso3, c, lab, cells, need)
         info["national_mix_filled_by"] = "tier4_model"
+    from .resolve import resolve
+    c, rinfo2 = resolve(iso3, c, leaves)
+    if rinfo2:
+        info["resolved"] = rinfo2
     dots = sample(iso3, c, lab, cells, leaves)
     info["n_dots"] = int(len(dots))
     info["seconds"] = round(time.time() - t0, 1)
