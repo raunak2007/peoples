@@ -1,0 +1,5 @@
+source_code,source_label,group_id,share,basis,confidence,note
+JEWS_OTHERS,Jews and others (יהודים ואחרים),mena.jewish_unspecified,0.9370,official_category,medium,"Jews 7,176.1k of Jews and others 7,658.5k (CBS Statistical Abstract 2025 table 2.3, average 2024), applied to every locality (two-level, national split); Ashkenazi/Mizrahi/Sephardi are not counted by locality"
+JEWS_OTHERS,Jews and others (יהודים ואחרים),unk.other_unspecified,0.0630,official_category,low,"'Others': immigrants and family members not registered as Jews and non-Arab Christians (mostly from the former Soviet Union); no ethnic classification"
+ARABS,Arabs (ערבים),mena.arab_unspecified,1.0,official_category,medium,"CBS Arabs = Muslim and Christian Arabs and Druze (Druze about 7.3% nationally: 153.0k at end 2024, table 2.2); Druze cannot be separated by locality from the files obtained, so Arabs are not relabelled Palestinian (which Druze reject). Wanted: locality-by-religion table to split mena.druze / mena.palestinian"
+FOREIGNERS,Foreigners (זרים),unk.foreign_unspecified,1.0,citizenship,low,"non-Israeli residents (foreign workers, asylum seekers); no nationality by locality"

@@ -1,0 +1,13 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Slovenská,Slovak,eeu.slovak,1,self_id,high,
+Maďarská,Hungarian,eeu.hungarian_people,1,self_id,high,
+Rómska,Roma,eeu.roma,1,self_id,high,"census first nationality (67,179); far below independent estimates (undercounted tag); not rescaled"
+Rusínska,Rusyn,eeu.rusyn,1,self_id,high,
+Ukrajinská,Ukrainian,eeu.ukrainian,1,self_id,high,
+Česká,Czech,eeu.czech,1,self_id,high,
+Nemecká,German,nwe.german_people,1,self_id,high,
+Moravská,Moravian,eeu.moravian,1,self_id,high,
+Poľská,Polish,eeu.polish,1,self_id,high,
+Ruská,Russian,eeu.russian,1,self_id,high,
+Ostatné,Other: not identified,unk.no_response,0.92694,residual,medium,"national share of 'nezistená' (295,558) in 'Other' (318,854), census national table"
+Ostatné,Other: other nationalities,unk.other_unspecified,0.07306,self_id,medium,"national share of itemised small nationalities (23,296) in 'Other'"

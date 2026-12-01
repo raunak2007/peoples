@@ -1,0 +1,226 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Polska,Polish,eeu.polish,1,self_id,high,
+Nieustalona,Not established,unk.no_response,1,residual,high,
+śląska,Silesian,eeu.silesian,1,self_id,high,self-identification (brief: keep as reported)
+kaszubska,Kashubian,eeu.kashubian,1,self_id,high,
+niemiecka,German,nwe.german_people,1,self_id,high,
+ukraińska,Ukrainian,eeu.ukrainian,1,self_id,high,
+białoruska,Belarusian,eeu.belarusian,1,self_id,high,
+angielska,English,nwe.english,1,self_id,high,mostly emigrants/returnees with second declaration
+amerykańska,American,edn.american,1,self_id,medium,national-origin answer
+włoska,Italian,seu.italian_people,1,self_id,high,
+żydowska,Jewish,mena.jewish_unspecified,1,self_id,high,
+rosyjska,Russian,eeu.russian,1,self_id,high,
+francuska,French,nwe.french_people,1,self_id,high,
+łemkowska,Lemko,eeu.lemko,1,self_id,high,
+romska,Roma,eeu.roma,1,self_id,high,census count; undercounted
+irlandzka,Irish,nwe.irish,1,self_id,high,
+litewska,Lithuanian,eeu.lithuanian,1,self_id,high,
+holenderska,Dutch,nwe.dutch_people,1,self_id,high,
+norweska,Norwegian,nwe.norwegian,1,self_id,high,
+hiszpańska,Spanish,seu.spanish,1,self_id,high,
+czeska,Czech,eeu.czech,1,self_id,high,
+szwedzka,Swedish,nwe.swedish,1,self_id,high,
+ormiańska,Armenian,iac.armenian_people,1,self_id,high,
+belgijska,Belgian,nwe.belgian,1,self_id,medium,national-origin answer
+kanadyjska,Canadian,edn.canadian,1,self_id,medium,national-origin answer
+abchaska,Abkhaz,iac.abkhaz,1,self_id,high,
+adygejska,Adyghe,iac.adyghe,1,self_id,high,
+afgańska,Afghan,iac.afghan_unspecified,1,self_id,medium,national-origin answer
+afroamerykańska,African American,afd.african_american,1,self_id,high,
+albańska,Albanian,seu.albanian_people,1,self_id,high,
+algierska,Algerian,mena.algerian_unspecified,1,self_id,medium,
+alzacka,Alsatian,nwe.french_people,1,self_id,medium,Alsatian is an alt name of the French leaf
+amharska,Amhara,horn.amhara,1,self_id,high,
+angolska,Angolan,bnt.angolan_unspecified,1,self_id,medium,
+arabska,Arab,mena.arab_unspecified,1,self_id,high,
+argentyńska,Argentine,edn.argentine,1,self_id,medium,
+asyryjska,Assyrian,mena.assyrian,1,self_id,high,
+australijska,Australian,edn.australian,1,self_id,medium,
+austriacka,Austrian,nwe.austrian,1,self_id,high,
+awarska,Avar,iac.avar,1,self_id,high,
+azerska,Azerbaijani,iac.azerbaijani,1,self_id,high,
+baskijska,Basque,seu.basque_people,1,self_id,high,
+baszkirska,Bashkir,tms.bashkir,1,self_id,high,
+bałkarska,Balkar,iac.balkar,1,self_id,high,
+bengalska,Bengali,sas.bengali,1,self_id,high,
+berberyjska,Berber,mena.amazigh_unspecified,1,self_id,high,
+bez przynależności narodowo-etnicznej,No national-ethnic identity,unk.national_identity_only,1,self_id,medium,declared no national-ethnic belonging
+biharska,Bihari,sas.urdu,1,self_id,low,Bihari (Urdu-speaking) per taxonomy alt name
+birmańska,Burmese,tbu.burmese_unspecified,1,self_id,medium,
+bojkowska,Boyko,eeu.ukrainian,1,self_id,low,Carpathian highlander subgroup; no own leaf
+boliwijska,Bolivian,mix.mestizo_bol,1,self_id,low,national-origin answer
+borowiacka,Borowiak (regional Polish),eeu.polish,1,self_id,medium,regional Polish identity
+bośniacka,Bosniak,eeu.bosniak,1,self_id,high,
+bretońska,Breton,nwe.french_people,1,self_id,medium,Bretons are an alt name of the French leaf
+brytyjska,British,nwe.british_unspecified,1,self_id,high,
+buriacka,Buryat,tms.buryat,1,self_id,high,
+bułgarska,Bulgarian,eeu.bulgarian,1,self_id,high,
+chałchaska,Khalkha,tms.mongol.khalkh,1,self_id,high,
+chilijska,Chilean,mix.mestizo_chl,1,self_id,low,national-origin answer
+chińska,Chinese,eas.han.unspecified,1,self_id,medium,
+chorwacka,Croat,eeu.croat,1,self_id,high,
+cypryjska,Cypriot,seu.cypriot_unspecified,1,self_id,high,
+czarnogórska,Montenegrin,eeu.montenegrin,1,self_id,high,
+czeczeńska,Chechen,iac.chechen,1,self_id,high,
+czerkieska,Circassian,iac.circassian,1,self_id,high,
+czukocka,Chukchi,tms.chukchi,1,self_id,high,
+czuwaska,Chuvash,tms.chuvash,1,self_id,high,
+dargijska,Dargin,iac.dargin,1,self_id,high,
+dominikańska,Dominican,mix.mestizo_dom,1,self_id,low,national-origin answer
+duńska,Danish,nwe.danish,1,self_id,high,
+egipska,Egyptian,mena.egyptian.unspecified,1,self_id,medium,
+ekwadorska,Ecuadorian,mix.mestizo_ecu,1,self_id,low,national-origin answer
+estońska,Estonian,nwe.estonian,1,self_id,high,
+etiopska,Ethiopian,horn.ethiopian_unspecified,1,self_id,medium,
+filipińska,Filipino,aun.filipino_unspecified,1,self_id,medium,
+fińska,Finnish,nwe.finnish,1,self_id,high,
+flamandzka,Flemish,nwe.flemish,1,self_id,high,
+fryzyjska,Frisian,nwe.frisian,1,self_id,high,
+galisyjska,Galician,seu.galician,1,self_id,low,ambiguous (Spanish Galicia or Halychyna)
+gambijska,Gambian,waf.gambian_unspecified,1,self_id,medium,
+ghańska,Ghanaian,waf.ghanaian_unspecified,1,self_id,medium,
+grecka,Greek,seu.greek_people,1,self_id,high,
+gruzińska,Georgian,iac.georgian,1,self_id,high,
+gujańska,Guyanese,mix.mixed_guy,1,self_id,low,national-origin answer
+gwatemalska,Guatemalan,mix.ladino_gtm,1,self_id,low,national-origin answer
+gwinejska,Guinean,waf.guinean_unspecified,1,self_id,medium,
+góralska,Górale (Polish highlanders),eeu.polish,1,self_id,medium,regional Polish identity
+haitańska,Haitian,afd.haitian,1,self_id,high,
+hazarska,Hazara,tms.hazara,1,self_id,high,
+hinduska,Hindustani/Indian,sas.indian_unspecified,1,self_id,low,"""hinduska"" usually means Indian"
+honduraska,Honduran,mix.mestizo_hnd,1,self_id,low,national-origin answer
+huculska,Hutsul,eeu.ukrainian,1,self_id,low,Carpathian highlander subgroup; no own leaf
+indonezyjska,Indonesian,aun.indonesian_unspecified,1,self_id,medium,
+inguska,Ingush,iac.ingush,1,self_id,high,
+inne - niesklasyfikowane,"Other, unclassified",unk.unclassifiable_response,1,self_id,medium,
+iracka,Iraqi,mena.iraqi_arab,1,self_id,low,national-origin answer
+irańska,Iranian,iac.iranian_unspecified,1,self_id,medium,
+islandzka,Icelandic,nwe.icelandic,1,self_id,high,
+iworyjska,Ivorian,waf.ivorian_unspecified,1,self_id,medium,
+jakucka,Sakha,tms.sakha,1,self_id,high,
+jamajska,Jamaican,afd.jamaican,1,self_id,high,
+japońska,Japanese,eas.japanese,1,self_id,high,
+jawajska,Javanese,aun.javanese,1,self_id,high,
+jemeńska,Yemeni,mena.yemeni,1,self_id,high,
+jordańska,Jordanian,mena.jordanian,1,self_id,high,
+kameruńska,Cameroonian,bnt.cameroonian_unspecified,1,self_id,medium,
+karaczajska,Karachay,iac.karachay,1,self_id,high,
+karaimska,Karaim,tms.other,1,self_id,high,
+karakałpacka,Karakalpak,tms.karakalpak,1,self_id,high,
+karelska,Karelian,nwe.karelian,1,self_id,high,
+katalońska,Catalan,seu.catalan,1,self_id,high,
+kazachska,Kazakh,tms.kazakh,1,self_id,high,
+kałmucka,Kalmyk,tms.kalmyk,1,self_id,high,
+kenijska,Kenyan,bnt.kenyan_unspecified,1,self_id,low,national-origin answer
+khmerska,Khmer,msea.khmer,1,self_id,high,
+kirgiska,Kyrgyz,tms.kyrgyz,1,self_id,high,
+kociewska,Kociewiak (regional Polish),eeu.polish,1,self_id,medium,regional Polish identity
+kolumbijska,Colombian,mix.mestizo_col,1,self_id,low,national-origin answer
+kongijska,Congolese,bnt.congolese_drc_unspecified,1,self_id,low,DR Congo or Republic of the Congo not distinguished
+koreańska,Korean,eas.korean_people,1,self_id,high,
+korsykańska,Corsican,seu.corsican,1,self_id,high,
+kostarykańska,Costa Rican,mix.mestizo_cri,1,self_id,low,national-origin answer
+kubańska,Cuban,edn.blanco_cub,1,self_id,low,national-origin answer; majority leaf
+kumycka,Kumyk,iac.kumyk,1,self_id,high,
+kurdyjska,Kurd,iac.kurd,1,self_id,high,
+kurpiowska,Kurpie (regional Polish),eeu.polish,1,self_id,medium,regional Polish identity
+kuwejcka,Kuwaiti,mena.kuwaiti,1,self_id,high,
+lankijska,Sri Lankan,sas.sri_lankan_unspecified,1,self_id,medium,
+laotańska,Lao,msea.lao,1,self_id,medium,
+lapońska,Sámi,nwe.sami_people,1,self_id,high,
+lezgińska,Lezgin,iac.lezgin,1,self_id,high,
+libańska,Lebanese,mena.lebanese.unspecified,1,self_id,medium,
+liberyjska,Liberian,waf.liberian_unspecified,1,self_id,medium,
+libijska,Libyan,mena.libyan_arab,1,self_id,medium,
+luksemburska,Luxembourger,nwe.luxembourger,1,self_id,high,
+macedońska,Macedonian,eeu.macedonian,1,self_id,high,
+malajska,Malay,aun.malay,1,self_id,high,
+malezyjska,Malaysian,aun.malay,1,self_id,low,national-origin answer; majority group
+malgaska,Malagasy,aun.malagasy_unspecified,1,self_id,high,
+maltańska,Maltese,seu.maltese,1,self_id,high,
+maoryjska,Māori,aun.maori,1,self_id,high,
+marokańska,Moroccan,mena.moroccan_unspecified,1,self_id,medium,
+maryjska,Mari,eeu.mari,1,self_id,high,
+mauretańska,Mauritanian,mena.bidhan,1,self_id,low,national-origin answer; majority group
+maurytyjska,Mauritian,mix.mauritian_creole,1,self_id,low,national-origin answer
+mazowiecka,Mazovian (regional Polish),eeu.polish,1,self_id,medium,regional Polish identity
+mazurska,Masurian,eeu.polish,1,self_id,medium,Mazurs are an alt name of the Polish leaf
+meksykańska,Mexican,mix.mestizo_mex,1,self_id,low,national-origin answer
+mongolska,Mongol,tms.mongol.unspecified,1,self_id,high,
+morawska,Moravian,eeu.moravian,1,self_id,high,
+mołdawska,Moldovan,eeu.moldovan,1,self_id,high,
+nepalska,Nepali,sas.nepalese_unspecified,1,self_id,medium,
+nigeryjska,Nigerian,waf.nigerian_unspecified,1,self_id,medium,
+nikaraguańska,Nicaraguan,mix.mestizo_nic,1,self_id,low,national-origin answer
+nowozelandzka,New Zealander,edn.new_zealander,1,self_id,medium,
+nubijska,Nubian,mena.nubian,1,self_id,high,
+osetyńska,Ossetian,iac.ossetian,1,self_id,high,
+pakistańska,Pakistani,sas.pakistani_unspecified,1,self_id,medium,
+palestyńska,Palestinian,mena.palestinian,1,self_id,high,
+panamska,Panamanian,mix.mestizo_pan,1,self_id,low,national-origin answer
+papuaska,Papuan,pma.unspecified,1,self_id,low,
+paragwajska,Paraguayan,mix.mestizo_pry,1,self_id,low,national-origin answer
+pasztuńska,Pashtun,iac.pashtun,1,self_id,high,
+pendżabska,Punjabi,sas.punjabi,1,self_id,high,
+perska,Persian,iac.persian_people,1,self_id,high,
+peruwiańska,Peruvian,mix.mestizo_per,1,self_id,low,national-origin answer
+podlaska,Podlachian (regional),eeu.polish,1,self_id,low,regional identity
+pomorska,Pomeranian (regional),eeu.polish,1,self_id,low,regional identity
+portugalska,Portuguese,seu.portuguese,1,self_id,high,
+południowoafrykańska,South African,bnt.black_south_african_unspecified,1,self_id,low,national-origin answer; majority group
+pruska,Prussian,nwe.german_people,1,self_id,low,historical/regional identity
+rumuńska,Romanian,eeu.romanian,1,self_id,high,
+rusińska,Rusyn,eeu.rusyn,1,self_id,high,
+rwandyjska,Rwandan,bnt.banyarwanda,1,self_id,medium,
+różne inne regionalne lub lokalne,Various other regional or local,eeu.polish,1,self_id,low,regional or local identities within Poland
+salwadorska,Salvadoran,mix.mestizo_slv,1,self_id,low,national-origin answer
+senegalska,Senegalese,waf.senegalese_unspecified,1,self_id,medium,
+serbska,Serb,eeu.serb,1,self_id,high,
+sierraleońska,Sierra Leonean,waf.sierra_leonean_unspecified,1,self_id,medium,
+somalijska,Somali,horn.somali,1,self_id,high,
+sudańska,Sudanese,mena.sudanese_arab,1,self_id,low,national-origin answer
+syngaleska,Sinhalese,sas.sinhalese,1,self_id,high,
+syryjska,Syrian,mena.syrian,1,self_id,high,
+szkocka,Scottish,nwe.scottish,1,self_id,high,
+szwajcarska,Swiss,nwe.swiss,1,self_id,high,
+słowacka,Slovak,eeu.slovak,1,self_id,high,
+słoweńska,Slovene,eeu.slovene,1,self_id,high,
+słowiańska,Slavic,eeu.slavic_unspecified,1,self_id,high,
+tadżycka,Tajik,iac.tajik,1,self_id,high,
+tajska,Thai,msea.thai,1,self_id,high,
+tajwańska,Taiwanese,eas.taiwanese,1,self_id,high,
+tamilska,Tamil,dsa.tamil,1,self_id,high,
+tanzańska,Tanzanian,bnt.tanzanian_unspecified,1,self_id,medium,
+tatarska,Tatar,tms.tatar.unspecified,1,self_id,medium,Polish-Lithuanian Tatars and others
+togijska,Togolese,waf.togolese_unspecified,1,self_id,medium,
+tuareska,Tuareg,mena.tuareg,1,self_id,high,
+tunezyjska,Tunisian,mena.tunisian_arab,1,self_id,medium,
+turecka,Turkish,iac.turkish,1,self_id,high,
+turkmeńska,Turkmen,tms.turkmen,1,self_id,high,
+tybetańska,Tibetan,tbu.tibetan,1,self_id,high,
+ugandyjska,Ugandan,bnt.ugandan_unspecified,1,self_id,medium,
+ujgurska,Uyghur,tms.uyghur,1,self_id,high,
+urugwajska,Uruguayan,edn.blanco_ury,1,self_id,low,national-origin answer
+uzbecka,Uzbek,tms.uzbek,1,self_id,high,
+walijska,Welsh,nwe.welsh,1,self_id,high,
+warmińska,Warmian (regional Polish),eeu.polish,1,self_id,medium,regional Polish identity
+wenezuelska,Venezuelan,mix.moreno_ven,1,self_id,low,national-origin answer
+wielkopolska,Greater Polish (regional),eeu.polish,1,self_id,medium,regional Polish identity
+wietnamska,Vietnamese,msea.viet,1,self_id,high,
+wilamowska,Wilamowian,eeu.other,1,self_id,medium,"Vilamovians, small Germanic-speaking community"
+wołoska,Vlach,eeu.vlach,1,self_id,low,Carpathian Vlach identity
+"wyłącznie ponadnarodowa (europejska, światowa itp.)","Supranational only (European, world, etc.)",nwe.european_unspecified,1,self_id,medium,"mostly ""European"""
+węgierska,Hungarian,eeu.hungarian_people,1,self_id,high,
+zambijska,Zambian,bnt.zambian_unspecified,1,self_id,medium,
+zimbabweńska,Zimbabwean,bnt.zimbabwean_unspecified,1,self_id,medium,
+zuluska,Zulu,bnt.zulu,1,self_id,high,
+łotewska,Latvian,eeu.latvian,1,self_id,high,
+łużycka,Sorbian,eeu.sorbian,1,self_id,high,
+śląsko-cieszyńska,Cieszyn Silesian,eeu.silesian,1,self_id,medium,
+brazylijska,Brazilian,mix.pardo_bra,1,self_id,low,national-origin answer
+Aszanti,Ashanti,waf.akan.asante,1,self_id,high,
+Igbo,Igbo,waf.igbo,1,self_id,high,
+Malinke,Malinke,waf.malinke,1,self_id,high,
+Oromo,Oromo,horn.oromo_people,1,self_id,high,
+OTHER_UNLISTED,Other non-Polish identities below the 10-person publication threshold,unk.other_unspecified,1,residual,medium,"""Inna niż polska"" minus the listed identities"

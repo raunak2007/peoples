@@ -1,0 +1,27 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Chinese|Hokkien,Chinese: Hokkien,eas.han.hokkien,1.0,official_category,high,dialect group known nationally only; spread over subzones by the subzone's Chinese total (two-level)
+Chinese|Teochew,Chinese: Teochew,eas.han.teochew,1.0,official_category,high,
+Chinese|Cantonese,Chinese: Cantonese,eas.han.cantonese,1.0,official_category,high,
+Chinese|Hakka,Chinese: Hakka,eas.han.hakka,1.0,official_category,high,
+Chinese|Hainanese,Chinese: Hainanese,eas.han.hainanese,1.0,official_category,high,
+Chinese|Foochow,Chinese: Foochow,eas.han.foochow,1.0,official_category,high,
+Chinese|Henghua,Chinese: Henghua,eas.han.henghua,1.0,official_category,high,
+Chinese|Shanghainese,Chinese: Shanghainese,eas.han.shanghainese,1.0,official_category,high,
+Chinese|Hockchia,Chinese: Hockchia,eas.han.hokchia,1.0,official_category,high,
+Chinese|OtherChinese,Chinese: other,eas.han.other,1.0,official_category,medium,"other dialect groups, incl. Peranakan Chinese and Chinese with no dialect stated"
+Malays|Malay,Malays: Malay,aun.malay,1.0,official_category,high,
+Malays|Javanese,Malays: Javanese,aun.javanese,1.0,official_category,high,
+Malays|Boyanese,Malays: Boyanese,aun.bawean,1.0,official_category,high,
+Malays|OtherMalays,Malays: other,aun.other_malayic,1.0,official_category,low,"Bugis, Banjar, Minangkabau and others in the Malay group; no single leaf (would want a Malay-group-unspecified leaf)"
+Indians|Tamil,Indians: Tamil,dsa.tamil,1.0,official_category,high,
+Indians|Malayalee,Indians: Malayalee,dsa.malayali,1.0,official_category,high,
+Indians|Hindi,Indians: Hindi,sas.hindi,1.0,official_category,high,
+Indians|Sikh,Indians: Sikh,sas.punjabi,1.0,official_category,medium,Sikh is an ethnic category in Singapore's census; brief section 5: Sikhs are Punjabi
+Indians|OtherIndians,Indians: other,sas.indian_unspecified,1.0,official_category,medium,"Telugu, Gujarati, Sindhi, Bengali and others, not split"
+Others|Filipino,Others: Filipino,aun.filipino_unspecified,1.0,official_category,high,
+Others|Caucasian,Others: Caucasian,nwe.european_unspecified,1.0,official_category,medium,white residents of any European-descended origin
+Others|Eurasian,Others: Eurasian,mix.eurasian,1.0,official_category,high,
+Others|Burmese,Others: Burmese,tbu.burmese_unspecified,1.0,official_category,medium,
+Others|Arab,Others: Arab,mena.arab_unspecified,1.0,official_category,medium,mostly Hadhrami descent
+Others|Thai,Others: Thai,msea.thai,1.0,official_category,medium,
+Others|Others,Others: other,unk.other_unspecified,1.0,official_category,low,

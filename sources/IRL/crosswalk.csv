@@ -1,0 +1,333 @@
+source_code,source_label,group_id,share,basis,confidence,note
+IE|T2_2WI,White Irish,nwe.irish,1.0,self_id,high,census category
+IE|T2_2WIT,White Irish Traveller,nwe.irish_traveller,1.0,self_id,high,census category
+IE|T2_2NS,Not stated,unk.unspecified,1.0,self_id,low,census category
+IE|Any other White background|Ireland,Any other White background; citizenship Ireland,nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),nwe.british_unspecified,0.83217339,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),nwe.scottish,0.0747544,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),nwe.white_nir,0.03307557,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),nwe.european_unspecified,0.02029836,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),eeu.polish,0.01306051,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),nwe.irish,0.01050987,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),eeu.romanian,0.00673409,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),edn.unspecified,0.00336236,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),eeu.unspecified,0.0031868,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|United Kingdom of Great Britain and Northern Ireland (the),Any other White background; citizenship United Kingdom of Great Britain and Northern Ireland (the),seu.italian_people,0.00284465,self_id,medium,European groups of origin_mix(GBR)
+IE|Any other White background|Poland,Any other White background; citizenship Poland,eeu.polish,0.97659867,self_id,medium,European groups of origin_mix(POL)
+IE|Any other White background|Poland,Any other White background; citizenship Poland,eeu.silesian,0.01380711,self_id,medium,European groups of origin_mix(POL)
+IE|Any other White background|Poland,Any other White background; citizenship Poland,eeu.kashubian,0.00391959,self_id,medium,European groups of origin_mix(POL)
+IE|Any other White background|Poland,Any other White background; citizenship Poland,nwe.german_people,0.00352377,self_id,medium,European groups of origin_mix(POL)
+IE|Any other White background|Poland,Any other White background; citizenship Poland,eeu.ukrainian,0.00215086,self_id,medium,European groups of origin_mix(POL)
+IE|Any other White background|India,Any other White background; citizenship India,nwe.european_unspecified,1.0,self_id,medium,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.croat,0.90400859,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.serb,0.04300041,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.slovene,0.02649406,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.czech,0.00769677,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.bosniak,0.00730006,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,seu.italian_people,0.00420005,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.roma,0.00400003,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|Croatia,Any other White background; citizenship Croatia,eeu.hungarian_people,0.00330003,self_id,medium,European groups of origin_mix(HRV)
+IE|Any other White background|France,Any other White background; citizenship France,nwe.french_people,0.98207401,self_id,medium,European groups of origin_mix(FRA)
+IE|Any other White background|France,Any other White background; citizenship France,seu.portuguese,0.00863799,self_id,medium,European groups of origin_mix(FRA)
+IE|Any other White background|France,Any other White background; citizenship France,seu.italian_people,0.00413629,self_id,medium,European groups of origin_mix(FRA)
+IE|Any other White background|France,Any other White background; citizenship France,eeu.unspecified,0.00264974,self_id,medium,European groups of origin_mix(FRA)
+IE|Any other White background|France,Any other White background; citizenship France,seu.spanish,0.00250197,self_id,medium,European groups of origin_mix(FRA)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,nwe.german_people,0.93843107,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.polish,0.00923224,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.romanian,0.00881087,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,seu.italian_people,0.00711,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.ukrainian,0.00686271,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.croat,0.00535615,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.serb,0.00506003,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.russian,0.00449483,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.bulgarian,0.00416021,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,seu.greek_people,0.00403077,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,seu.albanian_people,0.00336979,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Germany,Any other White background; citizenship Germany,eeu.hungarian_people,0.00308133,self_id,medium,European groups of origin_mix(DEU)
+IE|Any other White background|Italy,Any other White background; citizenship Italy,seu.italian_people,0.97135726,self_id,medium,European groups of origin_mix(ITA)
+IE|Any other White background|Italy,Any other White background; citizenship Italy,eeu.romanian,0.01737877,self_id,medium,European groups of origin_mix(ITA)
+IE|Any other White background|Italy,Any other White background; citizenship Italy,seu.albanian_people,0.00694812,self_id,medium,European groups of origin_mix(ITA)
+IE|Any other White background|Italy,Any other White background; citizenship Italy,eeu.ukrainian,0.00431585,self_id,medium,European groups of origin_mix(ITA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.latvian,0.65642719,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.russian,0.25374552,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.belarusian,0.03202515,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.ukrainian,0.02326683,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.polish,0.02009292,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.lithuanian,0.0118176,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Latvia,Any other White background; citizenship Latvia,eeu.roma,0.00262479,self_id,medium,European groups of origin_mix(LVA)
+IE|Any other White background|Lithuania,Any other White background; citizenship Lithuania,eeu.lithuanian,0.84199998,self_id,medium,European groups of origin_mix(LTU)
+IE|Any other White background|Lithuania,Any other White background; citizenship Lithuania,eeu.polish,0.066,self_id,medium,European groups of origin_mix(LTU)
+IE|Any other White background|Lithuania,Any other White background; citizenship Lithuania,eeu.russian,0.05800002,self_id,medium,European groups of origin_mix(LTU)
+IE|Any other White background|Lithuania,Any other White background; citizenship Lithuania,eeu.latvian,0.02088317,self_id,medium,European groups of origin_mix(LTU)
+IE|Any other White background|Lithuania,Any other White background; citizenship Lithuania,eeu.belarusian,0.01311683,self_id,medium,European groups of origin_mix(LTU)
+IE|Any other White background|Romania,Any other White background; citizenship Romania,eeu.romanian,0.90102813,self_id,medium,European groups of origin_mix(ROU)
+IE|Any other White background|Romania,Any other White background; citizenship Romania,eeu.hungarian_people,0.06134679,self_id,medium,European groups of origin_mix(ROU)
+IE|Any other White background|Romania,Any other White background; citizenship Romania,eeu.roma,0.03480766,self_id,medium,European groups of origin_mix(ROU)
+IE|Any other White background|Romania,Any other White background; citizenship Romania,eeu.ukrainian,0.00281742,self_id,medium,European groups of origin_mix(ROU)
+IE|Any other White background|Spain,Any other White background; citizenship Spain,seu.spanish,0.69246435,self_id,medium,European groups of origin_mix(ESP)
+IE|Any other White background|Spain,Any other White background; citizenship Spain,seu.catalan,0.17209776,self_id,medium,European groups of origin_mix(ESP)
+IE|Any other White background|Spain,Any other White background; citizenship Spain,seu.galician,0.0610998,self_id,medium,European groups of origin_mix(ESP)
+IE|Any other White background|Spain,Any other White background; citizenship Spain,seu.basque_people,0.05498982,self_id,medium,European groups of origin_mix(ESP)
+IE|Any other White background|Spain,Any other White background; citizenship Spain,eeu.gitano,0.01934827,self_id,medium,European groups of origin_mix(ESP)
+IE|Any other White background|Other EU27 (2020),Any other White background; citizenship Other EU27 (2020),nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.ukrainian,0.79578579,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.russian,0.17799423,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.belarusian,0.00590071,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.moldovan,0.00570494,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.bulgarian,0.00448829,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.hungarian_people,0.00363801,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.romanian,0.00344799,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Ukraine,Any other White background; citizenship Ukraine,eeu.polish,0.00304004,self_id,medium,European groups of origin_mix(UKR)
+IE|Any other White background|Rest of Europe(1),Any other White background; citizenship Rest of Europe(1),nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Africa,Any other White background; citizenship Africa,nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|China,Any other White background; citizenship China,nwe.european_unspecified,1.0,self_id,medium,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Other Asia(1),Any other White background; citizenship Other Asia(1),nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Australia,Any other White background; citizenship Australia,edn.white_aus,1.0,self_id,medium,white population of AUS
+IE|Any other White background|United States of America (the),Any other White background; citizenship United States of America (the),edn.white_usa,1.0,self_id,medium,white population of USA
+IE|Any other White background|Brazil,Any other White background; citizenship Brazil,edn.branco_bra,1.0,self_id,medium,white population of BRA
+IE|Any other White background|Other America(1),Any other White background; citizenship Other America(1),nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Other countries,Any other White background; citizenship Other countries,nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Multiple/Dual citizenship,Any other White background; citizenship Multiple/Dual citizenship,nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|No citizenship,Any other White background; citizenship No citizenship,nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Any other White background|Citizenship not stated,Any other White background; citizenship Citizenship not stated,nwe.european_unspecified,1.0,self_id,low,citizenship does not identify an origin (rule 7)
+IE|Black or Black Irish - African|Ireland,Black or Black Irish - African; citizenship Ireland,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|United Kingdom of Great Britain and Northern Ireland (the),Black or Black Irish - African; citizenship United Kingdom of Great Britain and Northern Ireland (the),unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Poland,Black or Black Irish - African; citizenship Poland,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Croatia,Black or Black Irish - African; citizenship Croatia,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|France,Black or Black Irish - African; citizenship France,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Germany,Black or Black Irish - African; citizenship Germany,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Italy,Black or Black Irish - African; citizenship Italy,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Latvia,Black or Black Irish - African; citizenship Latvia,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Lithuania,Black or Black Irish - African; citizenship Lithuania,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Romania,Black or Black Irish - African; citizenship Romania,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Spain,Black or Black Irish - African; citizenship Spain,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Other EU27 (2020),Black or Black Irish - African; citizenship Other EU27 (2020),unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Ukraine,Black or Black Irish - African; citizenship Ukraine,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Rest of Europe(1),Black or Black Irish - African; citizenship Rest of Europe(1),unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Africa,Black or Black Irish - African; citizenship Africa,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|China,Black or Black Irish - African; citizenship China,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Other Asia(1),Black or Black Irish - African; citizenship Other Asia(1),unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Australia,Black or Black Irish - African; citizenship Australia,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|United States of America (the),Black or Black Irish - African; citizenship United States of America (the),unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Brazil,Black or Black Irish - African; citizenship Brazil,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Other America(1),Black or Black Irish - African; citizenship Other America(1),unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Other countries,Black or Black Irish - African; citizenship Other countries,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Multiple/Dual citizenship,Black or Black Irish - African; citizenship Multiple/Dual citizenship,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|No citizenship,Black or Black Irish - African; citizenship No citizenship,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - African|Citizenship not stated,Black or Black Irish - African; citizenship Citizenship not stated,unk.african_unspecified,1.0,self_id,low,no country split published at SA (rule 7)
+IE|Black or Black Irish - any other Black background|Ireland,Black or Black Irish - any other Black background; citizenship Ireland,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|United Kingdom of Great Britain and Northern Ireland (the),Black or Black Irish - any other Black background; citizenship United Kingdom of Great Britain and Northern Ireland (the),unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Poland,Black or Black Irish - any other Black background; citizenship Poland,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|India,Black or Black Irish - any other Black background; citizenship India,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Croatia,Black or Black Irish - any other Black background; citizenship Croatia,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|France,Black or Black Irish - any other Black background; citizenship France,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Germany,Black or Black Irish - any other Black background; citizenship Germany,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Italy,Black or Black Irish - any other Black background; citizenship Italy,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Latvia,Black or Black Irish - any other Black background; citizenship Latvia,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Lithuania,Black or Black Irish - any other Black background; citizenship Lithuania,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Romania,Black or Black Irish - any other Black background; citizenship Romania,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Spain,Black or Black Irish - any other Black background; citizenship Spain,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Other EU27 (2020),Black or Black Irish - any other Black background; citizenship Other EU27 (2020),unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Ukraine,Black or Black Irish - any other Black background; citizenship Ukraine,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Rest of Europe(1),Black or Black Irish - any other Black background; citizenship Rest of Europe(1),unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Africa,Black or Black Irish - any other Black background; citizenship Africa,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Other Asia(1),Black or Black Irish - any other Black background; citizenship Other Asia(1),unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Australia,Black or Black Irish - any other Black background; citizenship Australia,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|United States of America (the),Black or Black Irish - any other Black background; citizenship United States of America (the),unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Brazil,Black or Black Irish - any other Black background; citizenship Brazil,afd.afro_brazilian,1.0,self_id,medium,Brazilian citizens
+IE|Black or Black Irish - any other Black background|Other America(1),Black or Black Irish - any other Black background; citizenship Other America(1),unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Other countries,Black or Black Irish - any other Black background; citizenship Other countries,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Multiple/Dual citizenship,Black or Black Irish - any other Black background; citizenship Multiple/Dual citizenship,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|No citizenship,Black or Black Irish - any other Black background; citizenship No citizenship,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Black or Black Irish - any other Black background|Citizenship not stated,Black or Black Irish - any other Black background; citizenship Citizenship not stated,unk.black_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - Chinese|Ireland,Asian or Asian Irish - Chinese; citizenship Ireland,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|United Kingdom of Great Britain and Northern Ireland (the),Asian or Asian Irish - Chinese; citizenship United Kingdom of Great Britain and Northern Ireland (the),eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Poland,Asian or Asian Irish - Chinese; citizenship Poland,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|India,Asian or Asian Irish - Chinese; citizenship India,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|France,Asian or Asian Irish - Chinese; citizenship France,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Germany,Asian or Asian Irish - Chinese; citizenship Germany,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Italy,Asian or Asian Irish - Chinese; citizenship Italy,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Lithuania,Asian or Asian Irish - Chinese; citizenship Lithuania,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Spain,Asian or Asian Irish - Chinese; citizenship Spain,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Other EU27 (2020),Asian or Asian Irish - Chinese; citizenship Other EU27 (2020),eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Ukraine,Asian or Asian Irish - Chinese; citizenship Ukraine,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Rest of Europe(1),Asian or Asian Irish - Chinese; citizenship Rest of Europe(1),eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Africa,Asian or Asian Irish - Chinese; citizenship Africa,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|China,Asian or Asian Irish - Chinese; citizenship China,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Other Asia(1),Asian or Asian Irish - Chinese; citizenship Other Asia(1),eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Australia,Asian or Asian Irish - Chinese; citizenship Australia,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|United States of America (the),Asian or Asian Irish - Chinese; citizenship United States of America (the),eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Brazil,Asian or Asian Irish - Chinese; citizenship Brazil,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Other America(1),Asian or Asian Irish - Chinese; citizenship Other America(1),eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Other countries,Asian or Asian Irish - Chinese; citizenship Other countries,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Multiple/Dual citizenship,Asian or Asian Irish - Chinese; citizenship Multiple/Dual citizenship,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|No citizenship,Asian or Asian Irish - Chinese; citizenship No citizenship,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Chinese|Citizenship not stated,Asian or Asian Irish - Chinese; citizenship Citizenship not stated,eas.han.unspecified,1.0,self_id,high,census category (Han not split)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Ireland,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Ireland,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|United Kingdom of Great Britain and Northern Ireland (the),Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship United Kingdom of Great Britain and Northern Ireland (the),sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Poland,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Poland,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.hindi,0.27651123,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.bengali,0.07715465,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.marathi,0.07178712,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.telugu,0.0656032,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.tamil,0.05548505,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.bhojpuri,0.04509684,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.gujarati,0.0445032,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.urdu,0.04012197,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.kannadiga,0.03704585,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.malayali,0.02817841,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.punjabi,0.02715088,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.rajasthani,0.02566838,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.odia,0.02366848,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.bhil,0.01538677,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.other,0.01514664,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.maithili,0.01340073,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.assamese,0.01330068,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.gond,0.01275708,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.chhattisgarhi,0.0113876,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.magahi,0.01134466,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.haryanvi,0.00907921,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.khortha,0.00719156,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.santal,0.00699119,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.marwari,0.00670716,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.malvi,0.00482251,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.kashmiri,0.0047959,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.bundeli,0.00467338,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.lambadi,0.00433951,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.other_adivasi_other,0.00428322,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.himachali,0.0039751,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.oraon,0.00382337,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.awadhi,0.00367562,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.mina,0.00350353,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.nagpuri,0.00321855,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.dogri,0.00305469,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.mewari,0.00283031,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.tulu,0.00265519,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,dsa.munda_people,0.0025251,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.surjapuri,0.00244618,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.bagheli,0.00239482,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|India,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship India,sas.nepali,0.00231448,self_id,medium,Indian citizens: origin_mix(IND)
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Croatia,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Croatia,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|France,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship France,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Germany,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Germany,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Italy,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Italy,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Latvia,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Latvia,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Lithuania,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Lithuania,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Romania,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Romania,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Spain,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Spain,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Other EU27 (2020),Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Other EU27 (2020),sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Ukraine,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Ukraine,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Rest of Europe(1),Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Rest of Europe(1),sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Africa,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Africa,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|China,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship China,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Other Asia(1),Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Other Asia(1),sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Australia,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Australia,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|United States of America (the),Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship United States of America (the),sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Brazil,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Brazil,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Other America(1),Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Other America(1),sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Other countries,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Other countries,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Multiple/Dual citizenship,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Multiple/Dual citizenship,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|No citizenship,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship No citizenship,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - Indian/Pakistani/Bangladeshi|Citizenship not stated,Asian or Asian Irish - Indian/Pakistani/Bangladeshi; citizenship Citizenship not stated,sas.unspecified,1.0,self_id,medium,"census category spans India, Pakistan, Bangladesh (rule 7)"
+IE|Asian or Asian Irish - any other Asian background|Ireland,Asian or Asian Irish - any other Asian background; citizenship Ireland,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|United Kingdom of Great Britain and Northern Ireland (the),Asian or Asian Irish - any other Asian background; citizenship United Kingdom of Great Britain and Northern Ireland (the),unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Poland,Asian or Asian Irish - any other Asian background; citizenship Poland,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|India,Asian or Asian Irish - any other Asian background; citizenship India,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Croatia,Asian or Asian Irish - any other Asian background; citizenship Croatia,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|France,Asian or Asian Irish - any other Asian background; citizenship France,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Germany,Asian or Asian Irish - any other Asian background; citizenship Germany,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Italy,Asian or Asian Irish - any other Asian background; citizenship Italy,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Latvia,Asian or Asian Irish - any other Asian background; citizenship Latvia,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Lithuania,Asian or Asian Irish - any other Asian background; citizenship Lithuania,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Romania,Asian or Asian Irish - any other Asian background; citizenship Romania,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Spain,Asian or Asian Irish - any other Asian background; citizenship Spain,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Other EU27 (2020),Asian or Asian Irish - any other Asian background; citizenship Other EU27 (2020),unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Ukraine,Asian or Asian Irish - any other Asian background; citizenship Ukraine,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Rest of Europe(1),Asian or Asian Irish - any other Asian background; citizenship Rest of Europe(1),unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Africa,Asian or Asian Irish - any other Asian background; citizenship Africa,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|China,Asian or Asian Irish - any other Asian background; citizenship China,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Other Asia(1),Asian or Asian Irish - any other Asian background; citizenship Other Asia(1),unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Australia,Asian or Asian Irish - any other Asian background; citizenship Australia,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|United States of America (the),Asian or Asian Irish - any other Asian background; citizenship United States of America (the),unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Brazil,Asian or Asian Irish - any other Asian background; citizenship Brazil,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Other America(1),Asian or Asian Irish - any other Asian background; citizenship Other America(1),unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Other countries,Asian or Asian Irish - any other Asian background; citizenship Other countries,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Multiple/Dual citizenship,Asian or Asian Irish - any other Asian background; citizenship Multiple/Dual citizenship,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|No citizenship,Asian or Asian Irish - any other Asian background; citizenship No citizenship,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Asian or Asian Irish - any other Asian background|Citizenship not stated,Asian or Asian Irish - any other Asian background; citizenship Citizenship not stated,unk.asian_unspecified,1.0,self_id,low,rule 7
+IE|Roma|Ireland,Roma; citizenship Ireland,eeu.roma,1.0,self_id,high,census category
+IE|Roma|United Kingdom of Great Britain and Northern Ireland (the),Roma; citizenship United Kingdom of Great Britain and Northern Ireland (the),eeu.roma,1.0,self_id,high,census category
+IE|Roma|Poland,Roma; citizenship Poland,eeu.roma,1.0,self_id,high,census category
+IE|Roma|India,Roma; citizenship India,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Croatia,Roma; citizenship Croatia,eeu.roma,1.0,self_id,high,census category
+IE|Roma|France,Roma; citizenship France,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Germany,Roma; citizenship Germany,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Italy,Roma; citizenship Italy,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Latvia,Roma; citizenship Latvia,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Lithuania,Roma; citizenship Lithuania,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Romania,Roma; citizenship Romania,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Spain,Roma; citizenship Spain,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Other EU27 (2020),Roma; citizenship Other EU27 (2020),eeu.roma,1.0,self_id,high,census category
+IE|Roma|Ukraine,Roma; citizenship Ukraine,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Rest of Europe(1),Roma; citizenship Rest of Europe(1),eeu.roma,1.0,self_id,high,census category
+IE|Roma|Africa,Roma; citizenship Africa,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Other Asia(1),Roma; citizenship Other Asia(1),eeu.roma,1.0,self_id,high,census category
+IE|Roma|United States of America (the),Roma; citizenship United States of America (the),eeu.roma,1.0,self_id,high,census category
+IE|Roma|Brazil,Roma; citizenship Brazil,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Other America(1),Roma; citizenship Other America(1),eeu.roma,1.0,self_id,high,census category
+IE|Roma|Other countries,Roma; citizenship Other countries,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Multiple/Dual citizenship,Roma; citizenship Multiple/Dual citizenship,eeu.roma,1.0,self_id,high,census category
+IE|Roma|No citizenship,Roma; citizenship No citizenship,eeu.roma,1.0,self_id,high,census category
+IE|Roma|Citizenship not stated,Roma; citizenship Citizenship not stated,eeu.roma,1.0,self_id,high,census category
+IE|Arab|Ireland,Arab; citizenship Ireland,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|United Kingdom of Great Britain and Northern Ireland (the),Arab; citizenship United Kingdom of Great Britain and Northern Ireland (the),mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Poland,Arab; citizenship Poland,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|India,Arab; citizenship India,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Croatia,Arab; citizenship Croatia,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|France,Arab; citizenship France,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Germany,Arab; citizenship Germany,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Italy,Arab; citizenship Italy,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Latvia,Arab; citizenship Latvia,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Lithuania,Arab; citizenship Lithuania,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Romania,Arab; citizenship Romania,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Spain,Arab; citizenship Spain,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Other EU27 (2020),Arab; citizenship Other EU27 (2020),mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Ukraine,Arab; citizenship Ukraine,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Rest of Europe(1),Arab; citizenship Rest of Europe(1),mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Africa,Arab; citizenship Africa,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|China,Arab; citizenship China,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Other Asia(1),Arab; citizenship Other Asia(1),mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Australia,Arab; citizenship Australia,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|United States of America (the),Arab; citizenship United States of America (the),mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Brazil,Arab; citizenship Brazil,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Other America(1),Arab; citizenship Other America(1),mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Other countries,Arab; citizenship Other countries,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Multiple/Dual citizenship,Arab; citizenship Multiple/Dual citizenship,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|No citizenship,Arab; citizenship No citizenship,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Arab|Citizenship not stated,Arab; citizenship Citizenship not stated,mena.arab_unspecified,1.0,self_id,high,census category
+IE|Other including mixed background|Ireland,Other including mixed background; citizenship Ireland,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|United Kingdom of Great Britain and Northern Ireland (the),Other including mixed background; citizenship United Kingdom of Great Britain and Northern Ireland (the),mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Poland,Other including mixed background; citizenship Poland,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|India,Other including mixed background; citizenship India,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Croatia,Other including mixed background; citizenship Croatia,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|France,Other including mixed background; citizenship France,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Germany,Other including mixed background; citizenship Germany,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Italy,Other including mixed background; citizenship Italy,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Latvia,Other including mixed background; citizenship Latvia,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Lithuania,Other including mixed background; citizenship Lithuania,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Romania,Other including mixed background; citizenship Romania,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Spain,Other including mixed background; citizenship Spain,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Other EU27 (2020),Other including mixed background; citizenship Other EU27 (2020),mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Ukraine,Other including mixed background; citizenship Ukraine,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Rest of Europe(1),Other including mixed background; citizenship Rest of Europe(1),mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Africa,Other including mixed background; citizenship Africa,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|China,Other including mixed background; citizenship China,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Other Asia(1),Other including mixed background; citizenship Other Asia(1),mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Australia,Other including mixed background; citizenship Australia,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|United States of America (the),Other including mixed background; citizenship United States of America (the),mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Brazil,Other including mixed background; citizenship Brazil,mix.pardo_bra,1.0,self_id,low,Brazilian citizens (pardo)
+IE|Other including mixed background|Other America(1),Other including mixed background; citizenship Other America(1),mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Other countries,Other including mixed background; citizenship Other countries,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Multiple/Dual citizenship,Other including mixed background; citizenship Multiple/Dual citizenship,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|No citizenship,Other including mixed background; citizenship No citizenship,mix.unspecified,1.0,self_id,low,rule 7 / R11
+IE|Other including mixed background|Citizenship not stated,Other including mixed background; citizenship Citizenship not stated,mix.unspecified,1.0,self_id,low,rule 7 / R11

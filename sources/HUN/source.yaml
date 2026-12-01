@@ -1,0 +1,30 @@
+tier: 2a
+publisher: "Központi Statisztikai Hivatal (KSH), Hungary"
+title: "Census 2022: 'Az országgyűlési egyéni választókerületek adatai 2022' (constituency data, sheet Személy) and table 1.1.6.2 (ethnicity, national)"
+url: "https://nepszamlalas2022.ksh.hu/eredmenyek/vegleges-adatok/orszaggyulesi_egyeni_valasztokeruletek_adatai_2022.xlsx"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "KSH terms of use (felhasznalasi-feltetelek): free reuse with source attribution"
+licence_risk: null
+licence_status: ok
+year: 2022
+retrieved: 2026-12-01
+sha256:
+  orszaggyulesi_egyeni_valasztokeruletek_adatai_2022.xlsx: cf9fc6284a51abbd498da06e158a1059efc7592b0e95c5fb2a114b02c77c655a
+  nsz2022-1.1.6-eng.xlsx: 298d45c539570c18ea908b3aed99db26ae588c0563c91c751da18563d1525f86
+  geoBoundaries-HUN-ADM1.geojson: e86109d2cef4473134d0f5742d1d78bfd77879ec2e9d358b84e11679396c0f93
+  geoBoundaries-HUN-ADM2.geojson: de2ad0ca7420131fe0543a6f5ec5383b7e3f0b1f18b0c614cf03e21e114b237e
+unit_level: "county (19 + Budapest), aggregated from 106 parliamentary constituencies; placement inside counties modelled from GREG homelands (D-020)"
+mix_level: "minority distribution from residents aged 18+; all-age national totals"
+boundary_vintage: "geoBoundaries HUN ADM2 districts (OSM 2017) dissolved to counties via geoBoundaries ADM1 (2011)"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Minority counts below national level are published only for residents aged 18+ (constituency table); each nationality's all-age national total is distributed in proportion to its adult counts."
+  - "Hungary allows two nationalities; most minority members also declared Hungarian. Minority members are counted in their minority only, Hungarians are the residual (83.9% vs the published 87.9% who declared Hungarian)."
+  - "Hungarian vs no-answer split of the residual uses the national proportion in every county."
+  - "Non-domestic nationalities (immigrants) are not itemised and fall in the residual."
+  - "Roma (209,909 on the all-questions basis) are undercounted; not rescaled."
+  - "Settlement-level tables exist only in the interactive KSH census database, not fetched."
+stale: false

@@ -1,0 +1,28 @@
+tier: 2a
+publisher: "Główny Urząd Statystyczny (GUS), Poland"
+title: "NSP 2021 final results: 'Przynależność narodowo-etniczna - dane NSP 2021 dla kraju i jednostek podziału terytorialnego' (v2), table 4 (powiats)"
+url: "https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/6536/10/1/1/przynaleznosc_narodowo-etniczna_-_dane_nsp_2021_dla_kraju_i_jednostek_podzialu_terytorialnego_v2.xlsx"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "GUS terms: free reuse of statistical data with attribution (https://stat.gov.pl/copyright)"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  przynaleznosc_narodowo-etniczna_nsp2021_jpt_v2.xlsx: 859f577cd22d4336aa4c08dc31a837a96122457c800fef9904c199fdb9ec7adb
+  geoBoundaries-POL-ADM2.geojson: 3fadc921affc6bac844f0878d42db9325ae69f8d0ee3c0d37accd3c597758f85
+  geoBoundaries-POL-ADM1.geojson: da586386eee14201889d3e766cc90c5ee9e07503ec4ab9c61eda4e1cd31bdfe4
+unit_level: "powiat (380; mean ~100,000 people, ~30 km across)"
+mix_level: null
+boundary_vintage: "geoBoundaries POL ADM2 (OpenStreetMap 2017, ODbL), matched by voivodeship and name; karkonoski = 2017 jeleniogórski"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Two identifications per person allowed; the table counts identifications (Polish + other + not established exceed the population by 974,852). Identifications are scaled to persons per powiat, i.e. dual identities split 1/2 each (Polish 96.6% vs 98.8% who declared Polish)."
+  - "Powiat rows list identities with >= 10 people; the rest of 'Inna niż polska' -> unk.other_unspecified."
+  - "Regional Polish identities (Górale, Kurpie, Kociewiacy, Warmiacy, ...) -> eeu.polish; Silesian and Kashubian keep their own leaves."
+  - "Gmina table (2,477) exists but open gmina polygons lack TERYT codes and repeat names; not used."
+  - "Roma (13,303) undercounted; not rescaled."
+stale: false

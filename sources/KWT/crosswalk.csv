@@ -1,0 +1,10 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Kuwaiti,Kuwaiti nationals,mena.kuwaiti,1.0,citizenship,high,citizens (census 2021)
+GCC (non-Kuwaiti),Other GCC nationals,mena.arab_unspecified,1.0,citizenship,low,GCC countries minus Kuwaitis; aggregate
+Arab countries,Arab nationals,mena.arab_unspecified,1.0,citizenship,low,"aggregate (mostly Egyptian, Syrian, Jordanian/Palestinian, Lebanese); no country split by governorate"
+Asia,Asian nationals,unk.asian_unspecified,1.0,citizenship,low,"aggregate (mostly Indian, Bangladeshi, Filipino, Pakistani, Sri Lankan, Nepali); no country split in the census tables obtained"
+SS Africa,Sub-Saharan African nationals,unk.african_unspecified,1.0,citizenship,low,aggregate
+Europe,European nationals,nwe.european_unspecified,1.0,citizenship,low,aggregate
+North America,North American nationals,edn.unspecified,1.0,citizenship,low,aggregate
+South America,South American nationals,unk.foreign_unspecified,1.0,citizenship,low,aggregate
+Oceania,Oceanian nationals,unk.foreign_unspecified,1.0,citizenship,low,aggregate

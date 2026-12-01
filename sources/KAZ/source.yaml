@@ -1,0 +1,25 @@
+tier: 2a
+publisher: "Bureau of National Statistics, Agency for Strategic Planning and Reforms of the Republic of Kazakhstan"
+title: "National Population Census 2021: 'Численность населения Республики Казахстан по этносам, населенным пунктам и по возрастам', table 2.1 (population of ethnic groups by settlement)"
+url: "https://stat.gov.kz/upload/medialibrary/93d/msehzbw870uc729ejpv5eynfszawxgep/Численность населения Республики Казахстан по этносам, населенным пунктам и по возрастам (1).xlsx"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found (BNS publications; reuse with attribution customary)"
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  kaz_ethnos_settlements_2021.xlsx: 3c1529bd9ad5ec7909ccd3ac783a7018cc1065a8ac49717fd02b06579234df92
+  geoBoundaries-KAZ-ADM1.geojson: 7c319a9d6fed13b987b45d1511abe9de3b02381451783b34ea83e0b51c1ed16a
+unit_level: "region (14 oblasts + Nur-Sultan + Almaty; Shymkent merged into South Kazakhstan), placement inside regions modelled from GREG homelands (D-020). The source has district and settlement detail (not used, see known_problems)."
+mix_level: null
+boundary_vintage: "geoBoundaries KAZ ADM1 (OpenStreetMap/Wambacher 2017, ODbL 1.0): pre-2018 regions; census-date (2021) regions map onto them exactly once Shymkent is merged"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "District (raion) counts exist in the same table, but the only open district polygons (geoBoundaries ADM2, OSM 2017) predate the 2018-2021 district reforms and omit several city administrations; matching was not attempted. Districts average >100 km across, so region + GREG placement loses some detail (e.g. Uzbek-majority districts of Turkestan oblast)."
+  - "45 named ethnic groups; 'other nationalities' (62,604) and 'not stated' (24,806) are residual leaves."
+  - "Turks -> Meskhetian Turks (historical deportees; medium confidence)."
+stale: false

@@ -1,0 +1,26 @@
+tier: 2a
+publisher: "Štatistický úrad Slovenskej republiky (Statistical Office of the Slovak Republic)"
+title: "Sčítanie obyvateľov, domov a bytov 2021: Obyvateľstvo podľa národnosti / Population by ethnicity (LAU2), census GIS portal feature service Obyvatelia_Population, layer 34"
+url: "https://gis.scitanie.sk/server/rest/services/Hosted/Obyvatelia_Population/FeatureServer/34"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found on the GIS portal (Statistical Office publications; reuse with attribution customary)"
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  eth_lau2_0.geojson: 273d056d40a58d54d9cde6624c64837394f043f6ce80f440e5d4fcdd9d0b67c1
+  eth_lau2_2000.geojson: 11721c1b2c1985bcbc7ddcc6d3cc200b8f7f436c19adb623e3e04729ad024053
+  narodnost_materinsky_jazyk_SK.xlsx: 5c53c3b52c0e43953ab4697a8b7b5c892f3031313018f639815e571a12ad6b48
+unit_level: "municipality / city district (2,927; mean ~1,900 people); rescaled per district (okres, D-014)"
+mix_level: null
+boundary_vintage: "census 2021 geometry from the same feature layer"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Only 10 nationalities are published by municipality; 'Other' is split by its national composition into not identified (92.7%) and other nationalities (7.3%)."
+  - "Second nationality (ďalšia národnosť) not used: first nationality gives one per person."
+  - "Roma (67,179 first nationality) are heavily undercounted; not rescaled."
+stale: false

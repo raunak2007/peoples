@@ -1,0 +1,26 @@
+tier: 2a
+publisher: "Central Statistical Bureau of Latvia (CSB)"
+title: "IRE031 'Population by ethnicity in regions, State cities and municipalities at the beginning of year', 2021 (reference date of the register-based Census 2021)"
+url: "https://data.stat.gov.lv/pxweb/en/OSP_PUB/START__POP__IR__IRE/IRE031/"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "CC BY 4.0 (CSB open data)"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  IRE031_2021.json: df5aa8c731869e2021e9a4c28edcf8e17593a28e9942cacf0d4716252425055b
+  IRE031_meta.json: 9fa26c00a72902a94bf17cb7c02b6ae48e7ef8223a88b8eac91adf8220f245e4
+  geoBoundaries-LVA-ADM1.geojson: 130acd13fcc02e82f8cf04b1000a10b6c36ac2fe5621a079aa8e2e0e3b468274
+unit_level: "State city / municipality (43; mean ~44,000 people, ~40 km across)"
+mix_level: null
+boundary_vintage: "geoBoundaries LVA ADM1 (Geoportal of Latvia 2021, CC BY 4.0); 2021 division (retro-calculated by CSB)"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Ethnicity comes from the population register (recorded in personal records), as in the 2021 census."
+  - "'Other ethnicities, including not selected and not indicated' is one category (3.8%) -> unk.other_unspecified."
+  - "Latgalians are not separated from Latvians."
+stale: false

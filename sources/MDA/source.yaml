@@ -1,0 +1,26 @@
+tier: 2a
+publisher: "Biroul Național de Statistică al Republicii Moldova (NBS)"
+title: "Recensământul Populației și Locuințelor 2024: Caracteristici etno-culturale, annex table 5.6 'Populația după etnie pe orașe (municipii) și sate (comune)'"
+url: "https://statistica.gov.md/files/files/ComPresa/Recensamant/2024/Ro/Anexa_Caracteristici_Etnoculturale_RPL2024.xlsx"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found (NBS publications; reuse with citation customary)"
+licence_risk: unknown
+licence_status: ok
+year: 2024
+retrieved: 2026-12-01
+sha256:
+  Anexa_Caracteristici_Etnoculturale_RPL2024.xlsx: a84bac831db56553107f4721b21e0085e7db81cc97757b364fd68857c8b28a4f
+  geoBoundaries-MDA-ADM1.geojson: 9846ae0b21629c96528a6fc8fb9a4f5de9a29130898c79ba91ee364f38b2bafb
+unit_level: "raion / municipality / ATU Găgăuzia (35 enumerated; mean ~70,000 people)"
+mix_level: null
+boundary_vintage: "geoBoundaries MDA ADM1 (UNHCR/OCHA 2020, CC BY 3.0 IGO); 37 units incl. Transnistria and Bender"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Transnistria (left bank) and Bender were not enumerated; their grid population (~400,000 in 2025) gets the enumerated national mix (modelled, low). Their real composition (roughly one third each Moldovan/Romanian-speaking, Russian, Ukrainian) is not represented."
+  - "Settlement-level counts exist in the table, but no open settlement polygons with CUATM codes were found; raion level used."
+  - "Only 7 named groups by area; 'other' -> unk.other_unspecified."
+  - "Roma (9,356) undercounted; not rescaled."
+stale: false

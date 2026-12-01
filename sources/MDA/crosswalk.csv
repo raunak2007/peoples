@@ -1,0 +1,10 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Moldoveni,Moldovans,eeu.moldovan,1,self_id,high,kept separate from Romanians as self-identified (brief section 5)
+Români,Romanians,eeu.romanian,1,self_id,high,kept separate from Moldovans as self-identified
+Ucraineni,Ukrainians,eeu.ukrainian,1,self_id,high,
+Ruși,Russians,eeu.russian,1,self_id,high,
+Găgăuzi,Gagauz,iac.gagauz,1,self_id,high,
+Bulgari,Bulgarians,eeu.bulgarian,1,self_id,high,
+Romi/Țigani,Roma,eeu.roma,1,self_id,high,"census count (9,356); undercounted; not rescaled"
+Alte etnii,Other ethnicities,unk.other_unspecified,1,self_id,medium,not itemised by raion in table 5.6
+Nu au declarat etnia,Did not declare ethnicity,unk.no_response,1,residual,high,

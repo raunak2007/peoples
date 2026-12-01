@@ -1,0 +1,7 @@
+source_code,source_label,group_id,share,basis,confidence,note
+bumi_malay,Bumiputera: Malay,aun.malay,1.0,official_category,high,
+bumi_other,Bumiputera: other,aun.unspecified,1.0,official_category,low,"Iban, Kadazan-Dusun, Bajau, Bidayuh, Melanau, Murut, Orang Asli and others; detailed groups by district are only in the census PDF reports, not obtained here (rule 8: not split). Wanted leaf: Other Bumiputera, unspecified (Malaysia)"
+chinese,Chinese,eas.han.unspecified,1.0,official_category,high,dialect groups not available by district in the open data
+indian,Indian,sas.indian_unspecified,1.0,official_category,medium,"mostly Tamil, not split without counts (rule 8)"
+other_citizen,Other (Malaysian citizens),unk.other_unspecified,1.0,official_category,low,
+other_noncitizen,Non-citizens,unk.foreign_unspecified,1.0,citizenship,low,"no nationality breakdown by district in the open data (mostly Indonesian, Bangladeshi, Filipino, Nepali, Myanmar)"

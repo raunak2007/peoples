@@ -1,0 +1,15 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Estonian,Estonian,nwe.estonian,1,self_id,high,includes Võro and Seto who answered Estonian
+Russian,Russian,eeu.russian,1,self_id,high,
+Ukrainian,Ukrainian,eeu.ukrainian,1,self_id,high,
+Belarusian,Belarusian,eeu.belarusian,1,self_id,high,
+Finn,Finn,nwe.finnish,1,self_id,high,includes Ingrian Finns
+Latvian,Latvian,eeu.latvian,1,self_id,high,
+German,German,nwe.german_people,1,self_id,high,
+Lithuanian,Lithuanian,eeu.lithuanian,1,self_id,high,
+Tatar,Tatar,tms.tatar.unspecified,1,self_id,high,
+Jew,Jew,mena.jewish_unspecified,1,self_id,high,
+Pole,Pole,eeu.polish,1,self_id,high,
+Armenian,Armenian,iac.armenian_people,1,self_id,high,
+Other ethnic nationalities,Other ethnic nationalities,unk.other_unspecified,1,self_id,medium,not itemised by municipality
+Ethnic nationality unknown,Ethnic nationality unknown,unk.no_response,1,residual,high,

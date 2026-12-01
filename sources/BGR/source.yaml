@@ -1,0 +1,27 @@
+tier: 2a
+publisher: "National Statistical Institute (NSI), Bulgaria"
+title: "Census 2021: Population by ethnic group, statistical regions, districts and municipalities as of 07.09.2021 (Census2021_Ethnocultural characteristics_EN.xlsx, sheet 2)"
+url: "https://www.nsi.bg/en/file/download/b6f1e478976849e217a6370d9d41c379f7c75b8c"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "NSI licence to use statistical information (free reuse with attribution): https://www.nsi.bg/en/pages/license-to-use-statistical-information-produced-and-disseminated-by-the-national-statistical-institute-485"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  Census2021_Ethnocultural_characteristics_EN.xlsx: 1aa87b451960b66a90f815d3d5681ec902c66e949502ebe18c385f7c21cd93b8
+  geoBoundaries-BGR-ADM2.geojson: 2b7d8eae4b790c0d70bab1ecbcd38cb8496b211f2b5b357155ab327d684feeae
+  geoBoundaries-BGR-ADM1.geojson: 1389b262e316a9d90e3810d9e7304589b7a869a499c258bfd691f622167174f8
+unit_level: "municipality (265; 264 units after merging Sarnitsa into Velingrad; mean ~25,000 people, ~20 km across); rescaled per district (D-014)"
+mix_level: null
+boundary_vintage: "geoBoundaries BGR ADM2 (Wikimedia 2019, public domain); pre-2015 Velingrad polygon"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Only Bulgarian, Turkish, Roma and Other are published by municipality; 'Other' (79,006: Pomaks, Russians, Bulgarian-Mohammedans, Armenians, ...) is itemised only nationally -> unk.other_unspecified."
+  - "'Unknown' (467,678; 7.2%) are people added from administrative registers -> unk.no_response."
+  - "Roma (266,720; 4.4% of respondents) are undercounted; not rescaled."
+  - "Sarnitsa (split from Velingrad in 2015) has no polygon in the boundary file and is merged into Velingrad."
+stale: false

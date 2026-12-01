@@ -1,0 +1,25 @@
+tier: 2a
+publisher: "Statistics Estonia (Statistikaamet)"
+title: "Population and Housing Census 2021, RL21429 'Population by ethnic nationality, sex, age group and place of residence (administrative unit), 31 December 2021'"
+url: "https://andmed.stat.ee/en/stat/rahvaloendus__rel2021__rahvastiku-demograafilised-ja-etno-kultuurilised-naitajad__rahvus-emakeel/RL21429"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "CC BY 4.0 (Statistics Estonia open data)"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  RL21429_total.json: c69593ba98993cf9be9f600c5a96be93886f6313a99fb8bff0a9217b383a753b
+  RL21429_meta.json: ac647a3dd607bbfc4850e19c90945e4f5d526d9527d74c2b12cd68a6016c2dd3
+  omavalitsus_shp.zip: 5763714a6c7ead7146074f7741581bd78e2c311567ba1a172de98be30739d32f
+unit_level: "municipality (79; mean ~17,000 people)"
+mix_level: null
+boundary_vintage: "Maa-amet EHAK municipalities, export 2024-12-01 (https://geoportaal.maaamet.ee/docs/haldus_asustus/omavalitsus_shp.zip); 4 EHAK codes renumbered since 2021 mapped explicitly"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Register-based census; group cells differ from published municipal totals by up to 8 people (disclosure control); the sum of groups is used."
+  - "Only 12 named groups by municipality; 'other' (26,247) -> unk.other_unspecified."
+stale: false

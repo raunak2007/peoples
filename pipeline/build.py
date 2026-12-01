@@ -190,6 +190,7 @@ def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, 
         extra["basis"] = "modelled"; extra["confidence"] = "low"; extra["source_id"] = "national_mix"; extra["year"] = None
         extra["unit_id"] = [("_rest" if l == rest_label else ut.loc[ut.label == l, "unit_id"].iloc[0]) for l in extra["label"]]
         info["units_given_national_mix"] = len(need)
+        info["_need_labels"] = [int(l) for l in need]
         info["pop_given_national_mix"] = float(sum(gpop[l] for l in need))
         c = pd.concat([c, extra], ignore_index=True)
     c = c[c["count"] > 0]
@@ -205,12 +206,13 @@ def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, 
     return c, units, info, lab
 
 
-def fill_rest_with_model(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.Cells) -> tuple[pd.DataFrame, np.ndarray]:
-    """Populated cells no source unit covers (e.g. territory a census did not count) get the
-    Tier 4 model's local composition instead of the national mix."""
+def fill_rest_with_model(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.Cells, need: list[int]) -> tuple[pd.DataFrame, np.ndarray]:
+    """Populated cells that no source unit counts (territory a census did not cover, or units
+    published without counts) get the Tier 4 model's local composition instead of the national mix."""
     from .model_tier4 import model_country
-    rest_label = int(c.loc[c.unit_id == "_rest", "label"].iloc[0]) if (c.unit_id == "_rest").any() else int(lab.max())
-    mask = lab == rest_label
+    need = np.array(sorted(set(need)), dtype=np.int64)
+    mask = np.isin(lab, need)
+    c = c[~c["label"].isin(need)]
     m = model_country(iso3)
     mlab = m.labels[mask].astype(np.int64)
     rest_pop = np.bincount(mlab, weights=cells.pop[mask].astype(np.float64), minlength=len(m.label_units) + 1)
@@ -225,7 +227,7 @@ def fill_rest_with_model(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.C
     mc["unit_id"] = "_rest_" + mc["unit_id"]
     new_lab = lab.copy()
     new_lab[mask] = (base + mlab).astype(new_lab.dtype)
-    c = pd.concat([c[c.unit_id != "_rest"], mc[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year", "label"]]],
+    c = pd.concat([c, mc[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year", "label"]]],
                   ignore_index=True)
     return c, new_lab
 
@@ -293,9 +295,10 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
     lab, ut, info = label_units(iso3, res, cells)
     c, units, rinfo, lab = rescale(iso3, counts, lab, ut, cells)
     info.update(rinfo)
-    if res.labels is None and rinfo.get("rest_pop", 0) > 0.002 * rinfo["grid_pop"]:
-        c, lab = fill_rest_with_model(iso3, c, lab, cells)
-        info["rest_filled_by"] = "tier4_model"
+    need = info.pop("_need_labels", [])
+    if res.labels is None and rinfo.get("pop_given_national_mix", 0) > 0.002 * rinfo["grid_pop"]:
+        c, lab = fill_rest_with_model(iso3, c, lab, cells, need)
+        info["national_mix_filled_by"] = "tier4_model"
     dots = sample(iso3, c, lab, cells, leaves)
     info["n_dots"] = int(len(dots))
     info["seconds"] = round(time.time() - t0, 1)

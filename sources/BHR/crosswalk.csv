@@ -1,0 +1,9 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Bahraini,Bahraini,mena.bahraini,1.0,citizenship,high,citizens; includes naturalised citizens
+Gulf Co-operative Countries,GCC nationals,mena.arab_unspecified,1.0,citizenship,low,aggregate of six countries; no split published
+Other Arabs,Other Arab nationals,mena.arab_unspecified,1.0,citizenship,low,aggregate; no country split published
+Asian,Asian nationals,unk.asian_unspecified,1.0,citizenship,low,"aggregate (mostly Indian, Bangladeshi, Pakistani, Filipino and Nepali workers); no country split in the census open data, so not converted with origin_mix"
+African,African nationals,unk.african_unspecified,1.0,citizenship,low,aggregate
+European,European nationals,nwe.european_unspecified,1.0,citizenship,low,aggregate
+North American,North American nationals,edn.unspecified,1.0,citizenship,low,aggregate
+Others,Other nationals,unk.other_unspecified,1.0,citizenship,low,

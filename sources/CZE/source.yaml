@@ -1,0 +1,26 @@
+tier: 2a
+publisher: "Český statistický úřad (ČSÚ)"
+title: "Sčítání lidu, domů a bytů 2021 — otevřená data: sldb2021_narodnost.csv (usual residents by nationality, all territorial levels)"
+url: "https://csu.gov.cz/docs/107508/8c121222-8d78-85ed-95d8-dc86246c5ba0/sldb2021_narodnost.csv?version=1.0"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "ČSÚ open data, free reuse with attribution (CC BY 4.0 per the ČSÚ open-data terms)"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-01
+sha256:
+  sldb2021_narodnost.csv: 654e4a0508de116bdca6eefa890b8853d253be5627b7106eaa81b61e20869ad3
+  cuzk_shp_stat_1.zip: fb73cdd0db5af219e62125e0069433c954f15ee72203eff7f6d8097a3239ad6b
+unit_level: "municipality (obec, 6,254; mean ~1,700 people, ~13 km²); rescaled per district (okres, D-014)"
+mix_level: null
+boundary_vintage: "ČÚZK RÚIAN state extract OBCE_P (current, downloaded 2026-12-01; https://services.cuzk.cz/shp/stat/epsg-5514/1.zip), matched on municipality code; 4 municipalities created after 2021 are not used (their area goes to neighbours)"
+sample_fraction: null
+category_basis: [self_id, residual]
+known_problems:
+  - "Nationality was voluntary and up to two could be given; the open data give total answers per nationality ('celkem') but neither non-response nor the number of dual answers. Not stated = population minus answers, so dual answers are counted once for each nationality and reduce 'not stated' (27.6% here; ČSÚ's own non-response is somewhat higher)."
+  - "4 small municipalities where answers exceed population: answers scaled down to the population."
+  - "Moravian and Silesian kept as reported self-identifications."
+  - "Roma (21,691 answers) are heavily undercounted; not rescaled."
+stale: false

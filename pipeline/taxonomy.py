@@ -132,6 +132,9 @@ def validate_crosswalk(path: Path, tax: Taxonomy) -> list[str]:
         shares: dict[str, float] = defaultdict(float)
         for i, row in enumerate(reader, start=2):
             where = f"{path.name}:{i}"
+            if None in row or any(v is None for v in row.values()):
+                errors.append(f"{where}: wrong number of fields (quote labels that contain commas)")
+                continue
             gid = row["group_id"]
             if gid not in tax.nodes:
                 errors.append(f"{where}: unknown group_id {gid!r}")

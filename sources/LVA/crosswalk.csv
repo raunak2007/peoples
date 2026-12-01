@@ -1,0 +1,11 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Latvians,Latvians,eeu.latvian,1,self_id,high,includes Latgalians (not separated in the register)
+Belarusians,Belarusians,eeu.belarusian,1,self_id,high,
+Roma,Roma,eeu.roma,1,self_id,high,register count; undercounted
+Jews,Jews,mena.jewish_unspecified,1,self_id,high,
+Estonians,Estonians,nwe.estonian,1,self_id,high,
+Russians,Russians,eeu.russian,1,self_id,high,
+Lithuanians,Lithuanians,eeu.lithuanian,1,self_id,high,
+Poles,Poles,eeu.polish,1,self_id,high,
+Ukrainians,Ukrainians,eeu.ukrainian,1,self_id,high,
+"Other ethnicities, including not selected and not indicated ethnicity","Other ethnicities, incl. not selected and not indicated",unk.other_unspecified,1,residual,medium,one combined category in the table
