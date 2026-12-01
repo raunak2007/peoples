@@ -220,5 +220,17 @@ design.
 ## D-030 DHS account created (2026-12-01)
 
 Registered at dhsprogram.com as Theo Jaffee, independent researcher, under D-028. The password
-is in the session scratchpad (`credentials.txt`), for the owner to change. The project request
-(step 2: description, countries, GPS datasets) waits for the owner to approve its wording.
+is in the session scratchpad (`credentials.txt`), for the owner to change.
+
+The owner approved the wording, and the project request was then submitted as DHS project 251087,
+"World Ethnicity Dot Map". It asks for survey and GPS datasets for 24 countries: Benin, Burkina Faso,
+Cameroon, Central African Republic, Chad, Congo (survey only), DR Congo, Côte d'Ivoire, Gabon,
+Gambia, Ghana, Guinea, Kenya, Liberia, Malawi, Mali, Mozambique, Namibia, Niger, Nigeria, Senegal,
+Sierra Leone, Togo and Zambia. The DHS conditions of use were accepted; the GPS justification says
+coordinates are used only to assign clusters to regions and are never published. Status: pending
+DHS review.
+
+IPUMS International: registered and email-verified on 2026-12-01, with the approved research
+description. The institution is IPUMS's standard "Personal/Non-Professional Use" entry, and the title
+is "Independent researcher". Status: pending IPUMS approval. The description asks IPUMS whether
+a public web map of aggregated, randomly placed dots is permitted.

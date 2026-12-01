@@ -47,7 +47,7 @@ By tier: 1 = 9.5%, 2 = 27.0%, 3 = 27.0%, 4 = 36.5%.
 These are unchanged from milestone 0 unless noted; defaults are in use.
 
 1. ~~Licence~~: **decided: non-commercial**, CC BY-NC-SA 4.0 for the data (D-027). GREG and the national sources that state no licence still need confirmation before release.
-2. ~~IPUMS registration~~: **approved** (D-028). Registrations for IPUMS International and DHS need the owner's details. IPUMS would upgrade Indonesia, the Philippines, Vietnam (district), Ethiopia (woreda) and Uganda; DHS would upgrade Nigeria and other modelled African countries.
+2. ~~IPUMS registration~~: **done** (D-028, D-030). The DHS project request (24 African countries, survey + GPS) and the IPUMS International registration are submitted and **pending review**. When they are approved: download, aggregate to regions and build adapters. IPUMS would upgrade Indonesia, the Philippines, Vietnam (district), Ethiopia (woreda) and Uganda; DHS would upgrade Nigeria and other modelled African countries.
 3. **China provincial yearbooks** (print purchase), for county-level placement instead of province plus homelands.
 4. **Approve L1/L2/contested placements and the palette.** The taxonomy agents raised further cases: Haratin, Dogon, Siddi, Parsis, Mennonites, Pacific mixed peoples, eastern Brazil's peoples.
 5. **Russia "not stated" (11%):** shown as Unknown (default).
