@@ -213,7 +213,7 @@ function siteFilter() {
   const leaves = meta.nodes.filter(n => !(kids.get(n.g)?.length));
   const on = leaves.filter(n => visible[n.g]).map(n => n.g);
   if (on.length === leaves.length) return null;
-  if (!on.length) return ["==", 1, 0];
+  if (!on.length) return ["==", ["get", "g"], -1];      // matches no dot
   return ["match", ["get", "g"], on, true, false];
 }
 function siteAddDots() {
@@ -530,9 +530,14 @@ async function main() {
   if (SITE) {
     const protocol = new pmtiles.Protocol();
     maplibregl.addProtocol("pmtiles", protocol.tile);
-    map = new maplibregl.Map({ container: "map", style: STYLE(), center: [30, 22], zoom, minZoom: 0.5, maxZoom: 17, renderWorldCopies: false,
-      attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, coarse ? 1.5 : 2), fadeDuration: 0 });
+    map = new maplibregl.Map({ container: "map", style: STYLE(), center: [30, 22], zoom, minZoom: -1, maxZoom: 17, renderWorldCopies: true,
+      attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, 3), fadeDuration: 0 });
     map.dragRotate.disable(); map.touchZoomRotate.disableRotation();
+    // Start with the whole inhabited world in the space the menu leaves free.
+    const wide = innerWidth >= 700;
+    // Phones in portrait fit the width (Americas to Asia) and centre on the inhabited latitudes.
+    map.fitBounds(wide ? [[-170, -50], [180, 70]] : [[-150, -40], [165, 62]], { padding: { left: wide ? 370 : 4, right: 4, top: wide ? 8 : 50, bottom: wide ? 8 : 60 }, animate: false });
+    startZoom = zoom = map.getZoom();
     map.on("style.load", siteAddDots);
     map.on("zoom", () => onView({ viewState: { zoom: map.getZoom() } }));
     if (!coarse) {
@@ -550,7 +555,9 @@ async function main() {
     meta = await (await fetch("meta.json")).json();
     buildTree(); setPalette(); renderLegend(); setupLegend();
     siteAddDots();
-    $("status").textContent = `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
+    $("status").textContent = innerWidth < 700
+      ? `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people`
+      : `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
     loadedOnce = true;
     return;
   }
@@ -598,7 +605,17 @@ const retheme = () => {
   if (SITE && map) { map.setStyle(STYLE()); return; }   // style.load adds the dot layers again
   redraw();
 };
-$("light").addEventListener("change", e => { document.documentElement.classList.toggle("light", e.target.checked); retheme(); });
+// Light or dark follows the device until the viewer picks one in Settings.
+let themeChoice = null;
+const lightQ = matchMedia("(prefers-color-scheme: light)");
+function applyTheme() {
+  const light = themeChoice ?? lightQ.matches;
+  document.documentElement.classList.toggle("light", light);
+  $("light").checked = light;
+}
+applyTheme();
+lightQ.addEventListener("change", () => { if (themeChoice === null) { applyTheme(); retheme(); } });
+$("light").addEventListener("change", e => { themeChoice = e.target.checked; applyTheme(); retheme(); });
 main().catch(e => { $("status").textContent = "Could not load the map data: " + e.message; });
 </script>
 
