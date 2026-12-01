@@ -49,8 +49,9 @@ def load_cells(iso3: str, refresh: bool = False) -> Cells:
             z = np.load(cache)
             return Cells(z["idx"], z["pop"], shape, transform)
         idx_parts, pop_parts = [], []
-        for r0 in range(0, ds.height, BLOCK_ROWS):
-            h = min(BLOCK_ROWS, ds.height - r0)
+        rows = max(32, min(BLOCK_ROWS, 40_000_000 // max(ds.width, 1)))  # wide grids (USA, RUS) read in thin strips
+        for r0 in range(0, ds.height, rows):
+            h = min(rows, ds.height - r0)
             a = ds.read(1, window=Window(0, r0, ds.width, h))
             m = (a > 0) & np.isfinite(a)
             if nodata is not None:

@@ -66,9 +66,17 @@ Details and choices:
    races, and people who wrote no origin in 2020 may differ from those who did. Connecticut's 2020-2024
    ACS uses planning regions; tracts are matched on the unchanged tract code.
 8. **Sub-person rows.** The allocation produces about 70 M (tract, group) rows, most under one person.
-   Rows under one person are randomly rounded to 0 or 1 person (seeded by tract and group, unbiased),
-   leaving about 8 M rows. The pipeline's own rounding to dots is equally unbiased.
-9. **Memory.** States are allocated one at a time (peak about 3.5 GB in the adapter).
+   Rows under 5 people are randomly rounded to 0 or 5 (seeded by tract and group, unbiased), leaving
+   4.5 M rows. A dot is 100 people and the pipeline's own rounding to dots is equally unbiased.
+9. **Memory.** States are allocated one at a time (peak about 3.5 GB in the adapter). The generic
+   polygon path of the pipeline could not run for the US: the WorldPop grid is 430,706 columns wide
+   (the Aleutians cross 180°) with 212 M populated cells, so `load_cells` (2,048 full-width rows at a
+   time, 3.5 GB per read) and `fill_unlabelled` (x/y of every cell) were OOM-killed twice. The adapter
+   therefore labels the cells itself (`label_cells`: same rules — tract containing the cell centre,
+   nearest labelled cell within 5 km, cell-less tracts merged into the unit at their representative
+   point — but in 256-row blocks split into column clusters) and returns `labels`/`label_units`.
+   `data/interim/USA/cells.npz` (the pipeline's own cache format) was written once by a reader using
+   256-row blocks. Build peak RSS was still 12.2 GB (dot sampling over 212 M cells): run it alone.
 10. **Rescaling.** rescale_group = county (D-014). Tracts are about 3,900 people.
 
 ## Crosswalk
@@ -94,6 +102,42 @@ Leaves I would want (not added; existing leaves used meanwhile):
   Siletz, Colorado River Indian Tribes). Omaha, Nez Perce, Pawnee, Ponca and Wampanoag are listed as
   alt names of ind.other_north_american, so they were left there on purpose.
 
-## Results
+## Results (build 2026-12-01)
 
-See the end of this file (filled after the build).
+3,463,984 dots; grid 346.4 M (2025) vs census 331.4 M (2020). Unlabelled grid population 26,647,
+of which 74 stayed unlabelled (national mix); 116 tracts own no populated cell and were merged into a
+neighbour. Rescale ratio by county p5/p50/p95 = 0.77 / 0.96 / 1.12. 392 leaves used.
+
+National shares on the map vs the 2020 census (DDHC-A national; "alone" = single group, AOIC = alone
+or in any combination):
+
+| Leaf | Map | Census | Note |
+|---|---|---|---|
+| mix.mestizo_mex | 11.11% | 10.82% (Mexican origin) | +0.3 pp: 2025 grid grew faster in Hispanic counties |
+| mix.puerto_rican | 1.70% | 1.69% | |
+| edn.blanco_cub (Cuban) | 0.72% | 0.68% | |
+| mix.mestizo_slv / mix.mestizo_dom / mix.ladino_gtm | 0.71 / 0.64 / 0.50% | 0.71 / 0.66 / 0.50% | |
+| afd.african_american | 7.11% | 6.67% alone, 7.41% AOIC | multiracial shares added |
+| afd.unspecified (Black, no write-in) | 4.34% | 4.32% | |
+| nwe.english | 12.60% | 7.70% alone, 14.04% AOIC | see below |
+| nwe.german_people | 11.02% | 4.66% alone, 13.57% AOIC | see below |
+| nwe.irish | 8.79% | 3.29% alone, 11.65% AOIC | see below |
+| seu.italian_people | 4.22% | 2.00% alone, 5.07% AOIC | see below |
+| eeu.polish | 2.00% | 0.81% alone, 2.59% AOIC | see below |
+| edn.white_usa | 6.08% | (no census figure) | White no write-in not moved by ACS, plus "Other White, specified" |
+| edn.american | 1.68% | (ACS only) | |
+| sas.indian_unspecified | 1.45% | 1.33% alone | multiracial shares |
+| eas.han.unspecified | 1.44% | 1.25% alone, 1.57% AOIC | multiracial shares, plus Singaporean |
+| aun.filipino_unspecified | 1.19% | 0.93% alone, 1.34% AOIC | multiracial shares |
+| ind.navajo | 0.11% | 0.10% alone | |
+| aun.native_hawaiian | 0.11% | 0.06% alone, 0.21% AOIC | multiracial shares |
+
+Differences over 1 pp are all European groups. They are expected: the census "alone" count excludes
+the 43.7 M White people who wrote two or more origins (German and Irish…) and multiracial people, and
+the 51.8 M White people who wrote no origin are split by ACS ancestry. Every European leaf falls
+between its census "alone" and "alone or in any combination" share. The map's figures are
+1/k-weighted persons, not response totals.
+
+L1 shares: Northern and Western European 41.0%, Mestizo and mixed 17.9%, African diaspora 12.1%,
+European-descended new nations 9.0%, Southern European 5.2%, Eastern European 4.1%, East Asian 2.3%,
+Indo-Aryan South Asian 1.9%, Indigenous American 1.8%, Austronesian 1.5%, unknown 0.9%.

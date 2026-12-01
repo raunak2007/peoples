@@ -68,7 +68,13 @@ def build_all(isos: list[str], jobs: int, model_only: bool, skip_existing: bool)
 
 
 def tiles(isos: list[str], jobs: int) -> None:
+    """Tile countries whose dots are newer than their tiles, then join all country tiles."""
     from .tile import join, tile_country
+    def stale(i: str) -> bool:
+        t = TILES / "countries" / f"{i}.pmtiles"
+        return not t.exists() or t.stat().st_mtime < (DOTS / f"{i}.parquet").stat().st_mtime
+    isos = sorted((i for i in isos if stale(i)), key=lambda i: -(DOTS / f"{i}.parquet").stat().st_size)
+    print(f"tiling {len(isos)} countries", flush=True)
     with ProcessPoolExecutor(jobs) as ex:
         for iso, f in zip(isos, ex.map(tile_country, isos)):
             print(f, flush=True)
