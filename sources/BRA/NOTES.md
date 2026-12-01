@@ -65,7 +65,7 @@ corrected by hand. Corrections:
 - The 11 merged etnia leaves (Tapeba … Xukuru-Kariri) map directly.
 - Kulina Pano and Mura Pirahã → other (they are not Madija or Mura).
 
-About 280 etnias have no leaf. They are pooled in `ind.other_amazonian` (about 0.19M people, 11% of
+About 280 etnias have no leaf. They are pooled in `ind.other_amazonian` (0.21M people on the 2025 grid, 11% of
 indigenous persons, after the 11 leaves below were added). Taxonomy L2 "Amazonian" already holds the Northeastern Brazilian peoples
 (Potiguara, Pankararu and others).
 
@@ -85,7 +85,7 @@ See "Build result" below.
 
 ## Build result (2026-12-01)
 
-- 2,123,597 dots. The grid holds 211.5M people against 203.1M in the 2022 census.
+- 2,123,566 dots (rebuilt with the merged leaves). The grid holds 211.5M people against 203.1M in the 2022 census.
 - 468,099 units. All sectors with residents have a polygon. 9,350 sectors are too small to own a
   populated 100 m cell and were merged into a neighbour.
 - 372,290 sectors differ from the grid by more than 15%. That is expected for sectors averaging about

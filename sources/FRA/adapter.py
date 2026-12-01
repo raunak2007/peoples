@@ -225,22 +225,24 @@ def counts_and_units():
         raise ValueError(f"crosswalk.csv lacks {sorted(missing)}; run `python3 sources/FRA/adapter.py crosswalk`")
     xw = xw[["source_code", "group_id", "share", "basis", "confidence"]]
     long["DEP"] = long.IRIS.map(iris.set_index("IRIS").DEP)
-    parts = []
+    # Rows under TINY people (0.3% of the population in ~15M of ~18M rows) are pooled per EPCI and
+    # group and given to the EPCI's IRIS with the most immigrants: group totals stay exact.
+    epci = iris.set_index("IRIS").EPCI
+    anchor = iris.sort_values("P22_POP_IMM").groupby("EPCI").IRIS.last()
+    big, small = [], []
     for _, part in long.groupby("DEP"):   # by département, to bound memory
         m = part.merge(xw, on="source_code")
         m["count"] = m.n * m.share
-        parts.append(m.groupby(["IRIS", "group_id"], as_index=False).agg(
+        m = m.groupby(["IRIS", "group_id"], as_index=False).agg(
+            count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
+        sm = m["count"] < TINY
+        big.append(m[~sm])
+        small.append(m[sm].assign(EPCI=lambda d: d.IRIS.map(epci)).groupby(["EPCI", "group_id"], as_index=False).agg(
             count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first")))
-    counts = pd.concat(parts, ignore_index=True)
-    # Rows under TINY people (0.3% of the population in ~15M of ~18M rows) are pooled per EPCI and
-    # group and given to the EPCI's IRIS with the most immigrants: group totals stay exact.
-    small = counts["count"] < TINY
-    anchor = iris.sort_values("P22_POP_IMM").groupby("EPCI").IRIS.last()
-    sm = counts[small].assign(EPCI=lambda d: d.IRIS.map(iris.set_index("IRIS").EPCI))
-    sm = sm.groupby(["EPCI", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
-                                                              confidence=("confidence", "first"))
+    sm = pd.concat(small, ignore_index=True).groupby(["EPCI", "group_id"], as_index=False).agg(
+        count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
     sm["IRIS"] = sm.EPCI.map(anchor)
-    counts = pd.concat([counts[~small], sm.drop(columns="EPCI")], ignore_index=True)
+    counts = pd.concat(big + [sm.drop(columns="EPCI")], ignore_index=True)
     counts = counts.groupby(["IRIS", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
                                                                        confidence=("confidence", "first"))
     pooled = float(sm["count"].sum())

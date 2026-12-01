@@ -67,7 +67,7 @@ See "Build result" below.
 
 ## Build result (2026-12-01)
 
-- 530,923 dots. The grid holds 53.09M people against 48.26M in the adjusted 2018 figures (+10%).
+- 530,917 dots (rebuilt with the merged leaves). The grid holds 53.09M people against 48.26M in the adjusted 2018 figures (+10%).
 - 292 of 1,121 municipalities differ from the grid by more than 15%, mostly fast-growing urban and
   border municipalities. still_unlabelled_pop is 135 people.
 - National shares after scaling to the 2025 grid, against the adjusted source:

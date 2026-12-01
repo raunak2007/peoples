@@ -1,0 +1,27 @@
+source_code,source_label,group_id,share,basis,confidence,note
+CIP|阿美族,Amis (阿美族),aun.amis,1.0,official_category,high,household-register indigenous status and people (self-declared)
+CIP|泰雅族,Atayal (泰雅族),aun.atayal,1.0,official_category,high,
+CIP|排灣族,Paiwan (排灣族),aun.paiwan,1.0,official_category,high,
+CIP|布農族,Bunun (布農族),aun.bunun,1.0,official_category,high,
+CIP|魯凱族,Rukai (魯凱族),aun.rukai,1.0,official_category,high,
+CIP|卑南族,Puyuma (卑南族),aun.puyuma,1.0,official_category,high,
+CIP|鄒族,Tsou (鄒族),aun.tsou,1.0,official_category,high,
+CIP|賽夏族,Saisiyat (賽夏族),aun.saisiyat,1.0,official_category,high,
+CIP|雅美族,Tao/Yami (雅美族),aun.tao,1.0,official_category,high,
+CIP|邵族,Thao (邵族),aun.other_formosan,1.0,official_category,high,Thao has no own leaf (about 900 people); would want aun.thao
+CIP|噶瑪蘭族,Kavalan (噶瑪蘭族),aun.kavalan,1.0,official_category,high,
+CIP|太魯閣族,Truku (太魯閣族),aun.truku,1.0,official_category,high,
+CIP|撒奇萊雅族,Sakizaya (撒奇萊雅族),aun.sakizaya,1.0,official_category,high,
+CIP|賽德克族,Seediq (賽德克族),aun.seediq,1.0,official_category,high,
+CIP|拉阿魯哇族,Hla'alua (拉阿魯哇族),aun.other_formosan,1.0,official_category,high,no own leaf (about 450 people)
+CIP|卡那卡那富族,Kanakanavu (卡那卡那富族),aun.other_formosan,1.0,official_category,high,no own leaf (about 400 people)
+CIP|尚未申報,Indigenous status with no people declared (尚未申報),aun.formosan_unspecified,1.0,official_category,high,excludes Pingpu (counted separately below)
+CIP|平埔原住民,Pingpu indigenous (平埔原住民; registered from 2025),aun.other_formosan,1.0,official_category,high,Pingpu peoples (Siraya and others) are listed under Other Taiwanese Indigenous
+RIS|residual,Household-registered population not of indigenous status,eas.han.unspecified,1.0,residual,medium,"Han majority as residual; Hoklo, Hakka and Mainlander are not counted by unit (Hakka Affairs Council estimates are national only), so not split (rule 8); includes naturalised citizens"
+MOL|印尼,Migrant workers: Indonesia,aun.indonesian_unspecified,1.0,citizenship,low,origin:IDN; county counts spread over townships by registered population; group_id is the fallback leaf when no origin build exists
+MOL|馬來西亞,Migrant workers: Malaysia,aun.malay,1.0,citizenship,low,origin:MYS; county counts spread over townships by registered population
+MOL|菲律賓,Migrant workers: Philippines,aun.filipino_unspecified,1.0,citizenship,low,origin:PHL; county counts spread over townships by registered population
+MOL|泰國,Migrant workers: Thailand,msea.thai,1.0,citizenship,low,origin:THA; county counts spread over townships by registered population
+MOL|越南,Migrant workers: Vietnam,msea.viet,1.0,citizenship,low,origin:VNM; county counts spread over townships by registered population
+MOL|蒙古,Migrant workers: Mongolia,tms.mongol.khalkh,1.0,citizenship,low,origin:MNG; county counts spread over townships by registered population
+MOL|其他,Migrant workers: other,unk.foreign_unspecified,1.0,citizenship,low,

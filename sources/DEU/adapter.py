@@ -37,6 +37,8 @@ SOURCE_ID = "DEU"
 YEAR = 2022
 MAJORITY = "nwe.german_people"
 SMALL = 50
+REST_MIN = 0.001
+TINY = 0.1
 
 NAMED = {"Bosn_u_Herzegowina": "BIH", "Griechenland": "GRC", "Italien": "ITA", "Kasachstan": "KAZ",
          "Kroatien": "HRV", "Niederlande": "NLD", "Oesterreich": "AUT", "Polen": "POL", "Rumaenien": "ROU",
@@ -111,6 +113,11 @@ def remainder_mix(group: str) -> tuple[dict[str, float], str]:
             out[g] = out.get(g, 0) + v / tot * s
     if unknown:
         out["unk.foreign_unspecified"] = out.get("unk.foreign_unspecified", 0) + unknown / tot
+    # Combined mixes of ~100 origins have ~1,000 groups; groups under REST_MIN of the remainder are
+    # dropped and the rest renormalised (as pipeline.origin does per origin).
+    out = {g: v for g, v in out.items() if v >= REST_MIN}
+    tot2 = sum(out.values())
+    out = {g: v / tot2 for g, v in out.items()}
     top = sorted(w.items(), key=lambda x: -x[1])[:6]
     return out, "Eurostat migr_pop1ctz DE 2022 split: " + ", ".join(f"{k} {v/tot:.2f}" for k, v in top)
 
@@ -183,15 +190,28 @@ def counts_and_units():
     # Cells with nothing at all: German
     share[share.sum(axis=1) == 0, cats.index("DE|Deutschland")] = 1.0
     n = share / share.sum(axis=1, keepdims=True) * km.total.to_numpy()[:, None]
-    long = pd.DataFrame(n, columns=cats).assign(cell=km.cell.to_numpy()).melt(id_vars="cell", var_name="source_code", value_name="n")
+    long = pd.DataFrame(n, columns=cats).assign(cell=km.cell.to_numpy(), k10=km.k10.to_numpy()).melt(
+        id_vars=["cell", "k10"], var_name="source_code", value_name="n")
     long = long[long.n > 0]
-    xw = crosswalk()
-    m = long.merge(xw[["source_code", "group_id", "share", "basis", "confidence"]], on="source_code", how="left")
-    if m.group_id.isna().any():
-        raise ValueError(f"crosswalk.csv lacks {m[m.group_id.isna()].source_code.unique()}")
-    m["count"] = m.n * m.share
-    counts = m.groupby(["cell", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
-                                                                  confidence=("confidence", "first"))
+    xw = crosswalk()[["source_code", "group_id", "share", "basis", "confidence"]]
+    if set(long.source_code) - set(xw.source_code):
+        raise ValueError(f"crosswalk.csv lacks {set(long.source_code) - set(xw.source_code)}")
+    # Rows under TINY people are pooled per 10 km cell and group and given to the 10 km cell's most
+    # populous 1 km cell (group totals exact; bounds memory).
+    anchor = km.sort_values("total").groupby("k10").cell.last()
+    agg = dict(count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
+    big, small = [], []
+    for _, part in long.groupby(long.k10.str[:22]):  # 100 km strips
+        m = part.merge(xw, on="source_code")
+        m["count"] = m.n * m.share
+        m = m.groupby(["cell", "k10", "group_id"], as_index=False).agg(**agg)
+        tiny = m["count"] < TINY
+        big.append(m[~tiny].drop(columns="k10"))
+        small.append(m[tiny].groupby(["k10", "group_id"], as_index=False).agg(**agg))
+    sm = pd.concat(small, ignore_index=True).groupby(["k10", "group_id"], as_index=False).agg(**agg)
+    sm["cell"] = sm.k10.map(anchor)
+    pooled = float(sm["count"].sum())
+    counts = pd.concat(big + [sm.drop(columns="k10")], ignore_index=True).groupby(["cell", "group_id"], as_index=False).agg(**agg)
     counts = counts.rename(columns={"cell": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
@@ -203,7 +223,7 @@ def counts_and_units():
                         "Eurostat migr_pop1ctz DE 2022"],
             "unit_level": "1 km INSPIRE grid cell", "mix_level": "1 km (10 km for cells < 50 people); remainder split national",
             "units": int(len(km)), "population": float(km.total.sum()),
-            "cells_using_10km_mix": int(use10.sum()), "pop_using_10km_mix": float(km.total[use10].sum())}
+            "cells_using_10km_mix": int(use10.sum()), "pooled_tiny_rows_pop": pooled, "pop_using_10km_mix": float(km.total[use10].sum())}
     return units, counts, meta
 
 
