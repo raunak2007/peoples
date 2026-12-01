@@ -1,0 +1,276 @@
+"""Country build: adapter output -> harmonise -> rescale to grid -> sample dots (brief section 7).
+
+An adapter returns an `AdapterResult` with polygon `units` and a long `counts` table
+(`unit_id, group_id, count, basis, confidence, source_id, year`). The Tier 4 model returns
+labels directly instead of polygons.
+"""
+from __future__ import annotations
+
+import hashlib
+import importlib.util
+import json
+import logging
+import time
+from dataclasses import dataclass, field
+
+import numpy as np
+import pandas as pd
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+from . import cells as C
+from .paths import DOTS, SOURCES, STATS, interim
+from .taxonomy import load_groups
+
+log = logging.getLogger("dots")
+PEOPLE_PER_DOT = 100
+COUNT_COLUMNS = ["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]
+
+
+@dataclass
+class AdapterResult:
+    counts: pd.DataFrame                    # COUNT_COLUMNS
+    units: "object | None" = None           # GeoDataFrame: unit_id, name, admin_level, geometry, source_pop
+    labels: "np.ndarray | None" = None      # alternative to units: label per populated cell
+    label_units: "pd.DataFrame | None" = None  # label -> unit_id, name, admin_level, source_pop
+    meta: dict = field(default_factory=dict)
+
+
+# ---------------------------------------------------------------- hashing (deterministic RNG)
+
+def _splitmix64(x: np.ndarray) -> np.ndarray:
+    x = x.astype(np.uint64, copy=True)
+    with np.errstate(over="ignore"):
+        x += np.uint64(0x9E3779B97F4A7C15)
+        x = (x ^ (x >> np.uint64(30))) * np.uint64(0xBF58476D1CE4E5B9)
+        x = (x ^ (x >> np.uint64(27))) * np.uint64(0x94D049BB133111EB)
+        x ^= x >> np.uint64(31)
+    return x
+
+
+def _u01(x: np.ndarray) -> np.ndarray:
+    return (_splitmix64(x) >> np.uint64(11)).astype(np.float64) / float(1 << 53)
+
+
+def _seed(*parts) -> int:
+    return int.from_bytes(hashlib.sha256("|".join(map(str, parts)).encode()).digest()[:8], "little")
+
+
+# ---------------------------------------------------------------- taxonomy lookups
+
+def leaf_table() -> pd.DataFrame:
+    raw, tax = load_groups()
+    parents = {n["parent"] for n in raw if n["parent"]}
+    l1_gid = {n["id"]: n["gid"] for n in raw if n["level"] == 1}
+    rows = []
+    for n in raw:
+        rows.append(dict(group_id=n["id"], gid=n["gid"], level=n["level"], leaf=n["id"] not in parents,
+                         l1=tax.l1_of(n["id"]), l1_gid=l1_gid[tax.l1_of(n["id"])]))
+    return pd.DataFrame(rows).set_index("group_id")
+
+
+# ---------------------------------------------------------------- stages
+
+def run_adapter(iso3: str) -> AdapterResult:
+    path = SOURCES / iso3.upper() / "adapter.py"
+    spec = importlib.util.spec_from_file_location(f"adapter_{iso3}", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.run()
+
+
+def harmonise(iso3: str, counts: pd.DataFrame, leaves: pd.DataFrame) -> pd.DataFrame:
+    missing = set(COUNT_COLUMNS) - set(counts.columns)
+    if missing:
+        raise ValueError(f"{iso3}: counts missing columns {sorted(missing)}")
+    c = counts[COUNT_COLUMNS].copy()
+    c["unit_id"] = c["unit_id"].astype(str)
+    unknown = sorted(set(c.group_id) - set(leaves.index))
+    if unknown:
+        raise ValueError(f"{iso3}: unknown group ids {unknown[:20]}")
+    notleaf = sorted(g for g in set(c.group_id) if not leaves.at[g, "leaf"])
+    if notleaf:
+        raise ValueError(f"{iso3}: counts must use leaves, got {notleaf[:20]}")
+    if (c["count"] < 0).any():
+        raise ValueError(f"{iso3}: negative counts")
+    c = c[c["count"] > 0]
+    # Same unit+group from several source rows (fractional splits) are summed.
+    agg = c.groupby(["unit_id", "group_id"], as_index=False).agg(
+        count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"),
+        source_id=("source_id", "first"), year=("year", "first"))
+    return agg
+
+
+def label_units(iso3: str, res: AdapterResult, cells: C.Cells) -> tuple[np.ndarray, pd.DataFrame, dict]:
+    """Return per-cell labels, a unit table (label, unit_id, …) and diagnostics."""
+    info: dict = {}
+    if res.labels is not None:
+        lab = res.labels.astype(np.uint32)
+        ut = res.label_units.copy()
+    else:
+        u = res.units.reset_index(drop=True).copy()
+        u["unit_id"] = u["unit_id"].astype(str)
+        u["label"] = np.arange(1, len(u) + 1, dtype=np.uint32)
+        t0 = time.time()
+        lab = C.rasterize_labels(cells, u.geometry, u["label"].to_numpy())
+        info["rasterize_s"] = round(time.time() - t0, 1)
+        lab, finfo = C.fill_unlabelled(cells, lab)
+        info.update(finfo)
+        ut = pd.DataFrame(u.drop(columns="geometry"))
+        # Units too small to own a populated cell: hand their counts to the unit at their
+        # representative point (positions are then accurate to the neighbouring unit).
+        owned = np.bincount(lab, minlength=len(u) + 1)[1:] > 0
+        ut["merged_into"] = ut["unit_id"]
+        if (~owned).any():
+            rp = u.geometry[~owned].representative_point()
+            tgt = C.nearest_label(cells, lab, rp.x.to_numpy(), rp.y.to_numpy())
+            lab2uid = dict(zip(ut["label"], ut["unit_id"]))
+            ut.loc[~owned, "merged_into"] = [lab2uid[int(t)] for t in tgt]
+            info["units_without_cells"] = int((~owned).sum())
+    ut = ut.reset_index(drop=True)
+    if "merged_into" not in ut:
+        ut["merged_into"] = ut["unit_id"]
+    return lab, ut, info
+
+
+def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, cells: C.Cells) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
+    """Scale each unit's counts to the population the grid puts inside it (stage 4)."""
+    info: dict = {}
+    remap = dict(zip(ut["unit_id"], ut["merged_into"]))
+    c = counts.copy()
+    c["unit_id"] = c["unit_id"].map(lambda x: remap.get(x, x))
+    lost = sorted(set(c.unit_id) - set(ut.unit_id))
+    if lost:
+        info["counts_for_unknown_units"] = len(lost)
+        c = c[c.unit_id.isin(ut.unit_id)]
+    c = c.groupby(["unit_id", "group_id"], as_index=False).agg(
+        count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"),
+        source_id=("source_id", "first"), year=("year", "first"))
+    uid2lab = dict(zip(ut["unit_id"], ut["label"]))
+    nlab = int(max(lab.max(initial=0), ut["label"].max())) + 2
+    gpop = np.bincount(lab, weights=cells.pop.astype(np.float64), minlength=nlab)
+    rest_label = nlab - 1
+    if gpop[0] > 0:
+        # Populated cells no unit claims, far from every unit: give them the national mix.
+        lab = lab.copy()
+        lab[lab == 0] = rest_label
+        gpop = np.bincount(lab, weights=cells.pop.astype(np.float64), minlength=nlab)
+        info["rest_pop"] = float(gpop[rest_label])
+    c["label"] = c["unit_id"].map(uid2lab).astype(np.int64)
+    if "rescale_group" in ut.columns:
+        # Small census units (D-014): match the grid at a coarser region and keep the census's
+        # own distribution between the units inside it. Units are drawn only where counts exist.
+        grp = dict(zip(ut["label"], ut["rescale_group"]))
+        c["rg"] = c["label"].map(grp)
+        lab_rg = pd.Series(gpop, index=np.arange(nlab)).rename("g").to_frame()
+        lab_rg["rg"] = lab_rg.index.map(grp)
+        g_rg = lab_rg.groupby("rg")["g"].sum()
+        t_rg = c.groupby("rg")["count"].sum()
+        f = (g_rg / t_rg).reindex(c["rg"]).to_numpy()
+        c["count"] = c["count"] * f
+        c = c.drop(columns="rg")
+        info["rescale_level"] = "rescale_group"
+        rr = (g_rg / t_rg).dropna()
+        info["rescale_ratio_p5_p50_p95"] = [round(float(rr.quantile(q)), 3) for q in (0.05, 0.5, 0.95)]
+        have_counts = set(c["label"])
+        for l in range(1, nlab):
+            if l not in have_counts:
+                gpop[l] = 0.0  # grid people in units with no census residents are not drawn
+    else:
+        tot = c.groupby("label")["count"].transform("sum")
+        c["count"] = c["count"] * gpop[c["label"]] / tot
+    national = c.groupby("group_id")["count"].sum()
+    national = national / national.sum()
+    # Units with grid population but no counts, and the rest unit, take the national mix.
+    have = set(c["label"])
+    need = [l for l in range(1, nlab) if gpop[l] > 0 and l not in have]
+    if need:
+        extra = pd.DataFrame([(l, g, gpop[l] * s) for l in need for g, s in national.items()],
+                             columns=["label", "group_id", "count"])
+        extra["basis"] = "modelled"; extra["confidence"] = "low"; extra["source_id"] = "national_mix"; extra["year"] = None
+        extra["unit_id"] = [("_rest" if l == rest_label else ut.loc[ut.label == l, "unit_id"].iloc[0]) for l in extra["label"]]
+        info["units_given_national_mix"] = len(need)
+        info["pop_given_national_mix"] = float(sum(gpop[l] for l in need))
+        c = pd.concat([c, extra], ignore_index=True)
+    c = c[c["count"] > 0]
+    units = ut.copy()
+    units["grid_pop"] = gpop[units["label"].to_numpy()]
+    if "source_pop" in units:
+        sp = units.groupby("merged_into")["source_pop"].transform("sum")
+        units["ratio"] = np.where(sp > 0, units["grid_pop"] / sp, np.nan)
+        big = units[(units.unit_id == units.merged_into) & ((units.ratio > 1.15) | (units.ratio < 1 / 1.15))]
+        info["units_ratio_off_15pct"] = int(len(big))
+    info["grid_pop"] = float(gpop.sum())
+    info["counted_pop"] = float(c["count"].sum())
+    return c, units, info, lab
+
+
+def sample(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.Cells, leaves: pd.DataFrame) -> pd.DataFrame:
+    """Counts -> dots (stage 6). Deterministic: identical inputs give identical dots."""
+    ckey = np.uint64(_seed(iso3) & 0xFFFFFFFFFFFF)
+    gid = leaves.loc[c["group_id"], "gid"].to_numpy().astype(np.uint64)
+    labs = c["label"].to_numpy().astype(np.uint64)
+    # Random rounding seeded by (country, unit, group).
+    with np.errstate(over="ignore"):
+        u = _u01((labs * np.uint64(1_000_003) + gid) ^ ckey)
+    people = c["count"].to_numpy() / PEOPLE_PER_DOT
+    k = np.floor(people).astype(np.int64) + (u < (people - np.floor(people)))
+    dot_lab = np.repeat(labs.astype(np.int64), k)
+    dot_gid = np.repeat(gid.astype(np.uint16), k)
+    if len(dot_lab) == 0:
+        return pd.DataFrame(columns=["lon", "lat", "gid", "l1"])
+    # Cells grouped by label with a cumulative population index.
+    order = np.argsort(lab, kind="stable")
+    slab = lab[order]
+    cum = np.cumsum(cells.pop[order].astype(np.float64))
+    lo = np.searchsorted(slab, dot_lab, side="left")
+    hi = np.searchsorted(slab, dot_lab, side="right")
+    base = np.where(lo > 0, cum[np.maximum(lo - 1, 0)], 0.0)
+    span = cum[hi - 1] - base
+    rng = np.random.default_rng(_seed("pos", iso3))
+    target = base + rng.random(len(dot_lab)) * span
+    pos = np.clip(np.searchsorted(cum, target, side="right"), lo, hi - 1)
+    cell = cells.idx[order[pos]]
+    rows, cols = cell // cells.shape[1], cell % cells.shape[1]
+    t = cells.transform
+    lon = t.c + (cols + rng.random(len(cell))) * t.a
+    lat = t.f + (rows + rng.random(len(cell))) * t.e
+    l1 = leaves.set_index("gid").loc[dot_gid.astype(int), "l1_gid"].to_numpy().astype(np.uint8)
+    perm = rng.permutation(len(lon))  # shuffle so no group is drawn on top
+    return pd.DataFrame({"lon": lon[perm].astype(np.float32), "lat": lat[perm].astype(np.float32),
+                         "gid": dot_gid[perm], "l1": l1[perm]})
+
+
+def write_outputs(iso3: str, dots: pd.DataFrame, c: pd.DataFrame, units: pd.DataFrame, info: dict, meta: dict) -> None:
+    DOTS.mkdir(parents=True, exist_ok=True)
+    STATS.mkdir(parents=True, exist_ok=True)
+    tbl = pa.Table.from_pandas(dots.assign(iso3=iso3.upper()), preserve_index=False)
+    tbl = tbl.set_column(tbl.schema.get_field_index("iso3"), "iso3", tbl.column("iso3").dictionary_encode())
+    pq.write_table(tbl, DOTS / f"{iso3.upper()}.parquet", compression="zstd")
+    d = interim(iso3)
+    c.drop(columns=["label"]).assign(iso3=iso3.upper()).to_parquet(d / "counts_scaled.parquet", index=False)
+    units.assign(iso3=iso3.upper()).to_parquet(d / "units.parquet", index=False)
+    people = c.groupby("group_id")["count"].sum()
+    ndots = dots.groupby("gid").size()
+    stats = {"iso3": iso3.upper(), "people": {g: round(float(v), 1) for g, v in people.items()},
+             "dots_by_gid": {int(g): int(v) for g, v in ndots.items()}, "n_dots": int(len(dots)),
+             "info": info, "meta": meta}
+    (STATS / f"{iso3.upper()}.json").write_text(json.dumps(stats, indent=1, default=float))
+
+
+def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
+    iso3 = iso3.upper()
+    t0 = time.time()
+    leaves = leaf_table()
+    res = res or run_adapter(iso3)
+    counts = harmonise(iso3, res.counts, leaves)
+    cells = C.load_cells(iso3)
+    lab, ut, info = label_units(iso3, res, cells)
+    c, units, rinfo, lab = rescale(iso3, counts, lab, ut, cells)
+    info.update(rinfo)
+    dots = sample(iso3, c, lab, cells, leaves)
+    info["n_dots"] = int(len(dots))
+    info["seconds"] = round(time.time() - t0, 1)
+    write_outputs(iso3, dots, c, units, info, res.meta)
+    log.info("%s: %s", iso3, info)
+    return info

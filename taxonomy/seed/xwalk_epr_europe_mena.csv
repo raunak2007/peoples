@@ -1,0 +1,306 @@
+iso3,epr_group,gwgroupid,group_id,share,confidence,note
+AFG,Pashtuns,70012000,iac.pashtun,1,high,
+AFG,Tajiks,70014000,iac.tajik,1,medium,may include Farsiwan and some Aimaq
+AFG,Qizalbash,70013000,iac.qizilbash,1,medium,
+ALB,Albanians,33901000,seu.albanian_people,1,high,
+ALB,Greeks,33902000,seu.greek_people,1,high,
+ALB,Macedonians,33903000,eeu.macedonian,1,high,
+DZA,Arabs,61501000,mena.algerian_arab,1,high,
+DZA,Berbers,61502000,mena.kabyle,0.5,low,"split by published speaker estimates (Kabyle ~5M, Chaoui ~2M, Mozabite ~150k, Tuareg ~50k); remainder are Berber-identifying non-speakers and small groups"
+DZA,Berbers,61502000,mena.chaoui,0.2,low,"split by published speaker estimates (Kabyle ~5M, Chaoui ~2M, Mozabite ~150k, Tuareg ~50k); remainder are Berber-identifying non-speakers and small groups"
+DZA,Berbers,61502000,mena.mozabite,0.015,low,"split by published speaker estimates (Kabyle ~5M, Chaoui ~2M, Mozabite ~150k, Tuareg ~50k); remainder are Berber-identifying non-speakers and small groups"
+DZA,Berbers,61502000,mena.tuareg,0.005,low,"split by published speaker estimates (Kabyle ~5M, Chaoui ~2M, Mozabite ~150k, Tuareg ~50k); remainder are Berber-identifying non-speakers and small groups"
+DZA,Berbers,61502000,mena.amazigh_unspecified,0.28,low,"split by published speaker estimates (Kabyle ~5M, Chaoui ~2M, Mozabite ~150k, Tuareg ~50k); remainder are Berber-identifying non-speakers and small groups"
+ARM,Armenians,37101000,iac.armenian_people,1,high,
+ARM,Kurds/Yezidis,37102000,iac.yazidi,0.94,high,"Armenia 2011 census: Yazidis 35,308, Kurds 2,162"
+ARM,Kurds/Yezidis,37102000,iac.kurd,0.06,high,"Armenia 2011 census: Yazidis 35,308, Kurds 2,162"
+ARM,Assyrians,37104000,mena.assyrian,1,high,
+AUT,Austrians,30501000,nwe.austrian,1,high,
+AUT,Slovenes,30502000,eeu.slovene,1,high,
+AZE,Azeri,37301000,iac.azerbaijani,1,high,
+AZE,Lezgins,37302000,iac.lezgin,1,high,
+AZE,Armenians,37304000,iac.armenian_people,1,high,
+AZE,Talysh,37305000,iac.talysh,1,high,
+BHR,Shi'a Arabs,69202000,mena.bahraini,1,high,religion does not split the leaf
+BHR,Sunni Arabs,69201000,mena.bahraini,1,high,religion does not split the leaf
+BLR,Byelorussians,37001000,eeu.belarusian,1,high,
+BLR,Russians,37002000,eeu.russian,1,high,
+BLR,Poles,37003000,eeu.polish,1,high,
+BEL,Flemings,21101000,nwe.flemish,1,high,
+BEL,Walloon,21102000,nwe.walloon,1,high,
+BEL,Germans,21103000,nwe.german_people,1,high,German-speaking Community
+BIH,Bosniaks/Muslims,34601000,eeu.bosniak,1,high,BiH 2013 census has no separate Muslim-nationality count of note
+BIH,Serbs,34602000,eeu.serb,1,high,
+BIH,Croats,34603000,eeu.croat,1,high,
+BIH,Roma,34604000,eeu.roma,1,high,
+BGR,Bulgarians,35501000,eeu.bulgarian,1,high,
+BGR,Turkish,35502000,iac.turkish,1,high,
+BGR,Roma,35503000,eeu.roma,1,high,
+BGR,Pomaks,35504000,eeu.pomak,1,high,
+BGR,Macedonians,35505000,eeu.macedonian,1,high,
+TCD,Arabs,48301000,mena.chadian_arab,1,high,
+HRV,Croats,34401000,eeu.croat,1,high,
+HRV,Serbs,34402000,eeu.serb,1,high,
+HRV,Bosniaks,34403000,eeu.bosniak,1,high,
+HRV,Italians,34404000,seu.italian_people,1,high,
+HRV,Roma,34405000,eeu.roma,1,high,
+HRV,Hungarians,34406000,eeu.hungarian_people,1,high,
+CYP,Greeks,35201000,seu.greek_cypriot,1,high,
+CYP,Turks,35202000,iac.turkish_cypriot,0.6,low,"includes settlers from Turkey and descendants, roughly 40% of the north's population in published estimates"
+CYP,Turks,35202000,iac.turkish,0.4,low,"includes settlers from Turkey and descendants, roughly 40% of the north's population in published estimates"
+CZE,Czechs,31601000,eeu.czech,0.935,medium,"EPR merges Czech, Moravian and Silesian; split by 2021 census declared nationality"
+CZE,Czechs,31601000,eeu.moravian,0.06,medium,"EPR merges Czech, Moravian and Silesian; split by 2021 census declared nationality"
+CZE,Czechs,31601000,eeu.silesian,0.005,medium,"EPR merges Czech, Moravian and Silesian; split by 2021 census declared nationality"
+DNK,Danes,39001000,nwe.danish,1,high,
+EGY,Arab Muslims,65101000,mena.egyptian.unspecified,1,medium,"includes Bedouin and Nubians, not separable"
+EGY,Coptic Christians,65102000,mena.egyptian.copt,1,high,
+EST,Estonians,36601000,nwe.estonian,1,high,
+EST,Russians,36602000,eeu.russian,1,high,
+EST,Ukrainians,36603000,eeu.ukrainian,1,high,
+EST,Byelorussians,36604000,eeu.belarusian,1,high,
+FIN,Finns,37501000,nwe.finnish,1,high,
+FIN,Swedes,37502000,nwe.finland_swede,1,high,
+FRA,French,22001000,nwe.french_people,1,high,
+FRA,Roma,22004000,eeu.roma,1,low,French travellers include Manouche (Sinti) and Gitans; no counts to split
+FRA,Basques,22002000,seu.basque_people,1,high,
+FRA,Corsicans,22003000,seu.corsican,1,high,
+GEO,Georgians,37201000,iac.georgian,1,high,
+GEO,Azeri,37205000,iac.azerbaijani,1,high,
+GEO,Armenians,37202000,iac.armenian_people,1,high,
+GEO,Abkhazians,37207000,iac.abkhaz,1,high,
+GEO,Ossetians (South),37206000,iac.ossetian,1,high,
+DEU,Germans,26001000,nwe.german_people,1,high,
+GRC,Greeks,35001000,seu.greek_people,1,high,
+GRC,Roma,35003000,eeu.roma,1,high,
+GRC,Macedonians,35004000,eeu.macedonian,1,high,
+GRC,Muslims,35002000,iac.turkish,0.5,low,"Muslim minority of Thrace; commonly cited split ~50% Turks, ~35% Pomaks, ~15% Roma"
+GRC,Muslims,35002000,eeu.pomak,0.35,low,"Muslim minority of Thrace; commonly cited split ~50% Turks, ~35% Pomaks, ~15% Roma"
+GRC,Muslims,35002000,eeu.roma,0.15,low,"Muslim minority of Thrace; commonly cited split ~50% Turks, ~35% Pomaks, ~15% Roma"
+HUN,Hungarians,31001000,eeu.hungarian_people,1,high,
+HUN,Roma,31002000,eeu.roma,1,high,
+HUN,Germans,31003000,nwe.german_people,1,high,
+ISL,Icelanders,39501000,nwe.icelandic,1,high,
+IRN,Persians,63009000,iac.persian_people,1,medium,"EPR shares follow the older CIA list in which Gilaki, Mazandarani and Lur are separate and unlisted, so not split here"
+IRN,Azeri,63004000,iac.azerbaijani,1,high,
+IRN,Kurds,63008000,iac.kurd,1,high,
+IRN,Arabs,63001000,mena.arab_irn,1,high,
+IRN,Baloch,63006000,iac.baloch,1,high,
+IRN,Armenians,63002000,iac.armenian_people,1,high,
+IRN,Bahais,63005000,iac.persian_people,1,medium,religious group; mostly Persian; religion does not make a leaf
+IRN,Jews,63007000,mena.mizrahi,1,high,Persian Jews
+IRN,Assyrians,63003000,mena.assyrian,1,high,
+IRN,Zoroastrians,63012000,iac.persian_people,1,medium,Iranian Zoroastrians are Persian; Parsi leaf is for the Indian community
+IRQ,Shi'a Arabs,64502000,mena.iraqi_arab,1,high,religion does not split the leaf
+IRQ,Sunni Arabs,64503000,mena.iraqi_arab,1,high,religion does not split the leaf
+IRQ,Kurds,64501000,iac.kurd,1,medium,may include Feyli Kurds and Shabak; not split
+IRQ,Turkmen,64505000,iac.iraqi_turkmen,1,high,
+IRQ,Yezidis,64506000,iac.yazidi,1,high,
+IRQ,Assyrians,64504000,mena.assyrian,1,high,
+IRL,Irish,20501000,nwe.irish,1,high,
+ISR,Palestinian Arabs,66601200,mena.palestinian,1,high,West Bank and Gaza
+ISR,Ashkenazim (Jewish),66602000,mena.ashkenazi,1,high,
+ISR,Mizrahim (Jewish),66604000,mena.mizrahi,1,medium,EPR includes Sephardim (North African origin) here; no split source
+ISR,Israeli Arabs,66601100,mena.palestinian,0.92,medium,Israel CBS counts Druze within Arabs (~1.6% of 21%)
+ISR,Israeli Arabs,66601100,mena.druze,0.08,medium,Israel CBS counts Druze within Arabs (~1.6% of 21%)
+ISR,Russians (Jewish),66605000,mena.ashkenazi,0.7,low,post-1989 immigrants from the former USSR; ~20% not registered as Jewish (CBS 'others'); Caucasus and Central Asian Jews ~10%
+ISR,Russians (Jewish),66605000,mena.mountain_jewish,0.04,low,post-1989 immigrants from the former USSR; ~20% not registered as Jewish (CBS 'others'); Caucasus and Central Asian Jews ~10%
+ISR,Russians (Jewish),66605000,mena.bukharan_jewish,0.04,low,post-1989 immigrants from the former USSR; ~20% not registered as Jewish (CBS 'others'); Caucasus and Central Asian Jews ~10%
+ISR,Russians (Jewish),66605000,mena.georgian_jewish,0.02,low,post-1989 immigrants from the former USSR; ~20% not registered as Jewish (CBS 'others'); Caucasus and Central Asian Jews ~10%
+ISR,Russians (Jewish),66605000,eeu.russian,0.15,low,post-1989 immigrants from the former USSR; ~20% not registered as Jewish (CBS 'others'); Caucasus and Central Asian Jews ~10%
+ISR,Russians (Jewish),66605000,eeu.ukrainian,0.05,low,post-1989 immigrants from the former USSR; ~20% not registered as Jewish (CBS 'others'); Caucasus and Central Asian Jews ~10%
+ITA,Italians,32501000,seu.italian_people,1,high,
+ITA,Sardinians,32502000,seu.sardinian,1,high,
+ITA,Friulians,32503000,seu.friulian,1,high,
+ITA,German speakers (Austrians),32504000,nwe.south_tyrolean,1,high,
+ITA,Aostans (French speakers),32505000,nwe.valdotain,1,high,
+ITA,Roma,32506000,eeu.roma,1,medium,includes Sinti; not split
+JOR,Palestinian Arabs,66302000,mena.palestinian,1,high,
+JOR,Jordanian Arabs,66301000,mena.jordanian,1,high,"includes Circassians and Chechens (~1%), not separable"
+JOR,Christians,66303000,mena.jordanian,1,medium,Arab Christians; religion does not split the leaf
+KAZ,Russian-speakers,70503000,eeu.russian,0.865,medium,"split by Kazakhstan 2021 census counts of Russians, Ukrainians, Belarusians and Poles"
+KAZ,Russian-speakers,70503000,eeu.ukrainian,0.112,medium,"split by Kazakhstan 2021 census counts of Russians, Ukrainians, Belarusians and Poles"
+KAZ,Russian-speakers,70503000,eeu.belarusian,0.015,medium,"split by Kazakhstan 2021 census counts of Russians, Ukrainians, Belarusians and Poles"
+KAZ,Russian-speakers,70503000,eeu.polish,0.008,medium,"split by Kazakhstan 2021 census counts of Russians, Ukrainians, Belarusians and Poles"
+KAZ,Germans,70501000,nwe.german_people,1,high,
+XKX,Albanians,34701000,seu.albanian_people,1,high,iso3 XKX (user-assigned; Kosovo has no ISO code)
+XKX,Serbs,34702000,eeu.serb,1,high,
+XKX,Roma,34703000,eeu.roma,0.25,medium,"Kosovo 2011 census: Roma 8,824, Ashkali 15,436, Egyptians 11,524"
+XKX,Roma,34703000,eeu.ashkali,0.43,medium,"Kosovo 2011 census: Roma 8,824, Ashkali 15,436, Egyptians 11,524"
+XKX,Roma,34703000,eeu.balkan_egyptian,0.32,medium,"Kosovo 2011 census: Roma 8,824, Ashkali 15,436, Egyptians 11,524"
+XKX,Bosniaks,34706000,eeu.bosniak,1,high,
+XKX,Turks,34705000,iac.turkish,1,high,
+XKX,Gorani,34704000,eeu.gorani,1,high,
+KWT,Kuwaiti Sunni (Arab),69003000,mena.kuwaiti,1,high,
+KWT,Kuwaiti Shi'a (Arab),69002000,mena.kuwaiti,1,high,
+KWT,Bedoon,69004000,mena.kuwaiti,1,medium,stateless Arabs resident in Kuwait; no separate leaf
+KGZ,Russians,70302000,eeu.russian,1,high,
+LVA,Latvians,36701000,eeu.latvian,1,high,
+LVA,Russians,36702000,eeu.russian,1,high,
+LVA,Byelorussians,36703000,eeu.belarusian,1,high,
+LVA,Ukrainians,36704000,eeu.ukrainian,1,high,
+LBN,Shi'a Muslims (Arab),66008000,mena.lebanese.shia,1,high,
+LBN,Sunnis (Arab),66010000,mena.lebanese.sunni,1,high,
+LBN,Maronite Christians,66005000,mena.lebanese.maronite,1,high,
+LBN,Palestinians (Arab),66007000,mena.palestinian,1,high,
+LBN,Druze,66002000,mena.druze,1,high,
+LBN,Greek Orthodox,66003000,mena.lebanese.greek_orthodox,1,high,
+LBN,Armenian Orthodox,66001000,iac.armenian_people,1,high,
+LBN,Greek Catholics,66004000,mena.lebanese.greek_catholic,1,high,
+LBN,Armenian Catholics,66006000,iac.armenian_people,1,high,
+LBN,Protestants,66009000,mena.lebanese.other_christian,1,medium,
+LBN,Alawites,66011000,mena.lebanese.alawite,1,high,
+LBY,Arabs,62001000,mena.libyan_arab,1,high,
+LBY,Berbers,62005000,mena.nafusi,0.6,low,"Jebel Nafusa majority; Zuwara, Ghadames, Awjila, Sokna the rest"
+LBY,Berbers,62005000,mena.other_amazigh,0.4,low,"Jebel Nafusa majority; Zuwara, Ghadames, Awjila, Sokna the rest"
+LBY,Tuareg,62006000,mena.tuareg,1,high,
+LTU,Lithuanians,36801000,eeu.lithuanian,1,high,
+LTU,Poles,36802000,eeu.polish,1,high,
+LTU,Russians,36803000,eeu.russian,1,high,
+LUX,Luxembourgers,21201000,nwe.luxembourger,1,high,
+MKD,Macedonians,34301000,eeu.macedonian,1,high,
+MKD,Albanians,34302000,seu.albanian_people,1,high,
+MKD,Turks,34305000,iac.turkish,1,high,
+MKD,Roma,34303000,eeu.roma,1,medium,may include small Egyptian and Ashkali counts
+MKD,Serbs,34304000,eeu.serb,1,high,
+MKD,Bosniaks,34307000,eeu.bosniak,1,high,
+MKD,Vlachs,34306000,eeu.aromanian,1,high,
+MLI,Tuareg,43202000,mena.tuareg,1,high,
+MLI,Arabs/Moors,43203000,mena.bidhan,1,medium,includes Kunta and other Arab tribes
+MLT,Maltese,33801000,seu.maltese,1,high,
+MRT,Haratins (Black Moors),43502000,mena.haratin,1,high,
+MRT,White Moors (Beydan),43501000,mena.bidhan,1,high,
+MDA,Moldovans,35901000,eeu.moldovan,1,high,
+MDA,Russian speakers,35903000,eeu.ukrainian,0.617,medium,"Moldova 2014 census: Ukrainians 6.6%, Russians 4.1%"
+MDA,Russian speakers,35903000,eeu.russian,0.383,medium,"Moldova 2014 census: Ukrainians 6.6%, Russians 4.1%"
+MDA,Gagauz,35904000,iac.gagauz,1,high,
+MDA,Bulgarians,35905000,eeu.bulgarian,1,high,
+MNE,Montenegrins,34101000,eeu.montenegrin,1,high,
+MNE,Serbs,34102000,eeu.serb,1,high,
+MNE,Bosniak/Muslims,34103000,eeu.bosniak,0.72,high,"Montenegro 2011 census: Bosniaks 53,605, Muslims 20,537"
+MNE,Bosniak/Muslims,34103000,eeu.muslim_nationality,0.28,high,"Montenegro 2011 census: Bosniaks 53,605, Muslims 20,537"
+MNE,Albanians,34104000,seu.albanian_people,1,high,
+MNE,Croats,34105000,eeu.croat,1,high,
+MNE,Roma,34106000,eeu.roma,0.75,medium,"Montenegro 2011 census: Roma 6,251, Egyptians 2,054"
+MNE,Roma,34106000,eeu.balkan_egyptian,0.25,medium,"Montenegro 2011 census: Roma 6,251, Egyptians 2,054"
+MAR,Arabs,60002000,mena.moroccan_arab,1,high,
+MAR,Berbers,60001000,mena.shilha,0.36,low,"Morocco 2014 census speakers: Tachelhit 14.1%, Tamazight 7.9%, Tarifit 4.0% of population; remaining EPR share unspecified"
+MAR,Berbers,60001000,mena.central_atlas_amazigh,0.2,low,"Morocco 2014 census speakers: Tachelhit 14.1%, Tamazight 7.9%, Tarifit 4.0% of population; remaining EPR share unspecified"
+MAR,Berbers,60001000,mena.riffian,0.1,low,"Morocco 2014 census speakers: Tachelhit 14.1%, Tamazight 7.9%, Tarifit 4.0% of population; remaining EPR share unspecified"
+MAR,Berbers,60001000,mena.amazigh_unspecified,0.34,low,"Morocco 2014 census speakers: Tachelhit 14.1%, Tamazight 7.9%, Tarifit 4.0% of population; remaining EPR share unspecified"
+MAR,Sahrawis,60003000,mena.sahrawi,1,high,
+NLD,Dutch,21001000,nwe.dutch_people,1,high,
+NLD,Muslims,21002000,iac.turkish,0.35,low,"religious umbrella; PARTIAL: Turkish and Moroccan origin ~70%; the remaining 0.30 (Surinamese, Somali, Pakistani, Afghan, Iraqi and others) belongs to other L1s"
+NLD,Muslims,21002000,mena.moroccan_unspecified,0.35,low,"religious umbrella; PARTIAL: Turkish and Moroccan origin ~70%; the remaining 0.30 (Surinamese, Somali, Pakistani, Afghan, Iraqi and others) belongs to other L1s"
+NER,Tuareg,43606000,mena.tuareg,1,high,
+NOR,Norwegians,38501000,nwe.norwegian,1,medium,"EPR 100% includes Sámi and Kven, not separable"
+OMN,Ibadhi Muslims (Arab),69801000,mena.omani,1,high,
+PAK,Pashtuns,77004000,iac.pashtun,1,high,
+PAK,Baluchis,77001000,iac.baloch,0.745,medium,"Pakistan 2023 census mother tongue: Balochi 3.38%, Brahui 1.16%"
+PAK,Baluchis,77001000,iac.brahui,0.255,medium,"Pakistan 2023 census mother tongue: Balochi 3.38%, Brahui 1.16%"
+POL,Poles,29001000,eeu.polish,1,high,includes Silesians and Kashubians declaring Polish
+POL,Ukrainians,29003000,eeu.ukrainian,1,high,
+POL,Germans,29002000,nwe.german_people,1,high,
+POL,Byelorussians,29004000,eeu.belarusian,1,high,
+POL,Roma,29006000,eeu.roma,1,high,
+POL,European and American Jews,29005000,mena.ashkenazi,1,medium,
+PRT,Portuguese,23501000,seu.portuguese,1,high,
+QAT,Qatari Arabs,69401000,mena.qatari,1,high,
+ROU,Romanians,36001000,eeu.romanian,1,high,
+ROU,Hungarians,36002000,eeu.hungarian_people,1,high,
+ROU,Roma,36003000,eeu.roma,1,high,
+ROU,Germans,36004000,nwe.german_people,1,high,
+RUS,Russians,36501000,eeu.russian,1,high,
+RUS,Ukrainians,36502000,eeu.ukrainian,1,high,
+RUS,Chechens,36516000,iac.chechen,1,high,
+RUS,Armenians,36508000,iac.armenian_people,1,high,
+RUS,Avars,36523000,iac.avar,1,high,
+RUS,Mordva,36520000,eeu.mordvin.unspecified,1,high,Erzya/Moksha not given
+RUS,Azeri,36509000,iac.azerbaijani,1,high,
+RUS,Dargins,36526000,iac.dargin,1,high,
+RUS,Mari,36529000,eeu.mari,1,high,
+RUS,Udmurt,36530000,eeu.udmurt,1,high,
+RUS,Byelorussians,36504000,eeu.belarusian,1,high,
+RUS,Ossetes,36527000,iac.ossetian,1,high,
+RUS,Kabardins,36528000,iac.kabardian,1,high,
+RUS,Kumyks,36534000,iac.kumyk,1,high,
+RUS,Lezgins,36535000,iac.lezgin,1,high,
+RUS,Ingush,36533000,iac.ingush,1,high,
+RUS,Germans,36517000,nwe.german_people,1,high,
+RUS,Komi,36537000,eeu.komi,1,high,
+RUS,Karachai,36554000,iac.karachay,1,high,
+RUS,Roma,36552000,eeu.roma,1,high,
+RUS,Georgians,36510000,iac.georgian,1,high,
+RUS,Jews,36511000,mena.jewish_unspecified,1,high,"Russia's 'Jews' category; Mountain, Georgian and Central Asian Jews are counted separately"
+RUS,Adyghe,36540000,iac.adyghe,1,high,
+RUS,Balkars,36543000,iac.balkar,1,high,
+RUS,Komi-Permyaks,36558000,eeu.komi_permyak,1,high,
+RUS,Cherkess,36544000,iac.cherkess,1,high,
+RUS,Karelians,36556000,nwe.karelian,1,high,
+RUS,Poles,36518000,eeu.polish,1,high,
+SAU,Sunni Wahhabi (Najdi) (Arab),67005000,mena.saudi,1,high,religion and region do not split the leaf
+SAU,Sunni Shafii/Sofi (Hijazi) (Arab),67004000,mena.saudi,1,high,religion and region do not split the leaf
+SAU,Ja'afari Shia (Eastern Province) (Arab),67002000,mena.saudi,1,high,religion and region do not split the leaf
+SAU,Ismaili Shia (South) (Arab),67001000,mena.saudi,1,high,religion and region do not split the leaf
+SRB,Serbs,34001000,eeu.serb,1,high,
+SRB,Hungarians,34011000,eeu.hungarian_people,1,high,
+SRB,Bosniak/Muslims,34004000,eeu.bosniak,0.87,high,"Serbia 2011 census: Bosniaks 145,278, Muslims 22,301"
+SRB,Bosniak/Muslims,34004000,eeu.muslim_nationality,0.13,high,"Serbia 2011 census: Bosniaks 145,278, Muslims 22,301"
+SRB,Croats,34002000,eeu.croat,1,high,
+SRB,Albanians,34006000,seu.albanian_people,1,high,
+SRB,Montenegrins,34009000,eeu.montenegrin,1,high,
+SRB,Vlachs,34013000,eeu.vlach,1,high,
+SRB,Roma,34012000,eeu.roma,1,high,
+SVK,Slovaks,31701000,eeu.slovak,1,high,
+SVK,Hungarians,31702000,eeu.hungarian_people,1,high,
+SVN,Slovenes,34901000,eeu.slovene,1,high,
+SVN,Hungarians,34905000,eeu.hungarian_people,1,high,
+SVN,Italians,34906000,seu.italian_people,1,high,
+SVN,Roma,34908000,eeu.roma,1,high,
+ESP,Spanish,23001000,seu.spanish,1,high,
+ESP,Catalans,23002000,seu.catalan,1,high,
+ESP,Galicians,23003000,seu.galician,1,high,
+ESP,Basques,23004000,seu.basque_people,1,high,
+ESP,Roma,23005000,eeu.gitano,1,high,Spanish Roma are Gitanos (Iberian Kale)
+SDN,Other Arab Groups,62509000,mena.sudanese_arab,1,high,
+SDN,"Shaygiyya, Ja'aliyyin and Danagla (Arab)",62512000,mena.sudanese_arab,1,high,Danagla speak Dongolawi Nubian but identify as Arab (EPR label)
+SDN,Rashaida,62516000,mena.rashaida,1,high,
+SWE,Swedes,38001000,nwe.swedish,1,medium,"EPR 100% includes Sámi, Finns and Tornedalians, not separable"
+CHE,Swiss Germans,22501000,nwe.swiss_german,1,high,
+CHE,Swiss French,22502000,nwe.romand,1,high,
+CHE,Swiss Italians,22503000,seu.swiss_italian,1,high,
+SYR,Sunni Arabs,65202000,mena.syrian,1,high,
+SYR,Alawi,65203000,mena.syrian,1,high,religion does not split the leaf
+SYR,Christians,65204000,mena.syrian,0.8,low,Syrian Christians are mostly Arab; Armenians and Assyrians each ~1% of Syria's population before 2011
+SYR,Christians,65204000,iac.armenian_people,0.1,low,Syrian Christians are mostly Arab; Armenians and Assyrians each ~1% of Syria's population before 2011
+SYR,Christians,65204000,mena.assyrian,0.1,low,Syrian Christians are mostly Arab; Armenians and Assyrians each ~1% of Syria's population before 2011
+SYR,Kurds,65206000,iac.kurd,1,high,
+SYR,Druze,65201000,mena.druze,1,high,
+TJK,Tajiks,70203000,iac.tajik,1,high,
+TJK,Pamiri Tajiks,70206000,iac.pamiri,1,high,
+TJK,Russians,70202000,eeu.russian,1,high,
+TZA,Zanzibar Arabs,51003000,mena.omani,1,medium,Omani-descended Arabs of Zanzibar (rule 5)
+TUN,Arabs,61601000,mena.tunisian_arab,1,medium,"includes Tunisia's small Amazigh minority, not separable"
+TUR,Turkish,64002000,iac.turkish,1,medium,"includes Laz, Circassians, Arabs, Bosniaks etc. who are not separable"
+TUR,Kurds,64001000,iac.kurd,0.88,low,Zaza share among Kurdish-identifying people from KONDA 2006 mother-tongue survey
+TUR,Kurds,64001000,iac.zaza,0.12,low,Zaza share among Kurdish-identifying people from KONDA 2006 mother-tongue survey
+TUR,Roma,64003000,eeu.roma,1,medium,may include Dom and Lom
+TKM,Russians,70112000,eeu.russian,1,high,
+UKR,Ukrainians,36901000,eeu.ukrainian,1,high,
+UKR,Russians,36902000,eeu.russian,1,high,
+UKR,Romanians/Moldovans,36903000,eeu.moldovan,0.631,high,"Ukraine 2001 census: Moldovans 258,619, Romanians 151,000"
+UKR,Romanians/Moldovans,36903000,eeu.romanian,0.369,high,"Ukraine 2001 census: Moldovans 258,619, Romanians 151,000"
+UKR,Hungarians,36907000,eeu.hungarian_people,1,high,
+UKR,Rusyns,36908000,eeu.rusyn,1,high,
+ARE,Emirati Arabs,69601000,mena.emirati,1,high,
+GBR,English,20001000,nwe.english,1,high,
+GBR,Scots,20002000,nwe.scottish,1,high,
+GBR,Welsh,20005000,nwe.welsh,1,high,
+GBR,Catholics In N. Ireland,20006000,nwe.irish,1,medium,"religious community; mapped by majority identity (Irish), not given a religious leaf"
+GBR,Protestants In N. Ireland,20007000,nwe.british_unspecified,1,medium,"religious community; mapped by majority identity (British), not given a religious leaf"
+USA,Arab Americans,206000,mena.arab_unspecified,1,medium,"spans Lebanese, Syrian, Egyptian and other origins; not split"
+UZB,Russians,70403000,eeu.russian,1,high,
+UZB,Tajiks,70404000,iac.tajik,1,high,
+YEM,Northern Shafi'i,67806000,mena.yemeni,1,high,
+YEM,Northern Zaydis,67805000,mena.yemeni,1,high,
+YEM,Southern Shafi'i,67807000,mena.yemeni,1,high,
+YEM,Al-Akhdam,67803000,mena.yemeni,1,medium,"caste-like status group, not modelled (brief section 5); descent contested"

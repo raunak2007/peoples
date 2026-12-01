@@ -1,0 +1,335 @@
+# L3/L4 seed for seu. Staging file: no gid (merged by pipeline.taxonomy_merge).
+- id: seu.spanish
+  name: Spanish
+  level: 3
+  parent: seu.iberian
+  endonym: Españoles
+  alt_names:
+  - Spaniards
+  - Castilians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Spain.
+- id: seu.portuguese
+  name: Portuguese
+  level: 3
+  parent: seu.iberian
+  endonym: Portugueses
+  alt_names:
+  - Azorean
+  - Madeiran
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.catalan
+  name: Catalan
+  level: 3
+  parent: seu.iberian
+  endonym: Catalans
+  alt_names:
+  - Catalans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.galician
+  name: Galician
+  level: 3
+  parent: seu.iberian
+  endonym: Galegos
+  alt_names:
+  - Galicians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.andorran
+  name: Andorran
+  level: 3
+  parent: seu.iberian
+  endonym: Andorrans
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Andorra.
+- id: seu.gibraltarian
+  name: Gibraltarian
+  level: 3
+  parent: seu.iberian
+  endonym: Llanitos
+  alt_names:
+  - Llanito
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.basque_people
+  name: Basque
+  level: 3
+  parent: seu.basque
+  endonym: Euskaldunak
+  alt_names:
+  - Basques
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'seu.basque' is the L2.
+- id: seu.italian_people
+  name: Italian
+  level: 3
+  parent: seu.italian
+  endonym: Italiani
+  alt_names:
+  - Italians
+  - Istrian Italians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Italy. Id carries '_people' because 'seu.italian' is the L2. Regional identities (Sicilian etc.) not split (brief section 5).
+- id: seu.sardinian
+  name: Sardinian
+  level: 3
+  parent: seu.italian
+  endonym: Sardos
+  alt_names:
+  - Sardinians
+  - Sardi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR group; no census count.
+- id: seu.corsican
+  name: Corsican
+  level: 3
+  parent: seu.italian
+  endonym: Corsi
+  alt_names:
+  - Corsicans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR and GREG group; France publishes no count.
+- id: seu.friulian
+  name: Friulian
+  level: 3
+  parent: seu.italian
+  endonym: Furlans
+  alt_names:
+  - Friulians
+  - Friuli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.ladin
+  name: Ladin
+  level: 3
+  parent: seu.italian
+  endonym: Ladins
+  alt_names:
+  - Ladinos (Dolomites)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted by the South Tyrol language-group declaration.
+- id: seu.romansh
+  name: Romansh
+  level: 3
+  parent: seu.italian
+  endonym: Rumantschs
+  alt_names:
+  - Rhaetoromanians
+  - Rhaeto-Romans
+  - Romansch
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rhaeto-Romance speakers of Switzerland, placed with Italo-Romance neighbours.
+- id: seu.swiss_italian
+  name: Italian Swiss
+  level: 3
+  parent: seu.italian
+  endonym: Svizzeri italiani
+  alt_names:
+  - Swiss Italians
+  - Ticinesi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Italian-speaking Swiss; Switzerland is a language-proxy country.
+- id: seu.sammarinese
+  name: Sammarinese
+  level: 3
+  parent: seu.italian
+  endonym: Sammarinesi
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for San Marino.
+- id: seu.maltese
+  name: Maltese
+  level: 3
+  parent: seu.italian
+  endonym: Maltin
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.greek_people
+  name: Greek
+  level: 3
+  parent: seu.greek
+  endonym: Έλληνες
+  alt_names:
+  - Greeks
+  - Hellenes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'seu.greek' is the L2.
+- id: seu.greek_cypriot
+  name: Greek Cypriot
+  level: 3
+  parent: seu.greek
+  endonym: Ελληνοκύπριοι
+  alt_names:
+  - Cypriot Greek
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.pontic_greek
+  name: Pontic Greek
+  level: 3
+  parent: seu.greek
+  endonym: Ρωμαίοι / Πόντιοι
+  alt_names:
+  - Pontians
+  - Pontic Greeks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Greeks of the former Soviet Union and their descendants in Greece; counted as 'Greeks' by most censuses.
+- id: seu.albanian_people
+  name: Albanian
+  level: 3
+  parent: seu.albanian
+  endonym: Shqiptarë
+  alt_names:
+  - Albanians
+  - Kosovo Albanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'seu.albanian' is the L2.
+- id: seu.arbereshe
+  name: Arbëreshë
+  level: 3
+  parent: seu.albanian
+  endonym: Arbëreshë
+  alt_names:
+  - Italo-Albanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.arvanite
+  name: Arvanite
+  level: 3
+  parent: seu.albanian
+  endonym: Arvanitë
+  alt_names:
+  - Arvanites
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.unspecified
+  name: Southern European, unspecified
+  level: 3
+  parent: seu.nfs
+  endonym: null
+  alt_names:
+  - Southern European
+  - Mediterranean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.other
+  name: Other Southern European
+  level: 3
+  parent: seu.nfs
+  endonym: null
+  alt_names:
+  - Sarakatsani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.cypriot_unspecified
+  name: Cypriot, unspecified
+  level: 3
+  parent: seu.nfs
+  endonym: null
+  alt_names:
+  - Cypriot
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported 'Cypriot' without Greek or Turkish; spans seu.greek and iac.oghuz.

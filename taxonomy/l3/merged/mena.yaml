@@ -1,0 +1,1009 @@
+# L3/L4 seed for mena. Staging file: no gid (merged by pipeline.taxonomy_merge).
+- id: mena.syrian
+  name: Syrian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: سوريون
+  alt_names:
+  - Syrian Arab
+  - Syria Arabs
+  - Syrians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Religion does not split the leaf (Sunni, Alawi, Christian Arabs all here).
+- id: mena.lebanese
+  name: Lebanese
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: لبنانيون
+  alt_names:
+  - Lebanon Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Confessional groups are L4, hidden by default (brief section 5). Lebanese Druze go to mena.druze, Armenians to iac.armenian_people, Syriac/Assyrian/Chaldean to mena.assyrian.
+- id: mena.lebanese.sunni
+  name: Lebanese Sunni
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Sunnis (Lebanon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.shia
+  name: Lebanese Shia
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Shi'a Muslims (Lebanon)
+  - Ismaili (Lebanon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.alawite
+  name: Lebanese Alawite
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Alawites (Lebanon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.maronite
+  name: Maronite
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Maronite Christians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.greek_orthodox
+  name: Lebanese Greek Orthodox
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Rum Orthodox
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.greek_catholic
+  name: Lebanese Greek Catholic
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Melkite
+  - Greek Catholics
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.other_christian
+  name: Lebanese, other Christian
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Protestants (Lebanon)
+  - Latin Catholics (Lebanon)
+  - Evangelical
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.unspecified
+  name: Lebanese, confession not stated
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Lebanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lebanese with no confession reported, incl. all diaspora ancestry counts.
+- id: mena.palestinian
+  name: Palestinian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: فلسطينيون
+  alt_names:
+  - Palestinian Arabs
+  - Israeli Arabs
+  - Arab citizens of Israel
+  - Jordan and Palestine Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.jordanian
+  name: Jordanian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: أردنيون
+  alt_names:
+  - Jordanian Arabs
+  - Transjordanian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.iraqi_arab
+  name: Iraqi Arab
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: عرب العراق
+  alt_names:
+  - Iraq Arabs
+  - Marsh Arabs
+  - Ma'dan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.druze
+  name: Druze
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: الدروز
+  alt_names:
+  - Druse
+  - Bani Maruf
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.arab_tur
+  name: Arab (Turkey)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: Araplar
+  alt_names:
+  - Arabs of Turkey
+  - Hatay Arabs
+  - Mardin Arabs
+  - Mhallami
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Long-settled Arabs of southern Turkey; Syrian refugees go to mena.syrian.
+- id: mena.arab_irn
+  name: Arab (Iran)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: عرب ایران
+  alt_names:
+  - Iran Arabs
+  - Ahwazi Arabs
+  - Khuzestani Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.central_asian_arab
+  name: Central Asian Arab
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: null
+  alt_names:
+  - Arabs of Middle Asia
+  - Afghanistan Arabs
+  - Afghan Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Arab-descended communities of Afghanistan, Uzbekistan and Tajikistan, now mostly Persian- or Uzbek-speaking.
+- id: mena.saudi
+  name: Saudi
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: سعوديون
+  alt_names:
+  - Arabs of Saudi Arabia
+  - Najdi
+  - Hijazi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.yemeni
+  name: Yemeni
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: يمنيون
+  alt_names:
+  - Arabs of Yemen
+  - Hadhrami
+  - Al-Akhdam
+  - Muhamasheen
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Al-Akhdam / Muhamasheen are not split: a caste-like status group, not modelled (brief section 5).'
+- id: mena.omani
+  name: Omani
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: عمانيون
+  alt_names:
+  - Omani Arabs
+  - Zanzibar Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.emirati
+  name: Emirati
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: إماراتيون
+  alt_names:
+  - Emirati Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.kuwaiti
+  name: Kuwaiti
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: كويتيون
+  alt_names:
+  - Kuwaiti Arabs
+  - Bedoon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.qatari
+  name: Qatari
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: قطريون
+  alt_names:
+  - Qatari Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.bahraini
+  name: Bahraini
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: بحرينيون
+  alt_names:
+  - Baharna
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.rashaida
+  name: Rashaida
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: الرشايدة
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Eritrea's nine official ethnic groups; also in Sudan.
+- id: mena.mahri
+  name: Mahri
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: مهرة
+  alt_names:
+  - Mehri
+  - Mahra
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Modern South Arabian speakers of Yemen and Oman.
+- id: mena.egyptian
+  name: Egyptian
+  level: 3
+  parent: mena.nile_valley
+  endonym: مصريون
+  alt_names:
+  - Egyptians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Copts are an L4, hidden by default (MILESTONE_0 R19).
+- id: mena.egyptian.copt
+  name: Copt
+  level: 4
+  parent: mena.egyptian
+  endonym: ⲣⲉⲙⲛ̀ⲭⲏⲙⲓ / أقباط
+  alt_names:
+  - Coptic Christians
+  - Copts
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default, as Lebanon's confessions (R19).
+- id: mena.egyptian.bedouin
+  name: Egyptian Bedouin
+  level: 4
+  parent: mena.egyptian
+  endonym: null
+  alt_names:
+  - Awlad Ali
+  - Sinai Bedouin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Modelled for Egypt (MILESTONE_0 table, Egypt row).
+- id: mena.egyptian.unspecified
+  name: Egyptian, not further specified
+  level: 4
+  parent: mena.egyptian
+  endonym: null
+  alt_names:
+  - Arabs of UAR (Egyptians)
+  - Egyptian Arab
+  - Arab Muslims (Egypt)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.sudanese_arab
+  name: Sudanese Arab
+  level: 3
+  parent: mena.nile_valley
+  endonym: عرب السودان
+  alt_names:
+  - Sudan Arabs
+  - Ja'aliyyin
+  - Shaygiyya
+  - Danagla
+  - Kababish
+  - Baggara (Sudan)
+  - Missiriya
+  - Rizeigat
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Sudanese Arabs under MENA.'
+- id: mena.nubian
+  name: Nubian
+  level: 3
+  parent: mena.nile_valley
+  endonym: null
+  alt_names:
+  - Nobiin
+  - Kenzi
+  - Mahas
+  - Halfawi
+  - Fadicca
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Nubians placed with Nile valley neighbours.'
+- id: mena.chadian_arab
+  name: Chadian Arab
+  level: 3
+  parent: mena.nile_valley
+  endonym: null
+  alt_names:
+  - Shuwa Arabs
+  - Shoa-Arabs
+  - Baggara (Chad)
+  - Arabs (Chad)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Baggara Arabs of Chad, Cameroon, Nigeria, CAR and Niger; placed in the Nile valley L2 with their Sudanese kin.
+- id: mena.moroccan_arab
+  name: Moroccan Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Morocco Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.algerian_arab
+  name: Algerian Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Algeria Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.tunisian_arab
+  name: Tunisian Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Tunisia Arabs
+  - Tunisian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.libyan_arab
+  name: Libyan Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Libya Arabs
+  - Libyan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.sahrawi
+  name: Sahrawi
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: صحراويون
+  alt_names:
+  - Sahrawis
+  - West Sahara Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.bidhan
+  name: Bidhan
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: البيضان
+  alt_names:
+  - Beydan
+  - White Moors
+  - Moors
+  - Maures
+  - Arabs/Moors (Mali)
+  - Hassaniya Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.haratin
+  name: Haratin
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: الحراطين
+  alt_names:
+  - Black Moors
+  - Haratins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED: Hassaniya-speaking, mainly of West African descent; placed with the Moors by culture and self-identification. Alternative: waf.nfs. Owner to confirm.'
+- id: mena.kabyle
+  name: Kabyle
+  level: 3
+  parent: mena.amazigh
+  endonym: Iqbayliyen
+  alt_names:
+  - Kabiles
+  - Kabyles
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.shilha
+  name: Shilha
+  level: 3
+  parent: mena.amazigh
+  endonym: Ishelḥiyen
+  alt_names:
+  - Chleuh
+  - Shleuh
+  - Soussi
+  - Tashelhit speakers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.central_atlas_amazigh
+  name: Central Atlas Amazigh
+  level: 3
+  parent: mena.amazigh
+  endonym: Imaziɣen
+  alt_names:
+  - Tamazight
+  - Middle Atlas Berbers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.riffian
+  name: Riffian
+  level: 3
+  parent: mena.amazigh
+  endonym: Irifiyen
+  alt_names:
+  - Rif
+  - Rifians
+  - Tarifit speakers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.chaoui
+  name: Chaoui
+  level: 3
+  parent: mena.amazigh
+  endonym: Icawiyen
+  alt_names:
+  - Shawiya
+  - Chaouia
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.mozabite
+  name: Mozabite
+  level: 3
+  parent: mena.amazigh
+  endonym: At Mzab
+  alt_names:
+  - Mzab
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.tuareg
+  name: Tuareg
+  level: 3
+  parent: mena.amazigh
+  endonym: Kel Tamasheq / Imuhaɣ
+  alt_names:
+  - Tuaregs
+  - Tamasheq
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.siwi
+  name: Siwi
+  level: 3
+  parent: mena.amazigh
+  endonym: Isiwan
+  alt_names:
+  - Siwans
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Modelled for Egypt (MILESTONE_0).
+- id: mena.nafusi
+  name: Nafusi
+  level: 3
+  parent: mena.amazigh
+  endonym: Infusen
+  alt_names:
+  - Jebel Nafusa Amazigh
+  - Libyan Amazigh
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.amazigh_unspecified
+  name: Amazigh, unspecified
+  level: 3
+  parent: mena.amazigh
+  endonym: Imaziɣen
+  alt_names:
+  - Berber
+  - Berbers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.other_amazigh
+  name: Other Amazigh
+  level: 3
+  parent: mena.amazigh
+  endonym: null
+  alt_names:
+  - Chenoua
+  - Zenati
+  - Zuwara
+  - Ghadamsi
+  - Awjila
+  - Sokna
+  - Djerbi
+  - Zenaga
+  - Figuig
+  - Oases Berbers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Amazigh groups below the leaf threshold.
+- id: mena.ashkenazi
+  name: Ashkenazi Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: אשכנזים
+  alt_names:
+  - Ashkenazim
+  - European Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.sephardi
+  name: Sephardi Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: ספרדים
+  alt_names:
+  - Sephardim
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.mizrahi
+  name: Mizrahi Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: מזרחים
+  alt_names:
+  - Mizrahim
+  - Yemenite Jews
+  - Persian Jews
+  - Iraqi Jews
+  - Moroccan Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.beta_israel
+  name: Beta Israel
+  level: 3
+  parent: mena.jewish
+  endonym: ቤተ እስራኤል
+  alt_names:
+  - Ethiopian Jews
+  - Falasha (exonym)
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): kept under Jewish rather than Horn of Africa.'
+- id: mena.bene_israel
+  name: Bene Israel
+  level: 3
+  parent: mena.jewish
+  endonym: בני ישראל
+  alt_names: []
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.bukharan_jewish
+  name: Bukharan Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: Bukhori
+  alt_names:
+  - Central Asian Jews
+  - Bukharian Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.mountain_jewish
+  name: Mountain Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: Juhuro
+  alt_names:
+  - Mountain Jews
+  - Judeo-Tats
+  - Dagh Chufuti
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.georgian_jewish
+  name: Georgian Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: Ebraeli
+  alt_names:
+  - Georgian Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.jewish_unspecified
+  name: Jewish, unspecified
+  level: 3
+  parent: mena.jewish
+  endonym: null
+  alt_names:
+  - Jews
+  - Jewish
+  - Jews of Israel
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Default for sources that count Jews without a community.
+- id: mena.other_jewish
+  name: Other Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: null
+  alt_names:
+  - Cochin Jews
+  - Krymchaks
+  - Romaniote
+  - Italkim
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Jewish communities below the leaf threshold.
+- id: mena.assyrian
+  name: Assyrian
+  level: 3
+  parent: mena.aramaic_other
+  endonym: ܣܘܪ̈ܝܐ / Suraye
+  alt_names:
+  - Chaldean
+  - Syriac
+  - Aramean
+  - Assyrians
+  - Aysors
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Assyrian, Chaldean and Syriac labels share one leaf: the main sources (US ACS) code them as one group.'
+- id: mena.mandaean
+  name: Mandaean
+  level: 3
+  parent: mena.aramaic_other
+  endonym: Mandaiia
+  alt_names:
+  - Sabian Mandaeans
+  - Subba
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tagged ethnoreligious for filtering only; leaf retained from the approved L2 examples.
+- id: mena.unspecified
+  name: Middle Eastern and North African, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Middle Eastern
+  - North African
+  - MENA
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.other
+  name: Other Middle Eastern and North African
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Samaritans
+  - Soqotri
+  - Jibbali
+  - Shehri
+  - Harsusi
+  - Bathari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.arab_unspecified
+  name: Arab, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: عرب
+  alt_names:
+  - Arab
+  - Arabs
+  - Arab Americans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Census 'Arab' categories with no country (UK, US, Canada, Indonesia).
+- id: mena.moroccan_unspecified
+  name: Moroccan, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Moroccan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Moroccan origin without Arab or Amazigh; spans two mena L2s.
+- id: mena.algerian_unspecified
+  name: Algerian, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Algerian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Algerian origin without Arab or Amazigh; spans two mena L2s.

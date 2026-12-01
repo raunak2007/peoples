@@ -2163,3 +2163,4275 @@
     glottolog: null
     epr: null
   notes: 'Examples: Answers no source or crosswalk can place.'
+- id: nwe.nfs
+  gid: 240
+  name: Northern and Western European, not further specified
+  level: 2
+  parent: nwe
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: seu.nfs
+  gid: 241
+  name: Southern European, not further specified
+  level: 2
+  parent: seu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: eeu.nfs
+  gid: 242
+  name: Eastern European, not further specified
+  level: 2
+  parent: eeu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: edn.nfs
+  gid: 243
+  name: European-descended new nations, not further specified
+  level: 2
+  parent: edn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: mena.nfs
+  gid: 244
+  name: Middle Eastern and North African, not further specified
+  level: 2
+  parent: mena
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: iac.nfs
+  gid: 245
+  name: Iranian, Anatolian and Caucasus peoples, not further specified
+  level: 2
+  parent: iac
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: tms.nfs
+  gid: 246
+  name: Turkic, Mongolic and Siberian, not further specified
+  level: 2
+  parent: tms
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: sas.nfs
+  gid: 247
+  name: Indo-Aryan South Asian, not further specified
+  level: 2
+  parent: sas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: dsa.nfs
+  gid: 248
+  name: Dravidian and Adivasi South Asian, not further specified
+  level: 2
+  parent: dsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: tbu.nfs
+  gid: 249
+  name: Tibeto-Burman, not further specified
+  level: 2
+  parent: tbu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: eas.nfs
+  gid: 250
+  name: East Asian, not further specified
+  level: 2
+  parent: eas
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: msea.nfs
+  gid: 251
+  name: Mainland Southeast Asian, not further specified
+  level: 2
+  parent: msea
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: aun.nfs
+  gid: 252
+  name: Austronesian, not further specified
+  level: 2
+  parent: aun
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: pma.nfs
+  gid: 253
+  name: Papuan, Melanesian and Aboriginal Australian, not further specified
+  level: 2
+  parent: pma
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: waf.nfs
+  gid: 254
+  name: West African, not further specified
+  level: 2
+  parent: waf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: bnt.nfs
+  gid: 255
+  name: Bantu, not further specified
+  level: 2
+  parent: bnt
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: nsa.nfs
+  gid: 256
+  name: Nilotic and Saharan, not further specified
+  level: 2
+  parent: nsa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: horn.nfs
+  gid: 257
+  name: Horn of Africa, not further specified
+  level: 2
+  parent: horn
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: ksf.nfs
+  gid: 258
+  name: Khoe-San and Central African forest peoples, not further specified
+  level: 2
+  parent: ksf
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: ind.nfs
+  gid: 259
+  name: Indigenous American, not further specified
+  level: 2
+  parent: ind
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: afd.nfs
+  gid: 260
+  name: African diaspora of the Americas, not further specified
+  level: 2
+  parent: afd
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: mix.nfs
+  gid: 261
+  name: Mestizo and other mixed peoples, not further specified
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: unk.nfs
+  gid: 262
+  name: Unknown or not stated, not further specified
+  level: 2
+  parent: unk
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
+    groups below the leaf threshold.'
+- id: nwe.english
+  gid: 1000
+  name: English
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: English
+  alt_names:
+  - Englishmen
+  - English people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.scottish
+  gid: 1001
+  name: Scottish
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Scottish / Albannaich
+  alt_names:
+  - Scots
+  - Scotsmen
+  - Gaels
+  - Scottish Gaels
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Scottish Gaels (GREG ''Gaels'') are not split from Scottish: no source counts them as an ethnic group.'
+- id: nwe.welsh
+  gid: 1002
+  name: Welsh
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Cymry
+  alt_names:
+  - Welsh people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.irish
+  gid: 1003
+  name: Irish
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Éireannaigh
+  alt_names:
+  - Irishmen
+  - Irish people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.cornish
+  gid: 1004
+  name: Cornish
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Kernowyon
+  alt_names:
+  - Cornish people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted from write-ins in the England and Wales census (TS022).
+- id: nwe.manx
+  gid: 1005
+  name: Manx
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Manninee
+  alt_names:
+  - Manx people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Isle of Man census national identity.
+- id: nwe.jersey
+  gid: 1006
+  name: Jersey
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Jèrriais
+  alt_names:
+  - Jerseyman
+  - Jersey people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Jersey census ethnic category 'Jersey'.
+- id: nwe.ulster_scots
+  gid: 1007
+  name: Ulster Scots
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: null
+  alt_names:
+  - Scotch-Irish
+  - Scots-Irish
+  - Ulster-Scots
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Reported ancestry (US ACS ''Scotch-Irish'', Canada). Not a religious category: Northern Ireland Protestants are
+    not mapped here by religion (brief section 5).'
+- id: nwe.british_unspecified
+  gid: 1008
+  name: British, unspecified
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: null
+  alt_names:
+  - British
+  - English, Welsh, Scottish, Northern Irish or British
+  - Northern Irish
+  - English Irish and Scotch Irish
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: For sources that report British without a constituent nation, e.g. the combined England and Wales 2021 category.
+- id: nwe.irish_traveller
+  gid: 1009
+  name: Irish Traveller
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Mincéirí / Pavee
+  alt_names:
+  - Travellers
+  - Pavee
+  - Mincéir
+  - Gypsy or Irish Traveller (part)
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Not Romani; placed with Irish by descent. The UK census combines 'Gypsy or Irish Traveller'; that category is split
+    between this leaf and eeu.romanichal.
+- id: nwe.french_people
+  gid: 1010
+  name: French
+  level: 3
+  parent: nwe.french
+  endonym: Français
+  alt_names:
+  - French people
+  - Bretons
+  - Alsatians
+  - Lotharingians
+  - Occitans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for France (residual basis). Id carries '_people' because 'nwe.french' is the L2. Regional
+    identities (Breton, Alsatian, Occitan) are not split (brief section 5, rule 8).
+- id: nwe.walloon
+  gid: 1011
+  name: Walloon
+  level: 3
+  parent: nwe.french
+  endonym: Walons
+  alt_names:
+  - Walloons
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.romand
+  gid: 1012
+  name: Romand
+  level: 3
+  parent: nwe.french
+  endonym: Romands
+  alt_names:
+  - French Swiss
+  - Swiss French
+  - Suisses romands
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: French-speaking Swiss; Switzerland is a language-proxy country.
+- id: nwe.monegasque
+  gid: 1013
+  name: Monegasque
+  level: 3
+  parent: nwe.french
+  endonym: Monegaschi
+  alt_names:
+  - Monégasque
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Monaco census nationality; national-majority leaf.
+- id: nwe.valdotain
+  gid: 1014
+  name: Valdôtain
+  level: 3
+  parent: nwe.french
+  endonym: Valdôtains
+  alt_names:
+  - Aostans
+  - Aostans (French speakers)
+  - Arpitan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Franco-Provençal-speaking people of the Aosta Valley (EPR group, Italy).
+- id: nwe.german_people
+  gid: 1015
+  name: German
+  level: 3
+  parent: nwe.german
+  endonym: Deutsche
+  alt_names:
+  - Germans
+  - Volga Germans
+  - Russian Germans
+  - Aussiedler
+  - Danube Swabians
+  - Transylvanian Saxons
+  - German-speaking Belgians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'nwe.german' is the L2. Homeland and diaspora (Germans of Russia, Kazakhstan, Romania,
+    the Americas) share this leaf (rule 5).
+- id: nwe.austrian
+  gid: 1016
+  name: Austrian
+  level: 3
+  parent: nwe.german
+  endonym: Österreicher
+  alt_names:
+  - Austrians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.swiss_german
+  gid: 1017
+  name: Swiss German
+  level: 3
+  parent: nwe.german
+  endonym: Deutschschweizer
+  alt_names:
+  - German Swiss
+  - Swiss Germans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: German-speaking Swiss; Switzerland is a language-proxy country.
+- id: nwe.luxembourger
+  gid: 1018
+  name: Luxembourger
+  level: 3
+  parent: nwe.german
+  endonym: Lëtzebuerger
+  alt_names:
+  - Luxembourgers
+  - Luxemburgers
+  - Luxembourgish
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.liechtensteiner
+  gid: 1019
+  name: Liechtensteiner
+  level: 3
+  parent: nwe.german
+  endonym: Liechtensteiner
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Liechtenstein.
+- id: nwe.south_tyrolean
+  gid: 1020
+  name: South Tyrolean
+  level: 3
+  parent: nwe.german
+  endonym: Südtiroler
+  alt_names:
+  - German speakers (Austrians)
+  - German language group (South Tyrol)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted by the South Tyrol census language-group declaration.
+- id: nwe.dutch_people
+  gid: 1021
+  name: Dutch
+  level: 3
+  parent: nwe.dutch
+  endonym: Nederlanders
+  alt_names:
+  - Netherlanders
+  - Hollanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'nwe.dutch' is the L2.
+- id: nwe.flemish
+  gid: 1022
+  name: Flemish
+  level: 3
+  parent: nwe.dutch
+  endonym: Vlamingen
+  alt_names:
+  - Flemings
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.frisian
+  gid: 1023
+  name: Frisian
+  level: 3
+  parent: nwe.dutch
+  endonym: Friezen / Fryske
+  alt_names:
+  - Frisians
+  - West Frisians
+  - North Frisians
+  - Saterland Frisians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.swedish
+  gid: 1024
+  name: Swedish
+  level: 3
+  parent: nwe.nordic
+  endonym: Svenskar
+  alt_names:
+  - Swedes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.danish
+  gid: 1025
+  name: Danish
+  level: 3
+  parent: nwe.nordic
+  endonym: Danskere
+  alt_names:
+  - Danes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.norwegian
+  gid: 1026
+  name: Norwegian
+  level: 3
+  parent: nwe.nordic
+  endonym: Nordmenn
+  alt_names:
+  - Norwegians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.icelandic
+  gid: 1027
+  name: Icelandic
+  level: 3
+  parent: nwe.nordic
+  endonym: Íslendingar
+  alt_names:
+  - Icelanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.faroese
+  gid: 1028
+  name: Faroese
+  level: 3
+  parent: nwe.nordic
+  endonym: Føroyingar
+  alt_names:
+  - Faroer Islanders
+  - Faroe Islanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.finland_swede
+  gid: 1029
+  name: Finland Swede
+  level: 3
+  parent: nwe.nordic
+  endonym: Finlandssvenskar
+  alt_names:
+  - Swedish-speaking Finns
+  - Swedes (Finland)
+  - Ålanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Finland counts mother tongue; Swedish speakers are this leaf (basis language).
+- id: nwe.scandinavian
+  gid: 1030
+  name: Scandinavian, unspecified
+  level: 3
+  parent: nwe.nordic
+  endonym: null
+  alt_names:
+  - Scandinavian
+  - Nordic
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported ancestry without a country (US ACS, Canada).
+- id: nwe.finnish
+  gid: 1031
+  name: Finnish
+  level: 3
+  parent: nwe.finnic
+  endonym: Suomalaiset
+  alt_names:
+  - Finns
+  - Ingrian Finns
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.estonian
+  gid: 1032
+  name: Estonian
+  level: 3
+  parent: nwe.finnic
+  endonym: Eestlased
+  alt_names:
+  - Estonians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Estonians placed with Finns.'
+- id: nwe.karelian
+  gid: 1033
+  name: Karelian
+  level: 3
+  parent: nwe.finnic
+  endonym: Karjalaižet
+  alt_names:
+  - Karelians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.kven
+  gid: 1034
+  name: Kven
+  level: 3
+  parent: nwe.finnic
+  endonym: Kväänit
+  alt_names:
+  - Kvens
+  - Norwegian Finns
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.tornedalian
+  gid: 1035
+  name: Tornedalian
+  level: 3
+  parent: nwe.finnic
+  endonym: Tornionlaaksolaiset
+  alt_names:
+  - Meänkieli speakers
+  - Tornedalians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Finnic minority of northern Sweden; no census count.
+- id: nwe.veps
+  gid: 1036
+  name: Veps
+  level: 3
+  parent: nwe.finnic
+  endonym: Vepsläižed
+  alt_names:
+  - Vepsians
+  - Vepses
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.voro
+  gid: 1037
+  name: Võro
+  level: 3
+  parent: nwe.finnic
+  endonym: Võrokõsõq
+  alt_names:
+  - Võro people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Estonia's census records Võro language; usually also report Estonian ethnicity.
+- id: nwe.other_finnic
+  gid: 1038
+  name: Other Finnic
+  level: 3
+  parent: nwe.finnic
+  endonym: null
+  alt_names:
+  - Livonians
+  - Izhorians
+  - Votes
+  - Seto
+  - Ludians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Finnic groups below the leaf threshold (R12).
+- id: nwe.sami_people
+  gid: 1039
+  name: Sámi
+  level: 3
+  parent: nwe.sami
+  endonym: Sámit
+  alt_names:
+  - Saami
+  - Sami
+  - Lapps
+  - Northern Sámi
+  - Lule Sámi
+  - Southern Sámi
+  - Inari Sámi
+  - Skolt Sámi
+  - Kildin Sámi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'One L3: no source counts the Sámi language groups separately with ≥1,000 people; they become L4 only if one does.
+    Id carries ''_people'' because ''nwe.sami'' is the L2.'
+- id: nwe.unspecified
+  gid: 1040
+  name: Northern and Western European, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - Northern European
+  - Western European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.other
+  gid: 1041
+  name: Other Northern and Western European
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.european_unspecified
+  gid: 1042
+  name: European, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reports of 'European' with no country. Spans nwe, seu and eeu; placed under nwe as the largest.
+- id: nwe.swiss
+  gid: 1043
+  name: Swiss, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - Swiss
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Swiss reported without a language region (e.g. ancestry 'Swiss'). Spans nwe.german, nwe.french and seu.italian.
+- id: nwe.belgian
+  gid: 1044
+  name: Belgian, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - Belgian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Belgian reported without Flemish or Walloon. Spans nwe.dutch and nwe.french.
+- id: seu.spanish
+  gid: 1045
+  name: Spanish
+  level: 3
+  parent: seu.iberian
+  endonym: Españoles
+  alt_names:
+  - Spaniards
+  - Castilians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Spain.
+- id: seu.portuguese
+  gid: 1046
+  name: Portuguese
+  level: 3
+  parent: seu.iberian
+  endonym: Portugueses
+  alt_names:
+  - Azorean
+  - Madeiran
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.catalan
+  gid: 1047
+  name: Catalan
+  level: 3
+  parent: seu.iberian
+  endonym: Catalans
+  alt_names:
+  - Catalans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.galician
+  gid: 1048
+  name: Galician
+  level: 3
+  parent: seu.iberian
+  endonym: Galegos
+  alt_names:
+  - Galicians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.andorran
+  gid: 1049
+  name: Andorran
+  level: 3
+  parent: seu.iberian
+  endonym: Andorrans
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Andorra.
+- id: seu.gibraltarian
+  gid: 1050
+  name: Gibraltarian
+  level: 3
+  parent: seu.iberian
+  endonym: Llanitos
+  alt_names:
+  - Llanito
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.basque_people
+  gid: 1051
+  name: Basque
+  level: 3
+  parent: seu.basque
+  endonym: Euskaldunak
+  alt_names:
+  - Basques
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'seu.basque' is the L2.
+- id: seu.italian_people
+  gid: 1052
+  name: Italian
+  level: 3
+  parent: seu.italian
+  endonym: Italiani
+  alt_names:
+  - Italians
+  - Istrian Italians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Italy. Id carries '_people' because 'seu.italian' is the L2. Regional identities (Sicilian
+    etc.) not split (brief section 5).
+- id: seu.sardinian
+  gid: 1053
+  name: Sardinian
+  level: 3
+  parent: seu.italian
+  endonym: Sardos
+  alt_names:
+  - Sardinians
+  - Sardi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR group; no census count.
+- id: seu.corsican
+  gid: 1054
+  name: Corsican
+  level: 3
+  parent: seu.italian
+  endonym: Corsi
+  alt_names:
+  - Corsicans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: EPR and GREG group; France publishes no count.
+- id: seu.friulian
+  gid: 1055
+  name: Friulian
+  level: 3
+  parent: seu.italian
+  endonym: Furlans
+  alt_names:
+  - Friulians
+  - Friuli
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.ladin
+  gid: 1056
+  name: Ladin
+  level: 3
+  parent: seu.italian
+  endonym: Ladins
+  alt_names:
+  - Ladinos (Dolomites)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted by the South Tyrol language-group declaration.
+- id: seu.romansh
+  gid: 1057
+  name: Romansh
+  level: 3
+  parent: seu.italian
+  endonym: Rumantschs
+  alt_names:
+  - Rhaetoromanians
+  - Rhaeto-Romans
+  - Romansch
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rhaeto-Romance speakers of Switzerland, placed with Italo-Romance neighbours.
+- id: seu.swiss_italian
+  gid: 1058
+  name: Italian Swiss
+  level: 3
+  parent: seu.italian
+  endonym: Svizzeri italiani
+  alt_names:
+  - Swiss Italians
+  - Ticinesi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Italian-speaking Swiss; Switzerland is a language-proxy country.
+- id: seu.sammarinese
+  gid: 1059
+  name: Sammarinese
+  level: 3
+  parent: seu.italian
+  endonym: Sammarinesi
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for San Marino.
+- id: seu.maltese
+  gid: 1060
+  name: Maltese
+  level: 3
+  parent: seu.italian
+  endonym: Maltin
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.greek_people
+  gid: 1061
+  name: Greek
+  level: 3
+  parent: seu.greek
+  endonym: Έλληνες
+  alt_names:
+  - Greeks
+  - Hellenes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'seu.greek' is the L2.
+- id: seu.greek_cypriot
+  gid: 1062
+  name: Greek Cypriot
+  level: 3
+  parent: seu.greek
+  endonym: Ελληνοκύπριοι
+  alt_names:
+  - Cypriot Greek
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.pontic_greek
+  gid: 1063
+  name: Pontic Greek
+  level: 3
+  parent: seu.greek
+  endonym: Ρωμαίοι / Πόντιοι
+  alt_names:
+  - Pontians
+  - Pontic Greeks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Greeks of the former Soviet Union and their descendants in Greece; counted as 'Greeks' by most censuses.
+- id: seu.albanian_people
+  gid: 1064
+  name: Albanian
+  level: 3
+  parent: seu.albanian
+  endonym: Shqiptarë
+  alt_names:
+  - Albanians
+  - Kosovo Albanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'seu.albanian' is the L2.
+- id: seu.arbereshe
+  gid: 1065
+  name: Arbëreshë
+  level: 3
+  parent: seu.albanian
+  endonym: Arbëreshë
+  alt_names:
+  - Italo-Albanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.arvanite
+  gid: 1066
+  name: Arvanite
+  level: 3
+  parent: seu.albanian
+  endonym: Arvanitë
+  alt_names:
+  - Arvanites
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.unspecified
+  gid: 1067
+  name: Southern European, unspecified
+  level: 3
+  parent: seu.nfs
+  endonym: null
+  alt_names:
+  - Southern European
+  - Mediterranean
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.other
+  gid: 1068
+  name: Other Southern European
+  level: 3
+  parent: seu.nfs
+  endonym: null
+  alt_names:
+  - Sarakatsani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: seu.cypriot_unspecified
+  gid: 1069
+  name: Cypriot, unspecified
+  level: 3
+  parent: seu.nfs
+  endonym: null
+  alt_names:
+  - Cypriot
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported 'Cypriot' without Greek or Turkish; spans seu.greek and iac.oghuz.
+- id: eeu.russian
+  gid: 1070
+  name: Russian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Русские
+  alt_names:
+  - Russians
+  - Russkiye
+  - Lipovans
+  - Old Believers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.ukrainian
+  gid: 1071
+  name: Ukrainian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Українці
+  alt_names:
+  - Ukrainians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.belarusian
+  gid: 1072
+  name: Belarusian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Беларусы
+  alt_names:
+  - Byelorussians
+  - Belorussians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.rusyn
+  gid: 1073
+  name: Rusyn
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Русины
+  alt_names:
+  - Rusyns
+  - Carpatho-Rusyn
+  - Ruthenian
+  - Rusnak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.lemko
+  gid: 1074
+  name: Lemko
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Лемкы
+  alt_names:
+  - Lemkos
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted separately in Poland.
+- id: eeu.cossack
+  gid: 1075
+  name: Cossack
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Казаки
+  alt_names:
+  - Cossacks
+  - Kazaki
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's census lists Cossacks as a sub-group of Russians; kept as a leaf because it is reported and counted.
+- id: eeu.pomor
+  gid: 1076
+  name: Pomor
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Поморы
+  alt_names:
+  - Pomors
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russian census sub-group of Russians (≥1,000).
+- id: eeu.polish
+  gid: 1077
+  name: Polish
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Polacy
+  alt_names:
+  - Poles
+  - Mazurs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.czech
+  gid: 1078
+  name: Czech
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Češi
+  alt_names:
+  - Czechs
+  - Bohemian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.moravian
+  gid: 1079
+  name: Moravian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Moravané
+  alt_names:
+  - Moravians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Czech census nationality.
+- id: eeu.slovak
+  gid: 1080
+  name: Slovak
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Slováci
+  alt_names:
+  - Slovaks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.silesian
+  gid: 1081
+  name: Silesian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Ślōnzŏki
+  alt_names:
+  - Silesians
+  - Ślązacy
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Polish and Czech census nationality.
+- id: eeu.kashubian
+  gid: 1082
+  name: Kashubian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Kaszëbi
+  alt_names:
+  - Kashubs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Polish census.
+- id: eeu.sorbian
+  gid: 1083
+  name: Sorbian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Serbja
+  alt_names:
+  - Sorbs
+  - Lusatians
+  - Wends
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.czechoslovak
+  gid: 1084
+  name: Czechoslovak
+  level: 3
+  parent: eeu.west_slavic
+  endonym: null
+  alt_names:
+  - Czechoslovakian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported ancestry (US ACS) without Czech or Slovak.
+- id: eeu.serb
+  gid: 1085
+  name: Serb
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Срби
+  alt_names:
+  - Serbs
+  - Serbian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.croat
+  gid: 1086
+  name: Croat
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Hrvati
+  alt_names:
+  - Croats
+  - Croatian
+  - Šokci
+  - Janjevci
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.bosniak
+  gid: 1087
+  name: Bosniak
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Bošnjaci
+  alt_names:
+  - Bosniaks
+  - Bosnians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.muslim_nationality
+  gid: 1088
+  name: Muslim (nationality)
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Muslimani
+  alt_names:
+  - Muslims by nationality
+  - Bosniak/Muslims (part)
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ex-Yugoslav census nationality, still counted in Serbia and Montenegro (brief section 5).
+- id: eeu.montenegrin
+  gid: 1089
+  name: Montenegrin
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Crnogorci
+  alt_names:
+  - Montenegrins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.slovene
+  gid: 1090
+  name: Slovene
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Slovenci
+  alt_names:
+  - Slovenes
+  - Slovenians
+  - Carinthian Slovenes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.macedonian
+  gid: 1091
+  name: Macedonian
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Македонци
+  alt_names:
+  - Macedonians
+  - Slavic Macedonians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rival labels with Bulgarian kept as separate leaves (brief section 5).
+- id: eeu.bulgarian
+  gid: 1092
+  name: Bulgarian
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Българи
+  alt_names:
+  - Bulgarians
+  - Banat Bulgarians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.pomak
+  gid: 1093
+  name: Pomak
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Помаци
+  alt_names:
+  - Pomaks
+  - Pomatsi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bulgarian-speaking Muslims; counted in EPR, not by Bulgaria's census.
+- id: eeu.yugoslav
+  gid: 1094
+  name: Yugoslav
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Југословени / Jugoslaveni
+  alt_names:
+  - Yugoslavs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ex-Yugoslav census nationality.
+- id: eeu.bunjevac
+  gid: 1095
+  name: Bunjevac
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Bunjevci
+  alt_names:
+  - Bunjevci
+  - Bunyevatzes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Serbian census nationality.
+- id: eeu.gorani
+  gid: 1096
+  name: Gorani
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Горани / Goranci
+  alt_names:
+  - Goranci
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Slavic Muslims of Gora; counted in Kosovo and Serbia.
+- id: eeu.lithuanian
+  gid: 1097
+  name: Lithuanian
+  level: 3
+  parent: eeu.baltic
+  endonym: Lietuviai
+  alt_names:
+  - Lithuanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.latvian
+  gid: 1098
+  name: Latvian
+  level: 3
+  parent: eeu.baltic
+  endonym: Latvieši
+  alt_names:
+  - Letts
+  - Latvians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.latgalian
+  gid: 1099
+  name: Latgalian
+  level: 3
+  parent: eeu.baltic
+  endonym: Latgalīši
+  alt_names:
+  - Latgalians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Latvia counts Latgalian language use, not ethnicity; most report Latvian.
+- id: eeu.romanian
+  gid: 1100
+  name: Romanian
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Români
+  alt_names:
+  - Rumanians
+  - Romanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rival labels with Moldovan kept as separate leaves (brief section 5).
+- id: eeu.moldovan
+  gid: 1101
+  name: Moldovan
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Moldoveni
+  alt_names:
+  - Moldavians
+  - Moldovans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.aromanian
+  gid: 1102
+  name: Aromanian
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Armãnji
+  alt_names:
+  - Aromani
+  - Vlachs (Greece, Albania, North Macedonia)
+  - Tsintsars
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.vlach
+  gid: 1103
+  name: Vlach
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Vlasi
+  alt_names:
+  - Vlachs (Serbia, Bulgaria)
+  - Timok Vlachs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Romanian-speaking Vlachs counted in Serbia and Bulgaria; distinct from Aromanians.
+- id: eeu.hungarian_people
+  gid: 1104
+  name: Hungarian
+  level: 3
+  parent: eeu.hungarian
+  endonym: Magyarok
+  alt_names:
+  - Hungarians
+  - Magyars
+  - Székely
+  - Szeklers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Id carries ''_people'' because ''eeu.hungarian'' is the L2. Székely not split: fewer than 1,000 report it in Romania''s
+    census.'
+- id: eeu.csango
+  gid: 1105
+  name: Csángó
+  level: 3
+  parent: eeu.hungarian
+  endonym: Csángók
+  alt_names:
+  - Ceangăi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Romanian census nationality.
+- id: eeu.mordvin
+  gid: 1106
+  name: Mordvin
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: null
+  alt_names:
+  - Mordva
+  - Mordvinians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's census counts Mordvins with Erzya and Moksha as sub-groups, so they are L4.
+- id: eeu.mari
+  gid: 1107
+  name: Mari
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Марий
+  alt_names:
+  - Hill Mari
+  - Meadow Mari
+  - Cheremis
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.udmurt
+  gid: 1108
+  name: Udmurt
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Удмуртъёс
+  alt_names:
+  - Udmurts
+  - Votyak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.komi
+  gid: 1109
+  name: Komi
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Коми
+  alt_names:
+  - Komi-Zyrians
+  - Izhma Komi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.komi_permyak
+  gid: 1110
+  name: Komi-Permyak
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Коми-пермякъяс
+  alt_names:
+  - Komi-Permyaks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.besermyan
+  gid: 1111
+  name: Besermyan
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Бесерман
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russian census nationality (≥1,000).
+- id: eeu.roma
+  gid: 1112
+  name: Roma
+  level: 3
+  parent: eeu.romani
+  endonym: Roma
+  alt_names:
+  - Romani
+  - Rom
+  - Gypsies
+  - Cigani
+  - Tsiganes
+  - Romanlar
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Default leaf for census 'Roma' or 'Gypsy' categories that do not name a sub-group.
+- id: eeu.sinti
+  gid: 1113
+  name: Sinti
+  level: 3
+  parent: eeu.romani
+  endonym: Sinti
+  alt_names:
+  - Manouche
+  - Manush
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.gitano
+  gid: 1114
+  name: Gitano
+  level: 3
+  parent: eeu.romani
+  endonym: Calé / Gitanos
+  alt_names:
+  - Kale
+  - Calé
+  - Iberian Kale
+  - Ciganos
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Iberian Romani.
+- id: eeu.romanichal
+  gid: 1115
+  name: Romanichal
+  level: 3
+  parent: eeu.romani
+  endonym: Romanichal
+  alt_names:
+  - English Gypsies
+  - Romany Gypsies
+  - Gypsy (UK)
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gypsy part of the UK 'Gypsy or Irish Traveller' category.
+- id: eeu.ashkali
+  gid: 1116
+  name: Ashkali
+  level: 3
+  parent: eeu.romani
+  endonym: Ashkali
+  alt_names: []
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Albanian-speaking; counted in Kosovo, Serbia, Montenegro. Placement with Romani peoples is cartographic (rule 10).
+- id: eeu.balkan_egyptian
+  gid: 1117
+  name: Balkan Egyptian
+  level: 3
+  parent: eeu.romani
+  endonym: Egjiptianë
+  alt_names:
+  - Egyptians (Kosovo, Montenegro, North Macedonia, Albania)
+  - Jevgjit
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Self-identify as of Egyptian origin; placement with Romani peoples is cartographic (rule 10).
+- id: eeu.dom
+  gid: 1118
+  name: Dom
+  level: 3
+  parent: eeu.romani
+  endonym: Dom
+  alt_names:
+  - Domari
+  - Nawar
+  - Ghorbati
+  - Kurbat
+  - Mitrip
+  - Zott
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Middle Eastern Romani-related people.'
+- id: eeu.lom
+  gid: 1119
+  name: Lom
+  level: 3
+  parent: eeu.romani
+  endonym: Lom
+  alt_names:
+  - Bosha
+  - Posha
+  - Lomavren
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Armenian/Caucasus Romani-related people.'
+- id: eeu.unspecified
+  gid: 1120
+  name: Eastern European, unspecified
+  level: 3
+  parent: eeu.nfs
+  endonym: null
+  alt_names:
+  - Eastern European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.other
+  gid: 1121
+  name: Other Eastern European
+  level: 3
+  parent: eeu.nfs
+  endonym: null
+  alt_names:
+  - Megleno-Romanians
+  - Istro-Romanians
+  - Finnish Kale
+  - Torbesh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.slavic_unspecified
+  gid: 1122
+  name: Slavic, unspecified
+  level: 3
+  parent: eeu.nfs
+  endonym: null
+  alt_names:
+  - Slavic
+  - Slav
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported 'Slavic' without a nation (US ACS, Canada); spans three eeu L2s.
+- id: mena.syrian
+  gid: 1123
+  name: Syrian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: سوريون
+  alt_names:
+  - Syrian Arab
+  - Syria Arabs
+  - Syrians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Religion does not split the leaf (Sunni, Alawi, Christian Arabs all here).
+- id: mena.lebanese
+  gid: 1124
+  name: Lebanese
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: لبنانيون
+  alt_names:
+  - Lebanon Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Confessional groups are L4, hidden by default (brief section 5). Lebanese Druze go to mena.druze, Armenians to iac.armenian_people,
+    Syriac/Assyrian/Chaldean to mena.assyrian.
+- id: mena.palestinian
+  gid: 1125
+  name: Palestinian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: فلسطينيون
+  alt_names:
+  - Palestinian Arabs
+  - Israeli Arabs
+  - Arab citizens of Israel
+  - Jordan and Palestine Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.jordanian
+  gid: 1126
+  name: Jordanian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: أردنيون
+  alt_names:
+  - Jordanian Arabs
+  - Transjordanian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.iraqi_arab
+  gid: 1127
+  name: Iraqi Arab
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: عرب العراق
+  alt_names:
+  - Iraq Arabs
+  - Marsh Arabs
+  - Ma'dan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.druze
+  gid: 1128
+  name: Druze
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: الدروز
+  alt_names:
+  - Druse
+  - Bani Maruf
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.arab_tur
+  gid: 1129
+  name: Arab (Turkey)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: Araplar
+  alt_names:
+  - Arabs of Turkey
+  - Hatay Arabs
+  - Mardin Arabs
+  - Mhallami
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Long-settled Arabs of southern Turkey; Syrian refugees go to mena.syrian.
+- id: mena.arab_irn
+  gid: 1130
+  name: Arab (Iran)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: عرب ایران
+  alt_names:
+  - Iran Arabs
+  - Ahwazi Arabs
+  - Khuzestani Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.central_asian_arab
+  gid: 1131
+  name: Central Asian Arab
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: null
+  alt_names:
+  - Arabs of Middle Asia
+  - Afghanistan Arabs
+  - Afghan Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Arab-descended communities of Afghanistan, Uzbekistan and Tajikistan, now mostly Persian- or Uzbek-speaking.
+- id: mena.saudi
+  gid: 1132
+  name: Saudi
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: سعوديون
+  alt_names:
+  - Arabs of Saudi Arabia
+  - Najdi
+  - Hijazi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.yemeni
+  gid: 1133
+  name: Yemeni
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: يمنيون
+  alt_names:
+  - Arabs of Yemen
+  - Hadhrami
+  - Al-Akhdam
+  - Muhamasheen
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Al-Akhdam / Muhamasheen are not split: a caste-like status group, not modelled (brief section 5).'
+- id: mena.omani
+  gid: 1134
+  name: Omani
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: عمانيون
+  alt_names:
+  - Omani Arabs
+  - Zanzibar Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.emirati
+  gid: 1135
+  name: Emirati
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: إماراتيون
+  alt_names:
+  - Emirati Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.kuwaiti
+  gid: 1136
+  name: Kuwaiti
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: كويتيون
+  alt_names:
+  - Kuwaiti Arabs
+  - Bedoon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.qatari
+  gid: 1137
+  name: Qatari
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: قطريون
+  alt_names:
+  - Qatari Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.bahraini
+  gid: 1138
+  name: Bahraini
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: بحرينيون
+  alt_names:
+  - Baharna
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.rashaida
+  gid: 1139
+  name: Rashaida
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: الرشايدة
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: One of Eritrea's nine official ethnic groups; also in Sudan.
+- id: mena.mahri
+  gid: 1140
+  name: Mahri
+  level: 3
+  parent: mena.arab_peninsula
+  endonym: مهرة
+  alt_names:
+  - Mehri
+  - Mahra
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Modern South Arabian speakers of Yemen and Oman.
+- id: mena.egyptian
+  gid: 1141
+  name: Egyptian
+  level: 3
+  parent: mena.nile_valley
+  endonym: مصريون
+  alt_names:
+  - Egyptians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Copts are an L4, hidden by default (MILESTONE_0 R19).
+- id: mena.sudanese_arab
+  gid: 1142
+  name: Sudanese Arab
+  level: 3
+  parent: mena.nile_valley
+  endonym: عرب السودان
+  alt_names:
+  - Sudan Arabs
+  - Ja'aliyyin
+  - Shaygiyya
+  - Danagla
+  - Kababish
+  - Baggara (Sudan)
+  - Missiriya
+  - Rizeigat
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Sudanese Arabs under MENA.'
+- id: mena.nubian
+  gid: 1143
+  name: Nubian
+  level: 3
+  parent: mena.nile_valley
+  endonym: null
+  alt_names:
+  - Nobiin
+  - Kenzi
+  - Mahas
+  - Halfawi
+  - Fadicca
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Nubians placed with Nile valley neighbours.'
+- id: mena.chadian_arab
+  gid: 1144
+  name: Chadian Arab
+  level: 3
+  parent: mena.nile_valley
+  endonym: null
+  alt_names:
+  - Shuwa Arabs
+  - Shoa-Arabs
+  - Baggara (Chad)
+  - Arabs (Chad)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Baggara Arabs of Chad, Cameroon, Nigeria, CAR and Niger; placed in the Nile valley L2 with their Sudanese kin.
+- id: mena.moroccan_arab
+  gid: 1145
+  name: Moroccan Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Morocco Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.algerian_arab
+  gid: 1146
+  name: Algerian Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Algeria Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.tunisian_arab
+  gid: 1147
+  name: Tunisian Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Tunisia Arabs
+  - Tunisian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.libyan_arab
+  gid: 1148
+  name: Libyan Arab
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: null
+  alt_names:
+  - Libya Arabs
+  - Libyan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.sahrawi
+  gid: 1149
+  name: Sahrawi
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: صحراويون
+  alt_names:
+  - Sahrawis
+  - West Sahara Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.bidhan
+  gid: 1150
+  name: Bidhan
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: البيضان
+  alt_names:
+  - Beydan
+  - White Moors
+  - Moors
+  - Maures
+  - Arabs/Moors (Mali)
+  - Hassaniya Arabs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.haratin
+  gid: 1151
+  name: Haratin
+  level: 3
+  parent: mena.arab_maghreb
+  endonym: الحراطين
+  alt_names:
+  - Black Moors
+  - Haratins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED: Hassaniya-speaking, mainly of West African descent; placed with the Moors by culture and self-identification.
+    Alternative: waf.nfs. Owner to confirm.'
+- id: mena.kabyle
+  gid: 1152
+  name: Kabyle
+  level: 3
+  parent: mena.amazigh
+  endonym: Iqbayliyen
+  alt_names:
+  - Kabiles
+  - Kabyles
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.shilha
+  gid: 1153
+  name: Shilha
+  level: 3
+  parent: mena.amazigh
+  endonym: Ishelḥiyen
+  alt_names:
+  - Chleuh
+  - Shleuh
+  - Soussi
+  - Tashelhit speakers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.central_atlas_amazigh
+  gid: 1154
+  name: Central Atlas Amazigh
+  level: 3
+  parent: mena.amazigh
+  endonym: Imaziɣen
+  alt_names:
+  - Tamazight
+  - Middle Atlas Berbers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.riffian
+  gid: 1155
+  name: Riffian
+  level: 3
+  parent: mena.amazigh
+  endonym: Irifiyen
+  alt_names:
+  - Rif
+  - Rifians
+  - Tarifit speakers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.chaoui
+  gid: 1156
+  name: Chaoui
+  level: 3
+  parent: mena.amazigh
+  endonym: Icawiyen
+  alt_names:
+  - Shawiya
+  - Chaouia
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.mozabite
+  gid: 1157
+  name: Mozabite
+  level: 3
+  parent: mena.amazigh
+  endonym: At Mzab
+  alt_names:
+  - Mzab
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.tuareg
+  gid: 1158
+  name: Tuareg
+  level: 3
+  parent: mena.amazigh
+  endonym: Kel Tamasheq / Imuhaɣ
+  alt_names:
+  - Tuaregs
+  - Tamasheq
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.siwi
+  gid: 1159
+  name: Siwi
+  level: 3
+  parent: mena.amazigh
+  endonym: Isiwan
+  alt_names:
+  - Siwans
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Modelled for Egypt (MILESTONE_0).
+- id: mena.nafusi
+  gid: 1160
+  name: Nafusi
+  level: 3
+  parent: mena.amazigh
+  endonym: Infusen
+  alt_names:
+  - Jebel Nafusa Amazigh
+  - Libyan Amazigh
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.amazigh_unspecified
+  gid: 1161
+  name: Amazigh, unspecified
+  level: 3
+  parent: mena.amazigh
+  endonym: Imaziɣen
+  alt_names:
+  - Berber
+  - Berbers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.other_amazigh
+  gid: 1162
+  name: Other Amazigh
+  level: 3
+  parent: mena.amazigh
+  endonym: null
+  alt_names:
+  - Chenoua
+  - Zenati
+  - Zuwara
+  - Ghadamsi
+  - Awjila
+  - Sokna
+  - Djerbi
+  - Zenaga
+  - Figuig
+  - Oases Berbers
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Amazigh groups below the leaf threshold.
+- id: mena.ashkenazi
+  gid: 1163
+  name: Ashkenazi Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: אשכנזים
+  alt_names:
+  - Ashkenazim
+  - European Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.sephardi
+  gid: 1164
+  name: Sephardi Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: ספרדים
+  alt_names:
+  - Sephardim
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.mizrahi
+  gid: 1165
+  name: Mizrahi Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: מזרחים
+  alt_names:
+  - Mizrahim
+  - Yemenite Jews
+  - Persian Jews
+  - Iraqi Jews
+  - Moroccan Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.beta_israel
+  gid: 1166
+  name: Beta Israel
+  level: 3
+  parent: mena.jewish
+  endonym: ቤተ እስራኤል
+  alt_names:
+  - Ethiopian Jews
+  - Falasha (exonym)
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): kept under Jewish rather than Horn of Africa.'
+- id: mena.bene_israel
+  gid: 1167
+  name: Bene Israel
+  level: 3
+  parent: mena.jewish
+  endonym: בני ישראל
+  alt_names: []
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.bukharan_jewish
+  gid: 1168
+  name: Bukharan Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: Bukhori
+  alt_names:
+  - Central Asian Jews
+  - Bukharian Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.mountain_jewish
+  gid: 1169
+  name: Mountain Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: Juhuro
+  alt_names:
+  - Mountain Jews
+  - Judeo-Tats
+  - Dagh Chufuti
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.georgian_jewish
+  gid: 1170
+  name: Georgian Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: Ebraeli
+  alt_names:
+  - Georgian Jews
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.jewish_unspecified
+  gid: 1171
+  name: Jewish, unspecified
+  level: 3
+  parent: mena.jewish
+  endonym: null
+  alt_names:
+  - Jews
+  - Jewish
+  - Jews of Israel
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Default for sources that count Jews without a community.
+- id: mena.other_jewish
+  gid: 1172
+  name: Other Jewish
+  level: 3
+  parent: mena.jewish
+  endonym: null
+  alt_names:
+  - Cochin Jews
+  - Krymchaks
+  - Romaniote
+  - Italkim
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Jewish communities below the leaf threshold.
+- id: mena.assyrian
+  gid: 1173
+  name: Assyrian
+  level: 3
+  parent: mena.aramaic_other
+  endonym: ܣܘܪ̈ܝܐ / Suraye
+  alt_names:
+  - Chaldean
+  - Syriac
+  - Aramean
+  - Assyrians
+  - Aysors
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Assyrian, Chaldean and Syriac labels share one leaf: the main sources (US ACS) code them as one group.'
+- id: mena.mandaean
+  gid: 1174
+  name: Mandaean
+  level: 3
+  parent: mena.aramaic_other
+  endonym: Mandaiia
+  alt_names:
+  - Sabian Mandaeans
+  - Subba
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Tagged ethnoreligious for filtering only; leaf retained from the approved L2 examples.
+- id: mena.unspecified
+  gid: 1175
+  name: Middle Eastern and North African, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Middle Eastern
+  - North African
+  - MENA
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.other
+  gid: 1176
+  name: Other Middle Eastern and North African
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Samaritans
+  - Soqotri
+  - Jibbali
+  - Shehri
+  - Harsusi
+  - Bathari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: mena.arab_unspecified
+  gid: 1177
+  name: Arab, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: عرب
+  alt_names:
+  - Arab
+  - Arabs
+  - Arab Americans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Census 'Arab' categories with no country (UK, US, Canada, Indonesia).
+- id: mena.moroccan_unspecified
+  gid: 1178
+  name: Moroccan, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Moroccan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Moroccan origin without Arab or Amazigh; spans two mena L2s.
+- id: mena.algerian_unspecified
+  gid: 1179
+  name: Algerian, unspecified
+  level: 3
+  parent: mena.nfs
+  endonym: null
+  alt_names:
+  - Algerian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Algerian origin without Arab or Amazigh; spans two mena L2s.
+- id: iac.persian_people
+  gid: 1180
+  name: Persian
+  level: 3
+  parent: iac.persian
+  endonym: فارس
+  alt_names:
+  - Persians
+  - Farsi
+  - Ajam
+  - Sistani
+  - Larestani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Id carries ''_people'' because ''iac.persian'' is the L2. Iranian Baha''is and Zoroastrians are Persian here: religion
+    does not make a leaf.'
+- id: iac.tajik
+  gid: 1181
+  name: Tajik
+  level: 3
+  parent: iac.persian
+  endonym: Тоҷикон
+  alt_names:
+  - Tajiks
+  - Tadzhiks
+  - Farsiwan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.lur
+  gid: 1182
+  name: Lur
+  level: 3
+  parent: iac.persian
+  endonym: لُر
+  alt_names:
+  - Lurs
+  - Kuhgalu
+  - Mamasani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.bakhtiari
+  gid: 1183
+  name: Bakhtiari
+  level: 3
+  parent: iac.persian
+  endonym: بختیاری
+  alt_names:
+  - Bakhtiaris
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.gilaki
+  gid: 1184
+  name: Gilaki
+  level: 3
+  parent: iac.persian
+  endonym: گیلک
+  alt_names:
+  - Gilak
+  - Galesh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.mazandarani
+  gid: 1185
+  name: Mazandarani
+  level: 3
+  parent: iac.persian
+  endonym: مازرونی
+  alt_names:
+  - Mazanderani
+  - Tabari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.talysh
+  gid: 1186
+  name: Talysh
+  level: 3
+  parent: iac.persian
+  endonym: Tolışon
+  alt_names:
+  - Talyshes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.tat
+  gid: 1187
+  name: Tat
+  level: 3
+  parent: iac.persian
+  endonym: Tati
+  alt_names:
+  - Tats
+  - Caucasian Tats
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Muslim and Christian Tats; Tat-speaking Jews are mena.mountain_jewish.
+- id: iac.aimaq
+  gid: 1188
+  name: Aimaq
+  level: 3
+  parent: iac.persian
+  endonym: ایماق
+  alt_names:
+  - Chahar Aimaq
+  - Firozkohi
+  - Firoz-Kohis
+  - Jamshidi
+  - Taimani
+  - Teymuri
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.parsi
+  gid: 1189
+  name: Parsi
+  level: 3
+  parent: iac.persian
+  endonym: પારસી
+  alt_names:
+  - Parsee
+  - Irani (India)
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethnoreligious leaf (brief section 5).
+- id: iac.kurd
+  gid: 1190
+  name: Kurd
+  level: 3
+  parent: iac.kurdish
+  endonym: Kurd / کورد
+  alt_names:
+  - Kurds
+  - Kurmanji
+  - Sorani
+  - Feyli
+  - Hawrami
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.zaza
+  gid: 1191
+  name: Zaza
+  level: 3
+  parent: iac.kurdish
+  endonym: Zaza / Kirmanc
+  alt_names:
+  - Zazas
+  - Dimili
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.yazidi
+  gid: 1192
+  name: Yazidi
+  level: 3
+  parent: iac.kurdish
+  endonym: Êzîdî
+  alt_names:
+  - Yezidis
+  - Ezidi
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Own leaf, not a Kurdish sub-group (L2 note, brief section 5).
+- id: iac.shabak
+  gid: 1193
+  name: Shabak
+  level: 3
+  parent: iac.kurdish
+  endonym: شبك
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.pashtun
+  gid: 1194
+  name: Pashtun
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: پښتانه
+  alt_names:
+  - Pashtuns
+  - Pathans
+  - Pukhtun
+  - Afghans (Pushtuns, Pathans)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Pashtun under this L1.'
+- id: iac.baloch
+  gid: 1195
+  name: Baloch
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: بلوچ
+  alt_names:
+  - Baluch
+  - Baluchis
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (brief).
+- id: iac.brahui
+  gid: 1196
+  name: Brahui
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: براہوئی
+  alt_names:
+  - Brahvi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Dravidian language, placed with Baloch by homeland.'
+- id: iac.pamiri
+  gid: 1197
+  name: Pamiri
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: null
+  alt_names:
+  - Pamir Tajiks
+  - Shughni
+  - Rushani
+  - Bartangi
+  - Yazghulami
+  - Wakhi
+  - Ishkashimi
+  - Sarikoli
+  - Munji
+  - Tajik (China)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: China's official 'Tajik' nationality (Sarikoli and Wakhi speakers) is this leaf.
+- id: iac.turkish
+  gid: 1198
+  name: Turkish
+  level: 3
+  parent: iac.oghuz
+  endonym: Türkler
+  alt_names:
+  - Turks
+  - Anatolian Turks
+  - Balkan Turks
+  - Western Thrace Turks
+  - Yörük
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Anatolian Turks under this L1.'
+- id: iac.azerbaijani
+  gid: 1199
+  name: Azerbaijani
+  level: 3
+  parent: iac.oghuz
+  endonym: Azərbaycanlılar
+  alt_names:
+  - Azeri
+  - Azerbaijanians
+  - Shahsevan
+  - Karapapakh
+  - Terekeme
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (brief).
+- id: iac.qashqai
+  gid: 1200
+  name: Qashqai
+  level: 3
+  parent: iac.oghuz
+  endonym: Qaşqayı
+  alt_names:
+  - Kashkais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.gagauz
+  gid: 1201
+  name: Gagauz
+  level: 3
+  parent: iac.oghuz
+  endonym: Gagauzlar
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (L2).
+- id: iac.turkish_cypriot
+  gid: 1202
+  name: Turkish Cypriot
+  level: 3
+  parent: iac.oghuz
+  endonym: Kıbrıslı Türkler
+  alt_names:
+  - Cypriot Turks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.meskhetian_turk
+  gid: 1203
+  name: Meskhetian Turk
+  level: 3
+  parent: iac.oghuz
+  endonym: Ahıska Türkleri
+  alt_names:
+  - Ahiska Turks
+  - Turks-Meskhetians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.iraqi_turkmen
+  gid: 1204
+  name: Iraqi Turkmen
+  level: 3
+  parent: iac.oghuz
+  endonym: Irak Türkmenleri
+  alt_names:
+  - Turkmen (Iraq)
+  - Turkoman
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Oghuz Turks of Iraq; distinct from tms Turkmen of Turkmenistan.
+- id: iac.syrian_turkmen
+  gid: 1205
+  name: Syrian Turkmen
+  level: 3
+  parent: iac.oghuz
+  endonym: Suriye Türkmenleri
+  alt_names:
+  - Turkmen (Syria)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.khorasani_turk
+  gid: 1206
+  name: Khorasani Turk
+  level: 3
+  parent: iac.oghuz
+  endonym: null
+  alt_names:
+  - Khorasani Turks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.qizilbash
+  gid: 1207
+  name: Qizilbash
+  level: 3
+  parent: iac.oghuz
+  endonym: قزلباش
+  alt_names:
+  - Qizalbash
+  - Kizilbash
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Persian-speaking Shia of Turkic origin in Afghanistan (EPR group); placed by descent.
+- id: iac.other_oghuz
+  gid: 1208
+  name: Other Oghuz Turkic
+  level: 3
+  parent: iac.oghuz
+  endonym: null
+  alt_names:
+  - Afshar
+  - Qajar
+  - Kajars
+  - Khamseh
+  - Nafar
+  - Baharlu
+  - Inanlu
+  - Khalaj
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small Turkic tribal groups of Iran with no count.
+- id: iac.armenian_people
+  gid: 1209
+  name: Armenian
+  level: 3
+  parent: iac.armenian
+  endonym: Հայեր
+  alt_names:
+  - Armenians
+  - Hay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'iac.armenian' is the L2. CONTESTED (brief).
+- id: iac.hemshin
+  gid: 1210
+  name: Hemshin
+  level: 3
+  parent: iac.armenian
+  endonym: Hemşinliler
+  alt_names:
+  - Hamshenis
+  - Hemshins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.georgian
+  gid: 1211
+  name: Georgian
+  level: 3
+  parent: iac.kartvelian
+  endonym: ქართველები
+  alt_names:
+  - Georgians
+  - Kartvelians
+  - Adjarians
+  - Ingiloy
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (brief).
+- id: iac.mingrelian
+  gid: 1212
+  name: Mingrelian
+  level: 3
+  parent: iac.kartvelian
+  endonym: მარგალეფი
+  alt_names:
+  - Megrelians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Most report Georgian in Georgia's census.
+- id: iac.svan
+  gid: 1213
+  name: Svan
+  level: 3
+  parent: iac.kartvelian
+  endonym: შვანარ
+  alt_names:
+  - Svans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Most report Georgian in Georgia's census.
+- id: iac.laz
+  gid: 1214
+  name: Laz
+  level: 3
+  parent: iac.kartvelian
+  endonym: ლაზეფე / Lazepe
+  alt_names:
+  - Lâz
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.chechen
+  gid: 1215
+  name: Chechen
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Нохчий
+  alt_names:
+  - Chechens
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.kist
+  gid: 1216
+  name: Kist
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Кисты
+  alt_names:
+  - Kists
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chechen-related people of Georgia's Pankisi valley, counted by Georgia's census.
+- id: iac.ingush
+  gid: 1217
+  name: Ingush
+  level: 3
+  parent: iac.north_caucasian
+  endonym: ГӀалгӀай
+  alt_names:
+  - Ingushes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.avar
+  gid: 1218
+  name: Avar
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Магӏарулал
+  alt_names:
+  - Avars
+  - Andi
+  - Tsez
+  - Didoi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Andi-Tsez peoples are counted with Avars in Russia's census.
+- id: iac.dargin
+  gid: 1219
+  name: Dargin
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Дарганти
+  alt_names:
+  - Dargwa
+  - Kaitag
+  - Kubachi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.lak
+  gid: 1220
+  name: Lak
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Лакку
+  alt_names:
+  - Laks (Dagestan)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.lezgin
+  gid: 1221
+  name: Lezgin
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Лезгияр
+  alt_names:
+  - Lezgins
+  - Lezghians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.tabasaran
+  gid: 1222
+  name: Tabasaran
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Табасаранар
+  alt_names:
+  - Tabasarans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.agul
+  gid: 1223
+  name: Agul
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Агъулар
+  alt_names:
+  - Aguls
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.rutul
+  gid: 1224
+  name: Rutul
+  level: 3
+  parent: iac.north_caucasian
+  endonym: МыхӀабишды
+  alt_names:
+  - Rutuls
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.tsakhur
+  gid: 1225
+  name: Tsakhur
+  level: 3
+  parent: iac.north_caucasian
+  endonym: ЦӀаӀхбы
+  alt_names:
+  - Tsakhurs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.udi
+  gid: 1226
+  name: Udi
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Udin
+  alt_names:
+  - Udins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.kumyk
+  gid: 1227
+  name: Kumyk
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Къумукълар
+  alt_names:
+  - Kumuk
+  - Kumyks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Turkic language, placed by homeland.'
+- id: iac.karachay
+  gid: 1228
+  name: Karachay
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Къарачайлыла
+  alt_names:
+  - Karachai
+  - Karachays
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (L2).
+- id: iac.balkar
+  gid: 1229
+  name: Balkar
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Малкъарлыла
+  alt_names:
+  - Balkars
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (L2).
+- id: iac.ossetian
+  gid: 1230
+  name: Ossetian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Ирӕттӕ
+  alt_names:
+  - Ossetes
+  - Ossetians
+  - Iron
+  - Digor
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Iranian language, placed by homeland.'
+- id: iac.abkhaz
+  gid: 1231
+  name: Abkhaz
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Аԥсуаа
+  alt_names:
+  - Abkhazians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.abaza
+  gid: 1232
+  name: Abaza
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Абаза
+  alt_names:
+  - Abazins
+  - Abazinians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.kabardian
+  gid: 1233
+  name: Kabardian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Къэбэрдей
+  alt_names:
+  - Kabardins
+  - Kabardians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.adyghe
+  gid: 1234
+  name: Adyghe
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Адыгэ
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's 'Adyghe' census nationality (Republic of Adygea).
+- id: iac.cherkess
+  gid: 1235
+  name: Cherkess
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Адыгэ
+  alt_names:
+  - Circassians (Karachay-Cherkessia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's 'Cherkess' census nationality.
+- id: iac.shapsug
+  gid: 1236
+  name: Shapsug
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Шапсыгъ
+  alt_names:
+  - Shapsugs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russian census nationality (≥1,000).
+- id: iac.circassian
+  gid: 1237
+  name: Circassian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Адыгэ
+  alt_names:
+  - Circassians
+  - Çerkes
+  - Cherkess (diaspora)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Circassian diaspora (Turkey, Jordan, Syria, Israel) and reports not naming Adyghe, Kabardian, Cherkess or Shapsug.
+- id: iac.other_north_caucasian
+  gid: 1238
+  name: Other North Caucasian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: null
+  alt_names:
+  - Kryts
+  - Kryz
+  - Budukh
+  - Khinalug
+  - Archi
+  - Bats
+  - Tsova-Tush
+  - Ginukh
+  - Hunzib
+  - Bezhta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: North Caucasian groups below the leaf threshold.
+- id: iac.unspecified
+  gid: 1239
+  name: Iranian, Anatolian and Caucasus peoples, unspecified
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Caucasian peoples
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.other
+  gid: 1240
+  name: Other Iranian, Anatolian and Caucasus peoples
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Yaghnobi
+  - Ormuri
+  - Parachi
+  - Kumzari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.iranian_unspecified
+  gid: 1241
+  name: Iranian, unspecified
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Iranian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Iranian origin without an ethnic group; Iran has no ethnic census.
+- id: iac.afghan_unspecified
+  gid: 1242
+  name: Afghan, unspecified
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Afghan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Afghan origin without an ethnic group; spans iac and tms.
+- id: eeu.mordvin.erzya
+  gid: 1243
+  name: Erzya
+  level: 4
+  parent: eeu.mordvin
+  endonym: Эрзят
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.mordvin.moksha
+  gid: 1244
+  name: Moksha
+  level: 4
+  parent: eeu.mordvin
+  endonym: Мокшет
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.mordvin.unspecified
+  gid: 1245
+  name: Mordvin, unspecified
+  level: 4
+  parent: eeu.mordvin
+  endonym: null
+  alt_names:
+  - Mordva
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mordvins who did not report Erzya or Moksha.
+- id: mena.lebanese.sunni
+  gid: 1246
+  name: Lebanese Sunni
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Sunnis (Lebanon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.shia
+  gid: 1247
+  name: Lebanese Shia
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Shi'a Muslims (Lebanon)
+  - Ismaili (Lebanon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.alawite
+  gid: 1248
+  name: Lebanese Alawite
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Alawites (Lebanon)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.maronite
+  gid: 1249
+  name: Maronite
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Maronite Christians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.greek_orthodox
+  gid: 1250
+  name: Lebanese Greek Orthodox
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Rum Orthodox
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.greek_catholic
+  gid: 1251
+  name: Lebanese Greek Catholic
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Melkite
+  - Greek Catholics
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.other_christian
+  gid: 1252
+  name: Lebanese, other Christian
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Protestants (Lebanon)
+  - Latin Catholics (Lebanon)
+  - Evangelical
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default.
+- id: mena.lebanese.unspecified
+  gid: 1253
+  name: Lebanese, confession not stated
+  level: 4
+  parent: mena.lebanese
+  endonym: null
+  alt_names:
+  - Lebanese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Lebanese with no confession reported, incl. all diaspora ancestry counts.
+- id: mena.egyptian.copt
+  gid: 1254
+  name: Copt
+  level: 4
+  parent: mena.egyptian
+  endonym: ⲣⲉⲙⲛ̀ⲭⲏⲙⲓ / أقباط
+  alt_names:
+  - Coptic Christians
+  - Copts
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Hidden by default, as Lebanon's confessions (R19).
+- id: mena.egyptian.bedouin
+  gid: 1255
+  name: Egyptian Bedouin
+  level: 4
+  parent: mena.egyptian
+  endonym: null
+  alt_names:
+  - Awlad Ali
+  - Sinai Bedouin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Modelled for Egypt (MILESTONE_0 table, Egypt row).
+- id: mena.egyptian.unspecified
+  gid: 1256
+  name: Egyptian, not further specified
+  level: 4
+  parent: mena.egyptian
+  endonym: null
+  alt_names:
+  - Arabs of UAR (Egyptians)
+  - Egyptian Arab
+  - Arab Muslims (Egypt)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''

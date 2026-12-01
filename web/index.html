@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>World Ethnicity Dot Map</title>
+  <meta name="description" content="Each dot is about 100 people, coloured by ethnic group, from about 200 national sources of very different quality.">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div id="map" aria-label="Map of ethnic groups, one dot per 100 people"></div>
+
+  <aside id="panel" class="panel" aria-label="Legend and controls">
+    <button id="sheet-handle" class="sheet-handle" aria-expanded="false" aria-controls="panel-body">
+      <span class="grip" aria-hidden="true"></span><span>Groups</span>
+    </button>
+    <div id="panel-body" class="panel-body">
+      <header class="brand">
+        <h1>World ethnicity dots</h1>
+        <p class="sub">Each dot is about <b id="ratio">100</b> people at this zoom, placed at random inside the area its source reports.</p>
+      </header>
+      <div class="search">
+        <label for="q" class="visually-hidden">Find a group</label>
+        <input id="q" type="search" placeholder="Find a group (name, own name, other names)" autocomplete="off">
+        <ul id="results" class="results" role="listbox" hidden></ul>
+      </div>
+      <div class="row tools">
+        <button id="show-all" type="button">Show all</button>
+        <button id="hide-all" type="button">Hide all</button>
+        <label class="toggle"><input id="quality" type="checkbox"> Data quality</label>
+      </div>
+      <div id="drill-note" class="drill-note" hidden></div>
+      <div id="legend" class="legend" role="tree"></div>
+      <div class="row slider">
+        <label for="dotsize">Dot size</label>
+        <input id="dotsize" type="range" min="0.5" max="3" step="0.1" value="1">
+      </div>
+      <footer class="foot">
+        <a href="./methodology.html">How this map is made</a> · <a href="./methodology.html#sources">Sources</a> · <a href="./methodology.html#corrections">Report an error</a>
+      </footer>
+    </div>
+  </aside>
+
+  <div id="quality-legend" class="quality-legend" hidden></div>
+  <section id="country" class="country" hidden aria-live="polite"></section>
+  <div class="note-on-map">Dots are not people or homes. Positions are random within each source area.</div>
+
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

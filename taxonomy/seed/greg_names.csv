@@ -1,0 +1,929 @@
+greg_name,greg_long,countries,area_km2,polygons
+Abazinians,Abazinians,RUS,271,3
+Abkhaz,Abkhaz,GEO,5220,10
+Achaguas,Achaguas,COL,84963,2
+Achang,Achang,CHN,164,1
+Achinese,Achinese,IDN,30770,3
+Acholi,Acholi,UGA,52395,1
+Achuale,Achuale,ECU PER,84365,5
+Adyghe,Adyghe,RUS,2280,9
+Aeta and Battaks,Aeta and Battaks,PHL,18094,16
+Afghanistan Arabs,Afghanistan Arabs,AFG,1062,2
+Afghans,"Afghans (Pushtuns, Pathans)",AFG IRN PAK,394526,29
+Afrikaners,Afrikaners (Boers),NAM ZAF,462413,23
+Afshars,Afshars (incl. Qizilbash),IRN,24069,7
+Agau,"Agau: Bilin, Kamta, Awiya, Kwara, Kemant, Kaila, Khamir",ERI ETH,9342,5
+Aguatecs,Aguatecs,GTM,505,1
+Aguls,Aguls,RUS,1227,2
+Ainu,Ainu,JPN,1582,5
+Akamba,Akamba,KEN,55060,2
+Akan,"Akan (Ashanti, Fanti, Akim, Akwapim, Baule-Anya, Abrong, Gonja)",CIV GHA TGO,214781,9
+Akikuyu,Akikuyu (Kikuyu),KEN,38221,3
+Alacaluf,Alacaluf,ARG CHL,30298,7
+Alas,Alas,IDN,6054,1
+Albanians,Albanians,ALB GRC ITA KOS MKD MNE UKR,40485,16
+Aleuts,Aleuts,RUS USA,27809,19
+Algeria Arabs,Algeria Arabs,DZA MAR,1323028,24
+Algonquins,Algonquins,CAN,1705969,6
+Alors,Alors,IDN,3097,5
+Alsatians and Lotharingians,Alsatians and Lotharingians,FRA,10682,2
+Altayan Urlankhai,Altayan Urlankhai,MNG,6299,1
+Altayans,Altayans,RUS,63223,8
+Amboinese,Amboinese,IDN,3436,8
+Amhara,Amhara,ETH,184578,9
+Amoipia,Amoipia,BRA,4606,1
+Amusgo,Amusgo,MEX,894,1
+Andamanese,Andamanese,IND,4735,6
+Andoa,Andoa,ECU PER,56266,3
+Angas,"Angas (incl. Ankwe, Sura)",NGA,5620,1
+Angoni,Angoni,MOZ TZA,43368,2
+Anuak,Anuak,ETH,16346,1
+Apaches,Apaches,USA,16909,2
+Apayo,Apayo,PHL,3885,1
+Arabs of Middle Asia,Arabs of Middle Asia,TJK UZB,428,7
+Arabs of Saudi Arabia,Arabs of Saudi Arabia,ARE OMN SAU YEM,2311493,8
+Arabs of Turkey,Arabs of Turkey,TUR,17381,6
+Arabs of UAR (Egyptians),Arabs of UAR (Egyptians),EGY,746744,5
+Arabs of Yemen,Arabs of Yemen and other countries of the Arabian Peninsula,ARE BHR ERI KWT OMN QAT SDN YEM,289401,21
+Arapahos,"Arapahos, Cheyennes, Siksik (Blackfeet), etc.",CAN USA,20081,5
+Araras,Araras,BRA,23152,3
+Araucanians,Araucanians (Mapuche),ARG CHL,119053,8
+Argentinians,Argentinians,ARG CHL,2498874,16
+Arikem,"Arikem, Cayabi, Manitsaua, Yaulapiti, Auete, etc.",BRA,557659,3
+Armenians,Armenians,ARM AZE GEO IRN RUS SYR,36115,47
+Aromani,Aromani (Vlachs),ALB GRC SRB,3830,7
+Aru,Aru,IDN,7495,7
+Arumas,Arumas,BRA,2085,1
+"Ashluslay, Choroti, Mataco, Maca","Ashluslay, Choroti, Mataco, Maca",ARG BOL PRY,102814,3
+Assamese,Assamese,BTN IND,64427,16
+Assyrians,Assyrians (Aysors),ARM IRQ RUS SYR,2042,6
+Ata,Ata,PHL,2963,1
+Athapaskans,Athapaskans,CAN US(fips) USA,3084865,17
+Atonis,Atonis,IDN,10244,3
+Australian aborigines,Australian aborigines,AS(fips) AUS,3572457,16
+Australians,Australians,AS(fips) AUS,3966770,27
+Austrians,Austrians,AUT ITA LIE,88235,5
+Avars,"Avars (incl. Andi-Tsezi peoples: Andi, Botlikh, Godoberi, Karata, Chamalal, Kvanada Tindi, Tsezi, Khvarshi, Bezhtin (Kapucha), Khunzal, Akhvakh, Archi)",AZE RUS,16535,11
+Aymara,Aymara,BOL CHL PER,106528,6
+Azande,Azande,CAF COD SDS,205748,5
+Azerbaijanians,Azerbaijanians,ARM AZE GEO IRN RUS,179768,32
+Aztecs,Aztecs,MEX,34252,25
+Baboa,Baboa,COD,73039,5
+Bacairis,Bacairis,BRA,18163,1
+Bade,"Bade, Bolewa, Karekare, Tangale, Ngizim",NGA,14697,3
+Badui,Badui,IDN,147,1
+Baganda,Baganda,UGA,38848,1
+Bagirmi,Bagirmi,CAF CMR SDN SDS TCD,235654,22
+Bagobo,Bagobo,PHL,3021,1
+Baha,Baha,TZA,31191,1
+Bahama Islanders,Bahama Islanders,BHS BMU TCA,12499,3
+Bahau,Bahau,IDN,11080,1
+Bakare,Bakare,CAF,2023,1
+Bakele,Bakele (incl. Banyabi),COG GAB,102881,3
+Bakhtiaris,Bakhtiaris,IRN,41384,4
+Bakian,Bakian,IDN,3866,6
+Bakomo,Bakomo (incl. Mabudu),COD SDS UGA,90926,8
+Bakongo,Bakongo,AGO COD COG GAB,336720,5
+Bakonjo,Bakonjo,COD UGA,13679,2
+Bakota,Bakota,COG GAB,48449,6
+Bakuba,Bakuba,COD,51138,1
+Balante,Balante,GNB SEN,12390,2
+Balinese,Balinese,IDN,5872,3
+Balkars,Balkars,RUS,5254,6
+Baloch,Baloch (Baluchis),AFG IRN PAK TKM,516076,28
+Balozi,Balozi (Barotse),AGO NAM ZMB,67741,5
+Baltis,Baltis,IND PAK,13959,4
+Baluba,Baluba,COD,442239,1
+Baluhya,"Baluhya (incl. Bagishu, Basamia, Bakisii, Bakuria, Bakwaya, Bakerewe)",KEN TZA UGA,42443,10
+Balunda,Balunda,AGO COD ZMB,189756,5
+Bambundu,Bambundu,AGO COD,184491,2
+Bamileke,Bamileke,CMR,16607,3
+Banar,Banar,VNM,6744,1
+Banda,Banda,CAF CMR COD SDS TCD,516101,16
+Banggai,Banggai,IDN,2184,1
+Baniwe,Baniwe,BRA COL GUY VEN,364148,5
+Banjarese,Banjarese,IDN,53403,11
+Bankoya and Wambuela,Bankoya and Wambuela,AGO ZMB,129448,3
+Bantu-speaking Pygmy tribes,"Bantu-speaking Pygmy tribes: Babinga, Bakwe, Batwa, Bakola, etc.",CAF CIV CMR COD COG GAB LBR RWA,209217,31
+Banyaruanda,Banyaruanda,BDI COD RWA UGA,70088,4
+Banyoro,Banyoro,COD TZA UGA,67590,5
+Barba,Barba,BEN NGA TGO,60177,5
+Barea,Barea,ERI,3265,1
+Barega,Barega,COD,56913,3
+Bari,Bari,COD SDS UGA,49646,4
+Bartangs,Bartangs,TJK,5414,3
+Barundi,Barundi,BDI COD TZA,39741,3
+Basakata,Basakata,COD,85087,1
+Bashkirs,Bashkirs,RUS,65426,79
+Basoga,Basoga,UGA,10955,1
+Basques,Basques,ESP FRA,13564,3
+Basubia,Basubia,BWA NAM ZMB ZWE,13568,4
+Basuto,Basuto,LSO ZAF,99865,7
+Bataks,"Bataks (Dairi, Pak-Pak, Karo, Toba, Mandailing-Angkola)",IDN,39147,1
+Bateke,Bateke,COD COG GAB,117871,3
+Batins,Batins (Sakai),IDN,1121,2
+Bats,Bats,GEO,27,1
+Baure,Baure,BOL,7768,1
+Bawenda,Bawenda,ZAF ZWE,23535,2
+Bayat,Bayat,MNG,21254,1
+Bechuanas,Bechuanas,BWA ZAF ZWE,387525,10
+Beja,Beja,EGY ERI SDN,310344,11
+Bemba,Bemba,COD ZMB,416015,4
+Bengalis,Bengalis,BG(fips) BGD BM(fips) BTN IND MMR NPL,247716,32
+Benua,Benua,IDN,240,1
+Berta,Berta,ETH SDS,51614,2
+Bete,Bete,CIV,37998,1
+Bhils,Bhils,IND,40322,8
+Bhotias,Bhotias,CHN IND NPL,26895,11
+Bhumij,Bhumij,IND,1484,2
+Biafada,Biafada,GNB,679,3
+Biharis,Biharis,IND NPL,188307,10
+Bikol,Bikol,PHL,13899,5
+Bilaan,Bilaan,PHL,4245,1
+Bima,Bima,IDN,6213,4
+Bini,Bini,NGA,22615,4
+Birom and Jerawa,Birom and Jerawa,NGA,12265,2
+Bisaya,Bisaya,MYS PHL,91969,48
+Bo and So,Bo and So,LAO VNM,13792,6
+Bobangi and Bangala,Bobangi and Bangala,COD COG,105870,3
+Bobo,Bobo,BFA,19475,1
+Bolaang-Mongondou,Bolaang-Mongondou,IDN,2784,1
+Bolivians,Bolivians,BOL,305938,10
+Boloven,Boloven,KHM LAO,7319,2
+Bontok,Bontok,PHL,3069,1
+Bora,Bora,COL PER,81357,3
+Bororo,Bororo,BOL BRA,78760,4
+Boruca,Boruca,CRI,640,1
+Bosnians,Bosnians,BIH HRV,11014,27
+Botocudos,Botocudos,BRA,3580,3
+Brahui,Brahui,AFG IRN PAK,49718,9
+Brazilians,Brazilians,ARG BR(fips) BRA PER PRY,4999363,75
+Bretons,Bretons,FR(fips) FRA,13170,5
+Bribri,Bribri,CRI PAN,2522,2
+Bubi,Bubi,GNQ,2029,1
+Budukhs,Budukhs,AZE,65,1
+Buginese,Buginese,IDN MYS,44445,32
+Bukidnon,Bukidnon,PHL,6529,1
+Bulgarians,Bulgarians (incl. Pomaks),BGR KAZ MDA SRB UKR,110313,22
+Bungku,Bungku,IDN,7974,5
+"Bura, Bata and Tera","Bura, Bata and Tera",CMR NGA TCD,17866,7
+Burmese,Burmese,BGD BM(fips) IND MMR,286676,26
+Buru,Buru,IDN,6597,1
+Burushaskis,Burushaskis,PAK,5982,1
+Buryats,Buryats,MNG RUS,224704,45
+Busa,Busa,BEN BFA GHA NGA TGO,19601,7
+Bushmen,Bushmen,AGO BWA NAM ZAF ZWE,506918,16
+Bute,Bute,CMR NGA,34191,3
+Butung,Butung,IDN,3693,2
+Byelorussians,Byelorussians,BLR KAZ LVA POL RUS UKR,198586,48
+Cabecar,Cabecar,CRI,2483,1
+Caingangs,Caingangs,BRA,25145,5
+Caingua,Caingua,ARG BRA PRY,86814,14
+Caolan,Caolan,VNM,1138,2
+Caraja,Caraja,BRA,31402,5
+Carijon,Carijon (Omagua),COL,31333,4
+Caritiana,Caritiana,BRA,18201,1
+Catalans,Catalans,AND ESP FRA ITA,43759,9
+Catukinas,Catukinas,BRA,207716,3
+Cayapo,Cayapo,BRA,762544,20
+"Cayubaba, Yuracare","Cayubaba, Yuracare, Churaba, Itonama, etc.",BOL,111640,1
+Cham,Cham,KHM VNM,4535,9
+Cham Re,Cham Re,VNM,3416,1
+Chamba,"Chamba (incl. Duru, Bali, Were)",CMR NER NGA TCD,68434,16
+Chamorros,Chamorros,GUM MNP,624,4
+Chane,Chane,BOL BRA PER,118846,6
+Chaonam,Chaonam,TH(fips) THA,288,2
+Chechens,Chechens,KAZ RUS,11669,8
+Chiang,Chiang,CHN,7670,1
+Chileans,Chileans,ARG CHL,431260,18
+Chinantecs,Chinantecs,MEX,4097,1
+Chinese (Han),Chinese (Han),CH(fips) CHN HKG IDN MAC MMR MYS PF(fips) SGP THA TWN VNM,4009925,266
+Chini,Chini,MMR,47740,2
+Chocos,Chocos,PAN,8758,1
+Choli,Choli,MEX,4269,3
+Chontal of Oaxaca State,Chontal of Oaxaca State,MEX,2474,1
+Chorotegi-Mange,Chorotegi-Mange,CRI,289,1
+Chorti,Chorti,GTM,694,2
+Chuang,"Chuang (incl. Padi, Tudi, Tulao, Chungcha, Phula)",CHN VNM,117408,28
+Chuj,Chuj,GTM MEX,938,2
+Chukchi,Chukchi,RUS,598548,8
+Chuvashes,Chuvashes,RUS,35814,93
+Circassians,Circassians,IRQ JOR RUS SYR TUR,12520,24
+Cocamas,Cocamas,BRA PER,13125,3
+Columbians,Columbians,COL,481468,11
+Cook Islanders or Cook,Cook Islanders or Cook,COK CW(fips),150,5
+Cora,Cora,MEX,3042,1
+"Coreguaje, Sioni, etc.","Coreguaje, Sioni, etc.",BRA COL ECU PER,159232,6
+Corsicans,Corsicans,FRA,8785,1
+Costa Ricans,Costa Ricans,CRI,43485,3
+Cree,Cree,CAN,4890,6
+Croats,Croats,AUT BIH HRV HUN ITA KOS SRB,55061,44
+Cubans,Cubans,CUB USG,109811,3
+Cueretu,Cueretu,BRA COL,11908,2
+Cuicatecs,Cuicatecs,MEX,1811,1
+Cunas,Cunas,PAN,8909,1
+Curaçao Islanders,Curaçao Islanders,ABW CUW,994,2
+Custenaus,Custenaus,BRA,5239,1
+Czechs,Czechs,CZE HRV ROU,77928,4
+Dagada,Dagada,TLS,1891,1
+Dagh Chufuti,Dagh Chufuti (Judeo Tats),AZE RUS,48,2
+Dago,Dago,SDN SDS TCD,19626,10
+Dahurs,Dahurs,CHN,12454,5
+Danakil,Danakil,DJI ERI ETH,130992,5
+Danes,Danes,DEU DNK,42733,2
+Dargwa or Dargins,Dargwa or Dargins (incl. Kaitaks and Kubachins),RUS,7217,12
+Darkhat,Darkhat,MNG,20042,1
+Dinka,Dinka,SDN SDS,155716,4
+Diola,Diola,GMB GNB SEN,9193,6
+Dogon,Dogon,BFA,3701,1
+Dolgans,Dolgans,RUS,294462,4
+Dominicans,Dominicans,DOM,48626,1
+Duala,Duala,CMR GNQ,45634,4
+Dusuns,Dusuns,BRN MYS,44973,5
+Dutch,Dutch (Netherlanders),NLD,32522,5
+Dutch-speaking population of Guiana,Dutch-speaking population of Guiana,SUR,99294,6
+Därbäts,Därbäts,MNG,57977,1
+Ecuadorians,Ecuadorians,ECU PER,94727,5
+Ede,Ede,VNM,11952,1
+Engganese,Engganese,IDN,406,1
+English Canadians,English Canadians,CA(fips) CAN USA,2236308,143
+English Irish and Scotch Irish,English Irish and Scotch Irish,GBR,11483,2
+English-speaking population of British Honduras,English-speaking population of British Honduras,BLZ,7627,2
+English-speaking population of Guiana,English-speaking population of Guiana,GUY GY(fips),94327,3
+English-speaking population of the Lesser Antilles,English-speaking population of the Lesser Antilles,AIA ATG DMA FRA GRD KNA LCA MSR TTO VCT VGB VIR,3852,12
+Englishmen,Englishmen,GBR GGY IMN JEY UK(fips) ZAF,145839,15
+Ens,Ens,RUS,20044,4
+Eskimos,Eskimos,CA(fips) CAN GL(fips) GRL RUS US(fips) USA,1050593,267
+Estonians,Estonians,EST GEO RUS,47503,19
+Evenks (incl. Hamnigans),Evenks (incl. Hamnigans),CHN MNG RUS UR(fips),2513269,49
+Evens,Evens,RUS UR(fips),846558,29
+Ewe,"Ewe (incl. Fon, Tofini, Makse)",BEN GHA NGA TGO,44019,4
+Falkland Islanders,Falkland Islanders,FK(fips) FLK,11476,5
+Fang,"Fang (incl. Bulu, Eton, Yaunde)",CMR GAB GNQ STP,166306,5
+Faroer Islanders,Faroer Islanders,FRO,1478,1
+Fijians,Fijians,FJI,11820,15
+Finns,Finns (incl. Kweni),FI(fips) FIN NOR SWE USA,332337,21
+Firoz-Kohis,Firoz-Kohis,AFG,11784,1
+Flemings,Flemings,BEL FRA,13869,3
+For,For,SDN,23351,1
+French,French,FRA ITA NC(fips) NCL SYC USA,523072,19
+French Canadians,French Canadians,CAN USA,509580,25
+French Swiss,French Swiss,CHE,9566,2
+French-speaking population of Guiana,French-speaking population of Guiana,FRA,68990,1
+French-speaking population of the Lesser Antilles,French-speaking population of the Lesser Antilles,FRA,2654,2
+Frisians,Frisians,DEU NLD,3545,5
+Fulbe,Fulbe (incl. Tukuler),BEN BFA CMR GIN GNB MLI MRT NER NGA SEN TCD TGO,354912,103
+Gadabas,Gadabas,IND,1366,1
+Gaddangs,Gaddangs,PHL,349,1
+Gaels,Gaels,GBR,11639,9
+Gagauz,Gagauz,BGR MDA UKR,1140,5
+"Galelos, Lolod, Ibu (Ibo)","Galelos, Lolod, Ibu (Ibo)",IDN,4235,2
+Galesh,Galesh,IRN,2008,1
+Galibis,Galibis,BRA SUR,12881,3
+Galicians,Galicians,ESP,35190,1
+Galla,Galla,ETH KEN,446802,10
+Garifs (Black Caribs),Garifs (Black Caribs),BLZ GTM,1653,2
+Garos,Garos,IND,9633,3
+Gayos,Gayos,IDN,12209,1
+Gbaya,Gbaya,COD,19992,1
+Georgians,Georgians,AZE GEO IRN RUS TUR,54591,27
+Gere,Gere,CIV LBR,37013,3
+German Swiss,German Swiss,CHE,22937,5
+Germans,Germans,BEL BRA CAN CHE CHL DEU HUN KAZ KGZ PRY ROU RUS SRB UKR USA,452435,271
+Gilaki,Gilaki,IRN,8122,1
+Goajiro,Goajiro,COL,9018,2
+Gola,Gola,LBR NER SLE,77579,5
+Gonds,Gonds,IND,53167,29
+Gorontalos,Gorontalos,IDN,20799,1
+Greeks,Greeks,ALB ARM CYN CYP GEO GR(fips) GRC ITA RUS TUR UKR,136738,63
+Grusi,"Grusi (incl. Kasena, Nunuma, Sisala, Kurumba)",BFA CIV GHA,36897,7
+Guana,"Guana (Kinikinao, Terena)",BRA PRY,31248,2
+Guarañoco,Guarañoco,BOL BRA PRY,112590,5
+Guatemalians,Guatemalians,GTM,62003,14
+Guato,Guato,BRA,14691,1
+Guatuso,Guatuso,CRI,1054,1
+Guaymi,Guaymi,PAN,7844,1
+Guayupe and Marawa,Guayupe and Marawa,BRA COL VEN,18280,4
+Gujaratis,Gujaratis,IND,184127,3
+Gujars,Gujars,IND PAK,12984,3
+Gurma,"Gurma (incl. Konkomba, Moba, Tabote)",BFA GHA NER TGO,62870,7
+Gurungs,Gurungs,NPL,6016,3
+Hadzapi,Hadzapi,TZA,3166,1
+Haida,Haida,CAN,17327,16
+Haitians,Haitians,HTI,27296,1
+Hani,"Hani (Akha, Uni, Xapho, Cosung, Cote,Khape)",CHN LAO MMR VNM,40886,21
+Hausa,Hausa,BEN NER NGA,256357,29
+Hawaiians,Hawaiians,USA,4316,14
+Hazara-Berberi,Hazara-Berberi,AFG IRN,84778,8
+Hazara-Deh-i-Zainat,Hazara-Deh-i-Zainat,AFG,3629,1
+Herero,Herero,AGO NAM,225694,4
+Hindi-speaking peoples of Northern India,Hindi-speaking peoples of Northern India (Hindustanis),FJI GUY IND NPL SUR,672644,30
+Ho,Ho,IND,2793,4
+Hondurans,Hondurans,HND NIC SLV,82587,4
+Hopi,Hopi,USA,8187,1
+Hottentots,Hottentots,NAM ZAF,317878,7
+Huave,Huave,MX(fips),402,1
+Huaztec,Huaztec,MEX,3508,1
+Hui,Hui (Dungans),CHN KGZ,60107,56
+Huichol,Huichol,MEX,4999,1
+Hungarians or Magyars,Hungarians or Magyars (incl. Szeklers),AUT HRV HUN ROU SRB SVK UKR,118840,47
+Ibanag,Ibanag (Kagayan),PHL,5834,4
+Ibans,Ibans (Sea Dayaks),BRN IDN MYS,35560,8
+Ibibio,Ibibio,NGA,12757,2
+Ibo,Ibo,NGA,39961,2
+Icelanders,Icelanders,ISL,102510,1
+Ifugao,Ifugao,PHL,1747,1
+Ijo,Ijo,NGA,18752,4
+Iloko,Iloko (Ilocans),GUM PHL RP(fips) USA,25739,24
+Ilongot,Ilongot,PHL,1918,1
+Indians of India and Pakistan,Indians of India and Pakistan,MUS TTO,5560,2
+Ingushes,Ingushes,RUS,2532,1
+Iraku,Iraku (incl. Mbugu),TZA,16022,2
+Iran Arabs,Iran Arabs,IR(fips) IRN,172287,19
+Irangi,Irangi,TZA,7210,2
+Iraq Arabs,Iraq Arabs,IRQ,376813,11
+Irishmen,Irishmen,GBR IRL,72271,2
+Iroquois,Iroquois,CAN USA,3536,3
+Ishkashimis,Ishkashimis,TJK,970,1
+Italian Swiss,Italian Swiss,CHE,4293,3
+Italians,Italians,ARG BRA CHL FRA HRV ITA MCO SMR URY,387854,33
+Itelmens,Itelmens,RUS,25754,1
+Ixil,Ixil,GTM,4968,2
+Jakun,Jakun,MYS,1235,3
+Jalaltecs,Jalaltecs (Jacaltecs),GTM MEX,801,3
+Jamaicans,Jamaicans,CRI CYM JAM NIC PAN,13802,5
+Jamshidis,Jamshidis,AFG IRN,8535,3
+Japanese,Japanese,BRA JA(fips) JPN USA,386823,55
+Jarai,Jarai,KHM VNM,13888,2
+Javanese,Javanese,IDN SUR,94724,25
+Jews,Jews,RUS,2837,2
+Jews of Israel,Jews of Israel,ISR,17800,3
+"Jhats, Awans","Jhats, Awans and other Lahnda-speaking peoples",PAK,164477,10
+Joluo,Joluo,KEN TZA UGA,15025,3
+Jordan and Palestine Arabs,Jordan and Palestine Arabs,ISR PSX,9242,6
+Juangs,Juangs,IND,1123,1
+Jukun and Idoma,Jukun and Idoma,CMR NGA,73080,9
+Kabardians,Kabardians,RUS,3988,4
+Kabiles,Kabiles,DZA,6368,4
+Kacharis,Kacharis,IND,1583,2
+Kachins,Kachins (Singpho),CHN MMR,74316,8
+Kadayans,Kadayans (Kedayans),BRN MYS,2197,2
+Kadugli-Krongo,Kadugli-Krongo,SDN,735,1
+Kai (and Bandanese),Kai (and Bandanese),IDN,1156,2
+Kajars,Kajars,IRN,3075,1
+Kakchiquels,Kakchiquels,GTM,2823,1
+Kalinga,Kalinga,PHL,3197,1
+Kalmyks,Kalmyks (Kalmuck),RUS,63030,14
+Kambari,Kambari,NGA,32869,2
+"Kanauri, Lahuli","Kanauri, Lahuli",IND,2839,1
+Kandh,Kandh (Khonds),IND,1759,2
+Kankanai,Kankanai,PHL,2442,1
+Kannarese,Kannarese,IND,155509,9
+Kanuri,"Kanuri (incl.Manga, Mober)",CMR NER NGA TCD,197749,14
+Kaoshan,Kaoshan,TWN,16485,1
+Karachays,Karachays,RUS,9544,1
+Karakalpaks,Karakalpaks,UZB,17746,18
+Karamojo,Karamojo,SDS UGA,25117,2
+Karapapakh,Karapapakh,IRN TUR,3502,3
+Karelians,Karelians,RUS,92421,11
+Karen,Karen,MMR THA,110103,15
+Kashkais,Kashkais,IRN,43921,4
+Kashmiris,Kashmiris,IND PAK,18702,12
+Katab,Katab,NGA,10045,1
+Kayah,Kayah,MMR,12779,1
+Kayans,Kayans,IDN MYS,100203,3
+Kazakhs,Kazakhs,CHN KAZ KGZ MNG RUS TJK TKM UR(fips) UZB,2816036,478
+Kehlao,Kehlao,CHN VNM,3750,4
+Kekchi,Kekchi,BLZ GTM,16401,4
+Kenyahs,Kenyahs,IDN MYS,58661,5
+Kets,Kets,RUS,67606,6
+Khakass,Khakass (incl. Chulyms),RUS,36993,5
+Khalka-Mongols,"Khalka-Mongols (incl. Dariganga, Mingat)",MNG,1340057,3
+Khamtis,Khamtis,IND,1442,1
+Khants,Khants,RUS,442409,13
+Kharias,Kharias,IND,2249,1
+Khasis,Khasis,BGD IND,15251,3
+Khatu,Khatu,VNM,3601,1
+Khinalugs,Khinalugs,AZE RUS,814,2
+Khmers,Khmers,KHM LAO THA VNM,159782,33
+Khmu,Khmu,LAO THA VNM,38937,13
+Kho,Kho,PAK,12029,2
+Khoton,Khoton,MNG,1905,1
+Khun,Khun,MMR,7264,2
+Kikapoo,Kikapoo,MEX,2055,1
+Kilihui,Kilihui,MEX,5097,1
+Kiratis,"Kiratis (Kirantis, Rai)",IND NPL,3547,4
+Kirghis,Kirghis,AFG CHN KAZ KGZ TJK UZB,289164,39
+"Kisars, Babars, Wetars, Leti","Kisars, Babars, Wetars, Leti",IDN,3925,6
+Kisi,Kisi,GIN LBR SLE,42961,16
+Kists,Kists,GEO,118,1
+Klemantans,"Klemantans (Land Dayaks): Sekadau, Ulu-Aier, Selakau, Ribun, Desa, Manyuka, etc.",IDN MYS,82957,5
+Koalib-Tagoi,Koalib-Tagoi,SDN,7399,3
+Kodagus,Kodagus (Coorgs),IND,2458,1
+Kohistanis,Kohistanis,PAK,6963,2
+Koma,Koma,ETH SDN SDS,27975,5
+Komi,Komi,RUS,290383,15
+Komi-Permyaks,Komi-Permyaks,RUS,12210,2
+Koreans,Koreans,CHN KAZ KOR PRK RUS UZB,261526,27
+Korkus,Korkus,IND,2473,6
+Koro,Koro,IDN,7990,1
+Koryaks,Koryaks,RUS,239617,9
+Kotoko,Kotoko,CMR TCD,10196,4
+Kpelle,Kpelle,GIN LBR,18203,2
+Kryz,Kryz,AZE,158,2
+Kubu and Akits,Kubu and Akits,IDN,2641,8
+Kui,Kui,KHM LAO THA,29540,11
+Kulango,Kulango,BFA CIV GHA,30132,3
+"Kumaonis, Garhwalis","Kumaonis, Garhwalis and other Western and Central Paharis",IND NPL,72068,3
+Kumuk,Kumuk (Kumyks),RUS,6559,6
+Kunama,Kunama,ERI,8959,1
+Kupangs,Kupangs (Helonese),IDN,394,2
+Kurds,Kurds,ARM AZE IRN IRQ SYR TUR,323902,63
+Kusaieans,Kusaieans,FSM,129,1
+Kuyonon,Kuyonon,PHL,2035,5
+Kwakiutl,Kwakiutl,CAN,6004,2
+Lacandons,Lacandons,GTM MEX,6168,3
+Ladakhs,Ladakhs,IND,39722,2
+Lagoon tribes,"Lagoon tribes: Atie, Abe, Kyama, Ari, Abure, Aladian, Avikam, Gwa, Metyibo, Krobu",CIV,16846,6
+Lahu,Lahu,CHN LAO MMR THA,13020,10
+Laki,Laki (Tolaki),IDN,11550,1
+Laks,Laks,RUS,3232,6
+Lamet,Lamet,LAO,1367,1
+Lampongs,Lampongs (Abungs and.Pubians),IDN,24495,2
+Lanao,Lanao (Maronao),PHL,5554,2
+Lao,Lao,KHM LAO MMR THA VNM,294085,15
+Laruntuks,Laruntuks,IDN,1283,1
+Lati and Lakwa,Lati and Lakwa,VNM,891,2
+Lebanon Arabs,Lebanon Arabs,LBN,10240,1
+Lenca,Lenca,HND SLV,1563,2
+Lengua,Lengua,PRY,19385,1
+Lepchas,Lepchas,BTN IND,3523,5
+Letts,Letts (Latvians),LVA RUS,63421,30
+Lezghians,Lezghians,AZE RUS,5141,5
+Li,Li,CHN,15121,2
+Libya Arabs,Libya Arabs,DZA EGY LBY NER SDN TUN,1125023,7
+Limbus,Limbus,IND NPL,3129,2
+Lio,Lio,IDN,1604,1
+Lisu,Lisu,CHN MMR,21622,12
+Lithuanians,Lithuanians,BLR LTU LVA RUS,59093,18
+Livonians,Livonians,LVA,281,1
+Loba,"Loba (Abor, Miris, Mishmis, Daflas, Apatanis, Akas)",BTN IND,68311,8
+Lobi,"Lobi (incl. Mbuin, Ga)",BFA CIV GHA MLI,79206,6
+Loinangs,Loinangs,IDN,8679,1
+Lom,Lom,IDN,256,1
+Loma,Loma,GIN LBR,20252,4
+Lotuko,Lotuko,SDS,15221,1
+Lu,Lu,LAO VNM,6892,9
+Lubu,Lubu,IDN,1099,2
+Lur,"Lur (incl. Kuhgalu, Mamassani)",IRN IRQ,72367,16
+Lusatians,Lusatians,DEU,800,1
+Lushei,Lushei,IND,18630,1
+Luxemburgers,Luxemburgers,LUX,2578,1
+Lâz,Lâz,TUR,5357,1
+Ma,"Ma (incl. Lat, Lagia, Tolop, Kasseng, Tola)",KHM VNM,16001,4
+Maba (incl. Masalit),Maba (incl. Masalit),IDN SDN TCD,30950,5
+Macapai,Macapai,BRA,2521,1
+Macassai,Macassai,TLS,1614,1
+Macedonians,Macedonians,ALB GRC MKD,23386,4
+Macu,Macu,BRA VEN,75561,4
+Madurese,Madurese,IDN,16707,11
+Magars,Magars,NPL,3410,3
+Magindanao,Magindanao,PHL,5871,3
+Maka,Maka,CAF CMR COG GNQ,49500,17
+Makassarese,Makassarese,IDN,5047,4
+Makonde,Makonde,MOZ TZA,53278,2
+Makua,Makua (incl. Lomwe),MOZ MWI TZA,290089,6
+Malagasy,Malagasy,MDG,596031,1
+Malavi,Malavi,MOZ MWI TZA ZMB ZWE,303231,14
+Malayalis,Malayalis,IND,46305,3
+Malays of Malaya,Malays of Malaya,KHM MYS THA,129862,16
+Maler,Maler,IND,797,1
+Maltese,Maltese,MLT,295,1
+Mambai,Mambai,TLS,3897,2
+Mame,Mame,GTM MEX,7740,4
+Manchus,Manchus,CHN,26831,36
+Mandara,"Mandara (incl. Matakam, Gidar)",CMR NGA,14021,2
+Mandars,Mandars,IDN,3176,2
+Mandaya,Mandaya,PHL,6105,1
+Mandingo,"Mandingo (Malinke, Bambara, Diula)",BFA CIV GHA GIN GMB GNB MLI MRT SEN SLE,489924,24
+Mandjak,Mandjak,GNB SEN,3529,4
+Manggarai,Manggarai,IDN,6940,3
+Mangguangan,Mangguangan,PHL,1421,1
+Mangyan,Mangyan,PHL,2904,2
+Manipuris,Manipuris (Meithei),IND,7598,1
+Maniteneris,Maniteneris,BOL BRA PER,312751,10
+Mano,Mano,CIV GIN LBR,41635,4
+Manobo,Manobo,PHL,8704,2
+Mansi,Mansi,RUS,108985,6
+Maonan,Maonan,CHN,298,1
+Maopitians,Maopitians,BRA,6012,1
+Maoris,Maoris,NZ(fips) NZL,11106,4
+Marathis,Marathis,IND,338280,8
+Mare,Mare (Bunaks),IDN TLS,2052,4
+Mari,Mari,RUS,21540,33
+"Marind-anim, Sentani","Marind-anim, Sentani, Ekari, Djabi, Tapiro, and other Papuan peoples",IDN,361144,9
+Marquesans,Marquesans,PYF,700,2
+Marshallese,Marshallese (Marshall Islanders),MHL,32,1
+Masa,Masa,CMR TCD,24835,4
+Masai,Masai,KEN TZA,127370,3
+Mashona,Mashona,BWA MOZ ZWE,316308,9
+Matagalpa,Matagalpa,NIC,149,1
+Matebele,Matebele,ZWE,45103,2
+Matlatzincans,Matlatzincans (Pirindas),MEX,240,1
+Mayas,Mayas,BLZ MEX,111792,7
+Mayo,Mayo,MEX,8231,3
+Mayorunas,Mayorunas,BOL BRA PER,234847,12
+Mazanderani,Mazanderani,IRN,20723,1
+Mazatecs,Mazatecs,MEX,2374,1
+Mba,Mba (Dongo),COD,10455,3
+Mbum,Mbum,CAF CMR,27965,13
+Melanaus,Melanaus,BRN MYS,7424,8
+Melanesians of Banks Isls.,Melanesians of Banks Isls. and northern New Hebrides,VUT,10584,11
+Melanesians of Bismarck Archipelago,Melanesians of Bismarck Archipelago,PNG,32260,11
+Melanesians of New Caledonia,Melanesians of New Caledonia and Loyalty Isls.,NCL,13853,11
+Melanesians of New Guinea,Melanesians of New Guinea,PNG,35979,26
+Melanesians of Santa Cruz Isls.,Melanesians of Santa Cruz Isls.,SLB,756,2
+Melanesians of Solomon Isls.,Melanesians of Solomon Isls.,PNG SLB,27436,21
+Melanesians of southern New Hebrides,Melanesians of southern New Hebrides,VUT,1751,3
+Mende,Mende,LBR SLE,22066,4
+Mentawei,Mentawei,IDN,5917,4
+Mexicans,Mexicans,MEX USA,2035253,73
+Miao,Miao,CHN LAO THA VNM,85810,125
+Mikirs,Mikirs,IND,1561,1
+Minahasa,Minahasa,IDN,4257,1
+Minangkabaus,Minangkabaus,IDN,73127,3
+Miskitos,Miskitos,HND NIC,22699,3
+Mixe,Mixe,MEX,5160,1
+Mixtec,Mixtec,MEX,28859,6
+Mnong and Brao,Mnong and Brao,KHM LAO VNM,41024,3
+Mojo,Mojo,BOL,9705,2
+Moldavians,Moldavians,GEO KAZ MDA RUS UKR,31228,19
+Mon (Talaing),Mon (Talaing),MMR THA,15956,3
+Mongo,Mongo,COD,552249,2
+Mongols,Mongols,AFG,1257,2
+Mongols of Chinese Peoples' Republic,Mongols of Chinese Peoples' Republic,CHN,1200493,55
+Montagnais,Montagnais,CAN,311,1
+Montenegrins,Montenegrins,MNE SRB,13130,4
+Mordva,Mordva (Mordvinians),RUS,28000,130
+More (Itene),More (Itene),BOL BRA,74723,3
+Mori,Mori,IDN,16704,3
+Morocco Arabs,Morocco Arabs,DZA ESP MAR,333333,13
+Moru-Mangbetu,Moru-Mangbetu,COD SDS UGA,101369,11
+Moru-Mangbetu and Sere-Mundu-speaking Pygmy tribes,"Moru-Mangbetu and Sere-Mundu-speaking Pygmy tribes: Efe, Basua, etc.",COD,42142,6
+Mossi,"Mossi (incl. Dagomba, Mamprusi, Nankanse and Dagari)",BFA GHA TGO,123594,4
+Motilones,Motilones (Yuko),COL VEN,18373,2
+Mpongwe,Mpongwe,COG GAB,56574,4
+Mubi,Mubi,TCD,46495,3
+"Muisca, Paese, Cofan, etc.","Muisca, Paese, Cofan, etc.",COL ECU VEN,110850,6
+Mulao,Mulao,CHN,935,2
+Mumuye,Mumuye,NGA,1959,1
+Muna,Muna,IDN,3123,1
+Mundas,Mundas,IND,4217,3
+Muong,Muong,VNM,14193,6
+Mura,Mura,BRA,68257,6
+Murle,Murle,ETH SDS,47995,3
+Muruts and Kelabits,Muruts and Kelabits,IDN MYS,38593,3
+Muscogee,Muscogee,USA,2335,2
+Nabaloi,Nabaloi,PHL,2022,1
+Nagas,"Nagas (Ao, Sema, Lhota, Rengma, etc.)",IND MMR,26318,2
+Nageh,Nageh,IDN,2297,1
+Nahsi,Nahsi,CHN,12426,3
+Nalu,Nalu,GIN GNB,3022,2
+Nambikwara,"Nambikwara (Navaite, Tagnani, etc.)",BRA,160583,1
+Nanaians,Nanaians (Hoche),CHN RUS,48406,14
+Nandi,Nandi,KEN UGA,17793,4
+Nauruans,Nauruans,NRU,27,1
+Navahos,Navahos,USA,67106,2
+Ndebele,Ndebele,ZAF,28452,2
+Nenets,Nenets,RUS UR(fips),685962,31
+Nepalese,"Nepalese (Gurkhas, Khas-Kura)",BTN IND NPL,71467,8
+New Zealanders,New Zealanders (Pakehas),NZ(fips) NZL,257304,13
+Newars,Newars,NPL,3063,10
+Ngada,Ngada,IDN,628,1
+Ngadju,Ngadju (incl. Otdanum),IDN,158460,6
+Nganasans,Nganasans,RUS UR(fips),313309,6
+Ngbandi,Ngbandi,COD,32582,2
+Ngiri,"Ngiri (incl. Ngundi, Bamitaba)",CAF COD COG,59030,10
+Ngombe,Ngombe,COD,88014,4
+Niassans,Niassans,IDN,5853,6
+Nicaraguans,Nicaraguans,HND NIC,109607,3
+Nicobarese,Nicobarese,IND,1693,5
+Niueans,Niueans,NIU,251,1
+Nivkhs,Nivkhs,RUS,17000,6
+Noemfoor,Noemfoor (Nuforese),IDN,4209,3
+Noghays,Noghays,RUS,2335,11
+Nootka,Nootka,CAN,571,1
+Northern Lwo,Northern Lwo,SDN SDS,55017,12
+Norwegians,Norwegians,CAN FIN NOR,316142,6
+Nua,Nua,CHN MMR,9054,4
+Nubians,Nubians,EGY SDN,20523,12
+Nuer,Nuer,ETH SDS,87759,3
+Nung and Giai,Nung and Giai,VNM,8610,7
+Nupe,Nupe,NGA,55531,4
+Nuristanis,Nuristanis (Kafirs},AFG,5777,1
+Oases Berbers,Oases Berbers,DZA LBY MAR TUN,17849,20
+Ojibway,"Ojibway (Chippewa), Menominee, Shawnee",CAN USA,8970,9
+Olcha,Olcha,RUS,1602,2
+Olöts,Olöts,MNG,4489,1
+Opata,Opata,MEX,518,1
+Oraons,Oraons,BTN IND,7662,5
+Oriyas,Oriyas,IND,160676,10
+Ormuri,Ormuri (Baraki),AFG,629,1
+Oroches,Oroches,RUS,40488,2
+Orochons,Orochons,CHN,38317,6
+Oroks,Oroks,RUS,575,1
+Ossetes,Ossetes,GEO RUS,11447,19
+Otomi,Otomi,MEX,15201,8
+Outliers (Polynesians of Melanesia),Outliers (Polynesians of Melanesia and Micronesia),NCL SLB,805,3
+Ovambo,Ovambo,AGO NAM,168588,3
+Ovimbundu,Ovimbundu,AGO,189169,1
+Oyampi,Oyampi,BRA FRA,37269,2
+Pacaja,Pacaja,BRA,68864,3
+Pai,Pai,CHN,14557,8
+Paiconecas,Paiconecas,BOL BRA,75952,3
+Palaung,Palaung,CHN MMR,6213,3
+Palu,Palu,IDN,9711,1
+Pamir Tajiks,"Pamir Tajiks: Yazghulems, Bartangs, Roshanis, Shugnanis, Vakhanis, Ishkashimis, Badzhui, Khuf, Sarykolese, Sanglechis, Munjanis",AFG CHN TJK,44719,5
+Pampangan,Pampangan,PHL,2642,1
+Panamans,Panamans,PAN,45246,4
+Panare,Panare,BRA GUY VEN,369555,8
+Pangasinan,Pangasinan,PHL,3002,2
+Panjabis,Panjabis,IND PAK,127183,11
+Paoan,Paoan,CHN,756,1
+Papago,Papago,MEX USA,14511,3
+Papuans of New Britain and New Ireland,Papuans of New Britain and New Ireland,PNG,16135,4
+Papuans of New Guinea,Papuans of New Guinea,PNG,371811,5
+Papuans of Solomon Isls.,Papuans of Solomon Isls.,PNG SLB,7815,4
+Parachi,Parachi,AFG,602,1
+Paraguayans-Guarani,Paraguayans-Guarani,PRY,223569,5
+Pase,Pase,BRA COL,159568,4
+Pashai,Pashai,AFG,5713,1
+Paya,Paya,HND,10523,1
+Pedi,Pedi,BWA ZAF ZWE,58208,3
+Pepel,Pepel,GNB,870,1
+Persians,Persians,AFG IRN IRQ,659445,23
+Peruvians,Peruvians,PER,345861,15
+Phuteng,Phuteng (Laoteng),LAO,11815,3
+Pima,Pima,MEX USA,4761,2
+Pipil,Pipil,SLV,466,1
+Pitcairners,Pitcairners,NFK,49,1
+Pocoman,Pocoman,GTM,1326,4
+Pocomchi,Pocomchi,GTM,2116,1
+Poles,"Poles (incl. Mazurs, Kashubs)",BLR BRA CZE KAZ LTU LVA POL ROU RUS UKR,337064,74
+Ponapeans,Ponapeans,FSM,391,1
+Popolocs of Puebla State,Popolocs of Puebla State,MEX,1705,4
+Popolocs of Veracruz State,Popolocs of Veracruz State,MEX,1309,1
+Portuguese,Portuguese,CPV PRT,96081,17
+Poso,Poso,IDN,13792,3
+Puerto Ricans,Puerto Ricans,PRI,9197,1
+Pukapukans,Pukapukans,CW(fips),1,1
+Pulang,Pulang (Puman),CHN,1840,3
+"Punans, Beketans","Punans, Beketans, Ukits and Basaps",IDN MYS,5700,5
+Puok and Ksakau,Puok and Ksakau,VNM,287,1
+Puyi,Puyi,CHN,26110,22
+Quechua,Quechua,ARG BOL CHL COL ECU PER,921259,21
+Quiche,Quiche,GTM,7763,3
+Raglai,"Raglai (incl. Churu; Noang, Bih)",VNM,4315,1
+Rajasthanis,Rajasthanis,IND PAK,320832,11
+Redjang-Lebongs,"Redjang-Lebongs, Ampat-Lawans, Semendos, Paminggs, etc.",IDN,25551,1
+Rhaetoromanians,"Rhaetoromanians (Friules, Ladinos, Romanches)",CHE ITA,8042,5
+"Riau, Palembang","Riau, Palembang, Djambi, Kalimantan Malays, Djakartans, etc.",BRN IDN MYS,335569,83
+Rif,Rif,DZA MAR,3910,4
+Roshanls,Roshanls,TJK,960,1
+Rotinese,Rotinese,IDN,3469,5
+Rumanians,Rumanians (Romanians),HUN ROU SRB UKR,212618,33
+Russians,Russians,ARM AZE BLR BRA CAN EST GEO KAZ KGZ LTU LVA MDA ROU RUS TJK TKM UKR UR(fips) URY UZB,6846951,1154
+Rutuls,Rutuls,RUS,1213,1
+Saami,Saami (Lapps),FIN NOR RUS SWE,121249,16
+Sadang,Sadang,IDN,25130,3
+Saho,Saho,ERI ETH,1457,4
+Salars,Salars,CHN,1482,1
+"Salawati, Mairassi, Madiki","Salawati, Mairassi, Madiki, Kuri, Yamur and other",ID(fips) IDN,28446,11
+Salish,Salish,CAN USA,10041,4
+Salvadorians,Salvadorians,SLV,19873,1
+Sambal,Sambal,PHL RP(fips),2744,3
+Samoans,Samoans,ASM WSM,3120,2
+Sandawe,Sandawe,TZA,4901,1
+Sangirese,Sangirese,IDN,50,1
+Santals,Santals,BTN IND,20240,13
+Sanu,Sanu,BFA MLI,12034,4
+Sari-Uighurs,Sari-Uighurs,CHN,4059,2
+Sasaks and Bodhas,Sasaks and Bodhas,IDN,4432,2
+Savaras,Savaras,IND,3293,3
+Savu,Savu,IDN,427,1
+Scotsmen,Scotsmen,GBR,67682,16
+Sea Nomads or Sea Gipsies (Orang-Laut),"Sea Nomads or Sea Gipsies (Orang-Laut): Bajau, Illanuns, Suluks, Obi, Binads, Sekah, Pesukuans, Baroks",ID(fips) IDN MYS,9279,42
+Sedang,Sedang (incl. Rongao),LAO VNM,13263,2
+Selkups,Selkups,RUS,172619,7
+Selung,Selung,MMR,1650,6
+Semangs,Semangs,MYS THA,3805,9
+Senoi,Senoi,MYS,2359,5
+Senufo,Senufo,BFA CIV MLI,104734,5
+Seran Islanders,Seran Islanders,IDN,16170,3
+Serbs,"Serbs (incl. Bunyevatzes, Shokatzes)",ALB BIH HRV HUN KOS ROU SRB,113636,38
+Sere-Mundu,"Sere-Mundu: Ndogo-Sere, Mundu-Ngbaka",CAF COD COG SDS,45493,24
+Serer,Serer,SEN,8604,3
+Shahseven,Shahseven,IRN,13786,10
+Shan,Shan,MMR THA,134794,12
+Shawiya,Shawiya,DZA,2767,2
+She,She,CHN,8107,12
+Sherpas,Sherpas,CHN NPL,5082,2
+Shina,Shina,IND PAK,29044,5
+Shleuh,Shleuh,MAR,35109,5
+Shoa-Arabs,Shoa-Arabs,CMR NGA TCD,42825,9
+Shors,Shors,RUS,5553,2
+Shoshones,"Shoshones: Utah, Comanches, etc.",USA,29346,11
+Shugnanis,Shugnanis,TJK,8526,2
+Shuichia,Shuichia,CHN,4091,1
+Siamese,Siamese (Khon-Tai),KHM THA,129414,8
+Sibo,Sibo,CHN,3286,3
+Sidamo,"Sidamo: Kambatta, Ometo (Uolamo, Chara, Koyra), Gimirra, Kaffa, Mao, Shinasha, Yamma, Konso-Geleba",ETH KEN,120744,6
+Sikka,Sikka,IDN,1514,1
+Simalur,Simalur,IDN,1627,2
+Sindhs,Sindhs,PAK,133880,7
+Sinhalese,Sinhalese,LKA,47317,8
+Sioux,"Sioux: Dakotas, Assiniboins, Apsarokas (Crow), Osages, etc.",USA,34833,10
+Slovaks,Slovaks,HUN ROU SRB SVK,42903,28
+Slovenes,Slovenes,AUT HUN SVN,20734,4
+"Sobei, Yamna, Bonggo, Tobati a","Sobei, Yamna, Bonggo, Tobati and other West Irian Melanesians",IDN,5768,1
+Solor,Solor,IDN,2511,4
+Somalis,Somalis,ETH KEN SOM,1043684,12
+"Somba (incl. Berba, Bilapila)","Somba (incl. Berba, Bilapila)",BEN GHA TGO,25458,4
+Songai,Songai,BEN BFA MLI NER NGA,95416,13
+Soninke,Soninke,BFA MLI MRT SEN,78411,16
+Southern Lwo,Southern Lwo,COD SDS,6527,2
+Spaniards,Spaniards,ESP GIB,420925,15
+Sre,Sre,VNM,1162,1
+Stieng,Stieng,KHM VNM,7491,4
+Subanon,Subanon,PHL,5849,1
+Sudan Arabs,Sudan Arabs,CAF ERI ETH SDN SDS TCD,1728525,30
+Sui,Sui (incl. Alak),LAO THA VNM,25547,5
+Suk,Suk,KEN,18387,1
+Sula,Sula,IDN,4761,4
+Sulu-Samal,Sulu-Samal,MYS PHL,13961,19
+Sumbanese,Sumbanese,IDN,10901,1
+Sumbawanese,Sumbawanese,IDN,8852,4
+Sumu,Sumu,HND NIC,14155,2
+Sundanese,Sundanese,IDN,39596,7
+Sunwars,Sunwars,NPL,2827,2
+Susu,Susu (incl. Dyalonke),GIN MLI SEN SLE,42490,10
+Swahili,Swahili,COM FRA KEN MOZ SOM SYC TZA,36236,9
+Swazi,Swazi,SWZ ZAF,48138,4
+Swedes,Swedes,ALD CAN FI(fips) FIN SW(fips) SWE USA,448663,26
+Syria Arabs,Syria Arabs,JOR SYR TUR,259414,6
+Tabasarans,Tabasarans,RUS,857,1
+Tagakoolo,Tagakoolo,PHL,1654,2
+Tagalog,Tagalog,PHL,33294,9
+Tagbanuwa and Palawan,Tagbanuwa and Palawan,PHL,6258,1
+Tahitians,Tahitians,PYF,1395,3
+Taimanis,Taimanis,AFG,22792,1
+Tajiks,Tajiks (Tadzhiks),AFG IRN KGZ TJK UZB,156034,79
+Talaud,Talaud,ID(fips) IDN,1994,6
+Talyshes,Talyshes,AZE IRN,5412,4
+Tama,Tama,CAF SDN TCD,26360,7
+Tamangs (Murmis),Tamangs (Murmis),IND NPL,9764,10
+Tamazight,Tamazight,MAR,29709,4
+Tamils,Tamils,IND LKA MYS,153417,26
+Tanimbar Islanders,Tanimbar Islanders,IDN,4192,4
+Tarahumara,Tarahumara,MEX,35082,3
+Tarascans,Tarascans,MEX,3686,3
+Tatars,Tatars,BGR CHN KAZ ROU RUS TJK UZB,103574,254
+Tatog,Tatog,TZA,3980,1
+Tats,Tats,AZE IRN RUS,4623,8
+Tay,Tay (Tho),CHN VNM,44384,37
+Tehuelche and Óna,Tehuelche and Óna,ARG,4740,1
+Telugu,Telugu (Andhra),IND,289948,18
+Tem,"Tem (incl. Kabre, Loso)",BEN GHA TGO,14760,7
+Temaini,Temaini,SDN,2773,2
+Tenda,"Tenda (Badyara, Konyagi, Bassari)",GIN GNB SEN,6006,3
+Tenetehara,"Tenetehara (Guajajara, Tembe, etc.)",BRA,49898,5
+Tenggerese,Tenggerese,IDN,181,1
+Tepehua,Tepehua,MEX,394,1
+Tepehuanos,Tepehuanos,MEX,10196,1
+Ternate,Ternate,IDN,2864,8
+Terraba,Terraba,CRI PAN,1459,2
+Teso,Teso,ETH KEN SDS UGA,93301,5
+Tetum,Tetum (Belu),IDN TLS,6654,4
+Teymurs,Teymurs,AFG IRN,16548,4
+"Thado, Mhar, Hallam, Marings,","Thado, Mhar, Hallam, Marings, Vaiphei, etc.",IND,10911,2
+"Thai (incl. Thai Nea, Thai Pho)","Thai (incl. Thai Nea, Thai Phong, Phutai)",LAO VNM,69273,24
+Tharu,Tharu,NPL,5249,6
+Tibetan-speaking peoples of Bhutan,Tibetan-speaking peoples of Bhutan,BTN IND,25442,5
+Tibetans,"Tibetans (incl. Hsifan, Chiajung)",CHN,1598867,27
+Tigrai,Tigrai,ETH,62222,3
+Tigre,Tigre,ERI,29087,4
+Tikar,Tikar,CMR NGA,21547,4
+Tinggian,Tinggian,PHL,2673,1
+Tippera,Tippera (Tipura),IND,2954,1
+Tirahi,Tirahi,AFG,428,1
+Tirio,Tirio,BRA FRA GUY SUR,235529,8
+"Tirurai, Dulangan, Tagabili","Tirurai, Dulangan, Tagabili",PHL,4162,1
+Tiv,"Tiv (incl. Ekoi, Boki, Jarawas)",CMR NGA,86373,4
+Tlapanecs,Tlapanecs,MEX,3296,2
+Tlinkit,Tlinkit,US(fips) USA,61213,32
+Toala,Toala,IDN,175,1
+Toba,Toba,ARG BOL BRA PRY,49030,10
+Tobelo,Tobelo,IDN,5685,9
+Tofalar,Tofalar,RUS,21840,1
+Togo tribes,"Togo tribes: Avatime, Nyangbo, Tafi, Logba, Likpe, Lefana (Lelemi), Ahlo, Bowili, Akpafu, Santrokofi, Adele, Akposo, Akebu",GHA TGO,7376,5
+Tojolabali,Tojolabali (Kanjobali),GTM MEX,7748,2
+Tokode,Tokode,TLS,594,1
+Tominis,Tominis,IDN,9670,3
+Tonga,Tonga,ZMB ZWE,173939,2
+Tongans,Tongans,TON,459,1
+Torgut,Torgut,MNG,16103,1
+Toromonas,Toromonas,BOL,13598,1
+Torres Strait Islanders,Torres Strait Islanders,AUS,823,3
+Torrupan,Torrupan (Jikaque),HND,155,1
+Totonacos,Totonacos,MEX,6779,1
+Trinidad Islanders,Trinidad Islanders,TTO,1189,1
+Tsakhurs,Tsakhurs,AZE RUS,857,2
+Tseltal,Tseltal,MEX,14670,2
+Tsimshian,Tsimshian,CAN USA,21049,7
+Tsonga,Tsonga,MOZ SWZ ZAF ZWE,223558,4
+Tsutujil,Tsutujil,GTM,1069,1
+Tsuva,Tsuva,BRA,5898,2
+Tuaregs,Tuaregs,BFA DZA LBY MLI NER TCD TUN,1533800,21
+Tubu,Tubu (Tibbu),LBY NER TCD,841105,7
+Tuchia,Tuchia,CHN,9655,3
+Tujen,Tujen (Monguor),CHN,3642,4
+Tulu,Tulu,IND,5752,1
+Tulung,Tulung,CHN,918,1
+Tung,Tung,CHN,13325,8
+Tunghsiang,Tunghsiang,CHN,959,1
+Tunisia Arabs,Tunisia Arabs,TUN,155362,3
+Turkic tribes of southern and eastern Iran,"Turkic tribes of southern and eastern Iran (Nafar, Baharlu, Inanlu, Teymurtash, Houdari, Karai, Khorasani, Pichagchi, Karagozlu, etc.)",IRN,44881,18
+Turkmens,Turkmens (Turkomans),AFG IRN IRQ RUS SYR TKM TUR UZB,514821,58
+Turks,Turks,BGR CYN CYP GRC MKD ROU SYR TUR,591865,77
+Tuvinians,Tuvinians,MNG RUS,189040,5
+US Americans,US Americans,GUM PAN US(fips) USA,7214104,114
+Udeghe,Udeghe,RUS,41364,4
+Udi,Udi,AZE,105,1
+Udmurts,Udmurts,RUS,30240,32
+Uighurs,Uighurs,CHN KAZ KGZ,607061,47
+Ukrainians,Ukrainians,BLR CAN KAZ KGZ MDA ROU RUS SVK UKR,692881,402
+Ulva,Ulva,NIC,167,1
+Uriankhai of former Shabinsky area,Uriankhai of former Shabinsky area,MNG,22759,1
+Uriankhai-Monchak,Uriankhai-Monchak,MNG,5032,1
+Uruguayans,Uruguayans,URY,174433,2
+Uspantecs,Uspantecs,GTM,592,1
+Utan,Utan,IDN,323,1
+Uzbeks,Uzbeks,AFG CHN KAZ KGZ TJK TKM UZB,211162,92
+Vankieu,"Vankieu (incl. Ruk, May, Bru, Khua, Toi-Oi)",LAO VNM,5889,4
+Ve,Ve (incl. Jeh),VNM,2123,1
+Veddas,Veddas,LKA,892,4
+Venezuelans,Venezuelans,COL VEN,472577,4
+Vepses,Vepses,RUS,3928,3
+Vietnamese,Vietnamese (Kinh),CHN KHM THA VNM,107431,28
+Wa,Wa (Kawa),CHN MMR THA,21647,12
+Waboni,Waboni,KEN SOM,5324,3
+Wachokwe,Wachokwe,AGO COD ZMB,296287,9
+Wadjagga,Wadjagga,KEN TZA,9926,2
+Wafipa,Wafipa,MWI TZA ZMB,80191,7
+Wagogo,Wagogo,TZA,36501,1
+Wagosha,Wagosha,ETH SOM,6138,6
+Wahehe,Wahehe,TZA,86988,1
+Wai,Wai (incl. Kono),GIN LBR SLE,14957,5
+Wakash,Wakash: Nootka and Kwakiutl,CAN,15735,1
+Wakinga,Wakinga,MWI TZA ZMB,37847,8
+Walloons,Walloons,BEL,16014,2
+Waluchazi,"Waluchazi (incl. Waluimbe, Wambundu)",AGO ZMB,112368,8
+Wandama,Wandama (Windesi),IDN,6171,4
+Wanyamwezi,Wanyamwezi (incl. Wasukuma),TZA,216297,2
+Wanyaneka,Wanyaneka,AGO,99301,1
+Wanyaturu,Wanyaturu,TZA,23303,1
+Wanyika,Wanyika,KEN TZA,27061,2
+Wapare,Wapare,TZA,8825,1
+Wapokomo,Wapokomo,KEN,10841,2
+Waropens,Waropens,IDN,7296,3
+Warrau,Warrau,VEN,20039,1
+Wasagara,Wasagara,TZA,20417,1
+Washambala,Washambala,TZA,19941,1
+Wateita,Wateita,TZA,318,1
+Wayao,Wayao,MOZ MWI TZA,148636,5
+Wayeye,Wayeye,AGO BWA NAM,78968,6
+Wazaramo,Wazaramo,TZA,31230,1
+Welsh,Welsh,GBR,15125,3
+West Sahara Arabs,West Sahara Arabs,MAR MLI MRT NER SEN,1308885,11
+Wolof,Wolof,GMB SEN,35632,9
+Xosa,Xosa,ZAF,168017,6
+Yaghnobis,Yaghnobis,TJK,730,1
+Yakan,Yakan,PHL,878,1
+Yakuts,Yakuts,RUS UR(fips),2111958,63
+Yamamadis,Yamamadis,BRA,52917,1
+Yamana,Yamana (Yahgan),ARG CHL,3039,2
+Yao,Yao,CHN LAO MMR THA VNM,44747,71
+Yaqui,Yaqui,MEX,1000,1
+Yaruro,Yaruro,COL VEN,256430,4
+Yazghulems,Yazghulems,TJK,1663,1
+Yi,"Yi (incl. Chila, Pupiao, Lolo)",CHN VNM,108834,84
+Yoruba,Yoruba,BEN NGA TGO,139123,6
+Yuang,Yuang,LAO,1516,2
+Yukaghirs,Yukaghirs,RUS,50484,4
+Yukuna,Yukuna,BRA COL,11433,2
+Yure,Yure,BRA COL PER,161542,3
+Zagawa,Zagawa,SDN TCD,57688,3
+Zakhchins,Zakhchins,MNG,15332,1
+Zapotecs,Zapotecs,MEX,37625,4
+Zoque,Zoque,MEX,12463,3
+Zulus,Zulus,MOZ SWZ ZAF,122158,4

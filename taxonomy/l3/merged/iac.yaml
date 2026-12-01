@@ -1,0 +1,905 @@
+# L3/L4 seed for iac. Staging file: no gid (merged by pipeline.taxonomy_merge).
+- id: iac.persian_people
+  name: Persian
+  level: 3
+  parent: iac.persian
+  endonym: فارس
+  alt_names:
+  - Persians
+  - Farsi
+  - Ajam
+  - Sistani
+  - Larestani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Id carries ''_people'' because ''iac.persian'' is the L2. Iranian Baha''is and Zoroastrians are Persian here: religion does not make a leaf.'
+- id: iac.tajik
+  name: Tajik
+  level: 3
+  parent: iac.persian
+  endonym: Тоҷикон
+  alt_names:
+  - Tajiks
+  - Tadzhiks
+  - Farsiwan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.lur
+  name: Lur
+  level: 3
+  parent: iac.persian
+  endonym: لُر
+  alt_names:
+  - Lurs
+  - Kuhgalu
+  - Mamasani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.bakhtiari
+  name: Bakhtiari
+  level: 3
+  parent: iac.persian
+  endonym: بختیاری
+  alt_names:
+  - Bakhtiaris
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.gilaki
+  name: Gilaki
+  level: 3
+  parent: iac.persian
+  endonym: گیلک
+  alt_names:
+  - Gilak
+  - Galesh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.mazandarani
+  name: Mazandarani
+  level: 3
+  parent: iac.persian
+  endonym: مازرونی
+  alt_names:
+  - Mazanderani
+  - Tabari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.talysh
+  name: Talysh
+  level: 3
+  parent: iac.persian
+  endonym: Tolışon
+  alt_names:
+  - Talyshes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.tat
+  name: Tat
+  level: 3
+  parent: iac.persian
+  endonym: Tati
+  alt_names:
+  - Tats
+  - Caucasian Tats
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Muslim and Christian Tats; Tat-speaking Jews are mena.mountain_jewish.
+- id: iac.aimaq
+  name: Aimaq
+  level: 3
+  parent: iac.persian
+  endonym: ایماق
+  alt_names:
+  - Chahar Aimaq
+  - Firozkohi
+  - Firoz-Kohis
+  - Jamshidi
+  - Taimani
+  - Teymuri
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.parsi
+  name: Parsi
+  level: 3
+  parent: iac.persian
+  endonym: પારસી
+  alt_names:
+  - Parsee
+  - Irani (India)
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ethnoreligious leaf (brief section 5).
+- id: iac.kurd
+  name: Kurd
+  level: 3
+  parent: iac.kurdish
+  endonym: Kurd / کورد
+  alt_names:
+  - Kurds
+  - Kurmanji
+  - Sorani
+  - Feyli
+  - Hawrami
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.zaza
+  name: Zaza
+  level: 3
+  parent: iac.kurdish
+  endonym: Zaza / Kirmanc
+  alt_names:
+  - Zazas
+  - Dimili
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.yazidi
+  name: Yazidi
+  level: 3
+  parent: iac.kurdish
+  endonym: Êzîdî
+  alt_names:
+  - Yezidis
+  - Ezidi
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Own leaf, not a Kurdish sub-group (L2 note, brief section 5).
+- id: iac.shabak
+  name: Shabak
+  level: 3
+  parent: iac.kurdish
+  endonym: شبك
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.pashtun
+  name: Pashtun
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: پښتانه
+  alt_names:
+  - Pashtuns
+  - Pathans
+  - Pukhtun
+  - Afghans (Pushtuns, Pathans)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Pashtun under this L1.'
+- id: iac.baloch
+  name: Baloch
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: بلوچ
+  alt_names:
+  - Baluch
+  - Baluchis
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (brief).
+- id: iac.brahui
+  name: Brahui
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: براہوئی
+  alt_names:
+  - Brahvi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Dravidian language, placed with Baloch by homeland.'
+- id: iac.pamiri
+  name: Pamiri
+  level: 3
+  parent: iac.eastern_iranian
+  endonym: null
+  alt_names:
+  - Pamir Tajiks
+  - Shughni
+  - Rushani
+  - Bartangi
+  - Yazghulami
+  - Wakhi
+  - Ishkashimi
+  - Sarikoli
+  - Munji
+  - Tajik (China)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: China's official 'Tajik' nationality (Sarikoli and Wakhi speakers) is this leaf.
+- id: iac.turkish
+  name: Turkish
+  level: 3
+  parent: iac.oghuz
+  endonym: Türkler
+  alt_names:
+  - Turks
+  - Anatolian Turks
+  - Balkan Turks
+  - Western Thrace Turks
+  - Yörük
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (brief): Anatolian Turks under this L1.'
+- id: iac.azerbaijani
+  name: Azerbaijani
+  level: 3
+  parent: iac.oghuz
+  endonym: Azərbaycanlılar
+  alt_names:
+  - Azeri
+  - Azerbaijanians
+  - Shahsevan
+  - Karapapakh
+  - Terekeme
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (brief).
+- id: iac.qashqai
+  name: Qashqai
+  level: 3
+  parent: iac.oghuz
+  endonym: Qaşqayı
+  alt_names:
+  - Kashkais
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.gagauz
+  name: Gagauz
+  level: 3
+  parent: iac.oghuz
+  endonym: Gagauzlar
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (L2).
+- id: iac.turkish_cypriot
+  name: Turkish Cypriot
+  level: 3
+  parent: iac.oghuz
+  endonym: Kıbrıslı Türkler
+  alt_names:
+  - Cypriot Turks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.meskhetian_turk
+  name: Meskhetian Turk
+  level: 3
+  parent: iac.oghuz
+  endonym: Ahıska Türkleri
+  alt_names:
+  - Ahiska Turks
+  - Turks-Meskhetians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.iraqi_turkmen
+  name: Iraqi Turkmen
+  level: 3
+  parent: iac.oghuz
+  endonym: Irak Türkmenleri
+  alt_names:
+  - Turkmen (Iraq)
+  - Turkoman
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Oghuz Turks of Iraq; distinct from tms Turkmen of Turkmenistan.
+- id: iac.syrian_turkmen
+  name: Syrian Turkmen
+  level: 3
+  parent: iac.oghuz
+  endonym: Suriye Türkmenleri
+  alt_names:
+  - Turkmen (Syria)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.khorasani_turk
+  name: Khorasani Turk
+  level: 3
+  parent: iac.oghuz
+  endonym: null
+  alt_names:
+  - Khorasani Turks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.qizilbash
+  name: Qizilbash
+  level: 3
+  parent: iac.oghuz
+  endonym: قزلباش
+  alt_names:
+  - Qizalbash
+  - Kizilbash
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Persian-speaking Shia of Turkic origin in Afghanistan (EPR group); placed by descent.
+- id: iac.other_oghuz
+  name: Other Oghuz Turkic
+  level: 3
+  parent: iac.oghuz
+  endonym: null
+  alt_names:
+  - Afshar
+  - Qajar
+  - Kajars
+  - Khamseh
+  - Nafar
+  - Baharlu
+  - Inanlu
+  - Khalaj
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Small Turkic tribal groups of Iran with no count.
+- id: iac.armenian_people
+  name: Armenian
+  level: 3
+  parent: iac.armenian
+  endonym: Հայեր
+  alt_names:
+  - Armenians
+  - Hay
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'iac.armenian' is the L2. CONTESTED (brief).
+- id: iac.hemshin
+  name: Hemshin
+  level: 3
+  parent: iac.armenian
+  endonym: Hemşinliler
+  alt_names:
+  - Hamshenis
+  - Hemshins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.georgian
+  name: Georgian
+  level: 3
+  parent: iac.kartvelian
+  endonym: ქართველები
+  alt_names:
+  - Georgians
+  - Kartvelians
+  - Adjarians
+  - Ingiloy
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (brief).
+- id: iac.mingrelian
+  name: Mingrelian
+  level: 3
+  parent: iac.kartvelian
+  endonym: მარგალეფი
+  alt_names:
+  - Megrelians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Most report Georgian in Georgia's census.
+- id: iac.svan
+  name: Svan
+  level: 3
+  parent: iac.kartvelian
+  endonym: შვანარ
+  alt_names:
+  - Svans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Most report Georgian in Georgia's census.
+- id: iac.laz
+  name: Laz
+  level: 3
+  parent: iac.kartvelian
+  endonym: ლაზეფე / Lazepe
+  alt_names:
+  - Lâz
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.chechen
+  name: Chechen
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Нохчий
+  alt_names:
+  - Chechens
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.kist
+  name: Kist
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Кисты
+  alt_names:
+  - Kists
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Chechen-related people of Georgia's Pankisi valley, counted by Georgia's census.
+- id: iac.ingush
+  name: Ingush
+  level: 3
+  parent: iac.north_caucasian
+  endonym: ГӀалгӀай
+  alt_names:
+  - Ingushes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.avar
+  name: Avar
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Магӏарулал
+  alt_names:
+  - Avars
+  - Andi
+  - Tsez
+  - Didoi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Andi-Tsez peoples are counted with Avars in Russia's census.
+- id: iac.dargin
+  name: Dargin
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Дарганти
+  alt_names:
+  - Dargwa
+  - Kaitag
+  - Kubachi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.lak
+  name: Lak
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Лакку
+  alt_names:
+  - Laks (Dagestan)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.lezgin
+  name: Lezgin
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Лезгияр
+  alt_names:
+  - Lezgins
+  - Lezghians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.tabasaran
+  name: Tabasaran
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Табасаранар
+  alt_names:
+  - Tabasarans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.agul
+  name: Agul
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Агъулар
+  alt_names:
+  - Aguls
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.rutul
+  name: Rutul
+  level: 3
+  parent: iac.north_caucasian
+  endonym: МыхӀабишды
+  alt_names:
+  - Rutuls
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.tsakhur
+  name: Tsakhur
+  level: 3
+  parent: iac.north_caucasian
+  endonym: ЦӀаӀхбы
+  alt_names:
+  - Tsakhurs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.udi
+  name: Udi
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Udin
+  alt_names:
+  - Udins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.kumyk
+  name: Kumyk
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Къумукълар
+  alt_names:
+  - Kumuk
+  - Kumyks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Turkic language, placed by homeland.'
+- id: iac.karachay
+  name: Karachay
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Къарачайлыла
+  alt_names:
+  - Karachai
+  - Karachays
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (L2).
+- id: iac.balkar
+  name: Balkar
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Малкъарлыла
+  alt_names:
+  - Balkars
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: CONTESTED (L2).
+- id: iac.ossetian
+  name: Ossetian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Ирӕттӕ
+  alt_names:
+  - Ossetes
+  - Ossetians
+  - Iron
+  - Digor
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Iranian language, placed by homeland.'
+- id: iac.abkhaz
+  name: Abkhaz
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Аԥсуаа
+  alt_names:
+  - Abkhazians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.abaza
+  name: Abaza
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Абаза
+  alt_names:
+  - Abazins
+  - Abazinians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.kabardian
+  name: Kabardian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Къэбэрдей
+  alt_names:
+  - Kabardins
+  - Kabardians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.adyghe
+  name: Adyghe
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Адыгэ
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's 'Adyghe' census nationality (Republic of Adygea).
+- id: iac.cherkess
+  name: Cherkess
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Адыгэ
+  alt_names:
+  - Circassians (Karachay-Cherkessia)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's 'Cherkess' census nationality.
+- id: iac.shapsug
+  name: Shapsug
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Шапсыгъ
+  alt_names:
+  - Shapsugs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russian census nationality (≥1,000).
+- id: iac.circassian
+  name: Circassian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: Адыгэ
+  alt_names:
+  - Circassians
+  - Çerkes
+  - Cherkess (diaspora)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Circassian diaspora (Turkey, Jordan, Syria, Israel) and reports not naming Adyghe, Kabardian, Cherkess or Shapsug.
+- id: iac.other_north_caucasian
+  name: Other North Caucasian
+  level: 3
+  parent: iac.north_caucasian
+  endonym: null
+  alt_names:
+  - Kryts
+  - Kryz
+  - Budukh
+  - Khinalug
+  - Archi
+  - Bats
+  - Tsova-Tush
+  - Ginukh
+  - Hunzib
+  - Bezhta
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: North Caucasian groups below the leaf threshold.
+- id: iac.unspecified
+  name: Iranian, Anatolian and Caucasus peoples, unspecified
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Caucasian peoples
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.other
+  name: Other Iranian, Anatolian and Caucasus peoples
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Yaghnobi
+  - Ormuri
+  - Parachi
+  - Kumzari
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: iac.iranian_unspecified
+  name: Iranian, unspecified
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Iranian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Iranian origin without an ethnic group; Iran has no ethnic census.
+- id: iac.afghan_unspecified
+  name: Afghan, unspecified
+  level: 3
+  parent: iac.nfs
+  endonym: null
+  alt_names:
+  - Afghan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Afghan origin without an ethnic group; spans iac and tms.

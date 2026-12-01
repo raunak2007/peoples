@@ -1,0 +1,796 @@
+# L3/L4 seed for eeu. Staging file: no gid (merged by pipeline.taxonomy_merge).
+- id: eeu.russian
+  name: Russian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Русские
+  alt_names:
+  - Russians
+  - Russkiye
+  - Lipovans
+  - Old Believers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.ukrainian
+  name: Ukrainian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Українці
+  alt_names:
+  - Ukrainians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.belarusian
+  name: Belarusian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Беларусы
+  alt_names:
+  - Byelorussians
+  - Belorussians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.rusyn
+  name: Rusyn
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Русины
+  alt_names:
+  - Rusyns
+  - Carpatho-Rusyn
+  - Ruthenian
+  - Rusnak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.lemko
+  name: Lemko
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Лемкы
+  alt_names:
+  - Lemkos
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted separately in Poland.
+- id: eeu.cossack
+  name: Cossack
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Казаки
+  alt_names:
+  - Cossacks
+  - Kazaki
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's census lists Cossacks as a sub-group of Russians; kept as a leaf because it is reported and counted.
+- id: eeu.pomor
+  name: Pomor
+  level: 3
+  parent: eeu.east_slavic
+  endonym: Поморы
+  alt_names:
+  - Pomors
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russian census sub-group of Russians (≥1,000).
+- id: eeu.polish
+  name: Polish
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Polacy
+  alt_names:
+  - Poles
+  - Mazurs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.czech
+  name: Czech
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Češi
+  alt_names:
+  - Czechs
+  - Bohemian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.moravian
+  name: Moravian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Moravané
+  alt_names:
+  - Moravians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Czech census nationality.
+- id: eeu.slovak
+  name: Slovak
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Slováci
+  alt_names:
+  - Slovaks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.silesian
+  name: Silesian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Ślōnzŏki
+  alt_names:
+  - Silesians
+  - Ślązacy
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Polish and Czech census nationality.
+- id: eeu.kashubian
+  name: Kashubian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Kaszëbi
+  alt_names:
+  - Kashubs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Polish census.
+- id: eeu.sorbian
+  name: Sorbian
+  level: 3
+  parent: eeu.west_slavic
+  endonym: Serbja
+  alt_names:
+  - Sorbs
+  - Lusatians
+  - Wends
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.czechoslovak
+  name: Czechoslovak
+  level: 3
+  parent: eeu.west_slavic
+  endonym: null
+  alt_names:
+  - Czechoslovakian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported ancestry (US ACS) without Czech or Slovak.
+- id: eeu.serb
+  name: Serb
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Срби
+  alt_names:
+  - Serbs
+  - Serbian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.croat
+  name: Croat
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Hrvati
+  alt_names:
+  - Croats
+  - Croatian
+  - Šokci
+  - Janjevci
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.bosniak
+  name: Bosniak
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Bošnjaci
+  alt_names:
+  - Bosniaks
+  - Bosnians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.muslim_nationality
+  name: Muslim (nationality)
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Muslimani
+  alt_names:
+  - Muslims by nationality
+  - Bosniak/Muslims (part)
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ex-Yugoslav census nationality, still counted in Serbia and Montenegro (brief section 5).
+- id: eeu.montenegrin
+  name: Montenegrin
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Crnogorci
+  alt_names:
+  - Montenegrins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.slovene
+  name: Slovene
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Slovenci
+  alt_names:
+  - Slovenes
+  - Slovenians
+  - Carinthian Slovenes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.macedonian
+  name: Macedonian
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Македонци
+  alt_names:
+  - Macedonians
+  - Slavic Macedonians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rival labels with Bulgarian kept as separate leaves (brief section 5).
+- id: eeu.bulgarian
+  name: Bulgarian
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Българи
+  alt_names:
+  - Bulgarians
+  - Banat Bulgarians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.pomak
+  name: Pomak
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Помаци
+  alt_names:
+  - Pomaks
+  - Pomatsi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Bulgarian-speaking Muslims; counted in EPR, not by Bulgaria's census.
+- id: eeu.yugoslav
+  name: Yugoslav
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Југословени / Jugoslaveni
+  alt_names:
+  - Yugoslavs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Ex-Yugoslav census nationality.
+- id: eeu.bunjevac
+  name: Bunjevac
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Bunjevci
+  alt_names:
+  - Bunjevci
+  - Bunyevatzes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Serbian census nationality.
+- id: eeu.gorani
+  name: Gorani
+  level: 3
+  parent: eeu.south_slavic
+  endonym: Горани / Goranci
+  alt_names:
+  - Goranci
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Slavic Muslims of Gora; counted in Kosovo and Serbia.
+- id: eeu.lithuanian
+  name: Lithuanian
+  level: 3
+  parent: eeu.baltic
+  endonym: Lietuviai
+  alt_names:
+  - Lithuanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.latvian
+  name: Latvian
+  level: 3
+  parent: eeu.baltic
+  endonym: Latvieši
+  alt_names:
+  - Letts
+  - Latvians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.latgalian
+  name: Latgalian
+  level: 3
+  parent: eeu.baltic
+  endonym: Latgalīši
+  alt_names:
+  - Latgalians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Latvia counts Latgalian language use, not ethnicity; most report Latvian.
+- id: eeu.romanian
+  name: Romanian
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Români
+  alt_names:
+  - Rumanians
+  - Romanians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Rival labels with Moldovan kept as separate leaves (brief section 5).
+- id: eeu.moldovan
+  name: Moldovan
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Moldoveni
+  alt_names:
+  - Moldavians
+  - Moldovans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.aromanian
+  name: Aromanian
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Armãnji
+  alt_names:
+  - Aromani
+  - Vlachs (Greece, Albania, North Macedonia)
+  - Tsintsars
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.vlach
+  name: Vlach
+  level: 3
+  parent: eeu.eastern_romance
+  endonym: Vlasi
+  alt_names:
+  - Vlachs (Serbia, Bulgaria)
+  - Timok Vlachs
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Romanian-speaking Vlachs counted in Serbia and Bulgaria; distinct from Aromanians.
+- id: eeu.hungarian_people
+  name: Hungarian
+  level: 3
+  parent: eeu.hungarian
+  endonym: Magyarok
+  alt_names:
+  - Hungarians
+  - Magyars
+  - Székely
+  - Szeklers
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Id carries ''_people'' because ''eeu.hungarian'' is the L2. Székely not split: fewer than 1,000 report it in Romania''s census.'
+- id: eeu.csango
+  name: Csángó
+  level: 3
+  parent: eeu.hungarian
+  endonym: Csángók
+  alt_names:
+  - Ceangăi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Romanian census nationality.
+- id: eeu.mordvin
+  name: Mordvin
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: null
+  alt_names:
+  - Mordva
+  - Mordvinians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russia's census counts Mordvins with Erzya and Moksha as sub-groups, so they are L4.
+- id: eeu.mordvin.erzya
+  name: Erzya
+  level: 4
+  parent: eeu.mordvin
+  endonym: Эрзят
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.mordvin.moksha
+  name: Moksha
+  level: 4
+  parent: eeu.mordvin
+  endonym: Мокшет
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.mordvin.unspecified
+  name: Mordvin, unspecified
+  level: 4
+  parent: eeu.mordvin
+  endonym: null
+  alt_names:
+  - Mordva
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mordvins who did not report Erzya or Moksha.
+- id: eeu.mari
+  name: Mari
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Марий
+  alt_names:
+  - Hill Mari
+  - Meadow Mari
+  - Cheremis
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.udmurt
+  name: Udmurt
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Удмуртъёс
+  alt_names:
+  - Udmurts
+  - Votyak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.komi
+  name: Komi
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Коми
+  alt_names:
+  - Komi-Zyrians
+  - Izhma Komi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.komi_permyak
+  name: Komi-Permyak
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Коми-пермякъяс
+  alt_names:
+  - Komi-Permyaks
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.besermyan
+  name: Besermyan
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: Бесерман
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Russian census nationality (≥1,000).
+- id: eeu.roma
+  name: Roma
+  level: 3
+  parent: eeu.romani
+  endonym: Roma
+  alt_names:
+  - Romani
+  - Rom
+  - Gypsies
+  - Cigani
+  - Tsiganes
+  - Romanlar
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Default leaf for census 'Roma' or 'Gypsy' categories that do not name a sub-group.
+- id: eeu.sinti
+  name: Sinti
+  level: 3
+  parent: eeu.romani
+  endonym: Sinti
+  alt_names:
+  - Manouche
+  - Manush
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.gitano
+  name: Gitano
+  level: 3
+  parent: eeu.romani
+  endonym: Calé / Gitanos
+  alt_names:
+  - Kale
+  - Calé
+  - Iberian Kale
+  - Ciganos
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Iberian Romani.
+- id: eeu.romanichal
+  name: Romanichal
+  level: 3
+  parent: eeu.romani
+  endonym: Romanichal
+  alt_names:
+  - English Gypsies
+  - Romany Gypsies
+  - Gypsy (UK)
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Gypsy part of the UK 'Gypsy or Irish Traveller' category.
+- id: eeu.ashkali
+  name: Ashkali
+  level: 3
+  parent: eeu.romani
+  endonym: Ashkali
+  alt_names: []
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Albanian-speaking; counted in Kosovo, Serbia, Montenegro. Placement with Romani peoples is cartographic (rule 10).
+- id: eeu.balkan_egyptian
+  name: Balkan Egyptian
+  level: 3
+  parent: eeu.romani
+  endonym: Egjiptianë
+  alt_names:
+  - Egyptians (Kosovo, Montenegro, North Macedonia, Albania)
+  - Jevgjit
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Self-identify as of Egyptian origin; placement with Romani peoples is cartographic (rule 10).
+- id: eeu.dom
+  name: Dom
+  level: 3
+  parent: eeu.romani
+  endonym: Dom
+  alt_names:
+  - Domari
+  - Nawar
+  - Ghorbati
+  - Kurbat
+  - Mitrip
+  - Zott
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Middle Eastern Romani-related people.'
+- id: eeu.lom
+  name: Lom
+  level: 3
+  parent: eeu.romani
+  endonym: Lom
+  alt_names:
+  - Bosha
+  - Posha
+  - Lomavren
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Armenian/Caucasus Romani-related people.'
+- id: eeu.unspecified
+  name: Eastern European, unspecified
+  level: 3
+  parent: eeu.nfs
+  endonym: null
+  alt_names:
+  - Eastern European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.other
+  name: Other Eastern European
+  level: 3
+  parent: eeu.nfs
+  endonym: null
+  alt_names:
+  - Megleno-Romanians
+  - Istro-Romanians
+  - Finnish Kale
+  - Torbesh
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: eeu.slavic_unspecified
+  name: Slavic, unspecified
+  level: 3
+  parent: eeu.nfs
+  endonym: null
+  alt_names:
+  - Slavic
+  - Slav
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported 'Slavic' without a nation (US ACS, Canada); spans three eeu L2s.

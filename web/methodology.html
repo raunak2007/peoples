@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How the World Ethnicity Dot Map Is Made</title>
+  <style>
+    :root { --bg: #0d1117; --fg: #e4e8ee; --muted: #8d98a6; --line: #27313d; --mark: #f2d58a; color-scheme: dark;
+      --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 var(--font);
+      padding: 32px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); }
+    main { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+    h1 { font-size: clamp(28px, 4vw, 38px); line-height: 1.15; margin: 0; text-wrap: balance; }
+    h2 { font-size: 21px; margin: 0 0 8px; border-top: 1px solid var(--line); padding-top: 22px; }
+    p, li { max-width: 68ch; }
+    p { margin: 0 0 10px; }
+    a { color: var(--fg); }
+    .lede { color: var(--muted); font-size: 18px; }
+    .rule { border-left: 3px solid var(--mark); padding: 6px 0 6px 14px; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 7px 10px 7px 0; vertical-align: top; }
+    th { color: var(--muted); font-weight: 500; font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; }
+    .tbl { overflow-x: auto; }
+    code { font-family: var(--mono); font-size: 14px; }
+    .back { font-size: 14px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="./index.html">← Back to the map</a>
+  <header>
+    <h1>How this map is made</h1>
+    <p class="lede">Each dot stands for about 100 people, coloured by the ethnic group they are counted or estimated to belong to. The data come from about 200 national sources of very different quality, so some places are counted and others are only estimated.</p>
+  </header>
+
+  <section>
+    <h2>The map describes; it does not rule</h2>
+    <p class="rule">Placing a group under a parent group is a cartographic choice made to give related peoples related colours. It is not a claim about anyone's political status, indigeneity, or who belongs where.</p>
+    <p>An ethnic group here is a named population that people identify themselves as belonging to, by shared descent, homeland or culture. Where people were asked, their own answer comes first. Where no one asked, the map uses the best stand-in and says so.</p>
+    <p>The 23 colours are broad descent populations. Related groups share a hue family and differ in lightness. The colours are not skin colours and carry no meaning beyond grouping.</p>
+  </section>
+
+  <section>
+    <h2>Dots are not people</h2>
+    <p>Every source reports counts for an area: a city block, a district, sometimes a whole province. Inside that area, dots are placed at random, weighted by a 100 m population grid (WorldPop 2025, constrained). Within one area every group gets the same spatial pattern, because the source says nothing finer. Large areas therefore show visible seams at their borders.</p>
+    <p>At full detail one dot is 100 people. When you zoom out, a fixed random share of dots is dropped at each step, the same share for every group, so proportions stay true. The panel shows how many people one dot stands for at the current zoom. The map stops at a zoom where dots could be mistaken for households.</p>
+    <p>Every person is counted exactly once. People a source could not classify appear as "not stated" or "unspecified", never silently added to the majority.</p>
+  </section>
+
+  <section>
+    <h2>Four kinds of source</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Tier</th><th>What exists</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Ethnicity or ancestry counted for small areas of a few hundred to a few thousand people.</td><td>United Kingdom, United States, Brazil, South Africa</td></tr>
+        <tr><td>2</td><td>Ethnicity counted for districts. 2b means the district figures come from a census sample, not a full count.</td><td>China (provinces), Russia, Vietnam, Ethiopia</td></tr>
+        <tr><td>3</td><td>No ethnic question. Mother tongue, citizenship or birthplace stands in, and the national majority is what is left.</td><td>India, Pakistan, France, Germany, Japan</td></tr>
+        <tr><td>4</td><td>Nothing usable below national level. <b>Estimated</b> from homeland maps, national shares and the population grid.</td><td>Nigeria, DR Congo, Iran, Turkey</td></tr>
+      </tbody>
+    </table></div>
+    <p>Turn on <b>Data quality</b> on the map to shade countries by tier. Click any country to see its source, year, what was counted, and known problems.</p>
+  </section>
+
+  <section>
+    <h2>Main caveats</h2>
+    <ul>
+      <li><b>Estimated countries look as certain as counted ones.</b> A modelled dot in an estimated country is a plausible regional pattern with correct national totals, not local knowledge.</li>
+      <li><b>Data years differ</b>, from about 2001 to 2025. Each country's year is in its source panel.</li>
+      <li><b>Proxies are not ethnicity.</b> Most Irish people speak English and are not English; language stands in for ethnicity only where nothing better exists, and the source panel says so.</li>
+      <li><b>Recent displacement</b> in Syria, Ukraine, Sudan, Myanmar, Afghanistan, Venezuela and Gaza is not reflected where sources predate it. Those countries are marked out of date.</li>
+      <li><b>Groups states do not count</b> (for example Kurds in Turkey, Rohingya in Myanmar) are estimated from non-state sources with low confidence.</li>
+      <li><b>No genetics.</b> The map shows identity as reported or estimated, not DNA.</li>
+    </ul>
+  </section>
+
+  <section id="sources">
+    <h2>Sources</h2>
+    <p>Population grid: WorldPop Global2 R2025A, 100 m constrained, 2025 (CC BY 4.0, doi:10.5258/SOTON/WP00839). Basemap: Natural Earth (public domain). Homeland polygons for estimated countries: GREG (Weidmann, Rød and Cederman 2010) from the Atlas Narodov Mira. National shares for estimated countries: Ethnic Power Relations 2021 (Vogt et al. 2015), CC BY-NC-SA 4.0.</p>
+    <div class="tbl"><table>
+      <thead><tr><th>Country</th><th>Tier</th><th>Source</th><th>Year</th><th>Licence</th></tr></thead>
+      <tbody id="src-rows"><tr><td colspan="5">Loading…</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section id="corrections">
+    <h2>Report an error</h2>
+    <p>People know their own communities better than any source. If a group is missing, misnamed, or placed wrongly, please report it on the project's issue tracker with the place, the group, and a source if you have one.</p>
+  </section>
+</main>
+<script type="module">
+  const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  fetch("./data/countries.json").then(r => r.json()).then(c => {
+    const rows = Object.entries(c).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([iso, x]) =>
+      `<tr><td>${esc(x.name)}</td><td>${esc(x.tier)}${x.estimated ? " · estimated" : ""}</td><td>${x.url ? `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.title)}</a>` : esc(x.title)}${x.publisher ? `<br><span style="color:var(--muted)">${esc(x.publisher)}</span>` : ""}</td><td>${esc(x.year)}</td><td>${esc(x.licence)}</td></tr>`).join("");
+    document.getElementById("src-rows").innerHTML = rows;
+  }).catch(() => { document.getElementById("src-rows").innerHTML = "<tr><td colspan='5'>Source list unavailable.</td></tr>"; });
+</script>
+</body>
+</html>

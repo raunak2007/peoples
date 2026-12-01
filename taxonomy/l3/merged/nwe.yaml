@@ -1,0 +1,643 @@
+# L3/L4 seed for nwe. Staging file: no gid (merged by pipeline.taxonomy_merge).
+- id: nwe.english
+  name: English
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: English
+  alt_names:
+  - Englishmen
+  - English people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.scottish
+  name: Scottish
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Scottish / Albannaich
+  alt_names:
+  - Scots
+  - Scotsmen
+  - Gaels
+  - Scottish Gaels
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Scottish Gaels (GREG ''Gaels'') are not split from Scottish: no source counts them as an ethnic group.'
+- id: nwe.welsh
+  name: Welsh
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Cymry
+  alt_names:
+  - Welsh people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.irish
+  name: Irish
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Éireannaigh
+  alt_names:
+  - Irishmen
+  - Irish people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.cornish
+  name: Cornish
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Kernowyon
+  alt_names:
+  - Cornish people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted from write-ins in the England and Wales census (TS022).
+- id: nwe.manx
+  name: Manx
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Manninee
+  alt_names:
+  - Manx people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Isle of Man census national identity.
+- id: nwe.jersey
+  name: Jersey
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Jèrriais
+  alt_names:
+  - Jerseyman
+  - Jersey people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Jersey census ethnic category 'Jersey'.
+- id: nwe.ulster_scots
+  name: Ulster Scots
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: null
+  alt_names:
+  - Scotch-Irish
+  - Scots-Irish
+  - Ulster-Scots
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Reported ancestry (US ACS ''Scotch-Irish'', Canada). Not a religious category: Northern Ireland Protestants are not mapped here by religion (brief section 5).'
+- id: nwe.british_unspecified
+  name: British, unspecified
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: null
+  alt_names:
+  - British
+  - English, Welsh, Scottish, Northern Irish or British
+  - Northern Irish
+  - English Irish and Scotch Irish
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: For sources that report British without a constituent nation, e.g. the combined England and Wales 2021 category.
+- id: nwe.irish_traveller
+  name: Irish Traveller
+  level: 3
+  parent: nwe.britain_ireland
+  endonym: Mincéirí / Pavee
+  alt_names:
+  - Travellers
+  - Pavee
+  - Mincéir
+  - Gypsy or Irish Traveller (part)
+  tags:
+  - undercounted
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Not Romani; placed with Irish by descent. The UK census combines 'Gypsy or Irish Traveller'; that category is split between this leaf and eeu.romanichal.
+- id: nwe.french_people
+  name: French
+  level: 3
+  parent: nwe.french
+  endonym: Français
+  alt_names:
+  - French people
+  - Bretons
+  - Alsatians
+  - Lotharingians
+  - Occitans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for France (residual basis). Id carries '_people' because 'nwe.french' is the L2. Regional identities (Breton, Alsatian, Occitan) are not split (brief section 5, rule 8).
+- id: nwe.walloon
+  name: Walloon
+  level: 3
+  parent: nwe.french
+  endonym: Walons
+  alt_names:
+  - Walloons
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.romand
+  name: Romand
+  level: 3
+  parent: nwe.french
+  endonym: Romands
+  alt_names:
+  - French Swiss
+  - Swiss French
+  - Suisses romands
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: French-speaking Swiss; Switzerland is a language-proxy country.
+- id: nwe.monegasque
+  name: Monegasque
+  level: 3
+  parent: nwe.french
+  endonym: Monegaschi
+  alt_names:
+  - Monégasque
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Monaco census nationality; national-majority leaf.
+- id: nwe.valdotain
+  name: Valdôtain
+  level: 3
+  parent: nwe.french
+  endonym: Valdôtains
+  alt_names:
+  - Aostans
+  - Aostans (French speakers)
+  - Arpitan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Franco-Provençal-speaking people of the Aosta Valley (EPR group, Italy).
+- id: nwe.german_people
+  name: German
+  level: 3
+  parent: nwe.german
+  endonym: Deutsche
+  alt_names:
+  - Germans
+  - Volga Germans
+  - Russian Germans
+  - Aussiedler
+  - Danube Swabians
+  - Transylvanian Saxons
+  - German-speaking Belgians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'nwe.german' is the L2. Homeland and diaspora (Germans of Russia, Kazakhstan, Romania, the Americas) share this leaf (rule 5).
+- id: nwe.austrian
+  name: Austrian
+  level: 3
+  parent: nwe.german
+  endonym: Österreicher
+  alt_names:
+  - Austrians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.swiss_german
+  name: Swiss German
+  level: 3
+  parent: nwe.german
+  endonym: Deutschschweizer
+  alt_names:
+  - German Swiss
+  - Swiss Germans
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: German-speaking Swiss; Switzerland is a language-proxy country.
+- id: nwe.luxembourger
+  name: Luxembourger
+  level: 3
+  parent: nwe.german
+  endonym: Lëtzebuerger
+  alt_names:
+  - Luxembourgers
+  - Luxemburgers
+  - Luxembourgish
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.liechtensteiner
+  name: Liechtensteiner
+  level: 3
+  parent: nwe.german
+  endonym: Liechtensteiner
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: National-majority leaf for Liechtenstein.
+- id: nwe.south_tyrolean
+  name: South Tyrolean
+  level: 3
+  parent: nwe.german
+  endonym: Südtiroler
+  alt_names:
+  - German speakers (Austrians)
+  - German language group (South Tyrol)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Counted by the South Tyrol census language-group declaration.
+- id: nwe.dutch_people
+  name: Dutch
+  level: 3
+  parent: nwe.dutch
+  endonym: Nederlanders
+  alt_names:
+  - Netherlanders
+  - Hollanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Id carries '_people' because 'nwe.dutch' is the L2.
+- id: nwe.flemish
+  name: Flemish
+  level: 3
+  parent: nwe.dutch
+  endonym: Vlamingen
+  alt_names:
+  - Flemings
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.frisian
+  name: Frisian
+  level: 3
+  parent: nwe.dutch
+  endonym: Friezen / Fryske
+  alt_names:
+  - Frisians
+  - West Frisians
+  - North Frisians
+  - Saterland Frisians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.swedish
+  name: Swedish
+  level: 3
+  parent: nwe.nordic
+  endonym: Svenskar
+  alt_names:
+  - Swedes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.danish
+  name: Danish
+  level: 3
+  parent: nwe.nordic
+  endonym: Danskere
+  alt_names:
+  - Danes
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.norwegian
+  name: Norwegian
+  level: 3
+  parent: nwe.nordic
+  endonym: Nordmenn
+  alt_names:
+  - Norwegians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.icelandic
+  name: Icelandic
+  level: 3
+  parent: nwe.nordic
+  endonym: Íslendingar
+  alt_names:
+  - Icelanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.faroese
+  name: Faroese
+  level: 3
+  parent: nwe.nordic
+  endonym: Føroyingar
+  alt_names:
+  - Faroer Islanders
+  - Faroe Islanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.finland_swede
+  name: Finland Swede
+  level: 3
+  parent: nwe.nordic
+  endonym: Finlandssvenskar
+  alt_names:
+  - Swedish-speaking Finns
+  - Swedes (Finland)
+  - Ålanders
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Finland counts mother tongue; Swedish speakers are this leaf (basis language).
+- id: nwe.scandinavian
+  name: Scandinavian, unspecified
+  level: 3
+  parent: nwe.nordic
+  endonym: null
+  alt_names:
+  - Scandinavian
+  - Nordic
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reported ancestry without a country (US ACS, Canada).
+- id: nwe.finnish
+  name: Finnish
+  level: 3
+  parent: nwe.finnic
+  endonym: Suomalaiset
+  alt_names:
+  - Finns
+  - Ingrian Finns
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.estonian
+  name: Estonian
+  level: 3
+  parent: nwe.finnic
+  endonym: Eestlased
+  alt_names:
+  - Estonians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'CONTESTED (L2): Estonians placed with Finns.'
+- id: nwe.karelian
+  name: Karelian
+  level: 3
+  parent: nwe.finnic
+  endonym: Karjalaižet
+  alt_names:
+  - Karelians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.kven
+  name: Kven
+  level: 3
+  parent: nwe.finnic
+  endonym: Kväänit
+  alt_names:
+  - Kvens
+  - Norwegian Finns
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.tornedalian
+  name: Tornedalian
+  level: 3
+  parent: nwe.finnic
+  endonym: Tornionlaaksolaiset
+  alt_names:
+  - Meänkieli speakers
+  - Tornedalians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Finnic minority of northern Sweden; no census count.
+- id: nwe.veps
+  name: Veps
+  level: 3
+  parent: nwe.finnic
+  endonym: Vepsläižed
+  alt_names:
+  - Vepsians
+  - Vepses
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.voro
+  name: Võro
+  level: 3
+  parent: nwe.finnic
+  endonym: Võrokõsõq
+  alt_names:
+  - Võro people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Estonia's census records Võro language; usually also report Estonian ethnicity.
+- id: nwe.other_finnic
+  name: Other Finnic
+  level: 3
+  parent: nwe.finnic
+  endonym: null
+  alt_names:
+  - Livonians
+  - Izhorians
+  - Votes
+  - Seto
+  - Ludians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Finnic groups below the leaf threshold (R12).
+- id: nwe.sami_people
+  name: Sámi
+  level: 3
+  parent: nwe.sami
+  endonym: Sámit
+  alt_names:
+  - Saami
+  - Sami
+  - Lapps
+  - Northern Sámi
+  - Lule Sámi
+  - Southern Sámi
+  - Inari Sámi
+  - Skolt Sámi
+  - Kildin Sámi
+  tags:
+  - indigenous
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'One L3: no source counts the Sámi language groups separately with ≥1,000 people; they become L4 only if one does. Id carries ''_people'' because ''nwe.sami'' is the L2.'
+- id: nwe.unspecified
+  name: Northern and Western European, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - Northern European
+  - Western European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.other
+  name: Other Northern and Western European
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: ''
+- id: nwe.european_unspecified
+  name: European, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - European
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Reports of 'European' with no country. Spans nwe, seu and eeu; placed under nwe as the largest.
+- id: nwe.swiss
+  name: Swiss, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - Swiss
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Swiss reported without a language region (e.g. ancestry 'Swiss'). Spans nwe.german, nwe.french and seu.italian.
+- id: nwe.belgian
+  name: Belgian, unspecified
+  level: 3
+  parent: nwe.nfs
+  endonym: null
+  alt_names:
+  - Belgian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Belgian reported without Flemish or Walloon. Spans nwe.dutch and nwe.french.

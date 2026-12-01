@@ -1,0 +1,279 @@
+greg_name,iso3,group_id,share,confidence,note
+Abazinians,*,iac.abaza,1,high,
+Abkhaz,*,iac.abkhaz,1,high,
+Adyghe,*,iac.adyghe,1,high,
+Afghanistan Arabs,*,mena.central_asian_arab,1,medium,"Arab-descended, now mostly Persian-speaking"
+Afghans,*,iac.pashtun,1,high,"GREG long name: Afghans (Pushtuns, Pathans)"
+Afshars,*,iac.other_oghuz,1,medium,Afshar Turkic tribes of Iran (label incl. Qizilbash)
+Aguls,*,iac.agul,1,high,
+Albanians,ITA,seu.arbereshe,1,medium,Italian polygons are Arbëreshë settlements
+Albanians,GRC,seu.arvanite,1,low,Greek polygons are historic Arvanite / Cham areas
+Albanians,ALB,seu.albanian_people,1,high,
+Albanians,KOS,seu.albanian_people,1,high,
+Albanians,MKD,seu.albanian_people,1,high,
+Albanians,MNE,seu.albanian_people,1,high,
+Albanians,UKR,seu.albanian_people,1,high,
+Algeria Arabs,DZA,mena.algerian_arab,1,high,
+Algeria Arabs,MAR,mena.moroccan_arab,1,medium,border polygon in Morocco
+Alsatians and Lotharingians,*,nwe.french_people,1,medium,regional identity with no count; not split (brief section 5)
+Arabs of Middle Asia,*,mena.central_asian_arab,1,high,
+Arabs of Saudi Arabia,ARE,mena.emirati,1,medium,by country of polygon
+Arabs of Saudi Arabia,OMN,mena.omani,1,medium,by country of polygon
+Arabs of Saudi Arabia,SAU,mena.saudi,1,high,
+Arabs of Saudi Arabia,YEM,mena.yemeni,1,medium,by country of polygon
+Arabs of Turkey,*,mena.arab_tur,1,high,
+Arabs of UAR (Egyptians),*,mena.egyptian.unspecified,1,high,Copts and Bedouin not separable in GREG
+Arabs of Yemen,ARE,mena.emirati,1,medium,by country of polygon
+Arabs of Yemen,BHR,mena.bahraini,1,medium,by country of polygon
+Arabs of Yemen,ERI,mena.rashaida,1,medium,Arab polygons on the Red Sea coast of Eritrea and Sudan are Rashaida
+Arabs of Yemen,SDN,mena.rashaida,1,medium,Arab polygons on the Red Sea coast of Eritrea and Sudan are Rashaida
+Arabs of Yemen,KWT,mena.kuwaiti,1,medium,by country of polygon
+Arabs of Yemen,OMN,mena.omani,1,medium,by country of polygon
+Arabs of Yemen,QAT,mena.qatari,1,medium,by country of polygon
+Arabs of Yemen,YEM,mena.yemeni,1,high,
+Armenians,*,iac.armenian_people,1,high,
+Aromani,*,eeu.aromanian,1,high,
+Assyrians,*,mena.assyrian,1,high,
+Austrians,AUT,nwe.austrian,1,high,
+Austrians,ITA,nwe.south_tyrolean,1,high,South Tyrol
+Austrians,LIE,nwe.liechtensteiner,1,medium,
+Avars,*,iac.avar,1,high,"label incl. Andi-Tsez peoples, counted with Avars"
+Azerbaijanians,*,iac.azerbaijani,1,high,
+Bakhtiaris,*,iac.bakhtiari,1,high,
+Balkars,*,iac.balkar,1,high,
+Baloch,*,iac.baloch,1,high,
+Bartangs,*,iac.pamiri,1,high,
+Basques,*,seu.basque_people,1,high,
+Bats,*,iac.other_north_caucasian,1,medium,below leaf threshold
+Bosnians,*,eeu.bosniak,1,high,
+Bretons,*,nwe.french_people,1,medium,Breton not a leaf (brief section 5)
+Budukhs,*,iac.other_north_caucasian,1,medium,below leaf threshold
+Bulgarians,BGR,eeu.bulgarian,0.98,low,label incl. Pomaks; Pomak share from EPR Bulgaria (1.7% vs 83%)
+Bulgarians,BGR,eeu.pomak,0.02,low,label incl. Pomaks; Pomak share from EPR Bulgaria (1.7% vs 83%)
+Bulgarians,KAZ,eeu.bulgarian,1,high,
+Bulgarians,MDA,eeu.bulgarian,1,high,
+Bulgarians,SRB,eeu.bulgarian,1,high,
+Bulgarians,UKR,eeu.bulgarian,1,high,
+Byelorussians,*,eeu.belarusian,1,high,
+Catalans,AND,seu.andorran,1,medium,Andorra national majority
+Catalans,ESP,seu.catalan,1,high,
+Catalans,FRA,seu.catalan,1,high,
+Catalans,ITA,seu.catalan,1,high,
+Chechens,*,iac.chechen,1,high,
+Circassians,RUS,iac.cherkess,1,medium,Karachay-Cherkessia
+Circassians,IRQ,iac.circassian,1,high,diaspora
+Circassians,JOR,iac.circassian,1,high,diaspora
+Circassians,SYR,iac.circassian,1,high,diaspora
+Circassians,TUR,iac.circassian,1,high,diaspora
+Corsicans,*,seu.corsican,1,high,
+Croats,*,eeu.croat,1,high,
+Czechs,*,eeu.czech,1,high,
+Dagh Chufuti,*,mena.mountain_jewish,1,high,
+Danes,*,nwe.danish,1,high,
+Dargwa or Dargins,*,iac.dargin,1,high,
+Dutch,*,nwe.dutch_people,1,high,
+English Irish and Scotch Irish,*,nwe.british_unspecified,1,low,Ulster Protestant population of English and Scottish descent; NI census data override this in Tier 1
+Englishmen,GBR,nwe.english,1,high,
+Englishmen,UK(fips),nwe.english,1,high,
+Englishmen,GGY,nwe.english,1,high,
+Englishmen,IMN,nwe.manx,1,medium,
+Englishmen,JEY,nwe.jersey,1,medium,
+Estonians,*,nwe.estonian,1,high,
+Faroer Islanders,*,nwe.faroese,1,high,
+Finns,NOR,nwe.kven,1,medium,Finnish-speaking polygon in Norway = Kven (label incl. Kweni)
+Finns,SWE,nwe.tornedalian,1,medium,Torne valley
+Finns,FI(fips),nwe.finnish,1,high,
+Finns,FIN,nwe.finnish,1,high,
+Finns,USA,nwe.finnish,1,high,
+Firoz-Kohis,*,iac.aimaq,1,high,Aimaq tribe
+Flemings,*,nwe.flemish,1,high,
+French,ITA,nwe.valdotain,1,medium,Aosta Valley
+French,FRA,nwe.french_people,1,high,
+French,NC(fips),nwe.french_people,1,high,
+French,NCL,nwe.french_people,1,high,
+French Swiss,*,nwe.romand,1,high,
+Frisians,*,nwe.frisian,1,high,
+Gaels,*,nwe.scottish,1,medium,Scottish Gaels not a separate leaf
+Gagauz,*,iac.gagauz,1,high,
+Galesh,*,iac.gilaki,1,low,Gilaki/Mazandarani-speaking herders
+Galicians,*,seu.galician,1,high,
+Georgians,*,iac.georgian,1,high,
+German Swiss,*,nwe.swiss_german,1,high,
+Germans,CHE,nwe.swiss_german,1,medium,
+Germans,BEL,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,BRA,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,CAN,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,CHL,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,DEU,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,HUN,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,KAZ,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,KGZ,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,PRY,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,ROU,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,RUS,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,SRB,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,UKR,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Germans,USA,nwe.german_people,1,high,diaspora polygons share the homeland leaf (rule 5)
+Gilaki,*,iac.gilaki,1,high,
+Greeks,CYP,seu.greek_cypriot,1,high,
+Greeks,CYN,seu.greek_cypriot,1,high,
+Greeks,GEO,seu.pontic_greek,1,medium,Caucasus Greeks are Pontic
+Greeks,RUS,seu.pontic_greek,1,medium,Caucasus Greeks are Pontic
+Greeks,ARM,seu.pontic_greek,1,medium,Caucasus Greeks are Pontic
+Greeks,ALB,seu.greek_people,1,high,
+Greeks,GR(fips),seu.greek_people,1,high,
+Greeks,GRC,seu.greek_people,1,high,
+Greeks,ITA,seu.greek_people,1,high,
+Greeks,TUR,seu.greek_people,1,high,
+Greeks,UKR,seu.greek_people,1,high,
+Hungarians or Magyars,*,eeu.hungarian_people,1,high,label incl. Szeklers
+Icelanders,*,nwe.icelandic,1,high,
+Ingushes,*,iac.ingush,1,high,
+Iran Arabs,*,mena.arab_irn,1,high,
+Iraq Arabs,*,mena.iraqi_arab,1,high,
+Irishmen,*,nwe.irish,1,high,
+Ishkashimis,*,iac.pamiri,1,high,
+Italian Swiss,*,seu.swiss_italian,1,high,
+Italians,SMR,seu.sammarinese,1,high,
+Italians,ARG,seu.italian_people,1,high,
+Italians,BRA,seu.italian_people,1,high,
+Italians,CHL,seu.italian_people,1,high,
+Italians,FRA,seu.italian_people,1,high,
+Italians,HRV,seu.italian_people,1,high,
+Italians,ITA,seu.italian_people,1,high,
+Italians,MCO,seu.italian_people,1,high,
+Italians,URY,seu.italian_people,1,high,
+Jamshidis,*,iac.aimaq,1,high,Aimaq tribe
+Jews,*,mena.jewish_unspecified,1,medium,Jewish Autonomous Oblast; no community given
+Jews of Israel,*,mena.jewish_unspecified,1,medium,no community given
+Jordan and Palestine Arabs,*,mena.palestinian,1,high,
+Kabardians,*,iac.kabardian,1,high,
+Kabiles,*,mena.kabyle,1,high,
+Kajars,*,iac.other_oghuz,1,medium,Qajar Turkic tribe
+Karachays,*,iac.karachay,1,high,
+Karapapakh,*,iac.azerbaijani,1,medium,Azerbaijani sub-group
+Karelians,*,nwe.karelian,1,high,
+Kashkais,*,iac.qashqai,1,high,
+Khinalugs,*,iac.other_north_caucasian,1,medium,below leaf threshold
+Kists,*,iac.kist,1,high,
+Kryz,*,iac.other_north_caucasian,1,medium,below leaf threshold
+Kumuk,*,iac.kumyk,1,high,
+Kurds,ARM,iac.yazidi,0.94,medium,"Armenia 2011 census: Yazidis 35,308, Kurds 2,162"
+Kurds,ARM,iac.kurd,0.06,medium,"Armenia 2011 census: Yazidis 35,308, Kurds 2,162"
+Kurds,IRQ,iac.kurd,0.94,low,"EPR Iraq: Kurds 16%, Yezidis 1%"
+Kurds,IRQ,iac.yazidi,0.06,low,"EPR Iraq: Kurds 16%, Yezidis 1%"
+Kurds,TUR,iac.kurd,0.88,low,GREG has no Zaza polygon; Zaza share of Kurdish-identifying adults from KONDA 2006 mother-tongue survey
+Kurds,TUR,iac.zaza,0.12,low,GREG has no Zaza polygon; Zaza share of Kurdish-identifying adults from KONDA 2006 mother-tongue survey
+Kurds,AZE,iac.kurd,1,high,
+Kurds,IRN,iac.kurd,1,high,
+Kurds,SYR,iac.kurd,1,high,
+Laks,*,iac.lak,1,high,
+Lebanon Arabs,*,mena.lebanese.unspecified,1,high,no confession given
+Letts,*,eeu.latvian,1,high,
+Lezghians,*,iac.lezgin,1,high,
+Libya Arabs,EGY,mena.egyptian.bedouin,1,medium,Western Desert Bedouin (Awlad Ali)
+Libya Arabs,DZA,mena.libyan_arab,1,high,
+Libya Arabs,LBY,mena.libyan_arab,1,high,
+Libya Arabs,NER,mena.libyan_arab,1,high,
+Libya Arabs,SDN,mena.libyan_arab,1,high,
+Libya Arabs,TUN,mena.libyan_arab,1,high,
+Lithuanians,*,eeu.lithuanian,1,high,
+Livonians,*,nwe.other_finnic,1,high,below leaf threshold
+Lur,*,iac.lur,1,high,
+Lusatians,*,eeu.sorbian,1,high,
+Luxemburgers,*,nwe.luxembourger,1,high,
+Lâz,*,iac.laz,1,high,
+Macedonians,*,eeu.macedonian,1,high,
+Maltese,*,seu.maltese,1,high,
+Mazanderani,*,iac.mazandarani,1,high,
+Moldavians,*,eeu.moldovan,1,high,
+Montenegrins,*,eeu.montenegrin,1,high,
+Morocco Arabs,*,mena.moroccan_arab,1,high,
+Norwegians,*,nwe.norwegian,1,high,
+Nubians,*,mena.nubian,1,high,
+Oases Berbers,DZA,mena.mozabite,0.5,low,"Algerian oases: Mzab plus Ouargla, Touggourt, Gourara (Zenati)"
+Oases Berbers,DZA,mena.other_amazigh,0.5,low,"Algerian oases: Mzab plus Ouargla, Touggourt, Gourara (Zenati)"
+Oases Berbers,LBY,mena.other_amazigh,1,medium,"Ghadames, Awjila, Sokna, Figuig etc."
+Oases Berbers,MAR,mena.other_amazigh,1,medium,"Ghadames, Awjila, Sokna, Figuig etc."
+Oases Berbers,TUN,mena.other_amazigh,1,medium,"Ghadames, Awjila, Sokna, Figuig etc."
+Ormuri,*,iac.other,1,high,below leaf threshold
+Ossetes,*,iac.ossetian,1,high,
+Pamir Tajiks,*,iac.pamiri,1,high,
+Parachi,*,iac.other,1,high,below leaf threshold
+Persians,AFG,iac.tajik,1,medium,Persian-speakers of western Afghanistan (Farsiwan) report Tajik
+Persians,IRN,iac.persian_people,1,high,
+Persians,IRQ,iac.persian_people,1,high,
+Poles,*,eeu.polish,1,high,label incl. Mazurs and Kashubs; Kashubian not split (no shares)
+Portuguese,PRT,seu.portuguese,1,high,
+Rhaetoromanians,CHE,seu.romansh,1,high,
+Rhaetoromanians,ITA,seu.friulian,0.95,low,Italian part covers Friulians (~600k) and Ladins (~30k)
+Rhaetoromanians,ITA,seu.ladin,0.05,low,Italian part covers Friulians (~600k) and Ladins (~30k)
+Rif,*,mena.riffian,1,high,
+Roshanls,*,iac.pamiri,1,high,
+Rumanians,*,eeu.romanian,1,high,
+Russians,*,eeu.russian,1,high,
+Rutuls,*,iac.rutul,1,high,
+Saami,*,nwe.sami_people,1,high,
+Scotsmen,*,nwe.scottish,1,high,
+Serbs,*,eeu.serb,1,high,label incl. Bunjevci and Šokci; not split
+Shahseven,*,iac.azerbaijani,1,medium,Azerbaijani-speaking tribal confederation
+Shawiya,*,mena.chaoui,1,high,
+Shleuh,*,mena.shilha,1,high,
+Shoa-Arabs,*,mena.chadian_arab,1,high,
+Shugnanis,*,iac.pamiri,1,high,
+Slovaks,*,eeu.slovak,1,high,
+Slovenes,*,eeu.slovene,1,high,
+Spaniards,ESP,seu.spanish,1,high,
+Spaniards,GIB,seu.gibraltarian,1,medium,
+Sudan Arabs,TCD,mena.chadian_arab,1,medium,Baggara Arabs of Chad and CAR
+Sudan Arabs,CAF,mena.chadian_arab,1,medium,Baggara Arabs of Chad and CAR
+Sudan Arabs,ERI,mena.sudanese_arab,1,high,
+Sudan Arabs,ETH,mena.sudanese_arab,1,high,
+Sudan Arabs,SDN,mena.sudanese_arab,1,high,
+Sudan Arabs,SDS,mena.sudanese_arab,1,high,
+Swedes,FIN,nwe.finland_swede,1,high,
+Swedes,FI(fips),nwe.finland_swede,1,high,
+Swedes,ALD,nwe.finland_swede,1,high,
+Swedes,CAN,nwe.swedish,1,high,
+Swedes,SW(fips),nwe.swedish,1,high,
+Swedes,SWE,nwe.swedish,1,high,
+Swedes,USA,nwe.swedish,1,high,
+Syria Arabs,SYR,mena.syrian,1,high,
+Syria Arabs,JOR,mena.jordanian,1,low,border polygon in Jordan
+Syria Arabs,TUR,mena.arab_tur,1,medium,Hatay
+Tabasarans,*,iac.tabasaran,1,high,
+Taimanis,*,iac.aimaq,1,high,Aimaq tribe
+Tajiks,*,iac.tajik,1,high,
+Talyshes,*,iac.talysh,1,high,
+Tamazight,*,mena.central_atlas_amazigh,1,high,
+Tats,*,iac.tat,1,high,
+Teymurs,*,iac.aimaq,1,high,Aimaq tribe
+Tsakhurs,*,iac.tsakhur,1,high,
+Tuaregs,*,mena.tuareg,1,high,
+Tunisia Arabs,*,mena.tunisian_arab,1,high,
+Turkic tribes of southern and eastern Iran,*,iac.khorasani_turk,0.5,low,"label lists both Khorasani Turks and Khamseh tribes of Fars (Nafar, Baharlu, Inanlu); no counts, even split"
+Turkic tribes of southern and eastern Iran,*,iac.other_oghuz,0.5,low,"label lists both Khorasani Turks and Khamseh tribes of Fars (Nafar, Baharlu, Inanlu); no counts, even split"
+Turkmens,IRQ,iac.iraqi_turkmen,1,high,
+Turkmens,SYR,iac.syrian_turkmen,1,high,
+Turkmens,TUR,iac.turkish,1,medium,Anatolian Türkmen/Yörük are Turkish
+Turks,CYP,iac.turkish_cypriot,1,high,
+Turks,CYN,iac.turkish_cypriot,1,high,
+Turks,SYR,iac.syrian_turkmen,1,medium,
+Turks,BGR,iac.turkish,1,high,
+Turks,GRC,iac.turkish,1,high,
+Turks,MKD,iac.turkish,1,high,
+Turks,ROU,iac.turkish,1,high,
+Turks,TUR,iac.turkish,1,high,
+Udi,*,iac.udi,1,high,
+Ukrainians,*,eeu.ukrainian,1,high,
+Vepses,*,nwe.veps,1,high,
+Walloons,*,nwe.walloon,1,high,
+Welsh,*,nwe.welsh,1,high,
+West Sahara Arabs,MAR,mena.sahrawi,1,high,
+West Sahara Arabs,MRT,mena.bidhan,0.43,low,"Moor polygons hold both; split by EPR Mauritania (Beydan 30%, Haratin 40%)"
+West Sahara Arabs,MRT,mena.haratin,0.57,low,"Moor polygons hold both; split by EPR Mauritania (Beydan 30%, Haratin 40%)"
+West Sahara Arabs,MLI,mena.bidhan,1,medium,
+West Sahara Arabs,NER,mena.bidhan,1,medium,
+West Sahara Arabs,SEN,mena.bidhan,1,medium,
+Yaghnobis,*,iac.other,1,high,below leaf threshold
+Yazghulems,*,iac.pamiri,1,high,
