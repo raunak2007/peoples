@@ -1,0 +1,35 @@
+tier: 3
+publisher: Statistics Bureau of Japan (MIC); Immigration Services Agency of Japan; MLIT
+title: 2025 Population Census basic tabulation, tables 49-1 (population by nationality, municipalities) and 55 (detailed nationality, national); Statistics on Foreign Residents end-2025, tables 25-12-01-1
+  and 25-12-02; National Land Numerical Information N03 administrative areas 2025-01-01
+url: https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521&tstat=000001230925
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'e-Stat terms of use (Government of Japan Standard Terms of Use v2.0, compatible with CC BY 4.0); MLIT N03: National Land Numerical Information terms (commercial use allowed for N03, attribution)'
+licence_risk: null
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  25-12-01-1.xlsx: cef9a02be7b4c289017e763579fdab4e347e9830aebaeee73be91743ef00d62c
+  25-12-02.xlsx: 313d1db8dec144e5db303abbec427835e2e1554fa334e9aac27f494d18954d51
+  25-12-ex-2.pdf: fa18e0992e72bdde9bc22b845b1c3c36bfc8d0772b3bbf2a17ffe48967a3dd25
+  25-12-t2.xlsx: d7cdb7d22ba02008a08fc0087b789a7c018f760ecfe1a4ef51d378ed3ec01326
+  N03-20250101_GML.zip: df20ebf7193e445ef3846b41578068848bb1a79836151cc8c1ec6275cca984a5
+  census2025_t49-1.xlsx: 87da0fb8898840e16d7f48820f7bb59eeb30abf8e7eddac93312443315d8b9b5
+  census2025_t55.xlsx: ae02b5ba5a0a10240f7ef77b0ad3b40566526af8bd879c3fccb5fe4ffabde508
+  n03_2025_municipalities.parquet: 066dc98ebfde851df47cc4baf0c6101aef9f23b194d242f1001429c4095ae0d0
+unit_level: municipality incl. designated-city wards (1,892)
+mix_level: national (only the 'other nationality' category)
+boundary_vintage: MLIT N03 2025-01-01, codes match census 2025 one to one
+sample_fraction: null
+category_basis:
+- residual
+- citizenship
+known_problems:
+- 'citizenship only: naturalised citizens (many Zainichi Koreans and Chinese), Ainu and Ryukyuans are inside ''Japanese'''
+- 2.1 M people (1.7%) with Japanese/foreign not stated go to unk.unspecified (rule 7); the census 不詳補完値 reference tables would impute them
+- foreign nationals get the origin country's mix from this project's builds; Brazil/Peru use Nikkei overrides; Taiwan share of the census 'China' category taken from ISA national ratio
+- the ISA municipal table by ~196 nationalities (25-12-t2) is a Power Pivot model that could not be parsed here, so the census's 24 named nationalities are used
+stale: false

@@ -1,0 +1,25 @@
+tier: 4
+publisher: Planning and Statistics Authority (PSA), Qatar
+title: Census 2020 total population; Qatari/non-Qatari split calculated by GLMM from PSA/MDPS data
+url: https://www.psa.gov.qa/
+mirror_url: https://gulfmigration.grc.net/ (GLMM table 10894)
+manual_fetch: false
+account_required: false
+licence: not found
+licence_risk: unknown
+licence_status: ok
+year: 2020
+retrieved: '2026-12-01'
+sha256:
+  glmm_10894.html: 88f3f9a03799eae0be95506270084223f3044ea69f6c9bc47aa58ac16e4124be
+unit_level: national targets (national_targets.csv)
+mix_level: national
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- citizenship
+- modelled
+known_problems:
+- Qatar publishes no count of nationals; the 12.0% share is a GLMM calculation
+- no nationality breakdown of non-Qataris (88%) -> unk.foreign_unspecified
+stale: false

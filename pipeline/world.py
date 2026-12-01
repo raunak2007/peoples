@@ -15,6 +15,8 @@ import time
 import traceback
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
+import pyarrow.parquet as pq
+
 from .paths import DOTS, RAW, SOURCES, STATS, TILES
 
 log = logging.getLogger("dots")
@@ -72,6 +74,8 @@ def tiles(isos: list[str], jobs: int) -> None:
     from .tile import join, tile_country
     def stale(i: str) -> bool:
         t = TILES / "countries" / f"{i}.pmtiles"
+        if pq.ParquetFile(DOTS / f"{i}.parquet").metadata.num_rows == 0:
+            return False
         return not t.exists() or t.stat().st_mtime < (DOTS / f"{i}.parquet").stat().st_mtime
     isos = sorted((i for i in isos if stale(i)), key=lambda i: -(DOTS / f"{i}.parquet").stat().st_size)
     print(f"tiling {len(isos)} countries", flush=True)

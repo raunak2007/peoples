@@ -1,0 +1,26 @@
+tier: 2
+publisher: Information & eGovernment Authority (iGA), Bahrain
+title: 'Census 2020: population by governorate, nationality groups and sex'
+url: https://data.gov.bh/explore/dataset/population-by-governorate-nationality-groups-and-sex-census-2020/
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: Bahrain Open Data Portal terms (open data, attribution)
+licence_risk: unknown
+licence_status: ok
+year: 2020
+retrieved: '2026-12-01'
+sha256:
+  geoBoundaries-BHR-ADM1.geojson: e557751e8a0db29a32edfaf76d09fdef79c59f858ff74f025a32d09baa044d58
+  population-by-governorate-nationality-and-sex-census-2020.csv: 1c49344f223f50db3cecc6b6814d1181f6ce0e2464bdab160428a521a0e3a792
+  population-by-governorate-nationality-groups-and-sex-census-2020.csv: 42f18266f6a1c14e3b6a17662938520e7f08b4d64dad27667d04257fe4d31257
+unit_level: governorate (4), placed by regional model (D-020)
+mix_level: null
+boundary_vintage: geoBoundaries gbOpen BHR ADM1 (OSM 2017; 4 governorates since 2014)
+sample_fraction: null
+category_basis:
+- citizenship
+known_problems:
+- non-Bahrainis only as continental groups (Asian 43% of the population) -> aggregate unspecified leaves, no origin_mix
+- placement inside governorates modelled
+stale: false

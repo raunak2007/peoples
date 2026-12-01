@@ -1,0 +1,28 @@
+tier: 4
+publisher: National Centre for Statistics and Information (NCSI), Oman
+title: Mid-2024 population by nationality (Omani/non-Omani); 2018 population by country of citizenship (selected nationalities)
+url: https://www.ncsi.gov.om/
+mirror_url: 'https://gulfmigration.grc.net/ (GLMM tables 11432, 7737; ''Source: NCSI'')'
+manual_fetch: false
+account_required: false
+licence: Open Government License - Sultanate of Oman (data.gov.om); GLMM free use with attribution
+licence_risk: unknown
+licence_status: ok
+year: 2024
+retrieved: '2026-12-01'
+sha256:
+  glmm_10857.html: 89723514b6011ba45dd3d512881ab18f475f19084adfd7135b2192ec8fdac11f
+  glmm_11432.html: c6a3f4f029d6c617c62737f059890795d2c32d0be5b249754525d1f22de5258b
+  glmm_7737.html: e1001cf39c5abf728746d7e2565c6e052e62e86a15c4c2b011878c7d5bcbaec1
+unit_level: national targets (national_targets.csv; Tier 4 model places them)
+mix_level: national
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- citizenship
+known_problems:
+- expatriate nationality shares from 2018 applied to the 2024 expatriate total
+- origin mixes frozen into national_targets.csv at writing time (rerun the generator after IND/BGD/PAK rebuilds)
+- Indian nationals get India's whole mix (Gulf migrants are disproportionately from Kerala)
+- Omani/expatriate by wilaya exists (GLMM 10857) but no matching boundaries were obtained
+stale: false

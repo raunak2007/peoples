@@ -1,0 +1,31 @@
+tier: 2
+publisher: Central Bureau of Statistics (Israel)
+title: 'Localities file 2025 (bycode2025.xlsx): population by population group per locality; Statistical Abstract of Israel 2025 tables 2.2 and 2.3'
+url: https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2025.xlsx
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'CBS terms of use: free reuse with attribution (no explicit open licence found)'
+licence_risk: unknown
+licence_status: ok
+year: 2025
+retrieved: '2026-12-01'
+sha256:
+  bycode2025.xlsx: f7b3409af6631baaf40020aa1530c3dab2bea73ffb49fc86877d9d32ef68ca8c
+  cbs_abstract2024_st02_17.xlsx: 6404d36c4cb3483f463ac6966e15157ecb605e2eede64738d56e81c55050e66f
+  cbs_abstract2025_st02_02.xlsx: 811ddd6b2b71225ea7af9ead67eb4a060053e103b37532611e3f4e34ba8cd19a
+  cbs_abstract2025_st02_03.xlsx: 543caa013f490488d01ec4db8f3da347f29ce846af44f6ac03555d51391279d3
+unit_level: locality (1,093; Voronoi cells around locality points, rescaled per natural region)
+mix_level: national (Jews vs 'others' within 'Jews and others')
+boundary_vintage: no polygons published; Voronoi cells from 2025 locality coordinates (ITM)
+sample_fraction: null
+category_basis:
+- official_category
+- citizenship
+known_problems:
+- Arabs not split into Muslim/Christian Arabs and Druze (no locality-by-religion table obtained) -> mena.arab_unspecified
+- Jews not split into Ashkenazi/Mizrahi/Sephardi/Beta Israel by locality
+- 'West Bank (Judea and Samaria district) localities left out: outside the ISR WorldPop grid (PSE grid)'
+- Bedouin in unrecognised villages have no locality counts
+- locality polygons are Voronoi approximations
+stale: false

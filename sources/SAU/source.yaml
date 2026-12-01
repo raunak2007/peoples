@@ -1,0 +1,32 @@
+tier: 3
+publisher: General Authority for Statistics (GASTAT), Saudi Arabia
+title: 'Census 2022: population by nationality (Saudi/non-Saudi) and region; non-Saudi population by country of citizenship (Arab, non-Arab Asian, sub-Saharan African, European)'
+url: https://www.stats.gov.sa/
+mirror_url: 'https://gulfmigration.grc.net/ (GLMM database tables 9681, 10430, 11033, 10249, 11031: ''Source: GAStat, Saudi Arabia census 2022'')'
+manual_fetch: false
+account_required: false
+licence: GASTAT open data terms (not verified, portal unreachable); GLMM database free use with attribution
+licence_risk: unknown
+licence_status: ok
+year: 2022
+retrieved: '2026-12-01'
+sha256:
+  geoBoundaries-SAU-ADM1.geojson: 9d0f48e7abde2770b0eef5928d000c5e980ebc71a4bf4b8e3503fc43024c5b3e
+  glmm_10249.html: 8441e84c4a1a989bb0d7cbaccaa510e18aaefb6237480b141f911b6426d146c9
+  glmm_10430.html: b8a98d79e511c53448a74c3a7c932214df7271e0287b52e96bc75ac0a71d8603
+  glmm_11031.html: dcf09f922830e91562cdd3b0c0fcc26fe12dcfe6751efb9451031dcd805b86e9
+  glmm_11033.html: e75dcac9cd3e0a8f5a0a5e75e96927b99855e3f01de7d5af5927d5fa5b5ea1f6
+  glmm_9681.html: bd45a1e078f00ea28884ab4a8a9044b1a2b1267925577f6bb7446db757617171
+  glmm_9728.html: 18ea1d239c4df365fff5e91b6cf0bc9cf0bb1b21d02cd9d3ed3217d1f39c1d37
+unit_level: region (13), placed by regional model (D-020)
+mix_level: national (non-Saudi citizenship)
+boundary_vintage: geoBoundaries gbOpen SAU ADM1 (OSM 2017)
+sample_fraction: null
+category_basis:
+- citizenship
+known_problems:
+- non-Saudi nationality mix is national, applied to every region
+- 'origin_mix assumes emigrants resemble their country: Indian nationals in the Gulf are disproportionately Malayali/Tamil/Telugu, but India''s own mix is applied (no cited override yet); India''s build
+  may itself be a model build'
+- foreign nationals have no GREG homeland, so their placement inside regions follows the urban blend
+stale: false

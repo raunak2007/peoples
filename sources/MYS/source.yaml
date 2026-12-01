@@ -1,0 +1,29 @@
+tier: 2
+publisher: Department of Statistics Malaysia (DOSM)
+title: Population and Housing Census 2020 by district and ethnicity (OpenDOSM population_district, 2020 rows); DOSM district boundaries
+url: https://storage.dosm.gov.my/population/population_district.parquet
+mirror_url: https://raw.githubusercontent.com/dosm-malaysia/data-open/main/datasets/geodata/administrative_2_district.geojson (DOSM's own GitHub)
+manual_fetch: false
+account_required: false
+licence: CC BY 4.0 (OpenDOSM / data.gov.my)
+licence_risk: null
+licence_status: ok
+year: 2020
+retrieved: '2026-12-01'
+sha256:
+  dosm_administrative_2_district.geojson: 3edb1022b2de371bba6b7afb9802b6fc6d747c86dbcc40abf2374a9134f3c561
+  population_district.parquet: 456bca234306c740c523753c62630d409c8713c82cd94b596074a7ca3a024742
+  population_state.parquet: 3ae425f5cf5a053ae799adfd59480ea46455f8ed6eb34a47dcece76f7fae63da
+unit_level: district (160)
+mix_level: null
+boundary_vintage: DOSM district boundaries (2020 districts)
+sample_fraction: null
+category_basis:
+- official_category
+- citizenship
+known_problems:
+- 'only six categories: other Bumiputera (Iban, Kadazan-Dusun, Bajau, Orang Asli...) not split -> aun.unspecified; Chinese dialects and Indian groups not split (detailed tables are in DOSM PDF reports not
+  reachable here)'
+- 2.69 M non-citizens have no nationality by district -> unk.foreign_unspecified
+- values published in thousands with one decimal
+stale: false

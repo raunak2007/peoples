@@ -1,0 +1,31 @@
+tier: 1
+publisher: Department of Statistics Singapore; Urban Redevelopment Authority
+title: 'Census of Population 2020: resident population by planning area/subzone, ethnic group and sex; Chinese, Malay, Indian and Other resident population by detailed ethnic group; Master Plan 2019 subzone
+  boundary (no sea)'
+url: https://data.gov.sg/datasets/d_e7ae90176a68945837ad67892b898466/view
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: Singapore Open Data Licence v1.0 (data.gov.sg)
+licence_risk: null
+licence_status: ok
+year: 2020
+retrieved: '2026-12-01'
+sha256:
+  cop2020_chinese_detailed.csv: 007a1d6522c8df0dbe3d6e9639651f5ba599ef54c0f0f2fd5a52efb33078912c
+  cop2020_indian_detailed.csv: 80aeda8906539f360592b3d8a4d22fd0ae06f1bb7e49560869b58163a256178f
+  cop2020_malay_detailed.csv: bfe3a84f22d0895011a04b78224256eab4f6122f1da560071a0af9a2108a2996
+  cop2020_others_detailed.csv: a5bdbe35d1794ec83123665e9b8d4647ca832120ba01a1449e7c3cfc2cc939c9
+  cop2020_planning_area_subzone_ethnic_sex.csv: de6a42794a98a6979aabb0541c220ec7bbce7365a68b7d078eebad686fdfec26
+  mp2019_subzone_no_sea.geojson: 77e30aa02b1784b649d9b6f23e3b2ebb825af787de554f3a3fb76bbee3013c42
+unit_level: subzone (332)
+mix_level: national (detailed ethnic/dialect groups within Chinese, Malays, Indians, Others)
+boundary_vintage: URA Master Plan 2019 subzones (census 2020 geography)
+sample_fraction: null
+category_basis:
+- official_category
+known_problems:
+- residents only (4.04 M); ~1.6-1.8 M non-residents have no ethnic or nationality data by area and take each planning area's resident mix when rescaled to the grid
+- dialect and detailed groups split per subzone with national shares (two-level)
+- subzone counts rounded to 10
+stale: false

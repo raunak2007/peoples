@@ -1,0 +1,28 @@
+tier: 2
+publisher: Central Statistical Bureau (CSB) and Public Authority for Civil Information (PACI), Kuwait
+title: 'Census 2021: population by nationality (Kuwaiti/non-Kuwaiti) and governorate; population by nationality group and governorate'
+url: https://www.csb.gov.kw/
+mirror_url: 'https://gulfmigration.grc.net/ (GLMM tables 9764, 9766, 9757: ''Source: CSB/PACI'')'
+manual_fetch: false
+account_required: false
+licence: not found for CSB/PACI; GLMM database free use with attribution
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: '2026-12-01'
+sha256:
+  geoBoundaries-KWT-ADM1.geojson: b6138905cd026a23ab8e44ecab7b10874a51e4ce9e74b0dbc896b3e4a900b327
+  glmm_11379.html: 15d4a8b4768f5c5ea7b282b928c4109bd9833d15d07eadeca016d92d28890bc2
+  glmm_9757.html: f3d32b3c1458b1abee679d64f98bc10dae1cee574dc64cf405cc57d9ec6f462c
+  glmm_9764.html: 3ee35b74023a765750ec0f00cf6ae565d02c85513b16b97454bab6307a9729b7
+  glmm_9766.html: 88e9d500918a5d03cd56fc0314b0d3271f8ab69e61a9b259697a84be6e7603c4
+unit_level: governorate (6), placed by regional model (D-020)
+mix_level: null
+boundary_vintage: geoBoundaries gbOpen KWT ADM1 (OSM 2017)
+sample_fraction: null
+category_basis:
+- citizenship
+known_problems:
+- non-Kuwaitis only as regional groups (Asian 37%, Arab 24%) -> aggregate unspecified leaves
+- census 2021 counted during COVID-era departures (2.90 M non-Kuwaitis vs 3.32 M in 2024)
+stale: false

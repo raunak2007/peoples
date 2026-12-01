@@ -61,7 +61,9 @@ def tile_country(iso3: str, keep_json: bool = False) -> Path:
     d.mkdir(parents=True, exist_ok=True)
     gj = d / f"{iso3}.geojsonl"
     out = d / f"{iso3}.pmtiles"
-    write_geojsonseq(iso3, gj)
+    if write_geojsonseq(iso3, gj) == 0:      # e.g. Pitcairn: too few people for one dot
+        gj.unlink()
+        return None
     cmd = ["tippecanoe", "-o", str(out), "-l", LAYER, "-Z0", f"-z{FULL_ZOOM}", "-r1",
            "-y", "gid", "-y", "l1", "-T", "gid:int", "-T", "l1:int",
            "-M", "1500000", "-O", "250000", "-m", "12", "--no-tile-stats", "-P", "--force", "--quiet",

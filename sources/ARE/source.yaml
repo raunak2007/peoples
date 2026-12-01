@@ -1,0 +1,25 @@
+tier: 4
+publisher: Statistics Centre Abu Dhabi; Dubai Statistics Center; Sharjah DSCD; Ras Al Khaimah; Fujairah (no federal nationality data)
+title: Emirate population estimates by nationality (Emirati/non-Emirati), 2012-2017
+url: https://fcsc.gov.ae/
+mirror_url: https://gulfmigration.grc.net/ (GLMM table 7126)
+manual_fetch: false
+account_required: false
+licence: not found
+licence_risk: unknown
+licence_status: ok
+year: 2016
+retrieved: '2026-12-01'
+sha256:
+  glmm_11432.html: c6a3f4f029d6c617c62737f059890795d2c32d0be5b249754525d1f22de5258b
+  glmm_7126.html: 2ca457088ef05ad81899c6b793885262ceefa54439ce0b5770478701ddc59127
+unit_level: national targets (national_targets.csv)
+mix_level: national
+boundary_vintage: null
+sample_fraction: null
+category_basis:
+- citizenship
+known_problems:
+- Emirati share (15.0%) from five emirates with different reference years (2012-2016); Ajman and Umm Al Quwain not published
+- no nationality breakdown of the 85% non-Emiratis -> unk.foreign_unspecified
+stale: false

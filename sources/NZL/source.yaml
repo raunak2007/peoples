@@ -18,7 +18,7 @@ category_basis: [self_id]
 known_problems:
   - Only level-1 groups are public without an API key; the level-3 table by SA2 (Aotearoa Data Explorer CEN23_ECI_016) returns 401 without a Stats NZ subscription key.
   - Level-1 groups are split by 2023 national level-3 counts (taken from Wikipedia's "Demographics of New Zealand" table, which reproduces Stats NZ figures), uniformly across SA2s.
-  - "Other Asian" (143,000 responses) and MELAA (92,800) have no fitting leaf without detail and go to unk.other_unspecified; smaller Pacific groups (Tokelauan, Tuvaluan, I-Kiribati) are absorbed into the five named Pacific groups.
+  - 'Other Asian (143,000 responses) and MELAA (92,800) have no fitting leaf without detail and go to unk.other_unspecified; smaller Pacific groups (Tokelauan, Tuvaluan, I-Kiribati) are absorbed into the five named Pacific groups.'
   - Total responses are scaled to the SA2's usually resident population; confidential cells (-999) are treated as 0.
 stale: false
 sha256:

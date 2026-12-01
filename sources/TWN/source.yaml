@@ -1,0 +1,36 @@
+tier: 2
+publisher: Ministry of the Interior (household registration); Council of Indigenous Peoples; Ministry of Labor
+title: Village population by single age (ODRP014, 2026-10); Indigenous population by township, sex and people (A53000000A-110049-001, list of 2026-11-27); Migrant workers by county and nationality (A17000000J-030123,
+  end 2025); township boundaries via taiwan-atlas (MOI/NLSC)
+url: https://data.gov.tw/dataset/145512
+mirror_url: https://cdn.jsdelivr.net/npm/taiwan-atlas@2021.9.20/towns-10t.json (boundaries only; TGOS returned 403)
+manual_fetch: false
+account_required: false
+licence: Open Government Data License, version 1.0 (Taiwan), compatible with CC BY 4.0; taiwan-atlas MIT (data from MOI)
+licence_risk: null
+licence_status: ok
+year: 2026
+retrieved: '2026-12-01'
+sha256:
+  cip_110049_001.dat: ae57ce45b2631b016cfe2e9c59bdf07631f0ab7225a4813aa462544aad34f310
+  hakka_DTST20171200004.csv: a737e31e7ccdc675c94790bd9c3237a14b0c6d84ec7974914ceb36512f69d77d
+  mol_Q5d.dat: 90217e2358b044d90aafd4b664c4cd9863a4360324b9436db12563cc59284d7b
+  ris_odrp014_11510_p1.json: ed6ebe64cf0aaab34b3ba63e3174360f42f8e1db69efc2788b784522c04ff963
+  ris_odrp014_11510_p2.json: cb74d072ea00ee9d07fd8864ffdbc79b0cb5dd787bf4fe9cc5d774a31e32d8e7
+  ris_odrp014_11510_p3.json: 791f48e06087635ddc282e9446e51b8910558b92971ebfba323740f37f2f621e
+  ris_odrp014_11510_p4.json: 27dda4f1b9249c1f460097c3779d1acfa4145d850812fc14c940da5080ea07ec
+  taiwan-atlas-2021.9.20-towns-10t.json: 250f63cdef76679b67d2a34633a69355c8f1180ae6b55407e6c87789940feab0
+unit_level: township (368)
+mix_level: county (migrant workers only)
+boundary_vintage: MOI township boundaries as packaged in taiwan-atlas 2021.9.20 (no township changes since 2014)
+sample_fraction: null
+category_basis:
+- official_category
+- residual
+- citizenship
+known_problems:
+- Han majority not split into Hoklo/Hakka/Mainlander (only national survey estimates exist)
+- migrant workers spread over a county's townships by registered population
+- about 0.15 M other foreign residents not counted separately
+- Thao, Hla'alua, Kanakanavu and Pingpu share aun.other_formosan
+stale: false
