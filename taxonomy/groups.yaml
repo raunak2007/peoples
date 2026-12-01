@@ -2057,6 +2057,21 @@
     epr: null
   notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
     groups below the leaf threshold.'
+- id: eeu.ashkenazi_jewish
+  gid: 269
+  name: Ashkenazi Jewish
+  level: 2
+  parent: eeu
+  endonym: אשכנזים
+  alt_names:
+  - Ashkenazim
+  tags:
+  - ethnoreligious
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Owner decision (audit 4): Ashkenazi Jews are grouped with Europeans; Sephardi, Mizrahi and other Jewish groups stay under Middle Eastern and North African (mena.jewish).'
 - id: eeu.nfs
   gid: 242
   name: Eastern European, not further specified
@@ -4831,7 +4846,7 @@
   gid: 1163
   name: Ashkenazi Jewish
   level: 3
-  parent: mena.jewish
+  parent: eeu.ashkenazi_jewish
   endonym: אשכנזים
   alt_names:
   - Ashkenazim
@@ -4851,6 +4866,7 @@
   endonym: ספרדים
   alt_names:
   - Sephardim
+  - Moroccan Jews
   tags:
   - ethnoreligious
   external:
@@ -4869,7 +4885,6 @@
   - Yemenite Jews
   - Persian Jews
   - Iraqi Jews
-  - Moroccan Jews
   tags:
   - ethnoreligious
   external:
@@ -37311,6 +37326,19 @@
     glottolog: null
     epr: null
   notes: Residual of Bolivia's census (people who belong to no Indigenous or Afro-Bolivian nation).
+- id: mix.mestizo_arg
+  gid: 3298
+  name: Mestizo (Argentina)
+  level: 3
+  parent: mix.latin_america
+  endonym: Mestizo
+  alt_names:
+  - Argentine mestizo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
 - id: mix.mestizo_chl
   gid: 3196
   name: Mestizo (Chile)

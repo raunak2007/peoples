@@ -35,6 +35,13 @@ def _overrides() -> pd.DataFrame:
     return d
 
 
+@lru_cache(maxsize=1)
+def _leaves() -> frozenset:
+    from .build import leaf_table
+    lt = leaf_table()
+    return frozenset(lt.index[lt["leaf"]])
+
+
 def origin_mix(origin_iso3: str, destination: str | None = None, min_share: float = MIN_SHARE) -> dict[str, float] | None:
     o = origin_iso3.upper()
     ov = _overrides()
@@ -46,7 +53,11 @@ def origin_mix(origin_iso3: str, destination: str | None = None, min_share: floa
     people = _stats(o)
     if not people:
         return None
-    tot = sum(people.values())
+    ok = _leaves()
+    # Only current leaves: a country built before a taxonomy change can name a group that has
+    # since become a branch, which would break every country that takes its migrant mix.
+    people = {g: v for g, v in people.items() if g in ok}
+    tot = sum(people.values()) or 1
     mix = {g: v / tot for g, v in people.items() if v / tot >= min_share and not g.startswith("unk.")}
     s = sum(mix.values())
     return {g: v / s for g, v in mix.items()} if s else None

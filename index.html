@@ -5,31 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/site/">
 <meta name="description" content="Every person on Earth as coloured dots by ancestry group, from censuses, surveys and a homeland model.">
-<title>World Ancestry Dots</title>
 <meta property="og:image" content="https://peoples.theojaffee.net/site/thumb.png">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.9.0/dist/maplibre-gl.css">
+<script src="https://unpkg.com/maplibre-gl@5.9.0/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"></script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%224%22 cy=%225%22 r=%222.5%22 fill=%22%236ea8fe%22/%3E%3Ccircle cx=%2211%22 cy=%224%22 r=%222.5%22 fill=%22%23f0614a%22/%3E%3Ccircle cx=%228%22 cy=%2211%22 r=%222.5%22 fill=%22%2340c463%22/%3E%3C/svg%3E">
+<title>World Ancestry Dots</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* Layout: full-bleed map; one floating panel (bottom sheet on phones); sources open as a full page over the map. */
 :root {
-  --bg: #cdd6de;          /* ocean */
-  --land: #eef0f1;
-  --line: #c9cfd6;
-  --surface: rgba(250, 251, 252, 0.96);
-  --raised: #ffffff;
-  --fg: #1b232c;
-  --muted: #5d6874;
-  --check: #2c3946;
-  --mark: #b0761a;
+  /* dark by default: the dot palette is tuned for a dark ground; light map by choice (Settings) */
+  --bg: #0d1117;          /* ocean */
+  --land: #171d25;
+  --line: #2a3441;
+  --surface: rgba(17, 22, 29, 0.95);
+  --raised: #121820;
+  --fg: #e4e8ee;
+  --muted: #8d98a6;
+  --check: #c9d2dc;
+  --mark: #f2d58a;
   --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #0d1117; --land: #171d25; --line: #2a3441; --surface: rgba(17, 22, 29, 0.95); --raised: #121820;
-  --fg: #e4e8ee; --muted: #8d98a6; --check: #c9d2dc; --mark: #f2d58a; color-scheme: dark; } }
-:root[data-theme="dark"] {
-  --bg: #0d1117; --land: #171d25; --line: #2a3441; --surface: rgba(17, 22, 29, 0.95); --raised: #121820;
-  --fg: #e4e8ee; --muted: #8d98a6; --check: #c9d2dc; --mark: #f2d58a; color-scheme: dark; }
+:root.light {
+  --bg: #cdd6de; --land: #eef0f1; --line: #c9cfd6; --surface: rgba(250, 251, 252, 0.96); --raised: #ffffff;
+  --fg: #1b232c; --muted: #5d6874; --check: #2c3946; --mark: #b0761a; color-scheme: light; }
 html, body { height: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.45 var(--font); overflow: hidden; }
 #map { position: absolute; inset: 0; }
@@ -75,7 +77,9 @@ details > summary::-webkit-details-marker { display: none; }
 details[open] > summary .arrow { transform: rotate(90deg); }
 summary.item { cursor: pointer; }
 .item .sw { width: 11px; height: 11px; border-radius: 50%; }
-.item .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item .nm { overflow-wrap: anywhere; line-height: 1.3; }
+.item { align-items: start; }
+.item .arrow, .item input, .item .sw { margin-top: 3px; }
 .item.hit { background: color-mix(in srgb, var(--mark) 22%, transparent); }
 .top > summary .nm { font-weight: 600; }
 .kids { padding-left: 19px; }
@@ -99,6 +103,14 @@ summary.item { cursor: pointer; }
   padding: 5px 9px; font-size: 12.5px; line-height: 1.35; transform: translate(12px, 12px); }
 .tip span { color: var(--muted); }
 .handle { display: none; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.hide { border: 0; padding: 2px 6px; color: var(--muted); font-size: 18px; line-height: 1; }
+.hide:hover { color: var(--fg); }
+.show { position: absolute; z-index: 2; top: max(12px, env(safe-area-inset-top, 0px)); left: max(12px, env(safe-area-inset-left, 0px));
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font-weight: 500; }
+/* plain pointer over the map; the grabbing hand only while dragging */
+.maplibregl-canvas-container.maplibregl-interactive, .maplibregl-canvas-container.maplibregl-interactive canvas { cursor: default; }
+.maplibregl-canvas-container.maplibregl-interactive:active, .maplibregl-canvas-container.maplibregl-interactive:active canvas { cursor: grabbing; }
 [hidden] { display: none !important; }
 
 /* sources page */
@@ -136,7 +148,7 @@ summary.item { cursor: pointer; }
 <div class="tip" id="tip" hidden></div>
 <aside class="panel" id="panel" data-open="true">
   <button class="handle" id="handle" type="button" aria-expanded="true">Groups</button>
-  <h1>World Ancestry Dots</h1>
+  <div class="head"><h1>World Ancestry Dots</h1><button type="button" class="hide" id="hidepanel" title="Hide the menu" aria-label="Hide the menu">«</button></div>
   <div class="search">
     <input id="q" type="search" placeholder="Search groups, e.g. Tamil, Hausa, Ashkenazi" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results" aria-label="Search groups">
     <ul class="results" id="results" role="listbox" hidden></ul>
@@ -154,10 +166,13 @@ summary.item { cursor: pointer; }
     <div class="settings" id="settings" hidden>
       <label for="size">Dot size <input id="size" type="range" min="0.4" max="3" step="0.1" value="1"></label>
       <label for="shade"><input type="checkbox" id="shade" checked> Shade groups within each family</label>
+      <label for="light"><input type="checkbox" id="light"> Light map</label>
       <div id="loadmore" hidden><button type="button" id="more">Load all dots</button> <span id="loadnote"></span></div>
     </div>
   </div>
 </aside>
+
+<button type="button" class="show" id="showpanel" hidden aria-label="Show the menu">☰ Groups</button>
 
 <section class="page" id="about" hidden aria-labelledby="about-h">
   <div class="inner">
@@ -179,6 +194,44 @@ const fmt = n => n >= 1e9 ? (n / 1e9).toFixed(2) + "B" : n >= 1e6 ? (n / 1e6).to
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const hexRGB = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
 const coarse = matchMedia("(pointer: coarse)").matches || innerWidth < 700;
+// On the website the page also loads MapLibre and draws the dots over OpenFreeMap's street map.
+// As an artifact (no outside map tiles allowed) it draws its own Natural Earth basemap.
+const SITE = !!window.maplibregl;
+const STYLE = () => "https://tiles.openfreemap.org/styles/" + (isDark() ? "dark" : "positron");
+const LABELS_FROM = () => isDark() ? "highway_name_other" : "highway-name-path";   // dots go under these layers
+let map = null, overlay = null;
+const SITE_TILES = [["low", "dots_low.pmtiles", 0, 9], ["west", "dots_west.pmtiles", 9, 24], ["east", "dots_east.pmtiles", 9, 24]];
+const SITE_SAMPLE = 10, SITE_THIN = 1.25, SITE_FULL = 11;   // scripts/site_tiles.py
+const siteRadius = () => ["interpolate", ["linear"], ["zoom"], 0, 0.8 * size, 3, 0.95 * size, 6, 1.25 * size, 9, 1.8 * size, 11, 2.3 * size, 14, 3.6 * size, 17, 6 * size];
+function siteColour() {
+  const e = ["match", ["get", "g"]];
+  for (const n of meta.nodes) if (!(kids.get(n.g)?.length)) e.push(n.g, colourOf(n));
+  e.push("#888888");
+  return e;
+}
+function siteFilter() {
+  const leaves = meta.nodes.filter(n => !(kids.get(n.g)?.length));
+  const on = leaves.filter(n => visible[n.g]).map(n => n.g);
+  if (on.length === leaves.length) return null;
+  if (!on.length) return ["==", 1, 0];
+  return ["match", ["get", "g"], on, true, false];
+}
+function siteAddDots() {
+  if (!map || !meta || map.getSource("dots-low")) return;
+  const before = map.getLayer(LABELS_FROM()) ? LABELS_FROM() : undefined;
+  for (const [k, file, minz, maxz] of SITE_TILES) {
+    map.addSource("dots-" + k, { type: "vector", url: "pmtiles://" + new URL(file, document.baseURI).href });
+    map.addLayer({ id: "dots-" + k, type: "circle", source: "dots-" + k, "source-layer": "dots", minzoom: minz, maxzoom: maxz,
+      paint: { "circle-color": siteColour(), "circle-radius": siteRadius(), "circle-opacity": 0.92, "circle-pitch-alignment": "map" },
+      ...(siteFilter() ? { filter: siteFilter() } : {}) }, before);
+  }
+}
+function siteUpdate() {
+  if (!map || !map.getSource("dots-low")) return;
+  const col = siteColour(), f = siteFilter(), r = siteRadius();
+  for (const [k] of SITE_TILES) { map.setPaintProperty("dots-" + k, "circle-color", col); map.setPaintProperty("dots-" + k, "circle-radius", r); map.setFilter("dots-" + k, f); }
+}
+const sitePerDot = z => Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
 
 let meta, deckgl, low = null, places = [], tileList = new Set(), size = 1, shaded = true, zoom = 1.6, startZoom = 1.6;
 const chunks = [];
@@ -187,8 +240,7 @@ const palette = new Uint8Array(65536 * 3);           // current colour per leaf 
 const byGid = new Map(), kids = new Map(), l1Of = new Map(), leavesUnder = new Map();
 
 // ---- basemap colours follow the device theme ----
-const darkQ = matchMedia("(prefers-color-scheme: dark)");
-const isDark = () => document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : darkQ.matches;
+const isDark = () => !document.documentElement.classList.contains("light");
 const theme = () => isDark()
   ? { ocean: [13, 17, 23], land: [23, 29, 37], lake: [13, 17, 23], border: [72, 86, 104], adm1: [44, 54, 67], road: [48, 56, 66], roadMajor: [64, 72, 82], text: [214, 220, 228], halo: [13, 17, 23], dotA: 230 }
   : { ocean: [205, 214, 222], land: [238, 240, 241], lake: [205, 214, 222], border: [150, 160, 172], adm1: [204, 209, 215], road: [221, 214, 200], roadMajor: [214, 196, 160], text: [40, 48, 58], halo: [250, 251, 252], dotA: 235 };
@@ -215,9 +267,17 @@ function colourChunk(c) {
 
 // ---- layers ----
 const DETAIL = 3.5;                                   // below: small-scale world; above: 1:10m tiles
-const dotRadius = () => size * Math.min(2.1, Math.max(0.5, 0.5 + 0.24 * (zoom - 1)));
+const dotRadius = () => size * Math.min(SITE ? 3.2 : 2.1, Math.max(0.5, 0.5 + 0.24 * (zoom - 1)));
 const placeMinZoom = r => r <= 1 ? 0 : 1.2 + r * 0.55;   // Natural Earth scalerank 0 (world cities) .. 10
+function dotLayers() {
+  return chunks.map(c => new deck.ScatterplotLayer({
+    id: "dots-" + c.i, data: { length: c.n, attributes: { getPosition: { value: c.pos, size: 2 }, getFillColor: { value: c.colors, size: 4, normalized: true } } },
+    radiusUnits: "pixels", getRadius: 1, radiusScale: dotRadius(), radiusMinPixels: 0.4, stroked: false, pickable: !coarse,
+    updateTriggers: { getFillColor: c.version }, parameters: { depthTest: false }, ...(SITE ? { beforeId: LABELS_FROM() } : {}),
+  }));
+}
 function layers() {
+  if (SITE) return dotLayers();
   const t = theme(), detail = zoom >= DETAIL, out = [];
   if (low) {
     out.push(new deck.GeoJsonLayer({ id: "land-low", data: low.land, visible: !detail, filled: true, stroked: false, getFillColor: t.land, updateTriggers: { getFillColor: t.land } }));
@@ -238,13 +298,7 @@ function layers() {
       getLineWidth: f => f.properties.major ? 1.1 : 0.6, getLineColor: f => f.properties.major ? t.roadMajor : t.road, updateTriggers: { getLineColor: t.road } }));
     if (d.borders) out.push(new deck.GeoJsonLayer({ id: id + "-borders", data: d.borders, stroked: true, filled: false, lineWidthUnits: "pixels", getLineWidth: 1, getLineColor: t.border, updateTriggers: { getLineColor: t.border } }));
   }
-  for (const c of chunks) {
-    out.push(new deck.ScatterplotLayer({
-      id: "dots-" + c.i, data: { length: c.n, attributes: { getPosition: { value: c.pos, size: 2 }, getFillColor: { value: c.colors, size: 4, normalized: true } } },
-      radiusUnits: "pixels", getRadius: 1, radiusScale: dotRadius(), radiusMinPixels: 0.4, stroked: false, pickable: !coarse,
-      updateTriggers: { getFillColor: c.version }, parameters: { depthTest: false },
-    }));
-  }
+  out.push(...dotLayers());
   const shown = placeLabels();
   out.push(new deck.TextLayer({
     id: "places", data: shown, getPosition: p => [p[1], p[2]], getText: p => p[0], characterSet: "auto",
@@ -281,7 +335,7 @@ function placeLabels() {
   }
   return (labelShown = out);
 }
-const redraw = () => deckgl && deckgl.setProps({ layers: layers(), parameters: { clearColor: [...theme().ocean.map(v => v / 255), 1] } });
+const redraw = () => SITE ? siteUpdate() : deckgl && deckgl.setProps({ layers: layers(), parameters: { clearColor: [...theme().ocean.map(v => v / 255), 1] } });
 const recolour = () => { chunks.forEach(colourChunk); redraw(); syncChecks(); };
 
 // ---- legend ----
@@ -291,18 +345,27 @@ function row(n) {
     `<span class="sw" style="background:${colourOf(n)}" aria-hidden="true"></span>` +
     `<span class="nm" title="${esc([n.n, n.e].filter(Boolean).join(" · "))}">${esc(n.n)}</span><span class="ct">${fmt(n.c)}</span>`;
 }
+// A group with one sub-group shows that sub-group's own sub-groups (never a list of one).
+function shown(g) {
+  let k = kids.get(g) ?? [];
+  while (k.length === 1 && (kids.get(k[0].g)?.length ?? 0) > 0) k = kids.get(k[0].g);
+  return k.length === 1 ? [] : k;
+}
 function leafHtml(n, depth) {
-  const sub = kids.get(n.g) ?? [];
+  const sub = shown(n.g);
   if (!sub.length) return `<label class="item leaf${depth ? " sub4" : ""}" for="cb${n.g}" data-row="${n.g}">${row(n)}</label>`;
   return `<details class="grp" data-g="${n.g}"><summary class="item" data-row="${n.g}">${row(n)}</summary><div class="kids">${sub.map(k => leafHtml(k, 1)).join("")}</div></details>`;
 }
 function branch(n, cls) {
-  const sub = kids.get(n.g) ?? [];
+  const sub = shown(n.g);
   if (!sub.length) return leafHtml(n, 0);
   return `<details class="${cls}" data-g="${n.g}"><summary class="item" data-row="${n.g}">${row(n)}</summary><div class="kids">` +
     sub.map(k => k.lv >= 3 ? leafHtml(k, 0) : branch(k, "grp")).join("") + `</div></details>`;
 }
-function renderLegend() { $("legend").innerHTML = meta.nodes.filter(n => n.lv === 0).map(m => branch(m, "top")).join(""); syncChecks(); }
+function renderLegend() {
+  $("legend").innerHTML = meta.nodes.filter(n => n.lv === 0).sort((a, b) => b.c - a.c).map(m => branch(m, "top")).join("");
+  syncChecks();
+}
 function state(g) {
   const ls = leavesUnder.get(g); let on = 0;
   for (const x of ls) on += visible[x];
@@ -453,8 +516,9 @@ function needTiles(vs) {
 let lastBucket = null, pillGone = false;
 function onView({ viewState }) {
   zoom = viewState.zoom;
-  needTiles(viewState);
+  if (!SITE) needTiles(viewState);
   if (!pillGone && loadedOnce && Math.abs(zoom - startZoom) > 0.15) { pillGone = true; $("status").classList.add("gone"); }
+  if (SITE) return viewState;          // MapLibre handles zoom-dependent dot size itself
   const bucket = [Math.round(zoom * 8), zoom >= DETAIL, zoom >= 4.5, zoom >= 5.5].join();
   if (bucket !== lastBucket) { lastBucket = bucket; redraw(); }
   return viewState;
@@ -462,9 +526,36 @@ function onView({ viewState }) {
 
 async function main() {
   startZoom = zoom = innerWidth < 700 ? 0.6 : 1.6;
+  if (SITE) {
+    const protocol = new pmtiles.Protocol();
+    maplibregl.addProtocol("pmtiles", protocol.tile);
+    map = new maplibregl.Map({ container: "map", style: STYLE(), center: [30, 22], zoom, minZoom: 0.5, maxZoom: 17, renderWorldCopies: false,
+      attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, coarse ? 1.5 : 2), fadeDuration: 0 });
+    map.dragRotate.disable(); map.touchZoomRotate.disableRotation();
+    map.on("style.load", siteAddDots);
+    map.on("zoom", () => onView({ viewState: { zoom: map.getZoom() } }));
+    if (!coarse) {
+      const ids = SITE_TILES.map(t => "dots-" + t[0]);
+      map.on("mousemove", e => {
+        const f = map.getSource("dots-low") ? map.queryRenderedFeatures([[e.point.x - 3, e.point.y - 3], [e.point.x + 3, e.point.y + 3]], { layers: ids }) : [];
+        const n = f.length && byGid.get(f[0].properties.g), tip = $("tip");
+        if (!n) { tip.hidden = true; return; }
+        const l1 = meta.l1.find(l => l.gid === l1Of.get(n.g));
+        tip.innerHTML = `<b>${esc(n.n)}</b><br><span>${esc(l1?.name ?? "")}</span>`;
+        tip.style.left = e.point.x + "px"; tip.style.top = e.point.y + "px"; tip.hidden = false;
+      });
+      map.on("mouseout", () => { $("tip").hidden = true; });
+    }
+    meta = await (await fetch("meta.json")).json();
+    buildTree(); setPalette(); renderLegend(); setupLegend();
+    if (map.isStyleLoaded()) siteAddDots();
+    $("status").textContent = `1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people at this zoom; ${(100 * SITE_SAMPLE).toLocaleString("en")} when zoomed in`;
+    loadedOnce = true;
+    return;
+  }
   deckgl = new deck.DeckGL({ useDevicePixels: coarse ? 1 : true, container: "map", initialViewState: { longitude: 30, latitude: 22, zoom, minZoom: 0.5, maxZoom: 10 },
     controller: true, views: new deck.MapView({ repeat: false }), layers: [], onHover: coarse ? null : onHover, pickingRadius: 3, onViewStateChange: onView,
-    getCursor: ({ isDragging }) => isDragging ? "grabbing" : "grab", parameters: { clearColor: [...theme().ocean.map(v => v / 255), 1] } });
+    getCursor: ({ isDragging }) => isDragging ? "grabbing" : "default", parameters: { clearColor: [...theme().ocean.map(v => v / 255), 1] } });
   meta = await (await fetch("meta.json")).json();
   buildTree(); setPalette(); renderLegend(); setupLegend();
   const [lo, pl] = await Promise.all([fetch("base/low.json").then(r => r.json()), fetch("base/places.json").then(r => r.json())]);
@@ -497,11 +588,16 @@ async function loadChunks(list) {
 }
 $("more").addEventListener("click", () => { $("loadnote").textContent = "Loading…"; loadChunks(meta.chunks); });
 $("size").addEventListener("input", e => { size = +e.target.value; redraw(); });
+$("hidepanel").addEventListener("click", () => { $("panel").hidden = true; $("showpanel").hidden = false; $("showpanel").focus(); });
+$("showpanel").addEventListener("click", () => { $("panel").hidden = false; $("panel").dataset.open = "true"; $("showpanel").hidden = true; $("hidepanel").focus(); });
 $("handle").addEventListener("click", () => { const p = $("panel"), o = p.dataset.open !== "true"; p.dataset.open = String(o); $("handle").setAttribute("aria-expanded", String(o)); });
 if (innerWidth < 700) { $("panel").dataset.open = "false"; $("handle").setAttribute("aria-expanded", "false"); }
-const retheme = () => { chunks.forEach(colourChunk); redraw(); };
-darkQ.addEventListener("change", retheme);
-new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+const retheme = () => {
+  chunks.forEach(colourChunk);
+  if (SITE && map) { map.setStyle(STYLE()); return; }   // style.load adds the dot layers again
+  redraw();
+};
+$("light").addEventListener("change", e => { document.documentElement.classList.toggle("light", e.target.checked); retheme(); });
 main().catch(e => { $("status").textContent = "Could not load the map data: " + e.message; });
 </script>
 

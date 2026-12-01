@@ -41,6 +41,15 @@ def localities() -> pd.DataFrame:
     return d
 
 
+# Druze-majority and mixed localities: approximate Druze share of the locality's Arab population
+# (CBS locality-by-religion figures as summarised in the localities' public profiles; rounded).
+# Elsewhere CBS "Arabs" are labelled Palestinian. Sum is about 140k of 153k Druze (table 2.2).
+DRUZE = {"Daliyat Al-Karmel": 0.98, "Isifya": 0.70, "Yirka": 0.98, "Julis": 0.98, "Beit Jann": 1.0, "Hurfeish": 0.92,
+         "Kisra-Sumei": 0.90, "Peqi'in (Buqei'a)": 0.75, "Abu Sinan": 0.45, "Mughar": 0.57, "Yanuh-Jat": 0.98,
+         "Ein Al-Asad": 0.98, "Sajur": 0.98, "Rame": 0.30, "Majdal Shams": 0.98, "Mas'ade": 0.98, "Buq'ata": 0.98,
+         "Ein Qiniyye": 0.98, "Shefar'am": 0.14}
+
+
 def run():
     from pipeline.build import AdapterResult
     from pipeline import cells as C
@@ -66,6 +75,12 @@ def run():
     long = long[long.n > 0]
     c = long.merge(crosswalk(), on="source_code")
     c["count"] = c.n * c.share
+    name = d.set_index("unit_id")["שם יישוב באנגלית"]
+    dz = c.unit_id.map(name).map(DRUZE).fillna(0.0)
+    arab = (c.source_code == "ARABS") & (dz > 0)
+    druze = c[arab].assign(group_id="mena.druze", count=lambda x: x["count"] * dz[arab], note="Druze locality share (adapter DRUZE)")
+    c.loc[arab, "count"] = c.loc[arab, "count"] * (1 - dz[arab])
+    c = pd.concat([c, druze], ignore_index=True)
     c["source_id"] = SOURCE_ID
     c["year"] = 2025
     counts = c[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]]

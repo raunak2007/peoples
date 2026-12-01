@@ -1,0 +1,28 @@
+group_id,method,mix,note
+edn.english_south_african,fixed,nwe.english:1,"English-speaking white South Africans are overwhelmingly of British descent (owner decision, audit 4); shown as English"
+edn.american,unit_european,,"'American' ancestry answer: the unit's stated European ancestries (English, Irish, German, Scots-Irish …), else the country's"
+edn.white_usa,unit_european,,"White, no ancestry reported (US): the unit's stated European ancestries, else the country's"
+edn.canadian,unit_european,,"'Canadian' ethnic origin: the unit's stated European origins (French in Quebec, British Isles elsewhere), else the country's"
+edn.white_can,unit_european,,"White, no origin reported (Canada): the unit's stated European origins, else the country's"
+edn.australian,unit_european,,"'Australian' ancestry answer: the unit's stated European ancestries (English, Irish, Scottish …), else the country's"
+edn.white_aus,unit_european,,"White, no ancestry reported (Australia): the unit's stated European ancestries, else the country's"
+edn.nz_european,fixed,nwe.english:0.50|nwe.scottish:0.24|nwe.irish:0.18|nwe.welsh:0.02|nwe.dutch_people:0.03|nwe.german_people:0.03,"NZ census asks ethnicity, not ancestry. Approximate origin of the settler population, after Phillips and Hearn, Settlers: New Zealand Immigrants from England, Ireland and Scotland 1800-1945 (Auckland University Press 2008): English about half, Scots about a quarter, Irish about a fifth of UK/Irish-born settlers; plus post-war Dutch and German"
+edn.new_zealander,fixed,nwe.english:0.50|nwe.scottish:0.24|nwe.irish:0.18|nwe.welsh:0.02|nwe.dutch_people:0.03|nwe.german_people:0.03,As New Zealand European
+edn.white_nzl,fixed,nwe.english:0.50|nwe.scottish:0.24|nwe.irish:0.18|nwe.welsh:0.02|nwe.dutch_people:0.03|nwe.german_people:0.03,As New Zealand European
+edn.white_zaf,fixed,edn.afrikaner:0.58|nwe.english:0.36|seu.portuguese:0.03|nwe.german_people:0.03,"White South Africans with no language-group: Afrikaans 58% / English 36% home language among whites (Census 2011), small Portuguese and German communities"
+edn.white_zwe,fixed,nwe.english:0.60|nwe.scottish:0.15|nwe.irish:0.08|edn.afrikaner:0.10|seu.portuguese:0.04|seu.greek_people:0.03,"White Zimbabweans: mainly of British descent, with Afrikaner, Portuguese and Greek minorities (approximate)"
+edn.white_nam,fixed,edn.afrikaner:0.60|nwe.german_people:0.32|nwe.english:0.08,"White Namibians by home language: Afrikaans about 60%, German about 32%, English about 7% (2011 census, approximate)"
+edn.white_africa_other,unit_european,,"White, no origin reported (other African countries): the unit's European groups, else the country's"
+edn.white_west_indian,fixed,nwe.english:0.55|nwe.scottish:0.15|nwe.irish:0.10|seu.portuguese:0.10|nwe.french_people:0.05|nwe.dutch_people:0.05,"White West Indians: mainly British-Isles descent, with Portuguese (Madeiran), French and Dutch (approximate)"
+edn.unspecified,unit_european,,European-descended new nations unspecified: the unit's European groups
+edn.other,unit_european,,Other European-descended new nations: the unit's European groups
+edn.branco_bra,latam,,"White Brazilians: cited origin mix (taxonomy/overlays/latam_white_origin.csv)"
+edn.blanco_cub,latam,,White Cubans: cited origin mix (Spanish)
+edn.blanco_dom,latam,,White Dominicans: cited origin mix (Spanish)
+edn.white_pri,latam,,White Puerto Ricans: cited origin mix (Spanish)
+edn.blanco_ven,latam,,White Venezuelans: cited origin mix (Spanish where none is quantified)
+edn.blanco_ecu,latam,,White Ecuadorians: cited origin mix (Spanish)
+edn.blanco_per,latam,,White Peruvians: cited origin mix (Spanish)
+edn.blanco_slv,latam,,White Salvadorans: cited origin mix (Spanish)
+edn.blanco_ury,latam,,White Uruguayans: cited origin mix (Italian and Spanish)
+edn.argentine,latam_split,mix.mestizo_arg,"Argentines with no Indigenous or Afro identity: white share of white+mestizo from LAPOP 2026 (0.511 / 0.908) to the cited European origin mix, the rest Mestizo (Argentina)"

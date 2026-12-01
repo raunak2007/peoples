@@ -32,6 +32,50 @@ CONTINENT = {"unk.african_unspecified": {"african"},
              "unk.asian_unspecified": {"south_asian", "east_asian", "southeast_asian", "central_asian"},
              "unk.black_unspecified": {"african"}}
 FOREIGN = "unk.foreign_unspecified"
+ARAB_VAGUE = "mena.arab_unspecified"
+ARAB_CLUSTERS = ("mena.arab_mashriq", "mena.arab_peninsula", "mena.arab_maghreb", "mena.nile_valley")
+GENERIC_EUROPEAN = {"nwe.english": 0.5, "nwe.irish": 0.15, "nwe.scottish": 0.15, "nwe.german_people": 0.2}
+
+
+@lru_cache(maxsize=1)
+def settler_rules() -> dict[str, dict]:
+    """Settler national identities -> ancestry (taxonomy/settler_identity.csv; owner audit 4)."""
+    out = {}
+    with (ROOT / "taxonomy" / "settler_identity.csv").open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            mix = {}
+            for part in (r["mix"] or "").split("|"):
+                if ":" in part:
+                    g, w = part.split(":")
+                    mix[g] = float(w)
+            out[r["group_id"]] = {"method": r["method"], "mix": mix, "target": r["mix"] if r["method"] == "latam_split" else None}
+    return out
+
+
+@lru_cache(maxsize=1)
+def _arab_leaves() -> frozenset:
+    raw, _ = load_groups()
+    kids: dict[str, list[str]] = {}
+    for n in raw:
+        if n["parent"]:
+            kids.setdefault(n["parent"], []).append(n["id"])
+    def leaves(x):
+        return [x] if x not in kids else [l for k in kids[x] for l in leaves(k)]
+    return frozenset(l for cl in ARAB_CLUSTERS for l in leaves(cl)) - {ARAB_VAGUE}
+
+
+@lru_cache(maxsize=1)
+def _latam_selfid() -> dict[str, tuple[float, float]]:
+    p = ROOT / "taxonomy" / "overlays" / "latam_selfid.csv"
+    out = {}
+    if p.exists():
+        with p.open(encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                try:
+                    out[r["iso3"].upper()] = (float(r["white_share"]), float(r["mestizo_share"] or 0))
+                except ValueError:
+                    pass
+    return out
 
 
 @lru_cache(maxsize=1)
@@ -166,7 +210,10 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
         mig_s = mig_s[[is_leaf(g) for g in mig_s.index]]
         mig_s = mig_s / mig_s.sum()
     cont = {k: v for k, v in CONTINENT.items() if k in present}
-    moving = set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
+    settlers = {k: v for k, v in settler_rules().items() if k in present}
+    arab = ARAB_VAGUE in present
+    moving = (set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
+              | set(settlers) | ({ARAB_VAGUE} if arab else set()))
     if not moving:
         return c, {}
     m = c.group_id.isin(moving).to_numpy()
@@ -206,6 +253,46 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
             new_parts.append(rest.assign(group_id=leaf)[["label", "group_id", "count"]])
 
     _mem("continent")
+    # 3b. settler national identities ("American", "Canadian", "White, no origin reported" …) -> ancestry
+    settler_ids = set(settler_rules())
+    for leaf, rule in settlers.items():
+        rows = by_group[leaf]
+        m = rule["method"]
+        if m == "fixed":
+            add, rest = _spread(rows[["label", "count"]], empty, pd.Series(rule["mix"]), leaf)
+        elif m == "unit_european":
+            per, nat_s = _shares(c, lambda g: macro.get(g) == "european" and g not in settler_ids)
+            add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else pd.Series(GENERIC_EUROPEAN), leaf)
+        else:
+            from .overlay import latam
+            origin = pd.Series(latam().get(iso3, (0, {"seu.spanish": 1.0}))[1])
+            if m == "latam_split" and iso3 in _latam_selfid():
+                w, mz = _latam_selfid()[iso3]
+                fw = w / (w + mz) if w + mz > 0 else 1.0
+                add_w, _ = _spread(rows[["label", "count"]].assign(count=rows["count"] * fw), empty, origin, leaf + ":white")
+                add_m = rows[["label", "count"]].assign(group_id=rule["target"], count=rows["count"] * (1 - fw))
+                add, rest = pd.concat([add_w, add_m[["label", "group_id", "count"]]], ignore_index=True), rows.iloc[0:0][["label", "count"]]
+            else:
+                add, rest = _spread(rows[["label", "count"]], empty, origin, leaf)
+        info[f"settler:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())
+        new_parts.append(add)
+
+    # 3c. "Arab, origin not stated": the country's Arab immigrants by origin (UN DESA 2024);
+    # failing that, the unit's or the country's stated Arab groups.
+    if arab:
+        rows = by_group[ARAB_VAGUE]
+        al = _arab_leaves()
+        mix_a = mig_s[[g in al for g in mig_s.index]] if len(mig_s) else pd.Series(dtype=float)
+        if len(mix_a) and mix_a.sum() > 0:
+            add, rest = _spread(rows[["label", "count"]], empty, mix_a / mix_a.sum(), "arab")
+        else:
+            per, nat_s = _shares(c, lambda g: g in al)
+            add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None, "arab")
+        info["arab_unspecified"] = float(rows["count"].sum() - rest["count"].sum())
+        new_parts.append(add)
+        if len(rest):
+            new_parts.append(rest.assign(group_id=ARAB_VAGUE)[["label", "group_id", "count"]])
+
     # 4. non-answers
     na = [g for g in by_group if g in NON_ANSWERS]
     if na:

@@ -303,14 +303,55 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
     if res.labels is None and rinfo.get("pop_given_national_mix", 0) > 0.002 * rinfo["grid_pop"]:
         c, lab = fill_rest_with_model(iso3, c, lab, cells, need)
         info["national_mix_filled_by"] = "tier4_model"
+    save_stage(iso3, c, lab, units, info, res.meta)
+    return finish_country(iso3, c, lab, cells, units, info, res.meta, leaves, t0)
+
+
+# Stages 1-5 (adapter, harmonise, label, rescale) are the slow part. Their result is saved so that
+# changes to the later steps (resolve, overlays, sampling) rebuild a country in seconds:
+#     python -m pipeline.world build --from-stage ...
+STAGE_TEXT = ("unit_id", "group_id", "basis", "confidence", "source_id")
+
+
+def save_stage(iso3, c, lab, units, info, meta) -> None:
+    d = interim(iso3)
+    c2 = c.copy()
+    c2["year"] = c2["year"].astype("string") if "year" in c2 else None
+    c2.to_parquet(d / "stage_counts.parquet", index=False)
+    np.savez_compressed(d / "stage_labels.npz", lab=lab)
+    pd.DataFrame(units.drop(columns="geometry", errors="ignore")).to_parquet(d / "stage_units.parquet", index=False)
+    (d / "stage_info.json").write_text(json.dumps({"info": info, "meta": meta}, default=str))
+
+
+def has_stage(iso3: str) -> bool:
+    d = interim(iso3)
+    return all((d / f).exists() for f in ("stage_counts.parquet", "stage_labels.npz", "stage_units.parquet", "stage_info.json"))
+
+
+def resume_country(iso3: str) -> dict:
+    """Rebuild a country from its saved stage-5 result: resolve, overlays, dots."""
+    iso3 = iso3.upper()
+    t0 = time.time()
+    d = interim(iso3)
+    c = pd.read_parquet(d / "stage_counts.parquet")
+    lab = np.load(d / "stage_labels.npz")["lab"]
+    units = pd.read_parquet(d / "stage_units.parquet")
+    st = json.loads((d / "stage_info.json").read_text())
+    cells = C.load_cells(iso3)
+    return finish_country(iso3, c, lab, cells, units, st["info"], st["meta"], leaf_table(), t0)
+
+
+def finish_country(iso3, c, lab, cells, units, info, meta, leaves, t0) -> dict:
     from .resolve import resolve
-    c = c.astype({k: "category" for k in ("unit_id", "group_id", "basis", "confidence", "source_id") if k in c.columns})
+    from .overlay import apply as overlay
+    c = c.astype({k: "category" for k in STAGE_TEXT if k in c.columns})
     c, rinfo2 = resolve(iso3, c, leaves)
     if rinfo2:
         info["resolved"] = rinfo2
+    c = overlay(iso3, c, lab, cells, info)
     dots = sample(iso3, c, lab, cells, leaves)
     info["n_dots"] = int(len(dots))
     info["seconds"] = round(time.time() - t0, 1)
-    write_outputs(iso3, dots, c, units, info, res.meta)
+    write_outputs(iso3, dots, c, units, info, meta)
     log.info("%s: %s", iso3, info)
     return info

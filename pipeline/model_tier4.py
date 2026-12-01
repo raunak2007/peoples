@@ -25,7 +25,7 @@ import pandas as pd
 
 from . import cells as C
 from .build import AdapterResult
-from .paths import RAW, ROOT
+from .paths import RAW, ROOT, SOURCES
 
 log = logging.getLogger("dots")
 URBAN_PER_CELL = 25.0      # people per 100 m cell = 2,500 per km²
@@ -87,6 +87,10 @@ def add_migrants(iso3: str, targets: dict[str, float], grid_pop: float, greg_com
     csum = sum(comp.values())
     comp = {g: v / csum for g, v in comp.items()}
     out = dict(targets)
+    if FOREIGN_UNSPECIFIED not in out and (SOURCES / iso3.upper() / "national_targets.csv").exists():
+        # Census shares already count everyone living there, immigrants included (New Caledonia's
+        # Europeans, Réunion's metropolitan French …): adding UN migrant stock would count them twice.
+        return out, set()
     if FOREIGN_UNSPECIFIED in out:
         f = out.pop(FOREIGN_UNSPECIFIED)
         for g, s in comp.items():
@@ -173,8 +177,10 @@ def ipf(W: np.ndarray, rows: np.ndarray, cols: np.ndarray, iters: int = IPF_ITER
     return X
 
 
-def model_regions(iso3: str, units: gpd.GeoDataFrame, counts: pd.DataFrame, max_km: float = 50.0) -> AdapterResult:
-    """Census region totals placed inside each region by homelands (D-020). See regions_lean."""
+def model_regions(iso3: str, units: gpd.GeoDataFrame, counts: pd.DataFrame, max_km: float = 50.0, block_rows: int | None = None) -> AdapterResult:
+    """Census region totals placed inside each region by homelands (D-020). See regions_lean.
+
+    `block_rows` was a memory setting of the old implementation; the lean one works in strips of its own."""
     from .regions_lean import model_regions as lean
     return lean(iso3, units, counts, max_km=max_km)
 

@@ -326,3 +326,52 @@ rounding) and draws every dot's group from the unit's mix; this equals the fract
 expectation. Fixed mixes (origin country, migrants, national fallback) keep their largest groups up
 to 99.5% of the weight, at most 40. The table is split once rather than copied per group, and text
 columns are categorical. Australia: resolve 14 s, peak memory 6.6 GB (in its adapter).
+
+## D-038 Cited overlays: Jews, white Latin Americans, European minorities (2026-12-01)
+
+Owner audit 3: the map had ~7M Jews (15.7M in reality), none in France, 344k in Iran (about 9k),
+no Ashkenazi/Sephardi/Mizrahi split, and almost no white people in Mexico, Central America,
+Colombia, Chile or Africa outside the south. Causes: censuses that don't count Jews or whites
+(they sit inside "white"/"Russian"/"French" or "mestizo"/"no ethnic group"), and the 1960s
+homeland map. `pipeline/overlay.py` runs after the resolve step and moves people between groups
+inside each unit (unit totals unchanged):
+
+- **Jews:** every country set to DellaPergola, World Jewish Population 2024 (AJYB 2024), core
+  Jewish population; 0 where not listed. Split by cited country shares (Pew 2020 US, Pew 2016 +
+  CBS Israel, Cohen 2002 France, JPR 2024 UK …; flagged judgement where none). Placement: the
+  data's own distribution if it already counts 0.5–2× the target; else cited metro/city/region
+  shares (taxonomy/overlays/jewish_regions.csv; cells within 20/45/160 km of each place) and the
+  rest over urban cells. Jews replace European, Middle Eastern and vague answers in the same unit.
+- **White Latin Americans:** raised (never lowered) to the cited self-identified share (LAPOP
+  AmericasBarometer 2026 ETID, Latinobarómetro 2024 for Guatemala, or census where it asks),
+  taken from mestizo/mixed/vague answers in proportion; origin mix cited (Spanish by default).
+- **European minorities elsewhere:** raised to cited counts (censuses, UN DESA 2024) in urban cells.
+
+Sources and judgement calls: taxonomy/overlays/jewish_SOURCES.md, latam_SOURCES.md. "Moroccan
+Jews" moved from Mizrahi to Sephardi alt names (North African, Turkish, Balkan → Sephardi).
+
+## D-039 Owner audit 4: ethnicity, not nationality (2026-12-01)
+
+- **Settler national identities → ancestry** (`taxonomy/settler_identity.csv`, resolve step 3b):
+  "American", "Canadian", "Australian" and "White, no origin reported" take the European ancestries
+  the same census unit reports (else the country's); New Zealand Europeans a cited settler mix
+  (Phillips & Hearn 2008, approximate); white Latin Americans the cited origin mix
+  (latam_white_origin.csv); Argentines split white/mestizo by LAPOP 2026 (new leaf
+  mix.mestizo_arg); English-speaking white South Africans → English.
+- **"Arab, origin not stated"** (UK, Kuwait, Bahrain …) → the country's Arab immigrants by origin
+  (UN DESA 2024), else the unit's stated Arab groups. Egyptian/Sudanese (mena.nile_valley) count as Arab.
+- **Israel:** CBS "Arabs" → Palestinian, with Druze-majority localities → Druze (approximate
+  locality shares, sources/ISR/adapter.py); CBS "others" → FSU Europeans.
+- **Malaysia:** "other Bumiputera" split by state with Census 2010 state counts (Iban, Bidayuh,
+  Melanau, Kadazan-Dusun, Bajau, Murut, Kedayan; Orang Asli in the peninsula).
+- **Ashkenazi Jews under European:** new L2 `eeu.ashkenazi_jewish` (gid 269) holds
+  `mena.ashkenazi` (gid unchanged); Sephardi, Mizrahi and other Jewish groups stay under MENA.
+- **French overseas territories** (homeland map had them as French): New Caledonia from ISEE
+  census 2019 communities; Réunion, Mayotte, Guadeloupe, Martinique from flagged estimates
+  (France collects no ethnic statistics) in sources/<ISO3>/national_targets.csv.
+- **Malagasy** stay under the African top-level group (Austronesian language, mixed
+  Austronesian-Bantu ancestry, African geography).
+- **Rebuild speed:** stage-5 results (counts after rescaling, unit labels) are saved per country;
+  `pipeline.world build --from-stage` reruns only resolve, overlays and dots.
+- **Website:** dark by default; OpenFreeMap street basemap; dots as three PMTiles files of a
+  1-in-10 sample (scripts/site_tiles.py), loaded per tile; single-child legend levels collapsed.
