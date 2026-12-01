@@ -242,9 +242,14 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
     # 3. continent-only answers
     for leaf, macros in cont.items():
         rows = by_group[leaf]
-        per, nat_s = _shares(c, lambda g, ms=macros: macro.get(g) in ms)
+        # "African, origin not stated" means Africa, not the Americas' African-descended groups
+        # (afd.*: African American, Afro-Caribbean, Afro-Brazilian …) that share its top-level
+        # group (audit 3, S5). "Black, origin not stated" can be either, so it keeps them.
+        afr_only = leaf == "unk.african_unspecified"
+        keep = lambda g, ms=macros, a=afr_only: macro.get(str(g)) in ms and not (a and str(g).startswith("afd."))
+        per, nat_s = _shares(c, keep)
         if not len(nat_s) and len(mig_s):
-            nat_s = mig_s[[macro.get(g) in macros for g in mig_s.index]]
+            nat_s = mig_s[[keep(g) for g in mig_s.index]]
             nat_s = nat_s / nat_s.sum() if nat_s.sum() > 0 else nat_s.iloc[0:0]
         add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None, leaf)
         info[f"continent:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())

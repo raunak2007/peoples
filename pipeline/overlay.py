@@ -118,6 +118,36 @@ def jewish_places() -> dict[str, list[tuple[float, float, float | None, float]]]
     return out
 
 
+@lru_cache(maxsize=1)
+def jewish_places_fine() -> dict[str, list[tuple[float, float, float, float]]]:
+    """iso3 -> [(lon, lat, people, radius km)] from community studies (jewish_places_fine.csv)."""
+    out: dict[str, list] = {}
+    for r in _rows("jewish_places_fine.csv"):
+        lon, lat, n, rad = _f(r.get("lon")), _f(r.get("lat")), _f(r.get("people")), _f(r.get("radius_km"))
+        if None not in (lon, lat, n) and n > 0:
+            out.setdefault(r["iso3"].upper(), []).append((lon, lat, n, rad or 3.0))
+    return out
+
+
+def _km(lon1, lat1, lon2, lat2) -> float:
+    return math.hypot((lon1 - lon2) * math.cos(math.radians((lat1 + lat2) / 2)) * 111.32, (lat1 - lat2) * 110.57)
+
+
+def jewish_place_list(iso3: str, T: float) -> list[tuple[float, float, float | None, float]]:
+    """Coarse metro/region shares plus fine neighbourhood counts. A neighbourhood's people are
+    taken out of the coarse place whose circle contains it, so nobody is placed twice."""
+    coarse = [list(p) for p in jewish_places().get(iso3, [])]
+    fine = []
+    for lon, lat, n, rad in jewish_places_fine().get(iso3, []):
+        share = min(n / T, 1.0) if T > 0 else 0.0
+        fine.append((lon, lat, share, rad))
+        for p in coarse:
+            if p[2] and _km(lon, lat, p[0], p[1]) <= p[3]:
+                p[2] = max(0.0, p[2] - share)
+                break
+    return fine + [tuple(p) for p in coarse]
+
+
 # ---------------------------------------------------------------- spatial helpers
 
 def _mask(c: pd.DataFrame, pred) -> np.ndarray:
@@ -140,7 +170,7 @@ def _urban_by_label(cells, lab: np.ndarray, chunk: int = 20_000_000) -> pd.Serie
     return s[s > 0]
 
 
-def _place_weights(cells, lab, places) -> pd.Series:
+def _place_weights(cells, lab, places, factor: np.ndarray | None = None) -> pd.Series:
     """Label weights summing to 1: cited place shares over the cells near each place (by population),
     the rest over urban cells. Only the band of rows around each place is scanned (cells.idx is
     sorted row-major), so memory stays small even for the US grid (212 M cells)."""
@@ -166,10 +196,12 @@ def _place_weights(cells, lab, places) -> pd.Series:
             unknown.append((plon, plat, rkm))
             continue
         lo, hi, m = near(plon, plat, rkm)
-        p = cells.pop[lo:hi][m].astype(np.float64)
-        if p.sum() <= 0:
+        v = np.bincount(lab[lo:hi][m], weights=cells.pop[lo:hi][m].astype(np.float64), minlength=nlab)
+        if factor is not None:
+            v = v * factor
+        if v.sum() <= 0:
             continue
-        acc += share * np.bincount(lab[lo:hi][m], weights=p, minlength=nlab) / p.sum()
+        acc += share * v / v.sum()
         used += share
     rest = max(0.0, 1.0 - used)
     if unknown and rest > 0:            # named places without a share: half the remainder, by population
@@ -177,11 +209,15 @@ def _place_weights(cells, lab, places) -> pd.Series:
         for plon, plat, rkm in unknown:
             lo, hi, m = near(plon, plat, min(rkm, 25.0))
             sub += np.bincount(lab[lo:hi][m], weights=cells.pop[lo:hi][m].astype(np.float64), minlength=nlab)
+        if factor is not None:
+            sub = sub * factor
         if sub.sum() > 0:
             acc += rest * 0.5 * sub / sub.sum()
             rest *= 0.5
     if rest > 0:
         u = _urban_by_label(cells, lab)
+        if factor is not None:
+            u = u * factor[u.index.to_numpy()]
         if u.sum() > 0:
             acc[u.index.to_numpy()] += rest * u.to_numpy() / u.sum()
     w = pd.Series(acc)
@@ -231,7 +267,11 @@ def _add(c: pd.DataFrame, per_label: pd.Series, mix: dict[str, float], source: s
             parts.append(pd.DataFrame({"label": v.index.to_numpy(), "group_id": g, "count": v.to_numpy()}))
     if not parts:
         return c
-    add = pd.concat(parts, ignore_index=True)
+    return _add_rows(c, pd.concat(parts, ignore_index=True), source)
+
+
+def _add_rows(c: pd.DataFrame, add: pd.DataFrame, source: str) -> pd.DataFrame:
+    """Append (label, group_id, count) rows as modelled, low-confidence rows from `source`."""
     add = add.assign(unit_id=add["label"].astype(str), basis="modelled", confidence="low", source_id=source, year=None)
     cols = c.columns
     for k in ("unit_id", "group_id", "basis", "confidence", "source_id"):
@@ -270,8 +310,21 @@ def jewish(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
             want = J[J > 0] * (T / J0)
             how = "census distribution scaled"
         else:
-            want = _place_weights(cells, lab, jewish_places().get(iso3, [])) * T
-            how = "cited places + urban spread" if jewish_places().get(iso3) else "urban spread"
+            # Within each place, Jews go where the census found people of European or non-Arab
+            # Middle Eastern background, weighted by the square of that share, so a metro's
+            # Jewish population is not spread evenly through all its neighbourhoods (owner, audit 4).
+            from .resolve import _arab_leaves
+            arabs = _arab_leaves()
+            eu = _mask(c, lambda g: (macro_of.get(g) in ("european", "mena") and g not in arabs) or g in jl)
+            labs_c = c["label"].to_numpy()
+            tot_l = pd.Series(c["count"].to_numpy(dtype=float)).groupby(labs_c).sum()
+            eu_l = pd.Series(np.where(eu, c["count"].to_numpy(dtype=float), 0.0)).groupby(labs_c).sum()
+            frac = (eu_l / tot_l).fillna(0.0).clip(0, 1)
+            factor = np.zeros(int(max(lab.max() if len(lab) else 0, frac.index.max() if len(frac) else 0)) + 1)
+            factor[frac.index.to_numpy()] = frac.to_numpy() ** 2
+            places = jewish_place_list(iso3, T)
+            want = _place_weights(cells, lab, places, factor) * T
+            how = ("neighbourhoods + " if jewish_places_fine().get(iso3) else "") + ("cited places + urban spread" if places else "urban spread")
         room = unit_tot if how == "census distribution scaled" else np.maximum(unit_tot * MAX_UNIT_SHARE, J.reindex(unit_tot.index, fill_value=0.0))
         want = _cap(want, pd.Series(room, index=unit_tot.index))
     else:
@@ -368,8 +421,103 @@ def european_minority(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     return c
 
 
+@lru_cache(maxsize=1)
+def second_gen_table() -> dict[str, list[tuple[str, float]]]:
+    out: dict[str, list] = {}
+    for r in _rows("second_generation.csv"):
+        n = _f(r.get("people"))
+        if n and r.get("origin_iso3"):
+            out.setdefault(r["iso3"].upper(), []).append((r["origin_iso3"].upper(), n))
+    return out
+
+
+def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
+    """Immigrants' children (owner, audit 4). Where the data count only immigrants or foreign
+    citizens, each origin's groups are raised to the cited count of people with that migration
+    background (first + second generation; taxonomy/overlays/second_generation.csv), each origin
+    group's people split by the origin's ethnic mix (pipeline.origin, with diaspora overrides).
+    Never lowers a count. New people go where that group already lives (its own distribution
+    when present, else where all the listed origins' groups live, else urban cells) and are taken
+    from the other groups of the same unit, at most 60% of them. Whole dots, deterministic."""
+    rows = second_gen_table().get(iso3)
+    if not rows:
+        return c
+    from .origin import origin_mix
+    from .build import PEOPLE_PER_DOT, _seed
+    target: dict[str, float] = {}
+    for origin, n in rows:
+        if origin == iso3:
+            continue
+        mix = origin_mix(origin, destination=iso3) or {}
+        for g, w in mix.items():
+            target[g] = target.get(g, 0.0) + n * w
+    if not target:
+        return c
+    lab_c = c["label"].to_numpy()
+    cnt = c["count"].to_numpy(dtype=float)
+    # Groups the country already has at 3x or more their migration-background figure are native
+    # here (e.g. French people in Portugal's mix, for France): neither raised nor protected.
+    have = pd.Series(cnt).groupby(c["group_id"].astype(str).to_numpy()).sum()
+    target = {g: t for g, t in target.items() if have.get(g, 0.0) < 3 * t}
+    if not target:
+        return c
+    tset = set(target)
+    is_t = _mask(c, lambda g: g in tset)
+    cur_leaf = have.reindex(list(tset), fill_value=0.0)
+    need = {g: t - cur_leaf.get(g, 0.0) for g, t in target.items() if t - cur_leaf.get(g, 0.0) >= PEOPLE_PER_DOT / 2}
+    if not need:
+        return c
+    total_need = sum(need.values())
+    # where: each big group by its own distribution, the rest by the listed origins' groups together
+    pooled = pd.Series(np.where(is_t, cnt, 0.0)).groupby(lab_c).sum()
+    pooled = pooled[pooled > 0]
+    if pooled.sum() < 1:
+        pooled = _urban_by_label(cells, lab)
+    rng = np.random.default_rng(_seed("second_gen", iso3))
+    donors_l = pd.Series(np.where(~is_t, cnt, 0.0)).groupby(lab_c).sum()
+    parts, small = [], {}
+    gid_s = c["group_id"].astype(str).to_numpy()
+    for g, n in need.items():
+        own = cur_leaf.get(g, 0.0)
+        if n >= 0.01 * total_need and own >= 0.05 * target[g]:
+            m = gid_s == g
+            dist = pd.Series(cnt[m]).groupby(lab_c[m]).sum()
+            parts.append((g, dist / dist.sum() * n))
+        else:
+            small[g] = n
+    if small:
+        parts.append((None, pooled / pooled.sum() * sum(small.values())))
+    # cap each unit at 60% of its other groups, scaling that unit's additions down together
+    want_l = sum((e for _, e in parts), pd.Series(dtype=float)).groupby(level=0).sum()
+    room = (donors_l * 0.6).reindex(want_l.index, fill_value=0.0)
+    scale = (room / want_l).clip(upper=1.0).fillna(0.0)
+    add_rows = []
+    sg, sw = list(small), np.array(list(small.values()), dtype=float)
+    for g, e in parts:
+        e = e * scale.reindex(e.index, fill_value=0.0)
+        x = e.to_numpy() / PEOPLE_PER_DOT
+        k = (np.floor(x) + (rng.random(len(x)) < x - np.floor(x))).astype(np.int64)
+        labs = np.repeat(e.index.to_numpy(), k)
+        if not len(labs):
+            continue
+        gids = np.full(len(labs), g, dtype=object) if g else rng.choice(np.array(sg, dtype=object), size=len(labs), p=sw / sw.sum())
+        add_rows.append(pd.DataFrame({"label": labs, "group_id": gids}))
+    if not add_rows:
+        return c
+    d = pd.concat(add_rows, ignore_index=True).groupby(["label", "group_id"], as_index=False).size()
+    d["count"] = d["size"].astype(float) * PEOPLE_PER_DOT
+    per_label = d.groupby("label")["count"].sum()
+    c, short = _take(c, per_label, ~is_t)
+    placed = float(per_label.sum() - short.sum())
+    c = _add_rows(c, d[["label", "group_id", "count"]], "overlay:second_generation")
+    info["overlay_second_generation"] = {"origins": len(rows), "target": round(sum(target.values())),
+                                         "before": round(float(cur_leaf.sum())), "added": round(placed)}
+    return c
+
+
 def apply(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
     iso3 = iso3.upper()
+    c = second_generation(iso3, c, lab, cells, info)
     c = jewish(iso3, c, lab, cells, info)
     c = white_latam(iso3, c, info)
     c = european_minority(iso3, c, lab, cells, info)
