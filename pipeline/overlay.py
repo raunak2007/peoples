@@ -49,11 +49,16 @@ MAX_UNIT_SHARE = 0.95      # an overlay group may take at most this share of a u
 # ---------------------------------------------------------------- inputs
 
 def _rows(name: str) -> list[dict]:
+    """Rows of an overlay table. 'x.csv' also reads 'x_*.csv' (files written in parallel)."""
     p = OV / name
-    if not p.exists():
-        return []
-    with p.open(encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+    files = ([p] if p.exists() else []) + sorted(p.parent.glob(p.stem + "_*.csv"))
+    out = []
+    for f in files:
+        if f.name.endswith("_SOURCES.csv"):
+            continue
+        with f.open(encoding="utf-8-sig") as fh:
+            out += list(csv.DictReader(fh))
+    return out
 
 
 def _f(x) -> float | None:
@@ -504,7 +509,10 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     for origin, n in rows:
         if origin == iso3:
             continue
-        if origin in camp_mix:
+        from .origin import _overrides
+        ov = _overrides()
+        has_override = len(ov) and ((ov.destination_iso3 == iso3) & (ov.origin_iso3 == origin)).any()
+        if origin in camp_mix and not has_override:
             tot_ = sum(camp_mix[origin].values())
             mix = {g: v / tot_ for g, v in camp_mix[origin].items()}
         else:
@@ -632,7 +640,9 @@ def region_split(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict)
 
 def _adm1(iso3: str):
     """geoBoundaries gbOpen ADM1 polygons for a country (downloaded once into data/raw/adm1/)."""
+    import os
     import geopandas as gpd
+    os.environ.setdefault("OGR_GEOJSON_MAX_OBJ_SIZE", "0")      # Canada's ADM1 features exceed GDAL's default
     for p in [ROOT / "data" / "raw" / iso3.lower() / f"geoBoundaries-{iso3}-ADM1.geojson",
               ROOT / "data" / "raw" / "displacement" / f"geoBoundaries-{iso3}-ADM1.geojson",
               ROOT / "data" / "raw" / "adm1" / f"geoBoundaries-{iso3}-ADM1.geojson"]:
@@ -694,6 +704,170 @@ def refine(c: pd.DataFrame, lab: np.ndarray, cells, sel: np.ndarray) -> tuple[pd
     return c, lab, newmap
 
 
+def label_regions(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells) -> dict:
+    """Unit label -> geoBoundaries ADM1 name, by each unit's population-weighted centre."""
+    reg = _adm1(iso3)
+    if reg is None:
+        return {}
+    import geopandas as gpd
+    W, t = cells.shape[1], cells.transform
+    lon = t.c + (cells.idx % W + 0.5) * t.a; lat = t.f + (cells.idx // W + 0.5) * t.e
+    n = int(lab.max()) + 1
+    p = cells.pop.astype(np.float64)
+    sw = np.bincount(lab, weights=p, minlength=n)
+    cx = np.bincount(lab, weights=p * lon, minlength=n) / np.where(sw > 0, sw, 1)
+    cy = np.bincount(lab, weights=p * lat, minlength=n) / np.where(sw > 0, sw, 1)
+    labels = np.unique(c["label"].to_numpy())
+    labels = labels[labels < n]
+    pts = gpd.GeoDataFrame({"label": labels}, geometry=gpd.points_from_xy(cx[labels], cy[labels]), crs=4326)
+    j = gpd.sjoin_nearest(pts.to_crs(3857), reg[["shapeName", "geometry"]].to_crs(3857)).drop_duplicates("label")
+    return dict(zip(j["label"], j["shapeName"]))
+
+
+def _region_cells(iso3: str, cells, names: frozenset) -> np.ndarray:
+    """Indices of cells whose centre lies in the named ADM1 regions."""
+    reg = _adm1(iso3)
+    if reg is None:
+        return np.array([], dtype=np.int64)
+    from .cells import rasterize_labels
+    g = reg[reg["shapeName"].isin(names)]
+    if not len(g):
+        return np.array([], dtype=np.int64)
+    lab = rasterize_labels(cells, g.geometry.reset_index(drop=True), np.ones(len(g), dtype=np.uint32))
+    return np.flatnonzero(lab > 0)
+
+
+def _place_labels(iso3, r, c, lab, cells, regions):
+    """Labels for a place row: a region (admin1 name; units are split along its boundary) or a
+    point + radius. The place's cells get units of their own."""
+    pt = (r.get("place_type") or "").strip()
+    if pt == "admin1":
+        names = frozenset(x.strip() for x in (r.get("place_name") or "").split("|"))
+        sel = _region_cells(iso3, cells, names)
+        c, lab, newmap = refine(c, lab, cells, sel)
+        return c, lab, set(newmap.values()), False
+    lon, lat, rad = _f(r.get("lon")), _f(r.get("lat")), _f(r.get("radius_km")) or 10.0
+    if lon is None or lat is None:
+        return c, lab, set(), False
+    c, lab, newmap = refine(c, lab, cells, _cells_near(cells, lon, lat, rad))
+    return c, lab, set(newmap.values()), True
+
+
+def convert(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
+    """Regional identities (taxonomy/overlays/convert.csv; D-044): inside a place, a cited share of
+    one group is shown as another (Catalans within Spanish in Catalonia, Ryukyuans in Okinawa,
+    Cantonese among Han in Guangdong, Azad Kashmir's own peoples instead of Pakistan's national mix).
+    `from_group` '*' means everyone in the place (the place then has exactly the cited mix). Unit totals are unchanged."""
+    rows = [r for r in _rows("convert.csv") if r.get("iso3", "").upper() == iso3]
+    if not rows:
+        return c, lab
+    from .build import leaf_table
+    lt = leaf_table()
+    regions = {}
+    done = 0.0
+    for r in rows:
+        to = _mix(r.get("to_mix") or "")
+        to = {g: w for g, w in to.items() if g in lt.index and lt.at[g, "leaf"]}
+        share = _f(r.get("share_of_from")) or 0.0
+        if not to or share <= 0:
+            continue
+        c, lab, labs, changed = _place_labels(iso3, r, c, lab, cells, regions)
+        if changed:
+            regions = label_regions(iso3, c, lab, cells) if regions else regions
+        if not labs:
+            continue
+        frm = (r.get("from_group") or "").strip()
+        src = c["label"].isin(labs).to_numpy() & (np.ones(len(c), dtype=bool) if frm == "*" else _mask(c, lambda g, f=frm: g == f))
+        if not src.any():
+            continue
+        cnt = c["count"].to_numpy(dtype=float)
+        moved = pd.Series(np.where(src, cnt * min(share, 1.0), 0.0)).groupby(c["label"].to_numpy()).sum()
+        moved = moved[moved > 0]
+        c = c.assign(count=np.where(src, cnt * (1 - min(share, 1.0)), cnt))
+        s_ = sum(to.values())
+        add = pd.concat([pd.DataFrame({"label": moved.index.to_numpy(), "group_id": g, "count": moved.to_numpy() * w / s_}) for g, w in to.items()], ignore_index=True)
+        c = _add_rows(c, add, "overlay:convert")
+        done += float(moved.sum())
+    if done:
+        info["overlay_convert"] = round(done)
+    return c, lab
+
+
+def relocate(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
+    """Where a group lives (taxonomy/overlays/relocate.csv; D-044): the group's national total is
+    kept but redistributed to cited places with their shares (Druze in Suwayda, Alawites on the
+    coast …). People are swapped with the place's other groups (or the row's donors), so unit
+    totals are unchanged. Shares need not sum to 1; the rest of the group stays where it is."""
+    rows = [r for r in _rows("relocate.csv") if r.get("iso3", "").upper() == iso3]
+    if not rows:
+        return c, lab
+    regions = {}
+    by_g: dict[str, list] = {}
+    for r in rows:
+        by_g.setdefault(r["group_id"].strip(), []).append(r)
+    moved_all = {}
+    for g, rs in by_g.items():
+        is_g = _mask(c, lambda x: x == g)
+        total = float(c["count"].to_numpy()[is_g].sum())
+        if total < 100:
+            continue
+        place_labs, wants = [], []
+        for r in rs:
+            c, lab, labs, changed = _place_labels(iso3, r, c, lab, cells, regions)
+            if changed and regions:
+                regions = label_regions(iso3, c, lab, cells)
+            if labs:
+                place_labs.append((labs, (r.get("donors") or "").replace(";", "|")))
+                wants.append(total * (_f(r.get("share_of_group_in_place")) or 0.0))
+        if not place_labs:
+            continue
+        all_in = set().union(*[l for l, _ in place_labs])
+        is_g = _mask(c, lambda x: x == g)
+        lab_c = c["label"].to_numpy()
+        have_in = float(c["count"].to_numpy()[is_g & np.isin(lab_c, list(all_in))].sum())
+        need = max(0.0, sum(wants) - have_in)
+        if need < 100:
+            continue
+        # how much the places can take (swapping with their other groups / donors)
+        cnt0 = c["count"].to_numpy(dtype=float)
+        wsum = sum(wants) or 1.0
+        caps = []
+        for (labs, donors_s), w in zip(place_labs, wants):
+            donors = [d.strip() for d in donors_s.split("|") if d.strip() and d.strip() != "*"]
+            in_l = c["label"].isin(labs).to_numpy()
+            dm = in_l & (_mask(c, lambda x: x in donors) if donors else ~_mask(c, lambda x: x == g))
+            caps.append(0.95 * float(cnt0[dm].sum()))
+        out_m = is_g & ~np.isin(lab_c, list(all_in))
+        out_tot = float(cnt0[out_m].sum())
+        amounts = [min(need * w / wsum, cap) for w, cap in zip(wants, caps)]
+        got_total = min(sum(amounts), out_tot)
+        if got_total < 100:
+            continue
+        scale_ = got_total / sum(amounts)
+        amounts = [x * scale_ for x in amounts]
+        # take exactly that much of g from outside the places; give those slots to others there
+        k = got_total / out_tot
+        per = pd.Series(np.where(out_m, cnt0 * k, 0.0)).groupby(lab_c).sum()
+        c = c.assign(count=np.where(out_m, cnt0 * (1 - k), cnt0))
+        c = _give_back(c, per[per > 0], ~_mask(c, lambda x: x == g) & ~c["label"].isin(all_in).to_numpy())
+        for (labs, donors_s), amount in zip(place_labs, amounts):
+            donors = [d.strip() for d in donors_s.split("|") if d.strip() and d.strip() != "*"]
+            in_l = c["label"].isin(labs).to_numpy()
+            dm = in_l & (_mask(c, lambda x: x in donors) if donors else ~_mask(c, lambda x: x == g))
+            dl = pd.Series(np.where(dm, c["count"].to_numpy(dtype=float), 0.0)).groupby(c["label"].to_numpy()).sum()
+            dl = dl[dl > 0]
+            if dl.sum() <= 0 or amount <= 0:
+                continue
+            take = dl / dl.sum() * amount
+            c, short = _take(c, take, dm)
+            got = take - short
+            c = _add_rows(c, pd.DataFrame({"label": got.index.to_numpy(), "group_id": g, "count": got.to_numpy()}), "overlay:relocate")
+        moved_all[g] = round(got_total)
+    if moved_all:
+        info["overlay_relocate"] = moved_all
+    return c, lab
+
+
 @lru_cache(maxsize=1)
 def minorities_table() -> dict[str, list[dict]]:
     out: dict[str, list] = {}
@@ -722,6 +896,7 @@ def minorities(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
             by_group.setdefault(r["group_id"], []).append(r)
     reg_of = None
     done = {}
+    place_cache: dict = {}         # one split per distinct place (Canada lists ~400 rows over ~100 places)
     for g, rs in by_group.items():
         # Each row is that place's share of the group; the group's cited national total is in the
         # notes ("Cited total N; map before M"). The build adds N minus what the map has now.
@@ -746,31 +921,26 @@ def minorities(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
                 continue
             donors = [d.strip() for d in (r.get("donors") or "").replace(";", "|").split("|") if d.strip() and d.strip() != "*"]
             if r.get("place_type", "").strip() == "admin1":
-                if reg_of is None:
-                    reg = _adm1(iso3)
-                    if reg is None:
-                        info.setdefault("overlay_minorities_skipped", []).append(f"no ADM1 boundaries for {iso3}")
-                        continue
-                    W, t = cells.shape[1], cells.transform
-                    lon = t.c + (cells.idx % W + 0.5) * t.a; lat = t.f + (cells.idx // W + 0.5) * t.e
-                    n = int(lab.max()) + 1
-                    sw = np.bincount(lab, weights=cells.pop.astype(np.float64), minlength=n)
-                    cx = np.bincount(lab, weights=cells.pop * lon, minlength=n) / np.where(sw > 0, sw, 1)
-                    cy = np.bincount(lab, weights=cells.pop * lat, minlength=n) / np.where(sw > 0, sw, 1)
-                    import geopandas as gpd
-                    labels = np.unique(c["label"].to_numpy())
-                    pts = gpd.GeoDataFrame({"label": labels}, geometry=gpd.points_from_xy(cx[labels], cy[labels]), crs=4326)
-                    j = gpd.sjoin_nearest(pts.to_crs(3857), reg[["shapeName", "geometry"]].to_crs(3857)).drop_duplicates("label")
-                    reg_of = dict(zip(j["label"], j["shapeName"]))
-                labs_in = {l for l, nm in reg_of.items() if nm == (r.get("place_name") or "").strip()}
+                key = ("a", (r.get("place_name") or "").strip())
+                if key not in place_cache:
+                    sel = _region_cells(iso3, cells, frozenset([key[1]]))
+                    if not len(sel):
+                        info.setdefault("overlay_minorities_skipped", []).append(f"no cells/boundary for {key[1]}")
+                        place_cache[key] = set()
+                    else:
+                        c, lab, newmap = refine(c, lab, cells, sel)
+                        place_cache[key] = set(newmap.values())
+                labs_in = place_cache[key]
             else:
                 lon, lat, rad = _f(r.get("lon")), _f(r.get("lat")), _f(r.get("radius_km")) or 10.0
                 if lon is None or lat is None:
                     continue
-                sel = _cells_near(cells, lon, lat, rad)
-                c, lab, newmap = refine(c, lab, cells, sel)
-                labs_in = set(newmap.values())
-                reg_of = None          # labels changed
+                key = ("p", round(lon, 4), round(lat, 4), rad)
+                if key not in place_cache:
+                    sel = _cells_near(cells, lon, lat, rad)
+                    c, lab, newmap = refine(c, lab, cells, sel)
+                    place_cache[key] = set(newmap.values())
+                labs_in = place_cache[key]
             if not labs_in:
                 continue
             in_lab = c["label"].isin(labs_in).to_numpy()
@@ -870,5 +1040,7 @@ def apply(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
     c = white_latam(iso3, c, info)
     c = european_minority(iso3, c, lab, cells, info)
     c, lab = minorities(iso3, c, lab, cells, info)
+    c, lab = convert(iso3, c, lab, cells, info)
+    c, lab = relocate(iso3, c, lab, cells, info)
     c = jewish(iso3, c, lab, cells, info)          # last: it draws on the European groups the others set
     return c[c["count"] > 1e-6].reset_index(drop=True), lab

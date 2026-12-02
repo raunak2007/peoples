@@ -65,15 +65,32 @@ items listed here; do report anything that is still wrong in the data despite be
 - National minorities and descent communities (Sorbs, Frisians, Sámi, South Tyroleans, Roma,
   Pomaks, Japanese and Lebanese Brazilians, Mennonites, Palestinians in Chile and Honduras …).
 - 1,493 rows from two outside audits (audit 5): see docs/reports/audit_5/*_resolution.csv.
+- Regional identities from self-identification surveys: Catalans, Basques, Galicians, Sardinians,
+  Friulians, Corsicans, French Basques and Catalans, Ryukyuans, Ainu; Han Chinese sub-groups
+  (Cantonese, Hakka, Shanghainese, Teochew, Hokkien …) in their core areas.
+- Placement inside modelled countries (taxonomy/overlays/relocate*.csv): Serbia by municipality,
+  Syrians in Turkey by province, Moroccan Amazigh by region, Kurds, Druze, Alawites, Yazidis,
+  Assyrians, Kabyles, Nubians, Beja, Fur, Afro-Latin Americans, Hazaras in west Kabul, Azad
+  Kashmir and Gilgit-Baltistan, Philippine, Thai and Myanmar regional groups.
+- Canada's visible minorities and Indigenous peoples by metro area; Serbia's Roma; 2026 totals
+  for small territories (Niue, Wallis and Futuna, Cayman, Marshall Islands …); ~190 cited migrant
+  mixes.
 
 ## Known and pending (no need to report)
 
-- Regional peoples of Spain, Italy and France (Catalan, Basque, Galician, Sardinian, Breton …)
-  are not shown separately (open question for the owner).
-- Audit 5 deferred items (151; see the *_resolution.csv files and taxonomy/proposed/*_notes.md):
-  placement inside modelled countries (Indonesian provinces, Kabul, Syrian Druze/Alawite areas),
-  Azad Kashmir and Gilgit-Baltistan, survey-based African countries fitted to the 2025 grid
-  rather than the survey's national shares (deliberate), Canada's multiple-origin scaling.
+- Indonesia: only Jakarta (Betawi), Banten and Papua have cited placement; other groups sit in
+  their 1960s homeland polygons (the census tables by province could not be retrieved).
+- Placement shares marked `low` confidence in relocate*.csv are judgement from where sources say
+  a group lives (Syria, Iraq, Lebanon, Algeria, Libya, Sudan, Latin American coasts).
+- Not shown separately for lack of a group or source: Bretons, Alsatians, Valencians, Syrian
+  Christians, Ismailis; Copts by governorate; Zaza.
+- Han sub-groups outside their core areas (Mandarin regions, Gan, Xiang, Jin) remain "Han".
+- Svalbard: WorldPop has no cells at Longyearbyen, so its ~2,800 people are missing.
+- Totals that look high and were not changed: Beja, Nuba, Libyan Tuareg; a few countries sit above
+  their census totals (Albania, Moldova, Curaçao, Togo) because the 2025 grid is used.
+- Rohingya: about half of the 1.2M in Bangladesh fall inside the camp units; the rest are nearby.
+- Survey-based African countries are fitted to the 2025 grid rather than the survey's national
+  shares (deliberate).
 - Displacement figures are estimates: Ukraine's occupied areas (low confidence), Gaza outside the
   displacement sites (modelled), approximate camp counts where noted in camps.csv.
 - Indians in Myanmar and Kenya use India's national language mix (no cited split found).

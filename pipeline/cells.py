@@ -68,6 +68,10 @@ def adjust_population(iso3: str, c: Cells) -> Cells:
     rows = [r for r in rows if (r.get("population_2026") or "").replace(".", "", 1).isdigit()]
     if not rows:
         return c
+    if all((r.get("admin1_name") or "").strip() == "*" for r in rows):      # national total only
+        tot = float(c.pop.astype(np.float64).sum())
+        want = float(rows[0]["population_2026"])
+        return Cells(c.idx, (c.pop.astype(np.float64) * (want / tot if tot > 0 else 1.0)).astype(np.float32), c.shape, c.transform)
     import geopandas as gpd
     from .paths import RAW
     gf = RAW / "displacement" / f"geoBoundaries-{iso3.upper()}-ADM1.geojson"

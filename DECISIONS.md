@@ -436,3 +436,27 @@ refugees and the displaced.
   Lebanese Brazilians, Mennonites, Palestinians in Chile and Honduras …, placed by region or city and
   taken from named majority groups.
 - Grid labelling now burns overlapping polygons in input order (later polygons win).
+
+## D-044 Regional identities, placement inside modelled countries, territory totals (2026-12-02)
+
+Owner: show regional identities and place groups as accurately as the sources allow.
+- **Convert overlay** (taxonomy/overlays/convert*.csv; overlay.py `convert`): in a region or circle,
+  a cited share of one group becomes another. Regional identities use the self-identification
+  survey shares "only X" + "more X than national": Catalans (CEO 2026, 43.4%), Basques (Sociómetro
+  Vasco 2026, 43%; Navarre 22%), Galicians (CIS 2024, 26.5%), Sardinians, Friulians, Corsicans,
+  French Basques and Catalans (Ifop 2025), Ryukyuans and Amami, Ainu. Han Chinese are split into
+  Cantonese, Hakka, Wu/Shanghainese, Teochew, Hokkien and other sub-groups in their core
+  provinces/cities. Azad Kashmir and Gilgit-Baltistan get their own census language mixes.
+- **Relocate overlay** (relocate*.csv; overlay.py `relocate`): a group's national total is kept,
+  but cited shares of it are moved into named regions or circles (swapping with donor groups
+  there). Units of modelled countries are split along region boundaries first, so the move lands
+  in the right place. Used for Serbia (2022 census by municipality), Syrians in Turkey (by
+  province, Nov 2026), Morocco (2024 census by region), Kurds, Druze, Alawites, Yazidis,
+  Assyrians, Kabyles, Nubians, Beja, Nuba, Fur, Afro-Latin American and Caribbean-coast peoples,
+  Philippine, Thai, Indonesian and Myanmar regional groups, Hazaras in west Kabul. Shares marked
+  `low` confidence are judgement from where sources say a group lives.
+- **Territory totals**: nine territories whose grid total was far from the official 2026
+  population are scaled nationally (region_population_2026.csv rows with region '*').
+- **Canada**: visible-minority and Indigenous counts placed by CMA from the 2021 census
+  (minorities_canada.csv); **Serbia** Roma from the 2022 census plus the Council of Europe
+  estimate (minorities_srb.csv). Migrant mixes for ~190 origin-host pairs gained cited overrides.
