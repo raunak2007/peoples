@@ -28,7 +28,7 @@ Countries where counted and grid population differ by more than 0.5%: 11
 | Group | People | Share |
 |---|---:|---:|
 | East Asian | 1,579.5 M | 19.29% |
-| Indo-Aryan South Asian | 1,516.6 M | 18.52% |
+| Indo-Aryan South Asian | 1,525.4 M | 18.63% |
 | West and Central African | 579.5 M | 7.08% |
 | Bantu | 478.5 M | 5.84% |
 | Austronesian | 470.1 M | 5.74% |
@@ -37,7 +37,7 @@ Countries where counted and grid population differ by more than 0.5%: 11
 | Mestizo and other mixed peoples | 433.7 M | 5.30% |
 | Dravidian and Adivasi South Asian | 383.5 M | 4.68% |
 | Southern European | 341.4 M | 4.17% |
-| Eastern European | 340.5 M | 4.16% |
+| Eastern European | 331.8 M | 4.05% |
 | Iranian, Anatolian and Caucasus peoples | 324.0 M | 3.96% |
 | Mainland Southeast Asian | 245.2 M | 2.99% |
 | Horn of Africa | 164.9 M | 2.01% |
