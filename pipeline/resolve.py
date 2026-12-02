@@ -114,6 +114,20 @@ def national_origin() -> dict[str, str]:
 
 
 @lru_cache(maxsize=1)
+@lru_cache(maxsize=1)
+def _romani() -> frozenset:
+    raw, _ = load_groups()
+    kids: dict = {}
+    for n in raw:
+        kids.setdefault(n["parent"], []).append(n["id"])
+    out, todo = set(), ["eeu.romani"]
+    while todo:
+        x = todo.pop()
+        out.add(x)
+        todo += kids.get(x, [])
+    return frozenset(out)
+
+
 def _macro() -> dict[str, str]:
     raw, _ = load_groups()
     return macro_groups(raw)[1]
@@ -276,7 +290,9 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
         # (afd.*: African American, Afro-Caribbean, Afro-Brazilian …) that share its top-level
         # group (audit 3, S5). "Black, origin not stated" can be either, so it keeps them.
         afr_only = leaf == "unk.african_unspecified"
-        keep = lambda g, ms=macros, a=afr_only: macro.get(str(g)) in ms and not (a and str(g).startswith("afd."))
+        # Romani, Dom and Lom are South Asian by origin (owner) but are not what "Asian, not stated" means.
+        keep = lambda g, ms=macros, a=afr_only: (macro.get(str(g)) in ms and not (a and str(g).startswith("afd."))
+                                               and str(g) not in _romani())
         # Weights include the national-origin answers already resolved in step 1 (Nigerian,
         # Ghanaian …), which are no longer in `c` (audit 5: UK Somali inflation).
         base = c[["label", "group_id", "count"]]

@@ -543,4 +543,7 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   census multiracial groups of the same combination (Indo-Dutch and Kristang under White and
   Southeast Asian; Anglo-Indian and Burgher under White and South Asian; Métis under White and
   Indigenous American; Dougla under Black and Asian). The old regional branches are retired.
+- Romani, Dom and Lom peoples (Roma, Sinti, Gitano, Romanichal, Dom, Lom, Ashkali, Balkan
+  Egyptians) are in the Indo-Aryan South Asian family (owner): Indo-Aryan in origin. They are
+  not used to resolve "Asian, not stated" answers. Irish Travellers stay European.
 

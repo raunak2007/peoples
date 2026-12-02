@@ -634,7 +634,7 @@
   gid: 120
   name: Romani, Dom and Lom peoples
   level: 2
-  parent: eeu
+  parent: sas
   endonym: null
   alt_names:
   - Romani peoples
@@ -645,7 +645,8 @@
     glottolog: null
     epr: null
   notes: 'Examples: Roma, Sinti, Kale, Romanichal; Dom and Lom. CONTESTED: Dom (Middle East) and Lom (Caucasus) share Romani
-    descent but live outside Europe.'
+    descent but live outside Europe. Moved to the Indo-Aryan South Asian family (owner, round 3): Romani, Dom and Lom peoples
+    are Indo-Aryan in origin.'
 - id: eeu.romani_people
   gid: 3452
   name: Romani
@@ -5134,6 +5135,7 @@
   - Cigani
   - Tsiganes
   - Romanlar
+  - Finnish Kale
   tags:
   - undercounted
   external:
@@ -5282,7 +5284,6 @@
   alt_names:
   - Megleno-Romanians
   - Istro-Romanians
-  - Finnish Kale
   - Torbesh
   tags: []
   external:
