@@ -71,3 +71,45 @@
   level: 2
   retired: '2026-12-01'
   reason: 'D-031: family dissolved into European / West African clusters'
+- id: mix.multiracial
+  gid: 270
+  name: Multiracial
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'
+- id: mix.africa
+  gid: 235
+  name: African and Indian Ocean mixed
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'
+- id: mix.asia
+  gid: 237
+  name: Asian mixed
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'
+- id: mix.north_america
+  gid: 236
+  name: Métis
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'
+- id: mix.nfs
+  gid: 261
+  name: Mestizo and other mixed peoples, not further specified
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'
+- id: mix.pacific
+  gid: 271
+  name: Pacific mixed communities
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'
+- id: mix.caribbean
+  gid: 272
+  name: Caribbean mixed
+  level: 2
+  retired: '2026-12-02'
+  reason: 'Round 3: mixed groups consolidated by parent combination (owner)'

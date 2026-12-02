@@ -259,34 +259,6 @@
     glottolog: null
     epr: null
   notes: ''
-- id: mix.caribbean
-  gid: 272
-  name: Caribbean mixed
-  level: 2
-  parent: mix
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Regrouping (round 3): New L2. Mixed people of the non-Hispanic Caribbean (Dougla, Caymanian, per-country ''Mixed'')
-    sat in ''not further specified''; kept apart from Latin American mestizo/pardo (owner rule).'
-- id: mix.pacific
-  gid: 271
-  name: Pacific mixed communities
-  level: 2
-  parent: mix
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Regrouping (round 3): New L2. Part-Islander and other named mixed Pacific communities sat in ''not further specified'';
-    their own notes say ''pending an L2 for mixed Pacific peoples''.'
 - id: unk
   gid: 23
   name: Unknown or not stated
@@ -2816,9 +2788,9 @@
     glottolog: null
     epr: null
   notes: 'Examples: Mestizo by country, Pardo (Brazil), Ladino (Guatemala).'
-- id: mix.africa
-  gid: 235
-  name: African and Indian Ocean mixed
+- id: mix.c_white_black
+  gid: 273
+  name: White and Black
   level: 2
   parent: mix
   endonym: null
@@ -2828,25 +2800,10 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'Examples: Cape Coloured, Griqua, Rehoboth Baster, Cape Verdean, Mauritian Creole, Seychellois, Réunion Creole. CONTESTED
-    (brief): Cape Coloured.'
-- id: mix.north_america
-  gid: 236
-  name: Métis
-  level: 2
-  parent: mix
-  endonym: null
-  alt_names: []
-  tags:
-  - indigenous
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Examples: Métis.'
-- id: mix.asia
-  gid: 237
-  name: Asian mixed
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_east_asian
+  gid: 274
+  name: White and East Asian
   level: 2
   parent: mix
   endonym: null
@@ -2856,7 +2813,150 @@
     wikidata: null
     glottolog: null
     epr: null
-  notes: 'Examples: Anglo-Indian, Burgher, Eurasian, Kristang, Macanese, Indo (Dutch-Indonesian).'
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_southeast_asian
+  gid: 275
+  name: White and Southeast Asian
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_south_asian
+  gid: 276
+  name: White and South Asian
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_asian_other
+  gid: 277
+  name: White and Asian, other or not split
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_mena
+  gid: 278
+  name: White and Middle Eastern
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_indigenous_american
+  gid: 279
+  name: White and Indigenous American
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_white_pacific
+  gid: 280
+  name: White and Pacific Islander
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_black_asian
+  gid: 281
+  name: Black and Asian
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_black_indigenous_american
+  gid: 282
+  name: Black and Indigenous American
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_asian_pacific
+  gid: 283
+  name: Asian and Pacific Islander
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_creole
+  gid: 284
+  name: Creole and multi-origin peoples
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
+- id: mix.c_unspecified
+  gid: 285
+  name: Mixed, other or unspecified
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: Mixed peoples by parent combination (owner, round 3; D-046).
 - id: unk.not_stated
   gid: 238
   name: Not stated
@@ -3156,37 +3256,6 @@
   name: Indigenous American, not further specified
   level: 2
   parent: ind
-  endonym: null
-  alt_names: []
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
-    groups below the leaf threshold.'
-- id: mix.multiracial
-  gid: 270
-  name: Multiracial
-  level: 2
-  parent: mix
-  endonym: null
-  alt_names:
-  - Mixed race
-  - Biracial
-  - Two or more races
-  tags: []
-  external:
-    wikidata: null
-    glottolog: null
-    epr: null
-  notes: People of mixed race in multiracial-census countries (US two or more races, UK Mixed, Canada multiple population
-    groups, NZ combinations); D-046.
-- id: mix.nfs
-  gid: 261
-  name: Mestizo and other mixed peoples, not further specified
-  level: 2
-  parent: mix
   endonym: null
   alt_names: []
   tags: []
@@ -38613,7 +38682,7 @@
   gid: 3204
   name: Coloured
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Kleurling / Bruinmense
   alt_names:
   - Cape Coloured
@@ -38633,7 +38702,7 @@
   gid: 3205
   name: Griqua
   level: 3
-  parent: mix.africa
+  parent: mix.c_white_black
   endonym: Griekwa
   alt_names:
   - Griekwa
@@ -38648,7 +38717,7 @@
   gid: 3206
   name: Baster
   level: 3
-  parent: mix.africa
+  parent: mix.c_white_black
   endonym: Baster
   alt_names:
   - Rehoboth Baster
@@ -38663,7 +38732,7 @@
   gid: 3207
   name: Cape Verdean
   level: 3
-  parent: mix.africa
+  parent: mix.c_white_black
   endonym: Kabuverdianu
   alt_names:
   - Cabo-verdiano
@@ -38679,7 +38748,7 @@
   gid: 3208
   name: Mauritian Creole
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Kreol morisien
   alt_names:
   - Creoles (Mauritius)
@@ -38696,7 +38765,7 @@
   gid: 3209
   name: Seychellois Creole
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Seselwa
   alt_names:
   - Seselwa
@@ -38711,7 +38780,7 @@
   gid: 3210
   name: Réunion Creole
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Kréol rényoné
   alt_names:
   - Créole réunionnais
@@ -38728,7 +38797,7 @@
   gid: 3211
   name: Mestiço (Angola)
   level: 3
-  parent: mix.africa
+  parent: mix.c_white_black
   endonym: Mestiço
   alt_names:
   - Mestiço
@@ -38743,7 +38812,7 @@
   gid: 3212
   name: Mestiço (Mozambique)
   level: 3
-  parent: mix.africa
+  parent: mix.c_white_black
   endonym: Mestiço
   alt_names:
   - Mestiço (Moçambique)
@@ -38758,7 +38827,7 @@
   gid: 3213
   name: Forro
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Forro
   alt_names:
   - Santomean
@@ -38774,7 +38843,7 @@
   gid: 3214
   name: Annobonese
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Annobonés
   alt_names:
   - Annobon Islanders
@@ -38790,7 +38859,7 @@
   gid: 3215
   name: Métis
   level: 3
-  parent: mix.north_america
+  parent: mix.c_white_indigenous_american
   endonym: Métis
   alt_names:
   - Metis
@@ -38806,7 +38875,7 @@
   gid: 3216
   name: Anglo-Indian
   level: 3
-  parent: mix.asia
+  parent: mix.c_white_south_asian
   endonym: null
   alt_names:
   - Anglo-Indians
@@ -38820,7 +38889,7 @@
   gid: 3217
   name: Burgher
   level: 3
-  parent: mix.asia
+  parent: mix.c_white_south_asian
   endonym: null
   alt_names:
   - Sri Lankan Burgher
@@ -38834,14 +38903,15 @@
   notes: Sri Lanka census 'Burgher'.
 - id: mix.eurasian
   gid: 3218
-  name: Eurasian
+  name: Eurasian (Singapore, Malaysia)
   level: 3
-  parent: mix.asia
+  parent: mix.c_white_asian_other
   endonym: null
   alt_names:
   - Eurasians
   - Singaporean Eurasian
   - Malaysian Eurasian
+  - Eurasian
   tags: []
   external:
     wikidata: null
@@ -38852,7 +38922,7 @@
   gid: 3219
   name: Kristang
   level: 3
-  parent: mix.asia
+  parent: mix.c_white_southeast_asian
   endonym: Kristang
   alt_names:
   - Portuguese-Eurasian (Malacca)
@@ -38868,7 +38938,7 @@
   gid: 3220
   name: Macanese
   level: 3
-  parent: mix.asia
+  parent: mix.c_white_east_asian
   endonym: Macaense
   alt_names:
   - Macaense
@@ -38883,7 +38953,7 @@
   gid: 3221
   name: Indo-Dutch (Indo)
   level: 3
-  parent: mix.asia
+  parent: mix.c_white_southeast_asian
   endonym: Indo
   alt_names:
   - Indo-European (Dutch-Indonesian)
@@ -38900,7 +38970,7 @@
   gid: 3222
   name: Mixed, unspecified
   level: 3
-  parent: mix.nfs
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Mixed or multiple ethnic groups (unspecified)
@@ -38915,7 +38985,7 @@
   gid: 3223
   name: Other mixed peoples
   level: 3
-  parent: mix.nfs
+  parent: mix.c_unspecified
   endonym: null
   alt_names: []
   tags: []
@@ -38928,7 +38998,7 @@
   gid: 3224
   name: Mixed, unspecified (United Kingdom)
   level: 3
-  parent: mix.nfs
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Mixed or multiple ethnic groups (Scotland)
@@ -38944,7 +39014,7 @@
   gid: 3225
   name: Mixed, unspecified (Trinidad and Tobago)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Mixed-Other (Trinidad and Tobago)
@@ -38958,7 +39028,7 @@
   gid: 3226
   name: Mixed, unspecified (Guyana)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Mixed (Guyana)
@@ -38973,7 +39043,7 @@
   gid: 3227
   name: Mixed, unspecified (Jamaica)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Mixed (Jamaica)
@@ -38987,7 +39057,7 @@
   gid: 3228
   name: Mixed, unspecified (Suriname)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_unspecified
   endonym: Gemengd
   alt_names:
   - Gemengd
@@ -39002,7 +39072,7 @@
   gid: 3229
   name: Mixed, unspecified (other Caribbean)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Mixed (Bahamas)
@@ -39020,7 +39090,7 @@
   gid: 3230
   name: Mixed, several communities (New Caledonia)
   level: 3
-  parent: mix.pacific
+  parent: mix.c_unspecified
   endonym: Plusieurs communautés
   alt_names:
   - Plusieurs communautés
@@ -39035,14 +39105,15 @@
     tree); placed under mix.nfs meanwhile.
 - id: mix.demi
   gid: 3231
-  name: Demi
+  name: Demi (Tahiti)
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: Demi
   alt_names:
   - Demis
   - Afa
   - Mixed Polynesian-European (French Polynesia)
+  - Demi
   tags: []
   external:
     wikidata: null
@@ -39054,7 +39125,7 @@
   gid: 3232
   name: Part-European (Fiji)
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - Part-European
@@ -39070,7 +39141,7 @@
   gid: 3233
   name: Part I-Kiribati
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - I-Kiribati/mixed
@@ -39085,7 +39156,7 @@
   gid: 3234
   name: Pitcairn and Norfolk Islander
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - Pitcairners
@@ -40240,7 +40311,7 @@
   gid: 3314
   name: Saint Helenian
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Saint
   alt_names:
   - St Helenian
@@ -40280,7 +40351,7 @@
   gid: 3316
   name: Angolar
   level: 3
-  parent: mix.africa
+  parent: mix.c_creole
   endonym: Angolar
   alt_names:
   - Angolares
@@ -40796,7 +40867,7 @@
   gid: 3345
   name: Dougla (mixed African and East Indian)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_black_asian
   endonym: Dougla
   alt_names:
   - Mixed African/East Indian
@@ -40811,7 +40882,7 @@
   gid: 3346
   name: Caymanian (mixed)
   level: 3
-  parent: mix.caribbean
+  parent: mix.c_creole
   endonym: null
   alt_names:
   - Caymanian
@@ -41074,7 +41145,7 @@
   gid: 3361
   name: Part Cook Islands Māori
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - Part Cook Island Maori
@@ -41091,7 +41162,7 @@
   gid: 3362
   name: Part Niuean
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - Part-Niuean
@@ -41106,7 +41177,7 @@
   gid: 3363
   name: Part Tongan
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - Part-Tongan
@@ -41122,7 +41193,7 @@
   gid: 3364
   name: Part Tokelauan
   level: 3
-  parent: mix.pacific
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - Part Tokelauan/Samoan
@@ -41140,7 +41211,7 @@
   gid: 3365
   name: Tuvaluan/I-Kiribati
   level: 3
-  parent: mix.pacific
+  parent: mix.c_unspecified
   endonym: null
   alt_names:
   - Tuvaluan/I-Kiribati (mixed)
@@ -41437,7 +41508,7 @@
   gid: 3384
   name: Mixed White and Black Caribbean
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_black
   endonym: null
   alt_names:
   - White and Black Caribbean
@@ -41454,7 +41525,7 @@
   gid: 3385
   name: Mixed White and Black African
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_black
   endonym: null
   alt_names:
   - White and Black African
@@ -41471,7 +41542,7 @@
   gid: 3386
   name: White and Asian, not split (United Kingdom)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_asian_other
   endonym: null
   alt_names:
   - White and Asian
@@ -42509,9 +42580,9 @@
     Focus (July 2025), section 2.4.3, https://www.ecoi.net/en/file/local/2127045/2025_07_EUAA_COI_Report_Syria_Country_Focus.pdf'
 - id: mix.white_east_asian
   gid: 3507
-  name: White and East Asian
+  name: White and East Asian (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_east_asian
   endonym: null
   alt_names:
   - Wasian
@@ -42520,6 +42591,7 @@
   - White and Japanese
   - White and Korean
   - Eurasian (East Asian)
+  - White and East Asian
   tags: []
   external:
     wikidata: null
@@ -42530,14 +42602,15 @@
     and DDHC-A; ONS 2021'
 - id: mix.white_south_asian
   gid: 3508
-  name: White and South Asian
+  name: White and South Asian (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_south_asian
   endonym: null
   alt_names:
   - White and Indian
   - White and Pakistani
   - White and Bangladeshi
+  - White and South Asian
   tags: []
   external:
     wikidata: null
@@ -42547,14 +42620,15 @@
     UK Mixed White and Asian split by area) Source: US 2020 P.L. 94-171 P2 and DDHC-A; ONS 2021'
 - id: mix.white_southeast_asian
   gid: 3509
-  name: White and Southeast Asian
+  name: White and Southeast Asian (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_southeast_asian
   endonym: null
   alt_names:
   - White and Filipino
   - White and Vietnamese
   - White and Thai
+  - White and Southeast Asian
   tags: []
   external:
     wikidata: null
@@ -42564,13 +42638,14 @@
     2021'
 - id: mix.white_black
   gid: 3510
-  name: White and Black
+  name: White and Black (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_black
   endonym: null
   alt_names:
   - Biracial (Black and White)
   - Mixed White and Black
+  - White and Black
   tags: []
   external:
     wikidata: null
@@ -42580,13 +42655,14 @@
     P2'
 - id: mix.white_native_american
   gid: 3511
-  name: White and American Indian
+  name: White and American Indian (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_indigenous_american
   endonym: null
   alt_names:
   - White and Alaska Native
   - White and Native American
+  - White and American Indian
   tags: []
   external:
     wikidata: null
@@ -42596,14 +42672,15 @@
     94-171 P2'
 - id: mix.white_pacific
   gid: 3512
-  name: White and Pacific Islander
+  name: White and Pacific Islander (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_pacific
   endonym: null
   alt_names:
   - White and Native Hawaiian
   - Part-Hawaiian
   - White and Samoan
+  - White and Pacific Islander
   tags: []
   external:
     wikidata: null
@@ -42613,13 +42690,14 @@
     2020 P.L. 94-171 P2'
 - id: mix.black_asian
   gid: 3513
-  name: Black and Asian
+  name: Black and Asian (multiracial)
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_black_asian
   endonym: null
   alt_names:
   - Blasian
   - Mixed Black and Asian
+  - Black and Asian
   tags: []
   external:
     wikidata: null
@@ -42631,7 +42709,7 @@
   gid: 3514
   name: Black and American Indian
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_black_indigenous_american
   endonym: null
   alt_names:
   - Black and Native American
@@ -42646,7 +42724,7 @@
   gid: 3515
   name: Asian and Pacific Islander
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_asian_pacific
   endonym: null
   alt_names:
   - Asian and Native Hawaiian
@@ -42661,7 +42739,7 @@
   gid: 3516
   name: Other two-race combinations
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_unspecified
   endonym: null
   alt_names: []
   tags: []
@@ -42675,7 +42753,7 @@
   gid: 3517
   name: Three or more races
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_creole
   endonym: null
   alt_names: []
   tags: []
@@ -42688,7 +42766,7 @@
   gid: 3518
   name: White and Middle Eastern
   level: 3
-  parent: mix.multiracial
+  parent: mix.c_white_mena
   endonym: null
   alt_names:
   - White and Arab

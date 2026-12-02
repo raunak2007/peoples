@@ -536,3 +536,11 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   La Paz–El Alto, Cochabamba, Santa Cruz, Greater Cairo, Basra.
 - `convert` rows may use place_type '*' (the rest of the country not covered by regional rows of
   the same group); region names are matched after trimming stray spaces.
+- Mixed peoples are grouped by parent combination (owner): White and Black, White and East /
+  Southeast / South Asian, White and Middle Eastern, White and Indigenous American, White and
+  Pacific Islander, Black and Asian, Black and Indigenous American, Asian and Pacific Islander,
+  Creole and multi-origin peoples, Mixed (other or unspecified). Named communities sit with the
+  census multiracial groups of the same combination (Indo-Dutch and Kristang under White and
+  Southeast Asian; Anglo-Indian and Burgher under White and South Asian; Métis under White and
+  Indigenous American; Dougla under Black and Asian). The old regional branches are retired.
+
