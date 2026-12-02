@@ -37,6 +37,11 @@ def main() -> None:
             iso = st["iso3"]
             c = countries.get(iso, {})
             tot = sum(st["people"].values()) or 1
+            small = sum(v for v in st["people"].values() if v < 100)
+            if small > 0:
+                w.writerow([iso, c.get("name", iso), METHOD.get(str(c.get("tier", "")), c.get("tier", "")), c.get("title", ""),
+                            "", "", "", "Groups under 100 people each (combined)", round(small), round(100 * small / tot, 3)])
+                rows += 1
             for g, v in sorted(st["people"].items(), key=lambda x: -x[1]):
                 if v < 100:
                     continue

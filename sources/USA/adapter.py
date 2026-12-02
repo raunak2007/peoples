@@ -427,7 +427,8 @@ def build(states: set[str], pr: bool = False):
         log.info("USA state %s: %s", st, info)
     out = pd.concat(outs, ignore_index=True)
     pl = pl_all[pl_all.geo.str[:2].isin(states)]
-    out = white_hispanic(out, pl)
+    if not pr:                       # Puerto Rico's adapter splits White-alone Puerto Ricans itself
+        out = white_hispanic(out, pl)
     return out, summarise(infos), xw, pl
 
 
