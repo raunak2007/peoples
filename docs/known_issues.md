@@ -72,26 +72,29 @@ items listed here; do report anything that is still wrong in the data despite be
   Syrians in Turkey by province, Moroccan Amazigh by region, Kurds, Druze, Alawites, Yazidis,
   Assyrians, Kabyles, Nubians, Beja, Fur, Afro-Latin Americans, Hazaras in west Kabul, Azad
   Kashmir and Gilgit-Baltistan, Philippine, Thai and Myanmar regional groups.
+- Round 2: Han sub-groups by county; Bretons, Alsatians, Valencians, Canarians, Andalusians;
+  Syrian Christians and Ismailis; Indonesia by census province; North Macedonia and Serbia by
+  municipality; Rohingya camps; 21 country totals; Svalbard.
 - Canada's visible minorities and Indigenous peoples by metro area; Serbia's Roma; 2026 totals
   for small territories (Niue, Wallis and Futuna, Cayman, Marshall Islands …); ~190 cited migrant
   mixes.
 
 ## Known and pending (no need to report)
 
-- Indonesia: only Jakarta (Betawi), Banten and Papua have cited placement; other groups sit in
-  their 1960s homeland polygons (the census tables by province could not be retrieved).
-- Placement shares marked `low` confidence in relocate*.csv are judgement from where sources say
-  a group lives (Syria, Iraq, Lebanon, Algeria, Libya, Sudan, Latin American coasts).
-- Not shown separately for lack of a group or source: Bretons, Alsatians, Valencians, Syrian
-  Christians, Ismailis; Copts by governorate; Zaza.
-- Han sub-groups outside their core areas (Mandarin regions, Gan, Xiang, Jin) remain "Han".
-- Svalbard: WorldPop has no cells at Longyearbyen, so its ~2,800 people are missing.
-- Totals that look high and were not changed: Beja, Nuba, Libyan Tuareg; a few countries sit above
-  their census totals (Albania, Moldova, Curaçao, Togo) because the 2025 grid is used.
-- Rohingya: about half of the 1.2M in Bangladesh fall inside the camp units; the rest are nearby.
+- Placement shares marked `low` confidence in convert*/relocate*.csv are judgement from where
+  sources say a group lives (Syrian Christians and Ismailis, Copts, Zaza, Kurds in Turkey, Libya,
+  Sudan, Lebanon, Honduras, Ecuador, Algeria): no official count by area could be retrieved.
+- Han sub-groups are still "not reported" for Northern and Central Min (Fujian), Leizhou, Tibet,
+  Taiwan, Hong Kong and Macao migrants, and for a share of big-city migrants by design.
+- Indonesia: a few groups are still under-placed where their home areas have little room
+  (Chinese Indonesians in Jakarta, Sangir, Muna, Gayo, Batak sub-groups).
+- Countries where national and UN population figures disagree keep the UN figure (Gabon's
+  contested 2026 census, Egypt, Iran, Ethiopia, Afghanistan, Thailand, Bosnia).
 - Survey-based African countries are fitted to the 2025 grid rather than the survey's national
   shares (deliberate).
 - Displacement figures are estimates: Ukraine's occupied areas (low confidence), Gaza outside the
   displacement sites (modelled), approximate camp counts where noted in camps.csv.
-- Indians in Myanmar and Kenya use India's national language mix (no cited split found).
-- Post-census migrants are added only for people born in Ukraine, Venezuela and Hong Kong.
+- Indians in Myanmar use the 1931 census language mix (the last with a breakdown); Indians in
+  Kenya a low-confidence community split.
+- Post-census migrants are added only where an official 2026 stock was found (Ukraine, Venezuela,
+  Hong Kong origins everywhere; 13 other host–origin pairs).

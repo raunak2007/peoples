@@ -2502,8 +2502,6 @@
   endonym: Français
   alt_names:
   - French people
-  - Bretons
-  - Alsatians
   - Lotharingians
   - Occitans
   tags: []
@@ -41164,3 +41162,393 @@
     epr: null
   notes: 'Audit 5 (isr): Owner request (D-043): Bedouin localities and the Negev dispersion are counted by CBS (bedouin_flag
     areas; 69,810 outside localities in the Southern District, census 2022) Source: CBS Census 2022 statistical areas; sources/ISR/neighbourhoods/README.md'
+- id: eas.han.wu
+  gid: 3423
+  name: Wu
+  level: 4
+  parent: eas.han
+  endonym: 吳語
+  alt_names:
+  - Wuyu
+  - Jiangzhe
+  - Zhejiang Han
+  - Southern Jiangsu Han
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Wu speakers (73.8M) in Zhejiang, southern Jiangsu, parts of Anhui and Jiangxi; Shanghainese
+    stays the leaf for Shanghai Municipality Source: Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012),
+    dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 7,379 (10k)'
+- id: eas.han.gan
+  gid: 3424
+  name: Gan
+  level: 4
+  parent: eas.han
+  endonym: 贛語
+  alt_names:
+  - Gan Chinese
+  - Jiangxi Han
+  - Kiangsi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Gan speakers (48.0M) in Jiangxi, eastern Hunan, south-eastern Hubei, south-western Anhui
+    Source: Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui
+    & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 4,800 (10k)'
+- id: eas.han.xiang
+  gid: 3425
+  name: Xiang (Hunanese)
+  level: 4
+  parent: eas.han
+  endonym: 湘語
+  alt_names:
+  - Hunanese
+  - Xiang Chinese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Xiang speakers (36.4M) in central Hunan and north-eastern Guangxi Source: Language Atlas
+    of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing,
+    Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers 3,637
+    (10k)'
+- id: eas.han.jin
+  gid: 3426
+  name: Jin
+  level: 4
+  parent: eas.han
+  endonym: 晉語
+  alt_names:
+  - Jinyu
+  - Shanxi Han
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Jin speakers (63.1M) in Shanxi, northern Shaanxi, central Inner Mongolia, north-western
+    Hebei, northern Henan Source: Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as
+    listed in Xiong Zhenghui & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 6,305 (10k)'
+- id: eas.han.huizhou
+  gid: 3427
+  name: Huizhou (Hui Chinese)
+  level: 4
+  parent: eas.han
+  endonym: 徽語
+  alt_names:
+  - Huizhou Chinese
+  - Huiyu
+  - Hui Chinese
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Huizhou speakers (3.3M) in southern Anhui, western Zhejiang (Chun''an, Jiande) and Wuyuan;
+    named Huizhou to avoid confusion with the Hui people (eas.hui) Source: Language Atlas of China, 2nd ed. (CASS & City Univ.
+    of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 330 (10k)'
+- id: eas.han.pinghua
+  gid: 3428
+  name: Pinghua and Tuhua
+  level: 4
+  parent: eas.han
+  endonym: 平話/土話
+  alt_names:
+  - Pinghua
+  - Tuhua
+  - Guangxi Pinghua
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Pinghua and Tuhua speakers (7.8M) in Guangxi, southern Hunan and northern Guangdong Source:
+    Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang
+    Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers
+    778 (10k)'
+- id: eas.han.mandarin_northeastern
+  gid: 3429
+  name: Northeastern Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 東北官話
+  alt_names:
+  - Dongbei
+  - Northeastern Han
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Heilongjiang, Jilin, most of Liaoning, eastern Inner Mongolia (98.0M)
+    Source: Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui
+    & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 9,802 (10k)'
+- id: eas.han.mandarin_beijing
+  gid: 3430
+  name: Beijing Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 北京官話
+  alt_names:
+  - Beijing Han
+  - Jingcheng
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Beijing, Chengde, Chaoyang-Chifeng (26.8M) Source: Language Atlas of
+    China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing, Fangyan
+    2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers 2,676 (10k)'
+- id: eas.han.mandarin_jilu
+  gid: 3431
+  name: Jilu Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 冀魯官話
+  alt_names:
+  - Hebei-Shandong Mandarin
+  - Jilu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Hebei, Tianjin, western and northern Shandong (89.4M) Source: Language
+    Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing,
+    Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers 8,942
+    (10k)'
+- id: eas.han.mandarin_jiaoliao
+  gid: 3432
+  name: Jiaoliao Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 膠遼官話
+  alt_names:
+  - Jiaodong
+  - Liaodong Mandarin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Shandong peninsula and Liaodong (35.0M) Source: Language Atlas of China,
+    2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing, Fangyan 2008(2):97-108
+    (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers 3,495 (10k)'
+- id: eas.han.mandarin_central_plains
+  gid: 3433
+  name: Central Plains Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 中原官話
+  alt_names:
+  - Zhongyuan Mandarin
+  - Henan Han
+  - Guanzhong
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Henan, Guanzhong, southern Shanxi, Gansu, Qinghai, northern Jiangsu and
+    Anhui, southern Xinjiang (186.5M) Source: Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect
+    areas as listed in Xiong Zhenghui & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 18,648 (10k)'
+- id: eas.han.mandarin_lanyin
+  gid: 3434
+  name: Lanyin Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 蘭銀官話
+  alt_names:
+  - Lanzhou-Yinchuan Mandarin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Lanzhou, Hexi corridor, northern Ningxia, northern Xinjiang (16.9M) Source:
+    Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang
+    Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers
+    1,690 (10k)'
+- id: eas.han.mandarin_jianghuai
+  gid: 3435
+  name: Jianghuai Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 江淮官話
+  alt_names:
+  - Lower Yangtze Mandarin
+  - Xiajiang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: central Jiangsu and Anhui, eastern Hubei, Jiujiang (86.1M) Source: Language
+    Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed in Xiong Zhenghui & Zhang Zhenxing,
+    Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf); speakers 8,605
+    (10k)'
+- id: eas.han.mandarin_southwestern
+  gid: 3436
+  name: Southwestern Mandarin
+  level: 4
+  parent: eas.han
+  endonym: 西南官話
+  alt_names:
+  - Sichuanese
+  - Xinan Guanhua
+  - Upper Yangtze Mandarin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_asia): Mandarin sub-area: Sichuan, Chongqing, Guizhou, Yunnan, Hubei, north-western Hunan, northern
+    Guangxi (260.0M) Source: Language Atlas of China, 2nd ed. (CASS & City Univ. of Hong Kong, 2012), dialect areas as listed
+    in Xiong Zhenghui & Zhang Zhenxing, Fangyan 2008(2):97-108 (http://ling.cass.cn/keyan/xueshuchengguo/cgtj/202112/W020211223385125636799.pdf);
+    speakers 26,000 (10k)'
+- id: nwe.breton
+  gid: 3437
+  name: Breton
+  level: 3
+  parent: nwe.french
+  endonym: Bretoned
+  alt_names:
+  - Bretons
+  - Breton people
+  - Bretonne
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Regional identity of Brittany: 34% of adults in historic Brittany consider themselves ''first
+    of all Breton'' (Ifop 2025); applied to Région Bretagne by taxonomy/overlays/convert_rest2.csv (about 1.0M); nwe.french_people
+    alt_names list Bretons, which should then be removed Source: Ifop for Régions et Peuples Solidaires, Radioscopie du régionalisme
+    en 2025 (Aug 2025), https://www.ehbai.eus/wp-content/uploads/2025/08/Enquete-RPS-Inkesta.pdf'
+- id: nwe.alsatian
+  gid: 3438
+  name: Alsatian
+  level: 3
+  parent: nwe.french
+  endonym: Elsässer
+  alt_names:
+  - Alsatians
+  - Alsaciens
+  - Elsässer
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Regional identity of Alsace: 31% of adults in Alsace consider themselves ''first of all
+    Alsatian'' (Ifop 2025, Alsace sub-sample n=323); applied to Bas-Rhin and Haut-Rhin by convert_rest2.csv (about 0.45M);
+    remove ''Alsatians'' from nwe.french_people alt_names Source: Ifop for Régions et Peuples Solidaires, Radioscopie du régionalisme
+    en 2025 (Aug 2025), https://www.ehbai.eus/wp-content/uploads/2025/08/Enquete-RPS-Inkesta.pdf'
+- id: seu.valencian
+  gid: 3439
+  name: Valencian
+  level: 3
+  parent: seu.iberian
+  endonym: Valencians
+  alt_names:
+  - Valencians
+  - Valencianos
+  - Valencians (people)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Regional identity of the Comunitat Valenciana: only Valencian 1.0% + more Valencian than
+    Spanish 6.2% (CIS barometer Sept 2018; Generalitat survey 2017: 12.3%); applied by convert_rest2.csv (about 0.26M). Separate
+    from seu.catalan because Valencians do not self-identify as Catalan Source: CIS Barómetro de septiembre 2018 (estudio
+    3223) via Valencia Plaza, https://valenciaplaza.com/el-cis-catalanismo-valencia'
+- id: seu.canarian
+  gid: 3440
+  name: Canarian
+  level: 3
+  parent: seu.iberian
+  endonym: Canarios
+  alt_names:
+  - Canary Islanders
+  - Canarians
+  - Canarios
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Regional identity of the Canary Islands: only Canarian 11.1% + more Canarian than Spanish
+    41.3% (Gobierno de Canarias identity study, July 2025, n=2,000); applied by convert_rest2.csv (about 0.8M). Policy flag:
+    lead to confirm Source: Gobierno de Canarias, estudio sociológico sobre identidad y patrimonio (press release 2 Dec 2025),
+    https://www3.gobiernodecanarias.org/noticias/canarias-presenta-el-mayor-estudio-sociologico-sobre-identidad-y-patrimonio-realizado-en-el-archipielago/'
+- id: seu.andalusian
+  gid: 3441
+  name: Andalusian
+  level: 3
+  parent: seu.iberian
+  endonym: Andaluces
+  alt_names:
+  - Andalusians
+  - Andaluces
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Regional identity of Andalusia: only Andalusian 1.8% + more Andalusian than Spanish 24.9%
+    (centrA ''Identidad de Andalucía'' 2026, n=2,800); applied by convert_rest2.csv (about 1.9M). Policy flag: lead to confirm;
+    drop the leaf and the row if Andalusian is not wanted Source: Fundación Centro de Estudios Andaluces, Identidad de Andalucía.
+    Estudio demoscópico 2026, https://www.centrodeestudiosandaluces.es/encuestas/descargando/233/documento'
+- id: mena.syrian_christian
+  gid: 3442
+  name: Syrian Christian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: مسيحيو سوريا
+  alt_names:
+  - Syrian Christians
+  - Antiochian Greek Orthodox (Syria)
+  - Melkite Greek Catholics (Syria)
+  - Rum
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Arabic-speaking Christians of Syria (Greek Orthodox, Greek Catholic, Maronite, Latin, Protestant)
+    are inside mena.syrian, unlike Lebanon''s confessions and Syria''s Alawites and Druze; about 2% of Syrians are Christian
+    (2025), of whom the Assyrian/Syriac and Armenian leaves already hold 1.2 points; convert_rest2.csv places about 200,000
+    by district. Syriac Orthodox stay in mena.assyrian, Armenians in iac.armenian_people Source: EUAA, COI Report Syria: Country
+    Focus (July 2025), section 2.4.5, https://www.ecoi.net/en/file/local/2127045/2025_07_EUAA_COI_Report_Syria_Country_Focus.pdf'
+- id: mena.syrian_ismaili
+  gid: 3443
+  name: Ismaili (Syria)
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: الإسماعيلية
+  alt_names:
+  - Syrian Ismailis
+  - Isma'ilis (Syria)
+  - Nizari Ismailis (Syria)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (final2_rest): Syria''s Ismailis (about 250,000; Salamiyah, Masyaf, Qadmus) are inside mena.syrian, unlike
+    the Alawites (mena.syrian_alawite) and Druze; country-specific id like the Alawite leaf because Ismailis elsewhere (Pakistan,
+    Tajikistan, Afghanistan) are not Arab; convert_rest2.csv places about 150,000 Source: EUAA, COI Report Syria: Country
+    Focus (July 2025), section 2.4.3, https://www.ecoi.net/en/file/local/2127045/2025_07_EUAA_COI_Report_Syria_Country_Focus.pdf'

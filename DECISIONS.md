@@ -460,3 +460,27 @@ Owner: show regional identities and place groups as accurately as the sources al
 - **Canada**: visible-minority and Indigenous counts placed by CMA from the 2021 census
   (minorities_canada.csv); **Serbia** Roma from the 2022 census plus the Council of Europe
   estimate (minorities_srb.csv). Migrant mixes for ~190 origin-host pairs gained cited overrides.
+
+## D-045 Round 2: county-level placement, Han sub-groups, true swaps, totals (2026-12-02)
+
+- **County/district places** (overlay.py `_adm2_select`): convert/relocate rows may name geoBoundaries
+  ADM2 units ("Province/County" when a name repeats). Han sub-groups in China are now converted
+  county by county (convert_asia_han.csv; Language Atlas of China), replacing the city circles,
+  with new leaves Wu, Gan, Xiang, Jin, Huizhou, Pinghua and eight Mandarin groups. Big cities keep a
+  "sub-group not reported" share for migrants from other provinces.
+- **Relocation is a true swap**: the people a group displaces in its places go back, group by
+  group, to where the group came from, so every group's national total stays at its census
+  value (previously the freed places went to everyone outside, which shifted totals).
+- **Regional identities** (owner rule "only X" + "more X than national"): Bretons, Alsatians,
+  Valencians (CIS 2018, 7.2%), Canarians (52.4%), Andalusians (26.7%) added; Syrian Christians and
+  Ismailis as their own groups.
+- **Placement**: Indonesia by 2010 census province tables (relocate_idn.csv); North Macedonia
+  (2021) and Serbia (2022) by municipality; Peru (2025), Venezuela (2011) and Nicaragua (2005)
+  Afro-descendant and Indigenous groups by census area; Copts, Zaza and Kurds by province
+  (judgement, low confidence); Rohingya camps redrawn so all 1.1M fall inside them.
+- **Totals**: 21 countries scaled to their official 2026 population where the 2025 grid was more
+  than 5% off (region_population_2026_totals.csv); Beja and Libyan Tuareg totals lowered;
+  post-census migrant stocks added for 11 host–origin pairs, Myanmar workers in Thailand
+  (2.3M) and Venezuelans in Spain (INE); Svalbard's towns added to the grid.
+- **Dot density setting** on the website: tiles are rebuilt in the browser from deeper tiles
+  (more dots) or crops of shallower ones (fewer dots).

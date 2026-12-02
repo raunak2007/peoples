@@ -1,6 +1,6 @@
 """Merge regional proposal files (taxonomy/proposed/*) into the shared taxonomy files.
 
-    python3 scripts/merge_proposals.py [--dry-run]
+    python3 scripts/merge_proposals.py [--dry-run] [--only PREFIX]   (PREFIX: only files starting with it)
 
 *_new_leaves.csv  -> new nodes in taxonomy/groups.yaml (next free gid, level = parent's + 1)
 *_renames.csv     -> new names (old name kept in alt_names)
@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 P = ROOT / "taxonomy" / "proposed"
 
 
-def main(dry: bool) -> None:
+def main(dry: bool, only: str = "") -> None:
     g = ROOT / "taxonomy" / "groups.yaml"
     text = g.read_text()
     nodes = yaml.safe_load(text)
@@ -29,7 +29,7 @@ def main(dry: bool) -> None:
     nxt = max(x for x in used if isinstance(x, int) and x < 60000) + 1
     added, renamed, problems = [], 0, []
     parents_before = {n.get("parent") for n in nodes}
-    for f in sorted(P.glob("*_new_leaves.csv")):
+    for f in sorted(P.glob(only + "*_new_leaves.csv")):
         for r in csv.DictReader(f.open(encoding="utf-8")):
             i, par = r["id"].strip(), r["parent_id"].strip()
             if not i or i in by:
@@ -41,10 +41,10 @@ def main(dry: bool) -> None:
             node = {"id": i, "gid": nxt, "name": r["name"].strip(), "level": by[par]["level"] + 1, "parent": par,
                     "endonym": (r.get("endonym") or None), "alt_names": [a for a in (r.get("alt_names") or "").split("|") if a],
                     "tags": [], "external": {"wikidata": None, "glottolog": None, "epr": None},
-                    "notes": f"Audit 5 ({f.name.split('_new')[0]}): {r.get('reason', '')} Source: {r.get('source', '')}".strip()}
+                    "notes": f"Proposal ({f.name.split('_new')[0]}): {r.get('reason', '')} Source: {r.get('source', '')}".strip()}
             nxt += 1
             nodes.append(node); by[i] = node; added.append(i)
-    for f in sorted(P.glob("*_renames.csv")):
+    for f in sorted(P.glob(only + "*_renames.csv")):
         for r in csv.DictReader(f.open(encoding="utf-8")):
             n = by.get(r["id"].strip())
             if not n:
@@ -58,7 +58,7 @@ def main(dry: bool) -> None:
     base = list(csv.DictReader(ov.open(encoding="utf-8")))
     cols = list(base[0].keys())
     new_rows = []
-    for f in sorted(P.glob("*_overrides.csv")):
+    for f in sorted(P.glob(only + "*_overrides.csv")):
         new_rows += list(csv.DictReader(f.open(encoding="utf-8")))
     pairs = {(r["destination_iso3"], r["origin_iso3"]) for r in new_rows}
     merged = [r for r in base if (r["destination_iso3"], r["origin_iso3"]) not in pairs] + [{k: r.get(k, "") for k in cols} for r in new_rows]
@@ -73,4 +73,5 @@ def main(dry: bool) -> None:
 
 
 if __name__ == "__main__":
-    main("--dry-run" in sys.argv)
+    a = sys.argv[1:]
+    main("--dry-run" in a, a[a.index("--only") + 1] if "--only" in a else "")

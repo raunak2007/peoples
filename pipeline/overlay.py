@@ -296,6 +296,46 @@ def _add_rows(c: pd.DataFrame, add: pd.DataFrame, source: str) -> pd.DataFrame:
     return pd.concat([c, add[cols]], ignore_index=True)
 
 
+def _swap_back(c: pd.DataFrame, per_label: pd.Series, per_group: pd.Series, exclude_labels=()) -> pd.DataFrame:
+    """Give displaced people back: each group gains exactly `per_group`, preferably in the labels
+    that lost the relocated group (`per_label`, fitted by iterative proportional fitting over the
+    existing rows, ending on the group totals). A group with no rows there goes to its own rows
+    elsewhere outside `exclude_labels`, or as new rows in `per_label`'s labels."""
+    lab = c["label"].to_numpy()
+    grp = c["group_id"].astype(str).to_numpy()
+    cnt = c["count"].to_numpy(dtype=float)
+    pg = per_group.rename(index=str)
+    m = np.isin(lab, per_label.index.to_numpy()) & np.isin(grp, pg.index.to_numpy()) & (cnt > 0)
+    idx = np.flatnonzero(m)
+    add = np.zeros(len(c))
+    if len(idx):
+        L, G, w = lab[idx], grp[idx], cnt[idx]
+        tl = pd.Series(L).map(per_label).to_numpy(dtype=float)
+        tg = pd.Series(G).map(pg).to_numpy(dtype=float)
+        x = w.copy()
+        for _ in range(30):
+            sl = pd.Series(x).groupby(L).transform("sum").to_numpy()
+            x = x * tl / np.where(sl > 0, sl, 1)
+            sg = pd.Series(x).groupby(G).transform("sum").to_numpy()
+            x = x * tg / np.where(sg > 0, sg, 1)
+        add[idx] = x
+    done = pd.Series(add[idx], index=grp[idx]).groupby(level=0).sum() if len(idx) else pd.Series(dtype=float)
+    miss = (pg - done.reindex(pg.index, fill_value=0.0)).clip(lower=0)
+    miss = miss[miss > 1e-6]
+    new_rows = []
+    for g, amt in miss.items():
+        mg = (grp == g) & (cnt > 0) & ~np.isin(lab, list(exclude_labels))
+        if mg.any():
+            add[mg] += amt * cnt[mg] / cnt[mg].sum()
+        else:
+            wl = per_label / per_label.sum()
+            new_rows.append(pd.DataFrame({"label": wl.index.to_numpy(), "group_id": g, "count": wl.to_numpy() * amt}))
+    c = c.assign(count=cnt + add)
+    if new_rows:
+        c = _add_rows(c, pd.concat(new_rows, ignore_index=True), "overlay:relocate")
+    return c
+
+
 def _give_back(c: pd.DataFrame, amount: pd.Series, mask_other: np.ndarray) -> pd.DataFrame:
     """Add `amount` per label to the label's `mask_other` rows in proportion."""
     lab = c["label"].to_numpy()
@@ -745,7 +785,7 @@ def _adm2_select(iso3: str, names: frozenset):
     if reg is None:
         return None
     plain = {n for n in names if "/" not in n}
-    keep = reg["shapeName"].isin(plain).to_numpy()
+    keep = reg["shapeName"].isin(plain).to_numpy().copy()
     qual = [n.split("/", 1) for n in names if "/" in n]
     if qual:
         a1 = _adm(iso3, 1)
@@ -887,11 +927,11 @@ def relocate(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
             continue
         scale_ = got_total / sum(amounts)
         amounts = [x * scale_ for x in amounts]
-        # take exactly that much of g from outside the places; give those slots to others there
-        k = got_total / out_tot
-        per = pd.Series(np.where(out_m, cnt0 * k, 0.0)).groupby(lab_c).sum()
-        c = c.assign(count=np.where(out_m, cnt0 * (1 - k), cnt0))
-        c = _give_back(c, per[per > 0], ~_mask(c, lambda x: x == g) & ~c["label"].isin(all_in).to_numpy())
+        # a true swap: g moves into the places, the people it displaces there (by group) move to
+        # where g came from, so every group's national total and every unit's total are kept
+        n_before = len(c)
+        cnt_before = c["count"].to_numpy(dtype=float).copy()
+        placed = 0.0
         for (labs, donors_s), amount in zip(place_labs, amounts):
             donors = [d.strip() for d in donors_s.split("|") if d.strip() and d.strip() != "*"]
             in_l = c["label"].isin(labs).to_numpy()
@@ -903,8 +943,22 @@ def relocate(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
             take = dl / dl.sum() * amount
             c, short = _take(c, take, dm)
             got = take - short
+            placed += float(got.sum())
             c = _add_rows(c, pd.DataFrame({"label": got.index.to_numpy(), "group_id": g, "count": got.to_numpy()}), "overlay:relocate")
-        moved_all[g] = round(got_total)
+        if placed < 1:
+            continue
+        cnt_now = c["count"].to_numpy(dtype=float)
+        lost = cnt_before - cnt_now[:n_before]                     # donors' losses (rows existing before)
+        lost_by_g = pd.Series(lost).groupby(c["group_id"].to_numpy()[:n_before]).sum()
+        lost_by_g = lost_by_g[lost_by_g > 1e-9]
+        k = min(1.0, placed / out_tot)
+        out_full = np.zeros(len(c), dtype=bool); out_full[:n_before] = out_m
+        per = pd.Series(np.where(out_full, cnt_now * k, 0.0)).groupby(c["label"].to_numpy()).sum()
+        per = per[per > 0]
+        c = c.assign(count=np.where(out_full, cnt_now * (1 - k), cnt_now))
+        if len(per) and lost_by_g.sum() > 0:
+            c = _swap_back(c, per, lost_by_g / lost_by_g.sum() * float(per.sum()), all_in)
+        moved_all[g] = round(placed)
     if moved_all:
         info["overlay_relocate"] = moved_all
     return c, lab
