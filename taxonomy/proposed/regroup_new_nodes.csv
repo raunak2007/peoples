@@ -1,0 +1,66 @@
+id,name,parent_id,reason
+nwe.germans,German,nwe.german,"Germans of Germany and the German-descended communities counted apart from them (Pennsylvania Dutch, Low German Mennonites) share one node."
+nwe.french_north_american,"French Canadian, Acadian and Cajun",nwe.french,"French Canadian, Québécois and Franco-Ontarian are one people under three census labels; Acadians and their Louisiana descendants (Cajuns) are the other French North American people."
+nwe.finns,Finnish,nwe.finnic,Finns of Finland and the Finnish-descended minorities of Norway (Kvens) and Sweden (Tornedalians).
+seu.white_latin_american,White Latin American,seu.iberian,"The 21 'White <nationality>' leaves (owner rule D-041: under Iberian, labelled by nationality) get one node so Iberian is not a list of 31 mixed with Spain's and Portugal's own peoples."
+eeu.russians,Russian,eeu.east_slavic,Cossacks and Pomors are sub-ethnic groups of Russians in Russia's census.
+eeu.rusyns,Rusyn and Lemko,eeu.east_slavic,"Lemkos are the Rusyn people of the Polish side of the Carpathians, counted separately in Poland."
+eeu.komi_peoples,Komi,eeu.volga_uralic,"Komi-Zyrians and Komi-Permyaks are the two Komi peoples, split by Russia's census."
+eeu.bosniaks,Bosniak and Muslim (nationality),eeu.south_slavic,'Muslim (nationality)' is the older Yugoslav label still chosen by many Bosniaks in Serbia and Montenegro (its alt names say 'Bosniak/Muslims (part)').
+eeu.romani_people,Romani,eeu.romani,"Roma, Gitanos (Iberian Kale), Sinti and Romanichal are sub-groups of one Romani people; Dom, Lom, Ashkali and Balkan Egyptians stay beside them in the L2."
+mena.syrian_people,Syrian,mena.arab_mashriq,"Syria's Alawite, Christian and Ismaili leaves were split out of 'Syrian' and sat as siblings; grouped like the existing Lebanese node."
+iac.turks,Turkish,iac.oghuz,"Turks of Turkey, Cyprus and Meskheti (Ahiska) are one people split by country."
+iac.iraqi_syrian_turkmen,Iraqi and Syrian Turkmen,iac.oghuz,The Oghuz Turkmen of Iraq and Syria are one people split by a border (distinct from tms.turkmen of Turkmenistan).
+iac.lurs,Lur,iac.persian,The Bakhtiari are a Lur people (the Great Lur confederation).
+iac.circassians,Circassian (Adyghe),iac.north_caucasian,"Kabardians, Adyghe, Cherkess and Shapsugs are Circassians split by Russia's census by republic; the Circassian leaf holds the diaspora."
+iac.karachay_balkar,Karachay-Balkar,iac.north_caucasian,"One Turkic people with one language, split by republic in Russia's census."
+iac.chechens,Chechen,iac.north_caucasian,The Kists of Georgia's Pankisi valley are Chechens counted by Georgia's census.
+iac.georgians,Georgian,iac.kartvelian,Mingrelians and Svans are Georgian sub-groups (most report Georgian in Georgia's census); Laz stay beside them.
+sas.bengalis,Bengali,sas.eastern,Sylhetis and Chittagonians are regional Bengali sub-groups counted by dialect.
+sas.odias,Odia,sas.eastern,Sambalpuri (Kosli) speakers of western Odisha are counted under Odia by India's census.
+sas.rajasthanis,Rajasthani,sas.central,"Marwari, Mewari, Bagri, Harauti and Dhundhari are the regional Rajasthani groups of Rajasthan, split by mother tongue."
+sas.khas,Nepali (Khas),sas.pahari,Doteli speakers of far-western Nepal are Khas people counted by mother tongue.
+dsa.tamil_people,Tamil,dsa.dravidian,"Owner request: Tamils of India, Sri Lanka's two Tamil communities and Réunion's Malbars share one node."
+dsa.bhils,Bhil,dsa.adivasi_other,Bhilala and Patelia are Bhil sub-tribes listed separately as Scheduled Tribes.
+tbu.chin_peoples,Chin,tbu.kuki_chin_naga,"Bawm and Khumi are Chin peoples of the Chittagong Hill Tracts (alt names 'Bawm Chin', 'Khumi Chin')."
+tbu.arakanese,Rakhine and Marma (Arakanese),tbu.burmish,"Marma are Arakanese-descended people of Bangladesh and Tripura, counted apart from Myanmar's Rakhine."
+msea.lao_isan,Lao and Isan,msea.tai,"Isan are Lao-speaking people of Lao descent in Thailand; both keep their own leaves (Isan self-identify as Thai Isan), but share a parent by ancestry."
+aun.javanese_people,Javanese,aun.java_bali,Osing and Tengger are Javanese sub-groups counted by Indonesia's census.
+aun.visayan,Visayan (Bisaya),aun.philippine_lowland,"The census answer 'Bisaya/Binisaya' overlaps Cebuano, Boholano and the other Visayan peoples (R17); all Visayan-language peoples share one node."
+aun.malay_people,Malay,aun.malayic,"Bangka, Belitung and Tamiang Malays are regional Malay groups the census names separately."
+aun.batak,Batak peoples,aun.sumatra,"'Batak, unspecified' and the Batak sub-groups were siblings; BPS groups all seven as Batak. Karo and Mandailing keep their own leaves (many reject the Batak label), hence 'Batak peoples'."
+waf.yoruba_people,Yoruba,waf.lower_niger,The Ana-Ifè of Togo are Yoruba (Yoruboid) counted apart from Nago/Yoruba by Togo's census.
+waf.ga_dangme,Ga-Dangme,waf.kwa,"Ghana's census group Ga-Dangme, split into its two peoples."
+waf.gbe,"Gbe (Ewe, Fon, Adja and related)",waf.kwa,"Ewe, Ouatchi, Mina, Adja, Fon, Gun, Mahi and Aizo are the Gbe peoples (Benin's 'Fon et apparentés' and 'Adja et apparentés'; Ouatchi are an Ewe sub-group); grouped like Akan."
+waf.senufo_people,Senufo,waf.gur,Minyanka (Mamara Senufo) are a Senufo people; Mali sources often report 'Sénoufo/Minianka' together.
+waf.malinke_people,Malinke (Maninka and Mandinka),waf.mande,"Maninka/Malinke and Mandinka are one ethnonym (both also 'Mandingo'), split by country; the Koyaka are an Ivorian Malinke group."
+waf.haalpulaar,Fula and Toucouleur,waf.atlantic,Toucouleur (Haalpulaar'en of Futa Toro) speak Pulaar and are reported with the Fula where a source does not separate them.
+waf.afro_colombian_people,Afro-Colombian,waf.afro_latin_american,"Colombia's census counts Afro-Colombians as one NARP population: negro/afrocolombiano, Raizal and Palenquero."
+waf.maroon,Maroon (Suriname and French Guiana),waf.creole_maroon,"The Maroon nations and 'Maroon, unspecified' (Suriname's 'Marron') were six siblings."
+bnt.kinyarwanda,Banyarwanda,bnt.great_lakes,Bafumbira (Uganda) and Banyamulenge (DR Congo) are Kinyarwanda-speaking communities counted apart from Banyarwanda.
+bnt.nande_konzo,Nande and Konzo,bnt.great_lakes,One people (Bayira) split by the DR Congo-Uganda border.
+bnt.chewa_nyanja,Chewa and Nyanja,bnt.east_central,"Malawi's census splits the Chewa/Nyanja people into Chewa, Nyanja and Mang'anja."
+bnt.nyakyusa_ngonde,Nyakyusa-Ngonde,bnt.east_central,"One people with one language, called Nyakyusa in Tanzania and Ngonde in Malawi (each leaf names the other in its alt names)."
+bnt.mambwe_lungu,Mambwe-Lungu,bnt.east_central,"One Mambwe-Lungu people and language, split into two census categories in Zambia."
+bnt.kongo_people,Kongo,bnt.kongo_mbundu,"Yombe, Vili and Beembe are Kongo (Bakongo) sub-groups counted separately."
+bnt.beti_pahuin,"Beti-Pahuin (Fang, Beti, Bulu)",bnt.northwest,"Fang (Gabon, Equatorial Guinea), Beti and Bulu (Cameroon) are the Beti-Pahuin people split by country."
+bnt.luba,Luba,bnt.luba_lunda,Luba-Kasai and Luba-Katanga are one ethnonym split by region; Lulua (Bena Lulua) speak Tshiluba and share Luba-Kasai origins.
+bnt.tetela_kusu,Tetela-Kusu,bnt.congo_basin,EPR and most sources treat Tetela and Kusu as one people ('Tetela-Kusu').
+bnt.ovambo_people,Ovambo,bnt.southwest,Namibia's 2023 census counts eight Ovambo communities; africa_notes.md already proposes making Ovambo their parent.
+bnt.kavango_people,Kavango,bnt.southwest,"Kwangali, Gciriku and Mbukushu are Kavango peoples; the Kavango leaf keeps Mbunza, Shambyu and Kavango not stated."
+bnt.herero_people,Herero,bnt.southwest,Himba and Kuvale (Mucubal) are Otjiherero-speaking Herero sub-groups.
+nsa.lugbara_aringa,Lugbara and Aringa,nsa.central_sudanic,"The Aringa are the 'Low Lugbara', counted separately in Uganda."
+nsa.lendu_ngiti,Lendu and Ngiti,nsa.central_sudanic,"The Ngiti are the southern Lendu ('Lendu-Sud', alt names cross-reference)."
+nsa.meen_bodi,Me'en and Bodi,nsa.sudanic_other,The Bodi are a Me'en group; each leaf lists the other in its alt names.
+nsa.maa,Maa-speaking (Maasai and related),nsa.nilotic_east,"Maasai, Arusha (Il-Arusa), Samburu and Il Chamus are the Maa-speaking peoples; grouped like Kalenjin."
+horn.tigrinya_speaking,Tigrayan and Tigrinya,horn.ethiosemitic,Same people and language split by the Ethiopia-Eritrea border; both keep their own leaves (distinct national self-identification).
+ind.maya,Maya,ind.mesoamerica,"Guatemala counts one Maya people in 22 linguistic communities; Mexico's Mayan-language peoples and 'Maya, people not specified' join them. 31 siblings of 68 in Mesoamerican."
+ind.nahua_peoples,Nahua,ind.mesoamerica,"Nahua of Mexico, Pipil of El Salvador and Honduras and Nicarao of Nicaragua are Nahua peoples split by country."
+ind.tepehuan,Tepehuán,ind.mesoamerica,O'dam and O'dami are the southern and northern Tepehuán; two near-identical sibling names.
+ind.embera_people,Emberá,ind.isthmo_caribbean,"Emberá Chamí is an Emberá sub-group tabulated by DANE; the Emberá leaf still holds Katío, Dóbida and Panama's Emberá."
+ind.anishinaabe,Anishinaabe,ind.north_america,"Saulteaux are Plains Ojibwe; Odawa, Potawatomi, Algonquin and Oji-Cree are the other Anishinaabe peoples."
+ind.oodham,O'odham,ind.north_america,Akimel (River) and Tohono (Desert) O'odham are one people.
+ind.pueblo_peoples,Pueblo,ind.north_america,"The Hopi are a (western) Pueblo people, counted as their own US tribal grouping."
+ind.inuit_people,Inuit,ind.arctic,Iñupiat are the Inuit of Alaska; Inuit of Canada and Greenland are the other leaf. Yup'ik and Sugpiaq stay outside.
+mix.pacific,Pacific mixed communities,mix,New L2. Part-Islander and other named mixed Pacific communities sat in 'not further specified'; their own notes say 'pending an L2 for mixed Pacific peoples'.
+mix.caribbean,Caribbean mixed,mix,"New L2. Mixed people of the non-Hispanic Caribbean (Dougla, Caymanian, per-country 'Mixed') sat in 'not further specified'; kept apart from Latin American mestizo/pardo (owner rule)."

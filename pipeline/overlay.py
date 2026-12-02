@@ -457,7 +457,7 @@ def white_latam(iso3: str, c: pd.DataFrame, info: dict) -> pd.DataFrame:
     # and vague answers, not small immigrant groups (Venezuelan moreno in Chile …) (audit 5).
     tot = float(c["count"].sum())
     big_mixed = {g for g, v in pd.Series(c["count"].to_numpy(dtype=float)).groupby(c["group_id"].astype(str).to_numpy()).sum().items()
-                 if macro_of.get(g) == "mixed" and v >= 0.05 * tot}
+                 if macro_of.get(g) in ("mixed", "latam_mixed") and v >= 0.05 * tot}
     donor = _mask(c, lambda g: g in big_mixed or g.startswith("unk."))
     lab = c["label"].to_numpy()
     dl = pd.Series(np.where(donor, c["count"].to_numpy(dtype=float), 0.0)).groupby(lab).sum()
@@ -785,19 +785,20 @@ def _adm2_select(iso3: str, names: frozenset):
     if reg is None:
         return None
     plain = {n for n in names if "/" not in n}
-    keep = reg["shapeName"].isin(plain).to_numpy().copy()
+    nm = reg["shapeName"].astype(str).str.strip()
+    keep = nm.isin(plain).to_numpy().copy()
     qual = [n.split("/", 1) for n in names if "/" in n]
     if qual:
         a1 = _adm(iso3, 1)
         rp = reg.geometry.representative_point()
         for p1, p2 in qual:
             if a1 is None:
-                keep |= (reg["shapeName"] == p2).to_numpy()
+                keep |= (nm == p2).to_numpy()
                 continue
             poly = a1[a1["shapeName"] == p1].geometry
             if not len(poly):
                 continue
-            keep |= ((reg["shapeName"] == p2) & rp.within(poly.union_all())).to_numpy()
+            keep |= ((nm == p2) & rp.within(poly.union_all())).to_numpy()
     return reg[keep]
 
 
@@ -811,7 +812,7 @@ def _region_cells(iso3: str, cells, names: frozenset, level: int = 1) -> np.ndar
         reg = _adm1(iso3)
         if reg is None:
             return np.array([], dtype=np.int64)
-        g = reg[reg["shapeName"].isin(names)]
+        g = reg[reg["shapeName"].astype(str).str.strip().isin(names)]     # some names carry stray spaces
     from .cells import rasterize_labels
     if not len(g):
         return np.array([], dtype=np.int64)
@@ -839,10 +840,14 @@ def convert(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
     """Regional identities (taxonomy/overlays/convert.csv; D-044): inside a place, a cited share of
     one group is shown as another (Catalans within Spanish in Catalonia, Ryukyuans in Okinawa,
     Cantonese among Han in Guangdong, Azad Kashmir's own peoples instead of Pakistan's national mix).
-    `from_group` '*' means everyone in the place (the place then has exactly the cited mix). Unit totals are unchanged."""
+    `from_group` '*' means everyone in the place (the place then has exactly the cited mix). Unit totals are unchanged.
+    place_type '*' is the rest of the country: every unit not covered by a regional row with the same
+    `from_group` (applied after all regional rows; e.g. White Chileans outside the regions listed)."""
     rows = [r for r in _rows("convert.csv") if r.get("iso3", "").upper() == iso3]
     if not rows:
         return c, lab
+    rows.sort(key=lambda r: (r.get("place_type") or "").strip() == "*")
+    covered: dict[str, set] = {}
     from .build import leaf_table
     lt = leaf_table()
     regions = {}
@@ -853,12 +858,16 @@ def convert(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
         share = _f(r.get("share_of_from")) or 0.0
         if not to or share <= 0:
             continue
-        c, lab, labs, changed = _place_labels(iso3, r, c, lab, cells, regions)
-        if changed:
-            regions = label_regions(iso3, c, lab, cells) if regions else regions
+        frm = (r.get("from_group") or "").strip()
+        if (r.get("place_type") or "").strip() == "*":
+            labs = set(np.unique(c["label"].to_numpy()).tolist()) - covered.get(frm, set())
+        else:
+            c, lab, labs, changed = _place_labels(iso3, r, c, lab, cells, regions)
+            if changed:
+                regions = label_regions(iso3, c, lab, cells) if regions else regions
+            covered.setdefault(frm, set()).update(labs)
         if not labs:
             continue
-        frm = (r.get("from_group") or "").strip()
         src = c["label"].isin(labs).to_numpy() & (np.ones(len(c), dtype=bool) if frm == "*" else _mask(c, lambda g, f=frm: g == f))
         if not src.any():
             continue
@@ -961,6 +970,69 @@ def relocate(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
         moved_all[g] = round(placed)
     if moved_all:
         info["overlay_relocate"] = moved_all
+    return c, lab
+
+
+def multiracial(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
+    """Mixed-race people where only counts of combinations by region exist (Canada by province and
+    metro area, New Zealand nationally; taxonomy/overlays/multiracial*.csv; D-046). A row's people go
+    to the units of its place in proportion to how much both parent groups live there (product of
+    the two over the unit total) and are taken from the parents' top-level groups by the row's
+    weights (`parents`, e.g. european:0.5|east_asian:0.5). Unit totals are unchanged."""
+    rows = [r for r in _rows("multiracial.csv") if r.get("iso3", "").upper() == iso3]
+    if not rows:
+        return c, lab
+    _, macro_of = _tax()
+    rows.sort(key=lambda r: {"*": 0, "": 0, "admin1": 1, "admin2": 2}.get((r.get("place_type") or "").strip(), 3))
+    place: dict = {}
+    for r in rows:                                   # split units first, largest places first
+        pt = (r.get("place_type") or "").strip()
+        if pt in ("*", ""):
+            continue
+        key = (pt, r.get("place_name"), r.get("lon"), r.get("lat"), r.get("radius_km"))
+        if key not in place:
+            c, lab, labs, _ = _place_labels(iso3, r, c, lab, cells, {})
+            place[key] = labs
+    # labels of earlier (larger) places lose the cells later places took: recompute by cells
+    done = {}
+    for r in rows:
+        g = (r.get("group_id") or "").strip()
+        ppl = _f(r.get("people")) or 0.0
+        par = {}
+        for p in (r.get("parents") or "").split("|"):
+            if ":" in p:
+                k, v = p.split(":", 1)
+                par[k.strip()] = float(v)
+        if ppl < 50 or len(par) < 2:
+            continue
+        pt = (r.get("place_type") or "").strip()
+        labs = None if pt in ("*", "") else place.get((pt, r.get("place_name"), r.get("lon"), r.get("lat"), r.get("radius_km")))
+        if labs is not None and not labs:
+            continue
+        labels = c["label"].to_numpy()
+        cnt = c["count"].to_numpy(dtype=float)
+        mac = c["group_id"].astype(str).map(macro_of).to_numpy()
+        in_l = np.ones(len(c), dtype=bool) if labs is None else np.isin(labels, list(labs))
+        sides = list(par)
+        A = pd.Series(np.where(in_l & (mac == sides[0]), cnt, 0.0)).groupby(labels).sum()
+        B = pd.Series(np.where(in_l & np.isin(mac, sides[1:]), cnt, 0.0)).groupby(labels).sum()
+        T = pd.Series(np.where(in_l, cnt, 0.0)).groupby(labels).sum()
+        w = (A * B / T.where(T > 0)).fillna(0.0)
+        w = w[w > 0]
+        if w.sum() <= 0:
+            continue
+        want = w / w.sum() * ppl
+        ws = sum(par.values())
+        got = pd.Series(0.0, index=want.index)
+        for m_, wt in par.items():
+            dm = in_l & (mac == m_)
+            c, short = _take(c, want * (wt / ws), dm)
+            got = got.add(want * (wt / ws) - short, fill_value=0.0)
+        got = got[got > 0]
+        c = _add_rows(c, pd.DataFrame({"label": got.index.to_numpy(), "group_id": g, "count": got.to_numpy()}), "overlay:multiracial")
+        done[g] = done.get(g, 0) + round(float(got.sum()))
+    if done:
+        info["overlay_multiracial"] = done
     return c, lab
 
 
@@ -1138,5 +1210,6 @@ def apply(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
     c, lab = minorities(iso3, c, lab, cells, info)
     c, lab = convert(iso3, c, lab, cells, info)
     c, lab = relocate(iso3, c, lab, cells, info)
+    c, lab = multiracial(iso3, c, lab, cells, info)
     c = jewish(iso3, c, lab, cells, info)          # last: it draws on the European groups the others set
     return c[c["count"] > 1e-6].reset_index(drop=True), lab

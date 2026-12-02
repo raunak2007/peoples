@@ -484,3 +484,55 @@ Owner: show regional identities and place groups as accurately as the sources al
   (2.3M) and Venezuelans in Spain (INE); Svalbard's towns added to the grid.
 - **Dot density setting** on the website: tiles are rebuilt in the browser from deeper tiles
   (more dots) or crops of shallower ones (fewer dots).
+
+## D-046 Multiracial people, legend regrouping, expats (2026-12-02)
+
+Owner: show mixed-race people more accurately (Wasians in California; White–East vs White–South
+Asian in the UK); Latin American mestizo/pardo is a separate thing from other mixes; group the
+same people together in the legend (e.g. all Tamils); more Russians and other expats abroad.
+- **Legend**: "Latin American mestizo and mixed" is its own top-level group; the rest of `mix` is
+  "Multiracial and other mixed", with a new branch `mix.multiracial`: White and East / South /
+  Southeast Asian, White and Black, White and Middle Eastern, White and American Indian, White and
+  Pacific Islander, Black and Asian, Black and American Indian, Asian and Pacific Islander, other
+  two-race combinations, three or more races (plus the UK's White and Black Caribbean / African).
+- **United States**: not-Hispanic two-race combinations without "Some Other Race" and all
+  combinations of three or more races (P.L. 94-171 P2, by tract) are these groups instead of 1/k
+  to each race. White and Asian is split by the tract's Asian groups reported in combination
+  (DDHC-A AOIC minus alone): East, South or Southeast Asian.
+- **United Kingdom**: written-in mixes (TS022: "Chinese and White", "White and Arab", "Black and
+  Asian" …) map to the groups; "Mixed White and Asian" is split per area by its Asian groups
+  weighted by White–Asian couple rates (ONS CT21_0297), calibrated to England and Wales (South
+  37.5%, East 29.9%, Southeast 24.9%, West Asian 7.7%; low–medium confidence). Scotland and
+  Northern Ireland "Mixed" by published/modelled shares.
+- **Canada** (98-10-0324-01, provinces and CMAs) and **New Zealand** (2023 combinations,
+  national): counts placed where both parent groups live (overlay.py `multiracial`), taken half
+  from each. European–Māori people stay Māori (Stats NZ prioritised ethnicity; whakapapa).
+- **Legend regrouping** (taxonomy/proposed/regroup_*): 65 new parent nodes so the same people
+  share one node (Tamil, Bengali, Russian, German, Circassian, Syrian, Javanese, Malay, Visayan,
+  Yoruba, Fula, Maya, Nahua, Quechua …); White Latin American nationalities under one node within
+  Iberian; leaf ids unchanged.
+- **Expats and Russians abroad** (minorities_russians.csv, minorities_expats.csv,
+  relocate_expats.csv): post-2022 Russians in Dubai, Phuket, Pattaya, Bali, Limassol, Belgrade,
+  Yerevan …; Westerners, Chinese and Iranians in the Gulf; Japanese and Koreans across Asia; US
+  citizens in Mexico and Costa Rica; Chinese contract workers in Africa; resort placement in Turkey,
+  Egypt and Thailand. Many figures are low confidence (flagged per row).
+
+## D-047 South American European origins, identities outside home regions, city mixing (2026-12-02)
+
+- **White South Americans by origin** (owner: not enough northern and western Europeans):
+  in Argentina, Uruguay, Brazil, Chile, Paraguay, Venezuela and Bolivia the immigrant-descended
+  share of the White <nationality> group is shown by European origin (Italian, Spanish, German,
+  French, Basque, Polish, Ukrainian, Swiss, Irish, Welsh, Croat …), by province/state where regional
+  settlement is documented (Misiones, Chubut, Rio Grande do Sul, Santa Catarina, Los Lagos,
+  Magallanes …); the colonial-era share stays White <nationality> (D-041). Shares are ancestry
+  fractions reconstructed from immigration statistics (convert_zlatam_ancestry.csv; mostly low
+  confidence). Elsewhere in Latin America the nationality labels stay.
+- **Regional identities outside their home region** (owner: every Catalan dot was in Catalonia):
+  first-generation people born in the home region times the home identity rate (Spain INE 2026
+  birthplace matrix; INSEE studies; ISTAT 2011; Okinawa-born from IPSS 2023); China's 2020
+  inter-provincial migrants take their origin province's Han sub-groups (census table 7-3).
+- **City mixing in modelled countries** (relocate_cities.csv): Tehran, Karaj and Qom (Azeris and
+  others), Baku, Tashkent, Bishkek, Osh, Dushanbe, Kathmandu valley, Colombo, Lima, Arequipa,
+  La Paz–El Alto, Cochabamba, Santa Cruz, Greater Cairo, Basra.
+- `convert` rows may use place_type '*' (the rest of the country not covered by regional rows of
+  the same group); region names are matched after trimming stray spaces.

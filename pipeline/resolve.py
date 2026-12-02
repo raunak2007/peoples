@@ -35,6 +35,31 @@ CONTINENT = {"unk.african_unspecified": {"african"},
              "unk.asian_unspecified": {"south_asian", "east_asian", "southeast_asian", "central_asian"},
              "unk.black_unspecified": {"african"}}
 FOREIGN = "unk.foreign_unspecified"
+# Small territories whose vague continent answers find no group of that continent at home, in the
+# country or among UN DESA migrants: use the sovereign country's built composition.
+SOVEREIGN = {"JEY": "GBR", "GGY": "GBR", "IMN": "GBR", "GIB": "GBR", "FLK": "GBR", "BMU": "GBR",
+             "ALA": "FIN", "FRO": "DNK", "GRL": "DNK", "SJM": "NOR"}
+
+
+def _sovereign_mix(iso3: str, keep) -> pd.Series:
+    import json
+    f = ROOT / "data" / "stats" / f"{iso3}.json"
+    if not f.exists():
+        return pd.Series(dtype=float)
+    p = pd.Series(json.loads(f.read_text()).get("people", {}), dtype=float)
+    p = p[[bool(keep(g)) for g in p.index]]
+    return p / p.sum() if p.sum() > 0 else p.iloc[0:0]
+# UK "Mixed White and Asian" (no East/South split in the census; D-046): split in each area by its
+# Asian groups weighted by how often each partners with White people (ONS 2021 couples table
+# CT21_0297: White-Asian couples per person, Chinese 0.103, Other Asian 0.098, Indian 0.037,
+# Pakistani 0.013, Bangladeshi 0.010), calibrated to the England and Wales split in
+# taxonomy/proposed/multiracial_research.md.
+WHITE_ASIAN = "mix.white_asian_gbr"
+WA_RATE = {"east_asian": 0.103, "south_asian": 0.0234, "southeast_asian": 0.0977, "iranian_caucasian": 0.0977,
+           "central_asian": 0.0977}
+WA_LEAF = {"east_asian": "mix.white_east_asian", "south_asian": "mix.white_south_asian",
+           "southeast_asian": "mix.white_southeast_asian", "iranian_caucasian": "mix.white_mena", "central_asian": "mix.white_mena"}
+WA_NATIONAL = {"mix.white_south_asian": 0.375, "mix.white_east_asian": 0.299, "mix.white_southeast_asian": 0.249, "mix.white_mena": 0.077}
 ARAB_VAGUE = "mena.arab_unspecified"
 ARAB_CLUSTERS = ("mena.arab_mashriq", "mena.arab_peninsula", "mena.arab_maghreb", "mena.nile_valley")
 GENERIC_EUROPEAN = {"nwe.english": 0.5, "nwe.irish": 0.15, "nwe.scottish": 0.15, "nwe.german_people": 0.2}
@@ -216,7 +241,8 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
     settlers = {k: v for k, v in settler_rules().items() if k in present}
     arab = ARAB_VAGUE in present
     am_black = AMERICAS_BLACK in present
-    moving = ({AMERICAS_BLACK} if am_black else set()) | (set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
+    wa = WHITE_ASIAN in present
+    moving = ({WHITE_ASIAN} if wa else set()) | ({AMERICAS_BLACK} if am_black else set()) | (set(mixes) | set(cont) | (present & NON_ANSWERS) | ({FOREIGN} if FOREIGN in present and len(mig_s) else set())
               | set(settlers) | ({ARAB_VAGUE} if arab else set()))
     if not moving:
         return c, {}
@@ -260,6 +286,8 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
         if not len(nat_s) and len(mig_s):
             nat_s = mig_s[[keep(g) for g in mig_s.index]]
             nat_s = nat_s / nat_s.sum() if nat_s.sum() > 0 else nat_s.iloc[0:0]
+        if not len(nat_s) and iso3 in SOVEREIGN:      # e.g. Jersey's "African": the UK's African groups
+            nat_s = _sovereign_mix(SOVEREIGN[iso3], keep)
         add, rest = _spread(rows[["label", "count"]], per, nat_s if len(nat_s) else None, leaf)
         info[f"continent:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())
         new_parts.append(add)
@@ -287,6 +315,34 @@ def resolve(iso3: str, c: pd.DataFrame, leaves: pd.DataFrame) -> tuple[pd.DataFr
         else:
             add, rest = rows[["label", "count"]].assign(group_id=leaf)[["label", "group_id", "count"]], rows.iloc[0:0][["label", "count"]]
         info[f"settler:{leaf}"] = float(rows["count"].sum() - rest["count"].sum())
+        new_parts.append(add)
+
+    # 3e. UK "Mixed White and Asian" -> White and East / South / Southeast Asian, White and Middle Eastern
+    if wa:
+        rows = by_group[WHITE_ASIAN]
+        base = c[["label", "group_id", "count"]]
+        if new_parts:          # include the national-origin answers resolved above (Indian, Pakistani …)
+            base = pd.concat([base.astype({"group_id": str}), *[x.astype({"group_id": str}) for x in new_parts]], ignore_index=True)
+        mac = base.group_id.astype(str).map(macro)
+        leaf_of = mac.map(WA_LEAF)
+        ok = leaf_of.notna().to_numpy()
+        pool = pd.DataFrame({"label": base.label.to_numpy()[ok], "group_id": leaf_of.to_numpy()[ok],
+                             "n": base["count"].to_numpy(dtype=float)[ok] * mac.map(WA_RATE).to_numpy(dtype=float)[ok]})
+        pool = pool.groupby(["label", "group_id"], as_index=False).n.sum()
+        need = rows.groupby("label")["count"].sum()
+        target = pd.Series(WA_NATIONAL)
+        k = pd.Series(1.0, index=target.index)
+        for _ in range(20):    # calibrate the rates so the national split matches the cited one
+            wt = pool.assign(w=pool.n * pool.group_id.map(k).to_numpy())
+            wt["w"] = wt.w / wt.groupby("label").w.transform("sum")
+            got = (wt.w * wt.label.map(need).fillna(0.0).to_numpy()).groupby(wt.group_id).sum()
+            got = got.reindex(target.index, fill_value=0.0)
+            if got.sum() <= 0:
+                break
+            k = k * (target / (got / got.sum())).clip(0.2, 5.0)
+        wt = wt[wt.w > 0][["label", "group_id", "w"]]
+        add, rest = _spread(rows[["label", "count"]], wt, pd.Series(WA_NATIONAL), "white_asian")
+        info["white_asian"] = float(rows["count"].sum() - rest["count"].sum())
         new_parts.append(add)
 
     # 3d. "Black, origin not stated (Americas)"

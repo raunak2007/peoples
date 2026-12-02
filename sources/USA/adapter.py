@@ -107,6 +107,53 @@ def _combo_fields(first: int) -> list[tuple[int, tuple[str, ...]]]:
 
 
 P1_COMBOS = _combo_fields(10)   # P0010010 = Population of two races
+# not-Hispanic two-race combinations shown as multiracial groups (D-046); "WA" = White and Asian,
+# split by the tract's Asian groups reported in combination (East / South / Southeast Asian)
+MIXCOMBO = {("W", "B"): "white_black", ("W", "AIAN"): "white_native_american", ("W", "A"): "WA",
+            ("W", "NHPI"): "white_pacific", ("B", "AIAN"): "black_native_american", ("B", "A"): "black_asian",
+            ("A", "NHPI"): "asian_pacific", ("B", "NHPI"): "multiracial_other", ("AIAN", "A"): "multiracial_other",
+            ("AIAN", "NHPI"): "multiracial_other"}
+WA_LEAVES = {"east": "white_east_asian", "south": "white_south_asian", "se": "white_southeast_asian"}
+
+
+def _asian_family_shares(t, cty, stt, nat):
+    """Per tract (county, state, nation) shares of East / South / Southeast Asian among Asian
+    detailed groups reported in combination with another race (DDHC-A AOIC minus alone)."""
+    xw = crosswalk()
+    fam_of = {}
+    for code, gid in zip(xw.source_code, xw.group_id):
+        if code.startswith("A|") and code not in fam_of:
+            fam_of[code] = ("east" if gid.startswith(("eas.", "tms.")) else "south" if gid.startswith(("sas.", "dsa."))
+                            else "se" if gid.startswith(("msea.", "aun.", "tbu.")) else None)
+    def sh(df, key):
+        a = df[(df.block == "A") & (df.m > 0)].assign(f=lambda d: d.code.map(fam_of)).dropna(subset=["f"])
+        s = a.groupby([key, "f"]).m.sum().unstack(fill_value=0.0).reindex(columns=list(WA_LEAVES), fill_value=0.0)
+        return s[s.sum(axis=1) >= 20].pipe(lambda s: s.div(s.sum(axis=1), axis=0))
+    return sh(t, "geo"), sh(cty, "county"), sh(stt, "state"), sh(nat, "nation")
+
+
+def mixed_rows(mix: pd.DataFrame, t, cty, stt, nat) -> pd.DataFrame:
+    """Multiracial pools (geo x combination) as crosswalk codes MIX|<leaf>."""
+    parts = []
+    for k in mix.columns:
+        if k == "WA":
+            continue
+        parts.append(pd.DataFrame({"geo": mix.index, "code": f"MIX|{k}", "count": mix[k].to_numpy()}))
+    if "WA" in mix.columns:
+        st_, sc, ss, sn = _asian_family_shares(t, cty, stt, nat)
+        geos = mix.index
+        S = st_.reindex(geos)
+        for frame, key in ((sc, geos.str[:5]), (ss, geos.str[:2])):
+            miss = S.isna().any(axis=1).to_numpy()
+            if miss.any():
+                S.loc[miss] = frame.reindex(key[miss]).to_numpy()
+        miss = S.isna().any(axis=1).to_numpy()
+        if miss.any():
+            S.loc[miss] = sn.iloc[0].to_numpy() if len(sn) else [1 / 3] * 3
+        for f, leaf in WA_LEAVES.items():
+            parts.append(pd.DataFrame({"geo": geos, "code": f"MIX|{leaf}", "count": mix["WA"].to_numpy() * S[f].to_numpy()}))
+    out = pd.concat(parts, ignore_index=True)
+    return out[out["count"] > 0]
 P2_COMBOS = _combo_fields(12)   # P0020012
 
 
@@ -211,11 +258,21 @@ def pools(pl: pd.DataFrame) -> pd.DataFrame:
     rows[("alone", "AIAN")] = p[f"P1_{P1_ALONE['AIAN']}"]               # every AIAN-alone person
     rows[("alone", "HISP")] = (p["P2_2"] - hisp_alone["AIAN"]).clip(lower=0)
     multi = {r: pd.Series(0.0, index=p.index) for r in RACES}
+    mixp: dict[str, pd.Series] = {}
     for f, races in P2_COMBOS:
-        for r in races:
-            multi[r] = multi[r] + p[f"P2_{f}"] / len(races)
+        # D-046: two-race combinations without "Some Other Race" and all combinations of three or
+        # more races are multiracial groups of their own; combinations with SOR (mostly ethnic
+        # write-ins such as "Lebanese" or "Cajun") still give 1/k to each race.
+        key = MIXCOMBO.get(races) if len(races) == 2 else "three_or_more"
+        if key:
+            mixp[key] = mixp.get(key, 0.0) + p[f"P2_{f}"]
+        else:
+            for r in races:
+                multi[r] = multi[r] + p[f"P2_{f}"] / len(races)
     for r in RACES:
         rows[("multi", r)] = multi[r]
+    for k, v in mixp.items():
+        rows[("mix", k)] = v
     pool = pd.DataFrame(rows)
     pool.columns = pd.MultiIndex.from_tuples(pool.columns)
     corr = pd.DataFrame({r: hisp_alone[r] for r in RACES})
@@ -310,6 +367,10 @@ def allocate(pl: pd.DataFrame, tract: pd.DataFrame, county: pd.DataFrame, state:
                                ("nation", _normalise(nat, "nation", "m"))])
     parts.append(r)
     info["multi"] = i3
+    if "mix" in pool.columns.get_level_values(0):
+        mx = mixed_rows(pool["mix"], t, cty, stt, nat)
+        parts.append(mx)
+        info["multiracial"] = float(mx["count"].sum())
     out = pd.concat(parts, ignore_index=True).groupby(["geo", "code"], as_index=False)["count"].sum()
     tot = out.groupby("geo")["count"].sum()
     gap = (tot - corr["total"].reindex(tot.index)).abs()

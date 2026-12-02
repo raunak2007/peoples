@@ -161,9 +161,11 @@ def build() -> None:
             e["p"] = mg
         for f in members:
             f["p"] = mg
+        # colour of the group's family (a group made only of borrowed branches takes their family's)
+        anchor = m["members"][0] if m.get("members") else l1_of[m["extra"][0]]
         nodes.append({"g": mg, "id": "macro." + m["id"], "n": m["name"], "lv": 0, "p": None, "e": None, "a": [], "t": [],
                       "c": sum(x["c"] for x in members) + sum(x["c"] for x in extras),
-                      "h": colours["l1"][m["members"][0]]["hex"], "l": gid[m["members"][0]]})
+                      "h": colours["l1"][anchor]["hex"], "l": gid[anchor]})
     l1 = [{"gid": n["gid"], "id": n["id"], "name": n["name"], "hex": colours["l1"][n["id"]]["hex"]} for n in raw if n["level"] == 1]
     out = DATA / "web"
     out.mkdir(parents=True, exist_ok=True)

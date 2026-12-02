@@ -6,8 +6,6 @@ source_code,source_label,group_id,share,basis,confidence,note
 "EW|Asian, Asian British or Asian Welsh|Arab",Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 "EW|Asian, Asian British or Asian Welsh|Asian British",Asian British,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 "EW|Asian, Asian British or Asian Welsh|Bangladeshi, British Bangladeshi","Bangladeshi, British Bangladeshi",sas.bangladeshi_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
-"EW|Asian, Asian British or Asian Welsh|Black and Asian",Black and Asian,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
-"EW|Asian, Asian British or Asian Welsh|Black and Asian",Black and Asian,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
 "EW|Asian, Asian British or Asian Welsh|Chinese",Chinese,eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 "EW|Asian, Asian British or Asian Welsh|English/Welsh/Scottish/Northern Irish/British",English/Welsh/Scottish/Northern Irish/British,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 "EW|Asian, Asian British or Asian Welsh|Filipino",Filipino,aun.filipino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
@@ -126,8 +124,6 @@ source_code,source_label,group_id,share,basis,confidence,note
 "EW|Black, Black British, Black Welsh of African background|Any other ethnic group",Any other ethnic group,bnt.tanzanian_unspecified,0.00242473,self_id,low,"Black African, no country written in: national distribution of the named Black African write-ins, ONS Census 2021 TS022 England and Wales (750,600 people); replaces unk.african_unspecified, which the resolve step spread over the unit's few non-national-origin African groups (mostly Somali); audit 5"
 "EW|Black, Black British, Black Welsh of African background|Any other ethnic group",Any other ethnic group,bnt.malawian_unspecified,0.00235545,self_id,low,"Black African, no country written in: national distribution of the named Black African write-ins, ONS Census 2021 TS022 England and Wales (750,600 people); replaces unk.african_unspecified, which the resolve step spread over the unit's few non-national-origin African groups (mostly Somali); audit 5"
 "EW|Black, Black British, Black Welsh or Caribbean background|African unspecified",African unspecified,unk.african_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
-"EW|Black, Black British, Black Welsh or Caribbean background|Black and European",Black and European,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
-"EW|Black, Black British, Black Welsh or Caribbean background|Black and European",Black and European,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
 "EW|Black, Black British, Black Welsh or Caribbean background|Black British",Black British,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 "EW|Black, Black British, Black Welsh or Caribbean background|Black/African American",Black/African American,afd.african_american,1.0,self_id,high,
 "EW|Black, Black British, Black Welsh or Caribbean background|Caribbean",Caribbean,afd.afro_caribbean,1.0,self_id,high,
@@ -164,22 +160,14 @@ EW|Mixed or Multiple ethnic groups|African Asian,African Asian,sas.unspecified,1
 EW|Mixed or Multiple ethnic groups|African/Arab,African/Arab,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 EW|Mixed or Multiple ethnic groups|Anglo Indian,Anglo Indian,mix.anglo_indian,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Arab,Arab,mena.arab_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
-EW|Mixed or Multiple ethnic groups|Asian (unspecified) and European,Asian (unspecified) and European,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|Black and Asian,Black and Asian,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|Black and European,Black and European,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|Black and White (unspecified),Black and White (unspecified),mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 EW|Mixed or Multiple ethnic groups|Black British,Black British,mix.mixed_gbr,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Brazilian,Brazilian,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 EW|Mixed or Multiple ethnic groups|Caribbean,Caribbean,mix.mixed_caribbean,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Caribbean Asian,Caribbean Asian,sas.indo_caribbean,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Chinese,Chinese,eas.han.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 EW|Mixed or Multiple ethnic groups|Chinese and other Asian,Chinese and other Asian,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|Chinese and White,Chinese and White,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 EW|Mixed or Multiple ethnic groups|English,English,nwe.english,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|English/Welsh/Scottish/Northern Irish/British,English/Welsh/Scottish/Northern Irish/British,mix.mixed_gbr,1.0,self_id,high,
-EW|Mixed or Multiple ethnic groups|European and Black African,European and Black African,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|European and Black Caribbean,European and Black Caribbean,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|European and North African or Middle Eastern,European and North African or Middle Eastern,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 "EW|Mixed or Multiple ethnic groups|European Mixed, European unspecified, other European","European Mixed, European unspecified, other European",nwe.european_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 EW|Mixed or Multiple ethnic groups|Greek Cypriot,Greek Cypriot,seu.greek_cypriot,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Hispanic or Latin American,Hispanic or Latin American,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
@@ -203,18 +191,13 @@ EW|Mixed or Multiple ethnic groups|Polynesian/Micronesian/Melanesian,Polynesian/
 EW|Mixed or Multiple ethnic groups|Portuguese,Portuguese,seu.portuguese,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|South African,South African,mix.mixed_gbr,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|South American,South American,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
-EW|Mixed or Multiple ethnic groups|South Asian and European,South Asian and European,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 EW|Mixed or Multiple ethnic groups|Spanish,Spanish,seu.spanish,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Turkish,Turkish,iac.turkish,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Turkish Cypriot,Turkish Cypriot,iac.turkish_cypriot,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|White African,White African,edn.white_africa_other,1.0,self_id,high,
-EW|Mixed or Multiple ethnic groups|White and Arab,White and Arab,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 EW|Mixed or Multiple ethnic groups|White and Asian (unspecified),White and Asian (unspecified),mix.white_asian_gbr,1.0,self_id,high,census Mixed category kept as its own group (audit 5; proposed leaf in taxonomy/proposed/europe_new_leaves.csv)
 EW|Mixed or Multiple ethnic groups|White and Black African,White and Black African,mix.white_black_african_gbr,1.0,self_id,high,census Mixed category kept as its own group (audit 5; proposed leaf in taxonomy/proposed/europe_new_leaves.csv)
 EW|Mixed or Multiple ethnic groups|White and Black Caribbean,White and Black Caribbean,mix.white_black_caribbean_gbr,1.0,self_id,high,census Mixed category kept as its own group (audit 5; proposed leaf in taxonomy/proposed/europe_new_leaves.csv)
-EW|Mixed or Multiple ethnic groups|White and East Asian,White and East Asian,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|White and North African or Middle Eastern,White and North African or Middle Eastern,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
-EW|Mixed or Multiple ethnic groups|White and South Asian,White and South Asian,mix.mixed_gbr,1.0,self_id,high,two-group write-in under the census 'Other Mixed' category: kept as Mixed (audit 5; was split 50/50)
 EW|Mixed or Multiple ethnic groups|White Caribbean,White Caribbean,mix.mixed_caribbean,1.0,self_id,high,
 EW|Mixed or Multiple ethnic groups|Any other ethnic group,Any other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 EW|White|African unspecified,African unspecified,edn.white_africa_other,1.0,self_id,high,
@@ -364,8 +347,6 @@ EW|White|Turkish,Turkish,iac.turkish,1.0,self_id,high,
 EW|White|Turkish Cypriot,Turkish Cypriot,iac.turkish_cypriot,1.0,self_id,high,
 EW|White|Ukrainian,Ukrainian,eeu.ukrainian,1.0,self_id,high,
 EW|White|White African,White African,edn.white_africa_other,1.0,self_id,high,
-EW|White|White and North African or Middle Eastern,White and North African or Middle Eastern,nwe.european_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
-EW|White|White and North African or Middle Eastern,White and North African or Middle Eastern,mena.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
 EW|White|White Caribbean,White Caribbean,edn.white_west_indian,1.0,self_id,high,
 EW|White|Zimbabwean,Zimbabwean,edn.white_zwe,1.0,self_id,high,
 EW|White|Any other ethnic group,Any other ethnic group,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
@@ -378,8 +359,6 @@ EW|Other ethnic group|Arab,Arab,mena.arab_unspecified,1.0,self_id,medium,origin 
 EW|Other ethnic group|Armenian,Armenian,iac.armenian_people,1.0,self_id,high,
 EW|Other ethnic group|Asian British,Asian British,sas.unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 "EW|Other ethnic group|Bangladeshi, British Bangladeshi","Bangladeshi, British Bangladeshi",sas.bangladeshi_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
-EW|Other ethnic group|Black and Asian,Black and Asian,unk.black_unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
-EW|Other ethnic group|Black and Asian,Black and Asian,sas.unspecified,0.5,self_id,medium,named two-group mix split 50/50 (brief section 5)
 EW|Other ethnic group|Brazilian,Brazilian,mix.latino_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 EW|Other ethnic group|Bulgarian,Bulgarian,eeu.bulgarian,1.0,self_id,high,
 EW|Other ethnic group|Caribbean,Caribbean,afd.afro_caribbean,1.0,self_id,high,
@@ -554,3 +533,20 @@ NI|Black African,Black African,bnt.malawian_unspecified,0.00235545,self_id,low,"
 NI|Black Other,Black Other,unk.black_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
 NI|Mixed,Mixed,mix.mixed_gbr,1.0,self_id,high,
 NI|Other ethnicities,Other ethnicities,unk.other_unspecified,1.0,self_id,medium,origin or group not stated; unspecified leaf (rule 7)
+EW|Mixed or Multiple ethnic groups|Chinese and White,Chinese and White,mix.white_east_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_east_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|White and East Asian,White and East Asian,mix.white_east_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_east_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|White and South Asian,White and South Asian,mix.white_south_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_south_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|South Asian and European,South Asian and European,mix.white_south_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_south_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|Black and White (unspecified),Black and White (unspecified),mix.white_black,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_black; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|Black and European,Black and European,mix.white_black,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_black; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+"EW|Black, Black British, Black Welsh or Caribbean background|Black and European",Black and European,mix.white_black,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_black; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|European and Black African,European and Black African,mix.white_black_african_gbr,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_black_african_gbr; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|European and Black Caribbean,European and Black Caribbean,mix.white_black_caribbean_gbr,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_black_caribbean_gbr; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|Black and Asian,Black and Asian,mix.black_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.black_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+"EW|Asian, Asian British or Asian Welsh|Black and Asian",Black and Asian,mix.black_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.black_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Other ethnic group|Black and Asian,Black and Asian,mix.black_asian,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.black_asian; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|White and Arab,White and Arab,mix.white_mena,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_mena; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|White and North African or Middle Eastern,White and North African or Middle Eastern,mix.white_mena,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_mena; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|White|White and North African or Middle Eastern,White and North African or Middle Eastern,mix.white_mena,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_mena; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|European and North African or Middle Eastern,European and North African or Middle Eastern,mix.white_mena,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_mena; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"
+EW|Mixed or Multiple ethnic groups|Asian (unspecified) and European,Asian (unspecified) and European,mix.white_asian_gbr,1.0,self_id,high,"round 3 (D-046): written-in mix -> mix.white_asian_gbr; ONS Census 2021 TS022 Ethnic group (detailed), England and Wales (counts E&W)"

@@ -72,6 +72,10 @@ items listed here; do report anything that is still wrong in the data despite be
   Syrians in Turkey by province, Moroccan Amazigh by region, Kurds, Druze, Alawites, Yazidis,
   Assyrians, Kabyles, Nubians, Beja, Fur, Afro-Latin Americans, Hazaras in west Kabul, Azad
   Kashmir and Gilgit-Baltistan, Philippine, Thai and Myanmar regional groups.
+- Round 3: multiracial groups (US race combinations by tract, UK mixed write-ins and White and
+  Asian split by area, Canada, New Zealand); legend regrouping (one node per people: Tamil,
+  Bengali, German, Maya …); Russians and other expats abroad; European origins of White South
+  Americans; regional identities outside their home regions; city mixing in modelled countries.
 - Round 2: Han sub-groups by county; Bretons, Alsatians, Valencians, Canarians, Andalusians;
   Syrian Christians and Ismailis; Indonesia by census province; North Macedonia and Serbia by
   municipality; Rohingya camps; 21 country totals; Svalbard.
@@ -98,3 +102,14 @@ items listed here; do report anything that is still wrong in the data despite be
   Kenya a low-confidence community split.
 - Post-census migrants are added only where an official 2026 stock was found (Ukraine, Venezuela,
   Hong Kong origins everywhere; 13 other host–origin pairs).
+- Multiracial: the UK "White and Asian" split is modelled (couple rates by area, calibrated to an
+  England and Wales estimate); Scotland's split is modelled from England and Wales; New Zealand's
+  combinations are national only; Australia, Ireland and Singapore publish no usable combinations.
+  US Hispanic multiracial people stay with their Hispanic origin.
+- White South Americans' European origins are reconstructions from immigration statistics (no
+  census asks); within Argentina the White share is spread evenly across provinces.
+- Expat figures in the Gulf, Thailand, Bali and Mexico are often community or press estimates
+  (low confidence, conservative end); departures after the 2026 Iran war are not counted.
+- Bangkok's Isan migrants, Kampala, Luanda, Dar es Salaam, Yangon, Sana'a and Khartoum have no
+  citable city composition and keep the model's mix.
+

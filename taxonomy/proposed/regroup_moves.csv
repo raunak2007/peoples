@@ -1,0 +1,302 @@
+id,new_parent_id,new_name,reason
+nwe.german_people,nwe.germans,German (Germany and diaspora),Grouped under the new node nwe.germans (German).
+edn.pennsylvania_dutch,nwe.germans,,Grouped under the new node nwe.germans (German).
+nwe.mennonite,nwe.germans,,Grouped under the new node nwe.germans (German).
+edn.french_canadian,nwe.french_north_american,,"Grouped under the new node nwe.french_north_american (French Canadian, Acadian and Cajun)."
+edn.quebecois,nwe.french_north_american,,"Grouped under the new node nwe.french_north_american (French Canadian, Acadian and Cajun)."
+edn.acadian,nwe.french_north_american,,"Grouped under the new node nwe.french_north_american (French Canadian, Acadian and Cajun)."
+edn.cajun,nwe.french_north_american,,"Grouped under the new node nwe.french_north_american (French Canadian, Acadian and Cajun)."
+edn.franco_ontarian,nwe.french_north_american,,"Grouped under the new node nwe.french_north_american (French Canadian, Acadian and Cajun)."
+nwe.finnish,nwe.finns,Finnish (Finland and diaspora),Grouped under the new node nwe.finns (Finnish).
+nwe.kven,nwe.finns,,Grouped under the new node nwe.finns (Finnish).
+nwe.tornedalian,nwe.finns,,Grouped under the new node nwe.finns (Finnish).
+edn.branco_bra,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.argentine,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_mex,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_ven,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_col,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_chl,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_cub,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_ury,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_per,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_dom,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_cri,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.white_pri,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_pry,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_nic,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_slv,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_hispanic_us,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_hnd,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_gtm,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_bol,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+edn.blanco_ecu,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+seu.white_pan,seu.white_latin_american,,Grouped under the new node seu.white_latin_american (White Latin American).
+eeu.russian,eeu.russians,Russian (Russia and diaspora),Grouped under the new node eeu.russians (Russian).
+eeu.cossack,eeu.russians,,Grouped under the new node eeu.russians (Russian).
+eeu.pomor,eeu.russians,,Grouped under the new node eeu.russians (Russian).
+eeu.rusyn,eeu.rusyns,,Grouped under the new node eeu.rusyns (Rusyn and Lemko).
+eeu.lemko,eeu.rusyns,,Grouped under the new node eeu.rusyns (Rusyn and Lemko).
+eeu.komi,eeu.komi_peoples,Komi-Zyrian,"Plain 'Komi' read as the whole people once Komi-Permyak sits beside it; the leaf is the Zyrian Komi (alt names Komi-Zyrians, Izhma Komi)."
+eeu.komi_permyak,eeu.komi_peoples,,Grouped under the new node eeu.komi_peoples (Komi).
+eeu.bosniak,eeu.bosniaks,,Grouped under the new node eeu.bosniaks (Bosniak and Muslim (nationality)).
+eeu.muslim_nationality,eeu.bosniaks,,Grouped under the new node eeu.bosniaks (Bosniak and Muslim (nationality)).
+eeu.roma,eeu.romani_people,,Grouped under the new node eeu.romani_people (Romani).
+eeu.gitano,eeu.romani_people,,Grouped under the new node eeu.romani_people (Romani).
+eeu.sinti,eeu.romani_people,,Grouped under the new node eeu.romani_people (Romani).
+eeu.romanichal,eeu.romani_people,,Grouped under the new node eeu.romani_people (Romani).
+mena.syrian,mena.syrian_people,"Syrian, Sunni or not stated","What is left in the leaf once Alawites, Christians and Ismailis have their own leaves (its note 'Religion does not split the leaf' is now stale)."
+mena.syrian_alawite,mena.syrian_people,,Grouped under the new node mena.syrian_people (Syrian).
+mena.syrian_christian,mena.syrian_people,,Grouped under the new node mena.syrian_people (Syrian).
+mena.syrian_ismaili,mena.syrian_people,,Grouped under the new node mena.syrian_people (Syrian).
+iac.turkish,iac.turks,"Turkish (Turkey, Balkans and diaspora)",Grouped under the new node iac.turks (Turkish).
+iac.turkish_cypriot,iac.turks,,Grouped under the new node iac.turks (Turkish).
+iac.meskhetian_turk,iac.turks,,Grouped under the new node iac.turks (Turkish).
+iac.iraqi_turkmen,iac.iraqi_syrian_turkmen,,Grouped under the new node iac.iraqi_syrian_turkmen (Iraqi and Syrian Turkmen).
+iac.syrian_turkmen,iac.iraqi_syrian_turkmen,,Grouped under the new node iac.iraqi_syrian_turkmen (Iraqi and Syrian Turkmen).
+iac.lur,iac.lurs,"Lur, other than Bakhtiari",Grouped under the new node iac.lurs (Lur).
+iac.bakhtiari,iac.lurs,,Grouped under the new node iac.lurs (Lur).
+iac.circassian,iac.circassians,Circassian (diaspora and not split),Grouped under the new node iac.circassians (Circassian (Adyghe)).
+iac.kabardian,iac.circassians,,Grouped under the new node iac.circassians (Circassian (Adyghe)).
+iac.adyghe,iac.circassians,,Grouped under the new node iac.circassians (Circassian (Adyghe)).
+iac.cherkess,iac.circassians,,Grouped under the new node iac.circassians (Circassian (Adyghe)).
+iac.shapsug,iac.circassians,,Grouped under the new node iac.circassians (Circassian (Adyghe)).
+iac.karachay,iac.karachay_balkar,,Grouped under the new node iac.karachay_balkar (Karachay-Balkar).
+iac.balkar,iac.karachay_balkar,,Grouped under the new node iac.karachay_balkar (Karachay-Balkar).
+iac.chechen,iac.chechens,Chechen (Chechnya and diaspora),Grouped under the new node iac.chechens (Chechen).
+iac.kist,iac.chechens,,Grouped under the new node iac.chechens (Chechen).
+iac.georgian,iac.georgians,"Georgian, sub-group not stated",Grouped under the new node iac.georgians (Georgian).
+iac.mingrelian,iac.georgians,,Grouped under the new node iac.georgians (Georgian).
+iac.svan,iac.georgians,,Grouped under the new node iac.georgians (Georgian).
+sas.bengali,sas.bengalis,Bengali (Bengal and diaspora),Grouped under the new node sas.bengalis (Bengali).
+sas.sylheti,sas.bengalis,,Grouped under the new node sas.bengalis (Bengali).
+sas.chittagonian,sas.bengalis,,Grouped under the new node sas.bengalis (Bengali).
+sas.odia,sas.odias,Odia (Odisha and diaspora),Grouped under the new node sas.odias (Odia).
+sas.sambalpuri,sas.odias,,Grouped under the new node sas.odias (Odia).
+sas.rajasthani,sas.rajasthanis,"Rajasthani, dialect not stated",Grouped under the new node sas.rajasthanis (Rajasthani).
+sas.marwari,sas.rajasthanis,,Grouped under the new node sas.rajasthanis (Rajasthani).
+sas.mewari,sas.rajasthanis,,Grouped under the new node sas.rajasthanis (Rajasthani).
+sas.bagri,sas.rajasthanis,,Grouped under the new node sas.rajasthanis (Rajasthani).
+sas.harauti,sas.rajasthanis,,Grouped under the new node sas.rajasthanis (Rajasthani).
+sas.dhundhari,sas.rajasthanis,,Grouped under the new node sas.rajasthanis (Rajasthani).
+sas.nepali,sas.khas,,Grouped under the new node sas.khas (Nepali (Khas)).
+sas.doteli,sas.khas,,Grouped under the new node sas.khas (Nepali (Khas)).
+dsa.tamil,dsa.tamil_people,Tamil (India and diaspora),Grouped under the new node dsa.tamil_people (Tamil).
+dsa.sri_lankan_tamil,dsa.tamil_people,,Grouped under the new node dsa.tamil_people (Tamil).
+dsa.malaiyaha_tamil,dsa.tamil_people,,Grouped under the new node dsa.tamil_people (Tamil).
+sas.malbar,dsa.tamil_people,,"Malbars are Tamil-descended Réunionnais; moved from Indo-Aryan indentured diaspora to Tamil (other family, same South Asian top-level group; colour changes to the Dravidian family). Suggested in africa_notes.md."
+dsa.bhil,dsa.bhils,Bhil (Bhil proper),Grouped under the new node dsa.bhils (Bhil).
+dsa.bhilala,dsa.bhils,,Grouped under the new node dsa.bhils (Bhil).
+dsa.patelia,dsa.bhils,,Grouped under the new node dsa.bhils (Bhil).
+tbu.chin,tbu.chin_peoples,Chin (Myanmar and other),Grouped under the new node tbu.chin_peoples (Chin).
+tbu.bawm,tbu.chin_peoples,,Grouped under the new node tbu.chin_peoples (Chin).
+tbu.khumi,tbu.chin_peoples,,Grouped under the new node tbu.chin_peoples (Chin).
+tbu.rakhine,tbu.arakanese,,Grouped under the new node tbu.arakanese (Rakhine and Marma (Arakanese)).
+tbu.marma,tbu.arakanese,,Grouped under the new node tbu.arakanese (Rakhine and Marma (Arakanese)).
+msea.lao,msea.lao_isan,,Grouped under the new node msea.lao_isan (Lao and Isan).
+msea.isan,msea.lao_isan,,Grouped under the new node msea.lao_isan (Lao and Isan).
+aun.javanese,aun.javanese_people,Javanese (Java and diaspora),Leaf already holds Javanese Surinamese and other diaspora.
+aun.osing,aun.javanese_people,,Grouped under the new node aun.javanese_people (Javanese).
+aun.tengger,aun.javanese_people,,Grouped under the new node aun.javanese_people (Javanese).
+aun.bisaya,aun.visayan,"Bisaya, group not stated",Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.cebuano,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.hiligaynon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.waray,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.boholano,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.capiznon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.masbateno,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.karay_a,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.surigaonon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.romblomanon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.cuyonon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.davaweno,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.bantoanon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.aklanon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.butuanon,aun.visayan,,Grouped under the new node aun.visayan (Visayan (Bisaya)).
+aun.malay,aun.malay_people,"Malay (Malaysia, Indonesia and other)",Grouped under the new node aun.malay_people (Malay).
+aun.bangka,aun.malay_people,,Grouped under the new node aun.malay_people (Malay).
+aun.belitung,aun.malay_people,,Grouped under the new node aun.malay_people (Malay).
+aun.tamiang,aun.malay_people,,Grouped under the new node aun.malay_people (Malay).
+aun.batak_toba,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+aun.batak_unspecified,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+aun.mandailing,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+aun.karo,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+aun.simalungun,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+aun.angkola,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+aun.pakpak,aun.batak,,Grouped under the new node aun.batak (Batak peoples).
+waf.yoruba,waf.yoruba_people,"Yoruba (Nigeria, Benin and diaspora)",Grouped under the new node waf.yoruba_people (Yoruba).
+waf.ana_ife,waf.yoruba_people,,Grouped under the new node waf.yoruba_people (Yoruba).
+waf.ga,waf.ga_dangme,,Grouped under the new node waf.ga_dangme (Ga-Dangme).
+waf.dangme,waf.ga_dangme,,Grouped under the new node waf.ga_dangme (Ga-Dangme).
+waf.ewe,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.fon,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.adja,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.gun,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.ouatchi,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.mahi,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.aizo,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.mina,waf.gbe,,"Grouped under the new node waf.gbe (Gbe (Ewe, Fon, Adja and related))."
+waf.senufo,waf.senufo_people,"Senufo (Côte d'Ivoire, Mali, Burkina Faso)",Grouped under the new node waf.senufo_people (Senufo).
+waf.minyanka,waf.senufo_people,,Grouped under the new node waf.senufo_people (Senufo).
+waf.malinke,waf.malinke_people,,Grouped under the new node waf.malinke_people (Malinke (Maninka and Mandinka)).
+waf.mandinka,waf.malinke_people,,Grouped under the new node waf.malinke_people (Malinke (Maninka and Mandinka)).
+waf.koyaka,waf.malinke_people,,Grouped under the new node waf.malinke_people (Malinke (Maninka and Mandinka)).
+waf.fula,waf.haalpulaar,,Grouped under the new node waf.haalpulaar (Fula and Toucouleur).
+waf.toucouleur,waf.haalpulaar,,Grouped under the new node waf.haalpulaar (Fula and Toucouleur).
+afd.afro_colombian,waf.afro_colombian_people,"Afro-Colombian, not Raizal or Palenquero",Grouped under the new node waf.afro_colombian_people (Afro-Colombian).
+afd.raizal,waf.afro_colombian_people,,Grouped under the new node waf.afro_colombian_people (Afro-Colombian).
+afd.palenquero,waf.afro_colombian_people,,Grouped under the new node waf.afro_colombian_people (Afro-Colombian).
+afd.maroon_unspecified,waf.maroon,"Maroon, nation not stated",Grouped under the new node waf.maroon (Maroon (Suriname and French Guiana)).
+afd.ndyuka,waf.maroon,,Grouped under the new node waf.maroon (Maroon (Suriname and French Guiana)).
+afd.saamaka,waf.maroon,,Grouped under the new node waf.maroon (Maroon (Suriname and French Guiana)).
+afd.aluku,waf.maroon,,Grouped under the new node waf.maroon (Maroon (Suriname and French Guiana)).
+afd.matawai,waf.maroon,,Grouped under the new node waf.maroon (Maroon (Suriname and French Guiana)).
+afd.paamaka,waf.maroon,,Grouped under the new node waf.maroon (Maroon (Suriname and French Guiana)).
+bnt.banyarwanda,bnt.kinyarwanda,Banyarwanda (Rwanda and neighbours),Grouped under the new node bnt.kinyarwanda (Banyarwanda).
+bnt.bafumbira,bnt.kinyarwanda,,Grouped under the new node bnt.kinyarwanda (Banyarwanda).
+bnt.banyamulenge,bnt.kinyarwanda,,Grouped under the new node bnt.kinyarwanda (Banyarwanda).
+bnt.nande,bnt.nande_konzo,,Grouped under the new node bnt.nande_konzo (Nande and Konzo).
+bnt.bakonjo,bnt.nande_konzo,,Grouped under the new node bnt.nande_konzo (Nande and Konzo).
+bnt.chewa,bnt.chewa_nyanja,,Grouped under the new node bnt.chewa_nyanja (Chewa and Nyanja).
+bnt.nyanja,bnt.chewa_nyanja,,Grouped under the new node bnt.chewa_nyanja (Chewa and Nyanja).
+bnt.manganja,bnt.chewa_nyanja,,Grouped under the new node bnt.chewa_nyanja (Chewa and Nyanja).
+bnt.nyakyusa,bnt.nyakyusa_ngonde,,Grouped under the new node bnt.nyakyusa_ngonde (Nyakyusa-Ngonde).
+bnt.ngonde,bnt.nyakyusa_ngonde,,Grouped under the new node bnt.nyakyusa_ngonde (Nyakyusa-Ngonde).
+bnt.mambwe,bnt.mambwe_lungu,,Grouped under the new node bnt.mambwe_lungu (Mambwe-Lungu).
+bnt.lungu,bnt.mambwe_lungu,,Grouped under the new node bnt.mambwe_lungu (Mambwe-Lungu).
+bnt.kongo,bnt.kongo_people,Kongo (Bakongo),Grouped under the new node bnt.kongo_people (Kongo).
+bnt.yombe,bnt.kongo_people,,Grouped under the new node bnt.kongo_people (Kongo).
+bnt.vili,bnt.kongo_people,,Grouped under the new node bnt.kongo_people (Kongo).
+bnt.beembe,bnt.kongo_people,,Grouped under the new node bnt.kongo_people (Kongo).
+bnt.fang,bnt.beti_pahuin,,"Grouped under the new node bnt.beti_pahuin (Beti-Pahuin (Fang, Beti, Bulu))."
+bnt.beti,bnt.beti_pahuin,,"Grouped under the new node bnt.beti_pahuin (Beti-Pahuin (Fang, Beti, Bulu))."
+bnt.bulu,bnt.beti_pahuin,,"Grouped under the new node bnt.beti_pahuin (Beti-Pahuin (Fang, Beti, Bulu))."
+bnt.luba_kasai,bnt.luba,,Grouped under the new node bnt.luba (Luba).
+bnt.luba_katanga,bnt.luba,,Grouped under the new node bnt.luba (Luba).
+bnt.lulua,bnt.luba,,Grouped under the new node bnt.luba (Luba).
+bnt.tetela,bnt.tetela_kusu,,Grouped under the new node bnt.tetela_kusu (Tetela-Kusu).
+bnt.kusu,bnt.tetela_kusu,,Grouped under the new node bnt.tetela_kusu (Tetela-Kusu).
+bnt.ovambo,bnt.ovambo_people,"Ovambo, community not stated",Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.kwanyama,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.ndonga,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.kwambi,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.mbalantu,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.ngandjera,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.mbadja,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.kwaluudhi,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.kolonkadhi,bnt.ovambo_people,,Grouped under the new node bnt.ovambo_people (Ovambo).
+bnt.kavango,bnt.kavango_people,"Kavango, community not stated",Grouped under the new node bnt.kavango_people (Kavango).
+bnt.kwangali,bnt.kavango_people,,Grouped under the new node bnt.kavango_people (Kavango).
+bnt.gciriku,bnt.kavango_people,,Grouped under the new node bnt.kavango_people (Kavango).
+bnt.mbukushu,bnt.kavango_people,,Grouped under the new node bnt.kavango_people (Kavango).
+bnt.herero,bnt.herero_people,Herero (Ovaherero and Mbanderu),Grouped under the new node bnt.herero_people (Herero).
+bnt.himba,bnt.herero_people,,Grouped under the new node bnt.herero_people (Herero).
+bnt.kuvale,bnt.herero_people,,Grouped under the new node bnt.herero_people (Herero).
+nsa.lugbara,nsa.lugbara_aringa,,Grouped under the new node nsa.lugbara_aringa (Lugbara and Aringa).
+nsa.aringa,nsa.lugbara_aringa,,Grouped under the new node nsa.lugbara_aringa (Lugbara and Aringa).
+nsa.lendu,nsa.lendu_ngiti,,Grouped under the new node nsa.lendu_ngiti (Lendu and Ngiti).
+nsa.ngiti,nsa.lendu_ngiti,,Grouped under the new node nsa.lendu_ngiti (Lendu and Ngiti).
+nsa.meen,nsa.meen_bodi,,Grouped under the new node nsa.meen_bodi (Me'en and Bodi).
+nsa.bodi,nsa.meen_bodi,,Grouped under the new node nsa.meen_bodi (Me'en and Bodi).
+nsa.maasai,nsa.maa,,Grouped under the new node nsa.maa (Maa-speaking (Maasai and related)).
+nsa.samburu,nsa.maa,,Grouped under the new node nsa.maa (Maa-speaking (Maasai and related)).
+nsa.arusha,nsa.maa,,Grouped under the new node nsa.maa (Maa-speaking (Maasai and related)).
+nsa.ilchamus,nsa.maa,,Grouped under the new node nsa.maa (Maa-speaking (Maasai and related)).
+horn.tigrayan,horn.tigrinya_speaking,Tigrayan (Ethiopia),Grouped under the new node horn.tigrinya_speaking (Tigrayan and Tigrinya).
+horn.tigrinya,horn.tigrinya_speaking,Tigrinya (Eritrea),Grouped under the new node horn.tigrinya_speaking (Tigrayan and Tigrinya).
+ind.yucatec_maya,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.kiche,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.qeqchi,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.kaqchikel,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.mam,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.tseltal,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.tsotsil,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.teenek,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.chol,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.qanjobal,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.chontal_tabasco,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.achi,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.maya_unspecified,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.ixil,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.tzutujil,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.poqomchi,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.tojolabal,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.chorti,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.chuj,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.akateko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.poqomam,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.jakalteko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.chalchiteko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.mopan,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.sakapulteko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.awakateko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.tektiteko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.uspanteko,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.lacandon,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.sipakapense,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.itza,ind.maya,,Grouped under the new node ind.maya (Maya).
+ind.nahua,ind.nahua_peoples,Nahua (Mexico),Grouped under the new node ind.nahua_peoples (Nahua).
+ind.pipil,ind.nahua_peoples,,Grouped under the new node ind.nahua_peoples (Nahua).
+ind.nicarao,ind.nahua_peoples,,Grouped under the new node ind.nahua_peoples (Nahua).
+ind.tepehuano_sur,ind.tepehuan,O'dam (Southern Tepehuán),Grouped under the new node ind.tepehuan (Tepehuán).
+ind.tepehuano_norte,ind.tepehuan,O'dami (Northern Tepehuán),Grouped under the new node ind.tepehuan (Tepehuán).
+ind.embera,ind.embera_people,"Emberá, other and not split",Grouped under the new node ind.embera_people (Emberá).
+ind.embera_chami,ind.embera_people,,Grouped under the new node ind.embera_people (Emberá).
+ind.ojibwe,ind.anishinaabe,,Grouped under the new node ind.anishinaabe (Anishinaabe).
+ind.saulteaux,ind.anishinaabe,,Grouped under the new node ind.anishinaabe (Anishinaabe).
+ind.oji_cree,ind.anishinaabe,,Grouped under the new node ind.anishinaabe (Anishinaabe).
+ind.algonquin,ind.anishinaabe,,Grouped under the new node ind.anishinaabe (Anishinaabe).
+ind.potawatomi,ind.anishinaabe,,Grouped under the new node ind.anishinaabe (Anishinaabe).
+ind.odawa,ind.anishinaabe,,Grouped under the new node ind.anishinaabe (Anishinaabe).
+ind.pima,ind.oodham,,Grouped under the new node ind.oodham (O'odham).
+ind.tohono_oodham,ind.oodham,,Grouped under the new node ind.oodham (O'odham).
+ind.pueblo,ind.pueblo_peoples,"Pueblo, other than Hopi",Grouped under the new node ind.pueblo_peoples (Pueblo).
+ind.hopi,ind.pueblo_peoples,,Grouped under the new node ind.pueblo_peoples (Pueblo).
+ind.inuit,ind.inuit_people,Inuit (Canada and Greenland),Grouped under the new node ind.inuit_people (Inuit).
+ind.inupiat,ind.inuit_people,,Grouped under the new node ind.inuit_people (Inuit).
+mix.demi,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.mixed_ncl,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.part_european_fji,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.part_i_kiribati,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.part_tongan,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.pitcairn_norfolk,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.part_cook_islands_maori,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.tuvaluan_i_kiribati,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.part_tokelauan,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.part_niuean,mix.pacific,,Grouped under the new node mix.pacific (Pacific mixed communities).
+mix.mixed_tto,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+mix.mixed_jam,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+mix.mixed_guy,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+mix.mixed_sur,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+mix.dougla,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+mix.mixed_caribbean,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+mix.caymanian,mix.caribbean,,Grouped under the new node mix.caribbean (Caribbean mixed).
+aun.ogan,aun.malayic,,"Malayic-speaking South Sumatran group (alt names 'Ogan Malay'); Palembang, Kerinci and Minangkabau are already under Malayic, not Sumatran."
+aun.rawas,aun.malayic,,Malayic (alt name 'Rawas Malay'); same reason as Ogan.
+aun.enim,aun.malayic,,Malayic (alt name 'Enim Malay'); same reason as Ogan.
+aun.lembak,aun.malayic,,Malayic (alt name 'Lembak Malay'); same reason as Ogan.
+aun.serawai,aun.malayic,,"Malayic highland group (Serawai, Pasemah, Semendo); its own note calls it Malayic."
+aun.pacific_islander_unspecified,aun.polynesian,,"CROSS-MACRO (flagged): sat under Austronesian 'not further specified', i.e. in the Southeast Asian top-level group. Its note says most are Polynesian or Micronesian; Polynesian keeps the Austronesian colour and puts it under Pacific."
+afd.other,waf.nfs,,"Residual for all Afro-descendant groups of the Americas, not only African Americans; it came from the old afd 'not further specified' L2 (D-031)."
+afd.unspecified,waf.nfs,,"Rule 7 residual of the old afd family; belongs at the 'not further specified' level, not inside African American and Black Canadian."
+ind.quechua,ind.kichwa,"Quechua (Peru, Bolivia and other)","Ecuador's Kichwa are Quechua; Kichwa is already an L3 with L4 pueblos, so Quechua joins it (a new parent above Kichwa would need a fifth level)."
+ind.inga,ind.kichwa,,Quechua-speaking (Inga Kichwa) people of Colombia.
+ind.kichwa,,Quechua and Kichwa,Now holds Quechua and Inga as well as Ecuador's Kichwa pueblos.
+dsa.adivasi_other,,Bhil and other Adivasi,L2 had the same name as its leaf 'Other Adivasi'.
+dsa.munda,,Munda-speaking peoples,L2 had the same name as its leaf 'Munda' (the Munda people).
+horn.cushitic_other,,"Sidama, Beja and other Cushitic",L2 named 'Other Cushitic' read like a leaf and sat beside its own leaf 'Other Cushitic peoples'.
+seu.greek_people,,Greek (Greece and diaspora),Leaf had the same name as its parent 'Greek' (which also holds Greek Cypriot and Pontic Greek).
+seu.albanian_people,,"Albanian (Albania, Kosovo and diaspora)",Leaf had the same name as its parent 'Albanian'.
+eeu.hungarian_people,,Hungarian (Hungary and diaspora),Leaf had the same name as its parent 'Hungarian' (which also holds Csángó).
+iac.armenian_people,,Armenian (Armenia and diaspora),Leaf had the same name as its parent 'Armenian' (which also holds Hemshin).
+horn.oromo_people,,Oromo (Ethiopia and other),"Leaf had the same name as its parent 'Oromo' (which also holds Borana, Gabra, Orma …)."
+mena.egyptian.unspecified,,Egyptian (Muslim or not stated),Leaf had the same name as its parent 'Egyptian' (which also holds Copt and Egyptian Bedouin).
+unk.no_response,,No response,Leaf had the same name as its parent 'Not stated'.
+dsa.majhi,,Majhi (Nepal and Bihar),"Sibling of 'Majhi (central India)', a different people."
+aun.maori,,Māori (New Zealand),Sibling of 'Cook Islands Māori'.
+eas.han.huizhou,,Huizhou,"'(Hui Chinese)' invites confusion with the Hui people (eas.hui), which the leaf's own note wants to avoid."
+eas.han.wu,,Wu (other than Shanghainese),Shanghainese (Shanghai Municipality) is a Wu sibling; the name says the two do not overlap. A Wu parent would need a fifth level.
+waf.bassa,,Bassa (Liberia),Three different peoples named Bassa/Basa/Basaa in the African legend.
+waf.basa_ng,,Basa (Nigeria),Three different peoples named Bassa/Basa/Basaa in the African legend.
+bnt.basaa,,Basaa (Cameroon),Three different peoples named Bassa/Basa/Basaa in the African legend.
+mix.mestizo_mex,,Mestizo (Mexico),"Siblings are all 'Mestizo (<country>)'; 'Mexican (mostly mestizo)' read as a nationality (owner rule: ancestry, not nationality). 'Mestizo (Mexico)' is already an alt name."
+nwe.white_nir,,White Northern Irish (identity not split),"'White, Northern Ireland' read as a census category; the leaf is Northern Ireland's single White category (Irish, British and Ulster Scots not split)."

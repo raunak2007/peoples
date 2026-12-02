@@ -36,8 +36,13 @@
 - id: indigenous_american
   name: Indigenous American
   members: [ind]
+- id: latam_mixed
+  name: Latin American mestizo and mixed
+  members: []
+  extra: [mix.latin_america]
+  # Owner (round 3): Latin American mestizo/pardo identities are a separate thing from other mixes.
 - id: mixed
-  name: Mestizo and mixed
+  name: Multiracial and other mixed
   members: [mix]
 - id: unknown
   name: Unknown or not stated

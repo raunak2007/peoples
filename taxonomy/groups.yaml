@@ -259,6 +259,34 @@
     glottolog: null
     epr: null
   notes: ''
+- id: mix.caribbean
+  gid: 272
+  name: Caribbean mixed
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): New L2. Mixed people of the non-Hispanic Caribbean (Dougla, Caymanian, per-country ''Mixed'')
+    sat in ''not further specified''; kept apart from Latin American mestizo/pardo (owner rule).'
+- id: mix.pacific
+  gid: 271
+  name: Pacific mixed communities
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): New L2. Part-Islander and other named mixed Pacific communities sat in ''not further specified'';
+    their own notes say ''pending an L2 for mixed Pacific peoples''.'
 - id: unk
   gid: 23
   name: Unknown or not stated
@@ -298,6 +326,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: French, Walloon, Romand, Monegasque.'
+- id: nwe.french_north_american
+  gid: 3445
+  name: French Canadian, Acadian and Cajun
+  level: 3
+  parent: nwe.french
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): French Canadian, Québécois and Franco-Ontarian are one people under three census labels; Acadians
+    and their Louisiana descendants (Cajuns) are the other French North American people.'
 - id: nwe.german
   gid: 103
   name: German-speaking
@@ -311,6 +353,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: German, Austrian, Swiss German, Luxembourgish, Liechtensteiner.'
+- id: nwe.germans
+  gid: 3444
+  name: German
+  level: 3
+  parent: nwe.german
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Germans of Germany and the German-descended communities counted apart from them (Pennsylvania
+    Dutch, Low German Mennonites) share one node.'
 - id: nwe.dutch
   gid: 104
   name: Dutch, Flemish and Frisian
@@ -351,6 +407,19 @@
     epr: null
   notes: 'Examples: Finnish, Estonian, Karelian, Kven, Veps, Võro, Livonian. CONTESTED: Estonians placed with Finns; the alternative
     is eeu.baltic with Latvians and Lithuanians.'
+- id: nwe.finns
+  gid: 3446
+  name: Finnish
+  level: 3
+  parent: nwe.finnic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Finns of Finland and the Finnish-descended minorities of Norway (Kvens) and Sweden (Tornedalians).'
 - id: nwe.sami
   gid: 107
   name: Sámi
@@ -378,6 +447,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Spanish, Portuguese, Catalan, Galician, Andorran, Gibraltarian.'
+- id: seu.white_latin_american
+  gid: 3447
+  name: White Latin American
+  level: 3
+  parent: seu.iberian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The 21 ''White <nationality>'' leaves (owner rule D-041: under Iberian, labelled by nationality)
+    get one node so Iberian is not a list of 31 mixed with Spain''s and Portugal''s own peoples.'
 - id: seu.basque
   gid: 109
   name: Basque
@@ -443,6 +526,32 @@
     glottolog: null
     epr: null
   notes: 'Examples: Russian, Ukrainian, Belarusian, Rusyn.'
+- id: eeu.rusyns
+  gid: 3449
+  name: Rusyn and Lemko
+  level: 3
+  parent: eeu.east_slavic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Lemkos are the Rusyn people of the Polish side of the Carpathians, counted separately in Poland.'
+- id: eeu.russians
+  gid: 3448
+  name: Russian
+  level: 3
+  parent: eeu.east_slavic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Cossacks and Pomors are sub-ethnic groups of Russians in Russia''s census.'
 - id: eeu.west_slavic
   gid: 114
   name: West Slavic
@@ -470,6 +579,20 @@
     epr: null
   notes: 'Examples: Serb, Croat, Bosniak, Montenegrin, Slovene, Macedonian, Bulgarian, Pomak. Rival labels kept as separate
     leaves under one L2 (brief section 5).'
+- id: eeu.bosniaks
+  gid: 3451
+  name: Bosniak and Muslim (nationality)
+  level: 3
+  parent: eeu.south_slavic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): ''Muslim (nationality)'' is the older Yugoslav label still chosen by many Bosniaks in Serbia
+    and Montenegro (its alt names say ''Bosniak/Muslims (part)'').'
 - id: eeu.baltic
   gid: 116
   name: Baltic
@@ -522,6 +645,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Mordvin (Erzya, Moksha), Mari, Udmurt, Komi.'
+- id: eeu.komi_peoples
+  gid: 3450
+  name: Komi
+  level: 3
+  parent: eeu.volga_uralic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Komi-Zyrians and Komi-Permyaks are the two Komi peoples, split by Russia''s census.'
 - id: eeu.romani
   gid: 120
   name: Romani, Dom and Lom peoples
@@ -538,6 +674,20 @@
     epr: null
   notes: 'Examples: Roma, Sinti, Kale, Romanichal; Dom and Lom. CONTESTED: Dom (Middle East) and Lom (Caucasus) share Romani
     descent but live outside Europe.'
+- id: eeu.romani_people
+  gid: 3452
+  name: Romani
+  level: 3
+  parent: eeu.romani
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Roma, Gitanos (Iberian Kale), Sinti and Romanichal are sub-groups of one Romani people; Dom,
+    Lom, Ashkali and Balkan Egyptians stay beside them in the L2.'
 - id: mena.arab_mashriq
   gid: 125
   name: Levantine and Iraqi Arab
@@ -551,6 +701,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Syrian, Lebanese, Palestinian, Jordanian, Iraqi Arab, Druze.'
+- id: mena.syrian_people
+  gid: 3453
+  name: Syrian
+  level: 3
+  parent: mena.arab_mashriq
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Syria''s Alawite, Christian and Ismaili leaves were split out of ''Syrian'' and sat as siblings;
+    grouped like the existing Lebanese node.'
 - id: mena.arab_peninsula
   gid: 126
   name: Arabian Peninsula Arab
@@ -646,6 +810,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Persian, Tajik, Lur, Bakhtiari, Gilaki, Mazandarani, Talysh, Aimaq.'
+- id: iac.lurs
+  gid: 3456
+  name: Lur
+  level: 3
+  parent: iac.persian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Bakhtiari are a Lur people (the Great Lur confederation).'
 - id: iac.kurdish
   gid: 133
   name: Kurdish and related
@@ -685,6 +862,33 @@
     glottolog: null
     epr: null
   notes: 'Examples: Turkish, Azerbaijani, Qashqai, Gagauz. CONTESTED (brief): Anatolian Turks, Azeris. Also CONTESTED: Gagauz.'
+- id: iac.iraqi_syrian_turkmen
+  gid: 3455
+  name: Iraqi and Syrian Turkmen
+  level: 3
+  parent: iac.oghuz
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Oghuz Turkmen of Iraq and Syria are one people split by a border (distinct from tms.turkmen
+    of Turkmenistan).'
+- id: iac.turks
+  gid: 3454
+  name: Turkish
+  level: 3
+  parent: iac.oghuz
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Turks of Turkey, Cyprus and Meskheti (Ahiska) are one people split by country.'
 - id: iac.armenian
   gid: 136
   name: Armenian
@@ -711,6 +915,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Georgian, Mingrelian, Svan, Laz.'
+- id: iac.georgians
+  gid: 3460
+  name: Georgian
+  level: 3
+  parent: iac.kartvelian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Mingrelians and Svans are Georgian sub-groups (most report Georgian in Georgia''s census);
+    Laz stay beside them.'
 - id: iac.north_caucasian
   gid: 138
   name: North Caucasian
@@ -725,6 +943,46 @@
     epr: null
   notes: 'Examples: Chechen, Ingush, Avar, Dargin, Lezgin, Lak, Kabardian, Circassian, Abkhaz, Ossetian, Karachay, Balkar,
     Kumyk. CONTESTED: Ossetian (Iranian language) and Karachay, Balkar, Kumyk (Turkic) placed here by homeland.'
+- id: iac.chechens
+  gid: 3459
+  name: Chechen
+  level: 3
+  parent: iac.north_caucasian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Kists of Georgia''s Pankisi valley are Chechens counted by Georgia''s census.'
+- id: iac.karachay_balkar
+  gid: 3458
+  name: Karachay-Balkar
+  level: 3
+  parent: iac.north_caucasian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): One Turkic people with one language, split by republic in Russia''s census.'
+- id: iac.circassians
+  gid: 3457
+  name: Circassian (Adyghe)
+  level: 3
+  parent: iac.north_caucasian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Kabardians, Adyghe, Cherkess and Shapsugs are Circassians split by Russia''s census by republic;
+    the Circassian leaf holds the diaspora.'
 - id: tms.central_asian_turkic
   gid: 139
   name: Central Asian Turkic
@@ -819,6 +1077,20 @@
     epr: null
   notes: 'Examples: Hindi-belt groups by detailed mother tongue: Awadhi, Bhojpuri, Bundeli, Chhattisgarhi, Haryanvi, Rajasthani,
     Magahi, Maithili; Urdu-speaking / Muhajir.'
+- id: sas.rajasthanis
+  gid: 3463
+  name: Rajasthani
+  level: 3
+  parent: sas.central
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Marwari, Mewari, Bagri, Harauti and Dhundhari are the regional Rajasthani groups of Rajasthan,
+    split by mother tongue.'
 - id: sas.northwest
   gid: 146
   name: Punjab and Sindh
@@ -871,6 +1143,32 @@
     glottolog: null
     epr: null
   notes: 'Examples: Bengali, Assamese, Odia, Sylheti, Chittagonian, Rohingya.'
+- id: sas.odias
+  gid: 3462
+  name: Odia
+  level: 3
+  parent: sas.eastern
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Sambalpuri (Kosli) speakers of western Odisha are counted under Odia by India''s census.'
+- id: sas.bengalis
+  gid: 3461
+  name: Bengali
+  level: 3
+  parent: sas.eastern
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Sylhetis and Chittagonians are regional Bengali sub-groups counted by dialect.'
 - id: sas.pahari
   gid: 150
   name: Nepali and Pahari
@@ -884,6 +1182,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Nepali (Khas), Garhwali, Kumaoni, Himachali.'
+- id: sas.khas
+  gid: 3464
+  name: Nepali (Khas)
+  level: 3
+  parent: sas.pahari
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Doteli speakers of far-western Nepal are Khas people counted by mother tongue.'
 - id: sas.insular
   gid: 151
   name: Sinhalese and Dhivehi
@@ -924,6 +1235,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Tamil, Telugu, Kannadiga, Malayali, Tulu, Kodava.'
+- id: dsa.tamil_people
+  gid: 3465
+  name: Tamil
+  level: 3
+  parent: dsa.dravidian
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Owner request: Tamils of India, Sri Lanka''s two Tamil communities and Réunion''s Malbars
+    share one node.'
 - id: dsa.dravidian_adivasi
   gid: 154
   name: Dravidian-speaking Adivasi
@@ -940,11 +1265,12 @@
   notes: 'Examples: Gond, Oraon (Kurukh), Khond, Koya, Toda, Irula.'
 - id: dsa.munda
   gid: 155
-  name: Munda
+  name: Munda-speaking peoples
   level: 2
   parent: dsa
   endonym: null
-  alt_names: []
+  alt_names:
+  - Munda
   tags:
   - indigenous
   external:
@@ -954,11 +1280,12 @@
   notes: 'Examples: Santhal, Munda, Ho, Kharia, Bhumij, Savara, Korku. CONTESTED (brief): Munda peoples.'
 - id: dsa.adivasi_other
   gid: 156
-  name: Other Adivasi
+  name: Bhil and other Adivasi
   level: 2
   parent: dsa
   endonym: null
-  alt_names: []
+  alt_names:
+  - Other Adivasi
   tags:
   - indigenous
   external:
@@ -967,6 +1294,19 @@
     epr: null
   notes: 'Examples: Bhil, Bhilala, Kol, Warli, Gamit, Tharu; Andamanese. CONTESTED: Indo-Aryan-speaking Adivasi (Bhil etc.)
     placed here by descent rather than with sas; Andamanese peoples placed here by homeland.'
+- id: dsa.bhils
+  gid: 3466
+  name: Bhil
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Bhilala and Patelia are Bhil sub-tribes listed separately as Scheduled Tribes.'
 - id: tbu.tibetic
   gid: 157
   name: Tibetic
@@ -1006,6 +1346,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Burman (Bamar), Rakhine / Marma, Achang. CONTESTED (brief): Burmans.'
+- id: tbu.arakanese
+  gid: 3468
+  name: Rakhine and Marma (Arakanese)
+  level: 3
+  parent: tbu.burmish
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Marma are Arakanese-descended people of Bangladesh and Tripura, counted apart from Myanmar''s
+    Rakhine.'
 - id: tbu.lolo
   gid: 160
   name: Loloish and Yunnan
@@ -1045,6 +1399,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Mizo, Kuki, Chin, Zomi, Naga groups, Meitei.'
+- id: tbu.chin_peoples
+  gid: 3467
+  name: Chin
+  level: 3
+  parent: tbu.kuki_chin_naga
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Bawm and Khumi are Chin peoples of the Chittagong Hill Tracts (alt names ''Bawm Chin'', ''Khumi
+    Chin'').'
 - id: tbu.sal
   gid: 163
   name: Bodo-Garo and Jingpho
@@ -1152,6 +1520,20 @@
     epr: null
   notes: 'Examples: Thai, Isan, Lao, Shan, Zhuang, Dai, Bouyei, Dong, Li, Tày, Nùng. CONTESTED (brief): Zhuang and other Tai
     peoples of China.'
+- id: msea.lao_isan
+  gid: 3469
+  name: Lao and Isan
+  level: 3
+  parent: msea.tai
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Isan are Lao-speaking people of Lao descent in Thailand; both keep their own leaves (Isan
+    self-identify as Thai Isan), but share a parent by ancestry.'
 - id: msea.hmong_mien
   gid: 171
   name: Hmong-Mien
@@ -1193,6 +1575,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Tagalog, Cebuano, Ilocano, Hiligaynon, Bikol, Waray, Kapampangan, Pangasinan.'
+- id: aun.visayan
+  gid: 3471
+  name: Visayan (Bisaya)
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The census answer ''Bisaya/Binisaya'' overlaps Cebuano, Boholano and the other Visayan peoples
+    (R17); all Visayan-language peoples share one node.'
 - id: aun.moro
   gid: 174
   name: Bangsamoro
@@ -1235,6 +1631,19 @@
     epr: null
   notes: 'Examples: Malay, Minangkabau, Banjar, Betawi, Palembang, Orang Asli. CONTESTED: Malaysia counts Orang Asli as one
     category spanning Negrito, Senoi and Proto-Malay peoples.'
+- id: aun.malay_people
+  gid: 3472
+  name: Malay
+  level: 3
+  parent: aun.malayic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Bangka, Belitung and Tamiang Malays are regional Malay groups the census names separately.'
 - id: aun.java_bali
   gid: 177
   name: Javanese, Sundanese and Balinese
@@ -1248,6 +1657,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Javanese, Sundanese, Madurese, Balinese, Sasak.'
+- id: aun.javanese_people
+  gid: 3470
+  name: Javanese
+  level: 3
+  parent: aun.java_bali
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Osing and Tengger are Javanese sub-groups counted by Indonesia''s census.'
 - id: aun.sumatra
   gid: 178
   name: Sumatran
@@ -1261,6 +1683,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Batak, Acehnese, Nias, Lampung, Rejang, Mentawai.'
+- id: aun.batak
+  gid: 3473
+  name: Batak peoples
+  level: 3
+  parent: aun.sumatra
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): ''Batak, unspecified'' and the Batak sub-groups were siblings; BPS groups all seven as Batak.
+    Karo and Mandailing keep their own leaves (many reject the Batak label), hence ''Batak peoples''.'
 - id: aun.borneo
   gid: 179
   name: Bornean
@@ -1420,6 +1856,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Wolof, Serer, Fula (Fulani, Peul, Toucouleur), Jola, Temne, Balanta. CONTESTED (brief): Fulani.'
+- id: waf.haalpulaar
+  gid: 3479
+  name: Fula and Toucouleur
+  level: 3
+  parent: waf.atlantic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Toucouleur (Haalpulaar''en of Futa Toro) speak Pulaar and are reported with the Fula where
+    a source does not separate them.'
 - id: waf.mande
   gid: 191
   name: Mande
@@ -1433,6 +1883,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Bambara, Mandinka, Malinke, Soninke, Dyula, Mende, Kpelle, Susu, Dan.'
+- id: waf.malinke_people
+  gid: 3478
+  name: Malinke (Maninka and Mandinka)
+  level: 3
+  parent: waf.mande
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Maninka/Malinke and Mandinka are one ethnonym (both also ''Mandingo''), split by country;
+    the Koyaka are an Ivorian Malinke group.'
 - id: waf.gur
   gid: 192
   name: Gur (Voltaic)
@@ -1446,6 +1910,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Mossi, Dagomba, Gurunsi, Senufo, Lobi, Bariba, Dagara, Konkomba.'
+- id: waf.senufo_people
+  gid: 3477
+  name: Senufo
+  level: 3
+  parent: waf.gur
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Minyanka (Mamara Senufo) are a Senufo people; Mali sources often report ''Sénoufo/Minianka''
+    together.'
 - id: waf.kwa
   gid: 193
   name: Kwa and Kru
@@ -1459,6 +1937,33 @@
     glottolog: null
     epr: null
   notes: 'Examples: Akan, Ewe, Fon, Ga-Adangbe, Baoulé, Anyi, Gun, Kru, Bété.'
+- id: waf.gbe
+  gid: 3476
+  name: Gbe (Ewe, Fon, Adja and related)
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Ewe, Ouatchi, Mina, Adja, Fon, Gun, Mahi and Aizo are the Gbe peoples (Benin''s ''Fon et apparentés''
+    and ''Adja et apparentés''; Ouatchi are an Ewe sub-group); grouped like Akan.'
+- id: waf.ga_dangme
+  gid: 3475
+  name: Ga-Dangme
+  level: 3
+  parent: waf.kwa
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Ghana''s census group Ga-Dangme, split into its two peoples.'
 - id: waf.lower_niger
   gid: 194
   name: Lower Niger and Cross River
@@ -1472,6 +1977,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Yoruba, Igbo, Edo, Ijaw, Ibibio, Efik, Urhobo, Igala, Idoma, Nupe, Ebira.'
+- id: waf.yoruba_people
+  gid: 3474
+  name: Yoruba
+  level: 3
+  parent: waf.lower_niger
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Ana-Ifè of Togo are Yoruba (Yoruboid) counted apart from Nago/Yoruba by Togo''s census.'
 - id: waf.middle_belt
   gid: 195
   name: Nigerian Middle Belt and Plateau
@@ -1539,6 +2057,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Fang, Beti, Duala, Bassa, Myene, Punu.'
+- id: bnt.beti_pahuin
+  gid: 3488
+  name: Beti-Pahuin (Fang, Beti, Bulu)
+  level: 3
+  parent: bnt.northwest
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Fang (Gabon, Equatorial Guinea), Beti and Bulu (Cameroon) are the Beti-Pahuin people split
+    by country.'
 - id: bnt.grassfields
   gid: 200
   name: Grassfields
@@ -1566,6 +2098,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Kongo, Mbundu, Ovimbundu, Yaka, Teke.'
+- id: bnt.kongo_people
+  gid: 3487
+  name: Kongo
+  level: 3
+  parent: bnt.kongo_mbundu
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Yombe, Vili and Beembe are Kongo (Bakongo) sub-groups counted separately.'
 - id: bnt.congo_basin
   gid: 202
   name: Congo basin
@@ -1579,6 +2124,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Mongo, Ngombe, Tetela, Lokele.'
+- id: bnt.tetela_kusu
+  gid: 3490
+  name: Tetela-Kusu
+  level: 3
+  parent: bnt.congo_basin
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): EPR and most sources treat Tetela and Kusu as one people (''Tetela-Kusu'').'
 - id: bnt.luba_lunda
   gid: 203
   name: Luba, Lunda and Bemba
@@ -1592,6 +2150,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Luba, Lunda, Chokwe, Songye, Kuba, Bemba, Kaonde, Lozi.'
+- id: bnt.luba
+  gid: 3489
+  name: Luba
+  level: 3
+  parent: bnt.luba_lunda
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Luba-Kasai and Luba-Katanga are one ethnonym split by region; Lulua (Bena Lulua) speak Tshiluba
+    and share Luba-Kasai origins.'
 - id: bnt.great_lakes
   gid: 204
   name: Great Lakes
@@ -1607,6 +2179,33 @@
     epr: null
   notes: 'Examples: Baganda, Banyankole, Basoga, Bakiga, Banyarwanda, Barundi, Bashi, Nande, Haya, Sukuma, Nyamwezi, Luhya,
     Gusii. Rwanda and Burundi publish no Hutu / Tutsi / Twa breakdown; do not model one.'
+- id: bnt.nande_konzo
+  gid: 3483
+  name: Nande and Konzo
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): One people (Bayira) split by the DR Congo-Uganda border.'
+- id: bnt.kinyarwanda
+  gid: 3482
+  name: Banyarwanda
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Bafumbira (Uganda) and Banyamulenge (DR Congo) are Kinyarwanda-speaking communities counted
+    apart from Banyarwanda.'
 - id: bnt.northeast_coast
   gid: 205
   name: Northeast Bantu and Swahili
@@ -1634,6 +2233,46 @@
     glottolog: null
     epr: null
   notes: 'Examples: Chewa, Tumbuka, Yao, Makua, Makonde, Sena, Hehe, Gogo, Nyakyusa.'
+- id: bnt.mambwe_lungu
+  gid: 3486
+  name: Mambwe-Lungu
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): One Mambwe-Lungu people and language, split into two census categories in Zambia.'
+- id: bnt.nyakyusa_ngonde
+  gid: 3485
+  name: Nyakyusa-Ngonde
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): One people with one language, called Nyakyusa in Tanzania and Ngonde in Malawi (each leaf
+    names the other in its alt names).'
+- id: bnt.chewa_nyanja
+  gid: 3484
+  name: Chewa and Nyanja
+  level: 3
+  parent: bnt.east_central
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Malawi''s census splits the Chewa/Nyanja people into Chewa, Nyanja and Mang''anja.'
 - id: bnt.southwest
   gid: 207
   name: Southwest Bantu
@@ -1647,6 +2286,47 @@
     glottolog: null
     epr: null
   notes: 'Examples: Ovambo, Herero, Kavango, Nyaneka.'
+- id: bnt.herero_people
+  gid: 3493
+  name: Herero
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Himba and Kuvale (Mucubal) are Otjiherero-speaking Herero sub-groups.'
+- id: bnt.kavango_people
+  gid: 3492
+  name: Kavango
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Kwangali, Gciriku and Mbukushu are Kavango peoples; the Kavango leaf keeps Mbunza, Shambyu
+    and Kavango not stated.'
+- id: bnt.ovambo_people
+  gid: 3491
+  name: Ovambo
+  level: 3
+  parent: bnt.southwest
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Namibia''s 2023 census counts eight Ovambo communities; africa_notes.md already proposes making
+    Ovambo their parent.'
 - id: bnt.shona_tsonga
   gid: 208
   name: Shona, Venda and Tsonga
@@ -1699,6 +2379,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Maasai, Turkana, Teso, Karamojong, Samburu, Toposa, Bari.'
+- id: nsa.maa
+  gid: 3497
+  name: Maa-speaking (Maasai and related)
+  level: 3
+  parent: nsa.nilotic_east
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Maasai, Arusha (Il-Arusa), Samburu and Il Chamus are the Maa-speaking peoples; grouped like
+    Kalenjin.'
 - id: nsa.nilotic_south
   gid: 212
   name: Southern Nilotic
@@ -1725,6 +2419,32 @@
     glottolog: null
     epr: null
   notes: 'Examples: Sara, Lugbara, Madi, Mangbetu, Lendu, Bagirmi, Moru.'
+- id: nsa.lendu_ngiti
+  gid: 3495
+  name: Lendu and Ngiti
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Ngiti are the southern Lendu (''Lendu-Sud'', alt names cross-reference).'
+- id: nsa.lugbara_aringa
+  gid: 3494
+  name: Lugbara and Aringa
+  level: 3
+  parent: nsa.central_sudanic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Aringa are the ''Low Lugbara'', counted separately in Uganda.'
 - id: nsa.saharan
   gid: 214
   name: Saharan
@@ -1751,6 +2471,19 @@
     glottolog: null
     epr: null
   notes: 'Examples: Fur, Masalit, Nuba peoples, Maba, Surmic peoples, Gumuz, Berta, Kunama, Nara.'
+- id: nsa.meen_bodi
+  gid: 3496
+  name: Me'en and Bodi
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Bodi are a Me''en group; each leaf lists the other in its alt names.'
 - id: horn.somali_afar
   gid: 216
   name: Somali and Afar
@@ -1779,11 +2512,12 @@
   notes: 'Examples: Oromo.'
 - id: horn.cushitic_other
   gid: 218
-  name: Other Cushitic
+  name: Sidama, Beja and other Cushitic
   level: 2
   parent: horn
   endonym: null
-  alt_names: []
+  alt_names:
+  - Other Cushitic
   tags: []
   external:
     wikidata: null
@@ -1803,6 +2537,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Amhara, Tigrayan, Tigre, Gurage, Harari, Silte, Argobba.'
+- id: horn.tigrinya_speaking
+  gid: 3498
+  name: Tigrayan and Tigrinya
+  level: 3
+  parent: horn.ethiosemitic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Same people and language split by the Ethiopia-Eritrea border; both keep their own leaves
+    (distinct national self-identification).'
 - id: horn.omotic
   gid: 220
   name: Omotic
@@ -1861,6 +2609,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Inuit (incl. Kalaallit), Yupik (incl. Siberian Yupik), Iñupiat, Unangan.'
+- id: ind.inuit_people
+  gid: 3506
+  name: Inuit
+  level: 3
+  parent: ind.arctic
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Iñupiat are the Inuit of Alaska; Inuit of Canada and Greenland are the other leaf. Yup''ik
+    and Sugpiaq stay outside.'
 - id: ind.north_america
   gid: 224
   name: First Nations and Native American
@@ -1875,6 +2637,46 @@
     glottolog: null
     epr: null
   notes: 'Examples: Navajo, Cherokee, Lakota / Dakota, Ojibwe / Anishinaabe, Cree, Apache, Lumbee.'
+- id: ind.pueblo_peoples
+  gid: 3505
+  name: Pueblo
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Hopi are a (western) Pueblo people, counted as their own US tribal grouping.'
+- id: ind.oodham
+  gid: 3504
+  name: O'odham
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Akimel (River) and Tohono (Desert) O''odham are one people.'
+- id: ind.anishinaabe
+  gid: 3503
+  name: Anishinaabe
+  level: 3
+  parent: ind.north_america
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Saulteaux are Plains Ojibwe; Odawa, Potawatomi, Algonquin and Oji-Cree are the other Anishinaabe
+    peoples.'
 - id: ind.mesoamerica
   gid: 225
   name: Mesoamerican
@@ -1890,6 +2692,47 @@
     epr: null
   notes: 'Examples: Nahua, Maya peoples (Yucatec, K''iche'', Q''eqchi'', Kaqchikel, Mam, Tzeltal, Tzotzil), Zapotec, Mixtec,
     Otomí, Totonac, Purépecha.'
+- id: ind.tepehuan
+  gid: 3501
+  name: Tepehuán
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): O''dam and O''dami are the southern and northern Tepehuán; two near-identical sibling names.'
+- id: ind.nahua_peoples
+  gid: 3500
+  name: Nahua
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Nahua of Mexico, Pipil of El Salvador and Honduras and Nicarao of Nicaragua are Nahua peoples
+    split by country.'
+- id: ind.maya
+  gid: 3499
+  name: Maya
+  level: 3
+  parent: ind.mesoamerica
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Guatemala counts one Maya people in 22 linguistic communities; Mexico''s Mayan-language peoples
+    and ''Maya, people not specified'' join them. 31 siblings of 68 in Mesoamerican.'
 - id: ind.isthmo_caribbean
   gid: 226
   name: Isthmo-Colombian and Caribbean
@@ -1904,6 +2747,20 @@
     glottolog: null
     epr: null
   notes: 'Examples: Lenca, Miskito, Ngäbe, Guna, Bribri, Emberá, Wayuu, Kalinago.'
+- id: ind.embera_people
+  gid: 3502
+  name: Emberá
+  level: 3
+  parent: ind.isthmo_caribbean
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Emberá Chamí is an Emberá sub-group tabulated by DANE; the Emberá leaf still holds Katío,
+    Dóbida and Panama''s Emberá.'
 - id: ind.andean
   gid: 227
   name: Andean
@@ -2308,6 +3165,23 @@
     epr: null
   notes: 'Holds residual leaves: ''<L1> unspecified'' and per-country unspecified leaves (rule 7), and ''Other <L1>'' for
     groups below the leaf threshold.'
+- id: mix.multiracial
+  gid: 270
+  name: Multiracial
+  level: 2
+  parent: mix
+  endonym: null
+  alt_names:
+  - Mixed race
+  - Biracial
+  - Two or more races
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: People of mixed race in multiracial-census countries (US two or more races, UK Mixed, Canada multiple population
+    groups, NZ combinations); D-046.
 - id: mix.nfs
   gid: 261
   name: Mestizo and other mixed peoples, not further specified
@@ -2573,9 +3447,9 @@
   notes: Franco-Provençal-speaking people of the Aosta Valley (EPR group, Italy).
 - id: nwe.german_people
   gid: 1015
-  name: German
-  level: 3
-  parent: nwe.german
+  name: German (Germany and diaspora)
+  level: 4
+  parent: nwe.germans
   endonym: Deutsche
   alt_names:
   - Germans
@@ -2585,6 +3459,7 @@
   - Danube Swabians
   - Transylvanian Saxons
   - German-speaking Belgians
+  - German
   tags: []
   external:
     wikidata: null
@@ -2815,13 +3690,14 @@
   notes: Reported ancestry without a country (US ACS, Canada).
 - id: nwe.finnish
   gid: 1031
-  name: Finnish
-  level: 3
-  parent: nwe.finnic
+  name: Finnish (Finland and diaspora)
+  level: 4
+  parent: nwe.finns
   endonym: Suomalaiset
   alt_names:
   - Finns
   - Ingrian Finns
+  - Finnish
   tags: []
   external:
     wikidata: null
@@ -2859,8 +3735,8 @@
 - id: nwe.kven
   gid: 1034
   name: Kven
-  level: 3
-  parent: nwe.finnic
+  level: 4
+  parent: nwe.finns
   endonym: Kväänit
   alt_names:
   - Kvens
@@ -2874,8 +3750,8 @@
 - id: nwe.tornedalian
   gid: 1035
   name: Tornedalian
-  level: 3
-  parent: nwe.finnic
+  level: 4
+  parent: nwe.finns
   endonym: Tornionlaaksolaiset
   alt_names:
   - Meänkieli speakers
@@ -3047,8 +3923,8 @@
 - id: seu.white_mex
   gid: 3299
   name: White Mexican
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3061,8 +3937,8 @@
 - id: seu.white_gtm
   gid: 3300
   name: White Guatemalan
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3075,8 +3951,8 @@
 - id: seu.white_hnd
   gid: 3301
   name: White Honduran
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3089,8 +3965,8 @@
 - id: seu.white_nic
   gid: 3302
   name: White Nicaraguan
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3103,8 +3979,8 @@
 - id: seu.white_cri
   gid: 3303
   name: White Costa Rican
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3117,8 +3993,8 @@
 - id: seu.white_pan
   gid: 3304
   name: White Panamanian
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3131,8 +4007,8 @@
 - id: seu.white_col
   gid: 3305
   name: White Colombian
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3145,8 +4021,8 @@
 - id: seu.white_bol
   gid: 3306
   name: White Bolivian
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3159,8 +4035,8 @@
 - id: seu.white_chl
   gid: 3307
   name: White Chilean
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3173,8 +4049,8 @@
 - id: seu.white_pry
   gid: 3308
   name: White Paraguayan
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3187,8 +4063,8 @@
 - id: seu.white_hispanic_us
   gid: 3309
   name: White Hispanic, origin not stated (US)
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: null
   alt_names: []
   tags: []
@@ -3415,13 +4291,14 @@
   notes: ''
 - id: seu.greek_people
   gid: 1061
-  name: Greek
+  name: Greek (Greece and diaspora)
   level: 3
   parent: seu.greek
   endonym: Έλληνες
   alt_names:
   - Greeks
   - Hellenes
+  - Greek
   tags: []
   external:
     wikidata: null
@@ -3459,13 +4336,14 @@
   notes: Greeks of the former Soviet Union and their descendants in Greece; counted as 'Greeks' by most censuses.
 - id: seu.albanian_people
   gid: 1064
-  name: Albanian
+  name: Albanian (Albania, Kosovo and diaspora)
   level: 3
   parent: seu.albanian
   endonym: Shqiptarë
   alt_names:
   - Albanians
   - Kosovo Albanians
+  - Albanian
   tags: []
   external:
     wikidata: null
@@ -3545,15 +4423,16 @@
   notes: Reported 'Cypriot' without Greek or Turkish; spans seu.greek and iac.oghuz.
 - id: eeu.russian
   gid: 1070
-  name: Russian
-  level: 3
-  parent: eeu.east_slavic
+  name: Russian (Russia and diaspora)
+  level: 4
+  parent: eeu.russians
   endonym: Русские
   alt_names:
   - Russians
   - Russkiye
   - Lipovans
   - Old Believers
+  - Russian
   tags: []
   external:
     wikidata: null
@@ -3592,8 +4471,8 @@
 - id: eeu.rusyn
   gid: 1073
   name: Rusyn
-  level: 3
-  parent: eeu.east_slavic
+  level: 4
+  parent: eeu.rusyns
   endonym: Русины
   alt_names:
   - Rusyns
@@ -3609,8 +4488,8 @@
 - id: eeu.lemko
   gid: 1074
   name: Lemko
-  level: 3
-  parent: eeu.east_slavic
+  level: 4
+  parent: eeu.rusyns
   endonym: Лемкы
   alt_names:
   - Lemkos
@@ -3623,8 +4502,8 @@
 - id: eeu.cossack
   gid: 1075
   name: Cossack
-  level: 3
-  parent: eeu.east_slavic
+  level: 4
+  parent: eeu.russians
   endonym: Казаки
   alt_names:
   - Cossacks
@@ -3638,8 +4517,8 @@
 - id: eeu.pomor
   gid: 1076
   name: Pomor
-  level: 3
-  parent: eeu.east_slavic
+  level: 4
+  parent: eeu.russians
   endonym: Поморы
   alt_names:
   - Pomors
@@ -3801,8 +4680,8 @@
 - id: eeu.bosniak
   gid: 1087
   name: Bosniak
-  level: 3
-  parent: eeu.south_slavic
+  level: 4
+  parent: eeu.bosniaks
   endonym: Bošnjaci
   alt_names:
   - Bosniaks
@@ -3816,8 +4695,8 @@
 - id: eeu.muslim_nationality
   gid: 1088
   name: Muslim (nationality)
-  level: 3
-  parent: eeu.south_slavic
+  level: 4
+  parent: eeu.bosniaks
   endonym: Muslimani
   alt_names:
   - Muslims by nationality
@@ -4053,7 +4932,7 @@
   notes: Romanian-speaking Vlachs counted in Serbia and Bulgaria; distinct from Aromanians.
 - id: eeu.hungarian_people
   gid: 1104
-  name: Hungarian
+  name: Hungarian (Hungary and diaspora)
   level: 3
   parent: eeu.hungarian
   endonym: Magyarok
@@ -4062,6 +4941,7 @@
   - Magyars
   - Székely
   - Szeklers
+  - Hungarian
   tags: []
   external:
     wikidata: null
@@ -4131,13 +5011,14 @@
   notes: ''
 - id: eeu.komi
   gid: 1109
-  name: Komi
-  level: 3
-  parent: eeu.volga_uralic
+  name: Komi-Zyrian
+  level: 4
+  parent: eeu.komi_peoples
   endonym: Коми
   alt_names:
   - Komi-Zyrians
   - Izhma Komi
+  - Komi
   tags: []
   external:
     wikidata: null
@@ -4147,8 +5028,8 @@
 - id: eeu.komi_permyak
   gid: 1110
   name: Komi-Permyak
-  level: 3
-  parent: eeu.volga_uralic
+  level: 4
+  parent: eeu.komi_peoples
   endonym: Коми-пермякъяс
   alt_names:
   - Komi-Permyaks
@@ -4174,8 +5055,8 @@
 - id: eeu.roma
   gid: 1112
   name: Roma
-  level: 3
-  parent: eeu.romani
+  level: 4
+  parent: eeu.romani_people
   endonym: Roma
   alt_names:
   - Romani
@@ -4194,8 +5075,8 @@
 - id: eeu.sinti
   gid: 1113
   name: Sinti
-  level: 3
-  parent: eeu.romani
+  level: 4
+  parent: eeu.romani_people
   endonym: Sinti
   alt_names:
   - Manouche
@@ -4210,8 +5091,8 @@
 - id: eeu.gitano
   gid: 1114
   name: Gitano
-  level: 3
-  parent: eeu.romani
+  level: 4
+  parent: eeu.romani_people
   endonym: Calé / Gitanos
   alt_names:
   - Kale
@@ -4228,8 +5109,8 @@
 - id: eeu.romanichal
   gid: 1115
   name: Romanichal
-  level: 3
-  parent: eeu.romani
+  level: 4
+  parent: eeu.romani_people
   endonym: Romanichal
   alt_names:
   - English Gypsies
@@ -4357,14 +5238,15 @@
   notes: Reported 'Slavic' without a nation (US ACS, Canada); spans three eeu L2s.
 - id: mena.syrian
   gid: 1123
-  name: Syrian
-  level: 3
-  parent: mena.arab_mashriq
+  name: Syrian, Sunni or not stated
+  level: 4
+  parent: mena.syrian_people
   endonym: سوريون
   alt_names:
   - Syrian Arab
   - Syria Arabs
   - Syrians
+  - Syrian
   tags: []
   external:
     wikidata: null
@@ -5310,14 +6192,15 @@
   notes: ''
 - id: iac.lur
   gid: 1182
-  name: Lur
-  level: 3
-  parent: iac.persian
+  name: Lur, other than Bakhtiari
+  level: 4
+  parent: iac.lurs
   endonym: لُر
   alt_names:
   - Lurs
   - Kuhgalu
   - Mamasani
+  - Lur
   tags: []
   external:
     wikidata: null
@@ -5327,8 +6210,8 @@
 - id: iac.bakhtiari
   gid: 1183
   name: Bakhtiari
-  level: 3
-  parent: iac.persian
+  level: 4
+  parent: iac.lurs
   endonym: بختیاری
   alt_names:
   - Bakhtiaris
@@ -5566,9 +6449,9 @@
   notes: China's official 'Tajik' nationality (Sarikoli and Wakhi speakers) is this leaf.
 - id: iac.turkish
   gid: 1198
-  name: Turkish
-  level: 3
-  parent: iac.oghuz
+  name: Turkish (Turkey, Balkans and diaspora)
+  level: 4
+  parent: iac.turks
   endonym: Türkler
   alt_names:
   - Turks
@@ -5576,6 +6459,7 @@
   - Balkan Turks
   - Western Thrace Turks
   - Yörük
+  - Turkish
   tags: []
   external:
     wikidata: null
@@ -5630,8 +6514,8 @@
 - id: iac.turkish_cypriot
   gid: 1202
   name: Turkish Cypriot
-  level: 3
-  parent: iac.oghuz
+  level: 4
+  parent: iac.turks
   endonym: Kıbrıslı Türkler
   alt_names:
   - Cypriot Turks
@@ -5644,8 +6528,8 @@
 - id: iac.meskhetian_turk
   gid: 1203
   name: Meskhetian Turk
-  level: 3
-  parent: iac.oghuz
+  level: 4
+  parent: iac.turks
   endonym: Ahıska Türkleri
   alt_names:
   - Ahiska Turks
@@ -5659,8 +6543,8 @@
 - id: iac.iraqi_turkmen
   gid: 1204
   name: Iraqi Turkmen
-  level: 3
-  parent: iac.oghuz
+  level: 4
+  parent: iac.iraqi_syrian_turkmen
   endonym: Irak Türkmenleri
   alt_names:
   - Turkmen (Iraq)
@@ -5674,8 +6558,8 @@
 - id: iac.syrian_turkmen
   gid: 1205
   name: Syrian Turkmen
-  level: 3
-  parent: iac.oghuz
+  level: 4
+  parent: iac.iraqi_syrian_turkmen
   endonym: Suriye Türkmenleri
   alt_names:
   - Turkmen (Syria)
@@ -5737,13 +6621,14 @@
   notes: Small Turkic tribal groups of Iran with no count.
 - id: iac.armenian_people
   gid: 1209
-  name: Armenian
+  name: Armenian (Armenia and diaspora)
   level: 3
   parent: iac.armenian
   endonym: Հայեր
   alt_names:
   - Armenians
   - Hay
+  - Armenian
   tags: []
   external:
     wikidata: null
@@ -5767,15 +6652,16 @@
   notes: ''
 - id: iac.georgian
   gid: 1211
-  name: Georgian
-  level: 3
-  parent: iac.kartvelian
+  name: Georgian, sub-group not stated
+  level: 4
+  parent: iac.georgians
   endonym: ქართველები
   alt_names:
   - Georgians
   - Kartvelians
   - Adjarians
   - Ingiloy
+  - Georgian
   tags: []
   external:
     wikidata: null
@@ -5785,8 +6671,8 @@
 - id: iac.mingrelian
   gid: 1212
   name: Mingrelian
-  level: 3
-  parent: iac.kartvelian
+  level: 4
+  parent: iac.georgians
   endonym: მარგალეფი
   alt_names:
   - Megrelians
@@ -5799,8 +6685,8 @@
 - id: iac.svan
   gid: 1213
   name: Svan
-  level: 3
-  parent: iac.kartvelian
+  level: 4
+  parent: iac.georgians
   endonym: შვანარ
   alt_names:
   - Svans
@@ -5826,12 +6712,13 @@
   notes: ''
 - id: iac.chechen
   gid: 1215
-  name: Chechen
-  level: 3
-  parent: iac.north_caucasian
+  name: Chechen (Chechnya and diaspora)
+  level: 4
+  parent: iac.chechens
   endonym: Нохчий
   alt_names:
   - Chechens
+  - Chechen
   tags: []
   external:
     wikidata: null
@@ -5841,8 +6728,8 @@
 - id: iac.kist
   gid: 1216
   name: Kist
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.chechens
   endonym: Кисты
   alt_names:
   - Kists
@@ -6016,8 +6903,8 @@
 - id: iac.karachay
   gid: 1228
   name: Karachay
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.karachay_balkar
   endonym: Къарачайлыла
   alt_names:
   - Karachai
@@ -6031,8 +6918,8 @@
 - id: iac.balkar
   gid: 1229
   name: Balkar
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.karachay_balkar
   endonym: Малкъарлыла
   alt_names:
   - Balkars
@@ -6091,8 +6978,8 @@
 - id: iac.kabardian
   gid: 1233
   name: Kabardian
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.circassians
   endonym: Къэбэрдей
   alt_names:
   - Kabardins
@@ -6106,8 +6993,8 @@
 - id: iac.adyghe
   gid: 1234
   name: Adyghe
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.circassians
   endonym: Адыгэ
   alt_names: []
   tags: []
@@ -6119,8 +7006,8 @@
 - id: iac.cherkess
   gid: 1235
   name: Cherkess
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.circassians
   endonym: Адыгэ
   alt_names:
   - Circassians (Karachay-Cherkessia)
@@ -6133,8 +7020,8 @@
 - id: iac.shapsug
   gid: 1236
   name: Shapsug
-  level: 3
-  parent: iac.north_caucasian
+  level: 4
+  parent: iac.circassians
   endonym: Шапсыгъ
   alt_names:
   - Shapsugs
@@ -6146,14 +7033,15 @@
   notes: Russian census nationality (≥1,000).
 - id: iac.circassian
   gid: 1237
-  name: Circassian
-  level: 3
-  parent: iac.north_caucasian
+  name: Circassian (diaspora and not split)
+  level: 4
+  parent: iac.circassians
   endonym: Адыгэ
   alt_names:
   - Circassians
   - Çerkes
   - Cherkess (diaspora)
+  - Circassian
   tags: []
   external:
     wikidata: null
@@ -6430,7 +7318,7 @@
   notes: Modelled for Egypt (MILESTONE_0 table, Egypt row).
 - id: mena.egyptian.unspecified
   gid: 1256
-  name: Egyptian
+  name: Egyptian (Muslim or not stated)
   level: 4
   parent: mena.egyptian
   endonym: null
@@ -6439,6 +7327,7 @@
   - Egyptian Arab
   - Arab Muslims (Egypt)
   - Egyptian, not further specified
+  - Egyptian
   tags: []
   external:
     wikidata: null
@@ -7503,13 +8392,14 @@
   notes: ''
 - id: sas.rajasthani
   gid: 1321
-  name: Rajasthani
-  level: 3
-  parent: sas.central
+  name: Rajasthani, dialect not stated
+  level: 4
+  parent: sas.rajasthanis
   endonym: राजस्थानी
   alt_names:
   - Rajasthanis
   - Shekhawati
+  - Rajasthani
   tags: []
   external:
     wikidata: null
@@ -7519,8 +8409,8 @@
 - id: sas.marwari
   gid: 1322
   name: Marwari
-  level: 3
-  parent: sas.central
+  level: 4
+  parent: sas.rajasthanis
   endonym: मारवाड़ी
   alt_names:
   - Marvari
@@ -7533,8 +8423,8 @@
 - id: sas.mewari
   gid: 1323
   name: Mewari
-  level: 3
-  parent: sas.central
+  level: 4
+  parent: sas.rajasthanis
   endonym: मेवाड़ी
   alt_names: []
   tags: []
@@ -7546,8 +8436,8 @@
 - id: sas.harauti
   gid: 1324
   name: Harauti
-  level: 3
-  parent: sas.central
+  level: 4
+  parent: sas.rajasthanis
   endonym: हाड़ौती
   alt_names:
   - Hadoti
@@ -7560,8 +8450,8 @@
 - id: sas.dhundhari
   gid: 1325
   name: Dhundhari
-  level: 3
-  parent: sas.central
+  level: 4
+  parent: sas.rajasthanis
   endonym: ढूंढाड़ी
   alt_names:
   - Jaipuri
@@ -7574,8 +8464,8 @@
 - id: sas.bagri
   gid: 1326
   name: Bagri
-  level: 3
-  parent: sas.central
+  level: 4
+  parent: sas.rajasthanis
   endonym: बागड़ी
   alt_names:
   - Bagri Rajasthani
@@ -8074,15 +8964,16 @@
   notes: ''
 - id: sas.bengali
   gid: 1359
-  name: Bengali
-  level: 3
-  parent: sas.eastern
+  name: Bengali (Bengal and diaspora)
+  level: 4
+  parent: sas.bengalis
   endonym: বাঙালি
   alt_names:
   - Bangali
   - Bengalis
   - Bengali Muslims
   - Bengali Hindus
+  - Bengali
   tags: []
   external:
     wikidata: null
@@ -8092,8 +8983,8 @@
 - id: sas.sylheti
   gid: 1360
   name: Sylheti
-  level: 3
-  parent: sas.eastern
+  level: 4
+  parent: sas.bengalis
   endonym: ছিলটি
   alt_names:
   - Sylhetti
@@ -8106,8 +8997,8 @@
 - id: sas.chittagonian
   gid: 1361
   name: Chittagonian
-  level: 3
-  parent: sas.eastern
+  level: 4
+  parent: sas.bengalis
   endonym: চাটগাঁইয়া
   alt_names:
   - Chatgaiya
@@ -8134,13 +9025,14 @@
   notes: ''
 - id: sas.odia
   gid: 1363
-  name: Odia
-  level: 3
-  parent: sas.eastern
+  name: Odia (Odisha and diaspora)
+  level: 4
+  parent: sas.odias
   endonym: ଓଡ଼ିଆ
   alt_names:
   - Oriya
   - Oriyas
+  - Odia
   tags: []
   external:
     wikidata: null
@@ -8150,8 +9042,8 @@
 - id: sas.sambalpuri
   gid: 1364
   name: Sambalpuri
-  level: 3
-  parent: sas.eastern
+  level: 4
+  parent: sas.odias
   endonym: null
   alt_names:
   - Kosli
@@ -8211,8 +9103,8 @@
 - id: sas.nepali
   gid: 1368
   name: Nepali
-  level: 3
-  parent: sas.pahari
+  level: 4
+  parent: sas.khas
   endonym: नेपाली
   alt_names:
   - Khas
@@ -8233,8 +9125,8 @@
 - id: sas.doteli
   gid: 1369
   name: Doteli
-  level: 3
-  parent: sas.pahari
+  level: 4
+  parent: sas.khas
   endonym: डोटेली
   alt_names:
   - Dotyali
@@ -8419,8 +9311,8 @@
 - id: sas.malbar
   gid: 1381
   name: Malbar (Tamil Réunionnais)
-  level: 3
-  parent: sas.indentured_diaspora
+  level: 4
+  parent: dsa.tamil_people
   endonym: null
   alt_names:
   - Malbars
@@ -8541,12 +9433,13 @@
   notes: People of Nepal known only by citizenship or birthplace.
 - id: dsa.tamil
   gid: 1389
-  name: Tamil
-  level: 3
-  parent: dsa.dravidian
+  name: Tamil (India and diaspora)
+  level: 4
+  parent: dsa.tamil_people
   endonym: தமிழர்
   alt_names:
   - Tamils
+  - Tamil
   tags: []
   external:
     wikidata: null
@@ -8556,8 +9449,8 @@
 - id: dsa.sri_lankan_tamil
   gid: 1390
   name: Sri Lankan Tamil
-  level: 3
-  parent: dsa.dravidian
+  level: 4
+  parent: dsa.tamil_people
   endonym: ஈழத் தமிழர்
   alt_names:
   - Eelam Tamil
@@ -8572,8 +9465,8 @@
 - id: dsa.malaiyaha_tamil
   gid: 1391
   name: Malaiyaha Tamil
-  level: 3
-  parent: dsa.dravidian
+  level: 4
+  parent: dsa.tamil_people
   endonym: மலையகத் தமிழர்
   alt_names:
   - Indian Tamil (Sri Lanka)
@@ -9376,9 +10269,9 @@
   notes: ''
 - id: dsa.bhil
   gid: 1442
-  name: Bhil
-  level: 3
-  parent: dsa.adivasi_other
+  name: Bhil (Bhil proper)
+  level: 4
+  parent: dsa.bhils
   endonym: null
   alt_names:
   - Bhils
@@ -9386,6 +10279,7 @@
   - Bhilodi
   - Vasava
   - Bhil Mina
+  - Bhil
   tags:
   - indigenous
   external:
@@ -9396,8 +10290,8 @@
 - id: dsa.bhilala
   gid: 1443
   name: Bhilala
-  level: 3
-  parent: dsa.adivasi_other
+  level: 4
+  parent: dsa.bhils
   endonym: null
   alt_names: []
   tags:
@@ -9787,11 +10681,12 @@
   notes: Nepal.
 - id: dsa.majhi
   gid: 1469
-  name: Majhi
+  name: Majhi (Nepal and Bihar)
   level: 3
   parent: dsa.adivasi_other
   endonym: null
-  alt_names: []
+  alt_names:
+  - Majhi
   tags:
   - indigenous
   external:
@@ -10697,8 +11592,8 @@
 - id: tbu.rakhine
   gid: 1524
   name: Rakhine
-  level: 3
-  parent: tbu.burmish
+  level: 4
+  parent: tbu.arakanese
   endonym: ရခိုင်
   alt_names:
   - Arakanese
@@ -10713,8 +11608,8 @@
 - id: tbu.marma
   gid: 1525
   name: Marma
-  level: 3
-  parent: tbu.burmish
+  level: 4
+  parent: tbu.arakanese
   endonym: null
   alt_names:
   - Mogh
@@ -11222,9 +12117,9 @@
   notes: ''
 - id: tbu.chin
   gid: 1558
-  name: Chin
-  level: 3
-  parent: tbu.kuki_chin_naga
+  name: Chin (Myanmar and other)
+  level: 4
+  parent: tbu.chin_peoples
   endonym: null
   alt_names:
   - Zo
@@ -11235,6 +12130,7 @@
   - Mindat
   - Chini
   - Zomis (Chins)
+  - Chin
   tags:
   - indigenous
   external:
@@ -11245,8 +12141,8 @@
 - id: tbu.khumi
   gid: 1559
   name: Khumi
-  level: 3
-  parent: tbu.kuki_chin_naga
+  level: 4
+  parent: tbu.chin_peoples
   endonym: null
   alt_names:
   - Khami
@@ -11276,8 +12172,8 @@
 - id: tbu.bawm
   gid: 1561
   name: Bawm
-  level: 3
-  parent: tbu.kuki_chin_naga
+  level: 4
+  parent: tbu.chin_peoples
   endonym: null
   alt_names:
   - Bawm Chin
@@ -12695,8 +13591,8 @@
 - id: msea.isan
   gid: 1644
   name: Isan
-  level: 3
-  parent: msea.tai
+  level: 4
+  parent: msea.lao_isan
   endonym: คนอีสาน
   alt_names:
   - Thai Isan
@@ -12748,8 +13644,8 @@
 - id: msea.lao
   gid: 1647
   name: Lao
-  level: 3
-  parent: msea.tai
+  level: 4
+  parent: msea.lao_isan
   endonym: ລາວ
   alt_names:
   - Laotian
@@ -14292,8 +15188,8 @@
 - id: waf.fula
   gid: 1747
   name: Fula
-  level: 3
-  parent: waf.atlantic
+  level: 4
+  parent: waf.haalpulaar
   endonym: Fulɓe
   alt_names:
   - Fulani
@@ -14318,8 +15214,8 @@
 - id: waf.toucouleur
   gid: 1748
   name: Toucouleur
-  level: 3
-  parent: waf.atlantic
+  level: 4
+  parent: waf.haalpulaar
   endonym: Haalpulaar'en
   alt_names:
   - Tukulor
@@ -14645,8 +15541,8 @@
 - id: waf.malinke
   gid: 1768
   name: Maninka
-  level: 3
-  parent: waf.mande
+  level: 4
+  parent: waf.malinke_people
   endonym: Maninka
   alt_names:
   - Malinke
@@ -14663,8 +15559,8 @@
 - id: waf.mandinka
   gid: 1769
   name: Mandinka
-  level: 3
-  parent: waf.mande
+  level: 4
+  parent: waf.malinke_people
   endonym: Mandinkoolu
   alt_names:
   - Mandingo
@@ -15443,9 +16339,9 @@
   notes: Benin census category.
 - id: waf.senufo
   gid: 1816
-  name: Senufo
-  level: 3
-  parent: waf.gur
+  name: Senufo (Côte d'Ivoire, Mali, Burkina Faso)
+  level: 4
+  parent: waf.senufo_people
   endonym: Siɛnambele
   alt_names:
   - Sénoufo
@@ -15456,6 +16352,7 @@
   - Nafana
   - Supyire
   - Sucite
+  - Senufo
   tags: []
   external:
     wikidata: null
@@ -15465,8 +16362,8 @@
 - id: waf.minyanka
   gid: 1817
   name: Minyanka
-  level: 3
-  parent: waf.gur
+  level: 4
+  parent: waf.senufo_people
   endonym: Mamara
   alt_names:
   - Minianka
@@ -15611,8 +16508,8 @@
 - id: waf.ga
   gid: 1825
   name: Ga
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.ga_dangme
   endonym: Gamei
   alt_names:
   - Gã
@@ -15625,8 +16522,8 @@
 - id: waf.dangme
   gid: 1826
   name: Dangme
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.ga_dangme
   endonym: null
   alt_names:
   - Adangbe
@@ -15646,8 +16543,8 @@
 - id: waf.ewe
   gid: 1827
   name: Ewe
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: Eʋeawo
   alt_names:
   - Eʋe
@@ -15664,8 +16561,8 @@
 - id: waf.ouatchi
   gid: 1828
   name: Ouatchi
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: null
   alt_names:
   - Watchi
@@ -15680,8 +16577,8 @@
 - id: waf.mina
   gid: 1829
   name: Mina (Gen, Togo)
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: Gɛn
   alt_names:
   - Gen
@@ -15697,8 +16594,8 @@
 - id: waf.adja
   gid: 1830
   name: Adja
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: null
   alt_names:
   - Aja
@@ -15713,8 +16610,8 @@
 - id: waf.fon
   gid: 1831
   name: Fon
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: Fɔn
   alt_names:
   - Fongbe
@@ -15730,8 +16627,8 @@
 - id: waf.gun
   gid: 1832
   name: Gun
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: null
   alt_names:
   - Goun
@@ -15747,8 +16644,8 @@
 - id: waf.mahi
   gid: 1833
   name: Mahi
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: null
   alt_names:
   - Maxi
@@ -15762,8 +16659,8 @@
 - id: waf.aizo
   gid: 1834
   name: Aizo
-  level: 3
-  parent: waf.kwa
+  level: 4
+  parent: waf.gbe
   endonym: null
   alt_names:
   - Ayizo
@@ -15917,13 +16814,14 @@
   notes: Liberia census category.
 - id: waf.bassa
   gid: 1843
-  name: Bassa
+  name: Bassa (Liberia)
   level: 3
   parent: waf.kwa
   endonym: Gbasa
   alt_names:
   - Bassa (Liberia)
   - Basa
+  - Bassa
   tags: []
   external:
     wikidata: null
@@ -16037,9 +16935,9 @@
   notes: Smaller Kwa and Kru peoples.
 - id: waf.yoruba
   gid: 1850
-  name: Yoruba
-  level: 3
-  parent: waf.lower_niger
+  name: Yoruba (Nigeria, Benin and diaspora)
+  level: 4
+  parent: waf.yoruba_people
   endonym: Yorùbá
   alt_names:
   - Yorouba
@@ -16053,6 +16951,7 @@
   - Ekiti
   - Ijesha
   - Ife
+  - Yoruba
   tags: []
   external:
     wikidata: null
@@ -16781,7 +17680,7 @@
   notes: Niger and Kaduna States (Kainji).
 - id: waf.basa_ng
   gid: 1897
-  name: Basa
+  name: Basa (Nigeria)
   level: 3
   parent: waf.middle_belt
   endonym: null
@@ -16790,6 +17689,7 @@
   - Bassa-Komo
   - Bassa-Kwomu
   - Abacha
+  - Basa
   tags: []
   external:
     wikidata: null
@@ -17925,8 +18825,8 @@
 - id: bnt.fang
   gid: 1968
   name: Fang
-  level: 3
-  parent: bnt.northwest
+  level: 4
+  parent: bnt.beti_pahuin
   endonym: Faŋ
   alt_names:
   - Pahouin
@@ -17944,8 +18844,8 @@
 - id: bnt.beti
   gid: 1969
   name: Beti
-  level: 3
-  parent: bnt.northwest
+  level: 4
+  parent: bnt.beti_pahuin
   endonym: null
   alt_names:
   - Ewondo
@@ -17964,8 +18864,8 @@
 - id: bnt.bulu
   gid: 1970
   name: Bulu
-  level: 3
-  parent: bnt.northwest
+  level: 4
+  parent: bnt.beti_pahuin
   endonym: null
   alt_names:
   - Boulou
@@ -17993,7 +18893,7 @@
   notes: Cameroon (Littoral).
 - id: bnt.basaa
   gid: 1972
-  name: Basaa
+  name: Basaa (Cameroon)
   level: 3
   parent: bnt.northwest
   endonym: null
@@ -18001,6 +18901,7 @@
   - Bassa (Cameroon)
   - Mbene
   - Bissa
+  - Basaa
   tags: []
   external:
     wikidata: null
@@ -18412,9 +19313,9 @@
   notes: Smaller groups.
 - id: bnt.kongo
   gid: 1997
-  name: Kongo
-  level: 3
-  parent: bnt.kongo_mbundu
+  name: Kongo (Bakongo)
+  level: 4
+  parent: bnt.kongo_people
   endonym: Bakongo
   alt_names:
   - Bakongo
@@ -18429,6 +19330,7 @@
   - Woyo
   - Kakongo
   - Solongo
+  - Kongo
   tags: []
   external:
     wikidata: null
@@ -18438,8 +19340,8 @@
 - id: bnt.vili
   gid: 1998
   name: Vili
-  level: 3
-  parent: bnt.kongo_mbundu
+  level: 4
+  parent: bnt.kongo_people
   endonym: null
   alt_names:
   - Bavili
@@ -18454,8 +19356,8 @@
 - id: bnt.yombe
   gid: 1999
   name: Yombe
-  level: 3
-  parent: bnt.kongo_mbundu
+  level: 4
+  parent: bnt.kongo_people
   endonym: null
   alt_names:
   - Mayombe
@@ -18470,8 +19372,8 @@
 - id: bnt.beembe
   gid: 2000
   name: Beembe
-  level: 3
-  parent: bnt.kongo_mbundu
+  level: 4
+  parent: bnt.kongo_people
   endonym: null
   alt_names:
   - Bembe (Congo)
@@ -18679,8 +19581,8 @@
 - id: bnt.tetela
   gid: 2012
   name: Tetela
-  level: 3
-  parent: bnt.congo_basin
+  level: 4
+  parent: bnt.tetela_kusu
   endonym: Atetela
   alt_names:
   - Batetela
@@ -18695,8 +19597,8 @@
 - id: bnt.kusu
   gid: 2013
   name: Kusu
-  level: 3
-  parent: bnt.congo_basin
+  level: 4
+  parent: bnt.tetela_kusu
   endonym: null
   alt_names:
   - Bakusu
@@ -18917,8 +19819,8 @@
 - id: bnt.luba_kasai
   gid: 2026
   name: Luba-Kasai
-  level: 3
-  parent: bnt.luba_lunda
+  level: 4
+  parent: bnt.luba
   endonym: Baluba
   alt_names:
   - Luba-Lulua
@@ -18934,8 +19836,8 @@
 - id: bnt.luba_katanga
   gid: 2027
   name: Luba-Katanga
-  level: 3
-  parent: bnt.luba_lunda
+  level: 4
+  parent: bnt.luba
   endonym: Baluba
   alt_names:
   - Luba-Shaba
@@ -18950,8 +19852,8 @@
 - id: bnt.lulua
   gid: 2028
   name: Lulua
-  level: 3
-  parent: bnt.luba_lunda
+  level: 4
+  parent: bnt.luba
   endonym: Bena Lulua
   alt_names:
   - Bena Lulua
@@ -19584,8 +20486,8 @@
 - id: bnt.bakonjo
   gid: 2067
   name: Bakonzo
-  level: 3
-  parent: bnt.great_lakes
+  level: 4
+  parent: bnt.nande_konzo
   endonym: Bakonzo
   alt_names:
   - Konjo
@@ -19673,9 +20575,9 @@
   notes: Uganda census category.
 - id: bnt.banyarwanda
   gid: 2073
-  name: Banyarwanda
-  level: 3
-  parent: bnt.great_lakes
+  name: Banyarwanda (Rwanda and neighbours)
+  level: 4
+  parent: bnt.kinyarwanda
   endonym: Abanyarwanda
   alt_names:
   - Rwandan
@@ -19684,6 +20586,7 @@
   - Hutu
   - Tutsi
   - Banyarwanda (Kivu)
+  - Banyarwanda
   tags: []
   external:
     wikidata: null
@@ -19694,8 +20597,8 @@
 - id: bnt.bafumbira
   gid: 2074
   name: Bafumbira
-  level: 3
-  parent: bnt.great_lakes
+  level: 4
+  parent: bnt.kinyarwanda
   endonym: null
   alt_names:
   - Fumbira
@@ -19708,8 +20611,8 @@
 - id: bnt.banyamulenge
   gid: 2075
   name: Banyamulenge
-  level: 3
-  parent: bnt.great_lakes
+  level: 4
+  parent: bnt.kinyarwanda
   endonym: null
   alt_names:
   - Tutsi-Banyamulenge
@@ -19988,8 +20891,8 @@
 - id: bnt.nande
   gid: 2093
   name: Nande
-  level: 3
-  parent: bnt.great_lakes
+  level: 4
+  parent: bnt.nande_konzo
   endonym: Banande
   alt_names:
   - Yira
@@ -20535,8 +21438,8 @@
 - id: bnt.chewa
   gid: 2126
   name: Chewa
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.chewa_nyanja
   endonym: Achewa
   alt_names:
   - Cewa
@@ -20553,8 +21456,8 @@
 - id: bnt.nyanja
   gid: 2127
   name: Nyanja
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.chewa_nyanja
   endonym: Anyanja
   alt_names:
   - Anyanja
@@ -20568,8 +21471,8 @@
 - id: bnt.manganja
   gid: 2128
   name: Mang'anja
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.chewa_nyanja
   endonym: Amang'anja
   alt_names:
   - Manganja
@@ -20659,8 +21562,8 @@
 - id: bnt.ngonde
   gid: 2134
   name: Ngonde
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.nyakyusa_ngonde
   endonym: null
   alt_names:
   - Nkhonde
@@ -20701,8 +21604,8 @@
 - id: bnt.nyakyusa
   gid: 2137
   name: Nyakyusa
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.nyakyusa_ngonde
   endonym: null
   alt_names:
   - Sochile
@@ -20748,8 +21651,8 @@
 - id: bnt.mambwe
   gid: 2140
   name: Mambwe
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.mambwe_lungu
   endonym: null
   alt_names:
   - Mambwe-Lungu
@@ -20762,8 +21665,8 @@
 - id: bnt.lungu
   gid: 2141
   name: Lungu
-  level: 3
-  parent: bnt.east_central
+  level: 4
+  parent: bnt.mambwe_lungu
   endonym: null
   alt_names:
   - Rungu
@@ -21217,9 +22120,9 @@
   notes: Smaller groups.
 - id: bnt.ovambo
   gid: 2170
-  name: Ovambo
-  level: 3
-  parent: bnt.southwest
+  name: Ovambo, community not stated
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aawambo
   alt_names:
   - Owambo
@@ -21234,6 +22137,7 @@
   - Nkolonkadhi
   - Kolonkadhi
   - Eunda
+  - Ovambo
   tags: []
   external:
     wikidata: null
@@ -21242,9 +22146,9 @@
   notes: Largest group in Namibia; southern Angola.
 - id: bnt.kavango
   gid: 2171
-  name: Kavango
-  level: 3
-  parent: bnt.southwest
+  name: Kavango, community not stated
+  level: 4
+  parent: bnt.kavango_people
   endonym: null
   alt_names:
   - Kwangali
@@ -21252,6 +22156,7 @@
   - Shambyu
   - Gciriku
   - Rukavango-speakers
+  - Kavango
   tags: []
   external:
     wikidata: null
@@ -21261,8 +22166,8 @@
 - id: bnt.mbukushu
   gid: 2172
   name: Mbukushu
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.kavango_people
   endonym: Hambukushu
   alt_names:
   - Hambukushu
@@ -21275,15 +22180,16 @@
   notes: Botswana (EPR group), Namibia, Angola.
 - id: bnt.herero
   gid: 2173
-  name: Herero
-  level: 3
-  parent: bnt.southwest
+  name: Herero (Ovaherero and Mbanderu)
+  level: 4
+  parent: bnt.herero_people
   endonym: Ovaherero
   alt_names:
   - Ovaherero
   - Mbanderu
   - Ovambanderu
   - Otjiherero-speakers
+  - Herero
   tags: []
   external:
     wikidata: null
@@ -21293,8 +22199,8 @@
 - id: bnt.himba
   gid: 2174
   name: Himba
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.herero_people
   endonym: Ovahimba
   alt_names:
   - Ovahimba
@@ -21329,8 +22235,8 @@
 - id: bnt.kuvale
   gid: 2176
   name: Kuvale
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.herero_people
   endonym: null
   alt_names:
   - Mucubal
@@ -22280,8 +23186,8 @@
 - id: nsa.maasai
   gid: 2236
   name: Maasai
-  level: 3
-  parent: nsa.nilotic_east
+  level: 4
+  parent: nsa.maa
   endonym: Ilmaasai
   alt_names:
   - Masai
@@ -22298,8 +23204,8 @@
 - id: nsa.arusha
   gid: 2237
   name: Arusha
-  level: 3
-  parent: nsa.nilotic_east
+  level: 4
+  parent: nsa.maa
   endonym: Ilarusa
   alt_names:
   - Il-Arusha
@@ -22313,8 +23219,8 @@
 - id: nsa.samburu
   gid: 2238
   name: Samburu
-  level: 3
-  parent: nsa.nilotic_east
+  level: 4
+  parent: nsa.maa
   endonym: Lokop
   alt_names:
   - Sampur
@@ -22328,8 +23234,8 @@
 - id: nsa.ilchamus
   gid: 2239
   name: Il Chamus
-  level: 3
-  parent: nsa.nilotic_east
+  level: 4
+  parent: nsa.maa
   endonym: Ilchamus
   alt_names:
   - Njemps
@@ -22679,8 +23585,8 @@
 - id: nsa.lugbara
   gid: 2261
   name: Lugbara
-  level: 3
-  parent: nsa.central_sudanic
+  level: 4
+  parent: nsa.lugbara_aringa
   endonym: null
   alt_names:
   - Logbara
@@ -22693,8 +23599,8 @@
 - id: nsa.aringa
   gid: 2262
   name: Aringa
-  level: 3
-  parent: nsa.central_sudanic
+  level: 4
+  parent: nsa.lugbara_aringa
   endonym: null
   alt_names:
   - Low Lugbara
@@ -22768,8 +23674,8 @@
 - id: nsa.lendu
   gid: 2267
   name: Lendu
-  level: 3
-  parent: nsa.central_sudanic
+  level: 4
+  parent: nsa.lendu_ngiti
   endonym: Bale
   alt_names:
   - Bbaledha
@@ -22784,8 +23690,8 @@
 - id: nsa.ngiti
   gid: 2268
   name: Ngiti
-  level: 3
-  parent: nsa.central_sudanic
+  level: 4
+  parent: nsa.lendu_ngiti
   endonym: null
   alt_names:
   - Lendu-Ngiti
@@ -23248,8 +24154,8 @@
 - id: nsa.meen
   gid: 2295
   name: Me'en
-  level: 3
-  parent: nsa.sudanic_other
+  level: 4
+  parent: nsa.meen_bodi
   endonym: null
   alt_names:
   - Mekan
@@ -23296,8 +24202,8 @@
 - id: nsa.bodi
   gid: 2298
   name: Bodi
-  level: 3
-  parent: nsa.sudanic_other
+  level: 4
+  parent: nsa.meen_bodi
   endonym: null
   alt_names:
   - Podi
@@ -23573,7 +24479,7 @@
   notes: Kenya census 'Boni'; Somalia. Cushitic-speaking hunter-gatherers.
 - id: horn.oromo_people
   gid: 2314
-  name: Oromo
+  name: Oromo (Ethiopia and other)
   level: 3
   parent: horn.oromo
   endonym: Oromoo
@@ -23588,6 +24494,7 @@
   - Ittu
   - Wello Oromo
   - Raya Oromo
+  - Oromo
   tags: []
   external:
     wikidata: null
@@ -24106,9 +25013,9 @@
   notes: Ethiopia (2007 census); EPR group.
 - id: horn.tigrayan
   gid: 2346
-  name: Tigrayan
-  level: 3
-  parent: horn.ethiosemitic
+  name: Tigrayan (Ethiopia)
+  level: 4
+  parent: horn.tigrinya_speaking
   endonym: ተጋሩ
   alt_names:
   - Tegaru
@@ -24116,6 +25023,7 @@
   - Tigrai
   - Tigre (Ethiopia)
   - Tigry
+  - Tigrayan
   tags: []
   external:
     wikidata: null
@@ -24125,15 +25033,16 @@
     so a separate leaf.
 - id: horn.tigrinya
   gid: 2347
-  name: Tigrinya
-  level: 3
-  parent: horn.ethiosemitic
+  name: Tigrinya (Eritrea)
+  level: 4
+  parent: horn.tigrinya_speaking
   endonym: ብሄረ ትግርኛ
   alt_names:
   - Biher-Tigrinya
   - Tigrigna
   - Kebessa
   - Jeberti
+  - Tigrinya
   tags: []
   external:
     wikidata: null
@@ -26038,8 +26947,8 @@
 - id: edn.french_canadian
   gid: 2470
   name: French Canadian
-  level: 3
-  parent: nwe.french
+  level: 4
+  parent: nwe.french_north_american
   endonym: Canadien français
   alt_names:
   - Canadien français
@@ -26055,8 +26964,8 @@
 - id: edn.quebecois
   gid: 2471
   name: Québécois
-  level: 3
-  parent: nwe.french
+  level: 4
+  parent: nwe.french_north_american
   endonym: Québécois
   alt_names:
   - Quebecois
@@ -26071,8 +26980,8 @@
 - id: edn.acadian
   gid: 2472
   name: Acadian
-  level: 3
-  parent: nwe.french
+  level: 4
+  parent: nwe.french_north_american
   endonym: Acadien
   alt_names:
   - Acadien
@@ -26087,8 +26996,8 @@
 - id: edn.cajun
   gid: 2473
   name: Cajun
-  level: 3
-  parent: nwe.french
+  level: 4
+  parent: nwe.french_north_american
   endonym: Cadien
   alt_names:
   - Cadien
@@ -26103,8 +27012,8 @@
 - id: edn.franco_ontarian
   gid: 2474
   name: Franco-Ontarian
-  level: 3
-  parent: nwe.french
+  level: 4
+  parent: nwe.french_north_american
   endonym: Franco-Ontarien
   alt_names:
   - Franco-Ontarien
@@ -26135,8 +27044,8 @@
 - id: edn.pennsylvania_dutch
   gid: 2476
   name: Pennsylvania Dutch
-  level: 3
-  parent: nwe.german
+  level: 4
+  parent: nwe.germans
   endonym: Pennsilfaanisch Deitsch
   alt_names:
   - Pennsylvania German
@@ -26152,8 +27061,8 @@
 - id: edn.branco_bra
   gid: 2477
   name: White Brazilian
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Branco
   alt_names:
   - White, no origin reported (Brazil)
@@ -26170,8 +27079,8 @@
 - id: edn.blanco_cub
   gid: 2478
   name: White Cuban
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Cuba)
@@ -26186,8 +27095,8 @@
 - id: edn.blanco_dom
   gid: 2479
   name: White Dominican
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Dominican Republic)
@@ -26202,8 +27111,8 @@
 - id: edn.white_pri
   gid: 2480
   name: White Puerto Rican
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Puerto Rico)
@@ -26218,8 +27127,8 @@
 - id: edn.blanco_ven
   gid: 2481
   name: White Venezuelan
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Venezuela)
@@ -26234,8 +27143,8 @@
 - id: edn.blanco_ecu
   gid: 2482
   name: White Ecuadorian
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Ecuador)
@@ -26250,8 +27159,8 @@
 - id: edn.blanco_per
   gid: 2483
   name: White Peruvian
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Peru)
@@ -26266,8 +27175,8 @@
 - id: edn.blanco_slv
   gid: 2484
   name: White Salvadoran
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (El Salvador)
@@ -26282,8 +27191,8 @@
 - id: edn.blanco_ury
   gid: 2485
   name: White Uruguayan
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Blanco
   alt_names:
   - White, no origin reported (Uruguay)
@@ -26299,8 +27208,8 @@
 - id: edn.argentine
   gid: 2486
   name: White Argentine
-  level: 3
-  parent: seu.iberian
+  level: 4
+  parent: seu.white_latin_american
   endonym: Argentino
   alt_names:
   - Argentine (no Indigenous or Afro-descendant identity)
@@ -26860,8 +27769,8 @@
 - id: aun.cebuano
   gid: 2521
   name: Cebuano
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Sugbuanon
   alt_names:
   - Sugbuanon
@@ -26874,14 +27783,15 @@
   notes: ''
 - id: aun.bisaya
   gid: 2522
-  name: Bisaya, unspecified (Philippines)
-  level: 3
-  parent: aun.philippine_lowland
+  name: Bisaya, group not stated
+  level: 4
+  parent: aun.visayan
   endonym: Bisaya
   alt_names:
   - Binisaya
   - Visayan
   - Bisaya/Binisaya
+  - Bisaya, unspecified (Philippines)
   tags: []
   external:
     wikidata: null
@@ -26908,8 +27818,8 @@
 - id: aun.hiligaynon
   gid: 2524
   name: Hiligaynon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Hiligaynon
   alt_names:
   - Ilonggo
@@ -26938,8 +27848,8 @@
 - id: aun.waray
   gid: 2526
   name: Waray
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Waray
   alt_names:
   - Waray-Waray
@@ -26982,8 +27892,8 @@
 - id: aun.boholano
   gid: 2529
   name: Boholano
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Bol-anon
   alt_names:
   - Bol-anon
@@ -26996,8 +27906,8 @@
 - id: aun.masbateno
   gid: 2530
   name: Masbateño
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Masbateño
   alt_names:
   - Masbatenyo
@@ -27010,8 +27920,8 @@
 - id: aun.aklanon
   gid: 2531
   name: Aklanon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Akeanon
   alt_names: []
   tags: []
@@ -27023,8 +27933,8 @@
 - id: aun.karay_a
   gid: 2532
   name: Karay-a
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Kinaray-a
   alt_names:
   - Kinaray-a
@@ -27038,8 +27948,8 @@
 - id: aun.capiznon
   gid: 2533
   name: Capiznon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Capiznon
   alt_names: []
   tags: []
@@ -27051,8 +27961,8 @@
 - id: aun.surigaonon
   gid: 2534
   name: Surigaonon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Surigaonon
   alt_names: []
   tags: []
@@ -27107,8 +28017,8 @@
 - id: aun.cuyonon
   gid: 2538
   name: Cuyonon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Cuyonon
   alt_names:
   - Kuyonon
@@ -27121,8 +28031,8 @@
 - id: aun.romblomanon
   gid: 2539
   name: Romblomanon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Romblomanon
   alt_names: []
   tags: []
@@ -27149,8 +28059,8 @@
 - id: aun.butuanon
   gid: 2541
   name: Butuanon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Butuanon
   alt_names: []
   tags: []
@@ -27714,9 +28624,9 @@
   notes: Indigenous Cultural Communities below the leaf threshold (R12).
 - id: aun.malay
   gid: 2577
-  name: Malay
-  level: 3
-  parent: aun.malayic
+  name: Malay (Malaysia, Indonesia and other)
+  level: 4
+  parent: aun.malay_people
   endonym: Melayu
   alt_names:
   - Melayu
@@ -27728,6 +28638,7 @@
   - Chvea
   - Cape Malay (where counted)
   - Sri Lankan Malay
+  - Malay
   tags: []
   external:
     wikidata: null
@@ -27915,15 +28826,16 @@
   notes: Malayic-speaking groups below the leaf threshold (R12).
 - id: aun.javanese
   gid: 2589
-  name: Javanese
-  level: 3
-  parent: aun.java_bali
+  name: Javanese (Java and diaspora)
+  level: 4
+  parent: aun.javanese_people
   endonym: Wong Jawa
   alt_names:
   - Jawa
   - Javanen
   - Javanese Surinamese
   - Tenggerese (where not split)
+  - Javanese
   tags: []
   external:
     wikidata: null
@@ -28017,8 +28929,8 @@
 - id: aun.osing
   gid: 2596
   name: Osing
-  level: 3
-  parent: aun.java_bali
+  level: 4
+  parent: aun.javanese_people
   endonym: Using
   alt_names:
   - Using
@@ -28032,8 +28944,8 @@
 - id: aun.tengger
   gid: 2597
   name: Tengger
-  level: 3
-  parent: aun.java_bali
+  level: 4
+  parent: aun.javanese_people
   endonym: Wong Tengger
   alt_names:
   - Tenggerese
@@ -28133,8 +29045,8 @@
 - id: aun.batak_toba
   gid: 2604
   name: Toba Batak
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Halak Batak Toba
   alt_names:
   - Batak Toba
@@ -28147,8 +29059,8 @@
 - id: aun.karo
   gid: 2605
   name: Karo (Sumatra)
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Kalak Karo
   alt_names:
   - Batak Karo
@@ -28162,8 +29074,8 @@
 - id: aun.mandailing
   gid: 2606
   name: Mandailing
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Halak Mandailing
   alt_names:
   - Batak Mandailing
@@ -28177,8 +29089,8 @@
 - id: aun.angkola
   gid: 2607
   name: Angkola
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Halak Angkola
   alt_names:
   - Batak Angkola
@@ -28191,8 +29103,8 @@
 - id: aun.simalungun
   gid: 2608
   name: Simalungun
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Halak Simalungun
   alt_names:
   - Batak Simalungun
@@ -28205,8 +29117,8 @@
 - id: aun.pakpak
   gid: 2609
   name: Pakpak
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Pakpak
   alt_names:
   - Dairi
@@ -28220,8 +29132,8 @@
 - id: aun.batak_unspecified
   gid: 2610
   name: Batak, unspecified
-  level: 3
-  parent: aun.sumatra
+  level: 4
+  parent: aun.batak
   endonym: Batak
   alt_names:
   - Batak
@@ -28341,7 +29253,7 @@
   gid: 2618
   name: Serawai
   level: 3
-  parent: aun.sumatra
+  parent: aun.malayic
   endonym: Serawai
   alt_names:
   - Semendo
@@ -29812,7 +30724,7 @@
   notes: Rule 7 residual.
 - id: aun.maori
   gid: 2713
-  name: Māori
+  name: Māori (New Zealand)
   level: 3
   parent: aun.polynesian
   endonym: Māori
@@ -29820,6 +30732,7 @@
   - Maori
   - Maoris
   - New Zealand Māori
+  - Māori
   tags:
   - indigenous
   external:
@@ -30277,7 +31190,7 @@
   gid: 2743
   name: Pacific Islander, unspecified
   level: 3
-  parent: aun.nfs
+  parent: aun.polynesian
   endonym: null
   alt_names:
   - Other Pacific Islander
@@ -31280,9 +32193,9 @@
   notes: Groups below the leaf threshold (R12).
 - id: ind.inuit
   gid: 2807
-  name: Inuit
-  level: 3
-  parent: ind.arctic
+  name: Inuit (Canada and Greenland)
+  level: 4
+  parent: ind.inuit_people
   endonym: Inuit
   alt_names:
   - Kalaallit
@@ -31290,6 +32203,7 @@
   - Inuvialuit
   - Eskimos
   - Esquimaux
+  - Inuit
   tags:
   - indigenous
   external:
@@ -31300,8 +32214,8 @@
 - id: ind.inupiat
   gid: 2808
   name: Iñupiat
-  level: 3
-  parent: ind.arctic
+  level: 4
+  parent: ind.inuit_people
   endonym: Iñupiat
   alt_names:
   - Inupiat
@@ -31593,8 +32507,8 @@
 - id: ind.oji_cree
   gid: 2825
   name: Oji-Cree
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.anishinaabe
   endonym: Anishininiw
   alt_names:
   - Anishininew
@@ -31609,8 +32523,8 @@
 - id: ind.ojibwe
   gid: 2826
   name: Ojibwe
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.anishinaabe
   endonym: Anishinaabe
   alt_names:
   - Anishinaabe
@@ -31628,8 +32542,8 @@
 - id: ind.saulteaux
   gid: 2827
   name: Saulteaux
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.anishinaabe
   endonym: Nakawē
   alt_names:
   - Plains Ojibwe
@@ -31644,8 +32558,8 @@
 - id: ind.odawa
   gid: 2828
   name: Odawa
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.anishinaabe
   endonym: Odaawaa
   alt_names:
   - Ottawa
@@ -31659,8 +32573,8 @@
 - id: ind.potawatomi
   gid: 2829
   name: Potawatomi
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.anishinaabe
   endonym: Bodéwadmi
   alt_names:
   - Bodewadmi
@@ -31675,8 +32589,8 @@
 - id: ind.algonquin
   gid: 2830
   name: Algonquin
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.anishinaabe
   endonym: Anishinàbeg
   alt_names:
   - Omàmiwininiwak
@@ -32167,9 +33081,9 @@
   notes: US census AIAN tribal grouping.
 - id: ind.pueblo
   gid: 2861
-  name: Pueblo
-  level: 3
-  parent: ind.north_america
+  name: Pueblo, other than Hopi
+  level: 4
+  parent: ind.pueblo_peoples
   endonym: null
   alt_names:
   - Pueblo peoples
@@ -32179,6 +33093,7 @@
   - Taos
   - Tewa
   - Keres
+  - Pueblo
   tags:
   - indigenous
   external:
@@ -32189,8 +33104,8 @@
 - id: ind.hopi
   gid: 2862
   name: Hopi
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.pueblo_peoples
   endonym: Hopituh Shi-nu-mu
   alt_names: []
   tags:
@@ -32203,8 +33118,8 @@
 - id: ind.tohono_oodham
   gid: 2863
   name: Tohono O'odham
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.oodham
   endonym: Tohono O'odham
   alt_names:
   - Papago
@@ -32219,8 +33134,8 @@
 - id: ind.pima
   gid: 2864
   name: Akimel O'odham
-  level: 3
-  parent: ind.north_america
+  level: 4
+  parent: ind.oodham
   endonym: Akimel O'odham
   alt_names:
   - Pima
@@ -32382,9 +33297,9 @@
   notes: Canadian census residual and the US grouping 'Canadian and French American Indian'.
 - id: ind.nahua
   gid: 2873
-  name: Nahua
-  level: 3
-  parent: ind.mesoamerica
+  name: Nahua (Mexico)
+  level: 4
+  parent: ind.nahua_peoples
   endonym: Nahuatlaca
   alt_names:
   - Nahuatl
@@ -32392,6 +33307,7 @@
   - Aztecs
   - Mexica
   - Macehualli
+  - Nahua
   tags:
   - indigenous
   external:
@@ -32402,8 +33318,8 @@
 - id: ind.yucatec_maya
   gid: 2874
   name: Yucatec Maya
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Maaya
   alt_names:
   - Maya (Yucatán)
@@ -32421,8 +33337,8 @@
 - id: ind.tseltal
   gid: 2875
   name: Tseltal
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Winik atel
   alt_names:
   - Tzeltal
@@ -32437,8 +33353,8 @@
 - id: ind.tsotsil
   gid: 2876
   name: Tsotsil
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Batsil winik
   alt_names:
   - Tzotzil
@@ -32452,8 +33368,8 @@
 - id: ind.chol
   gid: 2877
   name: Ch'ol
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Winik
   alt_names:
   - Chol
@@ -32468,8 +33384,8 @@
 - id: ind.tojolabal
   gid: 2878
   name: Tojolabal
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Tojolwinik'otik
   alt_names:
   - Tojolabali
@@ -32483,8 +33399,8 @@
 - id: ind.chontal_tabasco
   gid: 2879
   name: Yokot'an
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Yokot'an
   alt_names:
   - Chontal de Tabasco
@@ -32499,8 +33415,8 @@
 - id: ind.lacandon
   gid: 2880
   name: Lacandón
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Hach Winik
   alt_names:
   - Lacandons
@@ -32515,8 +33431,8 @@
 - id: ind.teenek
   gid: 2881
   name: Teenek
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Teenek
   alt_names:
   - Huastec
@@ -32933,14 +33849,15 @@
   notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
 - id: ind.tepehuano_sur
   gid: 2907
-  name: O'dam
-  level: 3
-  parent: ind.mesoamerica
+  name: O'dam (Southern Tepehuán)
+  level: 4
+  parent: ind.tepehuan
   endonym: O'dam
   alt_names:
   - Southern Tepehuán
   - Tepehuano del sur
   - Tepehuanos (south)
+  - O'dam
   tags:
   - indigenous
   external:
@@ -32950,13 +33867,14 @@
   notes: 'INEGI Indigenous language group (R15: self-ascription sets the total; language names the group).'
 - id: ind.tepehuano_norte
   gid: 2908
-  name: O'dami
-  level: 3
-  parent: ind.mesoamerica
+  name: O'dami (Northern Tepehuán)
+  level: 4
+  parent: ind.tepehuan
   endonym: O'dami
   alt_names:
   - Northern Tepehuán
   - Tepehuano del norte
+  - O'dami
   tags:
   - indigenous
   external:
@@ -33053,8 +33971,8 @@
 - id: ind.kiche
   gid: 2914
   name: K'iche'
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: K'iche'
   alt_names:
   - Quiché
@@ -33070,8 +33988,8 @@
 - id: ind.qeqchi
   gid: 2915
   name: Q'eqchi'
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Q'eqchi'
   alt_names:
   - Kekchí
@@ -33087,8 +34005,8 @@
 - id: ind.kaqchikel
   gid: 2916
   name: Kaqchikel
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Kaqchikel
   alt_names:
   - Cakchiquel
@@ -33103,8 +34021,8 @@
 - id: ind.mam
   gid: 2917
   name: Mam
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Mam
   alt_names:
   - Mame
@@ -33118,8 +34036,8 @@
 - id: ind.qanjobal
   gid: 2918
   name: Q'anjob'al
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Q'anjob'al
   alt_names:
   - Kanjobal
@@ -33134,8 +34052,8 @@
 - id: ind.achi
   gid: 2919
   name: Achi
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Achi
   alt_names: []
   tags:
@@ -33148,8 +34066,8 @@
 - id: ind.ixil
   gid: 2920
   name: Ixil
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Ixil
   alt_names: []
   tags:
@@ -33162,8 +34080,8 @@
 - id: ind.tzutujil
   gid: 2921
   name: Tz'utujil
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Tz'utujil
   alt_names:
   - Tzutujil
@@ -33178,8 +34096,8 @@
 - id: ind.chuj
   gid: 2922
   name: Chuj
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Chuj
   alt_names: []
   tags:
@@ -33192,8 +34110,8 @@
 - id: ind.jakalteko
   gid: 2923
   name: Popti'
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Popti'
   alt_names:
   - Jakalteko
@@ -33209,8 +34127,8 @@
 - id: ind.akateko
   gid: 2924
   name: Akateko
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Akateko
   alt_names:
   - Acateco
@@ -33224,8 +34142,8 @@
 - id: ind.awakateko
   gid: 2925
   name: Awakateko
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Awakateko
   alt_names:
   - Aguacateco
@@ -33240,8 +34158,8 @@
 - id: ind.chalchiteko
   gid: 2926
   name: Chalchiteko
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Chalchiteko
   alt_names: []
   tags:
@@ -33254,8 +34172,8 @@
 - id: ind.poqomam
   gid: 2927
   name: Poqomam
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Poqomam
   alt_names:
   - Pocomam
@@ -33270,8 +34188,8 @@
 - id: ind.poqomchi
   gid: 2928
   name: Poqomchi'
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Poqomchi'
   alt_names:
   - Pocomchí
@@ -33286,8 +34204,8 @@
 - id: ind.sakapulteko
   gid: 2929
   name: Sakapulteko
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Sakapulteko
   alt_names:
   - Sacapulteco
@@ -33301,8 +34219,8 @@
 - id: ind.sipakapense
   gid: 2930
   name: Sipakapense
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Sipakapense
   alt_names:
   - Sipacapense
@@ -33316,8 +34234,8 @@
 - id: ind.tektiteko
   gid: 2931
   name: Tektiteko
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: B'a'aj
   alt_names:
   - Teco
@@ -33331,8 +34249,8 @@
 - id: ind.uspanteko
   gid: 2932
   name: Uspanteko
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Uspanteko
   alt_names:
   - Uspantecs
@@ -33347,8 +34265,8 @@
 - id: ind.chorti
   gid: 2933
   name: Ch'orti'
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Ch'orti'
   alt_names:
   - Chortí
@@ -33364,8 +34282,8 @@
 - id: ind.mopan
   gid: 2934
   name: Mopan
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Mopan
   alt_names:
   - Mopan Maya
@@ -33379,8 +34297,8 @@
 - id: ind.itza
   gid: 2935
   name: Itza'
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Itza'
   alt_names:
   - Itzá
@@ -33409,8 +34327,8 @@
 - id: ind.pipil
   gid: 2937
   name: Nahua-Pipil
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.nahua_peoples
   endonym: Nawat
   alt_names:
   - Pipil
@@ -33427,8 +34345,8 @@
 - id: ind.nicarao
   gid: 2938
   name: Nahoa-Nicarao
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.nahua_peoples
   endonym: null
   alt_names:
   - Nicarao
@@ -33747,9 +34665,9 @@
   notes: Costa Rica census.
 - id: ind.embera
   gid: 2958
-  name: Emberá
-  level: 3
-  parent: ind.isthmo_caribbean
+  name: Emberá, other and not split
+  level: 4
+  parent: ind.embera_people
   endonym: Emberá
   alt_names:
   - Embera
@@ -33758,6 +34676,7 @@
   - Emberá Katío
   - Emberá Dóbida
   - Épera
+  - Emberá
   tags:
   - indigenous
   external:
@@ -34048,15 +34967,16 @@
   notes: Groups below the leaf threshold (R12).
 - id: ind.quechua
   gid: 2977
-  name: Quechua
-  level: 3
-  parent: ind.andean
+  name: Quechua (Peru, Bolivia and other)
+  level: 4
+  parent: ind.kichwa
   endonym: Runa
   alt_names:
   - Runa
   - Qhichwa
   - Quichua
   - Indigenous peoples of the Andes (EPR, Peru)
+  - Quechua
   tags:
   - indigenous
   external:
@@ -34066,7 +34986,7 @@
   notes: Peru and Bolivia census 'Quechua'; also Argentina and Chile. Ecuador's Kichwa is a separate L3 (below).
 - id: ind.kichwa
   gid: 2978
-  name: Kichwa
+  name: Quechua and Kichwa
   level: 3
   parent: ind.andean
   endonym: Runakuna
@@ -34074,6 +34994,7 @@
   - Kichwa (Ecuador)
   - Indigenous highland peoples (Kichwa)
   - Quichua (Ecuador)
+  - Kichwa
   tags:
   - indigenous
   external:
@@ -34290,8 +35211,8 @@
 - id: ind.inga
   gid: 2992
   name: Inga
-  level: 3
-  parent: ind.andean
+  level: 4
+  parent: ind.kichwa
   endonym: Inga
   alt_names:
   - Ingano
@@ -36794,13 +37715,14 @@
     to waf.afro_latin_american (D-031).
 - id: afd.afro_colombian
   gid: 3148
-  name: Afro-Colombian
-  level: 3
-  parent: waf.afro_latin_american
+  name: Afro-Colombian, not Raizal or Palenquero
+  level: 4
+  parent: waf.afro_colombian_people
   endonym: Afrocolombiano
   alt_names:
   - Negro, mulato, afrodescendiente, afrocolombiano
   - Afrodescendiente (Colombia)
+  - Afro-Colombian
   tags: []
   external:
     wikidata: null
@@ -36811,8 +37733,8 @@
 - id: afd.raizal
   gid: 3149
   name: Raizal
-  level: 3
-  parent: waf.afro_latin_american
+  level: 4
+  parent: waf.afro_colombian_people
   endonym: Raizal
   alt_names:
   - Raizales
@@ -36827,8 +37749,8 @@
 - id: afd.palenquero
   gid: 3150
   name: Palenquero
-  level: 3
-  parent: waf.afro_latin_american
+  level: 4
+  parent: waf.afro_colombian_people
   endonym: Palenkero
   alt_names:
   - Palenquero de San Basilio
@@ -37101,8 +38023,8 @@
 - id: afd.ndyuka
   gid: 3168
   name: Ndyuka
-  level: 3
-  parent: waf.creole_maroon
+  level: 4
+  parent: waf.maroon
   endonym: Okanisi
   alt_names:
   - Aukan
@@ -37118,8 +38040,8 @@
 - id: afd.saamaka
   gid: 3169
   name: Saamaka
-  level: 3
-  parent: waf.creole_maroon
+  level: 4
+  parent: waf.maroon
   endonym: Saamaka
   alt_names:
   - Saramaka
@@ -37133,8 +38055,8 @@
 - id: afd.paamaka
   gid: 3170
   name: Paamaka
-  level: 3
-  parent: waf.creole_maroon
+  level: 4
+  parent: waf.maroon
   endonym: Paamaka
   alt_names:
   - Paramaka
@@ -37148,8 +38070,8 @@
 - id: afd.aluku
   gid: 3171
   name: Aluku
-  level: 3
-  parent: waf.creole_maroon
+  level: 4
+  parent: waf.maroon
   endonym: Aluku
   alt_names:
   - Boni
@@ -37162,8 +38084,8 @@
 - id: afd.matawai
   gid: 3172
   name: Matawai
-  level: 3
-  parent: waf.creole_maroon
+  level: 4
+  parent: waf.maroon
   endonym: Matawai
   alt_names: []
   tags: []
@@ -37174,15 +38096,16 @@
   notes: Maroon nation of Suriname. Moved from afd.creole_maroon to waf.creole_maroon (D-031).
 - id: afd.maroon_unspecified
   gid: 3173
-  name: Maroon, unspecified
-  level: 3
-  parent: waf.creole_maroon
+  name: Maroon, nation not stated
+  level: 4
+  parent: waf.maroon
   endonym: Marron
   alt_names:
   - Marron
   - Marrons
   - Bushinengue
   - Maroons (Suriname)
+  - Maroon, unspecified
   tags: []
   external:
     wikidata: null
@@ -37242,7 +38165,7 @@
   gid: 3177
   name: Black, ancestry not written in (Americas)
   level: 3
-  parent: waf.african_american
+  parent: waf.nfs
   endonym: null
   alt_names:
   - Afro-descendant, unspecified
@@ -37257,7 +38180,7 @@
   gid: 3178
   name: Other African diaspora of the Americas
   level: 3
-  parent: waf.african_american
+  parent: waf.nfs
   endonym: null
   alt_names: []
   tags: []
@@ -37268,7 +38191,7 @@
   notes: Groups below the leaf threshold (R12). Moved from afd.nfs to waf.african_american (D-031).
 - id: mix.mestizo_mex
   gid: 3179
-  name: Mexican (mostly mestizo)
+  name: Mestizo (Mexico)
   level: 3
   parent: mix.latin_america
   endonym: Mestizo
@@ -37278,6 +38201,7 @@
   - Mexican (Hispanic origin)
   - Chicano
   - Mestizo (Mexico)
+  - Mexican (mostly mestizo)
   tags: []
   external:
     wikidata: null
@@ -38020,7 +38944,7 @@
   gid: 3225
   name: Mixed, unspecified (Trinidad and Tobago)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: null
   alt_names:
   - Mixed-Other (Trinidad and Tobago)
@@ -38034,7 +38958,7 @@
   gid: 3226
   name: Mixed, unspecified (Guyana)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: null
   alt_names:
   - Mixed (Guyana)
@@ -38049,7 +38973,7 @@
   gid: 3227
   name: Mixed, unspecified (Jamaica)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: null
   alt_names:
   - Mixed (Jamaica)
@@ -38063,7 +38987,7 @@
   gid: 3228
   name: Mixed, unspecified (Suriname)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: Gemengd
   alt_names:
   - Gemengd
@@ -38078,7 +39002,7 @@
   gid: 3229
   name: Mixed, unspecified (other Caribbean)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: null
   alt_names:
   - Mixed (Bahamas)
@@ -38096,7 +39020,7 @@
   gid: 3230
   name: Mixed, several communities (New Caledonia)
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: Plusieurs communautés
   alt_names:
   - Plusieurs communautés
@@ -38113,7 +39037,7 @@
   gid: 3231
   name: Demi
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: Demi
   alt_names:
   - Demis
@@ -38130,7 +39054,7 @@
   gid: 3232
   name: Part-European (Fiji)
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Part-European
@@ -38146,7 +39070,7 @@
   gid: 3233
   name: Part I-Kiribati
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - I-Kiribati/mixed
@@ -38161,7 +39085,7 @@
   gid: 3234
   name: Pitcairn and Norfolk Islander
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Pitcairners
@@ -38177,7 +39101,7 @@
     tree); placed under mix.nfs meanwhile.
 - id: unk.no_response
   gid: 3235
-  name: Not stated
+  name: No response
   level: 3
   parent: unk.not_stated
   endonym: null
@@ -38188,6 +39112,7 @@
   - Não declarado
   - Non déclaré
   - Sin información
+  - Not stated
   tags: []
   external:
     wikidata: null
@@ -38908,12 +39833,13 @@
   notes: Answers of 'Asian' or 'Other Asian' with no country or group.
 - id: nwe.white_nir
   gid: 3283
-  name: White, Northern Ireland
+  name: White Northern Irish (identity not split)
   level: 3
   parent: nwe.britain_ireland
   endonym: null
   alt_names:
   - White Northern Irish
+  - White, Northern Ireland
   tags: []
   external:
     wikidata: null
@@ -39203,6 +40129,20 @@
     glottolog: null
     epr: null
   notes: African diaspora of the Americas (D-031).
+- id: waf.afro_colombian_people
+  gid: 3480
+  name: Afro-Colombian
+  level: 3
+  parent: waf.afro_latin_american
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): Colombia''s census counts Afro-Colombians as one NARP population: negro/afrocolombiano, Raizal
+    and Palenquero.'
 - id: waf.creole_maroon
   gid: 268
   name: Creole, Maroon and Atlantic return
@@ -39216,6 +40156,19 @@
     glottolog: null
     epr: null
   notes: Garifuna, Maroon peoples, Belizean and Nicaraguan Creoles, and the Krio and Americo-Liberians of West Africa (D-031).
+- id: waf.maroon
+  gid: 3481
+  name: Maroon (Suriname and French Guiana)
+  level: 3
+  parent: waf.creole_maroon
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Regrouping (round 3): The Maroon nations and ''Maroon, unspecified'' (Suriname''s ''Marron'') were six siblings.'
 - id: waf.mansoanca
   gid: 3310
   name: Mansoanca
@@ -39412,8 +40365,8 @@
 - id: bnt.kwanyama
   gid: 3321
   name: Kwanyama
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aakwanyama
   alt_names:
   - Oukwanyama
@@ -39431,8 +40384,8 @@
 - id: bnt.ndonga
   gid: 3322
   name: Ndonga
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aandonga
   alt_names:
   - Ondonga
@@ -39449,8 +40402,8 @@
 - id: bnt.kwambi
   gid: 3323
   name: Kwambi
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aakwambi
   alt_names:
   - Uukwambi
@@ -39466,8 +40419,8 @@
 - id: bnt.mbalantu
   gid: 3324
   name: Mbalantu
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aambalantu
   alt_names:
   - Ombalantu
@@ -39483,8 +40436,8 @@
 - id: bnt.ngandjera
   gid: 3325
   name: Ngandjera
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aangandjera
   alt_names:
   - Ongandjera
@@ -39500,8 +40453,8 @@
 - id: bnt.mbadja
   gid: 3326
   name: Mbadja
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aambadja
   alt_names:
   - Ombadja
@@ -39519,8 +40472,8 @@
 - id: bnt.kwaluudhi
   gid: 3327
   name: Kwaluudhi
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aakwaluudhi
   alt_names:
   - Uukwaluudhi
@@ -39536,8 +40489,8 @@
 - id: bnt.kolonkadhi
   gid: 3328
   name: Kolonkadhi
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.ovambo_people
   endonym: Aakolonkadhi
   alt_names:
   - Uukolonkadhi
@@ -39554,8 +40507,8 @@
 - id: bnt.kwangali
   gid: 3329
   name: Kwangali
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.kavango_people
   endonym: Vakwangali
   alt_names:
   - Rukwangali-speakers
@@ -39570,8 +40523,8 @@
 - id: bnt.gciriku
   gid: 3330
   name: Gciriku
-  level: 3
-  parent: bnt.southwest
+  level: 4
+  parent: bnt.kavango_people
   endonym: Vagciriku
   alt_names:
   - Diriku
@@ -39621,8 +40574,8 @@
 - id: waf.ana_ife
   gid: 3333
   name: Ana-Ifè
-  level: 3
-  parent: waf.lower_niger
+  level: 4
+  parent: waf.yoruba_people
   endonym: Ana
   alt_names:
   - Ana-Ife
@@ -39674,8 +40627,8 @@
 - id: waf.koyaka
   gid: 3336
   name: Koyaka
-  level: 3
-  parent: waf.mande
+  level: 4
+  parent: waf.malinke_people
   endonym: Koyaga
   alt_names:
   - Koyara
@@ -39843,7 +40796,7 @@
   gid: 3345
   name: Dougla (mixed African and East Indian)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: Dougla
   alt_names:
   - Mixed African/East Indian
@@ -39858,7 +40811,7 @@
   gid: 3346
   name: Caymanian (mixed)
   level: 3
-  parent: mix.nfs
+  parent: mix.caribbean
   endonym: null
   alt_names:
   - Caymanian
@@ -39893,8 +40846,8 @@
 - id: nwe.mennonite
   gid: 3348
   name: Mennonite (Low German)
-  level: 3
-  parent: nwe.german
+  level: 4
+  parent: nwe.germans
   endonym: Plautdietsch
   alt_names:
   - Russian Mennonite
@@ -39910,8 +40863,8 @@
 - id: ind.maya_unspecified
   gid: 3349
   name: Maya, people not specified
-  level: 3
-  parent: ind.mesoamerica
+  level: 4
+  parent: ind.maya
   endonym: Maya
   alt_names:
   - Mayan
@@ -39927,8 +40880,8 @@
 - id: ind.embera_chami
   gid: 3350
   name: Emberá Chamí
-  level: 3
-  parent: ind.isthmo_caribbean
+  level: 4
+  parent: ind.embera_people
   endonym: Emberá Chamí
   alt_names:
   - Chamí
@@ -39993,8 +40946,8 @@
 - id: aun.bantoanon
   gid: 3354
   name: Bantoanon
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Bantoanon
   alt_names:
   - Asi
@@ -40027,8 +40980,8 @@
 - id: aun.davaweno
   gid: 3356
   name: Davaweño
-  level: 3
-  parent: aun.philippine_lowland
+  level: 4
+  parent: aun.visayan
   endonym: Davawenyo
   alt_names:
   - Davawenyo
@@ -40121,7 +41074,7 @@
   gid: 3361
   name: Part Cook Islands Māori
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Part Cook Island Maori
@@ -40138,7 +41091,7 @@
   gid: 3362
   name: Part Niuean
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Part-Niuean
@@ -40153,7 +41106,7 @@
   gid: 3363
   name: Part Tongan
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Part-Tongan
@@ -40169,7 +41122,7 @@
   gid: 3364
   name: Part Tokelauan
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Part Tokelauan/Samoan
@@ -40187,7 +41140,7 @@
   gid: 3365
   name: Tuvaluan/I-Kiribati
   level: 3
-  parent: mix.nfs
+  parent: mix.pacific
   endonym: null
   alt_names:
   - Tuvaluan/I-Kiribati (mixed)
@@ -40203,7 +41156,7 @@
   gid: 3366
   name: Ogan
   level: 3
-  parent: aun.sumatra
+  parent: aun.malayic
   endonym: null
   alt_names:
   - Ogan Komering Ulu Malay
@@ -40220,7 +41173,7 @@
   gid: 3367
   name: Rawas
   level: 3
-  parent: aun.sumatra
+  parent: aun.malayic
   endonym: null
   alt_names:
   - Rawas Malay
@@ -40235,7 +41188,7 @@
   gid: 3368
   name: Enim
   level: 3
-  parent: aun.sumatra
+  parent: aun.malayic
   endonym: null
   alt_names:
   - Enim Malay
@@ -40250,7 +41203,7 @@
   gid: 3369
   name: Lembak
   level: 3
-  parent: aun.sumatra
+  parent: aun.malayic
   endonym: null
   alt_names:
   - Lembak Malay
@@ -40324,8 +41277,8 @@
 - id: aun.bangka
   gid: 3374
   name: Bangka Malay
-  level: 3
-  parent: aun.malayic
+  level: 4
+  parent: aun.malay_people
   endonym: null
   alt_names:
   - Bangka
@@ -40340,8 +41293,8 @@
 - id: aun.belitung
   gid: 3375
   name: Belitung Malay
-  level: 3
-  parent: aun.malayic
+  level: 4
+  parent: aun.malay_people
   endonym: null
   alt_names:
   - Belitung
@@ -40356,8 +41309,8 @@
 - id: aun.tamiang
   gid: 3376
   name: Tamiang Malay
-  level: 3
-  parent: aun.malayic
+  level: 4
+  parent: aun.malay_people
   endonym: null
   alt_names:
   - Tamiang
@@ -40484,7 +41437,7 @@
   gid: 3384
   name: Mixed White and Black Caribbean
   level: 3
-  parent: mix.nfs
+  parent: mix.multiracial
   endonym: null
   alt_names:
   - White and Black Caribbean
@@ -40501,7 +41454,7 @@
   gid: 3385
   name: Mixed White and Black African
   level: 3
-  parent: mix.nfs
+  parent: mix.multiracial
   endonym: null
   alt_names:
   - White and Black African
@@ -40516,9 +41469,9 @@
     group (England and Wales)'
 - id: mix.white_asian_gbr
   gid: 3386
-  name: Mixed White and Asian
+  name: White and Asian, not split (United Kingdom)
   level: 3
-  parent: mix.nfs
+  parent: mix.multiracial
   endonym: null
   alt_names:
   - White and Asian
@@ -40534,8 +41487,8 @@
 - id: mena.syrian_alawite
   gid: 3387
   name: Alawite (Syria)
-  level: 3
-  parent: mena.arab_mashriq
+  level: 4
+  parent: mena.syrian_people
   endonym: ʿAlawiyyūn
   alt_names:
   - Alawi
@@ -40876,8 +41829,8 @@
 - id: dsa.patelia
   gid: 3406
   name: Patelia
-  level: 3
-  parent: dsa.adivasi_other
+  level: 4
+  parent: dsa.bhils
   endonym: null
   alt_names: []
   tags: []
@@ -41164,7 +42117,7 @@
     areas; 69,810 outside localities in the Southern District, census 2022) Source: CBS Census 2022 statistical areas; sources/ISR/neighbourhoods/README.md'
 - id: eas.han.wu
   gid: 3423
-  name: Wu
+  name: Wu (other than Shanghainese)
   level: 4
   parent: eas.han
   endonym: 吳語
@@ -41173,6 +42126,7 @@
   - Jiangzhe
   - Zhejiang Han
   - Southern Jiangsu Han
+  - Wu
   tags: []
   external:
     wikidata: null
@@ -41239,7 +42193,7 @@
     speakers 6,305 (10k)'
 - id: eas.han.huizhou
   gid: 3427
-  name: Huizhou (Hui Chinese)
+  name: Huizhou
   level: 4
   parent: eas.han
   endonym: 徽語
@@ -41247,6 +42201,7 @@
   - Huizhou Chinese
   - Huiyu
   - Hui Chinese
+  - Huizhou (Hui Chinese)
   tags: []
   external:
     wikidata: null
@@ -41515,8 +42470,8 @@
 - id: mena.syrian_christian
   gid: 3442
   name: Syrian Christian
-  level: 3
-  parent: mena.arab_mashriq
+  level: 4
+  parent: mena.syrian_people
   endonym: مسيحيو سوريا
   alt_names:
   - Syrian Christians
@@ -41536,8 +42491,8 @@
 - id: mena.syrian_ismaili
   gid: 3443
   name: Ismaili (Syria)
-  level: 3
-  parent: mena.arab_mashriq
+  level: 4
+  parent: mena.syrian_people
   endonym: الإسماعيلية
   alt_names:
   - Syrian Ismailis
@@ -41552,3 +42507,197 @@
     the Alawites (mena.syrian_alawite) and Druze; country-specific id like the Alawite leaf because Ismailis elsewhere (Pakistan,
     Tajikistan, Afghanistan) are not Arab; convert_rest2.csv places about 150,000 Source: EUAA, COI Report Syria: Country
     Focus (July 2025), section 2.4.3, https://www.ecoi.net/en/file/local/2127045/2025_07_EUAA_COI_Report_Syria_Country_Focus.pdf'
+- id: mix.white_east_asian
+  gid: 3507
+  name: White and East Asian
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - Wasian
+  - Hapa
+  - White and Chinese
+  - White and Japanese
+  - White and Korean
+  - Eurasian (East Asian)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): People of mixed White and East Asian parentage in multiracial-census countries (US two-race
+    White+Asian with an East Asian detailed group; UK Mixed White and Asian split by area) Source: US 2020 P.L. 94-171 P2
+    and DDHC-A; ONS 2021'
+- id: mix.white_south_asian
+  gid: 3508
+  name: White and South Asian
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - White and Indian
+  - White and Pakistani
+  - White and Bangladeshi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): Mixed White and South Asian parentage (US White+Asian with a South Asian detailed group;
+    UK Mixed White and Asian split by area) Source: US 2020 P.L. 94-171 P2 and DDHC-A; ONS 2021'
+- id: mix.white_southeast_asian
+  gid: 3509
+  name: White and Southeast Asian
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - White and Filipino
+  - White and Vietnamese
+  - White and Thai
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): Mixed White and Southeast Asian parentage Source: US 2020 P.L. 94-171 P2 and DDHC-A; ONS
+    2021'
+- id: mix.white_black
+  gid: 3510
+  name: White and Black
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - Biracial (Black and White)
+  - Mixed White and Black
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US two-race White + Black or African American (not Hispanic) Source: US 2020 P.L. 94-171
+    P2'
+- id: mix.white_native_american
+  gid: 3511
+  name: White and American Indian
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - White and Alaska Native
+  - White and Native American
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US two-race White + American Indian and Alaska Native (not Hispanic) Source: US 2020 P.L.
+    94-171 P2'
+- id: mix.white_pacific
+  gid: 3512
+  name: White and Pacific Islander
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - White and Native Hawaiian
+  - Part-Hawaiian
+  - White and Samoan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US two-race White + Native Hawaiian and Other Pacific Islander (not Hispanic) Source: US
+    2020 P.L. 94-171 P2'
+- id: mix.black_asian
+  gid: 3513
+  name: Black and Asian
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - Blasian
+  - Mixed Black and Asian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): Two-race Black + Asian (US not Hispanic; UK write-in) Source: US 2020 P.L. 94-171 P2; ONS
+    2021'
+- id: mix.black_native_american
+  gid: 3514
+  name: Black and American Indian
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - Black and Native American
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US two-race Black + American Indian and Alaska Native (not Hispanic) Source: US 2020 P.L.
+    94-171 P2'
+- id: mix.asian_pacific
+  gid: 3515
+  name: Asian and Pacific Islander
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - Asian and Native Hawaiian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US two-race Asian + Native Hawaiian and Other Pacific Islander (not Hispanic), mostly Hawaii
+    Source: US 2020 P.L. 94-171 P2'
+- id: mix.multiracial_other
+  gid: 3516
+  name: Other two-race combinations
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US two-race combinations not listed separately (American Indian + Asian, Black + Pacific
+    Islander, American Indian + Pacific Islander; not Hispanic) Source: US 2020 P.L. 94-171 P2'
+- id: mix.three_or_more
+  gid: 3517
+  name: Three or more races
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names: []
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): US three or more races (not Hispanic) Source: US 2020 P.L. 94-171 P2'
+- id: mix.white_mena
+  gid: 3518
+  name: White and Middle Eastern
+  level: 3
+  parent: mix.multiracial
+  endonym: null
+  alt_names:
+  - White and Arab
+  - White and North African
+  - White and West Asian
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (multiracial): Mixed White and Arab / North African / West Asian parentage (UK 2021 write-ins; Canada 2021
+    White and Arab, White and West Asian) Source: ONS Census 2021 TS022; Statistics Canada 98-10-0324-01'
