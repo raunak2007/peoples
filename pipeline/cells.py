@@ -61,10 +61,10 @@ def adjust_population(iso3: str, c: Cells) -> Cells:
     make up. Countries without rows are returned unchanged (D-043)."""
     import csv
     from .paths import ROOT
-    f = ROOT / "taxonomy" / "overlays" / "displacement" / "region_population_2026.csv"
-    if not f.exists():
-        return c
-    rows = [r for r in csv.DictReader(f.open(encoding="utf-8-sig")) if r.get("iso3", "").upper() == iso3.upper()]
+    d = ROOT / "taxonomy" / "overlays" / "displacement"
+    files = [d / "region_population_2026.csv"] + sorted(d.glob("region_population_2026_*.csv"))
+    rows = [r for f in files if f.exists() for r in csv.DictReader(f.open(encoding="utf-8-sig"))
+            if r.get("iso3", "").upper() == iso3.upper()]
     rows = [r for r in rows if (r.get("population_2026") or "").replace(".", "", 1).isdigit()]
     if not rows:
         return c
@@ -107,11 +107,13 @@ def adjust_population(iso3: str, c: Cells) -> Cells:
 def camp_rows(iso3: str) -> list[dict]:
     import csv
     from .paths import ROOT
-    f = ROOT / "taxonomy" / "overlays" / "displacement" / "camps.csv"
-    if not f.exists():
-        return []
+    d = ROOT / "taxonomy" / "overlays" / "displacement"
+    # camps.csv, plus settlements_added.csv: towns the grid misses (Longyearbyen); rows without
+    # groups only add or raise cells, the area's mix is kept
+    rows = [r for f in [d / "camps.csv", *sorted(d.glob("camps_*.csv")), d / "settlements_added.csv"] if f.exists()
+            for r in csv.DictReader(f.open(encoding="utf-8-sig"))]
     out = []
-    for r in csv.DictReader(f.open(encoding="utf-8-sig")):
+    for r in rows:
         if r.get("iso3", "").upper() != iso3.upper():
             continue
         try:

@@ -640,21 +640,36 @@ def region_split(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict)
 
 def _adm1(iso3: str):
     """geoBoundaries gbOpen ADM1 polygons for a country (downloaded once into data/raw/adm1/)."""
+    return _adm(iso3, 1)
+
+
+_ADM_CACHE: dict = {}
+
+
+def _adm(iso3: str, level: int = 1):
+    """geoBoundaries gbOpen ADM<level> polygons (cached in data/raw/adm<level>/)."""
+    if (iso3, level) not in _ADM_CACHE:
+        _ADM_CACHE[(iso3, level)] = _adm_load(iso3, level)
+    return _ADM_CACHE[(iso3, level)]
+
+
+def _adm_load(iso3: str, level: int):
     import os
     import geopandas as gpd
     os.environ.setdefault("OGR_GEOJSON_MAX_OBJ_SIZE", "0")      # Canada's ADM1 features exceed GDAL's default
-    for p in [ROOT / "data" / "raw" / iso3.lower() / f"geoBoundaries-{iso3}-ADM1.geojson",
-              ROOT / "data" / "raw" / "displacement" / f"geoBoundaries-{iso3}-ADM1.geojson",
-              ROOT / "data" / "raw" / "adm1" / f"geoBoundaries-{iso3}-ADM1.geojson"]:
+    L = f"ADM{level}"
+    for p in [ROOT / "data" / "raw" / iso3.lower() / f"geoBoundaries-{iso3}-{L}.geojson",
+              ROOT / "data" / "raw" / "displacement" / f"geoBoundaries-{iso3}-{L}.geojson",
+              ROOT / "data" / "raw" / L.lower() / f"geoBoundaries-{iso3}-{L}.geojson"]:
         if p.exists():
             return gpd.read_file(p).to_crs(4326)
     import json, urllib.request
-    out = ROOT / "data" / "raw" / "adm1" / f"geoBoundaries-{iso3}-ADM1.geojson"
+    out = ROOT / "data" / "raw" / L.lower() / f"geoBoundaries-{iso3}-{L}.geojson"
     out.parent.mkdir(parents=True, exist_ok=True)
     get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "worlddots-build/1.0"}), timeout=300).read()
-    urls = [f"https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/{iso3}/ADM1/geoBoundaries-{iso3}-ADM1.geojson"]
+    urls = [f"https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/{iso3}/{L}/geoBoundaries-{iso3}-{L}.geojson"]
     try:
-        meta = json.loads(get(f"https://www.geoboundaries.org/api/current/gbOpen/{iso3}/ADM1/"))
+        meta = json.loads(get(f"https://www.geoboundaries.org/api/current/gbOpen/{iso3}/{L}/"))
         urls.insert(0, meta["gjDownloadURL"])
     except Exception:
         pass
@@ -724,13 +739,40 @@ def label_regions(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells) -> dict:
     return dict(zip(j["label"], j["shapeName"]))
 
 
-def _region_cells(iso3: str, cells, names: frozenset) -> np.ndarray:
-    """Indices of cells whose centre lies in the named ADM1 regions."""
-    reg = _adm1(iso3)
+def _adm2_select(iso3: str, names: frozenset):
+    """ADM2 polygons by name; 'Province/Prefecture' picks the one inside that ADM1 (names repeat)."""
+    reg = _adm(iso3, 2)
     if reg is None:
-        return np.array([], dtype=np.int64)
+        return None
+    plain = {n for n in names if "/" not in n}
+    keep = reg["shapeName"].isin(plain).to_numpy()
+    qual = [n.split("/", 1) for n in names if "/" in n]
+    if qual:
+        a1 = _adm(iso3, 1)
+        rp = reg.geometry.representative_point()
+        for p1, p2 in qual:
+            if a1 is None:
+                keep |= (reg["shapeName"] == p2).to_numpy()
+                continue
+            poly = a1[a1["shapeName"] == p1].geometry
+            if not len(poly):
+                continue
+            keep |= ((reg["shapeName"] == p2) & rp.within(poly.union_all())).to_numpy()
+    return reg[keep]
+
+
+def _region_cells(iso3: str, cells, names: frozenset, level: int = 1) -> np.ndarray:
+    """Indices of cells whose centre lies in the named ADM1 (or ADM2) regions."""
+    if level == 2:
+        g = _adm2_select(iso3, names)
+        if g is None:
+            return np.array([], dtype=np.int64)
+    else:
+        reg = _adm1(iso3)
+        if reg is None:
+            return np.array([], dtype=np.int64)
+        g = reg[reg["shapeName"].isin(names)]
     from .cells import rasterize_labels
-    g = reg[reg["shapeName"].isin(names)]
     if not len(g):
         return np.array([], dtype=np.int64)
     lab = rasterize_labels(cells, g.geometry.reset_index(drop=True), np.ones(len(g), dtype=np.uint32))
@@ -741,9 +783,9 @@ def _place_labels(iso3, r, c, lab, cells, regions):
     """Labels for a place row: a region (admin1 name; units are split along its boundary) or a
     point + radius. The place's cells get units of their own."""
     pt = (r.get("place_type") or "").strip()
-    if pt == "admin1":
+    if pt in ("admin1", "admin2"):
         names = frozenset(x.strip() for x in (r.get("place_name") or "").split("|"))
-        sel = _region_cells(iso3, cells, names)
+        sel = _region_cells(iso3, cells, names, 2 if pt == "admin2" else 1)
         c, lab, newmap = refine(c, lab, cells, sel)
         return c, lab, set(newmap.values()), False
     lon, lat, rad = _f(r.get("lon")), _f(r.get("lat")), _f(r.get("radius_km")) or 10.0

@@ -84,6 +84,8 @@ summary.item { cursor: pointer; }
 .settings { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted); }
 .settings label { display: flex; gap: 8px; align-items: center; }
 .settings input[type=range] { flex: 1; }
+.settings [hidden] { display: none; }
+.settings .note { font-size: 12px; margin-top: -4px; }
 
 .status { position: absolute; left: 50%; top: max(14px, env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 3;
   background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 12px; font-size: 12.5px; color: var(--muted); white-space: nowrap;
@@ -153,6 +155,8 @@ summary.item { cursor: pointer; }
     </div>
     <div class="settings" id="settings" hidden>
       <label for="size">Dot size <input id="size" type="range" min="0.4" max="3" step="0.1" value="1"></label>
+      <label for="dens" class="siteonly">Dot density <input id="dens" type="range" min="-2" max="3" step="1" value="0"></label>
+      <span class="siteonly note" id="densnote"></span>
       <label for="shade"><input type="checkbox" id="shade" checked> Shade groups within each family</label>
       <label for="light"><input type="checkbox" id="light"> Light map</label>
       <div id="loadmore" hidden><button type="button" id="more">Load all dots</button> <span id="loadnote"></span></div>
@@ -192,8 +196,18 @@ let map = null, overlay = null;
 const SITE_TILES = [["low", "dots_low.pmtiles", 0, 9], ["west", "dots_west.pmtiles", 9, 12], ["east", "dots_east.pmtiles", 9, 12],
   ...Array.from({ length: 8 }, (_, i) => ["full" + i, `dots_full_${i}.pmtiles`, 12, 24])];
 const SITE_SAMPLE = 10, SITE_THIN = 1.25, SITE_FULL = 11;   // scripts/site_tiles.py
-const siteRadius = () => ["interpolate", ["linear"], ["zoom"], 0, 0.8 * size, 3, 0.95 * size, 6, 1.25 * size, 9, 1.8 * size, 11.99, 2.3 * size,
-  12, 1.4 * size, 14, 2.1 * size, 16, 3.2 * size, 17, 4 * size];
+// Dot density (Settings): tiles are loaded `dens` zoom levels deeper than the view (tileSize 512/2^dens),
+// so +1 shows the next zoom's dots and +3 shows every dot from about zoom 9; negative values show fewer.
+let dens = 0;
+const siteRadius = () => {
+  // sampled dots grow with zoom up to the switch to every dot (zoom 12, or 12 - dens), then restart smaller
+  const up = Math.max(dens, 0), sw = 12 - dens;
+  let st = [[0, 0.8], [3, 0.95], [6, 1.25], [9, 1.8], [11.99, 2.3]].map(([z, r]) => [z - up, r]);
+  st.push([sw - 0.01, 2.3], ...[[12, 1.4], [14, 2.1], [16, 3.2], [17, 4]].map(([z, r]) => [z - dens, r]));
+  st = st.filter(([z], i) => z >= 0 && (i === 0 || z > st[i - 1][0])).map(([z, r]) => [z, r * size]);
+  if (st[0][0] > 0) st.unshift([0, st[0][1]]);
+  return ["interpolate", ["linear"], ["zoom"], ...st.flat()];
+};
 function siteColour() {
   const e = ["match", ["get", "g"]];
   for (const n of meta.nodes) if (!(kids.get(n.g)?.length)) e.push(n.g, colourOf(n));
@@ -207,23 +221,132 @@ function siteFilter() {
   if (!on.length) return ["==", ["get", "g"], -1];      // matches no dot
   return ["match", ["get", "g"], on, true, false];
 }
+// ---- dot density: the "ddots" protocol builds each view tile from the tiles `dens` zooms deeper
+// (merging 4^dens child tiles) or from a crop of a shallower tile (dens < 0). Points only. ----
+const pmCache = new Map(), pmHdr = new Map();
+const pmOf = url => { let p = pmCache.get(url); if (!p) { p = new pmtiles.PMTiles(url); pmCache.set(url, p); } return p; };
+const tileHref = file => new URL(file, document.baseURI).href;
+function pbfVarint(b, s) { let v = 0, sh = 0, x; do { x = b[s.i++]; v += (x & 0x7f) * 2 ** sh; sh += 7; } while (x & 0x80); return v; }
+function pbfSkip(b, s, wt) { if (wt === 0) pbfVarint(b, s); else if (wt === 1) s.i += 8; else if (wt === 2) { const n = pbfVarint(b, s); s.i += n; } else if (wt === 5) s.i += 4; }
+function mvtDecodeInto(b, groups, f, ox, oy, E, clip) {
+  const s = { i: 0 };
+  while (s.i < b.length) {
+    const tag = pbfVarint(b, s);
+    if (tag >> 3 !== 3 || (tag & 7) !== 2) { pbfSkip(b, s, tag & 7); continue; }
+    const end = pbfVarint(b, s) + s.i, keys = [], vals = [], feats = [];
+    let ext = 4096;
+    while (s.i < end) {
+      const t = pbfVarint(b, s), fld = t >> 3, wt = t & 7;
+      if (fld === 3 && wt === 2) { const n = pbfVarint(b, s); keys.push(new TextDecoder().decode(b.subarray(s.i, s.i + n))); s.i += n; }
+      else if (fld === 4 && wt === 2) {
+        const ve = pbfVarint(b, s) + s.i; let v = null;
+        while (s.i < ve) { const vt = pbfVarint(b, s), vf = vt >> 3;
+          if (vf === 4 || vf === 5) v = pbfVarint(b, s); else if (vf === 6) { const z = pbfVarint(b, s); v = z % 2 ? -(z + 1) / 2 : z / 2; } else pbfSkip(b, s, vt & 7); }
+        vals.push(v);
+      } else if (fld === 2 && wt === 2) { const n = pbfVarint(b, s); feats.push([s.i, s.i + n]); s.i += n; }
+      else if (fld === 5 && wt === 0) ext = pbfVarint(b, s);
+      else pbfSkip(b, s, wt);
+    }
+    const gk = keys.indexOf("g"), k2 = f * E / ext;
+    for (const [a, e] of feats) {
+      const fs = { i: a }; let g = null, geo = null;
+      while (fs.i < e) {
+        const t = pbfVarint(b, fs), fld = t >> 3;
+        if (fld === 2 && (t & 7) === 2) { const fe = pbfVarint(b, fs) + fs.i; while (fs.i < fe) { const kk = pbfVarint(b, fs), vv = pbfVarint(b, fs); if (kk === gk) g = vals[vv]; } }
+        else if (fld === 4 && (t & 7) === 2) { const n = pbfVarint(b, fs); geo = [fs.i, fs.i + n]; fs.i += n; }
+        else pbfSkip(b, fs, t & 7);
+      }
+      if (g == null || !geo) continue;
+      let arr = groups.get(g); if (!arr) groups.set(g, arr = []);
+      const gs = { i: geo[0] }; let cx = 0, cy = 0;
+      while (gs.i < geo[1]) {
+        const cmd = pbfVarint(b, gs), id = cmd & 7, cnt = cmd >> 3;
+        if (id === 7) continue;
+        for (let q = 0; q < cnt; q++) {
+          const dx = pbfVarint(b, gs), dy = pbfVarint(b, gs);
+          cx += dx % 2 ? -(dx + 1) / 2 : dx / 2; cy += dy % 2 ? -(dy + 1) / 2 : dy / 2;
+          if (id !== 1) continue;
+          const X = Math.round(cx * k2 + ox), Y = Math.round(cy * k2 + oy);
+          if (clip && (X < 0 || Y < 0 || X >= E || Y >= E)) continue;
+          arr.push(X, Y);
+        }
+      }
+    }
+  }
+}
+class PbfW {
+  constructor() { this.b = new Uint8Array(4096); this.n = 0; }
+  need(k) { if (this.n + k > this.b.length) { const nb = new Uint8Array(Math.max(this.b.length * 2, this.n + k)); nb.set(this.b.subarray(0, this.n)); this.b = nb; } }
+  v(x) { this.need(10); while (x >= 0x80) { this.b[this.n++] = (x & 0x7f) | 0x80; x = Math.floor(x / 128); } this.b[this.n++] = x; }
+  msg(tag, w) { this.v(tag); this.v(w.n); this.need(w.n); this.b.set(w.b.subarray(0, w.n), this.n); this.n += w.n; }
+  str(tag, t) { const u = new TextEncoder().encode(t); this.v(tag); this.v(u.length); this.need(u.length); this.b.set(u, this.n); this.n += u.length; }
+}
+function mvtEncode(groups, E) {
+  const L = new PbfW(); L.v(120); L.v(2); L.str(10, "dots"); L.str(26, "g");
+  let i = 0;
+  for (const [g, pts] of groups) {
+    if (!pts.length) continue;
+    const V = new PbfW(); V.v(32); V.v(g); L.msg(34, V);
+    const F = new PbfW(), T = new PbfW(), G = new PbfW();
+    T.v(0); T.v(i++); F.msg(18, T); F.v(24); F.v(1);
+    G.v(1 | (pts.length / 2) << 3); let px = 0, py = 0;
+    for (let q = 0; q < pts.length; q += 2) { const dx = pts[q] - px, dy = pts[q + 1] - py; G.v(dx < 0 ? -2 * dx - 1 : 2 * dx); G.v(dy < 0 ? -2 * dy - 1 : 2 * dy); px = pts[q]; py = pts[q + 1]; }
+    F.msg(34, G); L.msg(18, F);
+  }
+  L.v(40); L.v(E);
+  const out = new PbfW(); out.msg(26, L);
+  return out.b.slice(0, out.n).buffer;
+}
+async function ddotsTile(params) {
+  const m = /^ddots:\/\/(-?\d+)\/(.+)\/(\d+)\/(\d+)\/(\d+)$/.exec(params.url);
+  const d = +m[1], p = pmOf(decodeURIComponent(m[2])), z = +m[3], x = +m[4], y = +m[5], E = 4096;
+  const h = await p.getHeader(), dz = Math.max(h.minZoom, Math.min(h.maxZoom, z + d)), groups = new Map();
+  if (dz >= z) {
+    const n = 2 ** (dz - z), jobs = [];
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++)
+      jobs.push(p.getZxy(dz, x * n + i, y * n + j).then(r => r && r.data && mvtDecodeInto(new Uint8Array(r.data), groups, 1 / n, i * E / n, j * E / n, E, false)));
+    await Promise.all(jobs);
+  } else {
+    const n = 2 ** (z - dz), px = Math.floor(x / n), py = Math.floor(y / n);
+    const r = await p.getZxy(dz, px, py);
+    if (r && r.data) mvtDecodeInto(new Uint8Array(r.data), groups, n, -(x - px * n) * E, -(y - py * n) * E, E, true);
+  }
+  return { data: mvtEncode(groups, E) };
+}
 function siteAddDots() {
   if (!map || !meta || map.getSource("dots-low")) return;
   if (!map.isStyleLoaded()) { setTimeout(siteAddDots, 150); return; }   // style still loading: try again shortly
+  if (dens && SITE_TILES.some(([, file]) => !pmHdr.has(file))) {        // tile headers (zoom range, bounds) first
+    Promise.all(SITE_TILES.map(([, file]) => pmOf(tileHref(file)).getHeader().then(h => pmHdr.set(file, h)))).then(siteAddDots);
+    return;
+  }
   const before = map.getLayer(LABELS_FROM()) ? LABELS_FROM() : undefined;
   for (const [k, file, minz, maxz] of SITE_TILES) {
-    map.addSource("dots-" + k, { type: "vector", url: "pmtiles://" + new URL(file, document.baseURI).href });
-    map.addLayer({ id: "dots-" + k, type: "circle", source: "dots-" + k, "source-layer": "dots", minzoom: minz, maxzoom: maxz,
+    const h = pmHdr.get(file);
+    map.addSource("dots-" + k, !dens ? { type: "vector", url: "pmtiles://" + tileHref(file) } : {
+      type: "vector", tiles: [`ddots://${dens}/${encodeURIComponent(tileHref(file))}/{z}/{x}/{y}`],
+      minzoom: Math.max(0, h.minZoom - dens), maxzoom: Math.max(h.maxZoom, h.minZoom - dens),
+      bounds: [h.minLon, h.minLat, h.maxLon, h.maxLat] });
+    map.addLayer({ id: "dots-" + k, type: "circle", source: "dots-" + k, "source-layer": "dots",
+      minzoom: Math.max(0, minz ? minz - dens : 0), maxzoom: Math.min(24, Math.max(0, maxz - dens)),
       paint: { "circle-color": siteColour(), "circle-radius": siteRadius(), "circle-opacity": 0.92, "circle-pitch-alignment": "map" },
       ...(siteFilter() ? { filter: siteFilter() } : {}) }, before);
   }
+}
+function siteRemoveDots() {
+  if (!map) return;
+  for (const [k] of SITE_TILES) { if (map.getLayer("dots-" + k)) map.removeLayer("dots-" + k); if (map.getSource("dots-" + k)) map.removeSource("dots-" + k); }
+}
+function densNote() {
+  const el = $("densnote");
+  if (el) el.textContent = `Here 1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people` + (dens >= 2 ? " · high density loads much more data and can be slow on phones" : "");
 }
 function siteUpdate() {
   if (!map || !map.getSource("dots-low")) return;
   const col = siteColour(), f = siteFilter(), r = siteRadius();
   for (const [k] of SITE_TILES) { map.setPaintProperty("dots-" + k, "circle-color", col); map.setPaintProperty("dots-" + k, "circle-radius", r); map.setFilter("dots-" + k, f); }
 }
-const sitePerDot = z => z >= 12 ? 100 : Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
+const sitePerDot = z => (z += dens) >= 12 ? 100 : Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
 
 let meta, deckgl, low = null, places = [], tileList = new Set(), size = 1, shaded = true, zoom = 1.6, startZoom = 1.6;
 const chunks = [];
@@ -486,7 +609,7 @@ async function openAbout() {
 $("aboutbtn").addEventListener("click", () => openAbout().catch(e => { $("csrc").textContent = "Could not load the source list: " + e.message; }));
 $("aboutclose").addEventListener("click", () => { $("about").hidden = true; $("aboutbtn").focus(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("about").hidden) $("aboutclose").click(); });
-$("setbtn").addEventListener("click", () => { const s = $("settings"); s.hidden = !s.hidden; $("setbtn").setAttribute("aria-expanded", String(!s.hidden)); });
+$("setbtn").addEventListener("click", () => { const s = $("settings"); s.hidden = !s.hidden; if (!s.hidden && SITE) densNote(); $("setbtn").setAttribute("aria-expanded", String(!s.hidden)); });
 
 // ---- detail tiles: the zoom-3 web-mercator tiles on screen, fetched once each ----
 const tiles = new Map();          // "x_y" -> tile data (null while loading)
@@ -510,7 +633,7 @@ function onView({ viewState }) {
   zoom = viewState.zoom;
   if (!SITE) needTiles(viewState);
   if (!pillGone && loadedOnce && Math.abs(zoom - startZoom) > 0.15) { pillGone = true; $("status").classList.add("gone"); }
-  if (SITE) return viewState;          // MapLibre handles zoom-dependent dot size itself
+  if (SITE) { if (!$("settings").hidden) densNote(); return viewState; }   // MapLibre handles zoom-dependent dot size itself
   const bucket = [Math.round(zoom * 8), zoom >= DETAIL, zoom >= 4.5, zoom >= 5.5].join();
   if (bucket !== lastBucket) { lastBucket = bucket; redraw(); }
   return viewState;
@@ -521,6 +644,7 @@ async function main() {
   if (SITE) {
     const protocol = new pmtiles.Protocol();
     maplibregl.addProtocol("pmtiles", protocol.tile);
+    maplibregl.addProtocol("ddots", ddotsTile);
     map = new maplibregl.Map({ container: "map", style: STYLE(), center: [30, 22], zoom, minZoom: -1, maxZoom: 17, renderWorldCopies: true,
       attributionControl: { compact: true }, pixelRatio: Math.min(devicePixelRatio || 1, 3), fadeDuration: 0 });
     map.dragRotate.disable(); map.touchZoomRotate.disableRotation();
@@ -588,6 +712,9 @@ async function loadChunks(list) {
 }
 $("more").addEventListener("click", () => { $("loadnote").textContent = "Loading…"; loadChunks(meta.chunks); });
 $("size").addEventListener("input", e => { size = +e.target.value; redraw(); });
+$("dens").addEventListener("change", e => { dens = +e.target.value; if (map && meta) { siteRemoveDots(); siteAddDots(); } densNote(); });
+$("dens").addEventListener("input", e => { dens = +e.target.value; densNote(); });
+if (!SITE) document.querySelectorAll(".siteonly").forEach(e => e.hidden = true);
 $("hidepanel").addEventListener("click", () => { $("panel").hidden = true; $("showpanel").hidden = false; $("showpanel").focus(); });
 $("showpanel").addEventListener("click", () => { $("panel").hidden = false; $("panel").dataset.open = "true"; $("showpanel").hidden = true; $("hidepanel").focus(); });
 $("handle").addEventListener("click", () => { const p = $("panel"), o = p.dataset.open !== "true"; p.dataset.open = String(o); $("handle").setAttribute("aria-expanded", String(o)); });

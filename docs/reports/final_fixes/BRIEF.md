@@ -15,7 +15,7 @@ Do not edit code; do not run builds. Write only the files your task names.
 convert: `iso3,place_type,place_name,lon,lat,radius_km,from_group,to_mix,share_of_from,source,url,year,confidence,note`
  - Inside the place, `share_of_from` (0–1) of `from_group`'s people become `to_mix`
    (`leaf:weight|leaf:weight`, weights normalised). `from_group` `*` = everyone in the place
-   (except groups in to_mix). place_type `admin1` (place_name = ADM1 shapeName; several names
+   (the place then has exactly the cited mix). place_type `admin1` (place_name = ADM1 shapeName; several names
    separated by |) or `point` (lon, lat, radius_km). Unit totals don't change.
  - Use for regional identities and whole-region compositions, e.g. Okinawa: from eas.japanese
    share 0.9 to eas.ryukyuan; Catalonia: from seu.spanish share x to seu.catalan; Guangdong: from
