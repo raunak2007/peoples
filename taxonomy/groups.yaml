@@ -9417,7 +9417,6 @@
   - Tirahi
   - Domaaki
   - Dameli
-  - Pawari
   - Kanauji
   - Other Indo-Aryan South Asian
   - Other Indo-Aryan mother tongues
@@ -10049,7 +10048,6 @@
   - Kota
   - Koraga
   - Kadar
-  - Muthuvan
   - Konda Reddi
   tags:
   - indigenous
@@ -15938,7 +15936,6 @@
   - Sanu
   - Sane
   - San (Burkina Faso)
-  - Matya
   - Maka
   tags: []
   external:
@@ -17446,13 +17443,10 @@
   parent: waf.lower_niger
   endonym: null
   alt_names:
-  - Abua
-  - Ogba
   - Egbema
   - Engenni
   - Agatu
   - Yala
-  - Etulo
   - Ogoja
   - Ekajuk
   - Abakaliki
@@ -17809,7 +17803,6 @@
   - Rukuba
   - Bache
   - Ninzo
-  - Kurama
   - Kagoma
   - Ikulu
   - Chawai
@@ -17817,17 +17810,12 @@
   - Gure
   - Kahugu
   - Duguza
-  - Dukawa
   - Reshe
   - Gungawa
   - Lopa
-  - Ichen
   - Tigon
   - Ndoro
-  - Yandang
-  - Fyam
   - Buji
-  - Pyem
   - Jere
   - Ron
   tags: []
@@ -18268,29 +18256,23 @@
   parent: waf.chadic
   endonym: null
   alt_names:
-  - Gidar
   - Lamang
   - Glavda
   - Guduf
   - Zulgo
   - Podoko
-  - Mada (Cameroon)
-  - Daba
   - Mbuko
   - Hide
-  - Kofyar
   - Montol
   - Pyapun
   - Ron
   - Fyer
   - Dass
   - Zaar
-  - Saya
   - Polchi
   - Geji
   - Zeem
   - Miya
-  - Warji
   - Kanakuru
   - Dera
   - Nancere
@@ -18635,9 +18617,6 @@
   - Mundu
   - Kare
   - Bakare
-  - Yungur
-  - Waja
-  - Tula
   - Kam
   - Dadiya
   - Awak
@@ -19209,16 +19188,10 @@
   parent: bnt.northwest
   endonym: null
   alt_names:
-  - Bafia
-  - Yambassa
-  - Banen
-  - Bakoko
   - Malimba
   - Pongo
   - Balong
   - Mbo
-  - Banyang
-  - Kenyang
   - Lumbu
   - Vungu
   - Sanga (Cameroon)
@@ -19369,7 +19342,6 @@
   - Aghem
   - Bafanji
   - Babanki
-  - Oku
   - Noni
   - Mbembe (Cameroon)
   - Ndop
@@ -21115,15 +21087,11 @@
   parent: bnt.great_lakes
   endonym: null
   alt_names:
-  - Batuku
   - Banyabindi
   - Basongora
-  - Batagwenda
   - Banyabutumbi
-  - Banyara
   - Vira
   - Joba
-  - Nyambo
   - Hangaza
   - Subi
   - Shubi
@@ -23245,7 +23213,6 @@
   - Reel
   - Burun
   - Chai
-  - Chope (Uganda)
   - Dhopaluo
   tags: []
   external:
@@ -24374,8 +24341,6 @@
   - Mimi
   - Kibet
   - Dar Fur Daju
-  - Kwegu
-  - Koegu
   - Tennet
   - Kacipo
   - Balesi
@@ -24385,7 +24350,6 @@
   - Gule
   - Tepeth
   - So
-  - Nyangea
   - Kenga
   - Midob
   - Birgid
@@ -25623,16 +25587,11 @@
   parent: horn.omotic
   endonym: null
   alt_names:
-  - Gidicho
-  - Haro
   - Ganza
-  - Nao
   - Kontoma
   - Gayil
-  - Ganjule
   - Bosha
   - Anfillo
-  - Kachama
   - Mosiye (Omotic)
   - Shita (Omotic)
   tags: []
@@ -42116,7 +42075,6 @@
   - Bentho Oriya
   - Bartika
   - Dulia
-  - Holva
   - Sanrona
   - Sidhopaiko
   tags: []
@@ -42780,3 +42738,1706 @@
     epr: null
   notes: 'Proposal (multiracial): Mixed White and Arab / North African / West Asian parentage (UK 2021 write-ins; Canada 2021
     White and Arab, White and West Asian) Source: ONS Census 2021 TS022; Statistics Canada 98-10-0324-01'
+- id: seu.asturian
+  gid: 3519
+  name: Asturian
+  level: 3
+  parent: seu.iberian
+  endonym: Asturianos
+  alt_names:
+  - Asturians
+  - Asturianos
+  - Asturianu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (subethnic): Regional identity of Asturias: only Asturian 2.3% + more Asturian than Spanish 17.3% = 19.6%
+    (CIS 3409, May 2023, n=214; low confidence: CIS 2940 in 2012 gave 7.5%); applied by taxonomy/overlays/convert_subethnic.csv
+    (about 172k) plus Asturias-born elsewhere in Spain (convert_subethnic_diaspora.csv, about 28k). Own language (Asturian/Bable)
+    Source: CIS estudio 3409, Estudio sobre identidades culturales, nacionales y europeas (May 2023), P10, microdata https://www.cis.es/documents/d/cis/MD3409'
+- id: seu.aragonese
+  gid: 3520
+  name: Aragonese
+  level: 3
+  parent: seu.iberian
+  endonym: Aragoneses
+  alt_names:
+  - Aragonese people
+  - Aragoneses
+  - Aragonés
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (subethnic): Regional identity of Aragón (statute: ''nacionalidad histórica''): only Aragonese 3.3% + more
+    Aragonese than Spanish 12.8% = 16.1% (CIS 3409, May 2023, n=211; CIS 1563, 1986: 18.6%); applied by convert_subethnic.csv
+    (about 161k) plus Aragón-born elsewhere (about 32k) Source: CIS estudio 3409, Estudio sobre identidades culturales, nacionales
+    y europeas (May 2023), P10, microdata https://www.cis.es/documents/d/cis/MD3409'
+- id: seu.balearic
+  gid: 3521
+  name: Balearic
+  level: 3
+  parent: seu.iberian
+  endonym: Balears
+  alt_names:
+  - Balearic Islanders
+  - Mallorcans
+  - Majorcans
+  - Menorcans
+  - Minorcans
+  - Ibicencos
+  - Eivissencs
+  - Mallorquins
+  - Menorquins
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (subethnic): Regional identity of the Balearic Islands (statute: ''nacionalidad histórica''): only Balearic
+    9.2% + more Balearic than Spanish 20.2% = 29.4% (CIS 3409, May 2023, n=163); applied by convert_subethnic.csv (about 222k)
+    plus Balearic-born elsewhere (about 19k). Island identities (Mallorcan, Menorcan, Ibizan) are alt names; kept apart from
+    seu.catalan because the survey measures Balearic, not Catalan, identity (as for seu.valencian) Source: CIS estudio 3409,
+    Estudio sobre identidades culturales, nacionales y europeas (May 2023), P10, microdata https://www.cis.es/documents/d/cis/MD3409'
+- id: seu.navarrese
+  gid: 3522
+  name: Navarrese
+  level: 3
+  parent: seu.iberian
+  endonym: Navarros
+  alt_names:
+  - Navarrese people
+  - Navarros
+  - Nafarrak
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (subethnic): Regional identity of Navarre: only Navarrese 9.6% + more Navarrese than Spanish 28.7% = 38.2%
+    (CIS 3409, May 2023, n=157), minus the 22% already converted to seu.basque_people in Navarre (convert_rest.csv) because
+    Basque identifiers answer ''Navarrese'' on this item = 16.2%; applied by convert_subethnic.csv (about 84k) plus Navarre-born
+    elsewhere (about 13k). Low confidence Source: CIS estudio 3409, Estudio sobre identidades culturales, nacionales y europeas
+    (May 2023), P10, microdata https://www.cis.es/documents/d/cis/MD3409'
+- id: nwe.savoyard
+  gid: 3523
+  name: Savoyard
+  level: 3
+  parent: nwe.french
+  endonym: Savoyards
+  alt_names:
+  - Savoyards
+  - Savoyard people
+  - Savoisiens
+  - Savoyârds
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (subethnic): Regional identity of Savoy: 30% of adults in the Pays de Savoie consider themselves ''first
+    of all Savoyard'' (Ifop 2025, n=500), the same item used for nwe.breton and nwe.alsatian; applied to Savoie and Haute-Savoie
+    by convert_subethnic.csv (about 0.30M) Source: Ifop for Régions et Peuples Solidaires, Radioscopie du régionalisme en
+    2025 (Aug 2025), https://www.ehbai.eus/wp-content/uploads/2025/08/Enquete-RPS-Inkesta.pdf'
+- id: seu.venetian
+  gid: 3524
+  name: Venetian
+  level: 3
+  parent: seu.italian
+  endonym: Vèneti
+  alt_names:
+  - Venetians
+  - Veneti
+  - Vèneti
+  - Venetian people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (subethnic): Regional identity of Veneto: 29% of Veneto residents choose the Region as their main territorial
+    identity (Demos & Pi, Osservatorio sul Nord Est, May 2020), the same kind of item as the Sardinian row; applied by convert_subethnic.csv
+    (about 1.23M) plus Veneto-born elsewhere in Italy (about 0.17M, ISTAT 2011 birthplace matrix). Low confidence; Venetian
+    language; Veneto regional law 28/2016 recognises the ''popolo veneto'' Source: Demos & Pi, L''identità territoriale del
+    Veneto (May 2020), http://www.demos.it/a01737.php'
+- id: waf.zaar
+  gid: 3525
+  name: Zaar (Sayawa)
+  level: 3
+  parent: waf.chadic
+  endonym: Zaar
+  alt_names:
+  - Sayawa
+  - Saya
+  - Seya
+  - Vikzar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''sayawa/siyawa'' 0.273%
+    (~642,900 in 2026; conservative 298,400). Remove ''Zaar'' and ''Saya'' from waf.other_chadic alt_names. Source: Nigeria
+    Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131,
+    survey-weighted share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.waja
+  gid: 3526
+  name: Waja
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: Wiyaa
+  alt_names:
+  - Wajawa
+  - Deruwo
+  - Nyan Wiyau
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_adamawa_ubangi; NDHS 2023-24 code ''waja'' 0.185% (~435,900
+    in 2026; conservative 319,900). Remove ''Waja'' from waf.other_adamawa_ubangi alt_names. Source: Nigeria Demographic and
+    Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.ogba
+  gid: 3527
+  name: Ogba
+  level: 3
+  parent: waf.lower_niger
+  endonym: Ogba
+  alt_names:
+  - Ogba people
+  - Egnih
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_lower_niger; NDHS 2023-24 code ''ogba'' 0.181% (~425,500
+    in 2026; conservative 279,500). Remove ''Ogba'' from waf.other_lower_niger alt_names. Source: Nigeria Demographic and
+    Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.kofyar
+  gid: 3528
+  name: Kofyar
+  level: 3
+  parent: waf.chadic
+  endonym: Kofyar
+  alt_names:
+  - Kwalla
+  - Kwagallak
+  - Mernyang
+  - Mirriam
+  - Doemak
+  - Dimmuk
+  - Jipal
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''kwalla+mirnang+kofyar+dumak''
+    0.162% (~380,500 in 2026; conservative 175,900). Sum of DHS codes 335 kwalla, 214 mirnang, 188 kofyar, 334 dumak (Kofyar
+    sub-groups), each with its largest cluster left out. Remove ''Kofyar'' from waf.other_chadic alt_names. Source: Nigeria
+    Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131,
+    survey-weighted share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.boghom
+  gid: 3529
+  name: Boghom
+  level: 3
+  parent: waf.chadic
+  endonym: Boghom
+  alt_names:
+  - Bogom
+  - Boghomawa
+  - Burom (Kanam)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''bogom'' 0.125% (~292,900
+    in 2026; conservative 166,100). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s
+    (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit;
+    aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.ninzo
+  gid: 3530
+  name: Ninzo (Ninzam)
+  level: 3
+  parent: waf.middle_belt
+  endonym: Ninzo
+  alt_names:
+  - Ninzam
+  - Ninzom
+  - Gbhu
+  - Hate
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''ninzom'' 0.052% (~121,800
+    in 2026; conservative 101,900). Remove ''Ninzo'' from waf.other_middle_belt alt_names. Source: Nigeria Demographic and
+    Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.eloyi
+  gid: 3531
+  name: Eloyi (Afo)
+  level: 3
+  parent: waf.lower_niger
+  endonym: Eloyi
+  alt_names:
+  - Afo
+  - Afu
+  - Ajiri
+  - Epe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''afo'' 0.144% (~337,900
+    in 2026; conservative 94,800). Idomoid language; DHS code 10 is mapped to waf.other_middle_belt. Source: Nigeria Demographic
+    and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.tula
+  gid: 3532
+  name: Tula
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: Kotule
+  alt_names:
+  - Tula people
+  - Kutule
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_adamawa_ubangi; NDHS 2023-24 code ''tula'' 0.062% (~146,000
+    in 2026; conservative 75,400). Remove ''Tula'' from waf.other_adamawa_ubangi alt_names. Source: Nigeria Demographic and
+    Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.obolo
+  gid: 3533
+  name: Obolo (Andoni)
+  level: 3
+  parent: waf.lower_niger
+  endonym: Obolo
+  alt_names:
+  - Andoni
+  - Andonians
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_lower_niger; NDHS 2023-24 code ''andoni'' 0.043% (~100,800
+    in 2026; conservative 71,800). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.ron
+  gid: 3534
+  name: Ron (Challa)
+  level: 3
+  parent: waf.chadic
+  endonym: Run
+  alt_names:
+  - Challa
+  - Chala
+  - Ron people
+  - Daffo-Butura
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''chala'' 0.051% (~120,900
+    in 2026; conservative 64,200). Remove ''Ron'' from the alt_names of waf.other_chadic and waf.other_middle_belt. Source:
+    Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity
+    v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.kurama
+  gid: 3535
+  name: Kurama (Akurmi)
+  level: 3
+  parent: waf.middle_belt
+  endonym: Akurmi
+  alt_names:
+  - Kurama
+  - Tikurami
+  - Bakurama
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''kurama'' 0.055% (~129,900
+    in 2026; conservative 61,500). Remove ''Kurama'' from waf.other_middle_belt alt_names. Source: Nigeria Demographic and
+    Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.warji
+  gid: 3536
+  name: Warji
+  level: 3
+  parent: waf.chadic
+  endonym: Sirzakwai
+  alt_names:
+  - Warjawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''warjawa'' 0.121% (~284,400
+    in 2026; conservative 55,600). Remove ''Warji'' from waf.other_chadic alt_names. Source: Nigeria Demographic and Health
+    Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share
+    of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.hun_saare
+  gid: 3537
+  name: Hun-Saare (Dukawa)
+  level: 3
+  parent: waf.middle_belt
+  endonym: Hun-Saare
+  alt_names:
+  - Dukawa
+  - Duka
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''dukawa'' 0.064% (~150,100
+    in 2026; conservative 53,800). Remove ''Dukawa'' from waf.other_middle_belt alt_names. Source: Nigeria Demographic and
+    Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.yendang
+  gid: 3538
+  name: Yendang
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: Yendang
+  alt_names:
+  - Yandang
+  - Nyandang
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_adamawa_ubangi; NDHS 2023-24 code ''yandang'' 0.098%
+    (~230,400 in 2026; conservative 53,900). Remove ''Yandang'' from waf.other_middle_belt alt_names. Source: Nigeria Demographic
+    and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.lala_roba
+  gid: 3539
+  name: Lala-Roba
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: null
+  alt_names:
+  - Lala-Roba
+  - Roba
+  - Gworam
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_adamawa_ubangi; NDHS 2023-24 code ''lala'' 0.045% (~106,900
+    in 2026; conservative 43,600). Not the Zambian Lala (bnt.lala). Source: Nigeria Demographic and Health Survey 2023-24
+    (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents
+    (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.nungu
+  gid: 3540
+  name: Nungu (Rindre)
+  level: 3
+  parent: waf.middle_belt
+  endonym: Rindre
+  alt_names:
+  - Rindre
+  - Rendre
+  - Lindiri
+  - Nungu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''rindre'' 0.05% (~118,200
+    in 2026; conservative 43,900). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.amo
+  gid: 3541
+  name: Amo
+  level: 3
+  parent: waf.middle_belt
+  endonym: Timap
+  alt_names:
+  - Amon
+  - Ba
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''amo'' 0.057% (~133,200
+    in 2026; conservative 34,600). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.numana
+  gid: 3542
+  name: Numana
+  level: 3
+  parent: waf.middle_belt
+  endonym: Numana
+  alt_names:
+  - Nunku
+  - Gbantu
+  - Numbu
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''numana'' 0.088% (~206,700
+    in 2026; conservative 26,500). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.mushere
+  gid: 3543
+  name: Mushere
+  level: 3
+  parent: waf.chadic
+  endonym: Mushere
+  alt_names:
+  - Mushere people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''mushere'' 0.111% (~261,700
+    in 2026; conservative 25,100). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.ichen
+  gid: 3544
+  name: Ichen (Etkywan)
+  level: 3
+  parent: waf.middle_belt
+  endonym: Etkywan
+  alt_names:
+  - Ichen
+  - Itchen
+  - Kentin
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''ichen'' 0.066% (~156,300
+    in 2026; conservative 21,200). Jukunoid. Remove ''Ichen'' from waf.other_middle_belt alt_names. Source: Nigeria Demographic
+    and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.ngamo
+  gid: 3545
+  name: Ngamo
+  level: 3
+  parent: waf.chadic
+  endonym: Ngamo
+  alt_names:
+  - Gamawa
+  - Ngamawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''ngamo'' 0.037% (~86,200
+    in 2026; conservative 45,800). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.abua
+  gid: 3546
+  name: Abua
+  level: 3
+  parent: waf.lower_niger
+  endonym: Abua
+  alt_names:
+  - Abuan
+  - Abua people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_lower_niger; NDHS 2023-24 code ''abua'' 0.031% (~72,500
+    in 2026; conservative 45,100). Closely related to Odual (Abua-Odual group). Remove ''Abua'' from waf.other_lower_niger
+    alt_names. Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR)
+    recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.yungur
+  gid: 3547
+  name: Yungur
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: Ebode
+  alt_names:
+  - Yungur people
+  - Ebode
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_adamawa_ubangi; NDHS 2023-24 code ''yungur'' 0.026%
+    (~61,200 in 2026; conservative 43,000). Remove ''Yungur'' from waf.other_adamawa_ubangi alt_names. Source: Nigeria Demographic
+    and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.pyem
+  gid: 3548
+  name: Pyem (Fyam)
+  level: 3
+  parent: waf.middle_belt
+  endonym: Fyam
+  alt_names:
+  - Pyem
+  - Gyem
+  - Fyam
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_middle_belt; NDHS 2023-24 code ''pyem'' 0.021% (~49,200
+    in 2026; conservative 32,300). Remove ''Pyem'' and ''Fyam'' from waf.other_middle_belt alt_names. Source: Nigeria Demographic
+    and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.etulo
+  gid: 3549
+  name: Etulo
+  level: 3
+  parent: waf.lower_niger
+  endonym: Etulo
+  alt_names:
+  - Utur
+  - Turumawa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_lower_niger; NDHS 2023-24 code ''etulo'' 0.038% (~89,600
+    in 2026; conservative 26,400). Idomoid. Remove ''Etulo'' from waf.other_lower_niger alt_names. Source: Nigeria Demographic
+    and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 51,254 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.chip
+  gid: 3550
+  name: Chip
+  level: 3
+  parent: waf.chadic
+  endonym: Chip
+  alt_names:
+  - Cip
+  - Chip people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_chadic; NDHS 2023-24 code ''chip'' 0.017% (~39,300
+    in 2026; conservative 22,700). Source: Nigeria Demographic and Health Survey 2023-24 (NPC Nigeria and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 51,254 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Nigeria_Standard-DHS_2024.cfm)'
+- id: waf.odual
+  gid: 3551
+  name: Odual
+  level: 3
+  parent: waf.lower_niger
+  endonym: Odual
+  alt_names:
+  - Saka
+  - Odual people
+  - Arusi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: named by a reviewer; Central Delta (Abua-Odual) people of Abua/Odual LGA (Rivers) and Ogbia
+    (Bayelsa); absent from the taxonomy (not even an alt name) Source: Odual clan population 30,028 (Rivers State Ministry
+    of Economic Development and Planning, 1983), as reported by Comson (1987, p. viii) and cited in Wikipedia ''Odual language''
+    (https://en.wikipedia.org/wiki/Odual_language)'
+- id: waf.guidar
+  gid: 3552
+  name: Guidar
+  level: 3
+  parent: waf.chadic
+  endonym: Baynawa
+  alt_names:
+  - Gidar
+  - Guider
+  - Kada
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; EDS-MICS 2018 code ''guidar'' 1.413% (~416,900
+    in 2026; conservative 351,400). Also in Chad (Lere area). Remove ''Gidar'' from waf.other_chadic alt_names. Source: Enquête
+    Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131,
+    survey-weighted share of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: waf.daba
+  gid: 3553
+  name: Daba
+  level: 3
+  parent: waf.chadic
+  endonym: Daba
+  alt_names:
+  - Dabba
+  - Mazagway
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; EDS-MICS 2018 code ''daba'' 1.123% (~331,300
+    in 2026; conservative 212,600). Remove ''Daba'' from waf.other_chadic alt_names. Source: Enquête Démographique et de Santé
+    du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of
+    21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.yambassa
+  gid: 3554
+  name: Yambassa (Nugunu)
+  level: 3
+  parent: bnt.northwest
+  endonym: Gunu
+  alt_names:
+  - Yambassa
+  - Nugunu
+  - Bayambassa
+  - Yambasa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''yambassa'' 1.008% (~297,200
+    in 2026; conservative 190,200). Remove ''Yambassa'' from bnt.other_northwest alt_names. Source: Enquête Démographique
+    et de Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.yamba
+  gid: 3555
+  name: Yamba
+  level: 3
+  parent: bnt.grassfields
+  endonym: Yamba
+  alt_names:
+  - Mbem
+  - Bebaroe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in bnt.other_grassfields; EDS-MICS 2018 code ''yamba'' 0.52% (~153,500
+    in 2026; conservative 109,700). Also in Taraba (Nigeria). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS
+    and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed
+    for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.bafia
+  gid: 3556
+  name: Bafia (Rikpa)
+  level: 3
+  parent: bnt.northwest
+  endonym: Bekpak
+  alt_names:
+  - Bafia
+  - Rikpa
+  - Lefa
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''bafia'' 0.374% (~110,500
+    in 2026; conservative 99,800). Remove ''Bafia'' from bnt.other_northwest alt_names. Source: Enquête Démographique et de
+    Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share
+    of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.koonzime
+  gid: 3557
+  name: Koonzime (Nzime)
+  level: 3
+  parent: bnt.northwest
+  endonym: Koonzime
+  alt_names:
+  - Nzime
+  - Zimu
+  - Djimu
+  - Badwe'e
+  - Badjoue
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''kozime'' 0.549% (~161,800
+    in 2026; conservative 76,200). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.tuki
+  gid: 3558
+  name: Tuki (Sanaga)
+  level: 3
+  parent: bnt.northwest
+  endonym: Tuki
+  alt_names:
+  - Sanaga
+  - Bacenga
+  - Baki
+  - Tukombe
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''sanaga'' 0.539% (~159,000
+    in 2026; conservative 75,500). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: waf.mada_cmr
+  gid: 3559
+  name: Mada (Cameroon)
+  level: 3
+  parent: waf.chadic
+  endonym: Mada
+  alt_names:
+  - Mada (Cameroon)
+  - Mada of Mora
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; EDS-MICS 2018 code ''mada'' 0.372% (~109,900
+    in 2026; conservative 67,300). Not the Nigerian Mada (waf.mada). Remove ''Mada (Cameroon)'' from waf.other_chadic alt_names.
+    Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity
+    v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: waf.muyang
+  gid: 3560
+  name: Muyang
+  level: 3
+  parent: waf.chadic
+  endonym: Muyang
+  alt_names:
+  - Mouyang
+  - Myau
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: distinct people lumped in waf.other_chadic; EDS-MICS 2018 code ''mouyang'' 0.38% (~112,100
+    in 2026; conservative 22,800). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.banyang
+  gid: 3561
+  name: Banyang (Kenyang)
+  level: 3
+  parent: bnt.northwest
+  endonym: Bayang
+  alt_names:
+  - Banyang
+  - Kenyang
+  - Banyangi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''banyang'' 0.315% (~93,100
+    in 2026; conservative 82,100). Remove ''Banyang'' and ''Kenyang'' from bnt.other_northwest alt_names. Source: Enquête
+    Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131,
+    survey-weighted share of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.mungaka
+  gid: 3562
+  name: Bali-Nyonga (Mungaka)
+  level: 3
+  parent: bnt.grassfields
+  endonym: Bani'
+  alt_names:
+  - Mungaka
+  - Bali Nyonga
+  - Bali-Nyonga
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_grassfields; EDS-MICS 2018 code ''mungaka'' 0.279%
+    (~82,200 in 2026; conservative 71,300). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s
+    (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit;
+    aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.banen
+  gid: 3563
+  name: Banen (Tunen)
+  level: 3
+  parent: bnt.northwest
+  endonym: Tunen
+  alt_names:
+  - Banen
+  - Penin
+  - Banend
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''banen'' 0.309% (~91,000
+    in 2026; conservative 54,200). Remove ''Banen'' from bnt.other_northwest alt_names. Source: Enquête Démographique et de
+    Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share
+    of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.bakoko
+  gid: 3564
+  name: Bakoko
+  level: 3
+  parent: bnt.northwest
+  endonym: Basoo
+  alt_names:
+  - Bakoko
+  - Elog Mpoo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_northwest; EDS-MICS 2018 code ''bakoko'' 0.146% (~43,200
+    in 2026; conservative 38,600). Remove ''Bakoko'' from bnt.other_northwest alt_names. Source: Enquête Démographique et
+    de Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.aghem
+  gid: 3565
+  name: Aghem (Wum)
+  level: 3
+  parent: bnt.grassfields
+  endonym: Aghem
+  alt_names:
+  - Wum
+  - Yum
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_grassfields; EDS-MICS 2018 code ''aghem'' 0.151% (~44,400
+    in 2026; conservative 38,100). Many Aghem were displaced by the Anglophone crisis (DHS 2018 finds most in Fako and Littoral).
+    Remove ''Aghem'' from bnt.other_grassfields alt_names. Source: Enquête Démographique et de Santé du Cameroun 2018 (INS
+    and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed
+    for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: waf.kutin
+  gid: 3566
+  name: Kutin (Peere)
+  level: 3
+  parent: waf.adamawa_ubangi
+  endonym: Peere
+  alt_names:
+  - Koutine
+  - Kutine
+  - Patapori
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in waf.other_adamawa_ubangi; EDS-MICS 2018 code ''koutine'' 0.247%
+    (~72,900 in 2026; conservative 37,200). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s
+    (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit;
+    aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.ngie
+  gid: 3567
+  name: Ngie
+  level: 3
+  parent: bnt.grassfields
+  endonym: Ngie
+  alt_names:
+  - Ngi
+  - Baminge
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_grassfields; EDS-MICS 2018 code ''ngie'' 0.151% (~44,400
+    in 2026; conservative 33,100). Source: Enquête Démographique et de Santé du Cameroun 2018 (INS and ICF), women''s (IR)
+    and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted share of 21,655 respondents (computed for this audit; aggregate
+    only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: bnt.oku
+  gid: 3568
+  name: Oku
+  level: 3
+  parent: bnt.grassfields
+  endonym: Ebkuo
+  alt_names:
+  - Oku
+  - Uku
+  - Kuo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: distinct people lumped in bnt.other_grassfields; EDS-MICS 2018 code ''oku / uku'' 0.178%
+    (~52,500 in 2026; conservative 27,000). Remove ''Oku'' from bnt.other_grassfields alt_names. Source: Enquête Démographique
+    et de Santé du Cameroun 2018 (INS and ICF), women''s (IR) and men''s (MR) recodes, ethnicity v131/mv131, survey-weighted
+    share of 21,655 respondents (computed for this audit; aggregate only) (https://dhsprogram.com/data/dataset/Cameroon_Standard-DHS_2018.cfm)'
+- id: horn.donga
+  gid: 3569
+  name: Donga
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Donga
+  alt_names:
+  - Donga people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Donga'' in the 2007 census (35,192), mapped to horn.other_cushitic_other
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. 96% in Kembata Timbaro zone; Highland
+    East Cushitic affiliation assumed from location (as in sources/ETH/crosswalk.csv). Source: CSA, 2007 Population and Housing
+    Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural Residence, Sex, and Ethnic Group
+    (zone rows summed over all regions, as read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: horn.nao
+  gid: 3570
+  name: Nao
+  level: 3
+  parent: horn.omotic
+  endonym: Nayi
+  alt_names:
+  - Nayi
+  - Na'o
+  - Nao people
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Nao'' in the 2007 census (9,795), mapped to horn.other_omotic by
+    sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. Named by a reviewer. 61% in Keffa zone (Decha
+    woreda), the rest in Jimma, Bench Maji, Ilubabor and Sheka. Remove ''Nao'' from horn.other_omotic alt_names. Source: CSA,
+    2007 Population and Housing Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural Residence,
+    Sex, and Ethnic Group (zone rows summed over all regions, as read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: horn.mashola
+  gid: 3571
+  name: Mashola (Mashile)
+  level: 3
+  parent: horn.cushitic_other
+  endonym: Mashile
+  alt_names:
+  - Mashola
+  - Mashile
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Mashola'' in the 2007 census (10,408), mapped to horn.other_cushitic_other
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. 60% in Derashe special woreda; East Cushitic
+    affiliation assumed (crosswalk note). Source: CSA, 2007 Population and Housing Census of Ethiopia, Statistical Reports
+    (regional), Table 3.1 Population by Urban-Rural Residence, Sex, and Ethnic Group (zone rows summed over all regions, as
+    read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: horn.gidicho
+  gid: 3572
+  name: Gidicho (Haro)
+  level: 3
+  parent: horn.omotic
+  endonym: Gidicho
+  alt_names:
+  - Haro
+  - Harro
+  - Gidicho
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Gedicho'' in the 2007 census (5,491), mapped to horn.other_omotic
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. Koorete-related Omotic speakers of the
+    Lake Abaya islands; 63% in Gamo Gofa. Remove ''Gidicho'' and ''Haro'' from horn.other_omotic alt_names. Source: CSA, 2007
+    Population and Housing Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural Residence,
+    Sex, and Ethnic Group (zone rows summed over all regions, as read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: horn.kachama
+  gid: 3573
+  name: Kachama-Ganjule
+  level: 3
+  parent: horn.omotic
+  endonym: Gats'ame
+  alt_names:
+  - Qechem
+  - Kachama
+  - Ganjule
+  - Gats-ame
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Qechem'' in the 2007 census (2,586), mapped to horn.other_omotic
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. 76% in Gamo Gofa (Lake Chamo islands
+    and shore). Remove ''Kachama'' and ''Ganjule'' from horn.other_omotic alt_names. Source: CSA, 2007 Population and Housing
+    Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural Residence, Sex, and Ethnic Group
+    (zone rows summed over all regions, as read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: nsa.fadashi
+  gid: 3574
+  name: Fadashi
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Fadashi
+  alt_names:
+  - Fedashe
+  - Fadasi
+  - Bertha-Fadashi
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Fedashe'' in the 2007 census (4,050), mapped to nsa.other_sudanic_other
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. Berta-related; 51% in Mao-Komo special
+    woreda, 15% in Asosa zone. Source: CSA, 2007 Population and Housing Census of Ethiopia, Statistical Reports (regional),
+    Table 3.1 Population by Urban-Rural Residence, Sex, and Ethnic Group (zone rows summed over all regions, as read by sources/ETH/adapter.py)
+    (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: nsa.zilmamu
+  gid: 3575
+  name: Zilmamu
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Zilmamu
+  alt_names:
+  - Zelmam
+  - Tsilmano
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Zelmam'' in the 2007 census (2,703), mapped to nsa.other_sudanic_other
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. Surmic; 60% in Bench Maji zone. Source:
+    CSA, 2007 Population and Housing Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural
+    Residence, Sex, and Ethnic Group (zone rows summed over all regions, as read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: nsa.kwegu
+  gid: 3576
+  name: Kwegu
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: Kwegu
+  alt_names:
+  - Koyego
+  - Koegu
+  - Menja
+  - Yidinit
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: own census category ''Koyego'' in the 2007 census (1,938), mapped to nsa.other_sudanic_other
+    by sources/ETH/crosswalk.csv; a crosswalk change to the new leaf would be exact. Surmic hunter-fishers of the lower Omo
+    (32% in South Omo zone; the rest dispersed). Remove ''Kwegu'' and ''Koegu'' from nsa.other_sudanic_other alt_names. Source:
+    CSA, 2007 Population and Housing Census of Ethiopia, Statistical Reports (regional), Table 3.1 Population by Urban-Rural
+    Residence, Sex, and Ethnic Group (zone rows summed over all regions, as read by sources/ETH/adapter.py) (https://microdata.worldbank.org/catalog/2747/related-materials)'
+- id: sas.powari
+  gid: 3577
+  name: Powari (Pawar)
+  level: 3
+  parent: sas.central
+  endonym: Powari
+  alt_names:
+  - Pawari
+  - Powari
+  - Panwar
+  - Bhoyar Pawar
+  - Pawar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: census mother tongue ''Pawari/Powari'' (325,772 in 2011), mapped to sas.other (Other Indo-Aryan
+    mother tongues) by sources/IND/crosswalk.csv; the Powar/Panwar community of Balaghat, Gondia, Seoni and Chhindwara. Exact
+    fix: crosswalk MT|006466 to the new leaf. Remove ''Pawari'' from sas.other alt_names. Source: Census of India 2011, C-16
+    Population by mother tongue (sub-district), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/10191)'
+- id: sas.lodhi
+  gid: 3578
+  name: Lodhi
+  level: 3
+  parent: sas.central
+  endonym: Lodhi
+  alt_names:
+  - Lodhi (mother tongue)
+  - Lodhanti
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: census mother tongue ''Lodhi'' (139,180 in 2011), mapped to sas.other by sources/IND/crosswalk.csv;
+    spoken by the Lodhi community of Balaghat and Gondia. Exact fix: crosswalk MT|006358 to the new leaf. Source: Census of
+    India 2011, C-16 Population by mother tongue (sub-district), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/10191)'
+- id: dsa.valmiki_agency
+  gid: 3579
+  name: Valmiki (Andhra Agency)
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Valmiki
+  - Valmiki (Visakhapatnam Agency)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Valmiki (Scheduled Areas of Visakhapatnam, Srikakulam, Vizianagaram,
+    East and West Godavari)'' (Andhra Pradesh), 70,513 in 2011, mapped to dsa.other_adivasi_other by sources/IND/crosswalk.csv;
+    exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise Scheduled Tribe population
+    (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.dangi_kunbi
+  gid: 3580
+  name: Kunbi (Dangs)
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Dangi Kunbi
+  - Kunbi (Dangs)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Kunbi (in the Dangs district)'' (Gujarat), 60,646 in 2011, mapped
+    to dsa.other_adivasi_other by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India
+    2011, A-11 Appendix, District-wise Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.kammara
+  gid: 3581
+  name: Kammara
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Kammara (Andhra Agency)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Kammara'' (Andhra Pradesh), 54,163 in 2011, mapped to dsa.other_dravidian_adivasi
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.meda
+  gid: 3582
+  name: Meda (Medari)
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Medari
+  - Gauriga
+  - Burud
+  - Meda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Meda, Medari, Gauriga, Burud'' (Karnataka), 44,160 in 2011, mapped
+    to dsa.other_dravidian_adivasi by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census
+    of India 2011, A-11 Appendix, District-wise Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py
+    (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.mukha_dhora
+  gid: 3583
+  name: Mukha Dhora (Nooka Dhora)
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Nooka Dhora
+  - Mukha Dora
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Mukha Dhora, Nooka Dhora'' (Andhra Pradesh), 42,420 in 2011, mapped
+    to dsa.other_dravidian_adivasi by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census
+    of India 2011, A-11 Appendix, District-wise Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py
+    (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.malai_arayan
+  gid: 3584
+  name: Malai Arayan
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Mala Arayan
+  - Malayarayar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Malai Arayan, Mala Arayan'' (Kerala), 33,216 in 2011, mapped to
+    dsa.other_dravidian_adivasi by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of
+    India 2011, A-11 Appendix, District-wise Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py
+    (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.velip
+  gid: 3585
+  name: Velip
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Velip (Goa)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Velip'' (Goa), 32,032 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.padhar
+  gid: 3586
+  name: Padhar
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Padhar (Nal Sarovar)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Padhar'' (Gujarat), 30,932 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.mavilan
+  gid: 3587
+  name: Mavilan
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Mavilar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Mavilan'' (Kerala), 30,867 in 2011, mapped to dsa.other_dravidian_adivasi
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.yerava
+  gid: 3588
+  name: Yerava
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Ravula
+  - Yerava
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Yerava'' (Karnataka), 30,359 in 2011, mapped to dsa.other_dravidian_adivasi
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.matya
+  gid: 3589
+  name: Matya
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Matia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Matya, Matia'' (Odisha), 30,169 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.omanatya
+  gid: 3590
+  name: Omanatya
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Omanatyo
+  - Amanatya
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Omanatya, Omanatyo, Amanatya'' (Odisha), 28,736 in 2011, mapped
+    to dsa.other_adivasi_other by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India
+    2011, A-11 Appendix, District-wise Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.holva
+  gid: 3591
+  name: Holva
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Holva (Odisha)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Holva'' (Odisha), 28,149 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Remove ''Holva'' from dsa.kotia alt_names (Holva
+    is a separate Odisha tribe). Source: Census of India 2011, A-11 Appendix, District-wise Scheduled Tribe population (named
+    tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.kamar
+  gid: 3592
+  name: Kamar
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Kamar (Chhattisgarh)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Kamar'' (Chhattisgarh), 26,530 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.dal
+  gid: 3593
+  name: Dal
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Dal (Odisha)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Dal'' (Odisha), 25,598 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.parhaiya
+  gid: 3594
+  name: Parhaiya
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Parahiya
+  - Paharia (Palamu)
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Parhaiya'' (Jharkhand), 25,585 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.hasalaru
+  gid: 3595
+  name: Hasalaru
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Hasalar
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Hasalaru'' (Karnataka), 24,466 in 2011, mapped to dsa.other_adivasi_other
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.kotwalia
+  gid: 3596
+  name: Kotwalia (Vitola)
+  level: 3
+  parent: dsa.adivasi_other
+  endonym: null
+  alt_names:
+  - Vitola
+  - Kotwalia
+  - Barodia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Vitola, Kotwalia, Barodia'' (Gujarat), 24,249 in 2011, mapped to
+    dsa.other_adivasi_other by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India
+    2011, A-11 Appendix, District-wise Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.muthuvan
+  gid: 3597
+  name: Muthuvan
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Mudugar
+  - Muduvan
+  - Muthuvan
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Muthuvan, Mudugar, Muduvan'' (Kerala), 23,746 in 2011, mapped to
+    dsa.other_dravidian_adivasi by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Remove ''Muthuvan''
+    from dsa.other_dravidian_adivasi alt_names. Source: Census of India 2011, A-11 Appendix, District-wise Scheduled Tribe
+    population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: dsa.kanikkar
+  gid: 3598
+  name: Kanikkar
+  level: 3
+  parent: dsa.dravidian_adivasi
+  endonym: null
+  alt_names:
+  - Kanikaran
+  - Kani
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Kanikaran, Kanikkar'' (Kerala), 21,251 in 2011, mapped to dsa.other_dravidian_adivasi
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: tbu.bhot_hp
+  gid: 3599
+  name: Bhot (Himachal Pradesh)
+  level: 3
+  parent: tbu.tibetic
+  endonym: null
+  alt_names:
+  - Bodh
+  - Spitian Bhot
+  - Lahauli Bhot
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: named Scheduled Tribe ''Bhot, Bodh'' (Himachal Pradesh), 27,191 in 2011, mapped to tbu.other_tibetic
+    by sources/IND/crosswalk.csv; exact fix: crosswalk row to the new leaf. Source: Census of India 2011, A-11 Appendix, District-wise
+    Scheduled Tribe population (named tribes), as read by sources/IND/adapter.py (https://censusindia.gov.in/nada/index.php/catalog/43004)'
+- id: bnt.batagwenda
+  gid: 3600
+  name: Batagwenda
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Banyatagwenda
+  - Tagwenda
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Batagwenda'' (60,296 in 2024), counted in bnt.other_great_lakes by
+    sources/UGA/national_targets.csv. Remove ''Batagwenda'' from bnt.other_great_lakes alt_names if listed. Source: UBOS,
+    National Population and Housing Census 2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024
+    (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: bnt.banyaruguru
+  gid: 3601
+  name: Banyaruguru
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Bunyaruguru
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Banyaruguru'' (53,027 in 2024), counted in bnt.other_great_lakes
+    by sources/UGA/national_targets.csv. Remove ''Banyaruguru'' from bnt.other_great_lakes alt_names if listed. Source: UBOS,
+    National Population and Housing Census 2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024
+    (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: bnt.banyara
+  gid: 3602
+  name: Banyara
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Banyara
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Banyara'' (47,438 in 2024), counted in bnt.other_great_lakes by sources/UGA/national_targets.csv.
+    Remove ''Banyara'' from bnt.other_great_lakes alt_names if listed. Source: UBOS, National Population and Housing Census
+    2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024 (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: bnt.batuku
+  gid: 3603
+  name: Batuku
+  level: 3
+  parent: bnt.great_lakes
+  endonym: null
+  alt_names:
+  - Butuku
+  - Batuku
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Batuku'' (46,412 in 2024), counted in bnt.other_great_lakes by sources/UGA/national_targets.csv.
+    Remove ''Batuku'' from bnt.other_great_lakes alt_names if listed. Source: UBOS, National Population and Housing Census
+    2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024 (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: nsa.chope
+  gid: 3604
+  name: Chope
+  level: 3
+  parent: nsa.nilotic_west
+  endonym: null
+  alt_names:
+  - Chope (Uganda)
+  - Jopalwo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Chope'' (26,029 in 2024), counted in nsa.other_nilotic_west by sources/UGA/national_targets.csv.
+    Remove ''Chope'' from nsa.other_nilotic_west alt_names if listed. Source: UBOS, National Population and Housing Census
+    2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024 (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: nsa.nyangia
+  gid: 3605
+  name: Nyangia
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Nyangea
+  - Nyang'i
+  - Nyangia
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Nyangia'' (24,978 in 2024), counted in nsa.other_sudanic_other by
+    sources/UGA/national_targets.csv. Remove ''Nyangia'' from nsa.other_sudanic_other alt_names if listed. Source: UBOS, National
+    Population and Housing Census 2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024 (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: nsa.napore
+  gid: 3606
+  name: Napore
+  level: 3
+  parent: nsa.sudanic_other
+  endonym: null
+  alt_names:
+  - Napore
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier B: own census category ''Napore'' (24,004 in 2024), counted in nsa.other_sudanic_other by
+    sources/UGA/national_targets.csv. Remove ''Napore'' from nsa.other_sudanic_other alt_names if listed. Source: UBOS, National
+    Population and Housing Census 2024, Final Report Vol. 1 (Main), Table 3.2 Population by Tribe/Ethnicity 2014-2024 (https://www.ubos.org/wp-content/uploads/2024/12/National-Population-and-Housing-Census-2024-Final-Report-Volume-1-Main.pdf#page=63)'
+- id: bnt.nyambo
+  gid: 3607
+  name: Nyambo
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Banyambo
+  alt_names:
+  - Banyambo
+  - Karagwe
+  - Ruyambo
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: self-identification 0.48% (lower round) in Afrobarometer R9/R10, counted in bnt.other_great_lakes
+    by sources/TZA/national_targets.csv. Remove ''Nyambo'' from bnt.other_great_lakes alt_names (proposal of audit 5, blocked
+    then by the leaf rule). Source: Afrobarometer Tanzania Round 9 (2022) and Round 10 (2024) merged data, ethnic group question
+    (Q84A/Q83A), household weights, 2,400 respondents per round; lower of the two rounds'' shares (as tabulated in sources/TZA/NOTES.md)
+    (https://www.afrobarometer.org/data/merged-data/)'
+- id: bnt.rwa
+  gid: 3608
+  name: Rwa (Tanzanian Meru)
+  level: 3
+  parent: bnt.northeast_coast
+  endonym: Varwa
+  alt_names:
+  - Rwa
+  - Wameru
+  - Kirwa
+  - Meru of Arusha
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: self-identification 0.26% (lower round) in Afrobarometer R9/R10, counted in bnt.other_northeast_coast
+    by sources/TZA/national_targets.csv. Chaga-related people of Mount Meru, distinct from the Kenyan Meru (bnt.meru). Source:
+    Afrobarometer Tanzania Round 9 (2022) and Round 10 (2024) merged data, ethnic group question (Q84A/Q83A), household weights,
+    2,400 respondents per round; lower of the two rounds'' shares (as tabulated in sources/TZA/NOTES.md) (https://www.afrobarometer.org/data/merged-data/)'
+- id: bnt.manyema
+  gid: 3609
+  name: Manyema (Tanzania)
+  level: 3
+  parent: bnt.great_lakes
+  endonym: Wamanyema
+  alt_names:
+  - Wamanyema
+  - Manyema
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier A: self-identification 0.3% (lower round) in Afrobarometer R9/R10, counted in bnt.other_northeast_coast
+    by sources/TZA/national_targets.csv. Tanzanian community of Maniema (Congo) origin centred on Ujiji and Tabora. Source:
+    Afrobarometer Tanzania Round 9 (2022) and Round 10 (2024) merged data, ethnic group question (Q84A/Q83A), household weights,
+    2,400 respondents per round; lower of the two rounds'' shares (as tabulated in sources/TZA/NOTES.md) (https://www.afrobarometer.org/data/merged-data/)'
+- id: waf.mbara
+  gid: 3610
+  name: Mbara
+  level: 3
+  parent: waf.chadic
+  endonym: Mbara
+  alt_names:
+  - G'kelendeng
+  - Guelengdeng
+  - Massa de Guelengdeng
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (gaps): Tier C: named by a reviewer; Biu-Mandara (Musgu group) people of Guelendeng on the Logone (Mayo-Kebbi
+    Est); no population figure found outside Ethnologue/Joshua Project, so no placement row (see gaps.md) Source: Tourneux,
+    Seignobos and Lafarge (1986) Les Mbara et leur langue (Tchad), SELAF, Paris (ethnography and grammar) (https://glottolog.org/resource/reference/id/122238)'

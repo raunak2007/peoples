@@ -547,3 +547,26 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   Egyptians) are in the Indo-Aryan South Asian family (owner): Indo-Aryan in origin. They are
   not used to resolve "Asian, not stated" answers. Irish Travellers stay European.
 
+
+## D-048 Roma estimates, European sub-ethnicities, regional identities abroad, missing peoples (2026-12-03)
+
+- **Roma** (owner: concentrated in a few countries): every European country, Turkey, Russia and
+  the Caucasus use the Council of Europe average estimate (or a newer official figure), placed by
+  the census regional distribution or known communities (minorities_roma.csv); Brazil (Calon,
+  500k, low end), Mexico, US and Canada from cited counts. Emigrants take their origin's Romani
+  share as its census counted it, not the estimate (origin.py), which removes the overcount in
+  Germany and Austria. Romani, Dom and Lom peoples are South Asian (Indo-Aryan) by origin.
+- **European sub-ethnicities** by the same survey rule as Catalans: Asturian, Aragonese, Balearic,
+  Navarrese (CIS 3409, 2023), Savoyard (Ifop 2025), Venetian (Demos 2020), Rusyns in Ukraine;
+  each nested under its national group and placed elsewhere in its country by birthplace
+  matrices. Rejected for lack of a survey that puts the identity first: Bavarian, Swabian,
+  Tyrolean, Sicilian, Neapolitan, Lombard, Occitan (4%), Norman, Limburgish, Cretan …
+- **Regional identities abroad**: immigrant-descended Spanish in Latin America split by region of
+  origin (INE PERE 2026; historical shares for Cuba and Puerto Rico) at the home identity rate —
+  Galicians in Argentina, Brazil, Uruguay and Cuba, Canarians in Venezuela and Cuba, Catalans in
+  Argentina, Chile, Mexico and Puerto Rico; Basques and Corsicans now also at the identity rate;
+  Venetians and Friulians in southern Brazil and Argentina; Spanish emigrants in Europe and
+  Andorra. Colonial/immigrant split extended to Cuba, Costa Rica, Peru, Mexico and Puerto Rico.
+- **Missing peoples** (gap audit against Glottolog; docs/reports/final_fixes/gaps.md): 88 groups
+  added (Nigeria, Cameroon, India, Uganda, Tanzania, Ethiopia — Nao, Odual …), 6.9M people; DR
+  Congo, South Sudan, Chad, Papua New Guinea and Myanmar cannot be filled without sources.

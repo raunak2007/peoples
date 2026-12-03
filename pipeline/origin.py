@@ -42,6 +42,38 @@ def _leaves() -> frozenset:
     return frozenset(lt.index[lt["leaf"]])
 
 
+@lru_cache(maxsize=None)
+def _stage_romani_share(iso3: str) -> float | None:
+    """Romani share of the origin country's census/model counts, before overlays raise it to the
+    Council of Europe estimate (stage counts, data/interim/<ISO3>/stage_counts.parquet)."""
+    f = ROOT / "data" / "interim" / iso3 / "stage_counts.parquet"
+    if not f.exists():
+        return None
+    from .resolve import _romani
+    d = pd.read_parquet(f, columns=["group_id", "count"])
+    g = d.groupby("group_id", observed=True)["count"].sum()
+    g = g[[not str(x).startswith("unk.") for x in g.index]]
+    tot = float(g.sum())
+    return float(g[[str(x) in _romani() for x in g.index]].sum()) / tot if tot > 0 else None
+
+
+def _census_romani(o: str, people: dict) -> dict:
+    """Emigrants take the origin's Romani share as its census counted it, not the Council of Europe
+    estimate the map shows at home (owner, round 3): many Roma there declare the majority ethnicity,
+    and applying the estimate to every emigrant doubled Roma in Germany and Austria."""
+    from .resolve import _romani
+    R = _romani()
+    tot = sum(people.values())
+    rom = sum(v for g, v in people.items() if g in R)
+    share = _stage_romani_share(o)
+    if share is None or tot <= 0 or rom <= 0 or rom / tot <= share:
+        return people
+    k = share * tot / rom
+    freed = rom - share * tot
+    rest = tot - rom
+    return {g: (v * k if g in R else v * (1 + freed / rest)) for g, v in people.items()}
+
+
 def origin_mix(origin_iso3: str, destination: str | None = None, min_share: float = MIN_SHARE) -> dict[str, float] | None:
     o = origin_iso3.upper()
     ov = _overrides()
@@ -57,6 +89,7 @@ def origin_mix(origin_iso3: str, destination: str | None = None, min_share: floa
     # Only current leaves: a country built before a taxonomy change can name a group that has
     # since become a branch, which would break every country that takes its migrant mix.
     people = {g: v for g, v in people.items() if g in ok}
+    people = _census_romani(o, people)
     tot = sum(people.values()) or 1
     mix = {g: v / tot for g, v in people.items() if v / tot >= min_share and not g.startswith("unk.")}
     s = sum(mix.values())

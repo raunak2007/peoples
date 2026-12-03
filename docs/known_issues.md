@@ -112,4 +112,12 @@ items listed here; do report anything that is still wrong in the data despite be
   (low confidence, conservative end); departures after the 2026 Iran war are not counted.
 - Bangkok's Isan migrants, Kampala, Luanda, Dar es Salaam, Yangon, Sana'a and Khartoum have no
   citable city composition and keep the model's mix.
+- Missing small peoples: about 40 of ~900 peoples of 100,000+ were missing and are now added; the
+  20,000–100,000 band is only checked where a census or survey names them. DR Congo, South Sudan,
+  Chad, Papua New Guinea and Myanmar have no source that separates small groups. Mbara has a
+  legend entry but no citable count.
+- Roma estimates are Council of Europe averages (ranges are wide: Turkey 0.5–5M, Moldova
+  14k–200k); Brazil's Calon figure is the low end of estimates.
+- Regional identities abroad are applied at the home identity rate to people of that regional
+  origin (no survey measures descendants abroad).
 
