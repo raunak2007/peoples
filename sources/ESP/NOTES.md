@@ -46,7 +46,7 @@ rebuilt, then rebuild ESP. Regenerated on 3 Dec 2026: China's mix is now split i
 
 ## Verification (build of 3 Dec 2026)
 
-- Dots 479,000 (before 478,937); grid population 47.91 M; build 284 s (before 114 s); adapter peak 2.4 GB.
+- Dots 479,004 (before 478,937); grid population 47.91 M; build 262 s (before 114 s); peak memory 3.9 GB.
 - National totals by group: see `docs/reports/city_detail/impl_b.md`. Spanish residual -1.1%, Latin American
   groups +5 to +12%, El Salvador-born now counted (35,000, before in the America remainder), Italians -8%,
   Bulgarians -14%, Dutch -20%; Moroccan, Romanian, Ukrainian, British, French, German within 1.5%.

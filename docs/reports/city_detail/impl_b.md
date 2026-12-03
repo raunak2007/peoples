@@ -6,9 +6,9 @@ Date: 3 December 2026. Steps 4, 6 and 8 of the plan in `audit.md` section 4. Not
 
 | Country | Before | After | Placement inside cities | Build time | Peak memory |
 |---|---|---|---|---|---|
-| ESP | Padrón 2022, municipio (8,131), nationality | Censo 2026, sección censal (36,554 polygons), **country of birth** | Madrid, Barcelona, Valencia: section-level dissimilarity reproduced (Morocco-born 0.35, China-born 0.43 in Madrid; before 0) | 284 s (114 s) | adapter 2.4 GB |
-| DEU | Zensus 2022, 1 km cells | same 1 km counts; dots placed by the Zensus **100 m** grid inside each km | Berlin: share of Turkish dots in 100 m cells with 10%+ Turkish residents 15% -> 24% (source 32%) | 316 s (117 s) | 7.1 GB |
-| CHE | Eurostat 2021 1 km grid, birthplace, national mix | BFS STATPOP 2024 hectares, **nationality** group, canton mix; 1 km units, dots placed by hectare | Zurich: hectare-level D of Portuguese 0.22 (source 0.22; 1 km build 0.10); same pattern in Geneva, Basel, Lausanne | __CHE_T__ | __CHE_M__ |
+| ESP | Padrón 2022, municipio (8,131), nationality | Censo 2026, sección censal (36,554 polygons), **country of birth** | Madrid, Barcelona, Valencia: section-level dissimilarity reproduced (Morocco-born 0.35, China-born 0.43 in Madrid; before 0) | 262 s (114 s) | 3.9 GB |
+| DEU | Zensus 2022, 1 km cells | same 1 km counts; dots placed by the Zensus **100 m** grid inside each km | Berlin: D of Turkish citizens over 100 m sub-units 0.48 -> 0.63 (source 0.60); Polish 0.30 -> 0.61 (0.58) | 316 s (117 s) | 7.1 GB |
+| CHE | Eurostat 2021 1 km grid, birthplace, national mix | BFS STATPOP 2024 hectares, **nationality** group, canton mix; 1 km units, dots placed by hectare | Zurich: hectare-level D of Portuguese 0.22 (source 0.22; 1 km build 0.10); same pattern in Geneva, Basel, Lausanne | 293 s (25 s) | 1.9 GB |
 
 - One core change, backwards compatible: an optional fine placement step in `pipeline/build.py` (section 2).
   One new module, `pipeline/gridlabels.py`. `overlay.py`, `resolve.py` and `origin.py` were not touched.
@@ -117,19 +117,34 @@ values (cells under 20 people pooled into the rest of the km; 1.30 M 100 m sub-u
 100 m weights; 2.6 M (groups the 100 m table has no pattern for, mostly overlay additions) fill the cells up to their
 100 m population.
 
-**Totals.** Unchanged by the method. Against the 18:45 build, 37 of the 57 groups above 0.05% are within 1%;
+**Totals.** Unchanged by the method (total 84,522,080 against 84,522,476). Against the 18:45 build, 31 of the 57
+groups above 0.05% are within 1%;
 the others (Italian -2.5%, Syrian -1.6%, Turkish -1.0%, Punjabi +8%, Palestinian +16%) come from changes to the
 origin builds and overlays made since 18:45: the 1 km stage is identical (counted population 84,408,541.617 and
 unit ratios as before), while the second-generation overlay's target moved from 18,080,792 to 18,081,039.
 
 **Inside cities.** Berlin box (50 x 40 km, EPSG:3035): 1,406 100 m cells have 10%+ Turkish citizens and hold 32%
 of the box's Turkish citizens. With dots spread over each km's cells (the 1 km build), 15% of Turkish dots fall in
-them; now 24%. D (Turkish vs rest) at 1 km is 0.47 in the source; at 100 m 0.63. D computed from dots is
-dominated by sampling noise at 100 m (1,515 Turkish dots in 40,000 cells), so the hot-cell share is the measure
-used. Neukölln and Wedding were already distinct at 1 km; the gain is the block-level contrast inside them.
+them; now 24% (cells under 20 people are pooled per km, and the `iac.turkish` leaf also comes from other
+categories). D from dots is dominated by sampling noise at 100 m (1,513 Turkish dots in 40,000 cells), so D is
+computed from counts over the 100 m sub-units (`refine_fine` output after overlays): fine table (source) | map now
+| each km's counts spread evenly over its sub-units (= the 1 km build):
+
+| City (sub-units) | Turkish | Polish | Syrian |
+|---|---|---|---|
+| Berlin (43,084) | 0.60 / 0.63 / 0.48 | 0.58 / 0.61 / 0.30 | 0.40 / 0.44 / 0.30 |
+| Hamburg (27,685) | 0.61 / 0.64 / 0.42 | 0.68 / 0.70 / 0.35 | 0.47 / 0.49 / 0.32 |
+| Munich (18,127) | 0.55 / 0.56 / 0.31 | 0.64 / 0.65 / 0.26 | 0.37 / 0.39 / 0.22 |
+| Cologne (17,710) | 0.53 / 0.55 / 0.35 | 0.75 / 0.76 / 0.39 | 0.47 / 0.50 / 0.32 |
+| Frankfurt (13,003) | 0.48 / 0.50 / 0.27 | 0.60 / 0.62 / 0.26 | 0.34 / 0.36 / 0.22 |
+
+The map now matches the 100 m table; the small excess is the second-generation overlay adding people where each
+origin already lives. Neukölln and Wedding were already distinct at 1 km; the gain is the block-level contrast
+inside them (and Polish citizens, who cluster by block more than by km).
 
 **Cost.** 316 s (117 s before), peak 7.1 GB (adapter: the 3.1 M-row 100 m table and the 21 M WorldPop
-cells transformed to EPSG:3035; finish: 12.8 M placement rows). Interim files +65 MB.
+cells transformed to EPSG:3035; finish: 12.8 M placement rows, 10 s). Interim files +65 MB (stage_fine_*).
+A `--from-stage` rebuild (the lead's) took 113 s.
 
 ## 5. Switzerland (step 8)
 
@@ -142,8 +157,8 @@ Geneva's EU/EFTA nationals are mostly French and Portuguese, Ticino's Italian, Z
 cells built from the hectares (labels path, rescaled per 10 km cell); dots are placed by hectare (127,700
 hectares with 20+ people, 92% of people, plus the rest of each km).
 
-**Totals (after overlays).** Swiss German 0.0%, German -0.5%, Portuguese +1.3%, French -1.4%, Albanian -1.4%,
-Serb +0.9%, Turkish -1.4%, Ukrainian -0.5%; Romand +8.7% and Swiss Italian +13.4% (Swiss nationals now include
+**Totals (after overlays).** Swiss German +0.1%, German -1.3%, Portuguese +1.4%, French -1.3%, Albanian -1.4%,
+Serb +1.2%, Turkish -1.5%, Ukrainian -0.3%, Polish -1.1%; Romand +8.7% and Swiss Italian +13.4% (Swiss nationals now include
 naturalised residents, many in Romandie and Ticino; birthplace counted them as foreign-born); Italian -3.0%,
 Spanish -31% (Spanish citizens 2024 against Spain-born 2021; the overlay target is reached only partly), Korean
 -47%, Cape Verdean -47%, Japanese -26% (naturalised immigrants from origins the second-generation overlay does not

@@ -614,10 +614,23 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     want_l = sum((e for _, e in parts), pd.Series(dtype=float)).groupby(level=0).sum()
     room = (donors_l * 0.6).reindex(want_l.index, fill_value=0.0)
     scale = (room / want_l).clip(upper=1.0).fillna(0.0)
+    # what a full unit cannot take overflows to the group's other units with room left (fine units
+    # such as census sections fill up; dropping the excess lost ~110k people in Italy)
+    spare = (donors_l * 0.6 - (want_l * scale).reindex(donors_l.index, fill_value=0.0)).clip(lower=0.0)
+    scaled = []
+    for g, e in parts:
+        es = e * scale.reindex(e.index, fill_value=0.0)
+        left = float(e.sum() - es.sum())
+        if left >= PEOPLE_PER_DOT / 2:
+            sp = spare.reindex(e.index, fill_value=0.0)
+            if sp.sum() > 0:
+                extra = sp / sp.sum() * min(left, float(sp.sum()))
+                es = es.add(extra, fill_value=0.0)
+                spare = spare.sub(extra, fill_value=0.0).clip(lower=0.0)
+        scaled.append((g, es))
     add_rows = []
     sg, sw = list(small), np.array(list(small.values()), dtype=float)
-    for g, e in parts:
-        e = e * scale.reindex(e.index, fill_value=0.0)
+    for g, e in scaled:
         x = e.to_numpy() / PEOPLE_PER_DOT
         k = (np.floor(x) + (rng.random(len(x)) < x - np.floor(x))).astype(np.int64)
         labs = np.repeat(e.index.to_numpy(), k)

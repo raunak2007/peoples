@@ -38,6 +38,8 @@ countries are rebuilt, then rebuild CHE.
 
 ## Verification (build of 3 Dec 2026)
 
-- See `docs/reports/city_detail/impl_b.md` for totals by group and the city checks.
+- Build 293 s (before 25 s), peak memory 1.9 GB; dots 89,675 (before 89,657).
+- Hectare-level dissimilarity from counts (STATPOP / map / 1 km build): Portuguese in Zurich 0.22 / 0.22 / 0.10,
+  Albanians in Geneva 0.28 / 0.30 / 0.15. Totals by group and the other cities: `docs/reports/city_detail/impl_b.md`.
 - Rescale ratio (WorldPop / STATPOP) per 10 km cell: median 1.00, p5 0.86; 10 km cells above 1.5 hold 0.3% of
   the grid population (alpine and border cells with a handful of STATPOP residents).

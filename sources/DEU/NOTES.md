@@ -63,3 +63,6 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
   with dots spread evenly inside each km (before) 15% of Turkish dots fell in those cells, now 24%. The rest of
   the gap: cells under 20 people pooled per km, km cells under 50 people using their 10 km composition, and the
   `iac.turkish` leaf also coming from other categories (e.g. Bulgarian citizens) with their own 100 m pattern.
+- Dissimilarity over the 100 m sub-units, computed from counts (100 m table / map / 1 km build): Turkish in Berlin
+  0.60 / 0.63 / 0.48, Polish in Berlin 0.58 / 0.61 / 0.30, Turkish in Munich 0.55 / 0.56 / 0.31; the other big
+  cities are in docs/reports/city_detail/impl_b.md.
