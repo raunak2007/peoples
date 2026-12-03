@@ -9,6 +9,15 @@ register source (rule 8). SSB replaces 1s and 2s with 0 or 3 at municipality lev
 counts are scaled to the municipality's published total of immigrants and their children.
 Each background country gets its ethnic mix from this project's build (pipeline.origin.origin_mix).
 Units: GISCO LAU 2024 (Norway's 357 municipalities after the 2024 reform; codes match 2024).
+
+Oslo (city detail audit, approach B, pipeline.finesplit): the kommune's counts are split over its
+15 bydeler plus Sentrum and Marka by SSB table 13882 (immigrants and Norwegian-born to immigrant
+parents by world region, 1 January 2026): each background country follows its SSB world region
+(taxonomy/country_groups.csv, ssb_world_region: Nordic, EU/EFTA to 2004, new EU, USA/Canada,
+Australia/NZ, Europe outside the EU, Africa, Asia, Latin America, Oceania; stateless, unknown),
+and the residual follows the rest of the bydel's population (Oslo kommune statistikkbank BEF024,
+2026; Sentrum and Marka from 13882's population shares). Bydel polygons: SSB grunnkretser 2026
+(Kartverket WFS) dissolved by the KLASS correspondence bydel 2020 - grunnkrets 2026.
 """
 from __future__ import annotations
 
@@ -97,6 +106,56 @@ def write_crosswalk() -> None:
         w.writerows(rows)
 
 
+CITY = RAW / "city"
+OSLO = "0301"
+GLEAVES = ["G11", "G12", "G13", "G14", "G15", "G21", "G22", "G23", "G24", "G25", "G26", "G91", "G92"]
+
+
+def oslo_fine() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
+    """Oslo bydeler: long table (fine_id, fcat, count) with SSB world regions, REST and _T, and polygons."""
+    meta = json.loads((CITY / "ssb13882_metadata.json").read_text())["variables"]
+    reg = dict(zip(meta[0]["valueTexts"], meta[0]["values"]))
+    lb = dict(zip(meta[2]["valueTexts"], meta[2]["values"]))
+    d = pd.read_csv(CITY / "ssb13882_2026.csv", encoding="latin-1")
+    d["fine_id"] = d.region.map(reg).str[:6]
+    d["fcat"] = d.landbakgrunn.map(lb)
+    d = d[d.fcat.isin(GLEAVES) & ~d.fine_id.isin(["030100", "030199"])]
+    f = d.groupby(["fine_id", "fcat"], as_index=False)["Personer 2026"].sum().rename(columns={"Personer 2026": "count"})
+    # population: BEF024 delbydeler summed to bydel (codes BBDD), Sentrum and Marka from 13882's shares
+    b = pd.read_csv(CITY / "oslo_BEF024_2026.csv", encoding="latin-1")
+    bm = json.loads((CITY / "oslo_BEF024_metadata.json").read_text())["variables"][0]
+    code = dict(zip(bm["valueTexts"], bm["values"]))
+    b["c"] = b.bosted.map(code)
+    b = b[b.c.str.len().between(3, 4) & (b.c.str[:-2].astype(int) <= 15)]
+    pop = b.groupby(OSLO + b.c.str[:-2].str.zfill(2))[b.columns[3]].sum()
+    a = pd.read_csv(CITY / "ssb13882_2026_andel.csv", encoding="latin-1")
+    a.columns = ["region", "kat", "lb", "yr", "var", "v"]
+    a = a.pivot_table(index=["region", "kat", "lb"], columns="var", values="v", aggfunc="first").reset_index()
+    a = a.sort_values("Personer").drop_duplicates("region", keep="last")
+    a["pop"] = a["Personer"] / a["Andel av befolkningen (prosent)"] * 100
+    a["fine_id"] = a.region.map(reg).str[:6]
+    for k in ("030116", "030117"):
+        pop[k] = round(float(a.set_index("fine_id").at[k, "pop"]))
+    imm = f.groupby("fine_id")["count"].sum()
+    rest = (pop - imm.reindex(pop.index, fill_value=0)).clip(lower=0)
+    f = pd.concat([f, pd.DataFrame({"fine_id": rest.index, "fcat": "REST", "count": rest.values}),
+                   pd.DataFrame({"fine_id": pop.index, "fcat": "_T", "count": pop.values})], ignore_index=True)
+    f["parent_id"] = OSLO
+    gk = gpd.read_file(CITY / "oslo_grunnkretser_2026.geojson")
+    k = pd.DataFrame(json.loads((CITY / "klass_bydel_grunnkrets_2026.json").read_text())["correspondenceMaps"])
+    gk["fine_id"] = gk.grunnkretsnummer.map(dict(zip(k.targetCode, k.sourceCode)))
+    if gk.fine_id.isna().any():
+        raise ValueError(f"grunnkretser without bydel: {gk[gk.fine_id.isna()].grunnkretsnummer.tolist()[:5]}")
+    geo = gk.dissolve(by="fine_id", as_index=False)[["fine_id", "geometry"]].to_crs(4326)
+    names = {v[:6]: t for t, v in reg.items()}
+    geo["name"] = "Oslo, " + geo.fine_id.map(names)
+    geo["parent_id"] = OSLO
+    geo["source_pop"] = geo.fine_id.map(pop).fillna(0)
+    if set(geo.fine_id) != set(pop.index):
+        raise ValueError("bydel polygons and table differ")
+    return f, geo
+
+
 def crosswalk() -> pd.DataFrame:
     return pd.read_csv(HERE / "crosswalk.csv", dtype=str, keep_default_na=False).assign(share=lambda d: d.share.astype(float))
 
@@ -125,8 +184,13 @@ def run():
     if m.group_id.isna().any():
         raise ValueError(f"crosswalk.csv lacks {m[m.group_id.isna()].source_code.unique()[:5]}")
     m["count"] = m.n * m.share
-    counts = m.groupby(["unit", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
-                                                                  confidence=("confidence", "first"))
+    # fine category of each source code inside Oslo: SSB world region (or the residual)
+    from pipeline import finesplit as FS
+    reg = {f"NO|{k}": FS.origin_group(iso, "ssb_world_region") for k, (_, iso) in countries().items() if iso}
+    reg.update({"NO|980": "G91", "NO|990": "G92", "NO|rest": "REST"})
+    m["fcat"] = m.source_code.map(reg).fillna("_T")
+    counts = m.groupby(["unit", "group_id", "fcat"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
+                                                                          confidence=("confidence", "first"))
     counts = counts.rename(columns={"unit": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
@@ -135,11 +199,19 @@ def run():
     units = units.rename(columns={"LAU_NAME": "name"})
     units["admin_level"] = 2
     units["source_pop"] = units.unit_id.map(pop).fillna(0)
-    meta = {"sources": ["SSB 09817 (2024)", "SSB 07459 (2024)", "GISCO LAU 2024"], "unit_level": "kommune",
+    fine, geo = oslo_fine()
+    out = FS.disaggregate(counts, fine)
+    FS.check_invariant(counts, out, ["group_id"])
+    counts = out
+    units = FS.replace_units(units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], geo)
+    meta = {"sources": ["SSB 09817 (2024)", "SSB 07459 (2024)", "GISCO LAU 2024",
+                        "SSB 13882 (2026, Oslo bydeler by world region)", "Oslo kommune BEF024 (2026)",
+                        "SSB grunnkretser 2026 + KLASS bydel correspondence"],
+            "unit_level": "kommune; Oslo split into 15 bydeler + Sentrum + Marka",
             "units": int(len(piv)), "unmatched_units": sorted(set(piv.index) - set(units.unit_id)),
             "population": float(pop.loc[piv.index].sum()), "immigrants_and_children": float(tot.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
-                         units=units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], meta=meta)
+                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta)
 
 
 if __name__ == "__main__":

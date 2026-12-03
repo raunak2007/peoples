@@ -1,28 +1,40 @@
 tier: '3'
-publisher: Eurostat (Census 2021 grid, Swiss data from the FSO, STATPOP 2021)
-title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), Version 3; national country-of-birth split
-url: https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip
+publisher: Bundesamt für Statistik (BFS), Statistik der Bevölkerung und der Haushalte (STATPOP)
+title: 'STATPOP 2024 Geodaten: permanent resident population by hectare and nationality group (ag-b-00.03-vz2024statpop);
+  px-x-0103010000_101 permanent resident population 2024 by canton and nationality'
+url: https://dam-api.bfs.admin.ch/hub/api/dam/assets/36171301/master ; https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-0103010000_101/px-x-0103010000_101.px
 mirror_url: null
 manual_fetch: false
 account_required: false
-licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright'
+licence: 'BFS open government data: free use with source attribution (''Quelle: BFS''), https://www.bfs.admin.ch/bfs/de/home/fs/nutzungsbedingungen.html;
+  canton boundaries: geoBoundaries gbOpen CHE ADM1 (CC BY 4.0)'
 licence_risk: null
 licence_status: ok
-year: 2021
-retrieved: '2026-12-01'
+year: 2024
+retrieved: '2026-12-03'
 sha256:
-  census_grid_2021_CH_birthplace.csv: c18a0ac30774802db9481df4fc3810425df80ebb69e0a98f0a7ed03e68393095
-  eurostat_migr_pop3ctb_CH_2021.json: 70ee77b8f982d27fba9e715286356c0268c39adaed6f1562c457c98e977afe67
-  Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
-unit_level: 1 km census grid cell
-mix_level: national (Eurostat migr_pop3ctb CH 2021), separately for EU-born and non-EU-born
-boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
+  city/statpop2024.zip: af09dda6c013a30b5de1b567298fa7e791ff6fecb8339da1067eada3f217c053
+  city/bfs_px101_2024_kanton_staatsangehoerigkeit.json: 7411810792f72f3a1ef86ce1eaf988b5e4583e73570008c4f8eaca121b3c986a
+unit_level: 1 km cell (LV95, built from the hectares); dots placed by hectare (hectares with 20+ people, the rest of each km
+  pooled)
+mix_level: canton x nationality group (EU/EFTA, other European, non-European), from BFS px-x-0103010000_101
+boundary_vintage: LV95 hectare grid (constructed from coordinates); geoBoundaries CHE ADM1 for the canton of each hectare
 sample_fraction: null
 category_basis:
-- birthplace
+- citizenship
 - residual
 known_problems:
-- Swiss-born are one leaf (nwe.swiss); language regions need FSO structural-survey counts.
-- Origin mix is national.
-- Second generation invisible (about 40% of the population has a migration background).
+- 'Nationality, not birthplace (owner, Dec 2026): naturalised Swiss are in the Swiss residual. The second-generation overlay
+  restores people with a migration background for its 56 listed origins; for other origins (Korea, Japan, Cape Verde ...)
+  naturalised immigrants stay Swiss.'
+- STATPOP publishes hectare values 1-3 as 3; they are read as 2 and each canton's group totals are taken from the canton
+  table, so the rounding only moves people inside a canton.
+- Swiss nationals are one leaf in the source; the region_split overlay splits them by canton language, not by commune.
+- Second generation with Swiss nationality invisible except through the overlay (about 40% of the population has a migration
+  background).
 stale: false
+sources_used:
+- https://dam-api.bfs.admin.ch/hub/api/dam/assets/36171301/master
+- https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-0103010000_101/px-x-0103010000_101.px
+fine_level: hectare (100 m) inside each 1 km cell, by nationality group (pipeline.gridlabels, pipeline.build.refine_fine)
+fine_source: BFS STATPOP 2024 hectare data

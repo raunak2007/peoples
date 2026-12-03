@@ -1,0 +1,3 @@
+destination_iso3,origin_iso3,group_id,share,source_citation,note
+PRK,CHN,eas.korean_people,0.8300,"UN DESA 2024 lists ~29.8k China-born residents in DPRK (modelled); resident Chinese citizens (hwagyo) are estimated at about 5,000 (DPRK 2008 census other 533; press estimates ~5,000); the rest are ethnic Koreans born in China",low confidence (lead, round 5)
+PRK,CHN,eas.han.unspecified,0.1700,"UN DESA 2024 lists ~29.8k China-born residents in DPRK (modelled); resident Chinese citizens (hwagyo) are estimated at about 5,000 (DPRK 2008 census other 533; press estimates ~5,000); the rest are ethnic Koreans born in China",low confidence (lead, round 5)

@@ -570,3 +570,21 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - **Missing peoples** (gap audit against Glottolog; docs/reports/final_fixes/gaps.md): 88 groups
   added (Nigeria, Cameroon, India, Uganda, Tanzania, Ethiopia — Nao, Odual …), 6.9M people; DR
   Congo, South Sudan, Chad, Papua New Guinea and Myanmar cannot be filled without sources.
+
+## D-049 Migration floors, city detail (first batch) (2026-12-03)
+
+- **Migrants**: modelled countries take the UN DESA 2024 stock by origin as a floor (raise only;
+  groups at 3x the figure count as native); a 2026 stock for the same origin (refugee returns,
+  deportations, a new count) replaces UN DESA; Libya uses only the IOM DTM count. New 2026 stocks
+  (refugees_by_country_2026_migration.csv): Central Asians in Russia, Ethiopians and South Asians in
+  Saudi Arabia, South Asians in the UK since 2021, migrants in Libya, Lao in Thailand, Turkmen in
+  Turkey, Bolivians in Brazil; Myanmar workers in Thailand 3.33M. North Korea's China-born are
+  mostly ethnic Koreans (about 5,000 Han).
+- **Small peoples**: when a row's named donor groups are too few in the place, the rest comes from
+  everyone there (Nao, Odual reach their cited counts).
+- **City detail** (docs/reports/city_detail/): each country's counts are kept and each origin is
+  placed inside cities by a finer table (pipeline/finesplit.py): Belgium by statistical sector
+  (Flanders, Brussels), Italy by census section (top-10 citizenships in the 14 metro capitals),
+  Tallinn and Kohtla-Järve districts, Czech city parts, Riga neighbourhoods, Oslo districts,
+  Copenhagen roder, Helsinki areas, Vienna districts; Spain, Germany (100 m) and Switzerland in
+  progress.

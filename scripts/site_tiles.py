@@ -99,7 +99,7 @@ def full_detail(out: Path) -> None:
                "--no-tile-size-limit", "--no-feature-limit", "--no-tile-stats", "-P", "--force", "--quiet",
                "-n", f"World Ancestry Dots (full detail {i})", f"--clip-bounding-box={a:.5f},-85,{b:.5f},85", str(gj)]
         procs.append((subprocess.Popen(cmd), gj, i, n))
-        if len(procs) >= 2:                       # two tippecanoe runs at a time; delete inputs as they finish
+        if len(procs) >= 1:                       # one tippecanoe run at a time (disk); delete inputs as they finish
             pr, g2, j, n2 = procs.pop(0)
             if pr.wait() != 0:
                 raise RuntimeError("tippecanoe failed")

@@ -15,7 +15,29 @@ sha256:
   Dati_RCS_cittadinanza_2025.zip: c9c38b139ede112976d11eceabea280a59f53ca64567ca6f62e71fa8e24fa62a
   Dati_RCS_nascita_2025.zip: 9bf5b19409dda069cbaf68aa516a3800df147ebd012c58fb6d8ec5c67244364b
   Limiti01012025_g.zip: d3bbf80b316a801405f6b2f6b0cb6f27daf10b070e83f99e6545acca878eca39
-unit_level: comune (7,896)
+  city/Dati_regionali_2023.zip: 05661a6e248d4241c9fdd1b1fa1e740eae0706dd3fcfdbeb366f608269bfeb45
+  city/Comuni_2023.zip: a02bf21906f23b2df1ac72a52f0d01488159942ae42c2746bf4750711e1c2eed
+  city/basi2021/R01_21.zip (deleted after extraction to city/sez21/): e420ce9d3e5339b2293eba706eed6bba02ca8311390853b286634c9650630196
+  city/basi2021/R02_21.zip (deleted after extraction to city/sez21/): 80d9e9245494e7f91dbc0424b1d07c3e0e8cfdb33941208d7b3e4841cd77c276
+  city/basi2021/R03_21.zip (deleted after extraction to city/sez21/): c4baaa8398dd24abadf3e105e94f469f11a7b78b27b8ff3c6d7e20e422119f8a
+  city/basi2021/R04_21.zip (deleted after extraction to city/sez21/): e9e285141d0b3476f8f266289ae872567c01ce1dfdd438e05cde05536c119dfd
+  city/basi2021/R05_21.zip (deleted after extraction to city/sez21/): 5056baa912a5b8f6e725e42692611eec33e9724fe6e60b8d47d1913667032aa4
+  city/basi2021/R06_21.zip (deleted after extraction to city/sez21/): fdcf0045578181f6b3bf21cd6dbc58da4e6e2d8a8545f1a3cd646455d9689cfa
+  city/basi2021/R07_21.zip (deleted after extraction to city/sez21/): 0d6a12286991e627cd08f330be9ce7f549eac21d613e75e95688dd4591509fed
+  city/basi2021/R08_21.zip (deleted after extraction to city/sez21/): da376bd5bee0020cbcc16ac07a377396c1b389d2f1d16230e3c07f8f9bf01287
+  city/basi2021/R09_21.zip (deleted after extraction to city/sez21/): 5b5a425a2cff239c4fba9ec4ae459d1a2b3be6e8383ad09be573d40e1d1b4d49
+  city/basi2021/R10_21.zip (deleted after extraction to city/sez21/): e0e96b4f53a4ca12e6b256c0c241dbb4418e0cde61a7f0b36b7ac30e00c6d2b1
+  city/basi2021/R11_21.zip (deleted after extraction to city/sez21/): 0a196ec85bdd456972cad6326cd81a9ebd40cceb49a147bd0e8a924291dff204
+  city/basi2021/R12_21.zip (deleted after extraction to city/sez21/): 3cbb574d3d033cf274daef61d5fdc779a81205363a631823e642d0370b172b04
+  city/basi2021/R13_21.zip (deleted after extraction to city/sez21/): a57396c9727cec3079dc76f9027a101ceb76d3de5a1e437e6d07684c70af7b1f
+  city/basi2021/R14_21.zip (deleted after extraction to city/sez21/): 36f0b5dc520bf415782added06bc74062e8a2c2c180ed95894a257cce9e2ac8f
+  city/basi2021/R15_21.zip (deleted after extraction to city/sez21/): f9fc6480dae18e43663211a8e3fd0e16592a369dbd095241b2954ea8efb437a4
+  city/basi2021/R16_21.zip (deleted after extraction to city/sez21/): c7216359c1a710a8d1f2193c318bc4dc4ff731c3f16bb0b9d5d9e7977d260f85
+  city/basi2021/R17_21.zip (deleted after extraction to city/sez21/): afd1acb177c65e22be4de808b85266a20804967a570913d91d21fea99644d806
+  city/basi2021/R18_21.zip (deleted after extraction to city/sez21/): 7247e32a7ebe691db1cca82091fc04871be5b42f4a53f01b0ec1ea6ce6b3a2b1
+  city/basi2021/R19_21.zip (deleted after extraction to city/sez21/): 61f28de8e54f946a1c8181747dda665a71534140e992b106288cd3a0a34174f8
+  city/basi2021/R20_21.zip (deleted after extraction to city/sez21/): 91c7e30e860728f9039fc66b2ce8fcd511cce50a06a5c8c05f24d8b44123a185
+unit_level: comune (7,896) split into 448,351 populated census sections (2021 boundaries, 2023 data); rescaled per province
 mix_level: null
 boundary_vintage: ISTAT Limiti01012025_g (comuni 1 Jan 2025, generalised)
 sample_fraction: null
@@ -28,6 +50,9 @@ known_problems:
 - Historic minorities (South Tyrolean Germans, Ladins, Slovenes, Sardinians, Friulians, Arbëreshë) are not counted (rule 8);
   South Tyrol's language-group declarations (ASTAT) could add them later.
 - Register-based (anagrafe), not self-identification; Roma/Sinti not counted.
+- Inside each comune the split follows the 2023 section census (citizens of the 2025 register placed by 2023 section shares); outside the 14 capitals all non-EU citizenships share one within-comune pattern, as do all EU citizenships.
+fine_level: "census section (sezione di censimento 2021): comune counts split by Italian / EU / non-EU citizens, and in the 14 metropolitan capitals by the ten largest citizenships (pipeline.finesplit, chunks of 50 people)"
+fine_source: "ISTAT Censimento permanente della popolazione, dati per sezioni di censimento 2023 (31 Dec 2023), https://esploradati.istat.it/databrowser/DWL/PERMPOP/SUBCOM/Dati_regionali_2023.zip and .../Comuni_2023.zip (CC BY 4.0); boundaries ISTAT basi territoriali 2021, https://www.istat.it/storage/cartografia/basi_territoriali/2021/R<nn>_21.zip, reduced by `python3 sources/ITA/adapter.py sections` to populated sections (simplified 3 m) + one unpopulated polygon per comune in data/raw/ita/city/sez21/R<nn>.parquet"
 stale: false
 sources_used:
 - https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2025/Limiti01012025_g.zip

@@ -1,6 +1,6 @@
 tier: '3'
 publisher: Eurostat (Census 2021 grid, Belgian data from Statbel)
-title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), Version 3; national country-of-birth split
+title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), Version 3; country of birth split by commune (IPF to the national Eurostat totals); Flemish and Brussels placement by statistical sector
 url: https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip
 mirror_url: null
 manual_fetch: false
@@ -9,21 +9,43 @@ licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Co
 licence_risk: null
 licence_status: ok
 year: 2021
-retrieved: '2026-12-01'
+retrieved: '2026-12-01 (grid); 2026-12-03 (city files)'
 sha256:
   Eurostat_Census-GRID_2021_V3.zip: 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
   census_grid_2021_BE_birthplace.csv: 1f69df52b12da9b9f4fb2ba2ef40b310bb17d2cbb1dd0827df80738115201ec9
   eurostat_migr_pop3ctb_BE_2021.json: 11cd04672abefd105690abab44c0010b597afb96562fcacd26c2ed1006cda49a
-unit_level: 1 km census grid cell
-mix_level: national (Eurostat migr_pop3ctb BE 2021), separately for EU-born and non-EU-born
-boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
+  city/statbel_sectors.gpkg: f59a9718cd105c600c48ff64efa34eb5dc1586082b77c1b52186504d534ae1c6
+  city/flanders/gnat14_statsec_2026.csv: 0cbf39b894ddee94dc5747e34e8d3f381192de6154d90d936b42c97da5ad05d4
+  city/flanders/gnat14_gemeente_2026.csv: ea984c9d714fad72a284665221f9a658a4e935349b5fd0a4b4cf255afbfecea9
+  city/flanders/gnat_detail_gemeente_2026.csv: 655126dd9b2db5e0b662037dd00c60abe7dcdd54033ab530f9a8465b1bc741fa
+  city/flanders/gnat_top50_statsec_2026.csv.gz: 3b03b511ab0d883c7a11171d67837598d16c15cfcf62aa7c1e658b9392205f4f
+  city/ibsa/1.3_population_nationalites_20260826.xlsx: 23c5b322660a9294c010645b5e5927673b51763cf2847541ff00a6fd3887f285
+  city/ibsa/mdq_ref_S.geojson: a3c6576f61e77f655ec63ed13aadc4f0cb1401cf0609be8df4ccfdd7198be113
+  city/ibsa/mdq_S2025/65584.json: 44b6b9e5589f8e5fcaffc5bef90432596dbc9d3cf94afa360b24c6a856200d9c
+  city/ibsa/mdq_S2025/65587.json: 0f8c37740dc9917ce23bcefc69e981dcf86d03641259d13ac41aa6536f446afd
+  city/ibsa/mdq_S2025/65590.json: 69e4817b30774d726c8557f5a1ebe6a1deb03174ca3979771eaa9f34f9043a7f
+  city/ibsa/mdq_S2025/65593.json: c860645bbe966b27d4c2367f6ade7bb4ebbae8e8a006c0309f0cf6d319dbae7a
+  city/ibsa/mdq_S2025/65596.json: 57667511911686f4ef1b385867277167bec2471f9fd0e6385f7133a613406725
+  city/ibsa/mdq_S2025/65599.json: e530e3923fba0656c2d0ed9b1def247680dea79337c9fd7e2bc3c46bf77451df
+  city/ibsa/mdq_S2025/65602.json: c21324a4c621e8b0d54ed5bfdcbc7f613263a02012274d4ba043dbb570cf8491
+  city/ibsa/mdq_S2025/65605.json: e2fc5a5286612490b4a1413e1e4dc0740b142e7d5e36f4b09a4328e0eb5e49bd
+  city/ibsa/mdq_S2025/65608.json: 04ae0a7eeddb472e2c6fd49ef0e5e0fd65833e59079d42ceac5d8b07a4007d04
+  city/ibsa/mdq_S2025/65613.json: 6102a6574c68289882410bab50891de38d02de7fef6c40712801bd49a75ebec6
+unit_level: statistical sector in Flanders (9,845) and Brussels (724); 1 km census grid cell cut to Wallonia elsewhere
+mix_level: commune (Flanders 285, Brussels 19) and Wallonia as one region; country of birth split by IPF to the national Eurostat migr_pop3ctb 2021 totals, seeded by birth nationality 2026
+boundary_vintage: Statbel statistical sectors (2025 communes, via geo.api.vlaanderen.be, retrieved 2026-12-03); IBSA Monitoring des quartiers sectors (Brussels); INSPIRE 1 km grid (EPSG:3035) for Wallonia
 sample_fraction: null
 category_basis:
 - birthplace
 - residual
 known_problems:
-- Statbel's open-data portal (nationality and origin by municipality/statistical sector) is behind a JavaScript bot wall from
-  this machine; only the Eurostat grid and national mix are used.
-- 'Second generation invisible: Belgian-born of Moroccan, Turkish, Congolese, Italian descent are in the Belgian residual.'
-- No Flemish/Walloon split of the residual (no count; rule 8).
+- "Statbel's own open-data files (statbel.fgov.be, data.gov.be) answer automated clients with a captcha; the Flemish (Provincies in Cijfers), Brussels (IBSA) and Flemish geo services carry the same Statbel register data instead."
+- "Second generation invisible in the counts (Belgian-born of Moroccan, Turkish, Congolese, Italian descent are in the Belgian residual); the second-generation overlay adds them where each group lives."
+- "Bases differ by level (counts = born abroad 2021; commune seed and Flemish sector placement = birth nationality 2026; Brussels sector placement = current-nationality group 2025). Only shares inside a unit are used, so a base mismatch moves people inside a commune, never between communes."
+- "Brussels sectors have 9 nationality groups only; rest of Europe has no 2025 sector series (placed with EU-13 / EU-14). Congolese-origin Belgians are placed by sub-Saharan nationals, who are not concentrated in Matonge."
+- "Wallonia (Liege, Charleroi) has no sector or commune origin table reachable here; it keeps 1 km cells with the Walloon regional country split."
+- "Former states (born in the USSR, Yugoslavia, Czechoslovakia; 111,000 people) are split over their successor states by those states' Belgian country-of-birth counts."
+- "No Flemish/Walloon split of the residual (no count; rule 8)."
+fine_level: "Flanders: 9,845 statistical sectors (birth nationality: 14 groups + 50 largest origins); Brussels: 724 sectors (9 current-nationality groups); commune counts split by pipeline.finesplit, commune = rescale_group; Wallonia: 1 km cells"
+fine_source: "Provincies in Cijfers (Swing viewer API, https://provincies.incijfers.be/viewer/api/, variables v1111a_tot_bevolking, v1117a_* and cube kubus1117_gnatdetail_zreg, statsec and gemeente, 1 Jan 2026); IBSA 1.3 Population - nationalites (https://ibsa.brussels/sites/default/files/documents/1.3_population_nationalites_20260826.xlsx, table 1.3.2.4); IBSA Monitoring des quartiers sector series 2025 (https://geodata.perspective.brussels/api/geodata/mdq/dataset/<id>, ref/S); Statbel sectors via https://geo.api.vlaanderen.be/StatistischeSectoren/ogc/features/v1/collections/StatSec"
 stale: false

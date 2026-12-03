@@ -12,11 +12,25 @@ Source: Zensus 2022 (reference date 15 May 2022), Destatis Gitterdaten, dl-de/by
 - Cells under 50 people (and cells with all categories zeroed) take their 10 km cell's composition:
   the grid's secrecy procedure sets small values to zero ("Genau Null oder auf Null geändert").
 - Rows under 0.1 person per cell and group are pooled per 10 km cell (memory).
+- Placement inside each km (city detail, 3 Dec 2026): the dots of each km are placed by the 100 m grid
+  (`fine_placement` in adapter.py, `pipeline/gridlabels.py`, `pipeline.build.refine_fine`). Each km's count of each
+  of the 17 categories is split over the km's 100 m cells by that category's 100 m values (by the cells' total
+  population where the 100 m grid has none of it in the km); cells under 20 people are pooled into one "rest of
+  km" sub-unit; the weights are expanded to leaves with the same crosswalk. Counting, rescaling and all overlays
+  still run on the 1 km cells, so totals, unit ratios and overlay results are those of the 1 km build. After the
+  overlays, every (km, group) count is split over the km's 100 m sub-units by that group's 100 m weights; groups
+  without weights in the km (overlay additions such as Jewish, Sorbian, Frisian) fill the sub-units up to their
+  100 m population.
 
 ## Decisions
 - Citizenship rather than birthplace (Geburtsland groups exist but carry no country detail): Aussiedler and
   Spätaussiedler are German citizens and so already in the German residual; no override needed (R6).
-- The 100 m grid was not used: most foreign counts are zeroed at 100 m.
+- The 100 m grid was first left out because "most foreign counts are zeroed at 100 m". That does not hold: summed over
+  all cells, the 100 m grid keeps 99.75% of foreign citizens, 99.66% of Turkish and 97.9-99.1% of the smaller named
+  countries (docs/reports/city_detail/audit.md 3.3). Zeroing hits cells with 1-2 people. It is now used for
+  placement only (above), which keeps the 1 km counts.
+- 100 m cells are not units of their own: overlays add whole dots of 100 people per unit, and units of 20-100 people
+  cannot give up that many (a first try with 100 m units added 3 M people to Germany).
 - Gemeinde tables with Einwanderungsgeschichte (migration background) need a Zensusdatenbank account
   (GENESIS API 401 for the guest account), so the second generation and naturalised Germans are invisible.
 
@@ -40,3 +54,12 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 ## Audit 5 (1 Dec 2026)
 
 `crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Generated WITHOUT the DEU Aussiedler overrides (KAZ, RUS, POL, ROU, KGZ, German share of UKR): this table counts foreign citizens, and (Spät-)Aussiedler are German citizens. adapter.py mix_for() passes destination='DEU', so a plain `adapter.py crosswalk` run would apply them; see europe_notes.md section 1. The Aussiedler overrides still apply in the second-generation overlay (Mikrozensus migration background), where they belong.
+
+## City detail (3 Dec 2026)
+
+- Build 316 s (before 117 s), peak memory 7.1 GB (adapter + 21 M WorldPop cells labelled by 100 m cell); dots
+  845,989 (before 845,126). Group totals are unchanged by the placement step (it moves people only inside a km).
+- Berlin (50 x 40 km box): 32% of Turkish citizens live in 100 m cells where they are 10% or more of residents;
+  with dots spread evenly inside each km (before) 15% of Turkish dots fell in those cells, now 24%. The rest of
+  the gap: cells under 20 people pooled per km, km cells under 50 people using their 10 km composition, and the
+  `iac.turkish` leaf also coming from other categories (e.g. Bulgarian citizens) with their own 100 m pattern.

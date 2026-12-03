@@ -1,0 +1,251 @@
+iso3,name,continent,un_region,europe,eu27_2020,eu_join,efta,dst_western,ssb_world_region,statpop_group,ex_yugoslavia
+ABW,Aruba,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+AFG,Afghanistan,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+AGO,Angola,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+AIA,Anguilla,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+ALA,Åland Islands,Europe,Northern Europe,1,0,,0,0,G11,europe_other,0
+ALB,Albania,Europe,Southern Europe,1,0,,0,0,G21,europe_other,0
+AND,Andorra,Europe,Southern Europe,1,0,,0,1,G12,europe_other,0
+ARE,United Arab Emirates,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+ARG,Argentina,Americas,South America,0,0,,0,0,G24,non_europe,0
+ARM,Armenia,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+ASM,American Samoa,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+ATA,Antarctica,Antarctica,Antarctica,0,0,,0,0,G26,non_europe,0
+ATF,French Southern Territories,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+ATG,Antigua and Barbuda,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+AUS,Australia,Oceania,Australia and New Zealand,0,0,,0,1,G15,non_europe,0
+AUT,Austria,Europe,Western Europe,1,1,1995,0,1,G12,eu_efta,0
+AZE,Azerbaijan,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+BDI,Burundi,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+BEL,Belgium,Europe,Western Europe,1,1,1958,0,1,G12,eu_efta,0
+BEN,Benin,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+BES,"Bonaire, Sint Eustatius and Saba",Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+BFA,Burkina Faso,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+BGD,Bangladesh,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+BGR,Bulgaria,Europe,Eastern Europe,1,1,2007,0,1,G13,eu_efta,0
+BHR,Bahrain,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+BHS,Bahamas,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+BIH,Bosnia and Herzegovina,Europe,Southern Europe,1,0,,0,0,G21,europe_other,1
+BLM,Saint Barthélemy,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+BLR,Belarus,Europe,Eastern Europe,1,0,,0,0,G21,europe_other,0
+BLZ,Belize,Americas,Central America,0,0,,0,0,G24,non_europe,0
+BMU,Bermuda,Americas,Northern America,0,0,,0,0,G14,non_europe,0
+BOL,Bolivia,Americas,South America,0,0,,0,0,G24,non_europe,0
+BRA,Brazil,Americas,South America,0,0,,0,0,G24,non_europe,0
+BRB,Barbados,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+BRN,Brunei Darussalam,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+BTN,Bhutan,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+BVT,Bouvet Island,Americas,South America,0,0,,0,0,G24,non_europe,0
+BWA,Botswana,Africa,Southern Africa,0,0,,0,0,G22,non_europe,0
+CAF,Central African Republic,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+CAN,Canada,Americas,Northern America,0,0,,0,1,G14,non_europe,0
+CCK,Cocos (Keeling) Islands,Oceania,Australia and New Zealand,0,0,,0,0,G25,non_europe,0
+CHE,Switzerland,Europe,Western Europe,1,0,,1,1,G12,eu_efta,0
+CHL,Chile,Americas,South America,0,0,,0,0,G24,non_europe,0
+CHN,China,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+CIV,Côte d'Ivoire,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+CMR,Cameroon,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+COD,"Congo, The Democratic Republic of the",Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+COG,Congo,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+COK,Cook Islands,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+COL,Colombia,Americas,South America,0,0,,0,0,G24,non_europe,0
+COM,Comoros,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+CPV,Cabo Verde,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+CRI,Costa Rica,Americas,Central America,0,0,,0,0,G24,non_europe,0
+CUB,Cuba,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+CUW,Curaçao,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+CXR,Christmas Island,Oceania,Australia and New Zealand,0,0,,0,0,G25,non_europe,0
+CYM,Cayman Islands,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+CYP,Cyprus,Asia,Western Asia,1,1,2004,0,1,G13,eu_efta,0
+CZE,Czechia,Europe,Eastern Europe,1,1,2004,0,1,G13,eu_efta,0
+DEU,Germany,Europe,Western Europe,1,1,1958,0,1,G12,eu_efta,0
+DJI,Djibouti,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+DMA,Dominica,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+DNK,Denmark,Europe,Northern Europe,1,1,1973,0,1,G11,eu_efta,0
+DOM,Dominican Republic,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+DZA,Algeria,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+ECU,Ecuador,Americas,South America,0,0,,0,0,G24,non_europe,0
+EGY,Egypt,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+ERI,Eritrea,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+ESH,Western Sahara,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+ESP,Spain,Europe,Southern Europe,1,1,1986,0,1,G12,eu_efta,0
+EST,Estonia,Europe,Northern Europe,1,1,2004,0,1,G13,eu_efta,0
+ETH,Ethiopia,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+FIN,Finland,Europe,Northern Europe,1,1,1995,0,1,G11,eu_efta,0
+FJI,Fiji,Oceania,Melanesia,0,0,,0,0,G25,non_europe,0
+FLK,Falkland Islands (Malvinas),Americas,South America,0,0,,0,0,G24,non_europe,0
+FRA,France,Europe,Western Europe,1,1,1958,0,1,G12,eu_efta,0
+FRO,Faroe Islands,Europe,Northern Europe,1,0,,0,0,G11,europe_other,0
+FSM,"Micronesia, Federated States of",Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+GAB,Gabon,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+GBR,United Kingdom,Europe,Northern Europe,1,0,,0,1,G12,europe_other,0
+GEO,Georgia,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+GGY,Guernsey,Europe,Northern Europe,1,0,,0,0,G12,europe_other,0
+GHA,Ghana,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+GIB,Gibraltar,Europe,Southern Europe,1,0,,0,0,G12,europe_other,0
+GIN,Guinea,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+GLP,Guadeloupe,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+GMB,Gambia,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+GNB,Guinea-Bissau,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+GNQ,Equatorial Guinea,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+GRC,Greece,Europe,Southern Europe,1,1,1981,0,1,G12,eu_efta,0
+GRD,Grenada,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+GRL,Greenland,Americas,Northern America,0,0,,0,0,G11,non_europe,0
+GTM,Guatemala,Americas,Central America,0,0,,0,0,G24,non_europe,0
+GUF,French Guiana,Americas,South America,0,0,,0,0,G24,non_europe,0
+GUM,Guam,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+GUY,Guyana,Americas,South America,0,0,,0,0,G24,non_europe,0
+HKG,Hong Kong,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+HMD,Heard Island and McDonald Islands,Oceania,Australia and New Zealand,0,0,,0,0,G25,non_europe,0
+HND,Honduras,Americas,Central America,0,0,,0,0,G24,non_europe,0
+HRV,Croatia,Europe,Southern Europe,1,1,2013,0,1,G13,eu_efta,1
+HTI,Haiti,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+HUN,Hungary,Europe,Eastern Europe,1,1,2004,0,1,G13,eu_efta,0
+IDN,Indonesia,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+IMN,Isle of Man,Europe,Northern Europe,1,0,,0,0,G12,europe_other,0
+IND,India,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+IOT,British Indian Ocean Territory,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+IRL,Ireland,Europe,Northern Europe,1,1,1973,0,1,G12,eu_efta,0
+IRN,Iran,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+IRQ,Iraq,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+ISL,Iceland,Europe,Northern Europe,1,0,,1,1,G11,eu_efta,0
+ISR,Israel,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+ITA,Italy,Europe,Southern Europe,1,1,1958,0,1,G12,eu_efta,0
+JAM,Jamaica,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+JEY,Jersey,Europe,Northern Europe,1,0,,0,0,G12,europe_other,0
+JOR,Jordan,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+JPN,Japan,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+KAZ,Kazakhstan,Asia,Central Asia,0,0,,0,0,G23,non_europe,0
+KEN,Kenya,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+KGZ,Kyrgyzstan,Asia,Central Asia,0,0,,0,0,G23,non_europe,0
+KHM,Cambodia,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+KIR,Kiribati,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+KNA,Saint Kitts and Nevis,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+KOR,South Korea,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+KWT,Kuwait,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+LAO,Laos,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+LBN,Lebanon,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+LBR,Liberia,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+LBY,Libya,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+LCA,Saint Lucia,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+LIE,Liechtenstein,Europe,Western Europe,1,0,,1,1,G12,eu_efta,0
+LKA,Sri Lanka,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+LSO,Lesotho,Africa,Southern Africa,0,0,,0,0,G22,non_europe,0
+LTU,Lithuania,Europe,Northern Europe,1,1,2004,0,1,G13,eu_efta,0
+LUX,Luxembourg,Europe,Western Europe,1,1,1958,0,1,G12,eu_efta,0
+LVA,Latvia,Europe,Northern Europe,1,1,2004,0,1,G13,eu_efta,0
+MAC,Macao,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+MAF,Saint Martin (French part),Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+MAR,Morocco,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+MCO,Monaco,Europe,Western Europe,1,0,,0,1,G12,europe_other,0
+MDA,Moldova,Europe,Eastern Europe,1,0,,0,0,G21,europe_other,0
+MDG,Madagascar,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+MDV,Maldives,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+MEX,Mexico,Americas,Central America,0,0,,0,0,G24,non_europe,0
+MHL,Marshall Islands,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+MKD,North Macedonia,Europe,Southern Europe,1,0,,0,0,G21,europe_other,1
+MLI,Mali,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+MLT,Malta,Europe,Southern Europe,1,1,2004,0,1,G13,eu_efta,0
+MMR,Myanmar,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+MNE,Montenegro,Europe,Southern Europe,1,0,,0,0,G21,europe_other,1
+MNG,Mongolia,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+MNP,Northern Mariana Islands,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+MOZ,Mozambique,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+MRT,Mauritania,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+MSR,Montserrat,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+MTQ,Martinique,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+MUS,Mauritius,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+MWI,Malawi,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+MYS,Malaysia,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+MYT,Mayotte,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+NAM,Namibia,Africa,Southern Africa,0,0,,0,0,G22,non_europe,0
+NCL,New Caledonia,Oceania,Melanesia,0,0,,0,0,G25,non_europe,0
+NER,Niger,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+NFK,Norfolk Island,Oceania,Australia and New Zealand,0,0,,0,0,G25,non_europe,0
+NGA,Nigeria,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+NIC,Nicaragua,Americas,Central America,0,0,,0,0,G24,non_europe,0
+NIU,Niue,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+NLD,Netherlands,Europe,Western Europe,1,1,1958,0,1,G12,eu_efta,0
+NOR,Norway,Europe,Northern Europe,1,0,,1,1,G12,eu_efta,0
+NPL,Nepal,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+NRU,Nauru,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+NZL,New Zealand,Oceania,Australia and New Zealand,0,0,,0,1,G15,non_europe,0
+OMN,Oman,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+PAK,Pakistan,Asia,Southern Asia,0,0,,0,0,G23,non_europe,0
+PAN,Panama,Americas,Central America,0,0,,0,0,G24,non_europe,0
+PCN,Pitcairn,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+PER,Peru,Americas,South America,0,0,,0,0,G24,non_europe,0
+PHL,Philippines,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+PLW,Palau,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+PNG,Papua New Guinea,Oceania,Melanesia,0,0,,0,0,G25,non_europe,0
+POL,Poland,Europe,Eastern Europe,1,1,2004,0,1,G13,eu_efta,0
+PRI,Puerto Rico,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+PRK,North Korea,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+PRT,Portugal,Europe,Southern Europe,1,1,1986,0,1,G12,eu_efta,0
+PRY,Paraguay,Americas,South America,0,0,,0,0,G24,non_europe,0
+PSE,"Palestine, State of",Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+PYF,French Polynesia,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+QAT,Qatar,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+REU,Réunion,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+ROU,Romania,Europe,Eastern Europe,1,1,2007,0,1,G13,eu_efta,0
+RUS,Russian Federation,Europe,Eastern Europe,1,0,,0,0,G21,europe_other,0
+RWA,Rwanda,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+SAU,Saudi Arabia,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+SDN,Sudan,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+SEN,Senegal,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+SGP,Singapore,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+SGS,South Georgia and the South Sandwich Islands,Americas,South America,0,0,,0,0,G24,non_europe,0
+SHN,"Saint Helena, Ascension and Tristan da Cunha",Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+SJM,Svalbard and Jan Mayen,Europe,Northern Europe,1,0,,0,0,G11,europe_other,0
+SLB,Solomon Islands,Oceania,Melanesia,0,0,,0,0,G25,non_europe,0
+SLE,Sierra Leone,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+SLV,El Salvador,Americas,Central America,0,0,,0,0,G24,non_europe,0
+SMR,San Marino,Europe,Southern Europe,1,0,,0,1,G12,europe_other,0
+SOM,Somalia,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+SPM,Saint Pierre and Miquelon,Americas,Northern America,0,0,,0,0,G14,non_europe,0
+SRB,Serbia,Europe,Southern Europe,1,0,,0,0,G21,europe_other,1
+SSD,South Sudan,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+STP,Sao Tome and Principe,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+SUR,Suriname,Americas,South America,0,0,,0,0,G24,non_europe,0
+SVK,Slovakia,Europe,Eastern Europe,1,1,2004,0,1,G13,eu_efta,0
+SVN,Slovenia,Europe,Southern Europe,1,1,2004,0,1,G13,eu_efta,1
+SWE,Sweden,Europe,Northern Europe,1,1,1995,0,1,G11,eu_efta,0
+SWZ,Eswatini,Africa,Southern Africa,0,0,,0,0,G22,non_europe,0
+SXM,Sint Maarten (Dutch part),Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+SYC,Seychelles,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+SYR,Syria,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+TCA,Turks and Caicos Islands,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+TCD,Chad,Africa,Middle Africa,0,0,,0,0,G22,non_europe,0
+TGO,Togo,Africa,Western Africa,0,0,,0,0,G22,non_europe,0
+THA,Thailand,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+TJK,Tajikistan,Asia,Central Asia,0,0,,0,0,G23,non_europe,0
+TKL,Tokelau,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+TKM,Turkmenistan,Asia,Central Asia,0,0,,0,0,G23,non_europe,0
+TLS,Timor-Leste,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+TON,Tonga,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+TTO,Trinidad and Tobago,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+TUN,Tunisia,Africa,Northern Africa,0,0,,0,0,G22,non_europe,0
+TUR,Türkiye,Asia,Western Asia,1,0,,0,0,G21,europe_other,0
+TUV,Tuvalu,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+TWN,Taiwan,Asia,Eastern Asia,0,0,,0,0,G23,non_europe,0
+TZA,Tanzania,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+UGA,Uganda,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+UKR,Ukraine,Europe,Eastern Europe,1,0,,0,0,G21,europe_other,0
+UMI,United States Minor Outlying Islands,Oceania,Micronesia,0,0,,0,0,G25,non_europe,0
+URY,Uruguay,Americas,South America,0,0,,0,0,G24,non_europe,0
+USA,United States,Americas,Northern America,0,0,,0,1,G14,non_europe,0
+UZB,Uzbekistan,Asia,Central Asia,0,0,,0,0,G23,non_europe,0
+VAT,Holy See (Vatican City State),Europe,Southern Europe,1,0,,0,1,G12,europe_other,0
+VCT,Saint Vincent and the Grenadines,Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+VEN,Venezuela,Americas,South America,0,0,,0,0,G24,non_europe,0
+VGB,"Virgin Islands, British",Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+VIR,"Virgin Islands, U.S.",Americas,Caribbean,0,0,,0,0,G24,non_europe,0
+VNM,Vietnam,Asia,South-eastern Asia,0,0,,0,0,G23,non_europe,0
+VUT,Vanuatu,Oceania,Melanesia,0,0,,0,0,G25,non_europe,0
+WLF,Wallis and Futuna,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+WSM,Samoa,Oceania,Polynesia,0,0,,0,0,G25,non_europe,0
+XKX,Kosovo,Europe,Southern Europe,1,0,,0,0,G21,europe_other,1
+YEM,Yemen,Asia,Western Asia,0,0,,0,0,G23,non_europe,0
+ZAF,South Africa,Africa,Southern Africa,0,0,,0,0,G22,non_europe,0
+ZMB,Zambia,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0
+ZWE,Zimbabwe,Africa,Eastern Africa,0,0,,0,0,G22,non_europe,0

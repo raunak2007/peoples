@@ -18,6 +18,7 @@ sha256:
   statfin_11rs_meta.json: 2adbdd30106d2ae6851d71a8494028426e9e965a7f3a97169a158689b781ecf5
   statfin_11rv_2025.csv: 095bd59188f926abaa7cc7510ba68cb373f35e8c9500861e741fda22da4255b6
   statfin_11rv_meta.json: 6bd63f052bb5e203fe0161b1aa6e7576afe5cfcda2ace2639a5e0f310511542c
+  city/hel_aluesarjat_vaestorakenne_vr_2025.geojson: fa54ee0f129d65a1e714b2362d39139d5c1f318e81d1930f24fba0ac0b0262e2
 unit_level: kunta (292 mainland)
 mix_level: null
 boundary_vintage: GISCO LAU 2024
@@ -31,6 +32,8 @@ known_problems:
   languages only).
 - 'Former Soviet Union background (2% of the population: Russians, Estonians, Ingrian Finns) -> eeu.unspecified (rule 8).'
 - Åland is a separate WorldPop country (ALA) and is excluded.
+fine_level: "Helsinki: 147 osa-alueet; municipal counts split by mother tongue (Finnish+Sámi / Swedish / other) (pipeline.finesplit), Helsinki = rescale_group"
+fine_source: "Helsinki Region Infoshare, Helsingin seudun aluesarjat, WFS avoindata:Aluesarjat_vaestorakenne_vr_2025 (https://kartta.hel.fi/ws/geoserver/avoindata/wfs), 1 Jan 2025, CC BY 4.0"
 stale: false
 sources_used:
 - https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

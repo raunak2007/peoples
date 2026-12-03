@@ -12,6 +12,13 @@ concentrated among national-language speakers, which slightly overstates Finland
 Swedes live (Ostrobothnia, Helsinki).
 Åland is a separate WorldPop country (ALA) and its 16 municipalities are left out.
 Units: GISCO LAU 2024 municipalities.
+
+Helsinki (city detail audit, approach B, pipeline.finesplit): the municipality's counts are split
+over its 147 osa-alueet (sub-districts) by Helsinki Region Infoshare "Aluesarjat" population by
+mother tongue, 1 January 2025 (WFS layer avoindata:Aluesarjat_vaestorakenne_vr_2025): Finnish- and
+Sámi-speaking Finns follow Finnish+Sámi speakers, Finland Swedes and Sweden-background residents
+follow Swedish speakers, every other foreign background follows "other mother tongue". The
+municipality total is kept and is the rescale_group (D-014).
 """
 from __future__ import annotations
 
@@ -97,8 +104,35 @@ def crosswalk() -> pd.DataFrame:
     return pd.read_csv(HERE / "crosswalk.csv", dtype=str, keep_default_na=False).assign(share=lambda d: d.share.astype(float))
 
 
+CITY = RAW / "city"
+HELSINKI = "091"
+MERGED_2025 = {"588": "507"}
+
+
+def helsinki_fine() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
+    g = gpd.read_file(CITY / "hel_aluesarjat_vaestorakenne_vr_2025.geojson").drop_duplicates("kokotun")
+    g["fine_id"] = "091-" + g.kokotun.astype(str)
+    g["parent_id"] = HELSINKI
+    g["name"] = "Helsinki, " + g.nimi
+    for c in ["vr_vakiy", "vr_kiel_su_sa", "vr_kiel_ru", "vr_kiel_vier"]:
+        g[c] = pd.to_numeric(g[c], errors="coerce").fillna(0)
+    g["source_pop"] = g.vr_vakiy
+    f = g.rename(columns={"vr_vakiy": "_T", "vr_kiel_su_sa": "FI_SA", "vr_kiel_ru": "SV", "vr_kiel_vier": "OTHER"}).melt(
+        id_vars=["fine_id", "parent_id"], value_vars=["_T", "FI_SA", "SV", "OTHER"], var_name="fcat", value_name="count")
+    return f, g[["fine_id", "parent_id", "name", "source_pop", "geometry"]].to_crs(4326)
+
+
+def fine_cat(code: str) -> str:
+    if code in ("FI|246|Finnish", "FI|246|Sami"):
+        return "FI_SA"
+    if code in ("FI|246|Swedish", "FI|752"):
+        return "SV"
+    return "OTHER"
+
+
 def run():
     from pipeline.build import AdapterResult
+    from pipeline import finesplit as FS
     area = meta_map("11rv", 0)
     d = pd.read_csv(RAW / "statfin_11rv_2025.csv", encoding="utf-8-sig")
     d.columns = ["area", "ctry", "n"]
@@ -125,22 +159,32 @@ def run():
     if m.group_id.isna().any():
         raise ValueError(f"crosswalk.csv lacks {m[m.group_id.isna()].source_code.unique()[:5]}")
     m["count"] = m.n * m.share
-    counts = m.groupby(["unit", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
-                                                                  confidence=("confidence", "first"))
+    m["fcat"] = m.source_code.map(fine_cat)
+    counts = m.groupby(["unit", "group_id", "fcat"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
+                                                                          confidence=("confidence", "first"))
     counts = counts.rename(columns={"unit": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
     units = gpd.read_file(RAW / "LAU_RG_01M_2024_4326.gpkg", where="CNTR_CODE = 'FI'").to_crs(4326)
     units["unit_id"] = units.GISCO_ID.str[3:]
     units = units[~units.unit_id.isin(ALAND)].rename(columns={"LAU_NAME": "name"})
+    # Pertunmaa (588) joined Mäntyharju (507) on 1 Jan 2025; GISCO LAU 2024 still has it
+    units["unit_id"] = units.unit_id.replace(MERGED_2025)
+    units = units.dissolve(by="unit_id", as_index=False, aggfunc="first")
     units["admin_level"] = 2
     units["source_pop"] = units.unit_id.map(pop).fillna(0)
-    meta = {"sources": ["Statistics Finland StatFin 11rv (2025)", "Statistics Finland StatFin 11rm (2025)", "GISCO LAU 2024"],
-            "unit_level": "kunta (mainland)", "units": int(len(pop)),
+    fine, geo = helsinki_fine()
+    out = FS.disaggregate(counts, fine)
+    FS.check_invariant(counts, out, ["group_id"])
+    counts = out
+    units = FS.replace_units(units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], geo)
+    meta = {"sources": ["Statistics Finland StatFin 11rv (2025)", "Statistics Finland StatFin 11rm (2025)", "GISCO LAU 2024",
+                        "Helsinki Region Infoshare Aluesarjat vr_2025 (Helsinki osa-alueet by mother tongue)"],
+            "unit_level": "kunta (mainland); Helsinki split into 147 osa-alueet", "units": int(len(pop)),
             "unmatched_units": sorted(set(pop.index) - set(units.unit_id)), "population": float(pop.sum()),
             "foreign_background": float(pop.sum() - fin.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
-                         units=units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], meta=meta)
+                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta)
 
 
 if __name__ == "__main__":

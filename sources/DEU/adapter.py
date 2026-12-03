@@ -1,4 +1,4 @@
-"""Germany: Zensus 2022 (reference 15 May 2022) citizenship in 1 km grid cells, Tier 3.
+"""Germany: Zensus 2022 (reference 15 May 2022) citizenship, 1 km grid counts placed at 100 m, Tier 3.
 
 Sources (Destatis Gitterdaten, dl-de/by-2-0), both on the INSPIRE 1 km grid (EPSG:3035):
 - Staatsangehörigkeit (Gruppen): Germany, EU27, other Europe, rest of world, other/stateless.
@@ -12,7 +12,10 @@ Eurostat migr_pop1ctz (citizenship, DE, 1 Jan 2022), then mapped by origin. "Son
 
 Cells under 50 people take the composition of their 10 km cell (the grid's secrecy procedure sets
 small values to zero, which would otherwise turn tiny cells wholly German or wholly foreign).
-The 100 m grid is not used: at 100 m most foreign counts are zeroed by the same procedure.
+Placement (Dec 2026, fine_placement): each km's category counts are split over the km's 100 m
+cells by that category's 100 m values (the 100 m grid keeps 98-99.7% of foreign citizens, see
+docs/reports/city_detail/audit.md 3.3); 100 m cells under 20 people are pooled per km. The km counts,
+and so the national totals, are those of the 1 km build.
 Citizenship (not birthplace) is used, so Aussiedler/Spätaussiedler (German citizens) are already
 in the German residual and need no diaspora override; naturalised Germans of Turkish, Polish,
 etc. origin are also in the residual (second generation invisible).
@@ -39,6 +42,9 @@ MAJORITY = "nwe.german_people"
 SMALL = 50
 REST_MIN = 0.001
 TINY = 0.1
+FINE = True        # place dots inside each km by the 100 m grid (fine_placement); False = 1 km only
+SMALL100 = 20      # 100 m cells with fewer people are pooled into the rest of their 1 km cell
+ROUND100 = 1.0     # 100 m leaf weights under one person: systematic rounding per (10 km cell, leaf)
 
 NAMED = {"Bosn_u_Herzegowina": "BIH", "Griechenland": "GRC", "Italien": "ITA", "Kasachstan": "KAZ",
          "Kroatien": "HRV", "Niederlande": "NLD", "Oesterreich": "AUT", "Polen": "POL", "Rumaenien": "ROU",
@@ -171,7 +177,9 @@ def _grid(res: str) -> pd.DataFrame:
     return out
 
 
-def counts_and_units():
+def km_table():
+    """1 km cells (frame with cell, x, y, total, k10), the category list, and the people per cell and
+    category (cells under SMALL people take their 10 km cell's composition)."""
     km = _grid("1km")
     tk = _grid("10km")
     cats = [c for c in km.columns if c.startswith("DE|")]
@@ -190,6 +198,12 @@ def counts_and_units():
     # Cells with nothing at all: German
     share[share.sum(axis=1) == 0, cats.index("DE|Deutschland")] = 1.0
     n = share / share.sum(axis=1, keepdims=True) * km.total.to_numpy()[:, None]
+    return km, cats, n, use10
+
+
+def counts_and_units(kmt=None):
+    """Counts per 1 km cell (polygons), rescaled per 10 km cell."""
+    km, cats, n, use10 = kmt if kmt is not None else km_table()
     long = pd.DataFrame(n, columns=cats).assign(cell=km.cell.to_numpy(), k10=km.k10.to_numpy()).melt(
         id_vars=["cell", "k10"], var_name="source_code", value_name="n")
     long = long[long.n > 0]
@@ -227,11 +241,68 @@ def counts_and_units():
     return units, counts, meta
 
 
+# ---------------------------------------------------------------- 100 m placement (Dec 2026)
+
+def _grid100() -> pd.DataFrame:
+    """The 100 m cells: integer centre x, y (EPSG:3035), total and the same categories as _grid."""
+    x = RAW / "x"
+    num = lambda c: c not in ("GITTER_ID_100m",)
+    g = pd.read_csv(x / "sg" / "Zensus2022_Staatsangehoerigkeit_Gruppen_100m-Gitter.csv", sep=";", na_values=["–"],
+                    usecols=num, dtype=np.float32).fillna(0)
+    c = pd.read_csv(x / "Staatsangehoerigkeit_nach_ausgewaehlten_Laendern" / "Zensus2022_Staatsangehoerigkeit_nach_Laendern_100m-Gitter.csv",
+                    sep=";", na_values=["–"], usecols=num, dtype=np.float32).fillna(0)
+    c = c.drop(columns=["Insgesamt_Bevoelkerung", "Deutschland"])
+    d = g.merge(c, on=["x_mp_100m", "y_mp_100m"], how="left").fillna(0)
+    del g, c
+    out = pd.DataFrame({"x": d.x_mp_100m.astype(np.int32), "y": d.y_mp_100m.astype(np.int32),
+                        "total": d.Insgesamt_Bevoelkerung})
+    out["DE|Deutschland"] = d.Deutschland
+    for grp, cols in GROUP_OF_NAMED.items():
+        out[f"DE|{grp}|rest"] = (d[grp] - d[cols].sum(axis=1)).clip(lower=0)
+        for col in cols:
+            out[f"DE|{col}"] = d[col]
+    out["DE|Sonstige"] = d.Sonstige
+    return out
+
+
+def fine_placement(km: pd.DataFrame, cats: list[str], n_km: np.ndarray):
+    """Zensus 2022 at 100 m, for placing dots inside each 1 km cell (pipeline.gridlabels,
+    pipeline.build.refine_fine): each km's category counts are split over the km's 100 m cells in
+    proportion to that category in the 100 m table, or to the cells' total population where the
+    100 m table has none of it in the km; cells under SMALL100 people are pooled per km. Returns the
+    sub-unit of every WorldPop cell and the sub-units' people by leaf (placement weights only)."""
+    sys.path.insert(0, str(ROOT))
+    from pipeline import cells as C
+    from pipeline.gridlabels import grid_units, expand
+    f = _grid100()
+    F = f[cats].to_numpy(np.float32)
+    T = f.total.to_numpy(np.float64)
+    fx = f.x.to_numpy() - 50
+    fy = f.y.to_numpy() - 50
+    del f
+    cells = C.load_cells(ISO3)
+    lab, units, U_n, _, info = grid_units(cells, 3035, fx, fy, F, T, km.x.to_numpy() - 500, km.y.to_numpy() - 500,
+                                          n_km, SMALL100)
+    del cells, F
+    k10 = km.k10.to_numpy()[units.ki.to_numpy()]
+    fc = expand(U_n, cats, crosswalk(), block=pd.Series(k10).str[:24].to_numpy(), key=k10, below=ROUND100, as_str=False)
+    fc["sub"] = units.label.to_numpy()[fc.unit.to_numpy()]
+    info.update(fine_units=int(len(units)), fine_units_100m=int((units.fine >= 0).sum()), fine_rows=int(len(fc)))
+    return lab, fc[["sub", "group_id", "count"]], info
+
+
 def run():
     from pipeline.build import AdapterResult
-    units, counts, meta = counts_and_units()
-    return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
-                         units=units, meta=meta)
+    kmt = km_table()
+    units, counts, meta = counts_and_units(kmt)
+    res = AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
+                        units=units, meta=meta)
+    if FINE:
+        km, cats, n_km, _ = kmt
+        res.fine_labels, res.fine_counts, finfo = fine_placement(km, cats, n_km)
+        meta["fine"] = {"level": f"100 m INSPIRE cells with {SMALL100}+ people, rest of each 1 km cell",
+                        "source": "Zensus 2022 Staatsangehörigkeit (Gruppen) and nach ausgewählten Ländern, 100 m", **finfo}
+    return res
 
 
 if __name__ == "__main__":

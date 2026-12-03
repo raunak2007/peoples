@@ -17,6 +17,13 @@ sha256:
   ssb07459_2024.csv: 9cc8fe6111ee0731c22acbde89ae58aa1a49b12d306285522d7bec20341f650a
   ssb09817_2024.csv: 4c3e676fa8574bc4ca7797bdf4f2fa6214e5dc9f06ecddd34de29aab9e5f6cb8
   ssb09817_metadata.json: 986dc02b0d2e9728c9e6dc6cc7f749ad3d0a04295006a4cac707f1256581b04b
+  city/ssb13882_2026.csv: 81b034b1d432727bb70b6694b95a7c84ce02d5b4e1bfda83e6977de080977fdb
+  city/ssb13882_2026_andel.csv: 2f7ce661a28b92dcbc3104ff5cb5b9cc606531ef5ef07c3d1e05e572fddf9d4b
+  city/ssb13882_metadata.json: 1cb6fadcff4600b65c3e8cfcad1369d28367df7774a9de336b603ce631b8656c
+  city/oslo_BEF024_2026.csv: 4e40bb6db2318fcb06d2f9f453446c0733a19e9e87f8835b5322160fa9fc3513
+  city/oslo_BEF024_metadata.json: 42698e1d803059e957b4045299c0e0171bdd85ee3fda5b428850dd6c2249f0ce
+  city/oslo_grunnkretser_2026.geojson: 9749721ccaa6e39091deda73c5f9ee2f046e02aa02f300a2fe9a5e22a3490e45
+  city/klass_bydel_grunnkrets_2026.json: 88ce3a78f4de1ec7d9e2e112ea6a2eae2e533fa52d97ad9018412a082d418c1a
 unit_level: kommune (357)
 mix_level: null
 boundary_vintage: GISCO LAU 2024 (2024 municipal codes)
@@ -29,6 +36,8 @@ known_problems:
 - Sámi and Kven are not counted (rule 8).
 - 1s and 2s replaced by 0 or 3 at municipality level; country counts scaled to the published total.
 - Municipalities are large; placement inside them follows the WorldPop grid only.
+fine_level: "Oslo: 15 bydeler + Sentrum + Marka; kommune counts split by SSB world region of the background country (pipeline.finesplit), Oslo = rescale_group"
+fine_source: "SSB 13882 (2026), https://data.ssb.no/api/v0/no/table/13882 ; Oslo kommune statistikkbank BEF024 (2026), https://statistikkbanken.oslo.kommune.no/statbank/api/v1/no/db1/Befolkning/Innvandrere/OK-BEF024.px ; polygons: Kartverket WFS https://wfs.geonorge.no/skwms1/wfs.grunnkretser (Grunnkrets, kommunenummer 0301) dissolved by SSB KLASS correspondence table 2815 (bydel 2020 - grunnkrets 2026)"
 stale: false
 sources_used:
 - https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

@@ -13,6 +13,12 @@ not stated is 0 (brief section 5, total-response counts).
 Boundaries: ČÚZK RÚIAN state extract (OBCE_P), matched exactly on the municipality code.
 Municipalities average ~13 km², so they are used directly with the district (okres, LAU1) as
 rescale_group (D-014).
+
+City parts (city detail audit, "A-lite"): the same file also has uzemi_cis 44, the 142 městské
+části / obvody of Prague (57), Brno (29), Ostrava (23), Plzeň (10), Opava (9), Pardubice (8),
+Ústí nad Labem (4) and Liberec (2). Their rows replace the eight city rows (they sum exactly to
+them), with the same not-stated rule per part, and the city's okres as rescale_group. Polygons:
+RÚIAN layer MestskyObvodMestskaCast (ags.cuzk.gov.cz ArcGIS REST, layer 8), matched on code.
 """
 from __future__ import annotations
 
@@ -29,11 +35,22 @@ ISO3 = "CZE"
 SOURCE_ID = "CZE"
 YEAR = 2021
 NOT_STATED = "neuvedeno (population minus answers)"
+MOMC_FILE = RAW / "city" / "momc_ruian.geojson"
+
+
+def momc() -> "gpd.GeoDataFrame":
+    g = gpd.read_file(MOMC_FILE)
+    g["kod"] = g.kod.astype(str)
+    g["obec"] = g.obec.astype(str)
+    return g
 
 
 def read_table() -> tuple[pd.DataFrame, pd.Series]:
     d = pd.read_csv(RAW / "sldb2021_narodnost.csv", dtype={"uzemi_kod": str, "uzemi_cis": str, "narodnost_kod": str})
-    d = d[d.uzemi_cis == "43"]
+    parts = momc()
+    split = set(parts.obec)
+    d = d[((d.uzemi_cis == "43") & ~d.uzemi_kod.isin(split)) | ((d.uzemi_cis == "44") & d.uzemi_kod.isin(set(parts.kod)))].copy()
+    d.loc[d.uzemi_cis == "44", "uzemi_kod"] = "M" + d.loc[d.uzemi_cis == "44", "uzemi_kod"]
     pop = d[d.narodnost_kod.isna()].set_index("uzemi_kod")["hodnota"]
     a = d[d.narodnost_kod.notna()][["uzemi_kod", "narodnost_txt", "hodnota"]]
     a = a[a.hodnota > 0].rename(columns={"uzemi_kod": "unit_id", "narodnost_txt": "source_code", "hodnota": "n"})
@@ -64,18 +81,28 @@ def run():
     counts["year"] = YEAR
     o = gpd.read_file(RAW / "cuzk" / "1" / "OBCE_P.shp")[["KOD", "NAZEV", "LAU1_KOD", "geometry"]]
     o["unit_id"] = o.KOD.astype(str)
-    missing = sorted(set(pop.index) - set(o.unit_id))
-    if missing:
-        raise ValueError(f"municipalities without boundary: {missing}")
-    extra = sorted(set(o.unit_id) - set(pop.index))
+    parts = momc()
+    lau1 = o.set_index("unit_id").LAU1_KOD
+    extra = sorted(set(o.unit_id) - set(pop.index) - set(parts.obec))
     o = o[o.unit_id.isin(pop.index)].copy()
     o["name"] = o.NAZEV
     o["admin_level"] = 3
-    o["source_pop"] = o.unit_id.map(pop)
     o["rescale_group"] = o.LAU1_KOD
-    units = o[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]].to_crs(4326)
+    o = o.to_crs(4326)
+    parts["unit_id"] = "M" + parts.kod
+    parts["name"] = parts.nazev
+    parts["admin_level"] = 4
+    parts["rescale_group"] = parts.obec.map(lau1)
+    cols = ["unit_id", "name", "admin_level", "rescale_group", "geometry"]
+    units = gpd.GeoDataFrame(pd.concat([o[cols], parts.to_crs(4326)[cols]], ignore_index=True), geometry="geometry", crs=4326)
+    missing = sorted(set(pop.index) - set(units.unit_id))
+    if missing:
+        raise ValueError(f"units without boundary: {missing}")
+    units["source_pop"] = units.unit_id.map(pop)
+    units = units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]]
     return AdapterResult(counts=counts, units=units, meta={
-        "sources": ["ČSÚ SLDB 2021 open data sldb2021_narodnost.csv"], "unit_level": "municipality (obec, 6,254)",
-        "boundaries": "ČÚZK RÚIAN OBCE_P (current), matched on code", "source_total": int(pop.sum()),
+        "sources": ["ČSÚ SLDB 2021 open data sldb2021_narodnost.csv"],
+        "unit_level": "municipality (obec, 6,246) + city part (městská část / obvod, 142, in 8 cities)",
+        "boundaries": "ČÚZK RÚIAN OBCE_P (current) and MOMC (ArcGIS layer 8), matched on code", "source_total": int(pop.sum()),
         "boundary_only_units": extra, "units_scaled_down": t.attrs["units_scaled_down"],
         "not_stated": "population minus nationality answers (dual answers reduce it)"})

@@ -1,37 +1,57 @@
 # Spain (ESP)
 
-Source: INE Estadística del Padrón Continuo, 1 January 2022 (the last year with municipal nationality detail).
+Source: INE Censo anual de población, 1 January 2026, by sección censal and country of birth (city detail,
+3 Dec 2026; replaces the Padrón 2022 by municipio and nationality).
 
 ## Method
-- Unit: municipio (8,131), GISCO LAU 2022; rescaled per province.
-- 52 provincial tables "Población por sexo, municipios y nacionalidad (principales nacionalidades)" from the
-  INE Tempus API (parsed into data/interim/ESP/padron_nacionalidad_2022.parquet).
-- Spanish nationals -> `seu.spanish` (residual). 28 named nationalities -> origin mix. Continental remainders
-  (Europe, Africa, America, Asia minus named) -> Eurostat migr_pop1ctz ES 2022 national split.
-  "Oceanía y apátridas" -> `unk.foreign_unspecified`.
+- Unit: sección censal (36,701 in 2026; median ~1,300 people). Polygons: INE seccionado of 1 Jan 2025 as
+  republished by Esri España (ArcGIS feature service `SeccionCensal25Continua_Spain`, CC BY 4.0, saved as
+  `data/raw/esp/city/secciones2025/secciones2025_esri.parquet`); www.ine.es, which has the 2026 seccionado,
+  times out from the build machine. The 148 sections created for 2026 (224,000 people) have no 2025 polygon:
+  each is merged into the 2025 section of its census district that lost the most people between 2025 and 2026,
+  i.e. the one it was split from (median: the parent lost 0.97 times the child's population). Rescaled to the
+  grid per province, as before (D-014).
+- Counts: INE tables "Población por sexo y país de nacimiento (principales países)", one per province
+  (`data/raw/esp/city/censo2026/nacim_<id>.json.gz`; Madrid, Barcelona and Valencia in 200-section chunks).
+  Section codes come from the same tables' metadata (`geo_codes_nacim.parquet`, fetched with `tip=AM`), matched
+  on (table, name, total) because a few section names repeat inside a province.
+- Categories per section: born in Spain -> `seu.spanish` (residual); 14 named birth countries (France, UK,
+  Romania, Ukraine, Morocco, Cuba, Dominican Republic, Argentina, Bolivia, Colombia, Ecuador, Peru, Venezuela,
+  China) -> origin mix; five remainders (other Europe, other Africa, other America, other Asia, Oceania).
+- Remainders, two-level: in the 151 provincial capitals and main cities, by the city's country-of-birth table
+  (INE 68548, 60 countries); elsewhere, by the province's table (INE 68525, 102 countries) minus those cities.
+  The tables' own "Otros países de X" are split by the parent table (city -> province -> Spain), and at the
+  national level by the UN DESA 2024 migrant stock in European destinations (about 73,000 people in all).
+  Region membership (EU, other Europe, Africa ...) follows INE's lists, built from `taxonomy/country_groups.csv`.
+- `crosswalk.csv` has one row per birth country (`ES|<ISO3>`), with that country's mix.
+- Rows under one person (after the crosswalk) are rounded systematically per (municipio, leaf), which keeps
+  municipio and national totals to within a person and cuts the table from ~10 M to 2.75 M rows.
 
 ## Decisions
-- Basque, Catalan, Galician and Gitano are not counted by any source: they stay in `seu.spanish` (rule 8, brief
-  section 5, coordinator instruction). The Tier 4 build had given 28% of Spain to Catalan/Galician/Basque/Gitano.
-- Nationality rather than birthplace: the birthplace table includes ~800,000 Spaniards born abroad.
+- **Country of birth, not nationality** (owner, Dec 2026). Naturalised Latin Americans and Moroccans (the main gap
+  of the padrón build) are now counted by origin, at section level. People born in Venezuela, Argentina, Cuba,
+  France, Germany, Switzerland ... take that country's mix whatever their nationality, through
+  `pipeline.origin.origin_mix` (no ESP diaspora override for them yet). Italians fall 8% because many Italian
+  citizens in Spain were born in Argentina or Venezuela.
+- Basque, Catalan, Galician and Gitano are not counted by any source: they stay in `seu.spanish` (rule 8), and the
+  overlays (convert_rest*, minorities) add them by region as before.
 
 ## Crosswalk
 
-`crosswalk.csv` is generated, not hand-written: `python3 sources/ESP/adapter.py crosswalk` writes one
-row per (source category, taxonomy leaf) with the origin country's ethnic mix from this project's own
-build of that country (`pipeline.origin.origin_mix`, which also applies `taxonomy/diaspora_overrides.csv`).
-Re-run it after origin countries are rebuilt (mixes change), then rebuild ESP. Origins with no build
-yet use a single leaf or a cited national split (FALLBACK in adapter.py; e.g. Brazil: IBGE 2022
-cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no build go to
-`unk.foreign_unspecified`.
+`crosswalk.csv` is generated, not hand-written: `python3 sources/ESP/adapter.py crosswalk` writes one row per
+(birth country, taxonomy leaf) with the origin country's mix from this project's own build of that country
+(`pipeline.origin.origin_mix`, with `taxonomy/diaspora_overrides.csv`). Re-run it after origin countries are
+rebuilt, then rebuild ESP. Regenerated on 3 Dec 2026: China's mix is now split into Han subgroups, and Morocco's
+"Amazigh (unspecified)" share has gone into Moroccan Arab, from those countries' current builds.
 
-## Verification (build of 2026-12-01)
+## Verification (build of 3 Dec 2026)
 
-- Dots: 479,068; grid population 47,905,166.
-- Largest groups, source share vs built share (%): `seu.spanish` 88.33 / 88.26; `eeu.romanian` 1.22 / 1.21; `mena.moroccan_arab` 1.11 / 1.11; `mix.mestizo_col` 0.59 / 0.59; `seu.italian_people` 0.57 / 0.58; `nwe.british_unspecified` 0.46 / 0.46; `eas.han.unspecified` 0.45 / 0.45; `mix.mestizo_hnd` 0.31 / 0.31.
-- Largest differences (source vs built, %): `seu.spanish` 88.33 / 88.26; `seu.italian_people` 0.57 / 0.58; `mena.moroccan_arab` 1.11 / 1.11. All within 1 percentage point.
-- still_unlabelled_pop: 4.092597007751465; units without cells: None; counts for unknown units: None; population given the national mix: None; unmatched source units: [].
-
-## Audit 5 (1 Dec 2026)
-
-`crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries).
+- Dots 479,000 (before 478,937); grid population 47.91 M; build 284 s (before 114 s); adapter peak 2.4 GB.
+- National totals by group: see `docs/reports/city_detail/impl_b.md`. Spanish residual -1.1%, Latin American
+  groups +5 to +12%, El Salvador-born now counted (35,000, before in the America remainder), Italians -8%,
+  Bulgarians -14%, Dutch -20%; Moroccan, Romanian, Ukrainian, British, French, German within 1.5%.
+- Madrid by distrito (dots): Usera 6.5% Chinese (source 6.5% China-born), Latin American 26-28% in Carabanchel,
+  Usera, Puente de Vallecas and Villaverde against 10-11% in Retiro and Chamartín; Moroccan 2.9% in
+  Villaverde and 2.8% in Villa de Vallecas (Cañada Real; the top Morocco-born sections are 18045 and 19001 at
+  25-27%). Before, every distrito had the city-wide mix.
+- units_without_cells 204 (sections smaller than a grid cell, merged into their neighbour); still_unlabelled_pop 41.

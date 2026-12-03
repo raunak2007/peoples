@@ -1,33 +1,43 @@
 # Switzerland (CHE)
 
-Source: Eurostat Census 2021 population grid V3 (Swiss cells from the FSO, STATPOP 2021); Eurostat migr_pop3ctb CH 2021.
+Source: BFS STATPOP 2024 hectare data (31 Dec 2024) by nationality group, with BFS px-x-0103010000_101
+(permanent residents 2024 by canton and nationality) for each canton's group totals and nationality mix (city
+detail, 3 Dec 2026; replaces the Eurostat Census 2021 1 km birthplace grid).
 
 ## Method
-- As BEL: 1 km cell born in Switzerland / EU / elsewhere; foreign-born split nationally by country of birth.
-- Born in Switzerland -> `nwe.swiss` (residual).
+- Hectares (`data/raw/che/city/statpop2024.zip`, `STATPOP2024.csv`, LV95 south-west corners): Swiss (BB11),
+  EU/EFTA (BB13), other European (BB14), non-European (BB15), not stated (BB16). Values 1-3 are published as 3
+  (hectare sums are 9.12 M against 9.05 M); they are read as 2.
+- Each hectare gets a canton (geoBoundaries ADM1, nearest polygon). Each canton's total of each group, from
+  px101 (nationalities grouped by `taxonomy/country_groups.csv` `statpop_group`; it reproduces BB13-BB15 within
+  0.3%), is split over the canton's hectares by the hectare values. So canton and national totals are exact and
+  the published rounding only moves people inside a canton.
+- Units: 1 km cells (LV95) built from the hectares, rescaled to the WorldPop grid per 10 km cell (labels path,
+  `pipeline.gridlabels`). Counts per km and group are expanded with the km's canton mix:
+  `crosswalk.csv` has one row set per canton and group (`CH|<canton>|EU_EFTA` ...), each the mix of that canton's
+  nationalities in the group (pipeline.origin.origin_mix), pruned at 0.05%.
+- Dots are placed inside each km by hectare (`fine_labels` / `fine_counts`, `pipeline.build.refine_fine`):
+  hectares with 20+ people are sub-units of their own, the rest of the km is one. Overlays (second generation,
+  region_split, Jewish) work on the km cells as before; groups the hectare table does not know (the language
+  split of the Swiss, overlay additions without a hectare pattern) fill each hectare up to its census population.
 
-## Problems
-- Swiss-born are one leaf. Splitting them by language region (Swiss German, Romand, Ticinese, Romansh) needs the
-  FSO structural-survey main-language counts by commune; not added. The Tier 4 build had a language split from EPR.
-- National origin mix; 30% foreign-born.
+## Decisions
+- **Nationality, not birthplace** (owner, Dec 2026). Naturalised Swiss are in the Swiss residual; the
+  second-generation overlay raises its 56 listed origins to the people with that migration background.
+  Origins it does not list (Korea, Japan, Cape Verde ...) lose their naturalised immigrants (-25 to -47%).
+  Birthplace would be a small switch: BB27-BB29 and px-x-0103010000_425 (canton x country of birth).
+- Canton mixes instead of the national mix: Portuguese and French in Geneva and Vaud, Italians in Ticino,
+  Germans in Zurich, Kosovars in eastern Switzerland.
+- Swiss nationals are one leaf (`nwe.swiss`), split by canton language by the region_split overlay.
 
 ## Crosswalk
 
-`crosswalk.csv` is generated, not hand-written: `python3 sources/CHE/adapter.py crosswalk` writes one
-row per (source category, taxonomy leaf) with the origin country's ethnic mix from this project's own
-build of that country (`pipeline.origin.origin_mix`, which also applies `taxonomy/diaspora_overrides.csv`).
-Re-run it after origin countries are rebuilt (mixes change), then rebuild CHE. Origins with no build
-yet use a single leaf or a cited national split (FALLBACK in adapter.py; e.g. Brazil: IBGE 2022
-cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no build go to
-`unk.foreign_unspecified`.
+`crosswalk.csv` is generated: `python3 sources/CHE/adapter.py crosswalk` (canton x group mixes from
+px101 and the origin countries' current builds via `pipeline.origin.origin_mix`). Re-run it after origin
+countries are rebuilt, then rebuild CHE.
 
-## Verification (build of 2026-12-01)
+## Verification (build of 3 Dec 2026)
 
-- Dots: 89,597; grid population 8,944,292.
-- Largest groups, source share vs built share (%): `nwe.swiss` 69.79 / 69.78; `nwe.german_people` 4.13 / 4.13; `seu.italian_people` 3.24 / 3.24; `seu.portuguese` 2.4 / 2.4; `nwe.french_people` 2.11 / 2.12; `seu.albanian_people` 1.41 / 1.41; `eeu.serb` 1.1 / 1.09; `iac.turkish` 0.92 / 0.91.
-- Largest differences (source vs built, %): `nwe.german_people` 4.13 / 4.13; `seu.italian_people` 3.24 / 3.24; `nwe.swiss` 69.79 / 69.78. All within 1 percentage point.
-- still_unlabelled_pop: 1601.056884765625; units without cells: 10; counts for unknown units: None; population given the national mix: None; unmatched source units: n/a.
-
-## Audit 5 (1 Dec 2026)
-
-`crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Proposed override CHE/LKA (Tamil 0.925; Bräunlein NFP 58, 2010) is included: Sri Lankans in the non-EU group were 75% Sinhalese. Not done: Albanians among Serbian and North Macedonian citizens (needs FSO language by citizenship).
+- See `docs/reports/city_detail/impl_b.md` for totals by group and the city checks.
+- Rescale ratio (WorldPop / STATPOP) per 10 km cell: median 1.00, p5 0.86; 10 km cells above 1.5 hold 0.3% of
+  the grid population (alpine and border cells with a handful of STATPOP residents).

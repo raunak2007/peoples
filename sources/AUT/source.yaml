@@ -14,6 +14,8 @@ sha256:
   census_grid_2021_AT_birthplace.csv: 42a0ab6d7058bbb226d6fab9786172d492650bb46b23f864c6d025d17662ddd0
   eurostat_migr_pop3ctb_AT_2021.json: 6937e2eb9b2db1fd698ded3783a1e673e657ddcd13c81b1142d35f954a194255
   Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
+  city/wien_registerzaehlung2021_zbz.csv: 37486d7423ff1201ec909fe8fd2363a5eecbc01a05af8a34e4d85c5234aedca1
+  city/wien_zaehlbezirke_4326.geojson: 75c43f4d004721d674fba1f649d6a973998d2cca2b43fa9fc08a75f1850f5ec6
 unit_level: 1 km census grid cell
 mix_level: national (Eurostat migr_pop3ctb AT 2021), separately for EU-born and non-EU-born
 boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
@@ -22,7 +24,9 @@ category_basis:
 - birthplace
 - residual
 known_problems:
-- Origin mix is national, not municipal.
+- Origin mix is national, not municipal, except that Vienna's Zählbezirke set the split between five birth buckets (old EU, new EU, ex-Yugoslavia, Turkey, other) in Vienna's cells.
 - Second generation invisible.
 - Burgenland Croats, Carinthian Slovenes and other autochthonous minorities not counted (rule 8).
+fine_level: "Vienna: 250 Zählbezirke set the split of EU-born (old / new EU) and non-EU-born (ex-Yugoslavia / Turkey / other) in the 1 km cells whose centre is in Vienna; elsewhere the rest-of-Austria split"
+fine_source: "Stadt Wien, Registerzählung (5) - Bevölkerung - Zählbezirke Wien, https://www.wien.gv.at/gogv/l9ogdvie4052021 (CC BY 4.0); polygons WFS ogdwien:ZAEHLBEZIRKOGD"
 stale: false

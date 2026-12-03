@@ -14,6 +14,10 @@ sha256:
   IRE031_2021.json: df5aa8c731869e2021e9a4c28edcf8e17593a28e9942cacf0d4716252425055b
   IRE031_meta.json: 9fa26c00a72902a94bf17cb7c02b6ae48e7ef8223a88b8eac91adf8220f245e4
   geoBoundaries-LVA-ADM1.geojson: 130acd13fcc02e82f8cf04b1000a10b6c36ac2fe5621a079aa8e2e0e3b468274
+  city/IRE071_2021_2026.json: 2e18e6bc66710be2e8a6608d4dc6bb01dec21cb7d14db22bc274aa37daf4608d
+  city/IRE071_meta.json: 7fbffe9f0afe28784b2505aa28eb81b1b214498ff3e604d2a4fde1b7ea794cd4
+  city/riga_apkaimes.gpkg: c6db198afb6ae127b08b98d24995f06f6d27acb9bd7172a60f59d696d1b99ab5
+  city/territorial_units_lv_1.2m_2026.zip: b0b9fdf9d7f53298fd8c8a860cfff40f52ccbf6978c2c4c917c9ca4a50624316
 unit_level: "State city / municipality (43; mean ~44,000 people, ~40 km across)"
 mix_level: null
 boundary_vintage: "geoBoundaries LVA ADM1 (Geoportal of Latvia 2021, CC BY 4.0); 2021 division (retro-calculated by CSB)"
@@ -23,4 +27,6 @@ known_problems:
   - "Ethnicity comes from the population register (recorded in personal records), as in the 2021 census."
   - "'Other ethnicities, including not selected and not indicated' is one category (3.8%) -> unk.other_unspecified."
   - "Latgalians are not separated from Latvians."
+fine_level: "Riga 58 neighbourhoods (apkaimes) + 585 towns and rural territories (pagasti) of the 36 municipalities; municipal counts split by Latvian / Russian / other (pipeline.finesplit), municipality = rescale_group"
+fine_source: "CSB IRE071 (experimental statistics), 1 January 2021, https://data.stat.gov.lv/pxweb/en/OSP_PUB/START__POP__IR__IRE/IRE071/ ; polygons: data.gov.lv Rīgas apkaimes, CSB/VZD territorial units 1:1.2M (2026-01-01)"
 stale: false

@@ -1,37 +1,49 @@
 tier: '3'
 publisher: Instituto Nacional de Estadística (INE)
-title: 'Estadística del Padrón Continuo a 1 de enero de 2022: Población por sexo, municipios y nacionalidad (principales nacionalidades),
-  52 provincial tables'
-url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/<id> (ids 33578, 33588, ... listed by TABLAS_OPERACION/188)
+title: 'Censo anual de población a 1 de enero de 2026: Población por sexo y país de nacimiento (principales países), por
+  sección censal (52 provincial tables); Población por sexo, nacionalidad y país de nacimiento (tables 68525 and 68548)'
+url: https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/<id> (operation CENSOP, id 463; section tables 65038, 66374-66474
+  even ids; Madrid, Barcelona and Valencia fetched in 200-section chunks with tv=847:<section>; codes from the same tables
+  with tip=AM)
 mirror_url: null
 manual_fetch: false
 account_required: false
-licence: 'INE: reuse permitted with attribution (''Fuente: INE''), https://www.ine.es/aviso_legal; Eurostat: © European Union,
-  reuse authorised with acknowledgement (Commission Decision 2011/833/EU), https://ec.europa.eu/eurostat/about-us/policies/copyright;
-  GISCO LAU: © EuroGeographics for administrative boundaries; © European Union (reuse with acknowledgement)'
+licence: 'INE: reuse permitted with attribution (''Fuente: INE''), https://www.ine.es/aviso_legal; section boundaries: INE
+  seccionado 1 Jan 2025 as republished by Esri España, CC BY 4.0 (item 304cb4fe00f14ebca73e762ba2e02d7e); UN DESA International
+  Migrant Stock 2024 (via Our World in Data), CC BY 4.0'
 licence_risk: null
 licence_status: ok
-year: 2022
-retrieved: '2026-12-01'
+year: 2026
+retrieved: '2026-12-03'
 sha256:
-  LAU_RG_01M_2022_4326.gpkg: a4070b8c1959e03c5e232c909f1b2fe968fe364380f951584de061437002229f
-  eurostat_migr_pop1ctz_ES_2022.json: 15516e0de867776d52a3841a0c21ad0342c24b69a636f8c355f56ff1ad10c375
-  ine/t*.json (52 tables, concatenated in name order): 78e296634d1ae1d0ea434296a847c861b0985e2dd02765b521978dac36120e81
-unit_level: municipio (8,131)
-mix_level: municipio for 28 named nationalities; national (Eurostat migr_pop1ctz ES 2022) for continental remainders
-boundary_vintage: GISCO LAU 2022
+  city/censo2026/nacim_*.json.gz + nacim_*/chunk_*.json.gz (109 files, concatenated in path order): 9943d5764e9a29c1de056ca43ceb2659b84db7b28c25037ffdc69bf5703a7653
+  city/censo2026/geo_codes_nacim.parquet: bb3ed4adb9043962b2757e88ccd19804b8f925f8c4ae8eeffa5a15ee74c1b8ee
+  city/censo2026/detail_68525.json.gz: 011b3d4e5c60f04e8e20c1d0fdfd60b2f69dc1beb26311c46eaa58b7334b1265
+  city/censo2026/detail_68548.json.gz: 653c9842cb137c9ae6d26b34670aa3713dd62a16f0eb57d74db05a0de1cbe82b
+  city/secciones2025/secciones2025_esri.parquet: 08d4f4d82c42834a2dd305f9d92f49ff7e780a486ee732f8dd8ae067c9370998
+unit_level: sección censal (36,554 polygons; the 148 sections created for 2026 merged into the 2025 section they were split
+  from)
+mix_level: sección for 14 named birth countries; the 151 main cities (table 68548) or the rest of the province (table 68525)
+  for the continental remainders; UN DESA stock in Europe for countries no INE table names
+boundary_vintage: INE seccionado 1 January 2025 (Esri España republication, generalised to about 2 m)
 sample_fraction: null
 category_basis:
-- citizenship
+- birthplace
 - residual
 known_problems:
-- 'Nationality, not ethnicity: naturalised Latin Americans and Moroccans are in the Spanish residual.'
+- 'Country of birth, not ethnicity (owner decision, Dec 2026): people born in Venezuela, Argentina, Cuba, France, Germany,
+  Switzerland ... take that country''s mix even when they are children of Spanish emigrants who returned (several hundred
+  thousand, mostly in Galicia, Canarias and Asturias). A diaspora_overrides row per origin would fix it.'
 - Basques, Catalans, Galicians and Gitanos are not counted by any source and stay in the Spanish residual (rule 8; brief section
-  5).
-- Municipal nationality detail ends with 2022 (the ECP replaced the padrón tables).
-- Eurostat's national citizenship detail for Spain is partial outside Europe, so continental remainders are split over few
-  countries.
+  5); the overlays add them by region.
+- Section polygons are those of 1 Jan 2025 (www.ine.es, which has the 2026 seccionado, does not answer the build machine);
+  sections redrawn for 2026 without a new code keep their 2025 outline.
+- The INE "Otros países de X" remainders that no table names (about 73,000 people) are split by the UN DESA 2024 stock in
+  European destinations, not by Spanish data.
 stale: false
 sources_used:
-- https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?geo=ES&time=2022&sex=T&age=TOTAL
-- https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2022_4326.gpkg
+- https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/68525?nult=1&tip=AM&tv=18:451&tv=141:16420
+- https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/68548?nult=1&tip=AM&tv=18:451&tv=141:16420
+- https://services1.arcgis.com/nCKYwcSONQTkPA4K/arcgis/rest/services/SeccionCensal25Continua_Spain/FeatureServer/0
+fine_level: sección censal
+fine_source: INE Censo anual de población 2026 by sección censal (country of birth)

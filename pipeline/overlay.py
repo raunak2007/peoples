@@ -40,6 +40,9 @@ OV = ROOT / "taxonomy" / "overlays"
 URBAN_CELL = 15.0          # people per 100 m cell (1,500 per km²): urban for spreading
 RURAL_WEIGHT = 0.1
 PEOPLE_PER_DOT_MIN = 100
+# UN DESA stocks not used as floors: Libya's are far off the 2026 IOM DTM count (323k Palestinians
+# listed against ~7k found); the DTM rows in refugees_by_country_2026_migration.csv are used instead.
+DESA_FLOOR_SKIP = {"LBY"}
 POST_CENSUS_ORIGINS = {"UKR", "VEN", "HKG"}
 POST_CENSUS_SKIP = {"RUS", "BLR", "KAZ", "UKR", "VEN"}
 RADIUS_KM = {"city": 20.0, "metro": 45.0, "admin1": 160.0}
@@ -524,10 +527,22 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
             if o in POST_CENSUS_ORIGINS and n >= PEOPLE_PER_DOT_MIN and n > have_o.get(o, 0):
                 have_o[o] = n
         rows = list(have_o.items())
-    ref = refugees_2026().get(iso3)
-    if ref:                                  # 2026 refugee stocks (UNHCR, Eurostat), raise only
+    # Modelled countries (no census adapter): the UN DESA 2024 stock by origin is a floor for every
+    # origin (owner, round 5: migrants were missing where national shares come from an old census or
+    # one that left foreigners out). Raise only; groups the country has at 3x the figure count as
+    # native (below), so nothing is counted twice. A 2026 stock for the same origin (refugee
+    # returns, deportations, a new count) replaces the UN DESA figure instead of being maxed with it.
+    desa = {}
+    if not (ROOT / "sources" / iso3 / "adapter.py").exists() and iso3 not in DESA_FLOOR_SKIP:
+        from .migrants import stock
+        desa = {o: n for o, n in (stock().get(iso3) or {}).items() if n >= PEOPLE_PER_DOT_MIN}
+    ref = refugees_2026().get(iso3) or {}
+    if desa or ref:
         have_o = {o: n for o, n in rows}
-        for o, n in ref.items():
+        for o, n in desa.items():
+            if o not in ref and n > have_o.get(o, 0):
+                have_o[o] = n
+        for o, n in ref.items():             # 2026 stocks (UNHCR, Eurostat, IOM, labour ministries), raise only
             if n > have_o.get(o, 0):
                 have_o[o] = n
         rows = list(have_o.items())
@@ -1122,6 +1137,17 @@ def minorities(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
             per = dl / dl.sum() * min(want, 0.9 * dl.sum())
             c, short = _take(c, per, dmask)
             got = per - short
+            rest = want - float(got.sum())
+            if donors and rest >= 50:
+                # the named donors there are too few (small peoples counted inside a big neighbour):
+                # the rest comes from everyone else in the place, at most 60% of them
+                omask = in_lab & ~_mask(c, lambda x: x == g)
+                ol = pd.Series(np.where(omask, c["count"].to_numpy(dtype=float), 0.0)).groupby(c["label"].to_numpy()).sum()
+                ol = ol[ol > 0]
+                if ol.sum() > 0:
+                    per2 = ol / ol.sum() * min(rest, 0.6 * ol.sum())
+                    c, short2 = _take(c, per2, omask)
+                    got = got.add(per2 - short2, fill_value=0.0)
             c = _add_rows(c, pd.DataFrame({"label": got.index.to_numpy(), "group_id": g, "count": got.to_numpy()}), "overlay:minorities")
             added += float(got.sum())
         if added:

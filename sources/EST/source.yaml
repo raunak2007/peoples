@@ -14,6 +14,7 @@ sha256:
   RL21429_total.json: c69593ba98993cf9be9f600c5a96be93886f6313a99fb8bff0a9217b383a753b
   RL21429_meta.json: ac647a3dd607bbfc4850e19c90945e4f5d526d9527d74c2b12cd68a6016c2dd3
   omavalitsus_shp.zip: 5763714a6c7ead7146074f7741581bd78e2c311567ba1a172de98be30739d32f
+  city/asustusyksus_shp.zip: 75f6f14fec31886fa4fa34b487776b78e0e003c00121e43fd190e57670d46a64
 unit_level: "municipality (79; mean ~17,000 people)"
 mix_level: null
 boundary_vintage: "Maa-amet EHAK municipalities, export 2024-12-01 (https://geoportaal.maaamet.ee/docs/haldus_asustus/omavalitsus_shp.zip); 4 EHAK codes renumbered since 2021 mapped explicitly"
@@ -22,4 +23,6 @@ category_basis: [self_id, residual]
 known_problems:
   - "Register-based census; group cells differ from published municipal totals by up to 8 people (disclosure control); the sum of groups is used."
   - "Only 12 named groups by municipality; 'other' (26,247) -> unk.other_unspecified."
+fine_level: "Tallinn (8) and Kohtla-Järve (5) city districts (linnaosad), rows of the same RL21429 table, replacing the two city rows"
+fine_source: "RL21429 district rows; polygons: Maa- ja Ruumiamet EHAK settlement units (https://geoportaal.maaamet.ee/docs/haldus_asustus/asustusyksus_shp.zip, export 2024-12-01), linnaosa rows (TYYP 6)"
 stale: false

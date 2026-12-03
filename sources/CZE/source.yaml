@@ -13,6 +13,7 @@ retrieved: 2026-12-01
 sha256:
   sldb2021_narodnost.csv: 654e4a0508de116bdca6eefa890b8853d253be5627b7106eaa81b61e20869ad3
   cuzk_shp_stat_1.zip: fb73cdd0db5af219e62125e0069433c954f15ee72203eff7f6d8097a3239ad6b
+  city/momc_ruian.geojson: f876bde289b20c005508268c1cd473292c3588158cefb246cb145c15edd5f94b
 unit_level: "municipality (obec, 6,254; mean ~1,700 people, ~13 km²); rescaled per district (okres, D-014)"
 mix_level: null
 boundary_vintage: "ČÚZK RÚIAN state extract OBCE_P (current, downloaded 2026-12-01; https://services.cuzk.cz/shp/stat/epsg-5514/1.zip), matched on municipality code; 4 municipalities created after 2021 are not used (their area goes to neighbours)"
@@ -23,4 +24,6 @@ known_problems:
   - "4 small municipalities where answers exceed population: answers scaled down to the population."
   - "Moravian and Silesian kept as reported self-identifications."
   - "Roma (21,691 answers) are heavily undercounted; not rescaled."
+fine_level: "142 městské části / obvody (uzemi_cis 44) of Prague, Brno, Ostrava, Plzeň, Opava, Pardubice, Ústí nad Labem and Liberec, replacing the eight city rows"
+fine_source: "same sldb2021_narodnost.csv (uzemi_cis 44); polygons: RÚIAN MestskyObvodMestskaCast, https://ags.cuzk.gov.cz/arcgis/rest/services/RUIAN/MapServer/8 (query f=geojson, retrieved 2026-12-03)"
 stale: false

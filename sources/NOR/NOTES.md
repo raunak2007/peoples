@@ -5,7 +5,7 @@ Source: SSB 09817 (immigrants and Norwegian-born to immigrant parents by country
 
 ## Method
 - Country background counts per kommune (scaled to the published total, as SSB rounds 1s and 2s to 0 or 3);
-  everyone else -> `nwe.norwegian` (residual). Oslo bydeler exist in 09817 but have no boundaries here.
+  everyone else -> `nwe.norwegian` (residual). Oslo is split into bydeler (below).
 
 ## Decisions
 - Second generation counted; third generation and children of one Norwegian-born parent are residual.
@@ -31,3 +31,23 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 ## Audit 5 (1 Dec 2026)
 
 `crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Not done: Sámi (overlay proposed); Sri Lankan Tamil share (no citable source).
+
+## Oslo bydeler (city detail, 3 Dec 2026)
+- Oslo's kommune counts are split over its 15 bydeler + Sentrum + Marka with
+  `pipeline.finesplit.disaggregate`, by SSB 13882 (immigrants + Norwegian-born to immigrant parents
+  by world region, 2026): each background country follows its SSB world region
+  (`taxonomy/country_groups.csv`, column ssb_world_region: G11 Nordic, G12 EU/EFTA to 2004 + UK,
+  G13 new EU, G14 USA/Canada, G15 Australia/NZ, G21 Europe outside the EU (incl. Turkey), G22
+  Africa, G23 Asia, G24 Latin America, G25 Oceania; G91 stateless, G92 unknown), and the
+  residual Norwegians follow the bydel's population minus immigrants and their children.
+- Bydel populations: Oslo kommune BEF024 (2026, delbydeler summed to bydel); Sentrum and Marka
+  (lumped with "no address" in BEF024) from 13882's population shares (Personer / Andel).
+- Polygons: SSB grunnkretser 2026 for Oslo (Kartverket WFS, `oslo_grunnkretser_2026.geojson`,
+  591) dissolved by the KLASS correspondence bydel 2020 - grunnkrets 2026 (table 2815).
+- Not done: delbydeler (98, BEF028, 3 groups). Oslo kommune's delbydel - grunnkrets key was not
+  found (the kommune geoserver is unreachable here and grunnkrets names match only half the
+  delbydel names). Bergen, Trondheim, Stavanger: nothing finer than kommune in Statbank.
+- Check (build 2026-12-03): stage counts by group within 0.004% of before. Correlation of dot
+  shares by bydel with 13882: Somali vs Africa-background 0.97 (before 0.51), Polish vs new-EU
+  0.97 (before -0.11), Norwegian vs residual 0.999 (before -0.26). Somali dots: Stovner 4.6%,
+  Søndre Nordstrand 4.3%, Grorud 4.3% vs Vestre Aker 0.6%, Ullern 0.6%.

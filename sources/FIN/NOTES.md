@@ -34,3 +34,20 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 ## Audit 5 (1 Dec 2026)
 
 `crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Not done: the 'former Soviet Union' row (about 113,000, `eeu.unspecified`) needs Statistics Finland's language x background table; UN DESA successor-state weights for Finland are unusable (see europe_notes.md).
+
+## Helsinki osa-alueet (city detail, 3 Dec 2026)
+- Helsinki (091) is split into its 147 osa-alueet with `pipeline.finesplit.disaggregate`, by the
+  Helsinki Region Infoshare population by mother tongue (1 Jan 2025): Finnish- and Sámi-speaking
+  Finnish background -> Finnish+Sámi speakers; Finland Swedes and Sweden background -> Swedish
+  speakers; every other foreign background -> other mother tongue. Helsinki = rescale_group.
+- The WFS layer lists every area twice; deduplicated by `kokotun`. 27,000 grid people sit in
+  osa-alueet with no residents (harbours, islands); they are drawn in Helsinki's counted areas.
+- Pertunmaa (588) joined Mäntyharju (507) on 1 Jan 2025; its GISCO 2024 polygon is now merged
+  into 507 (it used to get the national mix: 1,618 people).
+- Not done: Espoo, Vantaa and Kauniainen (table 004p has their areas, but no polygons were found);
+  the rest of Finland (Eurostat grid fallback, audit section 3.22).
+- Check (build 2026-12-03): stage counts by group unchanged (max 0.05%).
+  Dot shares by osa-alue (areas with 50+ dots) vs the source: Finland Swedes vs Swedish speakers
+  correlation 0.98 (before 0.16; Ullanlinna 17.5% (19.8), Kivikko 2.0% (1.1)); Finns vs
+  Finnish+Sámi 0.97; Somali vs other-language speakers 0.84 (Kontula 5.9%, Itäkeskus 3.9%,
+  Länsi-Pakila 0%).

@@ -15,6 +15,8 @@ sha256:
   LAU_RG_01M_2024_4326.gpkg: f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
   statbank_FOLK1C_2025K1.csv: 7c5f4cc82ee0c2861af0c6334679bb23c1f39adfbca1bfd0f246557a14d21ba5
   statbank_FOLK1C_tableinfo.json: 122e535a8edab4ac98f5f795db9a37e50dad9b032979122e1fe95e3077b4681e
+  city/kk_KKBEF3_roder_statsb_2025K1.csv: 764190b4c83cff6906e4d03fa6b48963806e8374aaef94072997462ccf9fc0ec
+  city/kk_roder.geojson: 40d38c7250d2bfc2020fbd4933e885246ae33f0773d5827affdf1b7eec242bf8
 unit_level: kommune (98 + Christiansø)
 mix_level: null
 boundary_vintage: GISCO LAU 2024
@@ -24,8 +26,11 @@ category_basis:
 - residual
 known_problems:
 - Descendants counted by parents' country of origin; third generation in the residual.
-- Municipalities are large (avg 60,000 people); within-municipality placement follows the grid.
+- Municipalities are large (avg 60,000 people); within-municipality placement follows the grid, except Copenhagen (400 roder).
+- Copenhagen's roder split uses citizenship (Danish / Western / non-Western) as a proxy for origin.
 - Greenlanders and Faroese get their own builds' mix (Kalaallit, Faroese).
+fine_level: "Copenhagen: 400 roder; kommune counts split by Danish / Western / non-Western citizenship (pipeline.finesplit), Copenhagen = rescale_group"
+fine_source: "Københavns Kommunes Statistikbank KKBEF3 (Befolkningen efter roder, køn, 5 års aldersklasser og statsborgerskab), 2025K1, https://kk.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=KKBEF3 (form POST, all roder x statsborgerskab 01-03, sex and age totals); polygons: kbhkort WFS https://wfs-kbhkort.kk.dk/k101/ows typeName k101:rode"
 stale: false
 sources_used:
 - https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

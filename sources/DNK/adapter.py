@@ -7,6 +7,17 @@ are the residual nwe.danish (brief section 5). Each origin country gets its ethn
 project's build (pipeline.origin.origin_mix); Greenland and the Faroe Islands get their own builds
 (Kalaallit, Faroese). Former states and "not stated" regions go to explicit unspecified leaves.
 Units: GISCO LAU 2024 (98 municipalities, unchanged since 2007).
+
+Copenhagen (city detail audit, approach B, pipeline.finesplit): Københavns Kommune's own
+statistikbank table KKBEF3 (population by rode, sex, age and citizenship, 2025K1) counts each of
+the city's 400 roder (statistical districts, ~1,700 people) by citizenship: Danish / Western /
+non-Western (Statistics Denmark's country list, taxonomy/country_groups.csv dst_western). The
+kommune's counts are split over the roder: persons of Danish origin by Danish citizens, Western
+origins by Western citizens, non-Western origins by non-Western citizens. Citizenship stands in
+for origin (naturalised immigrants and most descendants are Danish citizens), so this places the
+foreign-origin groups where their compatriots without Danish citizenship live. Rode polygons:
+kbhkort WFS k101:rode. Statistics Denmark's parish table KMSTA001 (sogn x herkomst, all of
+Denmark) needs parish polygons from Dataforsyningen, which require a token, so it is not used.
 """
 from __future__ import annotations
 
@@ -103,8 +114,57 @@ def crosswalk() -> pd.DataFrame:
     return pd.read_csv(HERE / "crosswalk.csv", dtype=str, keep_default_na=False).assign(share=lambda d: d.share.astype(float))
 
 
+CITY = RAW / "city"
+COPENHAGEN = "101"
+
+
+def copenhagen_fine() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
+    t = pd.read_csv(CITY / "kk_KKBEF3_roder_statsb_2025K1.csv", dtype=str)
+    t = t[t.rode.str.startswith("Rode")].copy()
+    t["fine_id"] = "101-R" + t.rode.str.split().str[1].str.zfill(3)
+    for c in ["Danmark", "Vestlige lande", "Ikke-vestlige lande"]:
+        t[c] = pd.to_numeric(t[c].str.replace(r"\s", "", regex=True), errors="coerce").fillna(0)
+    t["_T"] = t["Danmark"] + t["Vestlige lande"] + t["Ikke-vestlige lande"]
+    f = t.rename(columns={"Danmark": "DK", "Vestlige lande": "WEST", "Ikke-vestlige lande": "NONWEST"}).melt(
+        id_vars=["fine_id"], value_vars=["_T", "DK", "WEST", "NONWEST"], var_name="fcat", value_name="count")
+    f["parent_id"] = COPENHAGEN
+    g = gpd.read_file(CITY / "kk_roder.geojson").to_crs(4326)
+    g["fine_id"] = "101-R" + g.rode_nr.astype(int).astype(str).str.zfill(3)
+    g = g.dissolve(by="fine_id", as_index=False)
+    g["parent_id"] = COPENHAGEN
+    g["name"] = "København, " + g.rodenavn.astype(str)
+    g["source_pop"] = g.fine_id.map(t.set_index("fine_id")["_T"]).fillna(0)
+    return f, g[["fine_id", "parent_id", "name", "source_pop", "geometry"]]
+
+
+def fine_cats() -> dict[str, str]:
+    """Source code -> KKBEF3 citizenship category (DST western / non-western)."""
+    import pycountry
+    from pipeline.finesplit import origin_group
+    names = {}
+    for x in pycountry.countries:
+        for n in {x.name, getattr(x, "common_name", x.name), getattr(x, "official_name", x.name)}:
+            names[n.lower()] = x.alpha_3
+    out = {}
+    for c in info()["IELAND"]["values"]:
+        t = c["text"]
+        if t == "Total":
+            continue
+        if t == "Denmark":
+            out[f"DK|{t}"] = "DK"
+        elif t in ("Not stated", "Stateless"):
+            out[f"DK|{t}"] = "_T"
+        elif t in UNSPEC:
+            out[f"DK|{t}"] = "NONWEST"
+        else:
+            iso = NAME_ISO.get(t) or names.get(t.lower())
+            out[f"DK|{t}"] = "WEST" if origin_group(iso, "dst_western") == "1" else "NONWEST"
+    return out
+
+
 def run():
     from pipeline.build import AdapterResult
+    from pipeline import finesplit as FS
     d = pd.read_csv(RAW / "statbank_FOLK1C_2025K1.csv", sep=";", encoding="utf-8-sig")
     d = d[(d.HERKOMST == "Total")]
     area = {v["text"]: v["id"] for v in info()["OMRÅDE"]["values"]}
@@ -118,8 +178,9 @@ def run():
     if m.group_id.isna().any():
         raise ValueError(f"crosswalk.csv lacks {m[m.group_id.isna()].source_code.unique()[:5]}")
     m["count"] = m.n * m.share
-    counts = m.groupby(["unit", "group_id"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
-                                                                  confidence=("confidence", "first"))
+    m["fcat"] = m.source_code.map(fine_cats()).fillna("_T")
+    counts = m.groupby(["unit", "group_id", "fcat"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
+                                                                          confidence=("confidence", "first"))
     counts = counts.rename(columns={"unit": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
@@ -128,11 +189,18 @@ def run():
     units = units.rename(columns={"LAU_NAME": "name"})
     units["admin_level"] = 2
     units["source_pop"] = units.unit_id.map(pop).fillna(0)
-    meta = {"sources": ["Statistics Denmark FOLK1C 2025Q1", "GISCO LAU 2024"], "unit_level": "kommune",
+    fine, geo = copenhagen_fine()
+    out = FS.disaggregate(counts, fine)
+    FS.check_invariant(counts, out, ["group_id"])
+    counts = out
+    units = FS.replace_units(units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], geo)
+    meta = {"sources": ["Statistics Denmark FOLK1C 2025Q1", "GISCO LAU 2024",
+                        "Københavns Kommune statistikbank KKBEF3 2025K1 (roder x citizenship)", "kbhkort WFS k101:rode"],
+            "unit_level": "kommune; Copenhagen split into 400 roder",
             "units": int(len(pop)), "unmatched_units": sorted(set(pop.index) - set(units.unit_id)),
             "population": float(pop.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
-                         units=units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], meta=meta)
+                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta)
 
 
 if __name__ == "__main__":

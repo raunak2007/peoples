@@ -1,6 +1,7 @@
 tier: '3'
 publisher: Statistische Ämter des Bundes und der Länder (Destatis), Zensus 2022
-title: 'Zensus 2022 Gitterdaten: Staatsangehörigkeit (Gruppen); Staatsangehörigkeit nach ausgewählten Ländern (1 km)'
+title: 'Zensus 2022 Gitterdaten: Staatsangehörigkeit (Gruppen); Staatsangehörigkeit nach ausgewählten Ländern (1 km counts,
+  100 m placement)'
 url: https://www.destatis.de/static/DE/zensus/gitterdaten/Zensus2022_Staatsangehoerigkeit_Gruppen_in_Gitterzellen.zip ; https://www.destatis.de/static/DE/zensus/gitterdaten/Staatsangehoerigkeit_nach_ausgewaehlten_Laendern.zip
 mirror_url: null
 manual_fetch: false
@@ -16,7 +17,7 @@ sha256:
   Zensus2022_Geburtsland_Gruppen_in_Gitterzellen.zip: ee8444ce821f9aef443b06f906f4cf33c7e008de9d3de0d45c00d72c12e85242
   Zensus2022_Staatsangehoerigkeit_Gruppen_in_Gitterzellen.zip: cd377ccd48eb26845fa4e7809a3e79299391d8e5462d871f55f62b708eb11fa2
   eurostat_migr_pop1ctz_DE_2022.json: dce832e72856dab0a507cabc594a05ef5fae1cf364b7c7de2cf87826244908b0
-unit_level: INSPIRE 1 km grid cell (210,556 populated)
+unit_level: INSPIRE 1 km grid cell (210,556 populated); dots placed by 100 m cell inside each km
 mix_level: 1 km (10 km cell for cells under 50 people); group remainders split nationally by Eurostat migr_pop1ctz DE 2022
 boundary_vintage: INSPIRE grid (EPSG:3035), constructed from cell ids
 sample_fraction: null
@@ -30,8 +31,13 @@ known_problems:
   of world/EU/Europe' remainders.
 - Secrecy procedure zeroes small values; cells under 50 people use their 10 km cell's composition (95,000 cells, 1.7M people).
 - Kurds among Turkish, Syrian, Iraqi citizens come only from the origin countries' builds.
-- The 100 m grid is not used (most foreign counts zeroed at 100 m).
+- 100 m placement uses the 100 m grid's own category values, which the secrecy procedure (cell-key perturbation, small
+  values set to zero) makes noisy cell by cell; the 1 km counts are kept, so this only moves people inside a km. 100 m
+  cells under 20 people are pooled per km.
 - Zensus reference date 15 May 2022 includes only part of the Ukrainian refugee arrivals.
 stale: false
 sources_used:
 - https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?geo=DE&time=2022&sex=T&age=TOTAL
+fine_level: 100 m INSPIRE cell inside each 1 km cell (cells with 20+ people; the rest of the km pooled), by the same 17 categories
+  (pipeline.gridlabels, pipeline.build.refine_fine)
+fine_source: Zensus 2022 Gitterdaten 100 m (Staatsangehörigkeit Gruppen; nach ausgewählten Ländern), in the same zips

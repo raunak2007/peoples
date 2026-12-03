@@ -34,6 +34,10 @@ class AdapterResult:
     labels: "np.ndarray | None" = None      # alternative to units: label per populated cell
     label_units: "pd.DataFrame | None" = None  # label -> unit_id, name, admin_level, source_pop
     meta: dict = field(default_factory=dict)
+    # Optional finer placement inside units (city detail, Dec 2026; see refine_fine): a sub-unit per
+    # populated cell (0 = none) and placement weights (sub, group_id, count) from a finer table.
+    fine_labels: "np.ndarray | None" = None
+    fine_counts: "pd.DataFrame | None" = None
 
 
 # ---------------------------------------------------------------- hashing (deterministic RNG)
@@ -272,6 +276,91 @@ def sample(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells: C.Cells, leaves: 
                          "gid": dot_gid[perm], "l1": l1[perm]})
 
 
+def refine_fine(c: pd.DataFrame, lab: np.ndarray, cells: C.Cells, fine_lab: np.ndarray, fine_counts: pd.DataFrame,
+                leaves: pd.DataFrame) -> tuple[pd.DataFrame, np.ndarray, dict]:
+    """Place each unit's people inside the unit by a finer table, after resolve and overlays.
+
+    Every (unit, group) count is split over the unit's sub-units (cells sharing a unit label and a
+    fine label) in proportion to that group's fine count. Groups the fine table has none of in the unit
+    (e.g. people an overlay converted or added) fill the sub-units up to each one's share of the unit's
+    people in the fine table, so sub-unit totals follow the fine table (without fine people in the
+    unit: the sub-units' grid population, as sampling would do anyway). Small rows go whole to one
+    sub-unit drawn with these weights. Unit and national totals are unchanged; overlays work on the
+    coarse units exactly as without the fine table."""
+    info: dict = {}
+    fl = fine_lab.astype(np.int64)
+    M = int(fl.max()) + 1
+    key = lab.astype(np.int64) * M + fl
+    uk, inv = np.unique(key, return_inverse=True)
+    new_lab = (inv + 1).astype(np.uint32)                       # one label per (unit, sub-unit)
+    combo = pd.DataFrame({"combo": np.arange(1, len(uk) + 1), "L": uk // M, "sub": uk % M})
+    pop = cells.pop.astype(np.float64)
+    combo["cpop"] = np.bincount(inv, weights=pop, minlength=len(uk))
+    spop = np.bincount(fl, weights=pop, minlength=M)
+    combo["frac"] = combo.cpop / np.where(spop[combo["sub"]] > 0, spop[combo["sub"]], 1)
+    gid = leaves["gid"]
+
+    def gids(col: pd.Series) -> np.ndarray:          # group_id -> gid without a string per row
+        cat = col.astype("category")
+        m = gid.reindex(cat.cat.categories.astype(str)).to_numpy(dtype=np.float64)
+        codes = cat.cat.codes.to_numpy()
+        return np.where(codes >= 0, m[codes], np.nan)
+
+    fc = pd.DataFrame({"sub": fine_counts["sub"].to_numpy().astype(np.int64), "g": gids(fine_counts["group_id"]),
+                       "w": fine_counts["count"].to_numpy(dtype=np.float64)})
+    fc = fc[(fc.w > 0) & fc.g.notna() & (fc["sub"] > 0)]
+    fc["g"] = fc.g.astype(np.int64)
+    W = fc.merge(combo[combo["sub"] > 0][["combo", "L", "sub", "frac"]], on="sub")
+    W["w"] = W.w * W.frac
+    W = W[W.w > 0][["combo", "L", "g", "w"]]
+    W["wsum"] = W.groupby(["L", "g"]).w.transform("sum")
+    rows = pd.DataFrame({"i": np.arange(len(c)), "L": c["label"].to_numpy().astype(np.int64),
+                         "g": gids(c["group_id"]).astype(np.int64),
+                         "n": c["count"].to_numpy(dtype=np.float64)})
+    a = rows.merge(W, on=["L", "g"])
+    a["n"] = a.n * a.w / a.wsum
+    done = np.zeros(len(c), bool)
+    done[a.i.to_numpy()] = True
+    # Groups the fine table does not know in a unit fill each sub-unit up to its share of the unit's
+    # people in the fine table (grid population where the fine table has nobody in the unit).
+    cw = combo[["combo", "L", "cpop"]].set_index("combo")
+    cw["wtot"] = W.groupby("combo").w.sum().reindex(cw.index, fill_value=0.0)
+    lw = cw.groupby("L").wtot.transform("sum")
+    cw["tshare"] = np.where(lw > 0, cw.wtot / lw.where(lw > 0, 1), cw.cpop / cw.groupby("L").cpop.transform("sum"))
+    cw["target"] = cw.tshare * cw.L.map(rows.groupby("L").n.sum()).fillna(0.0)
+    cw["cap"] = (cw.target - a.groupby("combo").n.sum().reindex(cw.index, fill_value=0.0)).clip(lower=0)
+    lc = cw.groupby("L").cap.transform("sum")
+    cw["fw"] = np.where(lc > 0, cw.cap, cw.tshare)
+    # Rows of a dot or more are split over the sub-units; smaller rows (most of them) go whole to one
+    # sub-unit drawn with those weights (same expected dots, without a row per sub-unit).
+    rest = rows[~done]
+    big = rest.n.to_numpy() >= PEOPLE_PER_DOT
+    b = rest[big].merge(cw.reset_index()[["combo", "L", "fw"]], on="L")
+    b["n"] = b.n * b.fw / b.groupby("i").fw.transform("sum").where(lambda x: x > 0, 1)
+    sm = rest[~big]
+    cs = cw.reset_index().sort_values(["L", "combo"])
+    cL = cs.L.to_numpy()
+    cum = np.cumsum(cs.fw.to_numpy())
+    lo = np.searchsorted(cL, sm.L.to_numpy(), side="left")
+    hi = np.searchsorted(cL, sm.L.to_numpy(), side="right")
+    ok = hi > lo                                                 # rows whose unit owns cells
+    sm, lo, hi = sm[ok], lo[ok], hi[ok]
+    base = np.where(lo > 0, cum[np.maximum(lo - 1, 0)], 0.0)
+    u = _u01(sm.i.to_numpy().astype(np.uint64) ^ np.uint64(_seed("fine") & 0xFFFFFFFFFFFF))
+    pos = np.clip(np.searchsorted(cum, base + u * (cum[hi - 1] - base), side="right"), lo, hi - 1)
+    s2 = pd.DataFrame({"i": sm.i.to_numpy(), "combo": cs.combo.to_numpy()[pos], "n": sm.n.to_numpy()})
+    out = pd.concat([a[["i", "combo", "n"]], b[["i", "combo", "n"]], s2], ignore_index=True)
+    out = out[out.n > 0]
+    info["fine_rows"] = int(len(out))
+    info["fine_pop_by_fine_table"] = float(a.n.sum())
+    info["fine_pop_filled"] = float(b.n.sum() + s2.n.sum())   # groups the fine table lacks (see above)
+    info["fine_pop_lost"] = float(rows.n.sum() - out.n.sum())     # rows whose unit owns no cell
+    c2 = c.iloc[out.i.to_numpy()].reset_index(drop=True)
+    c2["label"] = out.combo.to_numpy()
+    c2["count"] = out.n.to_numpy()
+    return c2, new_lab, info
+
+
 def write_outputs(iso3: str, dots: pd.DataFrame, c: pd.DataFrame, units: pd.DataFrame, info: dict, meta: dict) -> None:
     DOTS.mkdir(parents=True, exist_ok=True)
     STATS.mkdir(parents=True, exist_ok=True)
@@ -303,8 +392,9 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
     if res.labels is None and rinfo.get("pop_given_national_mix", 0) > 0.002 * rinfo["grid_pop"]:
         c, lab = fill_rest_with_model(iso3, c, lab, cells, need)
         info["national_mix_filled_by"] = "tier4_model"
-    save_stage(iso3, c, lab, units, info, res.meta)
-    return finish_country(iso3, c, lab, cells, units, info, res.meta, leaves, t0)
+    fine = (res.fine_labels, res.fine_counts) if res.fine_labels is not None else None
+    save_stage(iso3, c, lab, units, info, res.meta, fine)
+    return finish_country(iso3, c, lab, cells, units, info, res.meta, leaves, t0, fine)
 
 
 # Stages 1-5 (adapter, harmonise, label, rescale) are the slow part. Their result is saved so that
@@ -313,8 +403,14 @@ def build_country(iso3: str, res: AdapterResult | None = None) -> dict:
 STAGE_TEXT = ("unit_id", "group_id", "basis", "confidence", "source_id")
 
 
-def save_stage(iso3, c, lab, units, info, meta) -> None:
+def save_stage(iso3, c, lab, units, info, meta, fine=None) -> None:
     d = interim(iso3)
+    if fine is not None:
+        np.savez_compressed(d / "stage_fine_labels.npz", lab=fine[0])
+        fine[1][["sub", "group_id", "count"]].to_parquet(d / "stage_fine_counts.parquet", index=False)
+    else:
+        for f in ("stage_fine_labels.npz", "stage_fine_counts.parquet"):
+            (d / f).unlink(missing_ok=True)
     c2 = c.copy()
     c2["year"] = c2["year"].astype("string") if "year" in c2 else None
     c2.to_parquet(d / "stage_counts.parquet", index=False)
@@ -338,10 +434,13 @@ def resume_country(iso3: str) -> dict:
     units = pd.read_parquet(d / "stage_units.parquet")
     st = json.loads((d / "stage_info.json").read_text())
     cells = C.load_cells(iso3)
-    return finish_country(iso3, c, lab, cells, units, st["info"], st["meta"], leaf_table(), t0)
+    fine = None
+    if (d / "stage_fine_labels.npz").exists() and (d / "stage_fine_counts.parquet").exists():
+        fine = (np.load(d / "stage_fine_labels.npz")["lab"], pd.read_parquet(d / "stage_fine_counts.parquet"))
+    return finish_country(iso3, c, lab, cells, units, st["info"], st["meta"], leaf_table(), t0, fine)
 
 
-def finish_country(iso3, c, lab, cells, units, info, meta, leaves, t0) -> dict:
+def finish_country(iso3, c, lab, cells, units, info, meta, leaves, t0, fine=None) -> dict:
     from .resolve import resolve
     from .overlay import apply as overlay
     c = c.astype({k: "category" for k in STAGE_TEXT if k in c.columns})
@@ -349,7 +448,13 @@ def finish_country(iso3, c, lab, cells, units, info, meta, leaves, t0) -> dict:
     if rinfo2:
         info["resolved"] = rinfo2
     c, lab = overlay(iso3, c, lab, cells, info)
-    dots = sample(iso3, c, lab, cells, leaves)
+    cf, labf = c, lab
+    if fine is not None:   # counts_scaled.parquet keeps the units; only the dots use the sub-units
+        t1 = time.time()
+        cf, labf, finfo = refine_fine(c, lab, cells, fine[0], fine[1], leaves)
+        info.update(finfo, fine_seconds=round(time.time() - t1, 1))
+    dots = sample(iso3, cf, labf, cells, leaves)
+    del cf, labf
     info["n_dots"] = int(len(dots))
     info["seconds"] = round(time.time() - t0, 1)
     write_outputs(iso3, dots, c, units, info, meta)

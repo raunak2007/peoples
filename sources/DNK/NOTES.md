@@ -26,3 +26,22 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 ## Audit 5 (1 Dec 2026)
 
 `crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Not done: Faroe- and Greenland-born (below the 50,000 bar); Sri Lankan Tamil share (no citable source); former Soviet Union / Yugoslavia / Czechoslovakia rows (left unsplit).
+
+## Copenhagen roder (city detail, 3 Dec 2026)
+- Copenhagen (101) is split into its 400 roder (statistical districts, ~1,700 people) with
+  `pipeline.finesplit.disaggregate`, by Københavns Kommune's statistikbank KKBEF3 (population by
+  rode and citizenship, 2025K1: Danish / Western / non-Western countries). Persons of Danish origin
+  follow Danish citizens, Western origins (DST list, `taxonomy/country_groups.csv` dst_western)
+  follow Western citizens, non-Western origins and former states follow non-Western citizens;
+  "not stated" and stateless follow the total. Copenhagen = rescale_group.
+- Citizenship is a proxy: naturalised immigrants and most descendants hold Danish citizenship and
+  live where non-citizen compatriots live only on average. The KKBEF3 web table was fetched with a
+  form POST (statbank5a has no API); the CSV keeps its thousands separators ("1 080").
+- 101~rest: part of the GISCO Copenhagen polygon outside every rode (harbour, Amager Fælled); its
+  ~8,100 grid people are drawn in Copenhagen's counted roder.
+- Not used: Statistics Denmark KMSTA001 (sogn x herkomst, whole country, downloaded in
+  `data/raw/dnk/city/`), because parish polygons (DAGI via Dataforsyningen) need a token. With a
+  token it would split every kommune (Aarhus, Odense ...) by true origin (herkomst).
+- Check (build 2026-12-03): stage counts by group identical. Share of non-Western-origin dots by
+  bydel vs non-Western citizens: correlation 0.97 (before -0.38); Brønshøj-Husum 24.4%,
+  Bispebjerg 17.9%, Amager Vest 18.4% vs Indre By 9.3%, Østerbro 9.8%. D across roder 0.26 -> 0.36.
