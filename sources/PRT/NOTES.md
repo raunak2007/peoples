@@ -58,3 +58,69 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
   81%), English 0.52 -> 0.21 (Algarve 7 -> 29%, census 49% of UK citizens), Ukrainians 0.23 -> 0.12,
   South Asians 0.24 -> 0.14, Brazilians 0.08 -> 0.08.
 - Build 56 s (was 13 s), peak RSS 2.3 GB.
+
+## Freguesia nationality (uploads 1, 4 Dec 2026)
+
+`run()` now reads census 2021 nationality by freguesia; the 1 km grid adapter is kept as `run_grid()`.
+See `docs/reports/city_detail/impl_uploads1.md`.
+
+- Source: INE indicator 0014632 (Censos 2021, geography 2025, HM, all ages), owner upload
+  `data/raw/prt/fine/nationality_by_country_by_freguesia_2021.csv`: 3,259 freguesias, T, PT, EST, 47
+  named countries, 5 'other countries' columns, stateless (APA). The file's line breaks are literal
+  '\n' text (handled by `read_freguesias`). INE: CC BY 4.0 with the source named.
+- Boundaries: DGT CAOP 2025 (Continente, Madeira, Açores gpkg; sha256 in source.yaml), freguesias
+  simplified to 10 m in `fine/caop/freguesias_caop2025_s10m.parquet`; every INE code has a polygon.
+  Rescale group = municipality (first 4 digits; D-014).
+- Foreign nationals (542,165) and stateless (149): each country -> its ethnic mix (crosswalk blocks
+  `PT|C|<ISO3>`); 'other countries' columns split by the NUTS 3 citizenship table (cens_21ctz_r3).
+- Naturalised (JUDGEMENT): per NUTS 3 and country, Portuguese nationals born there =
+  cens_21cob_r3 - cens_21ctz_r3; the share (1 - PT_SHARE) is taken as naturalised immigrants with the
+  country's mix, placed by that country's nationals (80%) and all foreigners (20%), capped at half of a
+  freguesia's Portuguese nationals. PT_SHARE (share of ethnic Portuguese: retornados, emigrants'
+  children): France, Switzerland, Luxembourg, Andorra 1.0; rest of Western Europe 0.95; Mozambique,
+  South Africa, USA, Canada, Australia, NZ 0.9; Venezuela, Macau 0.8; Angola 0.75; Argentina, Uruguay
+  0.7; India (Goa), Timor, Chile 0.5; Brazil 0.3; São Tomé 0.2; Cape Verde, Guinea-Bissau 0.1; Eastern
+  Europe and the rest 0. Result: 186,712 naturalised (1.8%).
+- Portuguese (`seu.portuguese`) = T - foreign - stateless - naturalised (residual). Rows under half a
+  person are pooled per municipality on its largest freguesia.
+- Overlays: the 2021-2025 newcomers are 11 rows in `taxonomy/overlays/growth_since_census.csv` (INE
+  2025 estimates for BRA, IND, BGD, NPL; AIMA 2024 (via PORDATA's release) for AGO, UKR, PAK, CPV, GNB,
+  STP, GBR; stock minus census 2021 nationals x 1.1045). Italy (AIMA 40,021) is left out: many are
+  Italo-Brazilians. About 188k of the 2021-2025 foreign increase (other nationalities) is not
+  attributed. PRT is in `POST_CENSUS_SKIP` (pipeline/overlay.py), and its rows in
+  `displacement/refugees_by_country_2026.csv` (UKR 62,355) and `_migrants.csv` (BRA 574,195, IND
+  93,683) were removed, so the stocks are not added twice. No `growth_regions.csv` rows: no regional
+  table by nationality was reachable (INE's API answered 403 / timed out; the AIMA RIFA PDF failed TLS
+  verification and then returned 503).
+
+### Verification (build 4 Dec 2026)
+
+- Adapter: total 10,343,066 = census; foreign 542,165 = census; per-freguesia totals within 0.93-1.07
+  of the census (small-row pooling). Group-level grid ratio p5-p50-p95 1.095 / 1.103 / 1.107 (growth
+  2021-2025).
+- National, map (before, grid adapter): Portuguese 86.0% (87.4%); Pardo Brazilians 284k (258k); White
+  Brazilians 174k (159k); Cape Verdeans 99k (66k); Ukrainians 88k (57k); Bengali 61k (23k); Afro-
+  Brazilians 65k (58k); Forros 41k (16k); Ovimbundu 39k (14k); English 34k (67k: the grid adapter gave
+  UK-born children of emigrants the British mix); Romanians 15k (38k); French 16k (30k). Growth overlay
+  added 786k, short 0.
+- Freguesias (source 2021 % / map before overlays % / map final %):
+
+| Freguesia | Foreign nationals | BD+NP+IN+PK nationals vs South Asian groups | Bangladeshi vs Bengali | Cape Verdean | Brazilian | Final non-Portuguese |
+|---|---|---|---|---|---|---|
+| Arroios | 23.3 | 7.4 / 6.2 / 9.4 | 2.8 / 2.9 | 0.24 / 0.85 | 5.6 / 5.9 / 9.0 | 58.9 |
+| Santa Maria Maior | 33.3 | 19.0 / 18.4 / 36.9 | 15.2 / 15.4 | 0.21 / 0.97 | 4.8 / 5.3 / 10.6 | 84.6 |
+| Águas Livres (Amadora) | 13.9 | 1.0 / 0.9 / 1.0 | | 4.6 / 8.5 / 10.1 | 3.8 / 4.0 / 4.7 | 36.1 |
+| Encosta do Sol (Amadora) | 11.9 | | | 1.8 / 3.6 / 4.2 | | |
+| Venteira (Amadora) | 13.2 | | | 2.1 / 4.0 / 4.7 | | |
+| São Teotónio (Odemira) | 44.7 | 31.6 / 22.6 / 45.3 | | | | 89.4 |
+
+  Nepali nationals map to Nepal's mix (Khas Nepali about a third, Maithili, Bhojpuri, Magar, Tamang
+  ...), so 'Nepali' dots are fewer than Nepal nationals and some go to Tibeto-Burman groups. Cape
+  Verdean on the map includes naturalised Cape Verdeans (PT_SHARE 0.1), hence about twice the
+  nationals. The final column includes the growth overlay; the dots inside the CAOP polygons agree with
+  the counts (Santa Maria Maior 108 dots: Bengali 38.9%, Portuguese 20.4%; Águas Livres 415 dots: Cape
+  Verdean 10.8%).
+- Open: the growth overlay concentrates newcomers in 2021 enclaves (Santa Maria Maior goes from 62%
+  to 15% Portuguese, Bengali 41%; São Teotónio 11% Portuguese). A regional total per district would
+  spread them; INE 'população estrangeira com estatuto legal de residente' by municipality would be the
+  source.

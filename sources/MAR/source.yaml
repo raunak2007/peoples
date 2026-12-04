@@ -1,27 +1,30 @@
 tier: 2b
 publisher: "Haut-Commissariat au Plan (HCP)"
-title: "RGPH 2014, Indicateurs communaux - Individus (langues locales utilisées, non exclusives), fitted to RGPH 2024 national and regional language shares"
+title: "RGPH 2024, commune indicators: Langue maternelle Amazigh (%) and Arabe (%), Ensemble (1,535 communes and arrondissements; owner upload, Dec 2026); RGPH 2014 Indicateurs communaux - Individus (langues locales utilisées) for the split of Amazigh into Tachelhit / Tamazight / Tarifit and for Hassaniya, fitted to the RGPH 2024 regional variety rates"
 url: "https://rgph2014.hcp.ma/file/190479/"
 mirror_url: null
-manual_fetch: false
+manual_fetch: true          # 2024 commune files uploaded by the owner (HCP results platform)
 account_required: false
-licence: "not stated"
+licence: "HCP Conditions générales d'utilisation v1.0 (https://www.hcp.ma/Conditions-generales-d-utilisation-Version-1-0_a2194.html): reuse allowed if the data are not altered and the source is cited precisely; no open licence named. Boundaries: Kontur / OSM, ODbL"
 licence_risk: unknown
 licence_status: ok
-year: 2014
+year: 2024
 retrieved: 2026-12-04
 sha256:
+  fine2024/amazigh_pct_by_commune_2024.csv: 583f2fb23a886b899740287b0c63598e21982af021a98e81c06e4a1c9531b0c5
+  fine2024/arabic_pct_by_commune_2024.csv: e91f96ec8737a0efb158bb2aa71d59f80a333b925fa4ad24f03d0b1e4b7c660c
   rgph2014_indicateurs_communaux_individus.xlsx: c20c1f7d08c1089bf4610f81a0eac89516a278fddb24b8577588284e2fc9a2d0
   kontur_boundaries_MA_20230628.gpkg.gz: b560d925161a061060b4fa52d22d74897619f8ee241ed9a28b5d092978c97aaa
 unit_level: "commune and city arrondissement (1,504 matched + 21 per-province pools)"
 mix_level: null
 boundary_vintage: "OpenStreetMap communes via Kontur Boundaries 2023-06-28 (ODbL), https://data.humdata.org/dataset/kontur-boundaries-morocco"
 sample_fraction: null
-category_basis: [language, birthplace]
+category_basis: [mother_tongue, language, birthplace]
 fine_level: "commune / arrondissement"
-fine_source: "HCP RGPH 2014 commune indicators"
+fine_source: "HCP RGPH 2024 commune mother-tongue shares (Amazigh); RGPH 2014 commune indicators for the Amazigh variety split"
 known_problems:
-  - "Language used, not self-identified ethnicity (as before; see NOTES.md)."
-  - "Commune shares are 2014; national and regional totals are RGPH 2024. 2024 commune tables exist only on a Superset dashboard, not used."
+  - "Mother tongue (2024), not self-identified ethnicity; national Amazigh is 20.6% by mother tongue against 24.8% by language used (the former target), see NOTES.md."
+  - "The 2024 files give Amazigh as a whole; the split into Tachelhit / Tamazight / Tarifit is the 2014 commune split, refitted to the RGPH 2024 regional rates where they are published (7 region-variety pairs)."
+  - "The 2024 files carry no URL; the owner exported them from the HCP RGPH 2024 results. Matched to the 2014 communes by French name within province (1,533 of 1,533 rows with values; Sebta and Melilia rows are empty)."
   - "Southern provinces mapped as Western Sahara (ESH) are outside Morocco's grid and get no counts."
 stale: false

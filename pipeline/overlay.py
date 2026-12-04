@@ -44,7 +44,9 @@ PEOPLE_PER_DOT_MIN = 100
 # listed against ~7k found); the DTM rows in refugees_by_country_2026_migration.csv are used instead.
 DESA_FLOOR_SKIP = {"LBY"}
 POST_CENSUS_ORIGINS = {"UKR", "VEN", "HKG"}
-POST_CENSUS_SKIP = {"RUS", "BLR", "KAZ", "UKR", "VEN"}
+# PRT: its post-census newcomers (Ukrainians included) come from growth_since_census.csv instead, and its
+# UN DESA Venezuela-born are mostly Luso-Venezuelan returnees (impl_uploads1, Dec 2026).
+POST_CENSUS_SKIP = {"RUS", "BLR", "KAZ", "UKR", "VEN", "PRT"}
 RADIUS_KM = {"city": 20.0, "metro": 45.0, "admin1": 160.0}
 MAX_UNIT_SHARE = 0.95      # an overlay group may take at most this share of a unit (Hasidic tracts reach 90%+)
 
@@ -516,6 +518,9 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     when present, else where all the listed origins' groups live, else urban cells) and are taken
     from the other groups of the same unit, at most 60% of them. Whole dots, deterministic."""
     rows = list(second_gen_table().get(iso3, []))
+    # origins whose post-census newcomers come from growth_since_census*.csv: no floors for them here
+    grown_o = {(r.get("origin_iso3") or "").upper() for r in _rows("growth_since_census.csv")
+               if (r.get("iso3") or "").upper() == iso3}
     # Census countries also get the large flows that arrived after their census (audit 4, item 3):
     # people born in Ukraine (since 2022), Venezuela and Hong Kong, raised to the UN DESA 2024 stock.
     # Limited to those origins: for other origins, ancestry censuses already count the people under
@@ -524,7 +529,7 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
         from .migrants import stock
         have_o = {o: n for o, n in rows}
         for o, n in (stock().get(iso3) or {}).items():
-            if o in POST_CENSUS_ORIGINS and n >= PEOPLE_PER_DOT_MIN and n > have_o.get(o, 0):
+            if o in POST_CENSUS_ORIGINS and o not in grown_o and n >= PEOPLE_PER_DOT_MIN and n > have_o.get(o, 0):
                 have_o[o] = n
         rows = list(have_o.items())
     # Modelled countries (no census adapter): the UN DESA 2024 stock by origin is a floor for every
@@ -536,7 +541,7 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     if not (ROOT / "sources" / iso3 / "adapter.py").exists() and iso3 not in DESA_FLOOR_SKIP:
         from .migrants import stock
         desa = {o: n for o, n in (stock().get(iso3) or {}).items() if n >= PEOPLE_PER_DOT_MIN}
-    ref = refugees_2026().get(iso3) or {}
+    ref = {o: n for o, n in (refugees_2026().get(iso3) or {}).items() if o not in grown_o}
     if desa or ref:
         have_o = {o: n for o, n in rows}
         for o, n in desa.items():
@@ -659,7 +664,8 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
     of each unit, so unit totals are unchanged. Origins are spread over regions
     (growth_regions.csv: newcomers per admin1) by iterative fitting, seeded by where each origin's
     groups already live; within a region, 70% follow the groups' own distribution and 30% the urban
-    population. At most 50% of a unit's people are replaced."""
+    population (50/50 when a country has no regional totals). At most 50% (35%) of a unit's people
+    are replaced. Origins listed here get no post-census floors in second_generation."""
     rows = [r for r in _rows("growth_since_census.csv") if r.get("iso3", "").upper() == iso3]
     if not rows:
         return c
@@ -717,6 +723,9 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
     for _ in range(50):
         A *= (colt / np.maximum(A.sum(axis=0), 1e-9))[None, :]
         A *= (rowt / np.maximum(A.sum(axis=1), 1e-9))[:, None]
+    # without regional totals, newcomers would follow the census enclaves too closely: half by the
+    # groups' own distribution, half by urban population, and at most 35% of a unit replaced
+    own_w, cap_share = (0.7, 0.5) if R else (0.5, 0.35)
     acc_g: dict[str, np.ndarray] = {}
     urb_r = urban[:, None] * frac
     for i, o in enumerate(origins):
@@ -726,7 +735,7 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
                 continue
             e = E[i] * frac[:, j]
             u = urb_r[:, j]
-            w = (0.7 * e / e.sum() if e.sum() > 0 else 0) + (0.3 if e.sum() > 0 else 1.0) * (u / u.sum() if u.sum() > 0 else 0)
+            w = (own_w * e / e.sum() if e.sum() > 0 else 0) + ((1 - own_w) if e.sum() > 0 else 1.0) * (u / u.sum() if u.sum() > 0 else 0)
             if np.sum(w) <= 0:
                 continue
             per += A[i, j] * w / np.sum(w)
@@ -751,7 +760,7 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
         return c
     add = pd.Series(add_lab)
     add = add[add > 0]
-    room = (0.5 * unit_pop).reindex(add.index, fill_value=0.0)
+    room = (cap_share * unit_pop).reindex(add.index, fill_value=0.0)
     capped = _cap(add, room)
     scale = (capped / add).reindex(add.index).fillna(0.0)
     new = pd.concat(parts, ignore_index=True)

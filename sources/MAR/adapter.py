@@ -1,29 +1,26 @@
-"""Morocco: languages used by commune (HCP RGPH 2014), fitted to the 2024 census shares.
+"""Morocco: Amazigh mother tongue by commune (HCP RGPH 2024), varieties from RGPH 2014.
 
-Before (Dec 2026) Morocco was a Tier 4 country: `national_targets.csv` (RGPH 2024 languages used,
-national) on the GREG homeland map, plus `relocate` circles (taxonomy/overlays/relocate_rest.csv)
-that moved Shilha, Central Atlas Amazigh and Riffians towards the regions where the 2024 census
-counts their speakers. Now:
+Before (Dec 2026) Morocco was a Tier 4 country, then (impl F) a commune adapter on RGPH 2014
+"langues locales utilisées" scaled to RGPH 2024 national and regional rates. Now (uploads 1):
 
-- Units: communes and city arrondissements (HCP RGPH 2014 "Indicateurs communaux", 1,538 rows),
-  on OpenStreetMap commune polygons (Kontur Boundaries 2023-06-28, ODbL), matched by name inside
-  each province. Communes without a polygon match are pooled per province (the province polygon
-  minus the matched communes).
-- Composition of a commune: "langues locales utilisées" (non-exclusive, % of the population):
-  Tachelhit -> mena.shilha, Tamazight -> mena.central_atlas_amazigh, Tarifit -> mena.riffian,
-  Hassania -> mena.sahrawi, the rest -> mena.moroccan_arab. As before, the Amazigh variety used
-  stands for identity (language, not self-identification; see NOTES.md).
-- Totals: each Amazigh variety's and Hassania's commune shares are scaled linearly (Arabic is the
-  residual) to the RGPH 2024 national shares in `national_targets.csv` and to the 2024
-  regional rates published for the main regions (Tachelhit in Souss-Massa 63.2%, Guelmim-Oued Noun
-  48.1%, Drâa-Tafilalet 25.8%, Marrakech-Safi 24.5%, Béni Mellal-Khénifra 14.4%; Tamazight in
-  Drâa-Tafilalet 46.2%, Béni Mellal-Khénifra 27.4%, Fès-Meknès 10.3%; Tarifit in Oriental 31.1%,
-  Tanger-Tétouan-Al Hoceima 7.8%), with each unit's 2014 population scaled to its province's 2025 grid population as its total
-  (province = rescale group).
-- Foreigners (0.4%, 148,152 in RGPH 2024): UN DESA 2024 origins (each origin's mix) scaled to that
-  total, placed like the population.
-- The southern regions mapped as Western Sahara (ESH) have no cells in Morocco's grid and get no
-  counts.
+- Units: communes and city arrondissements of RGPH 2014 "Indicateurs communaux" (1,538 rows), on
+  OpenStreetMap commune polygons (Kontur Boundaries 2023-06-28, ODbL), matched by name inside each
+  province; communes without a polygon match are pooled per province. Unit totals: the 2014
+  population scaled to the province's 2025 grid population (province = rescale group, D-014).
+- Amazigh vs Arabic: the RGPH 2024 commune share of Amazigh as mother tongue (owner upload,
+  data/raw/mar/fine2024), used as is. The 2024 rows (Arabic + French name only) are matched to the
+  2014 rows by French name; see read_2024. Unmatched 2014 communes keep their 2014 Amazigh share
+  times their province's 2024/2014 ratio.
+- Varieties: the 2024 files give Amazigh only. Each commune's Amazigh is split into Tachelhit ->
+  mena.shilha, Tamazight -> mena.central_atlas_amazigh, Tarifit -> mena.riffian by its 2014 shares
+  (province, region or national shares where it had none), then fitted by IPF (unit Amazigh totals
+  fixed) to the RGPH 2024 split between varieties in the regions where 2024 rates are published
+  (REGION_2024). Elsewhere the 2014 split stands.
+- Hassaniya (mena.sahrawi): the 2014 share, scaled linearly to 0.4% (Morocco proper), within Arabic.
+- Foreigners (0.4%, 148,152 in RGPH 2024): UN DESA 2024 origins scaled to that total, placed by the
+  commune's 'other mother tongue' share (100 - Amazigh - Arabic).
+- Arabic: the rest -> mena.moroccan_arab. Mother tongue, not self-identification (see NOTES.md).
+- The southern regions mapped as Western Sahara (ESH) have no cells in Morocco's grid.
 """
 from __future__ import annotations
 
@@ -298,17 +295,14 @@ def run():
     a_unit = Am.sum(1)
     A_nat = float(a_unit.sum())
     nat = {"tach": tg["mena.shilha"], "tamz": tg["mena.central_atlas_amazigh"], "tarif": tg["mena.riffian"]}
-    q = {v: nat[v] / sum(nat.values()) for v in V}
     s14 = pd.DataFrame({v: (L[v] * L["pop"]).groupby(L.reg).sum() / L["pop"].groupby(L.reg).sum() for v in V})   # 2014 %
     targets = []                                                 # (unit mask, variety, people)
     for v in V:
-        done = pd.Series(False, index=Am.index)
-        fixed = 0.0
         for r_, rate in REGION_2024.get(v, {}).items():
             m = reg == r_
             used = {u: REGION_2024.get(u, {}).get(r_, float(s14.at[r_, u]) / 100 * nat[u] * 100 / NAT14[u]) for u in V}
             t = used[v] / sum(used.values()) * float(a_unit[m].sum())
-            targets.append((m.to_numpy(), v, t)); done |= m; fixed += t
+            targets.append((m.to_numpy(), v, t))
     M = Am.to_numpy().copy()
     vi = {v: i for i, v in enumerate(V)}
     at = a_unit.to_numpy()

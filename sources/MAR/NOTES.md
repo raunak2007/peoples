@@ -45,3 +45,37 @@ Morocco now has an adapter (`adapter.py`); the Tier 4 model is no longer used. S
   speakers inside each region, so the ten rows were removed: kept, they would pull speakers towards the circle centres
   against the commune data (relocate tops a circle up to its share; it does not know communes). The
   original rows are in git history.
+
+## RGPH 2024 commune mother tongue (uploads 1, 4 Dec 2026)
+
+See `docs/reports/city_detail/impl_uploads1.md`.
+
+- New source (owner upload): `data/raw/mar/fine2024/amazigh_pct_by_commune_2024.csv` and
+  `arabic_pct_by_commune_2024.csv`, RGPH 2024 "Langue maternelle" Amazigh % and Arabic % (Ensemble) for
+  1,535 communes and arrondissements, Arabic and French names only (no codes, no province). The files
+  carry no URL; HCP terms of use (Conditions générales d'utilisation v1.0) allow reuse with precise
+  citation and without altering the data. SHA-256 in `source.yaml`.
+- Matching to the 2014 rows (`read_2024`): files paired by (Arabic, French) name, 9 duplicate names
+  resolved by Amazigh + Arabic closest to 100%; Sebta and Melilia have no values. Names matched by a
+  normalised French key; repeated keys (Oulad Aissa x3 ...) assigned within province by the closest 2014
+  Amazigh share; the rest by fuzzy key (ratio >= 0.75) and three renamed Tanger arrondissements.
+  Result: 1,533 of 1,533 rows with values matched; 2014 communes left without a 2024 value: Mechouar de
+  Casablanca (2,592 people in 2014; takes the 2014 share times the province ratio) and four southern
+  communes with no 2014 population. Matched share of the 2014 population: 99.99%.
+- Method: Amazigh = the 2024 commune share as is. The varieties are split by the 2014 commune shares and
+  refitted (IPF, commune Amazigh fixed) to the published 2024 regional variety rates; Hassaniya from 2014,
+  scaled to 0.4%; foreigners placed by the 'other mother tongue' share.
+- Definition change: mother tongue, not language used. National Amazigh 20.6% (was 24.8% by language
+  used): Shilha 12.44% (was 14.20), Central Atlas 5.74 (7.40), Riffian 2.45 (3.20), Sahrawi 0.38 (0.40),
+  Moroccan Arab 78.60 (74.40). `national_targets.csv` is now used only for foreigners and Sahrawi; its
+  Amazigh shares (languages used) are no longer met, by design.
+- Checks (map vs source 2024 Amazigh %): every province exact; Casablanca prefecture 4.6 / 4.6 (16 units,
+  2.6-8.1, r = 0.999); Agadir prefecture 52.9 / 53.2; Marrakech 9.2 / 9.3; Rabat 4.5 / 4.6; Tanger 3.7 /
+  3.7; Nador province 64.0 / 64.0 (Riffian 59.6); Al Hoceima province 54.7 / 54.8 (Riffian 45.5);
+  Driouch 11.3 / 11.3. Dots inside commune polygons: Al Hoceima city 64.8 / 64.8, Nador city 63.1 / 63.2,
+  Agadir city 40.4 / 40.7, Sidi Moumen 3.7 / 3.7.
+- Variety split within Amazigh in the published regions matches the 2024 rates (Drâa-Tafilalet
+  Tachelhit 0.36 / Tamazight 0.64; Béni Mellal-Khénifra 0.34 / 0.65; Souss-Massa 0.98 Tachelhit;
+  Oriental and Tanger-Tétouan-Al Hoceima Tarifit 0.78).
+- Open: Al Hoceima province shows 7.0% Shilha (from the 2014 'Tachelhit' 4.4% there, probably Senhaja
+  speakers), and regions without published 2024 variety rates keep the 2014 split.

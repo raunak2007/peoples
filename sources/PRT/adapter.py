@@ -199,9 +199,10 @@ FREG_SOURCE_ID = "PRT_INE_census2021_freguesia_nationality"
 # also has many naturalised Angolans: 125k Angola-born Portuguese against 61k Mozambique-born, about
 # the 1975 settler ratio 335k : 200k would give 100k retornados); Brazil 0.3 (naturalised Brazilians
 # and Luso-descendants); Venezuela 0.8 and South Africa 0.9 (Madeiran emigrant families); Goa,
-# Daman and Diu 0.5; Cape Verde 0.1, Guinea-Bissau 0.1, São Tomé 0.2. Western Europe, North America,
-# Oceania and the Southern Cone: 0.9 (emigrants' children). Eastern Europe and the rest: 0.
-PT_SHARE = {"AGO": 0.75, "MOZ": 0.9, "BRA": 0.3, "VEN": 0.8, "ZAF": 0.9, "IND": 0.5, "MAC": 0.8, "TLS": 0.5,
+# Daman and Diu 0.5; Cape Verde 0.1, Guinea-Bissau 0.1, São Tomé 0.2. France, Switzerland, Luxembourg,
+# Andorra 1.0 and the rest of Western Europe 0.95 (emigrants' children); North America and Oceania 0.9,
+# Argentina and Uruguay 0.7. Eastern Europe and the rest: 0.
+PT_SHARE = {"FRA": 1.0, "CHE": 1.0, "LUX": 1.0, "AND": 1.0, "AGO": 0.75, "MOZ": 0.9, "BRA": 0.3, "VEN": 0.8, "ZAF": 0.9, "IND": 0.5, "MAC": 0.8, "TLS": 0.5,
             "CPV": 0.1, "GNB": 0.1, "STP": 0.2, "USA": 0.9, "CAN": 0.9, "AUS": 0.9, "NZL": 0.9, "ARG": 0.7,
             "URY": 0.7, "CHL": 0.5}
 EAST = {"UKR", "MDA", "RUS", "ROU", "BGR", "BLR", "GEO", "ARM", "SRB", "ALB", "BIH", "MKD", "MNE", "XKX", "TUR",
@@ -329,7 +330,7 @@ def run():
             continue
         d = (cob.loc[r] - ctz.loc[r].reindex(cob.columns, fill_value=0.0)).clip(lower=0)
         for iso, n in d.items():
-            share = PT_SHARE.get(iso, 0.9 if (_continent().get(iso) == "Europe" and iso not in EAST) else 0.0)
+            share = PT_SHARE.get(iso, 0.95 if (_continent().get(iso) == "Europe" and iso not in EAST) else 0.0)
             k = n * (1 - share)
             if k < 1:
                 continue
@@ -348,10 +349,10 @@ def run():
     cap = (0.5 * pt / natz.where(natz > 0, 1.0)).clip(upper=1.0)        # at most half of the nationals
     nat["count"] = nat["count"] * nat.unit_id.map(cap).to_numpy()
     nat["basis"] = "modelled"
-    natz = natz * cap
-    # people not in any listed category: T - PT - EST (zero in this table) go to the residual as well
-    port = pd.DataFrame({"unit_id": F.index, "group_id": MAJORITY,
-                         "count": (F["T"].astype(float) - est - natz).clip(lower=0).to_numpy(), "basis": "residual"})
+    natz = (natz * cap).reindex(F.index, fill_value=0.0)   # Series.add returns a sorted union index
+    # T = PT + EST + APA (stateless, counted above as foreign)
+    res = (F["T"].astype(float) - est - F["APA"].astype(float) - natz).reindex(F.index).clip(lower=0)
+    port = pd.DataFrame({"unit_id": F.index, "group_id": MAJORITY, "count": res.to_numpy(), "basis": "residual"})
     counts = pd.concat([port, foreign, nat], ignore_index=True)
     counts = counts.groupby(["unit_id", "group_id", "basis"], as_index=False)["count"].sum()
     # rows under half a person are pooled per (municipality, group) on the municipality's largest freguesia

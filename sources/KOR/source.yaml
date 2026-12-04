@@ -1,0 +1,32 @@
+tier: 2a
+publisher: "Ministry of the Interior and Safety (행정안전부), published on KOSIS (국가데이터처 / Statistics Korea)"
+title: "지방자치단체 외국인주민 현황 2024 (reference date 1 Nov 2024): 시군구별 외국인주민 현황 (TX_11025_A001_A) and 시군구별 외국인주민 국적별 현황 (TX_11025_A002_A)"
+url: "https://kosis.kr/statHtml/statHtml.do?orgId=110&tblId=TX_11025_A001_A ; https://kosis.kr/statHtml/statHtml.do?orgId=110&tblId=TX_11025_A002_A"
+mirror_url: null
+manual_fetch: true        # KOSIS xlsx exports uploaded by the owner
+account_required: false
+licence: "KOSIS terms of use (https://kosis.kr/serviceInfo/useGuide.do, applicationClause.do): use, including commercial use, with the source shown (publisher, year, KOSIS URL). Boundaries: vuski/admdongkor ver20241231, derived from Statistics Korea SGIS 행정동 boundaries (KOGL Type 1, attribution); the repository's own corrections CC BY 4.0"
+licence_risk: low
+licence_status: ok
+year: 2024
+retrieved: 2026-12-04
+sha256:
+  fine/01_KOR_status_by_sigungu_2024.xlsx: 68469e9ee1d88aee7cfadb7022c4b52d164c3aec20b0427dff93b6db3bbb8eed
+  fine/02_KOR_nationality_by_sigungu_2024.xlsx: 44c0d3cfebad9bcb7da9fc6158ebc78fb66816375c63b980381c13e5a42c4c33
+  fine/kosis_foreign_residents.xlsx (earlier upload, national; not used by the adapter): 8112e6af68cf4225ed9190a7127fe445cda0b33befe7f4f9866bcbeeb84bee5d
+  fine/geo/HangJeongDong_ver20241231.geojson (https://raw.githubusercontent.com/vuski/admdongkor/master/ver20241231/HangJeongDong_ver20241231.geojson; deleted after dissolving, re-download to rebuild the cache): 16bae5a1dc3a5c888d20a5d4d823b691b015ef53dfdf24e53fe69014e5032510
+unit_level: "시군구, or 일반구 where a city has them; Sejong as one unit (252 units)"
+mix_level: null
+boundary_vintage: "admdongkor 행정동 ver20241231 (SGIS), dissolved to 시군구 / 일반구 and simplified 20 m (fine/geo/sgg_ver20241231.parquet)"
+fine_level: "시군구 / 일반구"
+fine_source: "MOIS 외국인주민 현황 2024"
+sample_fraction: null
+category_basis: [citizenship, modelled, residual]
+known_problems:
+  - "Register of foreign residents (90+ days) and naturalised citizens, not ethnicity: Korean = total minus foreign residents (residual)."
+  - "Joseonjok (중국(한국계)) and Koryo-saram (러시아(한국계)) are shown as Korean, so the Chinese-Korean districts of Seoul (Guro, Yeongdeungpo, Geumcheon) look almost all Korean on the map."
+  - "Naturalised citizens (245,578) and foreign residents' children (295,304) take the unit's non-citizen mix (assumption); most children have one Korean parent."
+  - "Regional 'other' nationality categories (기타) take judgement mixes (adapter ORIGIN_SETS)."
+  - "Values under 5 are masked in KOSIS and taken as 2."
+  - "The Japanese overlay (minorities.csv, MOFA 44,500 incl. long-stay) still adds 14,755 on top of the register's Japanese nationals."
+stale: false

@@ -24,7 +24,9 @@ Before (Dec 2026) Korea was a Tier 4 country: the homeland map's single Korean m
     live). Most of these children have one Korean parent; they are shown by the foreign parent's origin;
   * everyone else (총인구 minus 외국인주민): Korean (residual).
 - Values under 5 are masked ('*') in KOSIS: taken as 2.
-- Counts are 2024; the build scales each unit to the 2025 grid population.
+- Counts are 2024. Each 시도 is a rescale group (D-014): unit totals keep the register's split inside the
+  시도 (the 2025 grid puts 44% fewer people than the register in Incheon Yeonsu-gu, i.e. Songdo, and
+  20% fewer in Siheung), and only the 시도 total follows the grid.
 """
 from __future__ import annotations
 
@@ -236,7 +238,8 @@ def run():
         raise ValueError(f"KOR: areas without a polygon: {miss}")
     extra = sorted(set(B.index) - set(S.index))
     U = gpd.GeoDataFrame({"unit_id": S.index, "name": (S.sido_name + " " + S.city + S["name"]).str.replace("  ", " "),
-                          "admin_level": np.where(S.level == 3, 3, 2), "source_pop": tot.to_numpy()},
+                          "admin_level": np.where(S.level == 3, 3, 2), "source_pop": tot.to_numpy(),
+                          "rescale_group": S.sido.to_numpy()},
                          geometry=B.loc[S.index].geometry.to_numpy(), crs=4326)
     meta = {"sources": ["MOIS 지방자치단체 외국인주민 현황 2024 (KOSIS TX_11025_A001_A, TX_11025_A002_A)",
                         "admdongkor HangJeongDong ver20241231 (SGIS), dissolved to 시군구 / 일반구"],
