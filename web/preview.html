@@ -155,7 +155,7 @@ summary.item { cursor: pointer; }
     </div>
     <div class="settings" id="settings" hidden>
       <label for="size">Dot size <input id="size" type="range" min="0.4" max="3" step="0.1" value="1"></label>
-      <label for="dens" class="siteonly">Dot density <input id="dens" type="range" min="-2" max="3" step="1" value="0"></label>
+      <label for="dens" class="siteonly">Dot density <input id="dens" type="range" min="0" max="5" step="1" value="0"> <span id="densval">Auto</span></label>
       <span class="siteonly note" id="densnote"></span>
       <label for="shade"><input type="checkbox" id="shade" checked> Shade groups within each family</label>
       <label for="light"><input type="checkbox" id="light"> Light map</label>
@@ -199,7 +199,17 @@ const SITE_SAMPLE = 10, SITE_THIN = 1.25, SITE_FULL = 11;   // scripts/site_tile
 // Dot density (Settings): tiles are loaded `dens` zoom levels deeper than the view (tileSize 512/2^dens),
 // so +1 shows the next zoom's dots and +3 shows every dot from about zoom 9; negative values show fewer.
 let dens = 0;
+// Fixed density (Settings): the same data zoom at every view zoom, so 1 dot stands for the same number
+// of people however far the user zooms (owner). null = Auto (the density follows the zoom).
+let fixedZ = null;
+const DENS_LEVELS = [null, 0, 3, 8, 11, 12];              // slider position -> data zoom
+const MAX_MERGE = 3;                                      // at most 4^3 data tiles per view tile
+const perDotAt = dz => dz >= 12 ? 100 : Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - dz) / 100) * 100;
 const siteRadius = () => {
+  if (fixedZ !== null) {        // one density at every zoom: dots simply grow as the map zooms in
+    const st = [[0, 0.8], [4, 1.0], [8, 1.5], [11, 2.0], [13, 2.5], [15, 3.2], [17, 4.2]].map(([z, r]) => [z, r * size]);
+    return ["interpolate", ["linear"], ["zoom"], ...st.flat()];
+  }
   // sampled dots grow with zoom up to the switch to every dot (zoom 12, or 12 - dens), then restart smaller
   const up = Math.max(dens, 0), sw = 12 - dens;
   let st = [[0, 0.8], [3, 0.95], [6, 1.25], [9, 1.8], [11.99, 2.3]].map(([z, r]) => [z - up, r]);
@@ -298,9 +308,14 @@ function mvtEncode(groups, E) {
   return out.b.slice(0, out.n).buffer;
 }
 async function ddotsTile(params) {
-  const m = /^ddots:\/\/(-?\d+)\/(.+)\/(\d+)\/(\d+)\/(\d+)$/.exec(params.url);
-  const d = +m[1], p = pmOf(decodeURIComponent(m[2])), z = +m[3], x = +m[4], y = +m[5], E = 4096;
-  const h = await p.getHeader(), dz = Math.max(h.minZoom, Math.min(h.maxZoom, z + d)), groups = new Map();
+  const m = /^ddots:\/\/(F?)(-?\d+)\/(.+)\/(\d+)\/(\d+)\/(\d+)$/.exec(params.url);
+  const fixed = m[1] === "F", d = +m[2], p = pmOf(decodeURIComponent(m[3])), z = +m[4], x = +m[5], y = +m[6], E = 4096;
+  const h = await p.getHeader(), groups = new Map();
+  let dz;
+  if (fixed) {                 // fixed density: data zoom d (at most MAX_MERGE levels deeper than the view)
+    dz = Math.min(d, z + MAX_MERGE);
+    if (dz < h.minZoom || dz > h.maxZoom) return { data: mvtEncode(groups, E) };   // another file has this zoom
+  } else dz = Math.max(h.minZoom, Math.min(h.maxZoom, z + d));
   if (dz >= z) {
     const n = 2 ** (dz - z), jobs = [];
     for (let i = 0; i < n; i++) for (let j = 0; j < n; j++)
@@ -316,11 +331,27 @@ async function ddotsTile(params) {
 function siteAddDots() {
   if (!map || !meta || map.getSource("dots-low")) return;
   if (!map.isStyleLoaded()) { setTimeout(siteAddDots, 150); return; }   // style still loading: try again shortly
-  if (dens && SITE_TILES.some(([, file]) => !pmHdr.has(file))) {        // tile headers (zoom range, bounds) first
+  if ((dens || fixedZ !== null) && SITE_TILES.some(([, file]) => !pmHdr.has(file))) {        // tile headers (zoom range, bounds) first
     Promise.all(SITE_TILES.map(([, file]) => pmOf(tileHref(file)).getHeader().then(h => pmHdr.set(file, h)))).then(siteAddDots);
     return;
   }
   const before = map.getLayer(LABELS_FROM()) ? LABELS_FROM() : undefined;
+  if (fixedZ !== null) {
+    // Fixed density: each file serves the view zooms whose data zoom min(F, z + MAX_MERGE) it holds.
+    const F = fixedZ;
+    for (const [k, file] of SITE_TILES) {
+      const h = pmHdr.get(file);
+      if (F < h.minZoom || Math.min(F, MAX_MERGE) > h.maxZoom) continue;
+      const zmin = Math.max(0, h.minZoom - MAX_MERGE), zmax = F <= h.maxZoom ? Math.max(F, zmin) : h.maxZoom - MAX_MERGE;
+      map.addSource("dots-" + k, { type: "vector", tiles: [`ddots://F${F}/${encodeURIComponent(tileHref(file))}/{z}/{x}/{y}`],
+        minzoom: zmin, maxzoom: zmax, bounds: [h.minLon, h.minLat, h.maxLon, h.maxLat] });
+      map.addLayer({ id: "dots-" + k, type: "circle", source: "dots-" + k, "source-layer": "dots",
+        minzoom: zmin, maxzoom: F <= h.maxZoom ? 24 : zmax + 1,
+        paint: { "circle-color": siteColour(), "circle-radius": siteRadius(), "circle-opacity": 0.92, "circle-pitch-alignment": "map" },
+        ...(siteFilter() ? { filter: siteFilter() } : {}) }, before);
+    }
+    return;
+  }
   for (const [k, file, minz, maxz] of SITE_TILES) {
     const h = pmHdr.get(file);
     map.addSource("dots-" + k, !dens ? { type: "vector", url: "pmtiles://" + tileHref(file) } : {
@@ -339,14 +370,25 @@ function siteRemoveDots() {
 }
 function densNote() {
   const el = $("densnote");
-  if (el) el.textContent = `Here 1 dot ≈ ${sitePerDot(zoom).toLocaleString("en")} people` + (dens >= 2 ? " · high density loads much more data and can be slow on phones" : "");
+  if (!el) return;
+  const here = sitePerDot(zoom);
+  if (fixedZ === null) el.textContent = `Auto: dots get denser as you zoom in. Here 1 dot ≈ ${here.toLocaleString("en")} people`;
+  else {
+    const want = perDotAt(fixedZ);
+    el.textContent = here > want
+      ? `Fixed at 1 dot ≈ ${want.toLocaleString("en")} people; at this zoom the densest possible is ${here.toLocaleString("en")} — zoom in a little`
+      : `Fixed at 1 dot ≈ ${want.toLocaleString("en")} people at every zoom` + (fixedZ >= 11 ? " · loads much more data; can be slow on phones" : "");
+  }
 }
 function siteUpdate() {
   if (!map || !map.getSource("dots-low")) return;
   const col = siteColour(), f = siteFilter(), r = siteRadius();
-  for (const [k] of SITE_TILES) { map.setPaintProperty("dots-" + k, "circle-color", col); map.setPaintProperty("dots-" + k, "circle-radius", r); map.setFilter("dots-" + k, f); }
+  for (const [k] of SITE_TILES) {
+    if (!map.getLayer("dots-" + k)) continue;
+    map.setPaintProperty("dots-" + k, "circle-color", col); map.setPaintProperty("dots-" + k, "circle-radius", r); map.setFilter("dots-" + k, f);
+  }
 }
-const sitePerDot = z => (z += dens) >= 12 ? 100 : Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
+const sitePerDot = z => fixedZ !== null ? perDotAt(Math.min(fixedZ, Math.floor(z) + MAX_MERGE)) : (z += dens) >= 12 ? 100 : Math.round(100 * SITE_SAMPLE * SITE_THIN ** Math.max(0, SITE_FULL - Math.floor(z)) / 100) * 100;
 
 let meta, deckgl, low = null, places = [], tileList = new Set(), size = 1, shaded = true, zoom = 1.6, startZoom = 1.6;
 const chunks = [];
@@ -712,8 +754,13 @@ async function loadChunks(list) {
 }
 $("more").addEventListener("click", () => { $("loadnote").textContent = "Loading…"; loadChunks(meta.chunks); });
 $("size").addEventListener("input", e => { size = +e.target.value; redraw(); });
-$("dens").addEventListener("change", e => { dens = +e.target.value; if (map && meta) { siteRemoveDots(); siteAddDots(); } densNote(); });
-$("dens").addEventListener("input", e => { dens = +e.target.value; densNote(); });
+const densLabel = v => DENS_LEVELS[v] === null ? "Auto" : `1 dot ≈ ${perDotAt(DENS_LEVELS[v]).toLocaleString("en")}`;
+$("dens").addEventListener("change", e => {
+  fixedZ = DENS_LEVELS[+e.target.value]; dens = 0;
+  if (map && meta) { siteRemoveDots(); siteAddDots(); }
+  $("densval").textContent = densLabel(+e.target.value); densNote();
+});
+$("dens").addEventListener("input", e => { $("densval").textContent = densLabel(+e.target.value); });
 if (!SITE) document.querySelectorAll(".siteonly").forEach(e => e.hidden = true);
 $("hidepanel").addEventListener("click", () => { $("panel").hidden = true; $("showpanel").hidden = false; $("showpanel").focus(); });
 $("showpanel").addEventListener("click", () => { $("panel").hidden = false; $("panel").dataset.open = "true"; $("showpanel").hidden = true; $("hidepanel").focus(); });
