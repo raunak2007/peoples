@@ -13,9 +13,9 @@ by another agent and are not touched here.
 | SRB | national targets (Tier 4) | census 2022: 146 municipalities + Belgrade + Niš; **Belgrade's 17 and Niš's 5 city municipalities** by refine_fine | Belgrade Roma D 0.34 (census 0.29; 0.11 with city municipalities as units) | 27 -> 46, 1.5 GB |
 | HRV | national targets (Tier 4) | census 2021: 555 towns / municipalities + Zagreb; **Zagreb's 17 city districts** by refine_fine | Zagreb D (census / map): Serbs 0.17 / 0.18, Roma 0.54 / 0.54 | 8 -> 33, 1.5 GB |
 | SVN | national targets (Tier 4) | same targets over **212 municipalities**, IPF seeded by immigrants per origin group (SiStat 05E4030S) | Jesenice 11% Serb, Ljubljana 7%, Lendava 12% Hungarian | 6 -> 22, 1.4 GB |
-| GRC | Tier 4 model (EPR + UN DESA stock, GREG) | **new grid adapter**: 1 km census grid, foreign-born by **NUTS 3 country of birth**, Greece-born natives by the model's local composition | section 3.7 | GRC_TIME |
+| GRC | Tier 4 model (EPR + UN DESA stock, GREG) | **new grid adapter**: 1 km census grid, foreign-born by **NUTS 3 country of birth**, Greece-born natives by the model's local composition | section 3.7 | 8.6 -> 58, 4.1 GB |
 | PRT | 1 km grid, national foreign-citizen mix | 1 km grid, **NUTS 3 foreign-citizen mix** (25 regions) | D of each origin's regional distribution vs census: Cape Verdeans 0.36 -> 0.06, English 0.52 -> 0.21 | 13 -> 56, 2.3 GB |
-| MLT | national targets (Tier 4) | same targets placed on the **1 km census grid** by place of birth | Maltese share of dots: Gozo 34 -> 76%, St Paul's Bay 66 -> 49% | 4 -> 18, 1.4 GB |
+| MLT | national targets (Tier 4) | same targets placed on the **1 km census grid** by place of birth; targets **updated to end 2025** (Eurostat citizenship classes, Jobsplus Dec 2025 worker floors) | Maltese share of dots: Gozo 34 -> 67%, Sliema 39%; Indians 8.8k -> 23.0k, Nepalis 3.2k -> 13.9k, Filipinos 8.6k -> 13.0k | 4 -> 16, 1.1 GB |
 | AUT | 1 km grid; Vienna buckets, rest-of-Austria national mix | Vienna buckets split by **Vienna's own** table; the **34 other NUTS 3** by their own country of birth | D vs census, regional: Germans 0.16 -> 0.03, Slovaks 0.22 -> 0.06, Turks 0.14 -> 0.04 | 14 -> 51, 1.7 GB |
 
 "Build s" is the `seconds` the build reports (wall time without waiting for the lock); peak RSS is
@@ -184,7 +184,25 @@ mixes (Han split into subgroups, Spain's regional groups ...): those changes are
 
 ### 3.7 GRC (rank 7)
 
-GRC_SECTION
+- New grid adapter (`sources/GRC/`): the Eurostat 1 km grid (31,085 cells, 10.44 M), foreign-born split
+  by each NUTS 3 region's census country-of-birth table (`pipeline.nuts3mix`), Greece-born split by the
+  Tier 4 model's local composition rescaled to the EPR shares (NOTES.md has the method).
+- National totals (dots, model build -> now): Greeks +3.0%, Roma, Macedonians, Pomaks within 5%;
+  Albanians -14% (census 425,100 Albania-born against UN DESA 474,400), Pontic Greeks -23% (Georgia-
+  and Russia-born by census), Turks -14%, Bulgarians -56% (census 36,500 against UN DESA 79,000),
+  Romanians -45%, Syrians -58% and Iraqis -71% (the census counted few; the 2026 UNHCR rows for
+  Afghans, Syrians and Ukrainians still apply: the second-generation overlay added 37,000), Punjabi
+  +177% and Bengali +295% (census 34,700 Pakistan-born and 16,700 Bangladesh-born; the UN stock had few).
+  The UN DESA floor no longer applies (section 2.2): the census is the newer, direct source.
+- Regional distribution vs the census table (D across 52 NUTS 3, model -> now): Albanians 0.21 ->
+  0.04, Bulgarians 0.38 -> 0.13, Romanians 0.27 -> 0.14, Pakistanis (Punjabi) 0.45 -> 0.16, Georgians
+  0.49 -> 0.11 (Thessaloniki 12 -> 42%, census 41%), Bangladeshis 0.69 -> 0.11 (Ileia, the Manolada
+  strawberry fields, 2 -> 21%, census 27%).
+- Thrace: Rhodope Turks 10%, Roma 7%, Albanians 2.3 -> 0.2% (the model spread Albanians everywhere).
+  Not fixed: the model puts Pomaks almost nowhere in Xanthi (0.5%; the Xanthi mountain villages are
+  Pomak) and Turks at 1.7% there. The native split is the model's, so this needs a GREG/minorities fix.
+- ELSTAT A02 (citizenship by regional unit) is on disk but not used (country of birth is the closer
+  match to the overrides). Build 58 s (model 8.6 s), peak RSS 4.1 GB.
 
 ### 3.8 PRT (rank 14)
 
@@ -205,10 +223,21 @@ GRC_SECTION
 - New grid adapter keeping `national_targets.csv`: the Eurostat grid's 408 Maltese cells (extracted
   from the grid zip on disk), IPF cell x group seeded by birthplace (Maltese <- born in Malta + 15% of
   the foreign-born as returnees; EU citizens <- EU-born; all others <- born outside the EU).
-- Totals now follow the targets: Maltese 76.5% (target 76.6%; model build 62.2%), English 8.0% -> 0
+- First build (2021 targets): Maltese 76.5% (target 76.6%; model build 62.2%), English 8.0% -> 0
   (UN DESA floor, section 2.2). Maltese share of dots: Gozo 34 -> 76%, Sliema / St Julian's / Gżira /
   Msida 78 -> 60%, St Paul's Bay 66 -> 49%, Żejtun / Marsaskala / Birżebbuġa 61 -> 82%.
 - Not used: the two NUTS 3 (Malta, Gozo) citizenship mixes; NSO locality tables are unreachable.
+- End-2025 update (coordinator review): the targets were 2021 shares, so the build's rescale to the
+  end-2025 population (588,254) spread the post-2021 growth (nearly all foreign workers) evenly: the
+  Maltese came out at 450,600 and Indians 8,800, Filipinos 8,600, Nepalis 3,200. `groups()` now sets
+  the classes to end 2025 (Maltese citizens 68.9%; foreigners EU : non-EU = 45,771 : 123,167, Eurostat
+  migr_pop1ctz MT 1 Jan 2025) and floors each foreign group at its Jobsplus December 2025
+  employed-worker count (top 10 TCN and EU nationalities, `sources/MLT/floors_2025.csv`); other foreign
+  groups scale with their class. Result (dots): Indians 23,026, Nepalis 13,894, Filipinos 12,997,
+  Pakistanis 3,046, Bangladeshis 1,984, Maltese 399,354. Workers only, so these are still lower bounds
+  (no dependants). second_generation / refugees_2026 rows were not used: those overlays only raise
+  and take from every other group of a unit, so they would not correct the inflated Maltese.
+  NSO tables by citizenship (nso.gov.mt) returned HTTP 403.
 
 ### 3.10 AUT (rank 13)
 
@@ -236,8 +265,10 @@ retry in the queue). From then on all my heavy dry runs and checks ran under the
   elderships (values < 10 are published as 9).
 - **SRB / HRV:** no settlement-level ethnicity tables; settlement totals could be R weights only.
 - **SVN:** a municipal ethnicity table does not exist; placement is modelled from immigrants.
-- **GRC:** municipal citizenship (ELSTAT) not found; ELSTAT A02 by regional unit is in hand.
-- **PRT, MLT:** INE / NSO direct tables still unreachable.
+- **GRC:** municipal citizenship (ELSTAT) not found; ELSTAT A02 by regional unit is in hand. Pomaks
+  and Turks in Xanthi are far too few in the model's native split (section 3.7).
+- **PRT, MLT:** INE / NSO direct tables still unreachable. MLT: dependants of foreign workers are
+  missing (Jobsplus floors count workers only); NSO citizenship by locality would replace both.
 - **AUT:** Graz districts, municipal country of birth.
 - **BEL Wallonia:** the NUTS 3 helper can replace the single Walloon IPF row by 17 arrondissements
   (not done: BEL is not in this assignment).
@@ -250,7 +281,8 @@ retry in the queue). From then on all my heavy dry runs and checks ran under the
   NOTES.md); this report.
 - Changed: `pipeline/finesplit.py` (one function added); `sources/HUN/{adapter.py,crosswalk.csv,
   source.yaml,NOTES.md}`; `sources/{PRT,AUT}/{adapter.py,crosswalk.csv,source.yaml,NOTES.md}`;
-  NOTES.md of LTU, SRB, HRV, SVN, MLT.
+  NOTES.md of LTU, SRB, HRV, SVN, MLT; `sources/MLT/floors_2025.csv` (new).
 - Build outputs: `data/stats`, `data/dots`, `data/interim` for the nine countries.
 - New raw data (not committed): `data/raw/eurostat_fine/NUTS_RG_01M_2021_4326_LEVL_3_EL_PT_AT_MT_BE.gpkg`,
-  `data/raw/hrv/fine/zagreb_gc/`, `data/raw/mlt/census_grid_2021_MT_birthplace.csv`.
+  `data/raw/hrv/fine/zagreb_gc/`, `data/raw/mlt/census_grid_2021_MT_birthplace.csv`,
+  `data/raw/mlt/{top-10-tcn-dec-2025.xlsx,top-10-eu-dec-2025.xlsx,eurostat_migr_pop1ctz_MT.csv}`.

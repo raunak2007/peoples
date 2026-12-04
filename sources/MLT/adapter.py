@@ -36,11 +36,45 @@ EU_NAMED = {"seu.italian_people", "eeu.bulgarian"}
 RETURNEE = 0.15
 
 
-def groups() -> pd.DataFrame:
+# End-2025 update (coordinator review, 4 Dec 2026): the census-2021 targets left Malta's post-2021
+# growth (519,562 -> 588,254 at end 2025, almost all foreign workers) to the build's uniform rescale,
+# which inflated the Maltese and kept Indians, Nepalis and Filipinos at their 2021 counts.
+POP_2025 = 588254             # NSO, resident population at end 2025 (the build's grid total)
+NONMALTESE_2025 = 0.311       # NSO end-2025 release: 31.1% non-Maltese citizens (Maltese 405,312 on 1 Jan 2025)
+EU_OF_FOREIGN_2025 = 45771 / (45771 + 123167)   # Eurostat migr_pop1ctz MT, 1 Jan 2025: EU27 / non-EU27 citizens
+
+
+def _fit(base: pd.Series, floor: pd.Series, total: float) -> pd.Series:
+    """x = max(floor, s * base) with s chosen so that x sums to total (floors scaled down if they exceed it)."""
+    floor = floor.reindex(base.index, fill_value=0.0)
+    if floor.sum() >= total:
+        return floor / floor.sum() * total
+    lo, hi = 0.0, total / max(base.sum(), 1e-12) * 2 + 1
+    for _ in range(200):
+        s = (lo + hi) / 2
+        lo, hi = (s, hi) if np.maximum(floor, s * base).sum() < total else (lo, s)
+    x = np.maximum(floor, s * base)
+    return x / x.sum() * total
+
+
+def groups(update_2025: bool = True) -> pd.DataFrame:
     t = pd.read_csv(HERE / "national_targets.csv")
     t["cls"] = np.where(t.group_id.isin(NATIVE), "NAT",
                         np.where(t.group_id.isin(EU_NAMED) | t.source.str.contains("'Other EU'"), "EU_OTH", "OTH"))
-    return t.groupby(["group_id", "cls"], as_index=False)["share"].sum()
+    t = t.groupby(["group_id", "cls"], as_index=False)["share"].sum()
+    if not update_2025:
+        return t
+    # class totals at end 2025, then each foreign class: max(Jobsplus Dec 2025 employed-worker
+    # count, 2021 share scaled) per group (workers only: a floor, dependants are not in it)
+    fl = pd.read_csv(HERE / "floors_2025.csv").groupby("group_id")["people"].sum() / POP_2025
+    tot = {"NAT": 1 - NONMALTESE_2025, "EU_OTH": NONMALTESE_2025 * EU_OF_FOREIGN_2025,
+           "OTH": NONMALTESE_2025 * (1 - EU_OF_FOREIGN_2025)}
+    parts = []
+    for cls, part in t.groupby("cls"):
+        b = part.set_index("group_id")["share"]
+        x = b / b.sum() * tot[cls] if cls == "NAT" else _fit(b, fl, tot[cls])
+        parts.append(pd.DataFrame({"group_id": x.index, "cls": cls, "share": x.to_numpy()}))
+    return pd.concat(parts, ignore_index=True)
 
 
 def run():

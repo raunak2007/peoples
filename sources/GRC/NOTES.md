@@ -17,3 +17,17 @@ migrant stock, placed by GREG homelands) built it.
 - `python3 sources/GRC/adapter.py crosswalk` regenerates the blocks after origin countries change.
 - ELSTAT table A02 (citizenship by regional unit) is downloaded (`data/raw/grc/fine/`) but not used:
   country of birth matches the UN birthplace stock the model used and the overrides.
+
+### Verification (build 4 Dec 2026)
+- Dots vs the model build: Greeks +3.0%; Roma, Macedonians, Pomaks within 5%; Albanians -14%, Pontic
+  Greeks -23%, Turks -14%, Bulgarians -56%, Romanians -45%, Syrians -58%, Iraqis -71%, Punjabi +177%,
+  Bengali +295%. These follow the census 2021 country of birth (Albania 425,066, Bulgaria 36,536,
+  Pakistan 34,717, Bangladesh 16,732) instead of the UN DESA 2024 stock, which the model used as a
+  floor and which no longer applies now that Greece has an adapter. The 2026 UNHCR / Eurostat rows
+  (Afghans, Syrians, Ukrainians) still raise those origins: +37,000 people.
+- D across the 52 NUTS 3 regions vs the census table (model -> now): Albanians 0.21 -> 0.04,
+  Bulgarians 0.38 -> 0.13, Romanians 0.27 -> 0.14, Pakistanis 0.45 -> 0.16, Georgians 0.49 -> 0.11,
+  Bangladeshis 0.69 -> 0.11.
+- Open: Pomaks are almost absent from Xanthi (0.5% of dots) in the model's native composition, which
+  this adapter keeps.
+- Build 58 s (model 8.6 s), peak RSS 4.1 GB.

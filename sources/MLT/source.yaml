@@ -1,6 +1,6 @@
 tier: 3
-publisher: "National Statistics Office (NSO) Malta, via national_targets.csv; Eurostat (Census 2021 grid, Maltese cells from NSO)"
-title: "National targets (census 2021 citizenship and racial origin) placed on the Eurostat Census 2021 1 km grid by place of birth"
+publisher: "National Statistics Office (NSO) Malta, via national_targets.csv; Eurostat (Census 2021 grid, Maltese cells from NSO; migr_pop1ctz); Jobsplus (foreign nationals employed, Dec 2025)"
+title: "National targets (census 2021 citizenship and racial origin, updated to end 2025: citizenship classes and Jobsplus worker floors) placed on the Eurostat Census 2021 1 km grid by place of birth"
 url: "https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip"
 mirror_url: null
 manual_fetch: false
@@ -8,10 +8,13 @@ account_required: false
 licence: "Eurostat: © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU); NSO Malta figures as cited in national_targets.csv"
 licence_risk: null
 licence_status: ok
-year: 2021
+year: 2025
 retrieved: 2026-12-04
 sha256:
   census_grid_2021_MT_birthplace.csv: 572d8b08cdad8cd95f9d423afac952e5121c56708c6ed254f12cf4809d825c56
+  top-10-tcn-dec-2025.xlsx: 68201875d2823136239b591618dc1a402904052db1bb62219a5fe2bb9e945cf5
+  top-10-eu-dec-2025.xlsx: 73197f96fc2397d8c08ea0e081774bce52b65588bbc3e8f147b562f375836c8f
+  eurostat_migr_pop1ctz_MT.csv: ec6dbda79fddacd140aa219061831c4acba2df572497c26fd296a6d22219f3aa
   Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
 unit_level: "1 km census grid cell (311 populated)"
 mix_level: "national targets; cell split by IPF seeded by place of birth (Malta / EU / elsewhere)"
@@ -19,6 +22,8 @@ boundary_vintage: "INSPIRE 1 km grid (EPSG:3035), constructed from cell ids"
 sample_fraction: null
 category_basis: [citizenship, modelled]
 known_problems:
+  - "End-2025 update: Jobsplus counts employed workers only, so the floors for Indians, Nepalis, Filipinos, Pakistanis, Bangladeshis, Turks are lower bounds (dependants missing); the 31.1% non-Maltese share is NSO's end-2025 figure as reported in the press (nso.gov.mt returned HTTP 403)."
+  - "Post-2021 arrivals are placed where the 2021 non-EU-born lived."
   - "Citizenship totals placed by birthplace: foreign-born Maltese (returnees) are approximated as 15% of each cell's foreign-born."
   - "Gozo vs Malta citizenship mixes (Eurostat cens_21ctz_r3, 2 NUTS 3) are not used separately."
   - "NSO locality tables (68 localities) were unreachable (HTTP 403)."

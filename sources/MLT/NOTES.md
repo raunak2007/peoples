@@ -56,3 +56,39 @@ racial-origin counts as reported by the auditors (6,511 Hispanic or Latino; 8,17
 - Share of Maltese among dots (model build -> now): Gozo 34 -> 76%, Sliema / St Julian's / Gżira /
   Msida 78 -> 60%, St Paul's Bay / Buġibba 66 -> 49%, Żejtun / Marsaskala / Birżebbuġa 61 -> 82%.
 - Build 18 s (was 4 s), peak RSS 1.4 GB.
+
+## End-2025 update (coordinator review, 4 Dec 2026)
+
+The census-2021 targets left Malta's growth since 2021 (519,562 -> 588,254 at end 2025, the build's
+grid total; nearly all of it foreign workers) to the build's uniform rescale. That inflated the
+Maltese (450,600 dots) and kept Indians (8,800), Filipinos (8,600) and Nepalis (3,200) at their 2021
+counts, against 23,038 / 13,004 / 13,901 *employed* in December 2025 alone.
+`groups()` in `adapter.py` now rescales the targets to end 2025:
+- Class totals: Maltese citizens (with 'more than one racial origin') 68.9% (NSO: 31.1% non-Maltese at
+  end 2025; Eurostat migr_pop1ctz has 405,312 Maltese on 1 Jan 2025, i.e. 68.9% of 588,254); foreigners
+  split EU / non-EU 45,771 : 123,167 (Eurostat migr_pop1ctz MT, 1 Jan 2025;
+  `data/raw/mlt/eurostat_migr_pop1ctz_MT.csv`).
+- Within each foreign class, group = max(Jobsplus floor, 2021 share x s), s set so the class sums to
+  its total. Floors (`floors_2025.csv`): Jobsplus "Foreign Nationals Employment Trends", top 10 TCN
+  nationalities, December 2025 (India 23,038, Nepal 13,901, Philippines 13,004, Colombia 4,950 (under
+  'Hispanic or Latino'), UK 4,662, Serbia 3,732, Albania 3,215, Pakistan 3,048, Turkey 2,750,
+  Bangladesh 1,985) and top 10 EU nationalities (table titled December 2025, value column dated Dec
+  2024: Italy 12,819, Romania 2,813, Bulgaria 2,494, France 2,310, Spain 2,207, Germany 2,167, Poland
+  2,001, Hungary 1,904, Sweden 1,313, Greece 1,131). Files in `data/raw/mlt/`.
+  Workers only: dependants are not counted, so these groups are still lower bounds.
+- Other foreign groups scale with their class (non-EU x1.2, EU about x1.0).
+- `groups(update_2025=False)` gives the census-2021 targets.
+Not used: the coordinator's suggestion of second_generation / refugees_2026 rows. Those overlays only
+raise a group and take the people from other groups of the same unit in proportion, so they would not
+lower the inflated Maltese in a controlled way; the adapter's targets do.
+
+### Verification (build 4 Dec 2026, second)
+- Resolved origins (dots): India 23,026 (was 8,787), Nepal 13,894 (3,191), Philippines 12,997 (8,569),
+  Pakistan 3,046 (873), Bangladesh 1,984 (34); Turks 2,746 (1,185), Spaniards 2,191 (780), Hungarians
+  1,890 (742), British 14,462 (11,984), Latin Americans 8,873 (7,353). Maltese 399,354 (450,558).
+- Leaves: Hindi 6,683, Nepali 5,396, Tagalog 3,300, Bengali 3,499 (the rest of each origin goes to its
+  other languages by the origin mixes).
+- Maltese share by 10 km cell: Sliema / St Julian's / Gżira 39%, St Paul's Bay / Naxxar 50%,
+  Mellieħa 65%, Gozo 67%, Valletta / Msida / the south-east 70%, Rabat / Mdina 75%, the far
+  south-west 85%. Indians are 6% of the Sliema and St Paul's Bay cells and 1% in the far south-west.
+- Build 16 s, peak RSS 1.1 GB.
