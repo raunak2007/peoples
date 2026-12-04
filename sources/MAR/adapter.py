@@ -42,7 +42,7 @@ ROOT = HERE.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 RAW = ROOT / "data" / "raw" / "mar" / "fine"
-ISO3, SOURCE_ID, YEAR = "MAR", "MAR_RGPH2014_commune", 2014
+ISO3, SOURCE_ID, YEAR = "MAR", "MAR_RGPH2024_commune", 2024
 CAT = {"tach": "mena.shilha", "tamz": "mena.central_atlas_amazigh", "tarif": "mena.riffian", "hass": "mena.sahrawi",
        "arab": "mena.moroccan_arab"}
 # RGPH 2024 regional rates (La Vie éco, 17 Dec 2024; same source as the relocate rows they replace)
@@ -152,87 +152,199 @@ def units_and_rows(d: pd.DataFrame):
     return U, rows_of, L, info
 
 
+RAW24 = ROOT / "data" / "raw" / "mar" / "fine2024"
+NAT14 = {"tach": 14.137401, "tamz": 7.946864, "tarif": 4.024121}    # RGPH 2014 national rates (used), file header row
+ALIAS24 = {"medina": "tangermedina", "mgoga": "carfmgoga", "suani": "carfsuani"}   # Tanger arrondissements renamed
+
+
+def _k24(s) -> str:
+    return key(re.sub(r"\((Mun|Arrond)\.\)", "", s if isinstance(s, str) else ""), CSTOP).replace("rh", "g")
+
+
+def read_2024(L: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """RGPH 2024 mother tongue by commune (Amazigh %, Arabic %; Arabic includes Hassaniya), matched to
+    the 2014 leaves. The two files carry only Arabic and French names, no codes and no province:
+
+    - the Amazigh and Arabic files are paired by (Arabic name, French name); for the 9 names that occur
+      more than once, the pairing that makes Amazigh + Arabic closest to 100% is taken;
+    - names are matched to the 2014 rows by a normalised key; where a key occurs several times (Oulad
+      Aissa x3, Ait Ouallal, Tazarine ...), the assignment minimises the gap between the 2024 Amazigh
+      share and the 2014 Amazigh share (the 2014 rows carry the province); the rest by fuzzy key
+      (difflib ratio >= 0.75, greedy) plus three renamed Tanger arrondissements.
+    Returns L's index -> amz, arb (percent), and match info."""
+    from scipy.optimize import linear_sum_assignment
+    am = pd.read_csv(RAW24 / "amazigh_pct_by_commune_2024.csv", encoding="utf-8-sig")
+    ar = pd.read_csv(RAW24 / "arabic_pct_by_commune_2024.csv", encoding="utf-8-sig")
+    am.columns, ar.columns = ["ar", "fr", "amz"], ["ar", "fr", "arb"]
+    rows = []
+    for (a, f), g1 in am.groupby(["ar", "fr"], sort=False):
+        g2 = ar[(ar.ar == a) & (ar.fr == f)]
+        x, y = g1.amz.to_numpy(float), g2.arb.to_numpy(float)
+        if len(x) == 1 and len(y) == 1:
+            rows.append((a, f, x[0], y[0]))
+            continue
+        i, j = linear_sum_assignment(np.nan_to_num(np.abs(x[:, None] + y[None, :] - 99.9), nan=0.0))
+        rows += [(a, f, x[ii], y[jj]) for ii, jj in zip(i, j)]
+    T = pd.DataFrame(rows, columns=["ar", "fr", "amz", "arb"])
+    T = T[T.amz.notna() & T.arb.notna()].reset_index(drop=True)          # Sebta, Melilia: no values
+    T["key"] = T.fr.map(_k24).replace(ALIAS24)
+    L = L.copy()
+    L["key"] = L.name.map(_k24)
+    L["a14"] = (L.tach + L.tamz + L.tarif).clip(upper=100)
+    match: dict = {}
+    for k, gt in T.groupby("key"):
+        gl = L[L.key == k]
+        if len(gl):
+            i, j = linear_sum_assignment(np.abs(gt.amz.to_numpy()[:, None] - gl.a14.to_numpy()[None, :]))
+            match.update({gt.index[ii]: gl.index[jj] for ii, jj in zip(i, j)})
+    rt = [i for i in T.index if i not in match]
+    used = set(match.values())
+    rl = [j for j in L.index if j not in used]
+    sc = sorted(((difflib.SequenceMatcher(None, T.key[i], L.key[j]).ratio(), i, j) for i in rt for j in rl),
+                key=lambda x: -x[0])
+    ui, uj = set(), set()
+    for r, i, j in sc:
+        if r < 0.75:
+            break
+        if i not in ui and j not in uj:
+            ui.add(i); uj.add(j); match[i] = j
+    out = pd.DataFrame({"amz": T.amz[list(match)].to_numpy(), "arb": T.arb[list(match)].to_numpy()},
+                       index=list(match.values()))
+    un = L.loc[[j for j in L.index if j not in out.index]]
+    info = {"rows_2024": int(len(T)), "matched_2024": int(len(out)), "unmatched_2014": un.name.tolist(),
+            "unmatched_2014_pop": float(un["pop"].sum()), "pop_2014_matched_share": float(L.loc[out.index, "pop"].sum() / L["pop"].sum())}
+    return out, info
+
+
+def compose(L: pd.DataFrame, m24: pd.DataFrame) -> pd.DataFrame:
+    """People per 2014 leaf (2014 population) by category: Amazigh from the 2024 mother-tongue share,
+    split into varieties by the commune's 2014 'langues utilisées' shares (province, then region,
+    then national shares where the commune had none); Hassaniya 2014 share (capped by the Arabic
+    share); 'oth' = other mother tongues (100 - Amazigh - Arabic, mostly foreigners); Arabic the rest.
+    Communes without a 2024 match keep their 2014 Amazigh share times their province's 2024/2014 ratio."""
+    X = L.copy()
+    V = ["tach", "tamz", "tarif"]
+    X = X.join(m24)
+    pw = X["pop"]
+    prov_ratio = ((X.amz * pw).groupby(X.prov).sum() / (X[V].sum(1).clip(upper=100) * pw)[X.amz.notna()].groupby(X.prov).sum())
+    A = (X.amz / 100).where(X.amz.notna(), X[V].sum(1).clip(upper=100) / 100 * X.prov.map(prov_ratio).fillna(1.0))
+    O = ((100 - X.amz - X.arb).clip(lower=0) / 100).where(X.amz.notna(), np.nan)
+    po = (O * pw).groupby(X.prov).sum() / pw.where(O.notna(), 0.0).groupby(X.prov).sum()
+    O = O.fillna(X.prov.map(po)).fillna(0.0)
+    A = A.clip(0, 1)
+    O = np.minimum(O, 1 - A)
+    P = X[V].clip(lower=0)
+    W = P.mul(pw, axis=0)
+    for lvl in ("prov", "reg", None):          # communes without 2014 Amazigh speakers: wider shares
+        has = P.sum(1) > 0
+        if lvl is None:
+            fb = pd.DataFrame(np.tile((W.sum() / W.sum().sum()).to_numpy(), (len(P), 1)), index=P.index, columns=V)
+        else:
+            g = W.groupby(X[lvl]).transform("sum")
+            fb = g.div(g.sum(1).replace(0, np.nan), axis=0).fillna(0.0)
+        P = P.where(np.repeat(has.to_numpy()[:, None], len(V), axis=1), fb)
+    P = P.div(P.sum(1).replace(0, np.nan), axis=0).fillna(1 / 3)
+    hs = X[["tach", "tamz", "tarif", "hass"]].sum(1)
+    H = X.hass * np.where(hs > 100, 100 / hs.replace(0, 1), 1.0) / 100
+    H = np.minimum(H, 1 - A - O)
+    out = pd.DataFrame({v: A * P[v] for v in V}, index=X.index)
+    out["hass"] = H
+    out["oth"] = O
+    out["arab"] = 1 - out.sum(1)
+    return out.mul(X["pop"], axis=0)
+
+
 def run():
     from pipeline.build import AdapterResult
     from pipeline.rake import grid_pop, migrant_counts, place_chunks
     d = read_hcp()
     U, rows_of, L, info = units_and_rows(d)
-    # composition of each unit (2014 people by category)
-    L = L.copy()
-    amz = L[["tach", "tamz", "tarif", "hass"]].sum(1)
-    k = np.where(amz > 100, 100 / amz.replace(0, 1), 1.0)            # non-exclusive answers above 100%
-    for c in ["tach", "tamz", "tarif", "hass"]:
-        L[c] = L[c] * k / 100 * L["pop"]
-    L["arab"] = L["pop"] - L[["tach", "tamz", "tarif", "hass"]].sum(1)
-    seed = pd.DataFrame({u: L.loc[r, list(CAT)].sum() for u, r in rows_of.items()}).T
+    m24, info24 = read_2024(L)
+    info.update({f"rgph2024_{k}": v for k, v in info24.items()})
+    P = compose(L, m24)                                       # 2014 people by category, 2024 composition
+    seed = pd.DataFrame({u: P.loc[r].sum() for u, r in rows_of.items()}).T
     gp = grid_pop(ISO3, U, id_col="unit_id").groupby(level=0).sum()
     # Unit totals: the 2014 population scaled to the grid per province (the rescale group, D-014).
     # OSM's arrondissement polygons do not follow HCP's (Marrakech-Médina holds 120k people in 2014
     # and 16k grid people inside its OSM polygon), so the grid per unit would mix city and suburb.
-    prov = pd.Series({u: U.set_index("unit_id").at[u, "prov"] for u in seed.index})
+    Ui = U.set_index("unit_id")
+    prov = pd.Series({u: Ui.at[u, "prov"] for u in seed.index})
     p14 = seed.sum(1)
     gprov = gp.reindex(seed.index, fill_value=0.0).groupby(prov).sum()
-    gp = p14 * prov.map(gprov / p14.groupby(prov).sum()).fillna(0.0)
-    rows = gp.reindex(seed.index, fill_value=0.0)
-    w = rows / rows.sum()
+    rows = p14 * prov.map(gprov / p14.groupby(prov).sum()).fillna(0.0)
+    S = seed.div(p14.replace(0, np.nan), axis=0).fillna(0.0)     # 2024 shares per unit
     tg = pd.read_csv(HERE / "national_targets.csv").set_index("group_id").share
-    mig = migrant_counts(ISO3)                     # UN DESA 2024 origins, scaled to the census's foreigners
+    # Foreigners (RGPH 2024: 148,152, 0.40%): UN DESA 2024 origins scaled to that total, placed like
+    # the commune's 'other mother tongue' speakers (0.45% nationally: mostly foreigners; Anfa 5.5%).
+    mig = migrant_counts(ISO3)
     k_ = tg["unk.foreign_unspecified"] * float(rows.sum()) / sum(mig.values())
     mig = {g: v * k_ for g, v in mig.items()}
     mig_tot = sum(mig.values())
-    native = rows - w * mig_tot
-    inv = {v: k_ for k_, v in CAT.items()}
-    cols = pd.Series({inv[g]: tg[g] for g in CAT.values()})
-    # Speakers' shares are scaled linearly (Arabic is the residual): by region where RGPH 2024 publishes
-    # the regional rate, by one factor for the rest of the country so the national share is met. (IPF
-    # would keep odds ratios and take a regional decrease almost entirely out of the mixed city units:
-    # Marrakech's arrondissements fell from 15-20% Tachelhit to 4-6%.)
-    S = seed.div(seed.sum(1).replace(0, np.nan), axis=0).fillna(0.0)
-    reg = pd.Series({u: U.set_index("unit_id").at[u, "prov"][:2] for u in S.index})
-    N = native.reindex(S.index, fill_value=0.0)
-    tot = float(N.sum())
-    k = pd.DataFrame(1.0, index=S.index, columns=[c for c in CAT if c != "arab"])
-    for c in k.columns:
-        rates = REGION_2024.get(c, {})
+    wf = (S["oth"] * rows)
+    wf = wf / wf.sum()
+    fu = np.minimum(wf * mig_tot, 0.5 * rows)
+    native = rows - fu
+    # Amazigh vs Arabic: the 2024 commune share, as is. Varieties: IPF of the unit x variety table
+    # (unit Amazigh totals fixed) to the RGPH 2024 split between varieties in the regions where the 2024
+    # regional rates are published (a variety without a published rate there keeps its 2014 rate times
+    # the national 2024/2014 change); elsewhere the 2014 split is kept. A national target for the rest of
+    # the country was tried and dropped: it pushed Tamazight in Al Hoceima from 0.7% to 4.8%.
+    V = ["tach", "tamz", "tarif"]
+    reg = prov.str[:2]
+    Sn = S[V + ["hass", "arab"]].copy()
+    Sn["arab"] = Sn["arab"] + S["oth"]                          # other tongues not covered by foreigners
+    Sn = Sn.div(Sn.sum(1).replace(0, np.nan), axis=0).fillna(0.0)
+    Am = Sn[V].mul(native, axis=0)
+    a_unit = Am.sum(1)
+    A_nat = float(a_unit.sum())
+    nat = {"tach": tg["mena.shilha"], "tamz": tg["mena.central_atlas_amazigh"], "tarif": tg["mena.riffian"]}
+    q = {v: nat[v] / sum(nat.values()) for v in V}
+    s14 = pd.DataFrame({v: (L[v] * L["pop"]).groupby(L.reg).sum() / L["pop"].groupby(L.reg).sum() for v in V})   # 2014 %
+    targets = []                                                 # (unit mask, variety, people)
+    for v in V:
+        done = pd.Series(False, index=Am.index)
         fixed = 0.0
-        inr = reg.isin(list(rates))
-        for r_, rate in rates.items():
+        for r_, rate in REGION_2024.get(v, {}).items():
             m = reg == r_
-            have = float((S.loc[m, c] * N[m]).sum())
-            k.loc[m, c] = rate * float(N[m].sum()) / have if have > 0 else 1.0
-            fixed += rate * float(N[m].sum())
-        have = float((S.loc[~inr, c] * N[~inr]).sum())
-        k.loc[~inr, c] = max(0.0, cols[c] / cols.sum() * tot - fixed) / have if have > 0 else 1.0
-    def shares(k):
-        A = (S[k.columns] * k).clip(upper=1.0)
-        over = A.sum(1)
-        return A.div(over.where(over > 1, 1.0), axis=0)
-    for _ in range(20):                 # caps at 100%: give the shortfall to the rest of the country
-        A = shares(k)
-        for c in k.columns:
-            inr = reg.isin(list(REGION_2024.get(c, {})))
-            got = float((A[c] * N).sum())
-            rest = float((A.loc[~inr, c] * N[~inr]).sum())
-            if rest > 0:
-                k.loc[~inr, c] *= 1 + (cols[c] / cols.sum() * tot - got) / rest
-    A = shares(k)
-    A["arab"] = 1 - A.sum(1)
-    X = A.mul(N, axis=0)
+            used = {u: REGION_2024.get(u, {}).get(r_, float(s14.at[r_, u]) / 100 * nat[u] * 100 / NAT14[u]) for u in V}
+            t = used[v] / sum(used.values()) * float(a_unit[m].sum())
+            targets.append((m.to_numpy(), v, t)); done |= m; fixed += t
+    M = Am.to_numpy().copy()
+    vi = {v: i for i, v in enumerate(V)}
+    at = a_unit.to_numpy()
+    for _ in range(200):
+        for um, v, t in targets:
+            s = M[um, vi[v]].sum()
+            if s > 0:
+                M[um, vi[v]] *= t / s
+        rs = M.sum(1)
+        M *= np.divide(at, rs, out=np.zeros_like(rs), where=rs > 0)[:, None]
+    X = pd.DataFrame(M, index=Am.index, columns=V)
+    # Hassaniya: the 2014 share scaled linearly to the national target (Morocco proper), within Arabic.
+    H = Sn["hass"] * native
+    kh = tg["mena.sahrawi"] * float(rows.sum()) / float(H.sum()) if H.sum() > 0 else 0.0
+    X["hass"] = np.minimum(H * kh, (Sn["hass"] + Sn["arab"]) * native)
+    X["arab"] = (native - X.sum(1)).clip(lower=0)
     long = X.stack().rename("count").reset_index()
     long.columns = ["unit_id", "c", "count"]
     long["group_id"] = long.c.map(CAT)
+    w = fu / fu.sum()
     counts = pd.concat([long[["unit_id", "group_id", "count"]], place_chunks(w, mig, quantum=20.0)], ignore_index=True)
     counts = counts[counts["count"] > 0].copy()
     isl = counts.group_id.isin(mig.keys())
     counts["basis"] = np.where(isl, "birthplace", "language")
-    counts["confidence"] = np.where(isl, "medium", "medium")
+    counts["confidence"] = "medium"
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
     U = U[U.unit_id.isin(seed.index)].copy()
     U["admin_level"] = 4
     U["rescale_group"] = U.prov.str.strip(".")
-    U["source_pop"] = U.unit_id.map(seed.sum(1))
-    meta = {"sources": ["HCP RGPH 2014 Indicateurs communaux - Individus (langues locales utilisées)",
-                        "RGPH 2024 national and regional language shares", "Kontur Boundaries MA 2023-06-28 (OSM)"],
-            "unit_level": "commune / arrondissement", **info, "grid_pop": round(float(gp.sum()))}
+    U["source_pop"] = U.unit_id.map(p14)
+    tot = float(rows.sum())
+    info["amazigh_mother_tongue_share"] = round(A_nat / tot, 4)
+    info["variety_shares"] = {v: round(float(X[v].sum()) / tot, 4) for v in V}
+    meta = {"sources": ["HCP RGPH 2024 mother tongue by commune (Amazigh %, Arabic %)",
+                        "HCP RGPH 2014 Indicateurs communaux - Individus (langues locales utilisées), for the variety split",
+                        "RGPH 2024 national and regional language-use rates (variety split)", "Kontur Boundaries MA 2023-06-28 (OSM)"],
+            "unit_level": "commune / arrondissement", **info, "grid_pop": round(tot)}
     return AdapterResult(counts=counts, units=U[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta)

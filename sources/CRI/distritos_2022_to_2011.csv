@@ -1,0 +1,493 @@
+distrito_2022,canton_2022,shapeID,code_2011,how,distrito_2011
+Carmen,San Jose,72954202B12151846521957,10101,name,Carmen
+Merced,San Jose,72954202B25775012206525,10102,name,Merced
+Hospital,San Jose,72954202B35493010237380,10103,name,Hospital
+Catedral,San Jose,72954202B91063097629310,10104,name,Catedral
+Zapote,San Jose,72954202B21095905482597,10105,name,Zapote
+San Francisco De Dos Rios,San Jose,72954202B65410368736124,10106,name,San Francisco de Dos Ríos
+Uruca,San Jose,72954202B89925951815221,10107,name,Uruca
+Mata Redonda,San Jose,72954202B96381570577143,10108,name,Mata Redonda
+Pavas,San Jose,72954202B57383709065673,10109,name,Pavas
+Hatillo,San Jose,72954202B87849561947886,10110,name,Hatillo
+San Sebastian,San Jose,72954202B16633522227111,10111,name,San Sebastián
+Escazu,Escazu,72954202B56426548129826,10201,name,Escazú
+San Antonio,Escazu,72954202B48685424290922,10202,name,San Antonio
+San Rafael,Escazu,72954202B37591759355367,10203,name,San Rafael
+Desamparados,Desamparados,72954202B17618504210092,10301,name,Desamparados
+San Miguel,Desamparados,72954202B65645576126015,10302,name,San Miguel
+San Juan De Dios,Desamparados,72954202B71859517617083,10303,name,San Juan de Dios
+San Rafael Arriba,Desamparados,72954202B3102353780228,10304,name,San Rafael Arriba
+San Antonio,Desamparados,72954202B31157528053580,10305,name,San Antonio
+Frailes,Desamparados,72954202B15477901759933,10306,name,Frailes
+Patarra,Desamparados,72954202B86863253992782,10307,name,Patarrá
+San Cristobal,Desamparados,72954202B91551990803778,10308,name,San Cristóbal
+Rosario,Desamparados,72954202B23043408038228,10309,name,Rosario
+Damas,Desamparados,72954202B67479179835167,10310,name,Damas
+San Rafael Abajo,Desamparados,72954202B24820947738538,10311,name,San Rafael Abajo
+Gravilias,Desamparados,72954202B56087625514420,10312,name,Gravilias
+Los Guido,Desamparados,72954202B9504526957492,10313,name,Los Guido
+Santiago,Puriscal,72954202B80964303345527,10401,name,Santiago
+Mercedes Sur,Puriscal,72954202B5940748478146,10402,name,Mercedes Sur
+Barbacoas,Puriscal,72954202B95775344302012,10403,name,Barbacoas
+Grifo Alto,Puriscal,72954202B59312971017013,10404,name,Grifo Alto
+San Rafael,Puriscal,72954202B1153607379640,10405,name,San Rafael
+Candelarita,Puriscal,72954202B34660490952027,10406,name,Candelarita
+Desamparaditos,Puriscal,72954202B51961243754235,10407,name,Desamparaditos
+San Antonio,Puriscal,72954202B97878854131167,10408,name,San Antonio
+Chires,Puriscal,72954202B17345279609778,10409,name,Chires
+San Marcos,Tarrazu,72954202B64408754500915,10501,name,San Marcos
+San Lorenzo,Tarrazu,72954202B17243216410268,10502,name,San Lorenzo
+San Carlos,Tarrazu,72954202B30371652509591,10503,name,San Carlos
+Aserri,Aserri,72954202B21198188764004,10601,name,Aserrí
+Tarbaca,Aserri,72954202B33000834058148,10602,name,Tarbaca
+Vuelta De Jorco,Aserri,72954202B43120297546567,10603,name,Vuelta de Jorco
+San Gabriel,Aserri,72954202B37348255087215,10604,name,San Gabriel
+Legua,Aserri,72954202B96358392717237,10605,name,Legua
+Monterrey,Aserri,72954202B48517412813192,10606,name,Monterrey
+Salitrillos,Aserri,72954202B44054673601477,10607,name,Salitrillos
+Colon,Mora,72954202B90997550593212,10701,name,Colón
+Guayabo,Mora,72954202B25537570025371,10702,name,Guayabo
+Tabarcia,Mora,72954202B21501188975534,10703,name,Tabarcia
+Piedras Negras,Mora,72954202B28737874643173,10704,name,Piedras Negras
+Picagres,Mora,72954202B47370722907218,10705,name,Picagres
+Jaris,Mora,72954202B55676801161212,10702,joined,Guayabo
+Quitirrisi,Mora,72954202B88063871214423,10701,joined,Colón
+Guadalupe,Goicoechea,72954202B32038287238102,10801,name,Guadalupe
+San Francisco,Goicoechea,72954202B60996495999670,10802,name,San Francisco
+Calle Blancos,Goicoechea,72954202B52917933064632,10803,name,Calle Blancos
+Mata De Platano,Goicoechea,72954202B13906666848090,10804,name,Mata de Plátano
+Ipis,Goicoechea,72954202B2571928397452,10805,name,Ipís
+Rancho Redondo,Goicoechea,72954202B73817180539964,10806,name,Rancho Redondo
+Purral,Goicoechea,72954202B59616802150069,10807,name,Purral
+Santa Ana,Santa Ana,72954202B78910940616951,10901,name,Santa Ana
+Salitral,Santa Ana,72954202B20504211971355,10902,name,Salitral
+Pozos,Santa Ana,72954202B29121341841351,10903,name,Pozos
+Uruca,Santa Ana,72954202B71109650695442,10904,name,Uruca
+Piedades,Santa Ana,72954202B24586230712813,10905,name,Piedades
+Brasil,Santa Ana,72954202B47869211500320,10906,name,Brasil
+Alajuelita,Alajuelita,72954202B89039855341669,11001,name,Alajuelita
+San Josecito,Alajuelita,72954202B71878694193185,11002,name,San Josecito
+San Antonio,Alajuelita,72954202B54069469815273,11003,name,San Antonio
+Concepcion,Alajuelita,72954202B20938516301178,11004,name,Concepción
+San Felipe,Alajuelita,72954202B82987661984282,11005,name,San Felipe
+San Isidro,Vazquez de Coronado,72954202B98718706150211,11101,name,San Isidro
+San Rafael,Vazquez de Coronado,72954202B82602815682518,11102,name,San Rafael
+Dulce Nombre De Jesus,Vazquez de Coronado,72954202B98760909130089,11103,name,Dulce Nombre de Jesús
+Patalillo,Vazquez de Coronado,72954202B28223788040086,11104,name,Patalillo
+Cascajal,Vazquez de Coronado,72954202B26021903159135,11105,name,Cascajal
+San Ignacio,Acosta,72954202B48488541008279,11201,name,San Ignacio
+Guaitil,Acosta,72954202B27198919846935,11202,name,Guaitil
+Palmichal,Acosta,72954202B13375700629612,11203,name,Palmichal
+Cangrejal,Acosta,72954202B13349949543276,11204,name,Cangrejal
+Sabanillas,Acosta,72954202B96984561319195,11205,name,Sabanillas
+San Juan,Tibas,72954202B16424946543673,11301,name,San Juan
+Cinco Esquinas,Tibas,72954202B1074045062923,11302,name,Cinco Esquinas
+Anselmo Llorente,Tibas,72954202B45968658754878,11303,name,Anselmo Llorente
+Leon Xiii,Tibas,72954202B27906010155306,11304,name,León XIII
+Colima,Tibas,72954202B12668822089740,11305,name,Colima
+San Vicente,Moravia,72954202B57966268844995,11401,name,San Vicente
+San Jeronimo,Moravia,72954202B41857831192941,11402,name,San Jerónimo
+La Trinidad,Moravia,72954202B68078663974165,11403,name,La Trinidad
+San Pedro,Montes de Oca,72954202B5601368789322,11501,name,San Pedro
+Sabanilla,Montes de Oca,72954202B55420034166081,11502,name,Sabanilla
+Mercedes,Montes de Oca,72954202B50554701119308,11503,name,Mercedes
+San Rafael,Montes de Oca,72954202B50349813046427,11504,name,San Rafael
+San Pablo,Turrubares,72954202B51967820189471,11601,name,San Pablo
+San Pedro,Turrubares,72954202B83510125271186,11602,name,San Pedro
+San Juan De Mata,Turrubares,72954202B98468660573271,11603,name,San Juan de Mata
+San Luis,Turrubares,72954202B19259676406250,11604,name,San Luis
+Carara,Turrubares,72954202B61632547946977,11605,name,Carara
+Santa Maria,Dota,72954202B61437040569648,11701,name,Santa María
+Jardin,Dota,72954202B9015383509109,11702,name,Jardín
+Copey,Dota,72954202B31690625667527,11703,name,Copey
+Curridabat,Curridabat,72954202B78452425535611,11801,name,Curridabat
+Granadilla,Curridabat,72954202B48786740143371,11802,name,Granadilla
+Sanchez,Curridabat,72954202B10422572520774,11803,name,Sánchez
+Tirrases,Curridabat,72954202B71322164371824,11804,name,Tirrases
+San Isidro De El General,Perez Zeledon,72954202B40151450328162,11901,name,San Isidro de El General
+El General,Perez Zeledon,72954202B93707187302270,11902,name,El General
+Daniel Flores,Perez Zeledon,72954202B82508513362223,11903,name,Daniel Flores
+Rivas,Perez Zeledon,72954202B59487413431403,11904,name,Rivas
+San Pedro,Perez Zeledon,72954202B31789041154157,11905,name,San Pedro
+Platanares,Perez Zeledon,72954202B79597097504096,11906,name,Platanares
+Pejibaye,Perez Zeledon,72954202B45972461466770,11907,name,Pejibaye
+Cajon,Perez Zeledon,72954202B50235795076828,11908,name,Cajón
+Baru,Perez Zeledon,72954202B20641917105812,11909,name,Barú
+Rio Nuevo,Perez Zeledon,72954202B75991725960466,11910,name,Río Nuevo
+Paramo,Perez Zeledon,72954202B20803031781296,11911,name,Páramo
+La Amistad,Perez Zeledon,72954202B53981499181491,11907,joined,Pejibaye
+San Pablo,Leon Cortes Castro,72954202B36666171310425,12001,name,San Pablo
+San Andres,Leon Cortes Castro,72954202B66157915635344,12002,name,San Andrés
+Llano Bonito,Leon Cortes Castro,72954202B38620948914115,12003,name,Llano Bonito
+San Isidro,Leon Cortes Castro,72954202B85048672320,12004,name,San Isidro
+Santa Cruz,Leon Cortes Castro,72954202B98576583036764,12005,name,Santa Cruz
+San Antonio,Leon Cortes Castro,72954202B1193514525934,12006,name,San Antonio
+Alajuela,Alajuela,72954202B32655577198906,20101,name,Alajuela
+San Jose,Alajuela,72954202B15820474791275,20102,name,San José
+Carrizal,Alajuela,72954202B84791671345591,20103,name,Carrizal
+San Antonio,Alajuela,72954202B54910716818202,20104,name,San Antonio
+Guacima,Alajuela,72954202B97877898215307,20105,name,Guácima
+San Isidro,Alajuela,72954202B51552400820826,20106,name,San Isidro
+Sabanilla,Alajuela,72954202B27786950535303,20107,name,Sabanilla
+San Rafael,Alajuela,72954202B98808648972911,20108,name,San Rafael
+Rio Segundo,Alajuela,72954202B19883442244822,20109,name,Río Segundo
+Desamparados,Alajuela,72954202B7340394920384,20110,name,Desamparados
+Turrucares,Alajuela,72954202B15877369455729,20111,name,Turrúcares
+Tambor,Alajuela,72954202B50337658896719,20112,name,Tambor
+Garita,Alajuela,72954202B78587103117464,20113,name,Garita
+Sarapiqui,Alajuela,72954202B11725528582500,20114,name,Sarapiquí
+San Ramon,San Ramon,72954202B96782730532796,20201,name,San Ramón
+Santiago,San Ramon,72954202B63261676504798,20202,name,Santiago
+San Juan,San Ramon,72954202B12932305391345,20203,name,San Juan
+Piedades Norte,San Ramon,72954202B50832353034860,20204,name,Piedades Norte
+Piedades Sur,San Ramon,72954202B57123727521639,20205,name,Piedades Sur
+San Rafael,San Ramon,72954202B71221610203388,20206,name,San Rafael
+San Isidro,San Ramon,72954202B93621804670771,20207,name,San Isidro
+Angeles,San Ramon,72954202B6624351563716,20208,name,Ángeles
+Alfaro,San Ramon,72954202B93161681042321,20209,name,Alfaro
+Volio,San Ramon,72954202B88302349489153,20210,name,Volio
+Concepcion,San Ramon,72954202B97084276115326,20211,name,Concepción
+Zapotal,San Ramon,72954202B91701848395698,20212,name,Zapotal
+Pepas Blancas,San Ramon,72954202B64027092576709,20213,name,Peñas Blancas
+San Lorenzo,San Ramon,72954202B21903884848669,20213,joined,Peñas Blancas
+Grecia,Grecia,72954202B66965524813145,20301,name,Grecia
+San Isidro,Grecia,72954202B19153439529416,20302,name,San Isidro
+San Jose,Grecia,72954202B38577600954714,20303,name,San José
+San Roque,Grecia,72954202B9227344740631,20304,name,San Roque
+Tacares,Grecia,72954202B3224353794403,20305,name,Tacares
+Puente De Piedra,Grecia,72954202B43712083672546,20307,name,Puente de Piedra
+Bolivar,Grecia,72954202B8175643509487,20308,name,Bolívar
+San Mateo,San Mateo,72954202B40275384601889,20401,name,San Mateo
+Desmonte,San Mateo,72954202B61795172211280,20402,name,Desmonte
+Jesus Maria,San Mateo,72954202B57690131742577,20403,name,Jesús María
+Labrador,San Mateo,72954202B28810226084420,20403,joined,Jesús María
+Atenas,Atenas,72954202B78792969172717,20501,name,Atenas
+Jesus,Atenas,72954202B78798204434287,20502,name,Jesús
+Mercedes,Atenas,72954202B80646800365740,20503,name,Mercedes
+San Isidro,Atenas,72954202B11852171299369,20504,name,San Isidro
+Concepcion,Atenas,72954202B77675942175762,20505,name,Concepción
+San Jose,Atenas,72954202B95598829764713,20506,name,San José
+Santa Eulalia,Atenas,72954202B58890800367424,20507,name,Santa Eulalia
+Escobal,Atenas,72954202B52528173802498,20508,name,Escobal
+Naranjo,Naranjo,72954202B85852413876244,20601,name,Naranjo
+San Miguel,Naranjo,72954202B98230637962559,20602,name,San Miguel
+San Jose,Naranjo,72954202B59678782562211,20603,name,San José
+Cirri Sur,Naranjo,72954202B11831972328279,20604,name,Cirrí Sur
+San Jeronimo,Naranjo,72954202B73086242271706,20605,name,San Jerónimo
+San Juan,Naranjo,72954202B3268599734078,20606,name,San Juan
+El Rosario,Naranjo,72954202B61622521362736,20607,name,El Rosario
+Palmitos,Naranjo,72954202B5643296575906,20608,name,Palmitos
+Palmares,Palmeras,72954202B8544748653616,20701,name,Palmares
+Zaragoza,Palmeras,72954202B41728297702279,20702,name,Zaragoza
+Buenos Aires,Palmeras,72954202B15610562874315,20703,name,Buenos Aires
+Santiago,Palmeras,72954202B76616812460689,20704,name,Santiago
+Candelaria,Palmeras,72954202B87159914364494,20705,name,Candelaria
+Esquipulas,Palmeras,72954202B81582002865194,20706,name,Esquipulas
+La Granja,Palmeras,72954202B93411362793085,20707,name,La Granja
+San Pedro,Poas,72954202B61387981656501,20801,name,San Pedro
+San Juan,Poas,72954202B45215242482509,20802,name,San Juan
+San Rafael,Poas,72954202B61214901589692,20803,name,San Rafael
+Carrillos,Poas,72954202B73867826570666,20804,name,Carrillos
+Sabana Redonda,Poas,72954202B48354427858695,20805,name,Sabana Redonda
+Orotina,Orotina,72954202B1194484748997,20901,name,Orotina.
+El Mastate,Orotina,72954202B50015592948520,20902,name,El Mastate
+Hacienda Vieja,Orotina,72954202B28431150234329,20903,name,Hacienda Vieja
+Coyolar,Orotina,72954202B53023085526521,20904,name,Coyolar
+La Ceiba,Orotina,72954202B6640961744590,20905,name,La Ceiba
+Quesada,San Carlos,72954202B20893855770957,21001,name,Quesada
+Florencia,San Carlos,72954202B51434659123297,21002,name,Florencia
+Buenavista,San Carlos,72954202B67598735589261,21003,name,Buenavista
+Aguas Zarcas,San Carlos,72954202B37282807760769,21004,name,Aguas Zarcas
+Venecia,San Carlos,72954202B86542942471458,21005,name,Venecia
+Pital,San Carlos,72954202B98609286732654,21006,name,Pital
+La Fortuna,San Carlos,72954202B38363452287536,21007,name,La Fortuna
+La Tigra,San Carlos,72954202B98286117625224,21008,name,La Tigra
+La Palmera,San Carlos,72954202B92132586225121,21009,name,La Palmera
+Venado,San Carlos,72954202B52569757515866,21010,name,Venado
+Cutris,San Carlos,72954202B23012236440542,21011,name,Cutris
+Monterrey,San Carlos,72954202B39302052607958,21012,name,Monterrey
+Pocosol,San Carlos,72954202B26862714830516,21013,name,Pocosol
+Zarcero,Zarcero,72954202B25971153991376,21101,name,Zarcero
+Laguna,Zarcero,72954202B94225240787602,21102,name,Laguna
+Tapesco,Zarcero,72954202B4896858275577,21103,name,Tapesco
+Guadalupe,Zarcero,72954202B35660930996034,21104,name,Guadalupe
+Palmira,Zarcero,72954202B3693589623928,21105,name,Palmira
+Zapote,Zarcero,72954202B50028733366615,21106,name,Zapote
+Brisas,Zarcero,72954202B7135779996695,21107,name,Brisas
+Sarchi Norte,Sarchi,72954202B68487737061867,21201,name,Sarchí Norte
+Sarchi Sur,Sarchi,72954202B60319970403283,21202,name,Sarchí Sur
+Toro Amarillo,Sarchi,72954202B7546578631936,21203,name,Toro Amarillo
+San Pedro,Sarchi,72954202B1739817407767,21204,name,San Pedro
+Rodriguez,Sarchi,72954202B95735173613934,21205,name,Rodríguez
+Upala,Upala,72954202B77632320037918,21301,name,Upala
+Aguas Claras,Upala,72954202B16311840115964,21302,name,Aguas Claras
+San Jose O Pizote,Upala,72954202B5019096341287,21303,name,San José o Pizote
+Bijagua,Upala,72954202B1192956763632,21304,name,Bijagua
+Delicias,Upala,72954202B96985994732431,21305,name,Delicias
+Dos Rios,Upala,72954202B3530689915177,21306,name,Dos Ríos
+Yolillal,Upala,72954202B5361547901580,21307,name,Yolillal
+Canalete,Upala,72954202B28726382428570,21301,joined,Upala
+Los Chiles,Los Chiles,72954202B59400756409901,21401,name,Los Chiles
+Caso Negro,Los Chiles,72954202B13056714054195,21402,name,Caño Negro
+El Amparo,Los Chiles,72954202B57917951848589,21403,name,El Amparo
+San Jorge,Los Chiles,72954202B70731604199661,21404,name,San Jorge
+San Rafael,Guatuso,72954202B8989342623385,21501,name,San Rafael
+Buenavista,Guatuso,72954202B89589061273234,21502,name,Buenavista
+Cote,Guatuso,72954202B8172655114767,21503,name,Cote
+Katira,Guatuso,72954202B41563094364171,21504,name,Katira
+Rio Cuarto,Rio Cuarto,72954202B16089072103164,20306,name,Río Cuarto
+Santa Rita,Rio Cuarto,72954202B36832485009119,20306,joined,Río Cuarto
+Santa Isabel,Rio Cuarto,72954202B86412746484364,20306,joined,Río Cuarto
+Oriental,Cartago,72954202B15289339470305,30101,name,Oriental
+Occidental,Cartago,72954202B24640432174738,30102,name,Occidental
+Carmen,Cartago,72954202B63569013807447,30103,name,Carmen
+San Nicolas,Cartago,72954202B77555196432907,30104,name,San Nicolás
+Aguacaliente O San Francisco,Cartago,72954202B21730284265959,30105,name,Aguacaliente o San Francisco
+Guadalupe O Arenilla,Cartago,72954202B36125500042916,30106,name,Guadalupe o Arenilla
+Corralillo,Cartago,72954202B89676296319040,30107,name,Corralillo
+Tierra Blanca,Cartago,72954202B81715963241266,30108,name,Tierra Blanca
+Dulce Nombre,Cartago,72954202B41694998896276,30109,name,Dulce Nombre
+Llano Grande,Cartago,72954202B57483961132080,30110,name,Llano Grande
+Quebradilla,Cartago,72954202B34533521758719,30111,name,Quebradilla
+Paraiso,Paraiso,72954202B82995581024716,30201,name,Paraíso
+Santiago,Paraiso,72954202B5203664276477,30202,name,Santiago
+Orosi,Paraiso,72954202B69430858468626,30203,name,Orosi
+Cachi,Paraiso,72954202B87298066656456,30204,name,Cachí
+Llanos De Santa Lucia,Paraiso,72954202B61273763151286,30205,name,Llanos de Santa Lucía
+Birrisito,Paraiso,72954202B3084932457476,30201,joined,Paraíso
+Tres Rios,La Union,72954202B63930217298290,30301,name,Tres Ríos
+San Diego,La Union,72954202B1824267953400,30302,name,San Diego
+San Juan,La Union,72954202B44907357807915,30303,name,San Juan
+San Rafael,La Union,72954202B2788723818162,30304,name,San Rafael
+Concepcion,La Union,72954202B80383027801781,30305,name,Concepción
+Dulce Nombre,La Union,72954202B93440277506316,30306,name,Dulce Nombre
+San Ramon,La Union,72954202B10911272263966,30307,name,San Ramón
+Rio Azul,La Union,72954202B92712639696195,30308,name,Río Azul
+Juan Vilas,Jimenez,72954202B40977417731177,30401,name,Juan Viñas
+Tucurrique,Jimenez,72954202B57057981439545,30402,name,Tucurrique
+Pejibaye,Jimenez,72954202B97389684972189,30403,name,Pejibaye
+La Victoria,Jimenez,72954202B45413527118582,30401,joined,Juan Viñas
+Turrialba,Turrialba,72954202B8552158139212,30501,name,Turrialba
+La Suiza,Turrialba,72954202B42371910453690,30502,name,La Suiza
+Peralta,Turrialba,72954202B76153759753201,30503,name,Peralta
+Santa Cruz,Turrialba,72954202B63982787635512,30504,name,Santa Cruz
+Santa Teresita,Turrialba,72954202B33340004247422,30505,name,Santa Teresita
+Pavones,Turrialba,72954202B68558492824777,30506,name,Pavones
+Tuis,Turrialba,72954202B13929321727109,30507,name,Tuis
+Tayutic,Turrialba,72954202B52142620607187,30508,name,Tayutic
+Santa Rosa,Turrialba,72954202B20072263296008,30509,name,Santa Rosa
+Tres Equis,Turrialba,72954202B16494143873081,30510,name,Tres Equis
+La Isabel,Turrialba,72954202B45053739643036,30511,name,La Isabel
+Chirripo,Turrialba,72954202B87741230479685,30512,name,Chirripó
+Pacayas,Alvarado,72954202B71820038399605,30601,name,Pacayas
+Cervantes,Alvarado,72954202B64613249300831,30602,name,Cervantes
+Capellades,Alvarado,72954202B14627402484142,30603,name,Capellades
+San Rafael,Oreamuno,72954202B40145125843387,30701,name,San Rafael
+Cot,Oreamuno,72954202B19660540479140,30702,name,Cot
+Potrero Cerrado,Oreamuno,72954202B46313055284533,30703,name,Potrero Cerrado
+Cipreses,Oreamuno,72954202B55824898841688,30704,name,Cipreses
+Santa Rosa,Oreamuno,72954202B14123738435375,30705,name,Santa Rosa
+El Tejar,El Guarco,72954202B22463235663534,30801,name,El Tejar
+San Isidro,El Guarco,72954202B32448845923375,30802,name,San Isidro
+Tobosi,El Guarco,72954202B63782416755627,30803,name,Tobosi
+Patio De Agua,El Guarco,72954202B70666767403729,30804,name,Patio de Agua
+Heredia,Heredia,72954202B90405458776616,40101,name,Heredia
+Mercedes,Heredia,72954202B35442830265309,40102,name,Mercedes
+San Francisco,Heredia,72954202B22483880976636,40103,name,San Francisco
+Ulloa,Heredia,72954202B42884170588875,40104,name,Ulloa
+Varablanca,Heredia,72954202B92934735143225,40105,name,Varablanca
+Barva,Barva,72954202B811119661505,40201,name,Barva
+San Pedro,Barva,72954202B28727570619,40202,name,San Pedro
+San Pablo,Barva,72954202B45468823054124,40203,name,San Pablo
+San Roque,Barva,72954202B58047109443086,40204,name,San Roque
+Santa Lucia,Barva,72954202B99946367929309,40205,name,Santa Lucía
+San Jose De La Montaaa,Barva,72954202B25705507647466,40206,name,San José de la Montaña
+Puente Salas,Barva,72954202B75339970245386,40206,joined,San José de la Montaña
+Santo Domingo,Santo Domingo,72954202B24570214270337,40301,name,Santo Domingo
+San Vicente,Santo Domingo,72954202B63520134783075,40302,name,San Vicente
+San Miguel,Santo Domingo,72954202B91648233992607,40303,name,San Miguel
+Paracito,Santo Domingo,72954202B11721516114712,40304,name,Paracito
+Santo Tomas,Santo Domingo,72954202B62010424028770,40305,name,Santo Tomás
+Santa Rosa,Santo Domingo,72954202B18832663658144,40306,name,Santa Rosa
+Tures,Santo Domingo,72954202B5049838653700,40307,name,Tures
+Para,Santo Domingo,72954202B19603348269297,40308,name,Pará
+Santa Barbara,Santa Barbara,72954202B59445730336111,40401,name,Santa Bárbara
+San Pedro,Santa Barbara,72954202B33443916187735,40402,name,San Pedro
+San Juan,Santa Barbara,72954202B79723246463613,40403,name,San Juan
+Jesus,Santa Barbara,72954202B9579872106701,40404,name,Jesús
+Santo Domingo,Santa Barbara,72954202B74146427487451,40405,name,Santo Domingo
+Puraba,Santa Barbara,72954202B59111351400897,40406,name,Purabá
+San Rafael,San Rafael,72954202B92262136386439,40501,name,San Rafael
+San Josecito,San Rafael,72954202B89989661159065,40502,name,San Josecito
+Santiago,San Rafael,72954202B53180499956487,40503,name,Santiago
+Angeles,San Rafael,72954202B88576244989141,40504,name,Ángeles
+Concepcion,San Rafael,72954202B70524770604662,40505,name,Concepción
+San Isidro,San Isidro,72954202B51767263919550,40601,name,San Isidro
+San Jose,San Isidro,72954202B18742362616959,40602,name,San José
+Concepcion,San Isidro,72954202B93606070907265,40603,name,Concepción
+San Francisco,San Isidro,72954202B49972932780616,40604,name,San Francisco
+San Antonio,Belen,72954202B19569643503758,40701,name,San Antonio
+La Ribera,Belen,72954202B20098575127608,40702,name,La Ribera
+La Asuncion,Belen,72954202B8750386922903,40703,name,La Asunción
+San Joaquin,Flores,72954202B55609299529608,40801,name,San Joaquín
+Barrantes,Flores,72954202B91568645679012,40802,name,Barrantes
+Llorente,Flores,72954202B21338576576034,40803,name,Llorente
+San Pablo,San Pablo,72954202B90813137579485,40901,name,San Pablo
+Rincon De Sabanilla,San Pablo,72954202B44251877494219,40902,name,Rincón Sabanilla
+Puerto Viejo,Sarapiqui,72954202B64836738359795,41001,name,Puerto Viejo
+La Virgen,Sarapiqui,72954202B7375160463119,41002,name,La Virgen
+Las Horquetas,Sarapiqui,72954202B7702862516197,41003,name,Las Horquetas
+Llanuras Del Gaspar,Sarapiqui,72954202B60110912225488,41004,name,Llanuras del Gaspar
+Cureua,Sarapiqui,72954202B74635726718570,41005,name,Cureña
+Liberia,Liberia,72954202B39378202490778,50101,name,Liberia
+Cabas Dulces,Liberia,72954202B44361639298551,50102,name,Cañas Dulces
+Mayorga,Liberia,72954202B56383352858987,50103,name,Mayorga
+Nacascolo,Liberia,72954202B31942975592589,50104,name,Nacascolo
+Curubande,Liberia,72954202B81194746010927,50105,name,Curubandé
+Nicoya,Nicoya,72954202B90349528821170,50201,name,Nicoya
+Mansion,Nicoya,72954202B66981453569953,50202,name,Mansión
+San Antonio,Nicoya,72954202B77339915750621,50203,name,San Antonio
+Quebrada Honda,Nicoya,72954202B34675122900447,50204,name,Quebrada Honda
+Samara,Nicoya,72954202B93028860849837,50205,name,Sámara
+Nosara,Nicoya,72954202B78385927821903,50206,name,Nosara
+Belen De Nosarita,Nicoya,72954202B57481466141674,50207,name,Belén de Nosarita
+Santa Cruz,Santa Cruz,72954202B86487241259598,50301,name,Santa Cruz
+Bolson,Santa Cruz,72954202B420534177354,50302,name,Bolsón
+Veintisiete De Abril,Santa Cruz,72954202B59547410797965,50303,name,Veintisiete de Abril
+Tempate,Santa Cruz,72954202B12351841303551,50304,name,Tempate
+Cartagena,Santa Cruz,72954202B22702813727754,50305,name,Cartagena
+Cuajiniquil,Santa Cruz,72954202B28995355316486,50306,name,Cuajiniquil
+Diria,Santa Cruz,72954202B67429283223328,50307,name,Diriá
+Cabo Velas,Santa Cruz,72954202B22198314187509,50308,name,Cabo Velas
+Tamarindo,Santa Cruz,72954202B83756585207911,50309,name,Tamarindo
+Bagaces,Bagaces,72954202B24171899581280,50401,name,Bagaces
+La Fortuna,Bagaces,72954202B28721734443114,50402,name,La Fortuna
+Mogote,Bagaces,72954202B18271936967450,50403,name,Mogote
+Rio Naranjo,Bagaces,72954202B14436246444876,50404,name,Río Naranjo
+Filadelfia,Carrillo,72954202B57380200104226,50501,name,Filadelfia
+Palmira,Carrillo,72954202B27025458011410,50502,name,Palmira
+Sardinal,Carrillo,72954202B8790359441513,50503,name,Sardinal
+Belen,Carrillo,72954202B12183348632285,50504,name,Belén
+Calas,Canas,72954202B17819967943537,50601,name,Cañas
+Palmira,Canas,72954202B52939404199221,50602,name,Palmira
+San Miguel,Canas,72954202B95880685732127,50603,name,San Miguel
+Bebedero,Canas,72954202B27356498479205,50604,name,Bebedero
+Porozal,Canas,72954202B95653026553869,50605,name,Porozal
+Las Juntas,Abangares,72954202B26883665142410,50701,name,Las Juntas
+Sierra,Abangares,72954202B54542930794912,50702,name,Sierra
+San Juan,Abangares,72954202B83931586934696,50703,name,San Juan
+Colorado,Abangares,72954202B59603054051987,50704,name,Colorado
+Tilaran,Tilaran,72954202B60426497172972,50801,name,Tilarán
+Quebrada Grande,Tilaran,72954202B10608779875916,50802,name,Quebrada Grande
+Tronadora,Tilaran,72954202B47513786529301,50803,name,Tronadora
+Santa Rosa,Tilaran,72954202B47417114278501,50804,name,Santa Rosa
+Libano,Tilaran,72954202B40196229153760,50805,name,Líbano
+Tierras Morenas,Tilaran,72954202B47045280828374,50806,name,Tierras Morenas
+Arenal,Tilaran,72954202B99221164946435,50807,name,Arenal
+Cabeceras,Tilaran,72954202B11935331584523,50803,joined,Tronadora
+Carmona,Nandayure,72954202B31708320542872,50901,name,Carmona
+Santa Rita,Nandayure,72954202B10665758590514,50902,name,Santa Rita
+Zapotal,Nandayure,72954202B39956598855179,50903,name,Zapotal
+San Pablo,Nandayure,72954202B41845409229265,50904,name,San Pablo
+Porvenir,Nandayure,72954202B12105040630772,50905,name,Porvenir
+Bejuco,Nandayure,72954202B4822322166013,50906,name,Bejuco
+La Cruz,La Cruz,72954202B91542006502449,51001,name,La Cruz
+Santa Cecilia,La Cruz,72954202B38903323829730,51002,name,Santa Cecilia
+La Garita,La Cruz,72954202B54724704146694,51003,name,La Garita
+Santa Elena,La Cruz,72954202B28201871839082,51004,name,Santa Elena
+Hojancha,Hojancha,72954202B87326724791191,51101,name,Hojancha
+Monte Romo,Hojancha,72954202B48831103100004,51102,name,Monte Romo
+Puerto Carrillo,Hojancha,72954202B12664396674707,51103,name,Puente Carrillo
+Huacas,Hojancha,72954202B88003759305108,51104,name,Huacas
+Matambu,Hojancha,72954202B15161275916947,51101,joined,Hojancha
+Puntarenas,Puntarenas,72954202B85039483284211,60101,name,Puntarenas
+Pitahaya,Puntarenas,72954202B82842808481215,60102,name,Pitahaya
+Chomes,Puntarenas,72954202B44333322143218,60103,name,Chomes
+Lepanto,Puntarenas,72954202B42760729768692,60104,name,Lepanto
+Paquera,Puntarenas,72954202B55055598872607,60105,name,Paquera
+Manzanillo,Puntarenas,72954202B61992617887181,60106,name,Manzanillo
+Guacimal,Puntarenas,72954202B93397652029706,60107,name,Guacimal
+Barranca,Puntarenas,72954202B75264175530367,60108,name,Barranca
+Isla Del Coco,Puntarenas,72954202B41300591503080,60111,joined,Cóbano
+Cobano,Puntarenas,72954202B87880334505322,60111,name,Cóbano
+Chacarita,Puntarenas,72954202B92713957170214,60112,name,Chacarita
+Chira,Puntarenas,72954202B48706804722799,60113,name,Chira
+Acapulco,Puntarenas,72954202B72441867963729,60114,name,Acapulco
+El Roble,Puntarenas,72954202B43473521988340,60115,name,El Roble
+Arancibia,Puntarenas,72954202B94774712340049,60116,name,Arancibia
+Espiritu Santo,Esparza,72954202B11031119446744,60201,name,Espíritu Santo
+San Juan Grande,Esparza,72954202B7623890238276,60202,name,San Juan Grande
+Macacona,Esparza,72954202B30428205619522,60203,name,Macacona
+San Rafael,Esparza,72954202B93423612054454,60204,name,San Rafael
+San Jeronimo,Esparza,72954202B13450449318571,60205,name,San Jerónimo
+Caldera,Esparza,72954202B18485425251006,60201,joined,Espíritu Santo
+Buenos Aires,Buenos Aires,72954202B53862049480458,60301,name,Buenos Aires
+Volcan,Buenos Aires,72954202B52360287718049,60302,name,Volcán
+Potrero Grande,Buenos Aires,72954202B51266944944457,60303,name,Potrero Grande
+Boruca,Buenos Aires,72954202B86051543745001,60304,name,Boruca
+Pilas,Buenos Aires,72954202B70783903056647,60305,name,Pilas
+Colinas,Buenos Aires,72954202B9293028912434,60306,name,Colinas
+Changuena,Buenos Aires,72954202B72210113849096,60307,name,Chánguena
+Biolley,Buenos Aires,72954202B23490947346942,60308,name,Biolley
+Brunka,Buenos Aires,72954202B14705770610943,60309,name,Brunka
+Miramar,Montes de Oro,72954202B28559004668444,60401,name,Miramar
+La Union,Montes de Oro,72954202B71087153304999,60402,name,La Unión
+San Isidro,Montes de Oro,72954202B21231824417427,60403,name,San Isidro
+Puerto Cortes,Osa,72954202B59203054898144,60501,name,Puerto Cortés
+Palmar,Osa,72954202B1104823709614,60502,name,Palmar
+Sierpe,Osa,72954202B64457371908746,60503,name,Sierpe
+Bahia Ballena,Osa,72954202B2586603284076,60504,name,Bahía Ballena
+Piedras Blancas,Osa,72954202B79627680347512,60505,name,Piedras Blancas
+Bahia Drake,Osa,72954202B22638813017548,60503,joined,Sierpe
+Quepos,Quepos,72954202B33352689070141,60601,name,Quepos
+Savegre,Quepos,72954202B88902639838566,60602,name,Savegre
+Naranjito,Quepos,72954202B18588091574038,60603,name,Naranjito
+Golfito,Golfito,72954202B27438795323709,60701,name,Golfito
+Guaycara,Golfito,72954202B16876423207112,60703,name,Guaycará
+Pavon,Golfito,72954202B38432786636553,60704,name,Pavón
+San Vito,Coto Brus,72954202B94663834346743,60801,name,San Vito
+Sabalito,Coto Brus,72954202B86221540290382,60802,name,Sabalito
+Aguabuena,Coto Brus,72954202B84741223085866,60803,name,Aguabuena
+Limoncito,Coto Brus,72954202B61586833545170,60804,name,Limoncito
+Pittier,Coto Brus,72954202B80743517563385,60805,name,Pittier
+Gutierrez Braun,Coto Brus,72954202B72089315657083,60805,joined,Pittier
+Parrita,Parrita,72954202B11848019645119,60901,name,Parrita
+Corredor,Corredores,72954202B12650177777007,61001,name,Corredor
+La Cuesta,Corredores,72954202B74044824471591,61002,name,La Cuesta
+Canoas,Corredores,72954202B34566284923343,61003,name,Canoas
+Laurel,Corredores,72954202B6031788691769,61004,name,Laurel
+Jaco,Garabito,72954202B93908922878953,61101,name,Jacó
+Tarcoles,Garabito,72954202B66183642142443,61102,name,Tárcoles
+Lagunillas,Garabito,72954202B44728756780289,61102,joined,Tárcoles
+Monte Verde,Puntarenas,72954202B10880587172008,60109,name,Monte Verde
+Puerto Jimenez,Puerto Jimenez,72954202B97480933225480,60702,name,Puerto Jiménez
+Limon,Limon,72954202B10812277120063,70101,name,Limón
+Valle La Estrella,Limon,72954202B22348478704255,70102,name,Valle La Estrella
+Rio Blanco,Limon,72954202B20344551773189,70103,name,Río Blanco
+Matama,Limon,72954202B68157227908566,70104,name,Matama
+Guapiles,Pococi,72954202B66119979095746,70201,name,Guápiles
+Jimenez,Pococi,72954202B41664004961608,70202,name,Jiménez
+Rita,Pococi,72954202B71413815922100,70203,name,Rita
+Roxana,Pococi,72954202B66491269245095,70204,name,Roxana
+Cariari,Pococi,72954202B32436895351135,70205,name,Cariari
+Colorado,Pococi,72954202B82488271878479,70206,name,Colorado
+La Colonia,Pococi,72954202B1789615412382,70201,joined,Guápiles
+Siquirres,Siquirres,72954202B31822690871073,70301,name,Siquirres
+Pacuarito,Siquirres,72954202B31177554147099,70302,name,Pacuarito
+Florida,Siquirres,72954202B19883072653566,70303,name,Florida
+Germania,Siquirres,72954202B96523355317568,70304,name,Germania
+El Cairo,Siquirres,72954202B34315997034099,70305,name,El Cairo
+Alegria,Siquirres,72954202B93492348088240,70306,name,Alegría
+Reventazon,Siquirres,72954202B53032834113406,70305,joined,El Cairo
+Bratsi,Talamanca,72954202B34181061931945,70401,name,Bratsi
+Sixaola,Talamanca,72954202B54596230125438,70402,name,Sixaola
+Cahuita,Talamanca,72954202B44604433541414,70403,name,Cahuita
+Telire,Talamanca,72954202B4298130765969,70404,name,Telire
+Matina,Matina,72954202B68413761619354,70501,name,Matina
+Batan,Matina,72954202B95559717588675,70502,name,Batán
+Carrandi,Matina,72954202B76523772185116,70503,name,Carrandi
+Guacimo,Guacimo,72954202B17872448196456,70601,name,Guácimo
+Mercedes,Guacimo,72954202B77739567467011,70602,name,Mercedes
+Pocora,Guacimo,72954202B6310084560110,70603,name,Pocora
+Rio Jimenez,Pococi,72954202B44055237246531,70604,name,Río Jiménez
+Duacari,Guacimo,72954202B3371526068032,70605,name,Duacarí

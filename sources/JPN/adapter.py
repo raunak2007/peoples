@@ -1,5 +1,7 @@
 """Japan: 2025 Census (令和7年国勢調査) table 49-1, population by nationality, by municipality.
 
+Read from e-Stat's CSV (data/raw/jpn/fine2025/, uploaded Dec 2026) when present, else the XLSX; same content.
+
 Tier 3 proxy (brief section 5, MILESTONE_0 R4-R6, DECISIONS D-011):
 - Japanese nationals are the national majority leaf eas.japanese (basis residual). The census
   has no ethnic question, so naturalised citizens, Ainu and Ryukyuans are inside it (rule 8:
@@ -79,7 +81,45 @@ def expand(xw: pd.DataFrame, dest: str) -> tuple[pd.DataFrame, dict]:
     return pd.DataFrame(rows, columns=["source_code", "group_id", "share", "basis", "confidence"]), how
 
 
+CSV_49_1 = RAW / "fine2025" / "census2025_nationality_by_municipality.csv"
+
+
+def census_table_csv(path: Path = CSV_49_1) -> pd.DataFrame:
+    """Table 49-1 from e-Stat's CSV download (same table as the XLSX; checked cell by cell on
+    4 Dec 2026: all 1,892 units x 28 columns identical). Header lines, then one row per sex x area;
+    '-' / '***' mean no value. Aggregates are dropped: national (00000), prefectures (xx000), Tokyo's
+    特別区部 (13100) and designated-city totals (a row whose next row is one of its wards, named
+    '<city><ward>'). Columns are '<nationality code>_<label>' as in the XLSX and crosswalk.csv."""
+    import csv
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        rows = [r for r in csv.reader(f)]
+    codes = next(r for r in rows if len(r) > 9 and r[9] == "/国籍 コード")
+    hi = next(i for i, r in enumerate(rows) if r and r[0].startswith("時間軸"))
+    hdr = rows[hi]
+    body = [r for r in rows[hi + 1:] if len(r) == len(hdr) and r[3] == "0"]       # 男女 コード 0 = 総数
+    keep = []
+    for i, r in enumerate(body):
+        code, name = r[6], r[8]
+        nxt = body[i + 1][8] if i + 1 < len(body) else ""
+        if code.endswith("000") or code == "13100" or (nxt.startswith(name) and len(nxt) > len(name)):
+            continue
+        keep.append(r)
+    cols = [f"{c}_{h}" for c, h in zip(codes[10:], hdr[10:])]
+    d = pd.DataFrame([[r[6][:2], f"{r[6]}_{r[8]}"] + [v.replace(",", "") for v in r[10:]] for r in keep],
+                     columns=["pref", "area"] + cols)
+    for c in cols:
+        d[c] = pd.to_numeric(d[c].where(~d[c].isin(["-", "***", ""])), errors="coerce")
+    d["sex"] = "0_総数"
+    d["level"] = "2"
+    d["unit_id"] = d["area"].str.split("_").str[0]
+    d["name"] = d["area"].str.split("_", n=1).str[1]
+    return d
+
+
 def census_table() -> pd.DataFrame:
+    """Table 49-1: the uploaded CSV when present, else the XLSX (identical content)."""
+    if CSV_49_1.exists():
+        return census_table_csv()
     hdr = pd.read_excel(RAW / "census2025_t49-1.xlsx", header=None, skiprows=6, nrows=1).iloc[0].tolist()
     d = pd.read_excel(RAW / "census2025_t49-1.xlsx", header=None, skiprows=10)
     d.columns = ["sex", "level", "pref", "area"] + hdr[4:]

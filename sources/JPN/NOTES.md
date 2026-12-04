@@ -17,6 +17,13 @@ installing `pbixray` + `xpress9` was refused again. The gain would be the munici
 (257,041, 7.4% of foreign residents; Kawaguchi 12,219, mostly Turkish citizens of Kurdish origin;
 Ōta 11,588; Shibuya, Shinjuku, Amagasaki), which now takes the national mix.
 
+**Uploaded CSV (4 Dec 2026, `docs/reports/city_detail/impl_uploads2.md`).** The owner uploaded table 49-1
+as e-Stat's CSV (`data/raw/jpn/fine2025/census2025_nationality_by_municipality.csv`). It is the same
+table the adapter already used (2025 census, 1,892 municipalities incl. Tokyo's 23 special wards and
+the designated-city wards): all 1,892 units x 28 columns are identical to `census2025_t49-1.xlsx`.
+The adapter now reads the CSV (`census_table_csv`; aggregates dropped: national, prefectures,
+特別区部, designated-city totals) and falls back to the XLSX. Output unchanged.
+
 **Mapping.**
 - 日本人 → `eas.japanese` (residual). Ryukyuan and Ainu are not counted by any source (rule 8);
   Okinawa's Japanese citizens are `eas.japanese`. The old Tier 4 build gave 1% Ryukyuan.

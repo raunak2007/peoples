@@ -1,0 +1,31 @@
+tier: 2a
+publisher: "Instituto Nacional de Estadística y Censos de Costa Rica (INEC); geoBoundaries (William & Mary geoLab)"
+title: "X Censo Nacional de Población y VI de Vivienda 2011: indicadores étnico-raciales por cantón y distrito (Cuadro 4), población por país de nacimiento (P05C) según distrito (Redatam), Territorios indígenas (2013, Cuadros 1-2); geoBoundaries gbOpen CRI ADM3 (INEC 2022 distritos)"
+url: "https://inec.cr/censos/censo-2011"
+mirror_url: "https://celade.cepal.org/censosinfo/manuales/CR_TerritorioIndigena_2011.pdf"
+manual_fetch: true      # the two census tables were uploaded by the owner (data/raw/cri/fine/); boundaries by prep_boundaries.py inputs
+account_required: false
+licence: "INEC Costa Rica publications: 'Se permite la reproducción total o parcial con propósitos educativos y sin fines de lucro, con la condición de que se indique la fuente' (no open-data licence found on inec.cr); geoBoundaries CRI ADM3/ADM2: CC BY 4.0 (source INEC)"
+licence_risk: non_commercial
+licence_status: ok
+year: 2011
+retrieved: 2026-12-04
+sha256:
+  country_of_birth_by_distrito_2011.xlsx: 712846874ad0ed34ede7349b6042191ac7207b073895e02834b682644fabb95a
+  ethnic_indicators_by_distrito_2011.xlsx: 24d0c46851fa89390c0c683929b2daae97948cb288741c16b351dff289c11e11
+  CR_TerritorioIndigena_2011.pdf: ef95d79c445c32c2cc519e828bcbb5b3bfe048bb0db1af1a0bf62db693e13d0a
+  geoBoundaries-CRI-ADM3.geojson: 64b629e2d2db4b89b96a2f79619764f510b781b4d9f7221b42dd6914e1747d0a
+  geoBoundaries-CRI-ADM2.geojson: 363b5cd7af4034885bc1f75288c4bd833fd7ce6aee7a21d30268c04351ef10e5
+  cri_distritos2011.parquet: 8f72c81db7044f957ff67de8cbebc4179a156034b1793636bf56b032f19eda47
+unit_level: "distrito, census 2011 (472), rescaled to the 2025 grid per distrito"
+mix_level: null
+boundary_vintage: "geoBoundaries gbOpen CRI ADM3 (INEC 2022, 492 distritos; snapshot of 7 Oct 2024) dissolved to the 472 distritos of 2011 (distritos_2022_to_2011.csv)"
+sample_fraction: null
+category_basis: [self_id, birthplace, modelled]
+known_problems:
+  - "Composition is 2011; the 2022 census covered only 61% of the population and published no ethnic tables by distrito. Post-2011 immigrants are added by the growth overlay (growth_since_census_cri.csv: UN DESA 2024 stock minus the scaled census count; Nicaraguans +79k) and the second-generation overlay (Venezuelans to the UN DESA 2024 stock)."
+  - "'Blanco o mestizo' is one census category: split white 47.3% / mestizo 52.7% everywhere (LAPOP 2026 national white share, national_targets.csv); no sub-national source."
+  - "Indigenous peoples by distrito are modelled: territory counts (INEC 2013) are exact by territory but split over a territory's distritos by its number of communities; outside the territories (66% of Indigenous people) the national people totals are spread by proximity to each people's territories (judgement)."
+  - "The census's ethnic answers of the foreign-born are not tabulated by birthplace; they are taken out of 'blanco o mestizo', mulato and 'other' in proportion (China-born out of 'chino' first)."
+  - "INEC's terms allow reproduction for educational, non-profit use with attribution; the project's non-commercial licence (D-027) is compatible, commercial reuse is not."
+stale: false
