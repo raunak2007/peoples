@@ -32,10 +32,16 @@ Morocco now has an adapter (`adapter.py`); the Tier 4 model is no longer used. S
   Boundaries 2023-06-28); 1,504 matched by name inside their province, the rest pooled per province.
 - Composition: "langues locales utilisées" 2014 (Tachelhit, Tamazight, Tarifit, Hassania; non-exclusive,
   sums above 100% scaled down); the rest Moroccan Arab.
-- Totals: raked to `national_targets.csv` (RGPH 2024) and to the RGPH 2024 regional rates (Tachelhit in
-  5 regions, Tamazight in 3, Tarifit in 2), grid population as unit total.
+- Totals: each unit's 2014 population scaled to its province's 2025 grid population (province = rescale
+  group). Amazigh and Hassania shares scaled linearly (Arabic the residual) to `national_targets.csv`
+  (RGPH 2024) and to the RGPH 2024 regional rates (Tachelhit in 5 regions, Tamazight in 3, Tarifit in 2).
+  IPF was tried first and dropped: it took the 2014-2024 decrease out of the mixed city units (Marrakech
+  arrondissements 15-20% Tachelhit fell to 4-6%). Result: national shares exact; regional rates within
+  0.4 points except Tachelhit in Drâa-Tafilalet (24.4 vs 25.8) and Béni Mellal-Khénifra (11.2 vs 14.4:
+  few Tachelhit speakers there in 2014, communes capped at 100%).
+- Foreigners: UN DESA 2024 origins scaled to RGPH 2024's 148,152.
 - `relocate_rest.csv` MAR rows: they encoded the same 2024 regional rates as circles because the model had
-  no sub-national counts. The rake now meets those regional rates exactly, and the commune pattern places
+  no sub-national counts. The scaling now meets those regional rates, and the commune pattern places
   speakers inside each region, so the ten rows were removed: kept, they would pull speakers towards the circle centres
   against the commune data (relocate tops a circle up to its share; it does not know communes). The
   original rows are in git history.

@@ -5,7 +5,7 @@ national) on the GREG homeland map, plus `relocate` circles (taxonomy/overlays/r
 that moved Shilha, Central Atlas Amazigh and Riffians towards the regions where the 2024 census
 counts their speakers. Now:
 
-- Units: communes and city arrondissements (HCP RGPH 2014 "Indicateurs communaux", 1,509 rows),
+- Units: communes and city arrondissements (HCP RGPH 2014 "Indicateurs communaux", 1,538 rows),
   on OpenStreetMap commune polygons (Kontur Boundaries 2023-06-28, ODbL), matched by name inside
   each province. Communes without a polygon match are pooled per province (the province polygon
   minus the matched communes).

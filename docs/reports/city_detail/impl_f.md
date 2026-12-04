@@ -10,7 +10,7 @@ another agent and are not touched here. Owner's goal: "uncoarsify everything". N
 | PER | Tier 4 model (2025 national shares on GREG) + relocate circles | INEI 2017 P25 by district, raked to the 2025 national shares and 2025 departmental shares | 1,873 districts (Lima 43) | targets met (Quechua 16.6% vs 16.7% implied, Afro 5.85 vs 5.87, Aymara 1.96 vs 1.95) | Quechua by Lima district: corr 0.998 with the 2017 census, D 0.23 (census 0.21), Miraflores 1.3% to Pachacamac 16.6% (before: one value for all of Lima) | 44 s |
 | ECU | Tier 4 model (2022 national shares) | INEC 2010 composition by census sector, on the 2022 sectors, raked to the 2022 national shares | 52,946 sectors, rescaled per parroquia | all large groups within 1% of the previous build (mestizo −0.4, Afro +0.6, white +0.6) | Guayaquil Afro + mulato: D 0.23 across 6,276 sectors (2010 census 0.31), corr 0.96; Quito indigenous D 0.43 (0.49) | 87 s |
 | RUS | VPN-2021 by federal subject (83), GREG inside | the same census by municipality, Moscow and St Petersburg municipal district, and city district | 2,798 (Moscow 146, St Petersburg 109, 266 city districts) | before resolve within 0.4%; after resolve Russians +0.7%, minorities −1 to −10% (Komi −20%), see 3.3 | Moscow Central Asians D 0.26 (census 0.23), Caucasus peoples 0.13 (0.13); Kazan Tatars 43.5–50.1% by district (census 44.8–51.1%) | 439 s, 4.0 GB |
-| MAR | Tier 4 model + regional relocate circles | HCP 2014 languages by commune and arrondissement, raked to the 2024 national and regional rates | 1,525 (1,504 communes + 21 provincial pools) | see 3.4 | see 3.4 | see 3.4 |
+| MAR | Tier 4 model + regional relocate circles | HCP 2014 languages by commune and arrondissement, scaled to the 2024 national and regional rates | 1,525 (1,504 communes + 21 provincial pools) | targets met (Shilha 14.20, Central Atlas 7.40, Riffian 3.20); 9 of 10 regional rates within 1.4 points (Béni Mellal-Khénifra Tachelhit 11.2 vs 14.4) | Casablanca Amazigh 8.5–21.2% by arrondissement, D 0.098 (2014: 0.097); Marrakech 1.5–18.0%, D 0.149 (0.159), corr 1.00 | 27 s |
 | UKR | 2001 census by oblast | unchanged | – | – | – | – |
 
 - **New module** `pipeline/rake.py` (no existing module changed): grid population per polygon, IPF
@@ -22,7 +22,7 @@ another agent and are not touched here. Owner's goal: "uncoarsify everything". N
 - **Overlay tables edited** (rows removed, bytes otherwise unchanged): the four PER rows of
   `relocate_cities.csv` and the ten MAR rows of `relocate_rest.csv`. Reasons in 3.1 and 3.4.
 - **Builds**: only `flock /tmp/worlddots-build.lock python3 -m pipeline.world build <ISO3> --jobs 1`, one at a
-  time. Disk stayed above 3.4 GB free.
+  time. Disk stayed above 3 GB free.
 
 ## 2. Method shared by the three formerly modelled countries
 
@@ -32,7 +32,8 @@ homelands. Each now has an adapter that:
 1. takes a finer census's composition per small unit (2017 district, 2010 sector, 2014 commune);
 2. rakes (IPF) the unit × category table so the national totals equal `national_targets.csv` (the newest
    census), with each unit's 2025 grid population as its row total — which is what `build.rescale` scales
-   each unit to, so the totals survive rescaling;
+   each unit to, so the totals survive rescaling (Morocco: linear scaling of the shares instead of IPF,
+   and 2014 populations scaled per province as unit totals, see 3.4);
 3. adds regional margins where the newest census publishes them (Peru 2025 departments, Morocco 2024
    regions);
 4. handles immigrants explicitly. For adapter countries the second-generation overlay only tops up the
@@ -211,7 +212,87 @@ and Privolzhsky highest; the contrast is small in Kazan itself.
 
 ### 3.4 Morocco
 
-MOROCCO_SECTION
+**Source.** HCP, RGPH 2014 "Indicateurs communaux – Individus": for each commune and arrondissement
+(1,538 leaf rows), the share of the population using each local language (Tachelhit, Tamazight, Tarifit,
+Hassania; non-exclusive, rows above 100% scaled down). Tachelhit → `mena.shilha`, Tamazight →
+`mena.central_atlas_amazigh`, Tarifit → `mena.riffian`, Hassania → `mena.sahrawi`, the rest
+`mena.moroccan_arab`. Language stands for identity, as in the previous national targets (caveat in NOTES).
+
+**Polygons.** OSM communes and arrondissements from Kontur Boundaries (HDX, 2023-06-28, ODbL), level 9;
+provinces at level 5. Provinces matched by name (74 of 75), communes by name inside their province
+(1,504 of 1,538). The 34 unmatched communes are pooled per province (the province polygon minus the
+matched communes, 21 pools): 1,525 units. Each province is a `rescale_group` (D-014), so the 2014
+pattern inside a province is kept and only the province total follows the grid (rescale ratio p5–p95
+0.999–1.001).
+
+**Totals.** OSM arrondissement polygons do not follow HCP's (Marrakech-Médina holds 120k people in
+2014 but 16k grid people inside its OSM polygon), so the unit totals are the 2014 populations scaled to
+the province's 2025 grid population, not the grid inside each polygon. Each Amazigh variety's (and
+Hassania's) commune shares are then scaled **linearly**, Arabic being the residual:
+
+- inside the regions where RGPH 2024 publishes a rate (Tachelhit: Souss-Massa 63.2%, Guelmim-Oued Noun
+  48.1%, Drâa-Tafilalet 25.8%, Marrakech-Safi 24.5%, Béni Mellal-Khénifra 14.4%; Tamazight:
+  Drâa-Tafilalet 46.2%, Béni Mellal-Khénifra 27.4%, Fès-Meknès 10.3%; Tarifit: Oriental 31.1%,
+  Tanger-Tétouan-Al Hoceima 7.8%), one factor per region meets that rate;
+- one factor for the rest of the country meets the national share in `national_targets.csv`; a unit's
+  shares are capped at 100%, and what the cap removes is given to the rest of the country.
+
+A first version used IPF (`rake_margins`) with the regional rates as margins. IPF keeps odds ratios, so the
+decrease from 2014 to 2024 in Marrakech-Safi was taken almost entirely out of the mixed city units:
+Marrakech's arrondissements fell from 15–20% Tachelhit to 4–6% while rural Haouz communes stayed near
+95%. Linear scaling keeps the 2014 ratios between communes.
+
+Foreigners: RGPH 2024 counts 148,152 (0.4%); the UN DESA 2024 origins (92k) are scaled to that total and
+spread like the population (`place_chunks`). The southern provinces mapped as Western Sahara (ESH) have no
+cells in Morocco's grid and get no counts (unchanged).
+
+**Results** (build 27 s, 382,543 dots, 0 errors). National totals equal the targets: Moroccan Arab 74.40%,
+Shilha 14.20, Central Atlas 7.40, Riffian 3.20, Sahrawi 0.40 (all within 0.1% of the previous build,
+which already followed `national_targets.csv`). Regional rates, map vs RGPH 2024:
+
+| Group | Region | Map | 2024 |
+|---|---|---|---|
+| Shilha | Souss-Massa | 62.9 | 63.2 |
+| Shilha | Guelmim-Oued Noun | 47.8 | 48.1 |
+| Shilha | Drâa-Tafilalet | 24.4 | 25.8 |
+| Shilha | Marrakech-Safi | 24.4 | 24.5 |
+| Shilha | Béni Mellal-Khénifra | **11.2** | 14.4 |
+| Central Atlas | Drâa-Tafilalet | 46.0 | 46.2 |
+| Central Atlas | Béni Mellal-Khénifra | 27.1 | 27.4 |
+| Central Atlas | Fès-Meknès | 10.3 | 10.3 |
+| Riffian | Oriental | 30.7 | 31.1 |
+| Riffian | Tanger-Tétouan-Al Hoceima | 7.8 | 7.8 |
+
+Béni Mellal-Khénifra misses its Tachelhit rate because 2014 counted few Tachelhit speakers there (the
+2024 figure probably reflects a change in how Azilal's speakers named their variety); the communes that
+have them reach the 100% cap, and the shortfall goes to the rest of the country.
+
+**Within-city check** (Amazigh = the three varieties; D = dissimilarity index Amazigh vs the rest across
+the city's units; "2014" = the census by the same units):
+
+| City | Units | Amazigh map | 2014 | Range map | Range 2014 | corr | D map | D 2014 |
+|---|---|---|---|---|---|---|---|---|
+| Casablanca | 16 arrondissements | 11.9% | 11.1% | 8.5–21.2 | 7.9–19.7 | 1.00 | 0.098 | 0.097 |
+| Marrakech (+ inner communes) | 19 | 14.0% | 17.4% | 1.5–18.0 | 1.7–22.3 | 1.00 | 0.149 | 0.159 |
+| Agadir (Agadir-Ida-Outanane) | 13 | 61.3% | 65.6% | 52.0–93.1 | 55.5–99.8 | 1.00 | 0.274 | 0.313 |
+| Rabat | 5 | 12.9% | 11.8% | 4.4–15.4 | 4.1–14.1 | 1.00 | 0.062 | 0.062 |
+| Tanger (Tanger-Assilah) | 12 | 6.6% | 8.9% | 0.5–7.5 | 0.5–10.4 | 0.99 | 0.077 | 0.049 |
+
+Casablanca: Sidi Othmane and Moulay Rachid lowest (8.5–8.7%), Al-Fida 15.8% and Mechouar 21.2% highest,
+as in 2014. Marrakech: Gueliz 12.7%, Médina 9.7%, Sidi Youssef Ben Ali 16.2%; the city's level is
+lower than in 2014 because Marrakech-Safi's 2024 rate (24.5%) is below what 2014 gives the region, and
+linear scaling lowers every unit of the region by the same factor. Before, every city had the single
+mix of the GREG homeland polygon under it, moved only by the regional circles.
+
+**`relocate_rest.csv` Moroccan rows (10, removed).** They were the Tier 4 model's only sub-national
+information: circles over Souss-Massa, Guelmim-Oued Noun, Drâa-Tafilalet, Marrakech-Safi, Béni
+Mellal-Khénifra, Fès-Meknès, Oriental and Tanger-Tétouan-Al Hoceima asking for the same RGPH 2024 regional
+rates. The adapter now meets those rates through the scaling above, and the commune data place the
+speakers inside each region. Relocate is self-limiting (it moves only `wants − have_in`), so with the
+rates already met the rows would mostly do nothing; where a circle does not coincide with the region
+(circles are round, regions are not; Béni Mellal-Khénifra is short) they would pull speakers from all
+over the country towards the circle centre, against the commune pattern. Hence removed; the original rows
+are in git history.
 
 ### 3.5 Ukraine: not done
 
