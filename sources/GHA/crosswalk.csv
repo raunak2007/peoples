@@ -40,3 +40,924 @@ source_code,source_label,group_id,share,basis,confidence,note
 8,mande,waf.dyula,0.25,self_id,low,split of Mande (Wangara/Dyula); by homeland
 8,mande,waf.other_mande,0.2,self_id,low,split of Mande; within: Upper East Region|Bono Region|Ashanti Region|Greater Accra Region
 96,other,unk.other_unspecified,1,residual,low,
+99,Ghanaian by naturalisation (ethnicity not asked),unk.unspecified,1.0,residual,low,no ethnicity question; resolved to the district's composition (D-033)
+F|CIV,Cote d'Ivoire,waf.akan.baoule,0.16981614,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.senufo,0.15514953,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.mossi,0.0828401,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.malinke,0.06797541,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.dan,0.04620797,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.akan.anyi,0.04411849,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.krahn,0.03154949,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.dyula,0.03123238,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.other_mande,0.03092338,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.guro,0.02652688,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.bete,0.0259017,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.lobi,0.02484001,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.fula,0.02440399,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.attie,0.02347576,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.koyaka,0.02308546,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.other_kwa,0.0218936,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.kulango,0.01978804,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.bambara,0.01481585,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.gurma,0.01260818,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.akan.other,0.01000778,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.dida,0.00988862,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.akan.bono,0.00914324,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.abbey,0.00771171,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.gurunsi,0.00757038,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.bissa,0.00719442,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.adioukrou,0.00690786,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.hausa,0.00626581,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.bwa,0.00567587,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.samo,0.00561623,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.dagaba,0.00537827,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.marka,0.00510539,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.ebrie,0.00410167,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.other_gur,0.00385842,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.songhai_people,0.00384266,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.kru,0.00376891,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.kurumba,0.0033418,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,mena.tuareg,0.0032501,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.bobo,0.00305154,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.ewe,0.00294361,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.soninke,0.00292814,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,waf.dogon,0.00276674,citizenship,medium,origin_mix(CIV)
+F|CIV,Cote d'Ivoire,mena.lebanese.unspecified,0.00252847,citizenship,medium,origin_mix(CIV)
+F|NGA,Nigeria,waf.hausa,0.26952916,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.yoruba,0.18924658,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.igbo,0.15923803,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.fula,0.06196603,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ibibio,0.02913771,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.tiv,0.02646568,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,nsa.kanuri,0.02406887,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.igala,0.01692693,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.nupe,0.01586136,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ijaw,0.01581778,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.urhobo,0.01457903,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ekoi,0.0127794,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.idoma,0.01114061,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ebira,0.00966078,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.annang,0.00938947,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ogoni,0.00937902,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.gbagyi,0.00860449,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.bura,0.00834301,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.esan,0.00755596,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.other_chadic,0.00754494,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.other_middle_belt,0.00745902,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.afemai,0.0073463,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.edo,0.00713885,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.efik,0.00564507,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.other_lower_niger,0.00491054,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ikwerre,0.00489151,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.isoko,0.0046217,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.karekare,0.00442491,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.berom,0.00423833,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.marghi,0.00418429,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ngas,0.0040575,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.other_adamawa_ubangi,0.00369196,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.eggon,0.00368154,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.ukwuani,0.00321526,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.higi,0.00307056,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.chamba,0.00281469,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.mandara,0.00266917,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.jukun,0.00266485,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.mumuye,0.00256652,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.lelna,0.00250972,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.tarok,0.00246536,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.oron,0.00230439,citizenship,medium,origin_mix(NGA)
+F|NGA,Nigeria,waf.igede,0.00219312,citizenship,medium,origin_mix(NGA)
+F|TGO,Togo,waf.ewe,0.22257924,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.kabye,0.13865852,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.ouatchi,0.09614596,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.moba,0.09194589,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.tem,0.05735948,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.mina,0.0450883,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.adja,0.03948383,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.ghana_togo_mountain,0.03846478,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.lamba,0.0372509,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.nawdm,0.03663555,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.ana_ife,0.03166164,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.gurma,0.02939869,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.konkomba,0.02303896,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.bassar,0.01865268,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.akan.other,0.01765844,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.fon,0.01289993,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.tchamba,0.01263563,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.ngamgam,0.01162465,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.hausa,0.00983508,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.yoruba,0.00688657,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.betammaribe,0.00662928,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.mossi,0.00553817,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.other_gur,0.00448391,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.fula,0.00322004,citizenship,medium,origin_mix(TGO)
+F|TGO,Togo,waf.zarma,0.00222388,citizenship,medium,origin_mix(TGO)
+F|LBR,Liberia,waf.kpelle,0.2311975,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.bassa,0.12454141,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.grebo,0.09458737,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.dan,0.07626646,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.mano,0.07019487,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.kru,0.06933055,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.loma,0.05480391,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.krahn,0.05227923,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.vai,0.04923891,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.kissi,0.04626888,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.gola,0.03704034,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.malinke,0.03246594,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.gbandi,0.02452336,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.mende,0.01749779,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.sapo,0.01309359,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.belle,0.00370704,citizenship,medium,origin_mix(LBR)
+F|LBR,Liberia,waf.dey,0.00296285,citizenship,medium,origin_mix(LBR)
+F|BFA,Burkina Faso,waf.mossi,0.5112735,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.fula,0.08280963,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.gurma,0.07654315,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.gurunsi,0.04634153,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.bissa,0.04329536,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.samo,0.03398146,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.bwa,0.03103637,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.marka,0.0271648,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.senufo,0.02300977,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.dagaba,0.02071536,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.kurumba,0.02036947,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.bobo,0.01743423,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.lobi,0.0155976,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.other_mande,0.01375299,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.other_gur,0.01359725,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.dyula,0.00713138,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.songhai_people,0.006835,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,waf.dogon,0.00681037,citizenship,medium,origin_mix(BFA)
+F|BFA,Burkina Faso,mena.tuareg,0.00230078,citizenship,medium,origin_mix(BFA)
+F|SLE,Sierra Leone,waf.mende,0.32054629,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.temne,0.31548806,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.limba,0.08439808,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.kono,0.05128772,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.kuranko,0.04420852,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.fula,0.04063119,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.susu,0.03032562,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.kissi,0.02576821,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.malinke,0.02504226,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.loko,0.023109,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.sherbro,0.01909005,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,afd.krio,0.01306161,citizenship,medium,origin_mix(SLE)
+F|SLE,Sierra Leone,waf.jalonke,0.00704339,citizenship,medium,origin_mix(SLE)
+F|GMB,Gambia,waf.mandinka,0.32618917,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.fula,0.22920194,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.wolof,0.14543034,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.jola,0.12475575,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.soninke,0.07661068,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.serer,0.04344025,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.bambara,0.016278,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.manjak,0.01309683,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.toucouleur,0.00856347,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.malinke,0.00666047,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.susu,0.00404386,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,afd.krio,0.00370731,citizenship,medium,origin_mix(GMB)
+F|GMB,Gambia,waf.balanta,0.00202193,citizenship,medium,origin_mix(GMB)
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.fon,0.15760827,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.hausa,0.11702497,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.fula,0.08556712,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.yoruba,0.06457626,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.bariba,0.06078671,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.adja,0.05366868,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.bambara,0.05203465,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.gun,0.03945594,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.zarma,0.03481966,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,mena.tuareg,0.03219249,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.dendi,0.02720557,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.betammaribe,0.02719414,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.aizo,0.02625561,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.mahi,0.02625561,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.other_kwa,0.02384372,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.yom_lokpa,0.02141258,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.songhai_people,0.01855965,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.malinke,0.0177204,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,nsa.kanuri,0.01470855,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.soninke,0.01428882,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.busa,0.01138672,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.senufo,0.01025218,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.minyanka,0.01009699,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.other_gur,0.00954267,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.dogon,0.00860146,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.bozo,0.00757828,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.mina,0.00732905,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.marka,0.00476546,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.bwa,0.00208863,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,mena.bidhan,0.0019954,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.khassonke,0.00185369,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.gurma,0.0017971,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.wolof,0.0010715,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,nsa.toubou,0.00106541,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,mena.chadian_arab,0.00103262,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.bobo,0.00089482,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.susu,0.00085757,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.mossi,0.00079953,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.serer,0.00036042,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.toucouleur,0.00033239,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.kpelle,0.00022432,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.kissi,0.00018902,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.mandinka,0.00013258,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.jola,9.758e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.loma,8.119e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.jalonke,6.707e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.other_mande,5.026e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.mano,5.025e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.baga,5.016e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.other_atlantic,5.016e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.kono,3.363e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.tenda,2.615e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.manjak,2.603e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.nalu,1.67e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.balanta,1.317e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|ECOWAS_OTHER,Other ECOWAS Countries,waf.mancanha,1.044e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (BEN 22051, NER 7760, MLI 6592, GIN 178, SEN 95)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.banyarwanda,0.55813841,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.egyptian.unspecified,0.05175186,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bamileke,0.03206968,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.sudanese_arab,0.02605684,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.oromo_people,0.01688323,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.fula,0.01529841,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.beti,0.01369212,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.algerian_arab,0.01252832,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.amhara,0.0103568,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.sara,0.00697977,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.tupuri,0.00670639,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.basaa,0.00667385,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.haratin,0.00663663,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.other_chadic,0.00635079,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ngemba,0.00620295,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_northwest,0.00604908,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bamum,0.00568179,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_grassfields,0.00560503,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.banyoro,0.0054912,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.barundi,0.005039,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.bidhan,0.00487664,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.chadian_arab,0.00444235,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.masa,0.00440491,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kongo,0.00406313,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.somali,0.00387494,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luba_kasai,0.00379752,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kikuyu,0.00359165,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.giziga,0.00330806,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.egyptian.copt,0.00309148,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nso,0.00307367,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.hausa,0.00305549,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bulu,0.00305158,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mafa,0.00301908,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mundang,0.00293784,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.wimbum,0.00287757,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.gbaya,0.00286557,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.tigrayan,0.00271393,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mongo,0.00249821,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.nuba,0.00249,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.kabyle,0.00243855,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.luo,0.00230729,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.maka,0.00225662,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.higi,0.00222183,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.musgum,0.00220084,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.meta,0.00219603,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.fali,0.00209684,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.kotoko,0.00209002,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.guidar,0.00208084,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kamba,0.00205678,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nande,0.00195857,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kanuri,0.00193707,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.sidama,0.00190778,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mbum,0.00183077,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.beja,0.00178188,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.toucouleur,0.00177984,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.sukuma,0.00175734,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.unspecified,0.00173378,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luba_katanga,0.00172596,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mbo,0.00165218,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.yaka,0.00149685,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.maba,0.00144556,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.other_adamawa_ubangi,0.00139232,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.lulua,0.00138095,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.amazigh_unspecified,0.00136399,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.duala,0.00129242,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.toubou,0.00127625,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.soninke,0.00127447,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.masalit,0.00126909,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.daba,0.00125893,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.dii,0.00119611,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.gusii,0.00118872,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.fur,0.00117633,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.oroko,0.00117279,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.songye,0.0011507,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.ngbaka,0.0011391,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ngombe,0.00113735,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.shi,0.0011339,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.zande,0.00111614,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bakweri,0.00109953,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mofu,0.00109448,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kako,0.00109314,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_kongo_mbundu,0.00102106,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mandara,0.00099901,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kanembu,0.00097693,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.chaoui,0.00097492,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.pende,0.00095292,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.tetela,0.00088795,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.nubian,0.00088089,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.meru,0.00086912,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.wolaita,0.0008618,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.gurage,0.00085119,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.kipsigis,0.00083993,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.yambassa,0.00082969,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bakossi,0.00082902,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mbala,0.00081672,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.lega,0.00081581,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.tikar,0.00081014,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.zaghawa,0.00077703,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.maasai,0.00073349,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.fang,0.00070179,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.bilala,0.00069333,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.unspecified,0.00068447,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.yansi,0.00068057,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.gedeo,0.0006749,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kom,0.00066478,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.marba,0.00066253,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.afar,0.00065305,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.yamba,0.0006496,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.gamo,0.00064658,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.hadiya,0.00063345,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_great_lakes,0.00062676,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.tama,0.00062173,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ha,0.00061538,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.vute,0.0005904,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_luba_lunda,0.00057504,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.ngbandi,0.00054707,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.sakata,0.00054475,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.mangbetu,0.0005341,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.lendu,0.00053092,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.kafficho,0.00052679,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.bukusu,0.00052267,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mambila,0.00052147,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.wolof,0.00051687,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.daju,0.00051675,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bafia,0.00051253,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.other_sudanic_other,0.00050262,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.silte,0.00049699,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kumu,0.00048897,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bembe_kivu,0.00048596,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.banyang,0.0004842,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.teke,0.00047617,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.egyptian.bedouin,0.00047591,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kuba,0.00046046,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.hemba,0.0004603,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bemba,0.00045905,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.budja,0.00045495,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mbandja,0.00045489,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.tuki,0.00044708,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.alur,0.00044462,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mijikenda.giriama,0.00044419,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.lugbara,0.00044237,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.nancere,0.00042649,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mungaka,0.00042057,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.nandi,0.00041317,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mbun,0.00040828,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.suku,0.00040811,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.hunde,0.00040799,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.dawro,0.00040592,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.mada_cmr,0.00039852,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.chaga,0.00039043,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.hadjerai,0.00036471,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.turkana,0.00035625,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.hema,0.00035569,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kanyok,0.00034545,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.tabwa,0.00034444,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.pokot,0.00034337,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.tuareg,0.00034208,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.awi,0.00032723,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kusu,0.00032619,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.buduma,0.00032454,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.bambara,0.00032227,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.bench,0.00031598,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_congo_basin,0.00031473,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.makonde,0.00030872,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nyakyusa,0.00030708,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.kambaata,0.00030568,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.nuer,0.00030393,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nyamwezi,0.00029076,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.hehe,0.00028377,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kuria,0.00028264,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.berti,0.00028005,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.haya,0.0002734,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.gogo,0.00027261,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.iraqw,0.00026809,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.boa,0.00026719,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.budu,0.00026701,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.zigua,0.00026497,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luguru,0.00024961,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.zime,0.00024626,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mijikenda.duruma,0.00024474,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.lokele,0.00024461,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.havu,0.00024414,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.fuliiru,0.00024298,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.konso,0.00024241,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.bagirmi,0.00023423,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.fipa,0.00023007,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.lunda,0.00023006,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.shambaa,0.00022997,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.sanga,0.00022965,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bangala,0.00022748,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.mesmedje,0.00022622,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.zaramo,0.00022595,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.songhai_people,0.0002259,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mijikenda.digo,0.00022372,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.dinka,0.00022277,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.logo,0.00022246,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.ari,0.00021577,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.gofa,0.00021431,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.sumbwa,0.00020989,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.shirazi,0.00020313,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.jita,0.00019705,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.zinza,0.0001952,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.makhuwa,0.00019098,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.teso,0.00018083,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.embu,0.00017843,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.berta,0.00017614,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ngoni,0.00017579,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.yao,0.00017281,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nyaturu,0.00017113,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.banda,0.00016436,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.iramba,0.00016274,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.tembo,0.00016271,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.alaba,0.00015379,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.taita,0.0001518,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.gumuz,0.00015012,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.xamir,0.00014899,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.bena,0.00014882,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.maragoli,0.00014743,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.shilluk,0.00014593,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ndengereko,0.00014522,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.pare,0.00014513,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.samburu,0.00014408,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kaguru,0.0001435,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.rangi,0.00014172,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.meen,0.00014001,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.yakoma,0.00013833,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.pogoro,0.00013506,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.mamvu,0.00013348,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.ngiti,0.00013271,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.sabaot,0.00013088,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.borana,0.00012021,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ndali,0.00011717,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.sahrawi,0.00011654,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.keiyo,0.00011083,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.rashaida,0.00011023,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.ingessana,0.00010503,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.ethiopian_unspecified,0.00010168,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.chokwe,0.00010098,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.nyala,9.995e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.koore,9.898e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.tharaka,9.696e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mijikenda.chonyi,8.757e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.tugen,8.704e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mbeere,8.607e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.kera,8.525e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_east_central,8.423e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mwera,8.385e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.other_northeast_coast,8.284e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.sagara,7.953e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.tigrinya,7.836e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.other_central_sudanic,7.513e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.mozabite,7.327e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.south_sudanese_unspecified,7.285e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kenyan_unspecified,7.272e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ngindo,7.259e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nyiha,7.214e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kimbu,6.967e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.sangu,6.967e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.nyole,6.808e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.suba,6.671e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.datooga,6.396e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.safwa,6.365e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.gabra,6.107e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.kabras,6.027e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.ndendeule,5.96e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kerewe,5.664e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.bozo,5.65e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.mijikenda.rabai,5.541e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.kalenjin.marakwet,5.288e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.nyambo,5.075e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.pokomo,4.843e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.moroccan_arab,4.743e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.luhya.isukha,4.48e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.matengo,4.336e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.rendille,4.165e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",waf.malinke,3.731e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kinga,3.651e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.kwere,3.377e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.manyema,3.171e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",horn.gorowa,3.152e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",mena.omani,3.136e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",bnt.rwa,2.749e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",nsa.arusha,2.477e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AFRICA_OTHER,"Africa, other than ECOWAS",ksf.sandawe,2.289e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (RWA 488, CMR 147, EGY 48, COD 37, ETH 37, SDN 30, KEN 17, TCD 17)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.english,0.14326592,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.german_people,0.10923897,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.irish,0.10241119,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",afd.african_american,0.07897433,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.mestizo_mex,0.06613785,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.french_people,0.05169467,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.italian_people,0.0460712,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.scottish,0.04239054,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eas.han.unspecified,0.02405578,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eeu.polish,0.0216796,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.white_mex,0.01878263,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mena.ashkenazi,0.01543955,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",aun.tagalog,0.01359189,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",edn.quebecois,0.01350642,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.dutch_people,0.01219072,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",edn.french_canadian,0.01187102,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",sas.punjabi,0.01033906,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.puerto_rican,0.00938371,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eeu.ukrainian,0.00928527,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.norwegian,0.00919733,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.european_unspecified,0.00889526,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.latino_unspecified,0.0079449,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.white_native_american,0.00792002,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.swedish,0.00775638,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.white_black,0.00759035,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eeu.russian,0.00744384,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",msea.viet,0.00662224,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.portuguese,0.0060462,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.british_unspecified,0.00578705,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.pardo_bra,0.00570611,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",ind.first_nations_unspecified,0.00540276,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.welsh,0.00537972,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eas.korean_people,0.00491672,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.metis,0.00474635,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.mestizo_slv,0.0045276,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.spanish,0.00449088,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",afd.haitian,0.00429408,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",afd.jamaican,0.00422971,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",sas.hindi,0.00400481,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.mulato_cub,0.00392218,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.greek_people,0.00379254,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.white_east_asian,0.00378201,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eeu.hungarian_people,0.0036191,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",edn.branco_bra,0.00350411,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.ladino_gtm,0.00315612,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.white_southeast_asian,0.00300903,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.ulster_scots,0.00286229,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",afd.black_canadian,0.00284217,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",edn.white_pri,0.00276816,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.danish,0.0026635,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.white_hispanic_us,0.00252861,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",edn.acadian,0.00238384,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.mestizo_col,0.00231399,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.mestizo_dom,0.00218282,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.three_or_more,0.00206856,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eas.japanese,0.00203835,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eeu.czech,0.00203576,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",sas.gujarati,0.00198787,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.mestizo_hnd,0.00196524,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.scandinavian,0.00189366,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",ind.american_indian_unspecified,0.00181639,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",dsa.telugu,0.00163545,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.moreno_dom,0.00155812,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",ind.cree,0.00152205,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eas.han.cantonese,0.00145126,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mena.lebanese.unspecified,0.00139387,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",afd.afro_brazilian,0.00131428,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",dsa.tamil,0.00114969,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",eeu.romanian,0.00101834,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mix.white_mena,0.00101791,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",iac.persian_people,0.00099485,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.mennonite,0.00081777,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.belgian,0.00081443,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",nwe.austrian,0.00075666,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mena.egyptian.unspecified,0.00073714,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",sas.bengali,0.00069721,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",mena.syrian,0.00067556,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",seu.venetian,6.837e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|AMERICAS,"America (North, South/Caribbean)",ind.bra_unspecified,2.811e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (USA 800, CAN 361, BRA 15)"
+F|ASIA,Asia,sas.hindi,0.10201734,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.shia,0.0993334,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.sunni,0.09653905,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.syrian,0.07688125,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.maronite,0.05003666,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.palestinian,0.03650053,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.bengali,0.03122022,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.marathi,0.02648067,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.telugu,0.02418582,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.greek_orthodox,0.02405215,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.japanese,0.02244496,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.tamil,0.02047274,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.punjabi,0.0202065,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.druze,0.01873358,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.urdu,0.01722867,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.bhojpuri,0.01663793,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.gujarati,0.01641867,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_southwestern,0.01616861,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_central_plains,0.01512798,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.kannadiga,0.01368641,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.greek_catholic,0.01270375,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.malayali,0.01041629,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.rajasthani,0.00947142,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.unspecified,0.00874655,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.odia,0.00874505,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.syrian_alawite,0.00791943,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_jilu,0.00752384,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.kurd,0.006666,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.armenian_people,0.00663108,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.ashkenazi,0.00650364,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.bhil,0.00568385,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.sinhalese,0.00566057,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_jianghuai,0.00558526,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_northeastern,0.00555854,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.other,0.00545524,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.wu,0.00513742,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.pashtun,0.00500384,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.maithili,0.00494464,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.assamese,0.00493212,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.gond,0.00470554,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.jin,0.0045911,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.sephardi,0.00431265,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.cantonese,0.00421374,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.chhattisgarhi,0.00420074,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.magahi,0.00418837,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.sindhi,0.00407289,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.gan,0.00345807,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.haryanvi,0.00334978,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.saraiki,0.0032937,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.tagalog,0.00305845,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.other_christian,0.00274107,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.khortha,0.00265076,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.mizrahi,0.00262087,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.santal,0.00258528,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.marwari,0.00247515,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.xiang,0.00246687,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.hakka,0.00242235,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_jiaoliao,0.00200225,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.lebanese.alawite,0.00190212,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.kashmiri,0.00182753,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.malvi,0.00177921,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.bundeli,0.00172409,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,horn.oromo_people,0.00171699,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.bisaya,0.00166193,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.lambadi,0.00160104,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_beijing,0.00154679,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.himachali,0.00146665,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.oraon,0.00141342,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,msea.zhuang,0.00138297,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.awadhi,0.00135594,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.mina,0.00129317,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.mandarin_lanyin,0.00126377,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.nagpuri,0.00119303,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.sudanese_arab,0.00115652,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.dogri,0.00112907,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.hokkien,0.00112887,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.tulu,0.0010993,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.mewari,0.00104459,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.teochew,0.00099187,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.egyptian.unspecified,0.00097141,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.munda_people,0.00093401,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.ilocano,0.00093326,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.cebuano,0.00092334,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,horn.amhara,0.00092331,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.hiligaynon,0.00091566,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.sri_lankan_tamil,0.00091298,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.surjapuri,0.00090344,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.baloch,0.00089078,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.bagheli,0.00088366,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.shanghainese,0.00087346,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.nepali,0.00085955,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,tms.uyghur,0.00083602,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.hui,0.00080454,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.sri_lankan_moor,0.00079063,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,msea.hmong,0.00078157,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.bikol,0.00075548,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,tms.manchu,0.00073004,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.bedouin_israel,0.00070945,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,tbu.yi,0.00069441,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,tbu.tujia,0.00067464,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.hindko,0.00065614,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eeu.ukrainian,0.00062298,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.foochow,0.00055254,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eeu.russian,0.00052422,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,tbu.tibetan,0.00050185,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,tms.mongol.unspecified,0.00044419,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.waray,0.00043724,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.pinghua,0.00040975,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.hainanese,0.00039638,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.pahari_pothwari,0.00038377,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.kapampangan,0.00034245,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.beta_israel,0.00033281,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.unspecified,0.00031162,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.brahui,0.00030136,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.ryukyuan,0.00028121,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,msea.bouyei,0.00025346,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,msea.dong,0.00024688,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.assyrian,0.00023893,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,msea.yao,0.00023373,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.maguindanao,0.00021677,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.pangasinan,0.00021543,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,dsa.malaiyaha_tamil,0.00020909,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.syrian_christian,0.00020722,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.boholano,0.00019969,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.han.huizhou,0.00019912,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.maranao,0.00019295,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.tausug,0.00017395,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.iraqi_arab,0.00013439,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.syrian_ismaili,0.00012543,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.mewati,0.00012386,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.kohistani,0.00011895,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eeu.belarusian,0.00010717,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.manobo,0.00010703,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.gujjar,0.00010469,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.bene_israel,9.707e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.circassian,9.558e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,msea.viet,9.53e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.subanen,8.75e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.capiznon,8.42e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.masbateno,7.999e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.sama_bajau,7.719e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eas.korean_people,7.204e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,iac.syrian_turkmen,7.159e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.karay_a,6.587e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.surigaonon,6.269e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,sas.shina,6.131e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.kankanaey,5.749e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.zamboangueno,5.748e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.blaan,5.659e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.mandaya,5.642e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.higaonon,4.999e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.ibanag,4.994e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,mena.moroccan_arab,4.525e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,eeu.moldovan,4.117e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.cuyonon,3.677e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.iranun,3.61e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.itawes,3.362e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.aeta,3.36e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.ifugao,3.243e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.yakan,3.053e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.mangyan,2.543e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.romblomanon,2.407e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|ASIA,Asia,aun.kalinga,2.373e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (LBN 1290, IND 1116, CHN 297, PAK 85, JPN 70, SYR 65, ISR 57, PHL 34)"
+F|EUROPE,Europe,nwe.english,0.39987497,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.italian_people,0.09827233,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.french_people,0.08045897,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.dutch_people,0.06053287,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.scottish,0.04279978,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.swiss_german,0.03238046,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.polish,0.03085746,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.welsh,0.0260387,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.russian,0.02484603,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.white_nir,0.01766545,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.punjabi,0.01219229,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.pahari_pothwari,0.01053224,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.romand,0.01009979,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.romanian,0.00809744,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,afd.afro_caribbean,0.00741905,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.gujarati,0.00730915,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eas.han.unspecified,0.00679354,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.sylheti,0.00629143,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.british_unspecified,0.00581481,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.irish,0.00551727,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.portuguese,0.00534434,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,horn.somali,0.00512559,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.ukrainian,0.00512024,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.white_black_caribbean_gbr,0.00500446,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.german_people,0.004365,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.moroccan_arab,0.00430101,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.turkish,0.00342206,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.albanian_people,0.00300331,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.iraqi_arab,0.00272947,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.ashkenazi,0.00265324,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.venetian,0.00258308,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.white_black_african_gbr,0.00256485,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.algerian_arab,0.00254604,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,dsa.malayali,0.00251836,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,dsa.tamil,0.00241829,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.hindi,0.00215314,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.mixed_gbr,0.00208499,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.breton,0.00205231,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.swiss_italian,0.00190866,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.white_south_asian,0.00187704,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.bulgarian,0.00183622,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.bengali,0.00183359,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.urdu,0.00180038,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.white_east_asian,0.00166506,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.tunisian_arab,0.001516,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.lithuanian,0.0015069,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.indo,0.00149185,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,waf.hausa,0.00147916,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.spanish,0.00147368,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.pashtun,0.00138963,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.frisian,0.00130993,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.sardinian,0.00128844,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.syrian,0.00117727,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.tatar.unspecified,0.0010596,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.unspecified,0.00104427,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.riffian,0.00095701,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.serb,0.00090356,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.alsatian,0.00086206,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.armenian_people,0.00086174,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.kurd,0.00082394,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.shilha,0.00071429,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,sas.indo_caribbean,0.0006796,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.south_tyrolean,0.00058126,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.macedonian,0.00054208,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.slavic_unspecified,0.00049616,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.kabyle,0.00049282,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.sephardi,0.00048008,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.savoyard,0.00046811,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,afd.curacaoan,0.00045432,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.egyptian.unspecified,0.00043386,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,msea.viet,0.00041549,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.austrian,0.00039948,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,afd.maroon_unspecified,0.00039552,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.chechen,0.00037367,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.flemish,0.00035325,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.croat,0.00035161,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.bashkir,0.00034385,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,aun.javanese,0.00033612,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.hungarian_people,0.00033114,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.bosniak,0.00032107,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,aun.ambonese,0.0003144,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.amazigh_unspecified,0.000306,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,dsa.sri_lankan_tamil,0.00030336,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,afd.surinamese_creole,0.00029827,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.friulian,0.00029612,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.corsican,0.00026958,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.silesian,0.00026781,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,waf.fula,0.0002538,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.mixed_sur,0.00025225,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.chuvash,0.0002433,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mix.pardo_bra,0.00023569,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.basque_people,0.00022107,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.avar,0.00022024,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,mena.central_atlas_amazigh,0.00021827,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.uzbek,0.00021265,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.romansh,0.00021091,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,nwe.walloon,0.00020802,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,horn.tigrinya,0.00020757,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.persian_people,0.00018223,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.slovak,0.00018155,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,seu.greek_people,0.00017654,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.tajik,0.00017484,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,edn.branco_bra,0.00015688,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.kazakh,0.00014271,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.dargin,0.00013921,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.kumyk,0.00012637,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.ingush,0.00012173,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.azerbaijani,0.00012102,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.kabardian,0.00011427,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.lezgin,0.00011134,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,iac.ossetian,0.00010665,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.sakha,0.00010543,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.buryat,0.00010484,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.kyrgyz,9.787e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.mari,9.4e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.udmurt,9.247e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.mordvin.unspecified,9.156e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.kashubian,7.553e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,tms.tuvan,6.827e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|EUROPE,Europe,eeu.belarusian,6.18e-05,citizenship,low,"origin mixes weighted by UN DESA 2024 migrant stock in Ghana (GBR 1782, ITA 302, FRA 284, NLD 238, CHE 189, RUS 85, POL 58)"
+F|OCEANIA,Oceania,nwe.english,0.38991636,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.irish,0.11032363,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.scottish,0.1001029,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,seu.italian_people,0.04945218,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eas.han.unspecified,0.04916334,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.german_people,0.046984,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,pma.aboriginal,0.03577579,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,seu.greek_people,0.01832587,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.dutch_people,0.01721287,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,sas.punjabi,0.01207193,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,msea.viet,0.01204393,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,sas.hindi,0.00929397,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,mena.lebanese.unspecified,0.00869731,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.polish,0.00867728,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,sas.nepali,0.00863208,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,seu.maltese,0.0085561,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.croat,0.0067984,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.welsh,0.00670517,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.french_people,0.00597994,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,aun.maori,0.00536091,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,seu.spanish,0.00518378,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.macedonian,0.00483872,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,sas.gujarati,0.00473724,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,dsa.malayali,0.00463649,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eas.korean_people,0.0046264,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,aun.tagalog,0.00457929,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,dsa.tamil,0.00435217,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,mena.ashkenazi,0.00430241,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eas.han.cantonese,0.004113,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.serb,0.00390646,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,sas.sinhalese,0.00390281,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.russian,0.00366906,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,dsa.telugu,0.00352711,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,seu.portuguese,0.00343334,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,aun.samoan,0.00320319,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.hungarian_people,0.00296654,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,msea.thai,0.00296526,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,iac.turkish,0.00291268,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,sas.bengali,0.00281449,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,nwe.danish,0.00276176,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,edn.afrikaner,0.00265872,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,aun.bisaya,0.00254246,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eas.japanese,0.00249133,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,mena.iraqi_arab,0.00243129,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|OCEANIA,Oceania,eeu.ukrainian,0.00237004,citizenship,low,origin mixes weighted by UN DESA 2024 migrant stock in Ghana (AUS 41)
+F|STATELESS,Stateless,unk.foreign_unspecified,1.0,citizenship,low,rule 7

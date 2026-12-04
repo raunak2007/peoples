@@ -17,6 +17,8 @@ sha256:
   statbank_FOLK1C_tableinfo.json: 122e535a8edab4ac98f5f795db9a37e50dad9b032979122e1fe95e3077b4681e
   city/kk_KKBEF3_roder_statsb_2025K1.csv: 764190b4c83cff6906e4d03fa6b48963806e8374aaef94072997462ccf9fc0ec
   city/kk_roder.geojson: 40d38c7250d2bfc2020fbd4933e885246ae33f0773d5827affdf1b7eec242bf8
+  city/statbank_KMSTA001_2026.csv: 79b357f287475d4c9e307deb81c789ad8c2bba938b26932122413e45740c198a
+  fine/dagi_sogne_2026.gpkg: 35c9e72098d0b261f973e8c14abacd46fd0e4199462049b64768e113e2f869ff
 unit_level: kommune (98 + Christiansø)
 mix_level: null
 boundary_vintage: GISCO LAU 2024
@@ -26,11 +28,12 @@ category_basis:
 - residual
 known_problems:
 - Descendants counted by parents' country of origin; third generation in the residual.
-- Municipalities are large (avg 60,000 people); within-municipality placement follows the grid, except Copenhagen (400 roder).
+- Municipalities are large (avg 60,000 people); dots are placed inside each kommune by parish (KMSTA001 herkomst, refine_fine), Copenhagen by its 400 roder.
+- Parish placement uses Western / non-Western x immigrant / descendant, not the origin country: a country's people follow all immigrants (or descendants) of its DST group in the kommune.
 - Copenhagen's roder split uses citizenship (Danish / Western / non-Western) as a proxy for origin.
 - Greenlanders and Faroese get their own builds' mix (Kalaallit, Faroese).
-fine_level: "Copenhagen: 400 roder; kommune counts split by Danish / Western / non-Western citizenship (pipeline.finesplit), Copenhagen = rescale_group"
-fine_source: "Københavns Kommunes Statistikbank KKBEF3 (Befolkningen efter roder, køn, 5 års aldersklasser og statsborgerskab), 2025K1, https://kk.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=KKBEF3 (form POST, all roder x statsborgerskab 01-03, sex and age totals); polygons: kbhkort WFS https://wfs-kbhkort.kk.dk/k101/ows typeName k101:rode"
+fine_level: "Copenhagen: 400 roder; kommune counts split by Danish / Western / non-Western citizenship (pipeline.finesplit), Copenhagen = rescale_group. Every other kommune: dots placed by parish (2,040 sogne) after the overlays (pipeline.build.refine_fine), by KMSTA001 herkomst: Danish origin; immigrants and descendants from Western / non-Western countries"
+fine_source: "Statistics Denmark KMSTA001 (Befolkningen 1. januar efter sogn, herkomst, folkekirkemedlemskab), 2026, https://api.statbank.dk/v1/data (table KMSTA001); parish polygons: DAGI sogneinddeling (Klimadatastyrelsen / Datafordeler, free public data), GeoInfo ArcGIS mirror https://services-eu1.arcgis.com/ralETAUbDxi38gnU/arcgis/rest/services/dagi_sogneinddeling/FeatureServer/36 (2,097 parishes, made valid). Københavns Kommunes Statistikbank KKBEF3 (Befolkningen efter roder, køn, 5 års aldersklasser og statsborgerskab), 2025K1, https://kk.statistikbank.dk/statbank5a/SelectVarVal/Define.asp?MainTable=KKBEF3 (form POST, all roder x statsborgerskab 01-03, sex and age totals); polygons: kbhkort WFS https://wfs-kbhkort.kk.dk/k101/ows typeName k101:rode"
 stale: false
 sources_used:
 - https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

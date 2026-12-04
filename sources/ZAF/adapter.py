@@ -134,6 +134,41 @@ def units_table() -> gpd.GeoDataFrame:
     return u, w
 
 
+# Census 2022 (city detail audit 2): population group by local municipality from Stats SA's dissemination app
+# (census.statssa.gov.za; data/raw/zaf/fine/statssa_census2022_2011_popgroup_municipality.csv, 213 municipalities,
+# the 2016 demarcation the wards use). Census 2022 has no published language or sub-municipal table, so each
+# municipality's 2022 count of a population group is spread over its wards and first languages in proportion to
+# the group's 2011 ward x language cells; a group absent from a municipality in 2011 follows the wards' 2011
+# population and the national 2011 P(language | group).
+CENSUS22 = RAW / "fine" / "statssa_census2022_2011_popgroup_municipality.csv"
+GROUP22 = {"BLACK AFRICAN": "Black African", "COLOURED": "Coloured", "INDIAN/ASIAN": "Indian or Asian", "OTHER": "Other",
+           "WHITE": "White"}
+
+
+def refresh_2022(cells: pd.DataFrame, w: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
+    """Ward x (group|language) 2011 cells scaled to 2022 municipal group totals; returns (cells, ward population)."""
+    d = pd.read_csv(CENSUS22)
+    d = d[d.census == "Census 2022"]
+    t = d.assign(g=d.group.map(GROUP22)).pivot_table(index="muniMdbc", columns="g", values="count", aggfunc="sum").fillna(0)
+    muni = cells.index.map(w.set_index("geo_code").parent_code)
+    out = cells.copy()
+    for g in GROUPS:
+        cols = [c for c in cells.columns if c.startswith(g + "|")]
+        x = cells[cols]
+        have = x.sum(axis=1).groupby(muni).transform("sum")
+        target = pd.Series(muni.map(t[g]), index=cells.index).fillna(0)
+        f = (target / have.where(have > 0)).fillna(0)
+        out[cols] = x.mul(f, axis=0)
+        # municipalities with 2022 people of the group but none in 2011: by ward population, national language mix
+        miss = (have <= 0) & (target > 0)
+        if miss.any():
+            nat = x.sum() / x.to_numpy().sum()
+            wp = cells.sum(axis=1)
+            share = wp / wp.groupby(muni).transform("sum")
+            out.loc[miss, cols] = np.outer((target * share)[miss], nat.to_numpy())
+    return out, out.sum(axis=1)
+
+
 def run():
     from pipeline.build import AdapterResult
     pg, la = marginals()
@@ -142,6 +177,7 @@ def run():
     cells = pd.DataFrame(x.reshape(len(pg), -1), index=pg.index,
                          columns=[f"{g}|{l}" for g in GROUPS for l in LANGS])
     u, w = units_table()
+    cells, pop = refresh_2022(cells, w)
     cells["unit_id"] = cells.index.map(w.set_index("geo_code").unit_id)
     long = cells.groupby("unit_id").sum().reset_index().melt(id_vars="unit_id", var_name="source_code", value_name="n")
     long = long[long.n > 1e-6]
@@ -154,12 +190,14 @@ def run():
         count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
-    pop = pg.sum(axis=1).groupby(pg.index.map(w.set_index("geo_code").unit_id)).sum()
+    pop = pop.groupby(pop.index.map(w.set_index("geo_code").unit_id)).sum()
     u["source_pop"] = u.unit_id.map(pop).fillna(0)
     u["admin_level"] = 4
     units = u[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]].set_crs(4326, allow_override=True)
     seed_tab = pd.DataFrame(s, index=GROUPS, columns=LANGS).round(4)
-    meta = {"sources": ["Stats SA Census 2011 via Wazimap (Code for South Africa), ward 2016", "geoBoundaries ZAF ADM4"],
+    meta = {"sources": ["Stats SA Census 2011 via Wazimap (Code for South Africa), ward 2016", "geoBoundaries ZAF ADM4",
+                        "Stats SA Census 2022 population group by local municipality (census.statssa.gov.za dissemination API)"],
+            "municipal_totals": "Census 2022 population group; ward x language pattern inside each municipality from 2011",
             "units": int(len(units)), "source_persons": float(pg.values.sum()),
             "seed_p_lang_given_group": seed_tab.to_dict(orient="index")}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],

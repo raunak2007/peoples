@@ -75,3 +75,24 @@ See "Build result" below.
   - "Indigenous, no group specified (Mexico)": 5.34%. These are self-ascribed non-speakers in
     municipalities where speakers are under 10% of the self-ascribed population.
 - All differences from the published shares are under 1 percentage point.
+
+## Placement inside municipalities (city detail, 4 Dec 2026)
+
+Counts unchanged (national totals identical to the 3 Dec build). After resolve and overlays,
+`pipeline.build.refine_fine` places each municipio's groups on its **AGEBs** (docs/reports/city_detail/impl_e.md
+section 4):
+
+- Urban AGEBs (63,982): INEGI CPV 2020 "Resultados sobre AGEB y manzana urbana" (full count): P3YM_HLI,
+  PHOG_IND, POB_AFRO, POBTOT (`data/raw/mex/fine/resageburb2020_ethnic.parquet`, not committed). Rural AGEBs
+  (17,469): the ITER values of their rural localities (00lpr points carry the AGEB). Polygons: `mg_2020_integrado.zip`
+  layer 00a.
+- '*' values take the municipio's remainder (ITER municipal value minus the shown values), shared by population.
+- Speakers named by language follow P3YM_HLI; self-ascribed non-speakers named by the local language mix follow
+  PHOG_IND; Afro-Mexicans POB_AFRO; mestizo and White Mexicans POBTOT − PHOG_IND − POB_AFRO; "Indigenous, no group
+  specified" and "not specified" POBTOT (no AGEB table has self-ascription).
+- Checks: D across urban AGEBs, named indigenous groups (map) against speakers (source): Mexico City 0.30 / 0.28,
+  Guadalajara 0.42 / 0.43, Mérida 0.28 / 0.24, Puebla 0.40 / 0.48 (before: 0 inside each municipio). AGEB shares
+  correlate 0.79 with the source in Mexico City and 0.76 in Guadalajara metro (before 0.16 and 0.19).
+- Known gap: live-in domestic workers (Lomas de Chapultepec, Puerta de Hierro) are speakers but not in indigenous
+  households; where most named-indigenous people are non-speakers who follow PHOG_IND, these areas look less
+  indigenous on the map than the speaker table says.

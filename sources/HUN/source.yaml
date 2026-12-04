@@ -1,7 +1,7 @@
 tier: 2a
 publisher: "Központi Statisztikai Hivatal (KSH), Hungary"
-title: "Census 2022: 'Az országgyűlési egyéni választókerületek adatai 2022' (constituency data, sheet Személy) and table 1.1.6.2 (ethnicity, national)"
-url: "https://nepszamlalas2022.ksh.hu/eredmenyek/vegleges-adatok/orszaggyulesi_egyeni_valasztokeruletek_adatai_2022.xlsx"
+title: "Census 2022 database (Népszámlálás 2022 adatbázis), dataflow WBS003 'Population data by settlement': nationality on the all-questions basis by county, járás and settlement"
+url: "https://nepszamlalas2022.ksh.hu/adatbazis/"
 mirror_url: null
 manual_fetch: false
 account_required: false
@@ -9,22 +9,27 @@ licence: "KSH terms of use (felhasznalasi-feltetelek): free reuse with source at
 licence_risk: null
 licence_status: ok
 year: 2022
-retrieved: 2026-12-01
+retrieved: 2026-12-04
 sha256:
+  fine/ksh_nsz2022_settlement_ethnic.csv.gz: 68b9144fd4e18107bb4e59f608f24b724d8ebcf4cce02c018a3488da038d7439
+  fine/ksh_WBS003_structure_V67.json.gz: f0e804c2006af90381041945cf5da6fdf22cde416a7e05da1d0fa126f9d8e311
+  LAU_RG_01M_2024_4326.gpkg (stored in data/raw/nor): f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
+  geoBoundaries-HUN-ADM2.geojson: de2ad0ca7420131fe0543a6f5ec5383b7e3f0b1f18b0c614cf03e21e114b237e
+  # no longer read by the adapter (kept for the record): constituency workbook and table 1.1.6
   orszaggyulesi_egyeni_valasztokeruletek_adatai_2022.xlsx: cf9fc6284a51abbd498da06e158a1059efc7592b0e95c5fb2a114b02c77c655a
   nsz2022-1.1.6-eng.xlsx: 298d45c539570c18ea908b3aed99db26ae588c0563c91c751da18563d1525f86
-  geoBoundaries-HUN-ADM1.geojson: e86109d2cef4473134d0f5742d1d78bfd77879ec2e9d358b84e11679396c0f93
-  geoBoundaries-HUN-ADM2.geojson: de2ad0ca7420131fe0543a6f5ec5383b7e3f0b1f18b0c614cf03e21e114b237e
-unit_level: "county (19 + Budapest), aggregated from 106 parliamentary constituencies; placement inside counties modelled from GREG homelands (D-020)"
-mix_level: "minority distribution from residents aged 18+; all-age national totals"
-boundary_vintage: "geoBoundaries HUN ADM2 districts (OSM 2017) dissolved to counties via geoBoundaries ADM1 (2011)"
+unit_level: "járás (174) + Budapest districts (23), census counts; rescale group county (D-014)"
+fine_level: "settlement (3,154) + Budapest districts: placement inside each járás after the overlays (pipeline.build.refine_fine)"
+fine_source: "same table (WBS003 settlement rows); suppressed cells recovered from the járás rows"
+mix_level: "settlement"
+boundary_vintage: "GISCO LAU 2024 (settlements, dissolved to járás); geoBoundaries HUN ADM2 (OSM 2017) for Budapest's 23 kerületek"
 sample_fraction: null
 category_basis: [self_id, residual]
 known_problems:
-  - "Minority counts below national level are published only for residents aged 18+ (constituency table); each nationality's all-age national total is distributed in proportion to its adult counts."
-  - "Hungary allows two nationalities; most minority members also declared Hungarian. Minority members are counted in their minority only, Hungarians are the residual (83.9% vs the published 87.9% who declared Hungarian)."
-  - "Hungarian vs no-answer split of the residual uses the national proportion in every county."
-  - "Non-domestic nationalities (immigrants) are not itemised and fall in the residual."
-  - "Roma (209,909 on the all-questions basis) are undercounted; not rescaled."
-  - "Settlement-level tables exist only in the interactive KSH census database, not fetched."
+  - "Hungary allows two nationalities; most minority members also declared Hungarian. Minority members are counted in their minority only, Hungarians are the residual (population - 13 minorities - no answer)."
+  - "'Other' nationalities (BEG_O, 377,884 on the all-questions basis, incl. people speaking a foreign language with family) stay in the Hungarian residual; immigrants are not itemised."
+  - "KSH suppresses small cells (OBS_STATUS Q): 116 járás cells and about 8,000 settlement cells (12% of the Roma cells, mostly tiny settlements). They are recovered as parent minus published children, shared by population; group totals are exact at county level, the split among blanked settlements is modelled."
+  - "Roma (209,909 on the all-questions basis, incl. Boyash) are undercounted; the minorities overlay raises them to the CoE estimate by county. The Hungarian placement weights anticipate that conversion so Roma villages do not swell."
+  - "Boyash (MT_GIB 7,962 mother-tongue speakers) are not separated: the taxonomy has no Boyash leaf."
+  - "Budapest districts have no finer table (whole district placement by the grid)."
 stale: false

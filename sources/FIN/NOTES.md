@@ -51,3 +51,17 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
   correlation 0.98 (before 0.16; Ullanlinna 17.5% (19.8), Kivikko 2.0% (1.1)); Finns vs
   Finnish+Sámi 0.97; Somali vs other-language speakers 0.84 (Kontula 5.9%, Itäkeskus 3.9%,
   Länsi-Pakila 0%).
+
+## Espoo and Vantaa by area (city detail audit 2, 4 Dec 2026)
+- Espoo is split into its 88 pienalueet and Vantaa into its 61 tilastoalueet like Helsinki
+  (`pipeline.finesplit.disaggregate`, kunta = rescale_group), by Aluesarjat table 004p (population
+  by mother tongue, 31 Dec 2025, already in `data/raw/fin/city/`). Polygons: HSY seutukartta 2021
+  (`data/raw/fin/fine/`), whose `kokotun` codes equal the 004p area codes (all 88 / 61 match).
+  The 004p rows "Muut" (no area: 5,672 in Espoo, 6,210 in Vantaa) are left out of the shares.
+- Kauniainen has only its total in 004p and stays one unit (10,000 people, 30% Swedish speakers).
+- Check (build 2026-12-04): stage totals by group within 0.05%; final totals within 1% for 20 of
+  25 groups of 5,000+ (the others, Estonian +1.0%, Vietnamese -1.3%, Hindi +1.6%, German +3.6%,
+  Tagalog -3.7%, move by 100-370 people: dot noise of resolve/overlays on more units). Area shares
+  (areas of 300+): Finland Swedes vs Swedish speakers corr 1.00, D 0.21 (source 0.21) in Espoo,
+  0.18 (0.18) in Vantaa; foreign-background vs other mother tongue D 0.29 (0.29) and 0.25 (0.25),
+  range 5-57% (source 5-56%). Build 43 s, peak 1.5 GB.

@@ -1,0 +1,30 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Croats,Croats,eeu.croat,1,self_id,high,
+Albanians,Albanians,seu.albanian_people,1,self_id,high,
+Austrians,Austrians,nwe.austrian,1,self_id,high,
+Bosniaks,Bosniaks,eeu.bosniak,1,self_id,high,
+Bulgarians,Bulgarians,eeu.bulgarian,1,self_id,high,
+Montenegrins,Montenegrins,eeu.montenegrin,1,self_id,high,
+Czechs,Czechs,eeu.czech,1,self_id,high,
+Hungarians,Hungarians,eeu.hungarian_people,1,self_id,high,
+Macedonians,Macedonians,eeu.macedonian,1,self_id,high,
+Germans,Germans,nwe.german_people,1,self_id,high,
+Poles,Poles,eeu.polish,1,self_id,high,
+Roma,Roma,eeu.roma,1,self_id,high,undercounted; minorities overlay
+Romanians,Romanians,eeu.romanian,1,self_id,high,
+Russians,Russians,eeu.russian,1,self_id,high,
+Ruthenians,Ruthenians,eeu.rusyn,1,self_id,high,
+Slovaks,Slovaks,eeu.slovak,1,self_id,high,
+Slovenians,Slovenians,eeu.slovene,1,self_id,high,
+Serbs,Serbs,eeu.serb,1,self_id,high,
+Italians,Italians,seu.italian_people,1,self_id,high,
+Turks,Turks,iac.turkish,1,self_id,high,
+Ukrainians,Ukrainians,eeu.ukrainian,1,self_id,high,
+Vlachs,Vlachs,eeu.vlach,1,self_id,high,Vlasi (incl. Istro-Romanians)
+Jews,Jews,mena.ashkenazi,1,self_id,high,
+Other,Other,unk.no_response,1,self_id,low,as in national_targets.csv: spread to the area mix
+Regional,Regional,unk.no_response,1,self_id,low,"regional affiliation (e.g. Istrian, Dalmatian)"
+Religion,Religion,unk.no_response,1,self_id,low,declared a religion (e.g. Muslim) instead of an ethnicity
+NotClassified,NotClassified,unk.no_response,1,self_id,low,
+NotDeclared,NotDeclared,unk.no_response,1,self_id,low,
+Unknown,Unknown,unk.no_response,1,self_id,low,

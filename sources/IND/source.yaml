@@ -10,8 +10,10 @@ licence_risk: non_commercial
 licence_status: ok
 year: 2011
 retrieved: 2026-12-01
-unit_level: "Census 2011 sub-district (tahsil/taluk/CD block), 5,960 units with polygons (5,983 in C-16)"
-mix_level: "district (640) for individual Scheduled Tribes; sub-district for mother tongue and total ST"
+unit_level: "rural and urban part of each Census 2011 sub-district (tahsil/taluk/CD block): 5,960 sub-districts with polygons, 9,115 parts with people; the urban part is the densest cells holding the 2011 urban share; rescale group = sub-district"
+mix_level: "district (640) for individual Scheduled Tribes; sub-district rural/urban part for mother tongue and total ST"
+fine_level: "census 2011 village (540,244 inhabited villages, nearest village point) inside rural parts: Scheduled Tribe leaves by village ST population, everyone else by non-ST population"
+fine_source: "SHRUG 2.0 pc11_pca_clean_shrid (ST by shrid, CC0, doi:10.7910/DVN/DPESAK) + census 2011 village points (ramSeraph/indian_admin_boundaries census-2011, Census_Villages)"
 boundary_vintage: "Census 2011 sub-districts (SHRUG 2.0 pc11 sub-district polygons)"
 sample_fraction: null
 category_basis: [language, official_category]
@@ -23,13 +25,20 @@ known_problems:
   - 127 smaller tribes without a specific leaf go to dsa.other_adivasi_other (4.5M) or tbu.unspecified in the north-east.
   - Statutory towns outside every sub-district ("Area not under any sub-district", 23 districts in West Bengal, Tripura, Uttara Kannada) have no polygon; its counts are spread over the district's sub-districts by urban population. Shajapur (MP) sub-districts 03518-03522 are reported inside 03523 in C-16 and merged.
   - Census 2011 excluded/estimated parts of Senapati district (Manipur).
+  - "Urban part = densest grid cells up to the 2011 urban share of the sub-district (no open town geometry); dense rural areas (Kerala, Bihar plains) can swap a few village and town cells."
+  - "Village placement uses the ST total only: in a part with Bhil and Gond, both go to the same tribal villages. The village point layer's licence is not stated (Survey of India / BharatMaps via ramSeraph); only placement weights derive from it."
 stale: false
 sources_used:
   - https://censusindia.gov.in/nada/index.php/catalog/10191 (C-16, catalog 10191-10226, one XLSX per state; urls in data/raw/ind/c16/urls.txt)
   - https://censusindia.gov.in/nada/index.php/catalog/43004 (A-11 Appendix, catalog 43004-43033; urls in data/raw/ind/a11a/urls.txt)
   - https://censusindia.gov.in/nada/index.php/catalog/42558/download/46184/2011-IndiaStateDistSbDist-0000.xlsx (PCA sub-district totals incl. ST)
-  - https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-subdistrict-pc11.parquet (SHRUG 2.0 open polygons, Development Data Lab, https://www.devdatalab.org/shrug_download/)
+  - https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-subdistrict-pc11.parquet
+  - https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DPESAK (SHRUG 2.0 PCA by shrid and shrid keys, CC0)
+  - https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/Census_Villages.geojsonl.7z (village points) (SHRUG 2.0 open polygons, Development Data Lab, https://www.devdatalab.org/shrug_download/)
 sha256:
+  fine/shrug_pc11_pca_shrid_st_sc.parquet: 44fd018248ff47bfc625b4c67e64f0739dba388323011958714280f574cef9f9
+  fine/shrug_pc11r_shrid_key.tab.gz: 8359d37593781f046f8eca537711ab576e3b2de0cb513cb206187f91be56361e
+  fine/census_villages_pc11_points.parquet: 74cb821edc289d1f905338a1ed06087c448c7be45097a198439d7ebe2aef5ad5
   c16/DDW-C16-STMT-MDDS-0000.XLSX: b800cd544d7196c9bbc3c88ec1814138b8b7c8d4ccb7a5a2263a84e4bbf28f83
   c16/DDW-C16-STMT-MDDS-0100.XLSX: b6dc5bb18c141505188e24d8348d5155ddfed2f2f2352421620a4f6b882fc4a6
   c16/DDW-C16-STMT-MDDS-0200.XLSX: dc1116255ed41413d6908119a185385437ce20e24cd6ffa140f50aeecea120a0

@@ -25,3 +25,29 @@ Confidence: medium.
 | seu.italian_people | 0.41 | eeu.muslim_nationality | 0.48 |
 | seu.albanian_people | 0.38 | eeu.ukrainian | 0.41 |
 | eeu.russian | 0.24 | eeu.hungarian_people | 0.36 |
+
+## Municipal placement (city detail, 4 Dec 2026)
+
+`adapter.py` replaces the Tier 4 model; the national totals are still `national_targets.csv`.
+- SiStat 05E4030S (register census 2021): residents whose first residence was abroad, by
+  municipality (212) and origin group (former Yugoslavia 209,770, EU 64,772, other Europe 9,583,
+  other 8,699). File in windows-1250.
+- IPF municipality x group: rows = GISCO LAU 2024 municipal population (SURS 1 Jan 2024), columns =
+  the targets. Seeds: ex-Yugoslav groups <- immigrants from former Yugoslavia; Bulgarians,
+  Romanians, Slovaks, Germans <- EU-born; Ukrainians, Russians, Turks, English <- other Europe; Han
+  <- other; Slovenes, Roma, no answer, other <- native-born (population - immigrants); Hungarians <-
+  native-born of Lendava, Dobrovnik, Hodoš, Moravske Toplice, Šalovci (2% elsewhere); Italians <-
+  native-born of Koper, Izola, Piran, Ankaran + EU-born.
+- Result (stage): Jesenice 11% Serb / 9% Bosniak, Velenje 10% / 8%, Ljubljana 7% / 6%, Lendava 12%
+  Hungarian, Koper and Piran 3% Italian.
+
+### Verification (build 4 Dec 2026)
+- Stage counts equal the targets (IPF column error < 1e-9). Final totals vs the model build:
+  Slovenes +1.4%, Serbs -0.7%, Bosniaks -0.4%, Croats -5.7%, Albanians +4.3%, Hungarians -5.2%,
+  Italians -11.6%, Germans -75% (target 0.076%; the model's homeland classes had given Germans and
+  Austrians 0.36% + 0.11% through the spread of the 9% non-answers). The remaining differences come
+  from `resolve` spreading the non-answers over municipal mixes instead of homeland classes, and from
+  the second-generation overlay, which no longer applies the UN DESA stock as a floor once a country
+  has an adapter (23,400 people added in the model build, 400 now; the targets already include
+  immigrants).
+- Build 22 s (was 6 s), peak RSS 1.4 GB.

@@ -1,0 +1,33 @@
+tier: '3'
+publisher: Eurostat (Census 2021 grid and NUTS 3 census tables, Greek data from ELSTAT); native minorities from the Tier 4 model (EPR 2021, GREG)
+title: Census 2021 population grid (1 km), place of birth (NAT / EU_OTH / OTH), V3; foreign-born split by each NUTS 3 region's country of birth (cens_21cob_r3)
+url: https://gisco-services.ec.europa.eu/census/2021/Eurostat_Census-GRID_2021_V3.zip
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Commission Decision 2011/833/EU); native-minority split derived from GREG (no licence stated) and EPR 2021 (CC BY-NC-SA 4.0)'
+licence_risk: non_commercial
+licence_status: ok
+year: 2021
+retrieved: '2026-12-04'
+sha256:
+  census_grid_2021_EL_birthplace.csv: d039eaf4f7e13d530167666bb81fcf6daa0b55e66b7c4401265bf586fa319b45
+  eurostat_fine/cens_21cob_r3_T_TOTAL.csv.gz (data/raw): 88352d2707c2847d8f6257469abf07aa17cfdaebfcb127fdb42e9b2b2838774e
+  eurostat_fine/NUTS_RG_01M_2021_4326_LEVL_3_EL_PT_AT_MT_BE.gpkg (data/raw): b60bcc0da73f5addd1320e60a4d0e04cfe985c8f5b163b272ef1c453d25c94ec
+  Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
+  # downloaded, not used (reference): ELSTAT census 2021 table A02, citizenship by regional unit
+  fine/A1602_SAM03_TB_DC_00_2021_A02_F_BI.xlsx: 01ec2aa3efee95d57ffe73d0bad52b32e75edc038cc8956b4414e77005c0f5a0
+unit_level: 1 km census grid cell (31,085 populated)
+mix_level: "foreign-born: NUTS 3 (52) country of birth; born in Greece: Greeks and native minorities by the Tier 4 model's local composition, scaled to EPR shares"
+boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids; NUTS 2021
+sample_fraction: null
+category_basis:
+- birthplace
+- residual
+- modelled
+known_problems:
+- Greece does not count ethnicity; Turks, Pomaks, Macedonians and Roma among the Greece-born are modelled (EPR sizes, GREG homelands), as before.
+- Origins by country of birth; returnees (Albania-born omogeneis, Pontic Greeks born in the former USSR) handled by taxonomy/diaspora_overrides.csv.
+- Census 2021 stock; post-2021 arrivals (Syrians, Afghans, Ukrainians) not in the counts except through overlays.
+- Second generation invisible.
+stale: false

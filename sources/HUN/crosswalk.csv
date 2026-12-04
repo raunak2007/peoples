@@ -1,8 +1,8 @@
 source_code,source_label,group_id,share,basis,confidence,note
-magyar (residual),Hungarian (population minus domestic nationalities; share of residual),eeu.hungarian_people,1,residual,medium,residual after minorities; split from no-answer in national proportion
-nem válaszolt (residual),Did not wish to answer / no answer (share of residual),unk.no_response,1,residual,medium,"national proportion (1,086,239) applied to each county's residual"
-bolgár,Bulgarian,eeu.bulgarian,1,self_id,medium,all-questions basis; county distribution from adults (18+)
-cigány (roma),Roma (Romani and Boyash),eeu.roma,1,self_id,medium,"census count (209,909); undercounted; county distribution from adults"
+magyar (residual),Hungarian (population minus the 13 domestic nationalities minus no answer),eeu.hungarian_people,1,residual,medium,residual; includes BEG_O (other nationalities) as before
+nem válaszolt,Did not wish to answer / no answer (BEG_NA),unk.no_response,1,self_id,medium,published per area (WBS003 BEG_NA)
+bolgár,Bulgarian,eeu.bulgarian,1,self_id,medium,all-questions basis
+cigány (roma),Roma (Romani and Boyash),eeu.roma,1,self_id,medium,"census count (209,909); undercounted"
 görög,Greek,seu.greek_people,1,self_id,medium,
 horvát,Croatian,eeu.croat,1,self_id,medium,includes Bunjevci and Šokci who identify as Croats
 lengyel,Polish,eeu.polish,1,self_id,medium,

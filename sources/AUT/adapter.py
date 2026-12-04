@@ -17,6 +17,14 @@ Zählbezirke's counts (area-weighted). Cells elsewhere use the rest of Austria's
 migr_pop3ctb counts minus Vienna's). Each of the five buckets then gets the national country mix of
 its own countries (crosswalk codes AT|EU_OLD, AT|EU_NEW, AT|OTH_YU, AT|OTH_TR, AT|OTH_REST), so
 Turks and ex-Yugoslavs follow their own Vienna geography instead of the non-EU-born average.
+
+Rest of Austria (city detail, Dec 2026; pipeline.nuts3mix): outside Vienna, each of the 34 other
+NUTS 3 regions splits its born-in-another-EU and born-outside-the-EU cells into countries by its own
+census 2021 country-of-birth table (Eurostat cens_21cob_r3; IPF to the regions' grid totals and to
+the national table minus Vienna), so Germans concentrate in Tyrol, Salzburg and Vorarlberg, Turks in
+Vorarlberg and Upper Austria, Hungarians and Slovaks in Burgenland. Each country takes its ethnic
+mix from the crosswalk.csv blocks 'AT|C|<ISO3>'. Vienna keeps the Zählbezirk bucket split; each
+bucket is now split into countries by Vienna's own census table (AT130) instead of the national one.
 """
 from __future__ import annotations
 
@@ -178,6 +186,8 @@ def split_buckets(long: pd.DataFrame, g: pd.DataFrame) -> tuple[pd.DataFrame, di
 
 
 def write_crosswalk() -> None:
+    sys.path.insert(0, str(ROOT))
+    from pipeline.nuts3mix import origin_blocks, table, iso3_of
     rows = []
 
     def add(src, label, mix, basis, conf, note):
@@ -196,6 +206,7 @@ def write_crosswalk() -> None:
     for b in BUCKETS:
         m, note = bucket_mix(b)
         add(f"{CC}|{b}", labels[b], m, "birthplace", "low", note)
+    rows += origin_blocks(CC, {iso3_of(c) for c in table(CC, "cob").columns}, mix_for)
     with (HERE / "crosswalk.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["source_code", "source_label", "group_id", "share", "basis", "confidence", "note"])
@@ -228,16 +239,40 @@ def run():
         id_vars=["cell", "k10"], var_name="source_code", value_name="n")
     long = long[long.n > 0]
     long, vinfo = split_buckets(long, g)
-    xw = crosswalk()[["source_code", "group_id", "share", "basis", "confidence"]]
-    m = long.merge(xw, on="source_code")
-    m["count"] = m.n * m.share
-    agg = dict(count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
-    # Rows under TINY people are pooled per 10 km cell and group and given to its most populous 1 km cell.
-    tiny = m["count"] < TINY
+    # outside Vienna: NUTS 3 country-of-birth split instead of the rest-of-Austria buckets
+    from pipeline import nuts3mix as N
+    g["region"] = N.cell_regions(CC, g.x.to_numpy(), g.y.to_numpy())
+    vienna_cells = set(vienna_shares(g)[1].index)
+    out_v = ~g.cell.isin(vienna_cells).to_numpy()
+    long = long[long.cell.isin(vienna_cells) | (long.source_code == f"{CC}|NAT")]
+    rt = pd.DataFrame(n[out_v, 1:], columns=["EU_OTH", "OTH"]).groupby(g.region.to_numpy()[out_v]).sum()
+    t3 = N.table(CC, "cob")
+    t3 = t3[t3.index != "AT130"]
+    nat_rest = t3.sum()
+    nat_rest.index = [N.iso3_of(k) for k in nat_rest.index]
+    shares = N.split(CC, rt, kind="cob", national=nat_rest.groupby(level=0).sum())
+    xwall = crosswalk()
+    mixes = N.leaf_mixes(shares, N.block_mix(xwall, CC))
     anchor = g.sort_values("T").groupby("k10").cell.last()
-    sm = m[tiny].groupby(["k10", "group_id"], as_index=False).agg(**agg)
-    sm["cell"] = sm.k10.map(anchor)
-    counts = pd.concat([m[~tiny][["cell", "group_id", "count", "basis", "confidence"]], sm.drop(columns="k10")], ignore_index=True)
+    gv = g[out_v]
+    fb = pd.concat([pd.DataFrame({"cell": gv.cell.to_numpy(), "k10": gv.k10.to_numpy(), "region": gv.region.to_numpy(),
+                                  "cls": c, "n": n[out_v, i + 1]}) for i, c in enumerate(["EU_OTH", "OTH"])], ignore_index=True)
+    rest = N.expand_cells(fb[fb.n > 0], mixes, TINY, anchor).assign(basis="birthplace", confidence="low")
+    # Vienna: each bucket split into countries by Vienna's own census table (NUTS 3 AT130), so that
+    # national totals add up (64% of the Poland-born, 47% of the Serbia-born live in Vienna)
+    tv = N.table(CC, "cob").loc[["AT130"]]
+    vsh = {}
+    for b in BUCKETS:
+        cols = [c for c in tv.columns if bucket_of(c) == b]
+        x = tv[cols].copy()
+        x.columns = [N.iso3_of(c) for c in cols]
+        vsh[b] = x.T.groupby(level=0).sum().T
+    vmix = N.leaf_mixes(vsh, N.block_mix(xwall, CC))
+    lv = long[long.source_code != f"{CC}|NAT"].assign(cls=lambda d: d.source_code.str.split("|").str[1], region="AT130")
+    vien = N.expand_cells(lv[["cell", "k10", "region", "cls", "n"]], vmix, TINY, anchor).assign(basis="birthplace", confidence="low")
+    natv = long[long.source_code == f"{CC}|NAT"].assign(group_id=MAJORITY, basis="residual", confidence="medium").rename(columns={"n": "count"})
+    agg = dict(count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
+    counts = pd.concat([natv[["cell", "group_id", "count", "basis", "confidence"]], vien, rest], ignore_index=True)
     counts = counts.groupby(["cell", "group_id"], as_index=False).agg(**agg).rename(columns={"cell": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
@@ -245,9 +280,10 @@ def run():
     units = gpd.GeoDataFrame({"unit_id": g.cell.to_numpy(), "name": g.cell.to_numpy(), "admin_level": 9,
                               "source_pop": g["T"].to_numpy(), "rescale_group": g.k10.to_numpy()}, geometry=geom, crs=3035).to_crs(4326)
     meta = {"sources": ["Eurostat Census 2021 1 km grid V3 (country file)", f"Eurostat {MIX_FILE[:-5]}",
-                        "Stadt Wien Registerzählung 2021 by Zählbezirk (country of birth, 6 groups)"],
+                        "Stadt Wien Registerzählung 2021 by Zählbezirk (country of birth, 6 groups)",
+                        "Eurostat cens_21cob_r3 (country of birth by NUTS 3, census 2021)"],
             "unit_level": "1 km census grid cell",
-            "mix_level": "national country mix within 5 birth buckets; bucket shares local in Vienna (Zählbezirke), rest-of-Austria elsewhere",
+            "mix_level": "Vienna: national country mix within 5 birth buckets, bucket shares by Zählbezirk; elsewhere: NUTS 3 country of birth",
             "vienna": vinfo,
             "units": int(len(g)), "population": float(g["T"].sum()),
             "born_abroad_share": float((n[:, 1:].sum()) / n.sum()), "cells_using_10km_mix": int(use10.sum())}

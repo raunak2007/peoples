@@ -24,6 +24,10 @@ sha256:
   city/oslo_BEF024_metadata.json: 42698e1d803059e957b4045299c0e0171bdd85ee3fda5b428850dd6c2249f0ce
   city/oslo_grunnkretser_2026.geojson: 9749721ccaa6e39091deda73c5f9ee2f046e02aa02f300a2fe9a5e22a3490e45
   city/klass_bydel_grunnkrets_2026.json: 88ce3a78f4de1ec7d9e2e112ea6a2eae2e533fa52d97ad9018412a082d418c1a
+  fine/ssb11366_bydel_statsborgerskap_latest.csv: ecfea1c35b904f9e49bfea63358703a4ca6eb5d04b87070b918f8628ff024415
+  fine/grunnkretser_4601_2026.geojson: 98bf0a6fffc55454914d035834cede1f45262be42e2886099994ffcdb7a51f09
+  fine/grunnkretser_5001_2026.geojson: 0cbe7951061c520fa295235de14fc23908cde760fc5c2414368d54033d00c102
+  fine/grunnkretser_1103_2026.geojson: 226f826a59551d508d41825cd8917eb31b986d7ba8b10bd61136b7c491e2402b
 unit_level: kommune (357)
 mix_level: null
 boundary_vintage: GISCO LAU 2024 (2024 municipal codes)
@@ -32,12 +36,13 @@ category_basis:
 - birthplace
 - residual
 known_problems:
+- Bergen, Trondheim and Stavanger bydeler use citizenship as a proxy for country background (naturalised immigrants and most of the second generation hold Norwegian citizenship).
 - Third generation and children with one Norwegian-born parent are in the residual.
 - Sámi and Kven are not counted (rule 8).
 - 1s and 2s replaced by 0 or 3 at municipality level; country counts scaled to the published total.
 - Municipalities are large; placement inside them follows the WorldPop grid only.
-fine_level: "Oslo: 15 bydeler + Sentrum + Marka; kommune counts split by SSB world region of the background country (pipeline.finesplit), Oslo = rescale_group"
-fine_source: "SSB 13882 (2026), https://data.ssb.no/api/v0/no/table/13882 ; Oslo kommune statistikkbank BEF024 (2026), https://statistikkbanken.oslo.kommune.no/statbank/api/v1/no/db1/Befolkning/Innvandrere/OK-BEF024.px ; polygons: Kartverket WFS https://wfs.geonorge.no/skwms1/wfs.grunnkretser (Grunnkrets, kommunenummer 0301) dissolved by SSB KLASS correspondence table 2815 (bydel 2020 - grunnkrets 2026)"
+fine_level: "Oslo: 15 bydeler + Sentrum + Marka; kommune counts split by SSB world region of the background country (pipeline.finesplit), Oslo = rescale_group. Bergen (8), Trondheim (4), Stavanger (9 bydeler): split by citizens of the same country (where the kommune has 50+), else of its SSB world region, else all foreign citizens; the residual by Norwegian citizens (SSB 11366)"
+fine_source: "SSB 11366 Befolkning, etter region (bydel) og statsborgerskap, 2026, https://data.ssb.no/api/v0/no/table/11366 ; polygons for Bergen, Trondheim, Stavanger: Kartverket WFS app:Grunnkrets (kommunenummer 4601, 5001, 1103; sources/NOR/fetch_city.py) dissolved by KLASS 2815. SSB 13882 (2026), https://data.ssb.no/api/v0/no/table/13882 ; Oslo kommune statistikkbank BEF024 (2026), https://statistikkbanken.oslo.kommune.no/statbank/api/v1/no/db1/Befolkning/Innvandrere/OK-BEF024.px ; polygons: Kartverket WFS https://wfs.geonorge.no/skwms1/wfs.grunnkretser (Grunnkrets, kommunenummer 0301) dissolved by SSB KLASS correspondence table 2815 (bydel 2020 - grunnkrets 2026)"
 stale: false
 sources_used:
 - https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

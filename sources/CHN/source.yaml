@@ -14,15 +14,21 @@ sha256:
   A0104.xls: 4a0eb3fd0c77fdc7f7bd659bf710f0304d0c64f4e230860d6cd216839d7c000b
   geoBoundaries-CHN-ADM3.geojson: cb9824d80ec658c07f04e134f1991e3e160da10778198b829b6cd4292a58c746
   geoBoundaries-CHN-ADM1.geojson: db0a9a5cc036a9edd285b48f2faa27bf2b55eb7c2802774f96642c8909e27033
-  ne_10m_admin_1_states_provinces.zip (shared, data/raw/ne): efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05
-unit_level: "province (31 mainland provinces, mean ~45 M people); placement inside provinces modelled from GREG homelands (D-020)"
+  ne_10m_admin_1_states_provinces.zip (shared, data/raw/ne; no longer read): efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05
+  fine/J<pp>A0106.tab.gz (31 files): "per file in data/raw/chn/fine/chn2000_township_nationality_meta.json"
+  fine/county0010/county0010.gpkg: a53e5b9eac4eb1d8ca43c2c0848f4a52937c0887b1746b148fe3c0c4ce58f8b7
+unit_level: "county (2,706 polygons of the 2000-2010 county map; 116 current districts and 31 uncovered rests inside 31 polygons that hold a whole city's districts; one 'rest' unit for Hainan's 11 counties without 2000 data); counts = 2000 census county x nationality fitted by IPF to the 2020 province x nationality counts and the 2025 grid population; placement inside units from GREG homelands (D-020)"
+fine_level: "county (2,854 units)"
+fine_source: "China Data Lab, 2000 Population Census Data Assembly (31 provinces), table A0106 (Harvard Dataverse, CC0); county polygons doi:10.7910/DVN/VKGEBX (CC0)"
 mix_level: null
-boundary_vintage: "geoBoundaries CHN ADM3 (OSM, 2017; ODbL 1.0) dissolved to provinces by Natural Earth 10m admin-1 (public domain); geoBoundaries ADM1 (Wikimedia SVG) not used, too coarse"
+boundary_vintage: "China Data Lab county map with 2000-2010 census data (GB codes, 2,751 polygons, simplified 0.002 deg; CC0); inside 32 polygons that hold a whole city's districts, geoBoundaries CHN ADM3 (OSM 2017, ODbL 1.0) districts clipped to the city"
 sample_fraction: null
 category_basis: [official_category, citizenship]
 known_problems:
-  - "Province level only; county tables with 56 groups exist only in print provincial yearbooks."
-  - "Within-province placement is modelled (GREG homelands + urban blending), not observed."
+  - "The between-county pattern is from the 2000 census (the 2010 and 2020 county tables with 56 groups exist only in print). IPF keeps every province's 2020 totals; migration since 2000 (minority migrants to coastal cities, Han to Xinjiang cities) shows only as far as counties grew in population. Seeds are blended with 1% of the province's 2020 mix."
+  - "Hainan's 2000 table is empty for 11 counties (Dongfang, Ding'an, Tunchang, Chengmai, Lingao and the six Li/Miao autonomous counties, plus Xisha): one 'rest' unit with the province's 2020 mix at its 2000 size minus the counted counties; GREG places the Li inside it."
+  - "City districts inside merged city polygons: 89 of 116 current districts have a 2000 district of the same (or aliased) name; the others take the city's 2000 mix."
+  - "Within-county placement is modelled (GREG homelands + urban blending), not observed; township tables (52,735 townships) are in hand but have no polygons."
   - "Minzu is an administratively registered category, not free self-identification; Han sub-groups are not counted."
   - "Provincial totals exclude ~2 M active-duty military (national 1,411,778,724 vs provincial sum 1,409,778,724)."
   - "Hong Kong, Macau and Taiwan are separate WorldPop countries and not in this table."

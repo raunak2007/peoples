@@ -1,0 +1,26 @@
+source_code,source_label,group_id,share,basis,confidence,note
+Serbs,Serbs,eeu.serb,1,self_id,high,
+Albanians,Albanians,seu.albanian_people,1,self_id,medium,boycott in Preševo / Bujanovac 2011; counted in 2022
+Bosniaks,Bosniaks,eeu.bosniak,1,self_id,high,
+Bulgarians,Bulgarians,eeu.bulgarian,1,self_id,high,
+Bunjevci,Bunjevci,eeu.bunjevac,1,self_id,high,
+Vlachs,Vlachs,eeu.vlach,1,self_id,high,
+Goranci,Goranci,eeu.gorani,1,self_id,high,before (national targets) in unk.no_response
+Yugoslavs,Yugoslavs,eeu.yugoslav,1,self_id,high,
+Hungarians,Hungarians,eeu.hungarian_people,1,self_id,high,
+Macedonians,Macedonians,eeu.macedonian,1,self_id,high,
+Muslims,Muslims (nationality),eeu.muslim_nationality,1,self_id,high,
+Germans,Germans,nwe.german_people,1,self_id,high,
+Roma,Roma,eeu.roma,1,self_id,medium,undercounted; raised by the minorities overlay
+Romanians,Romanians,eeu.romanian,1,self_id,high,
+Russians,Russians,eeu.russian,1,self_id,high,2022 arrivals mostly not counted; minorities overlay
+Ruthenians,Ruthenians (Rusyns),eeu.rusyn,1,self_id,high,
+Slovaks,Slovaks,eeu.slovak,1,self_id,high,
+Slovenians,Slovenians,eeu.slovene,1,self_id,high,
+Ukrainians,Ukrainians,eeu.ukrainian,1,self_id,high,
+Croats,Croats,eeu.croat,1,self_id,high,
+Montenegrins,Montenegrins,eeu.montenegrin,1,self_id,high,
+Other,Other,unk.no_response,1,self_id,low,as in national_targets.csv: spread to the area mix
+Regional,Regional affiliation (e.g. Vojvodinian),unk.no_response,1,self_id,low,as in national_targets.csv
+Undeclared,Did not declare,unk.no_response,1,self_id,low,
+Unknown,Unknown (administrative records),unk.no_response,1,self_id,low,

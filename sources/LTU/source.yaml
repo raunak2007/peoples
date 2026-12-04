@@ -1,0 +1,34 @@
+tier: 2a
+publisher: "Statistics Lithuania / State Data Agency (Valstybės duomenų agentūra)"
+title: "Population and Housing Census 2021: ethnicity by municipality (S3R778_GBS010301), by Vilnius-county eldership (S3R778_GBS010504), national 60 ethnicities (S3R778_GBS010503); eldership polygons with Lithuanian / other ethnicity (LT-Data layer CENSUS2021_SEN_GYV_SAV)"
+url: "https://osp-rs.stat.gov.lt/rest_xml/data/S3R778_GBS010301"
+mirror_url: "https://services-eu1.arcgis.com/rHAjZpbf6qHK8UCL/arcgis/rest/services/CENSUS2021_SEN_GYV_SAV/FeatureServer"
+manual_fetch: false
+account_required: false
+licence: "Statistics Lithuania open data, CC BY 4.0 (https://osp.stat.gov.lt/); LT-Data census layers published by the State Data Agency (licence on the item pages not confirmed from this machine)"
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: 2026-12-04
+sha256:
+  fine/osp_S3R778_GBS010301_2021.csv: c16484821f360d9fc5a318d7a7dd6b303c496c491afb11afb93c4045d5411e91
+  fine/osp_S3R778_GBS010503_national_2021.csv: 77a4e4e4a5c8899011bab9c5662dcc14860779c117f0b1a367fcf5195e51ee1b
+  fine/osp_S3R778_GBS010504_2021.csv: 3c9d6dedb0ece9e4ecb689af2361520e5affe931035cf4cea0c9479eef45c701
+  fine/census2021_seniunijos_nac_bcountry.gpkg: bf8f52f71d5c7def60589caa5b17c6c087eaee1eb13b2a14083a34bdf984be0b
+  # downloaded, not used yet: towns x 7 groups, 1 km grid Lithuanian / other
+  fine/osp_S3R778_GBS010507_2021.csv: 8fe82c5bcd1497e6d4508ecdc8a9870c5204d33a2c5183af4dc3cbb5eeb97134
+  fine/census2021_grid1km_nac_bcountry.csv.gz: 35ee00b97300727742fe6531b5bffbf06a88081e6847a305d8858d9e7cbca2c5
+unit_level: "municipality (60); census 2021 counts raked to the 2025 register national shares (national_targets.csv)"
+fine_level: "eldership (553 populated units incl. 11 city municipalities), refine_fine after overlays"
+fine_source: "Vilnius county: eldership x 7 groups (S3R778_GBS010504); elsewhere: eldership Lithuanian / other (CENSUS2021_SEN_GYV_SAV NAC_LT / NAC_OTH)"
+mix_level: "municipality (7 groups); 'other' split by the national 60-ethnicity table"
+boundary_vintage: "LT-Data census 2021 eldership layer (2021 boundaries), dissolved to municipalities"
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - "Census 2021 geography with 2025 register totals: the 2022+ arrivals (Ukrainians x4.4, Belarusians x2.1 against the census) are placed where the 2021 Ukrainians and Belarusians lived."
+  - "Outside Vilnius county the eldership split knows only Lithuanian / other: Poles, Russians, Belarusians and Ukrainians of a municipality share one placement pattern."
+  - "'Other' (16,116) uses the national composition in every municipality (Tatars and Karaims around Trakai are not localised); Karaims (192) and unspecified others go to unk.unspecified."
+  - "Ethnicity is self-declared; 49,633 did not indicate it (spread to the area mix by resolve)."
+  - "Small eldership values in the LT-Data layer are published as 9 (weights only)."
+stale: false

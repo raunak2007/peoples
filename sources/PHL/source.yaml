@@ -1,0 +1,39 @@
+tier: 2a
+publisher: "Philippine Statistics Authority (PSA)"
+title: "2020 Census of Population and Housing: Household Population by Ethnicity, Region, Province and Highly Urbanized City, Philippines (sheet 'Table'), with Table D, Household Population by Foreign Country of Citizenship (sheet 'Country of Citizenship_w PH')"
+url: "https://psa.gov.ph/content/ethnicity-philippines-2020-census-population-and-housing"
+mirror_url: null
+manual_fetch: true        # psa.gov.ph answers scripts with a Cloudflare challenge; the owner downloaded the workbook
+account_required: false
+licence: "not stated (PSA government publication; PSA terms of use allow reproduction with attribution). Boundaries: geoBoundaries gbOpen PHL ADM2/ADM3 (NAMRIA, PSA, OCHA Philippines 2020), CC BY 3.0 IGO"
+licence_risk: unknown
+licence_status: ok
+year: 2020
+retrieved: 2026-12-04
+sha256:
+  fine/psa2020_ethnicity.xlsx: 10e2143a833825018d93f4a7f44318a894fbde4a0638fc76a03d67b8c35af6b0
+  bound/geoBoundaries-PHL-ADM3.geojson (downloaded; stored simplified 0.0003 deg as .parquet): 3ef2d67cc6c197b28849bb7d0641c25e5f2e2b9759e70f9612a1cc36dfb5b072
+  bound/geoBoundaries-PHL-ADM3.parquet: d07e85e389a20bdac43ae412ed653e380abb70483d60e11a5ead4108a6448422
+  bound/geoBoundaries-PHL-ADM2.geojson (downloaded; stored simplified 0.0003 deg as .parquet): 252649f0f4a0de4c5bf6a4962113673fa8b62488d889cbadab992e2130457df0
+  bound/geoBoundaries-PHL-ADM2.parquet: 8e74aaf3525ee3ea7fe0af8571a80b8bbde6745af6f4d229499acc8348818c62
+unit_level: "province (81, the Special Geographic Area merged with Cotabato; Cotabato City inside Maguindanao as in the table) and city listed separately (17 NCR cities/municipality + 17 highly urbanized cities + Isabela City): 116 units, mean 0.94 M"
+mix_level: null
+boundary_vintage: "geoBoundaries PHL ADM3 (1,647 municipalities/cities) and ADM2 (87), NAMRIA/PSA/OCHA 2020; provinces = their ADM3 polygons minus the separately listed cities"
+fine_level: null
+fine_source: null
+sample_fraction: null
+category_basis: [self_id, citizenship]
+known_problems:
+  - "Units are provinces and cities (~1 M people); inside a unit, dots follow the 2025 population grid only. PSA municipal ethnicity tables exist only for a few regions (CAR, MIMAROPA, Bicol) and are not in hand."
+  - "Household population only (108,667,043; institutional population excluded); counts are scaled to the 2025 grid per unit."
+  - "Bisaya/Binisaya (15.5 M, 14.3%) is a census category of its own and is kept as aun.bisaya, separate from Cebuano, Boholano etc."
+  - "Other Local Ethnicity (834,719) has no breakdown: Aklanon in Aklan (537,062 = 87.6%), Sambal in Zambales and Olongapo, Butuanon in Butuan; elsewhere unk.no_response (spread to the unit's mix)."
+  - "Small scattered categories look like coding slips: 'Swiss' 13,777 (1,304 Swiss citizens; Bulacan 1,854) -> unk.no_response; citizenship columns for Aland (7,345), American Samoa (2,726), British Indian Ocean Territory and other uninhabited territories are not used."
+  - "Batangan (72,157) are mostly outside Mindoro (Cavite, NCR, Rizal) and are read as Batangueno Tagalogs; in Mindoro as Taubuid (Batangan) Mangyan."
+  - "Chinese (102,577): up to the unit's PRC/Hong Kong/Macao citizens take those countries' mixes, the rest (Chinese Filipinos) eas.han.unspecified: no cited Hokkien/Cantonese split found."
+  - "Three proposed leaves (taxonomy/proposed/phl_new_leaves.csv: aun.negros_bukidnon, aun.yogad, aun.kamigin) fall back to existing leaves until merged."
+stale: false
+sources_used:
+  - https://psa.gov.ph/content/ethnicity-philippines-2020-census-population-and-housing (workbook downloaded manually by the owner)
+  - https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM3/
+  - https://www.geoboundaries.org/api/current/gbOpen/PHL/ADM2/

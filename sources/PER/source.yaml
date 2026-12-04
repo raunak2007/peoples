@@ -1,0 +1,29 @@
+tier: 2a
+publisher: "Instituto Nacional de Estadística e Informática (INEI)"
+title: "Censos Nacionales 2017: XII de Población (Redatam CPV2017DI): P25 autoidentificación étnica (12+) and P11 lengua materna (3+) by district; national totals from Censos Nacionales 2025 (Ministerio de Cultura / INEI)"
+url: "https://censos2017.inei.gob.pe/bininei/RpWebStats.exe/CrossTab?BASE=CPV2017DI"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not found (INEI official statistics)"
+licence_risk: unknown
+licence_status: ok
+year: 2017
+retrieved: 2026-12-04
+sha256:
+  cpv2017_p25_etnia_distrito.csv.gz: df1d7d911333aacfc189fcefd85ab36d189579bc10753f12eb8badb0ef1d795b
+  cpv2017_p11_lengua_materna_distrito.csv.gz: 922a2bf26b2b57abe8f21b8ba3e2dcd1e698a2d59a8c900c3f62bf35b75ba5ba
+  per_admin_boundaries.shp.zip: 1d143891d3bd1392dfe2d006f4f913b0b01290a448b9aee4189a718613706ef8
+unit_level: "district (1,874 census districts on 1,873 polygons; Lima province 43 districts)"
+mix_level: null
+boundary_vintage: "OCHA COD-AB Peru ADM3 (IGN, valid 2020-07-14; CC BY-IGO), https://data.humdata.org/dataset/cod-ab-per"
+sample_fraction: null
+category_basis: [self_id, language, birthplace]
+fine_level: "district"
+fine_source: "INEI CPV 2017 P25 x district, raked to the 2025 census national shares and the 2025 departmental shares of indigenous and Afro-Peruvian people"
+known_problems:
+  - "District composition is 2017 (people 12+, applied to all ages); national totals are the 2025 census (national_targets.csv) and the 2025 departmental shares of the five largest indigenous and Afro-Peruvian departments. The 2025 census by district was not found."
+  - "Amazonian peoples named by the district's Amazonian mother tongues (P11), not by self-identification by people."
+  - "Post-2017 Venezuelans (1.6 M, UN DESA 2024) are added by the second-generation overlay over urban cells nationally; no district source on where they live."
+  - "Other immigrants (UN DESA 2024, 208k) placed like the 2017 speakers of a foreign mother tongue."
+stale: false

@@ -156,6 +156,55 @@ def oslo_fine() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
     return f, geo
 
 
+# Bergen, Trondheim and Stavanger (city detail audit 2, approach B): SSB 11366, population by bydel and
+# citizenship (264 citizenships, 1 January 2026). Each background country follows its own citizens in the
+# kommune ("C<code>") where the kommune has at least MIN_CIT of them, else its SSB world region's citizens,
+# else all foreign citizens; the residual follows Norwegian citizens. Citizenship stands in for country
+# background (naturalised immigrants and most of the second generation are Norwegian citizens). People with
+# an unknown bydel (code ..99) are left out of the shares. Polygons: Kartverket grunnkretser 2026
+# (sources/NOR/fetch_city.py) dissolved by the KLASS bydel - grunnkrets correspondence.
+FINE = RAW / "fine"
+BYDEL_KOMMUNER = {"4601": "Bergen", "5001": "Trondheim", "1103": "Stavanger"}
+MIN_CIT = 50
+
+
+def city_bydeler() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
+    from pipeline import finesplit as FS
+    d = pd.read_csv(FINE / "ssb11366_bydel_statsborgerskap_latest.csv", dtype=str)
+    d["count"] = pd.to_numeric(d["11366"], errors="coerce").fillna(0)
+    d = d[d.Region.str[:4].isin(BYDEL_KOMMUNER) & (d.Region.str[-2:] != "99") & (d.Region.str[-2:] != "00")]
+    d["parent_id"] = d.Region.str[:4]
+    cc = countries()
+    reg = {k: FS.origin_group(iso, "ssb_world_region") for k, (_, iso) in cc.items() if iso}
+    reg.update({"980": "G91", "990": "G92"})
+    rows = [d.assign(fcat="C" + d.Statsborg)]
+    rows.append(d[d.Statsborg.map(reg).notna()].assign(fcat=lambda x: x.Statsborg.map(reg)))
+    rows.append(d[d.Statsborg != "000"].assign(fcat="FOR"))
+    rows.append(d.assign(fcat="_T"))
+    f = pd.concat(rows).groupby(["Region", "parent_id", "fcat"], as_index=False)["count"].sum().rename(columns={"Region": "fine_id"})
+    # a country's own citizens place it only where the kommune has enough of them
+    kt = f.groupby(["parent_id", "fcat"])["count"].transform("sum")
+    f = f[~(f.fcat.str.match(r"^C\d") & (f.fcat != "C000") & (kt < MIN_CIT))]
+    pop = f[f.fcat == "_T"].set_index("fine_id")["count"]
+    k = pd.DataFrame(json.loads((CITY / "klass_bydel_grunnkrets_2026.json").read_text())["correspondenceMaps"])
+    geos = []
+    for kom, name in BYDEL_KOMMUNER.items():
+        gk = gpd.read_file(FINE / f"grunnkretser_{kom}_2026.geojson")
+        gk["grunnkretsnummer"] = gk.grunnkretsnummer.astype(str).str.zfill(8)
+        gk["fine_id"] = gk.grunnkretsnummer.map(dict(zip(k.targetCode, k.sourceCode)))
+        if gk.fine_id.isna().any():
+            raise ValueError(f"grunnkretser without bydel: {gk[gk.fine_id.isna()].grunnkretsnummer.tolist()[:5]}")
+        g = gk.dissolve(by="fine_id", as_index=False)[["fine_id", "geometry"]].to_crs(4326)
+        g["name"] = name + ", " + g.fine_id.map(dict(zip(k.sourceCode, k.sourceName)))
+        g["parent_id"] = kom
+        geos.append(g)
+    geo = pd.concat(geos, ignore_index=True)
+    geo["source_pop"] = geo.fine_id.map(pop).fillna(0)
+    if set(geo.fine_id) != set(pop.index):
+        raise ValueError(f"bydel polygons and table differ: {set(geo.fine_id) ^ set(pop.index)}")
+    return f[["fine_id", "parent_id", "fcat", "count"]], gpd.GeoDataFrame(geo, geometry="geometry", crs=4326)
+
+
 def crosswalk() -> pd.DataFrame:
     return pd.read_csv(HERE / "crosswalk.csv", dtype=str, keep_default_na=False).assign(share=lambda d: d.share.astype(float))
 
@@ -187,8 +236,11 @@ def run():
     # fine category of each source code inside Oslo: SSB world region (or the residual)
     from pipeline import finesplit as FS
     reg = {f"NO|{k}": FS.origin_group(iso, "ssb_world_region") for k, (_, iso) in countries().items() if iso}
-    reg.update({"NO|980": "G91", "NO|990": "G92", "NO|rest": "REST"})
-    m["fcat"] = m.source_code.map(reg).fillna("_T")
+    reg.update({"NO|980": "G91", "NO|990": "G92"})
+    # chain: own citizens (other cities), world region (Oslo and other cities), all foreign citizens
+    chain = {sc: f"C{sc[3:]}|{r}|FOR" for sc, r in reg.items()}
+    chain["NO|rest"] = "C000|REST"
+    m["fcat"] = m.source_code.map(chain).fillna("_T")
     counts = m.groupby(["unit", "group_id", "fcat"], as_index=False).agg(count=("count", "sum"), basis=("basis", "first"),
                                                                           confidence=("confidence", "first"))
     counts = counts.rename(columns={"unit": "unit_id"})
@@ -200,14 +252,18 @@ def run():
     units["admin_level"] = 2
     units["source_pop"] = units.unit_id.map(pop).fillna(0)
     fine, geo = oslo_fine()
+    fine2, geo2 = city_bydeler()
+    fine = pd.concat([fine, fine2], ignore_index=True)
+    geo = pd.concat([geo, geo2[geo.columns]], ignore_index=True)
     out = FS.disaggregate(counts, fine)
     FS.check_invariant(counts, out, ["group_id"])
     counts = out
     units = FS.replace_units(units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], geo)
     meta = {"sources": ["SSB 09817 (2024)", "SSB 07459 (2024)", "GISCO LAU 2024",
                         "SSB 13882 (2026, Oslo bydeler by world region)", "Oslo kommune BEF024 (2026)",
-                        "SSB grunnkretser 2026 + KLASS bydel correspondence"],
-            "unit_level": "kommune; Oslo split into 15 bydeler + Sentrum + Marka",
+                        "SSB grunnkretser 2026 + KLASS bydel correspondence",
+                        "SSB 11366 (2026, bydeler of Bergen, Trondheim, Stavanger by citizenship)"],
+            "unit_level": "kommune; Oslo split into 15 bydeler + Sentrum + Marka; Bergen (8), Trondheim (4), Stavanger (9) into bydeler",
             "units": int(len(piv)), "unmatched_units": sorted(set(piv.index) - set(units.unit_id)),
             "population": float(pop.loc[piv.index].sum()), "immigrants_and_children": float(tot.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],

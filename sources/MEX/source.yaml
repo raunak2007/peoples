@@ -15,9 +15,12 @@ sha256:
   iter_00_cpv2020_csv.zip: 9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60
   mg_2020_integrado.zip: 98ccee5e796da1e00a3c6fa3d7d821d16b8cc407a16d782f9ce0d072b9dfcac7
   clasif_702825198701.pdf: 6b96ad3536e980e5c50171dabe3f2b097dee30bb31c737cd362f1a33f4a658c4
+  ageb_mza_urbana_<ee>_cpv2020_csv.zip (32 states): see data/raw/mex/fine/resageburb2020_zip_sha256.txt (zips deleted after extraction to resageburb2020_ethnic.parquet)
 unit_level: Municipio (2,469)
 mix_level: null
 boundary_vintage: Marco Geoestadístico 2020 (INEGI), 00mun
+fine_level: "AGEB (Marco Geoestadístico 2020 layer 00a: 63,982 urban, 17,469 rural); municipal counts placed by pipeline.build.refine_fine after the overlays: urban AGEBs by RESAGEBURB 2020 (P3YM_HLI, PHOG_IND, POB_AFRO, POBTOT), rural AGEBs by the ITER values of their localities (00lpr points)"
+fine_source: "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ageb_mza_urbana_<ee>_cpv2020_csv.zip; ITER 2020 and mg_2020_integrado.zip (00a, 00lpr) as above"
 sample_fraction: 0.12  # cuestionario ampliado: about 4 million of 35 million dwellings, weighted (FACTOR); totals scaled to the full-count ITER population
 category_basis: [self_id, language, modelled, residual]
 known_problems:
@@ -26,11 +29,13 @@ known_problems:
   - 1.06M persons are both indigenous and Afro-Mexican; each counts 1/2 to each group, so Afro-Mexican is 1.6% here against INEGI's 2.0%.
   - Speakers of an indigenous language who do not self-ascribe (0.37M) are in the mestizo residual.
   - No data on white, European, East Asian or other origins; "Mexican mestizo" is a residual.
-  - Positions inside a municipality follow the population grid only; large northern municipalities show seams.
+  - Inside municipalities groups are placed by AGEB (urban AGEB tables, rural localities); inside an AGEB by the population grid. Speakers follow P3YM_HLI; self-ascribed non-speakers named by language follow PHOG_IND (people in households whose head or spouse speaks an indigenous language); "Indigenous, no group specified" (self-ascribed non-speakers in municipalities with few speakers) follow total population, because no AGEB table has self-ascription; Afro-Mexicans follow POB_AFRO; mestizo and White Mexicans follow POBTOT - PHOG_IND - POB_AFRO.
+  - AGEB and locality values shown as '*' take the municipality's remainder (ITER municipal value minus the shown values), shared by population (92k AGEBs and localities, 14k speakers).
   - Encuesta Intercensal 2025 (released 2026-09-22) would be newer; its microdata were not used (see NOTES.md).
 stale: false
 sources_used:
   - https://www.inegi.org.mx/contenidos/programas/ccpv/2020/microdatos/Censo2020_CA_eum_csv.zip
   - https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip
   - https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/889463807469/mg_2020_integrado.zip
+  - https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/ageb_manzana/ (RESAGEBURB, 32 states)
   - https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825198701.pdf (Clasificaciones del Censo 2020, INALI language codes)

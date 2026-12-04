@@ -1,0 +1,27 @@
+tier: 2b
+publisher: "Haut-Commissariat au Plan (HCP)"
+title: "RGPH 2014, Indicateurs communaux - Individus (langues locales utilisées, non exclusives), fitted to RGPH 2024 national and regional language shares"
+url: "https://rgph2014.hcp.ma/file/190479/"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not stated"
+licence_risk: unknown
+licence_status: ok
+year: 2014
+retrieved: 2026-12-04
+sha256:
+  rgph2014_indicateurs_communaux_individus.xlsx: c20c1f7d08c1089bf4610f81a0eac89516a278fddb24b8577588284e2fc9a2d0
+  kontur_boundaries_MA_20230628.gpkg.gz: b560d925161a061060b4fa52d22d74897619f8ee241ed9a28b5d092978c97aaa
+unit_level: "commune and city arrondissement (1,504 matched + 21 per-province pools)"
+mix_level: null
+boundary_vintage: "OpenStreetMap communes via Kontur Boundaries 2023-06-28 (ODbL), https://data.humdata.org/dataset/kontur-boundaries-morocco"
+sample_fraction: null
+category_basis: [language, birthplace]
+fine_level: "commune / arrondissement"
+fine_source: "HCP RGPH 2014 commune indicators"
+known_problems:
+  - "Language used, not self-identified ethnicity (as before; see NOTES.md)."
+  - "Commune shares are 2014; national and regional totals are RGPH 2024. 2024 commune tables exist only on a Superset dashboard, not used."
+  - "Southern provinces mapped as Western Sahara (ESH) are outside Morocco's grid and get no counts."
+stale: false

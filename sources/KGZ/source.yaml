@@ -1,0 +1,31 @@
+tier: 2a
+publisher: "National Statistical Committee of the Kyrgyz Republic (NSC)"
+title: "Population and Housing Census of the Kyrgyz Republic 2022, Book III: Regions of the Kyrgyz Republic (9 volumes: 7 oblasts, Bishkek, Osh), table 3.2 'Distribution of the population by the most numerous ethnic groups and territory'"
+url: "https://stat.gov.kg/ru/publications/perepis-naseleniya-i-zhilishnogo-fonda-kyrgyzskoj-respubliki-2022-goda-kniga-iii/"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "NSC publications; site licence page CC BY-NC-SA 4.0 (stat.gov.kg/ru/ATTRIBUTION-NONCOMMERCIAL-SHAREALIKE-4-INTERNATIONAL/). Boundaries: geoBoundaries KGZ ADM1/ADM2 (2010), CC BY-SA 3.0. City points: GeoNames, CC BY 4.0"
+licence_risk: medium
+licence_status: ok
+year: 2022
+retrieved: 2026-12-04
+sha256:
+  fine/census2022_book3_*.txt.gz: "text of the 9 PDFs (pdftotext -layout); PDF hashes in data/raw/kgz/fine/SOURCES.txt"
+  geoBoundaries-KGZ-ADM2.geojson: 86317da436648698a37f0802ccfffb405ef1332a7a4c3f2b60b3991e0adedc77
+  geoBoundaries-KGZ-ADM1.geojson: b88cf14f6f932318bb9ffcb5fe613f663ac352d3adaec3c69707b44f1db3ef36
+  fine/geonames_KG.zip: 654df7f0eb2cb02a7c25403b1f534785ef2d40a02460fb93962d19866b87434a
+unit_level: "rayon (40) + Tokmok (ADM2 polygons) + 12 cities of oblast/republic significance as circles around GeoNames points (area at 4,000 people per km²); rescale group = oblast (Bishkek with Chuy, Osh city with Osh oblast)"
+mix_level: null
+boundary_vintage: "geoBoundaries KGZ ADM2 (2010, 41 units; Ait-Matov rayon = Kara-Buura); no city polygons"
+fine_level: "rayon / city (54 units)"
+fine_source: "NSC Census 2022 Book III, table 3.2"
+sample_fraction: null
+category_basis: [self_id, residual, citizenship]
+known_problems:
+  - "Table 3.2 lists only each unit's largest groups; a rayon's 'other' is spread over the oblast's groups the rayon does not list (by what the oblast table leaves after the rayons), so small groups are approximate below the oblast."
+  - "Cities other than Tokmok have no polygons: a circle stands in for the city (city dots fill the circle; suburbs outside it take their rayon's mix)."
+  - "Bishkek's four districts are in the table but have no polygons; the city is one unit."
+  - "'Peoples of India and Pakistan' (students, 2,443) take the IND and PAK origin mixes 2:1 (assumption)."
+  - "Placement inside a rayon follows the 2025 grid only (no GREG): mixed Kyrgyz/Uzbek rayons (Aravan, Kara-Suu, Nookat, Uzgen, Suzak, Bazar-Korgon) are uniform inside."
+stale: false

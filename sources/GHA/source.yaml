@@ -1,46 +1,47 @@
-tier: 2b
-publisher: The DHS Program (ICF) / Ghana Statistical Service (GSS)
-title: 'Ghana Demographic and Health Survey 2022 (GH2022DHS): women''s (IR) and men''s (MR) individual recodes, ethnicity
-  v131/mv131; GPS cluster file GHGE8AFL'
-url: https://dhsprogram.com/data/dataset/Ghana_Standard-DHS_2022.cfm
+tier: 2a
+publisher: Ghana Statistical Service (GSS)
+title: '2021 Population and Housing Census (PHC 2021), StatsBank: population by major ethnic group (Ghanaians) and by nationality,
+  all ages, both sexes, by district'
+url: https://statsbank.statsghana.gov.gh/pxweb/en/PHC%202021%20StatsBank/ (API https://statsbank.statsghana.gov.gh/api/v1/en/PHC%202021%20StatsBank/Population/ethnic_table.px
+  and .../Population/nationality_table.px)
 mirror_url: null
 manual_fetch: false
-account_required: true
-licence: 'DHS terms of use: non-commercial, no redistribution of microdata; aggregated results only (https://dhsprogram.com/data/terms-of-use.cfm;
-  project 251087). Boundaries: geoBoundaries gbOpen (open licence per country, https://www.geoboundaries.org)'
-licence_risk: non_commercial
+account_required: false
+licence: 'GSS StatsBank, free use with attribution (as published on the site; to be confirmed). Boundaries: geoBoundaries gbOpen
+  (open licence per country, https://www.geoboundaries.org). UN DESA International Migrant Stock 2024 (via Our World in Data, CC BY 4.0)
+  for the residual nationality groups.'
+licence_risk: unknown
 licence_status: ok
-year: 2022
-retrieved: '2026-12-01'
+year: 2021
+retrieved: '2026-12-04'
 sha256:
-  GHIR8CDT.ZIP: 6ef03355ddbe263c6717f9a8cd16ecabced9065b56bc87a132bc28006b7f8758
-  GHMR8CDT.ZIP: d2d1c6f2f4edd061443573263e8e169ff69248ff6bd5311da9a6b55d155f895a
-  GHGE8AFL.ZIP: 4a9ce2d02cd43adb8dac9f7de51cb44095a13918bb6e5f847f1348dd00a1366d
-  ../gha/geoBoundaries-GHA-ADM1.geojson: 9b4a91bb9b870f18af1069bf52f16e468b278ebf9d5e6662fd6aa038209fa94f
-  ../gha/geoBoundaries-GHA-ADM2.geojson: 389cc0512e22270bc48bdd8092e85b9fc4e423019a65bc54b825920c52d60a3f
-unit_level: district (geoBoundaries ADM2) where >= 50 respondents in >= 3 clusters (87 units); the other districts of each
-  region merged into 'rest of <region>' (15 units); 102 units in all
+  fine/phc2021_ethnic_district.csv: e9636ed92e448c408d5dc6c550fb1543104b061849a97c43bcd4b822e5a4c2e5
+  fine/phc2021_nationality_district.csv: 5274958387015cc7a903e6c86f11976ca16d072b760afaa38bd280b80c555493
+  geoBoundaries-GHA-ADM1.geojson: 9b4a91bb9b870f18af1069bf52f16e468b278ebf9d5e6662fd6aa038209fa94f
+  geoBoundaries-GHA-ADM2.geojson: 389cc0512e22270bc48bdd8092e85b9fc4e423019a65bc54b825920c52d60a3f
+unit_level: district (261 census districts on 260 geoBoundaries ADM2 polygons; Guan District, created in 2021 from Biakoye, counted
+  with Biakoye; sub-metros not used)
 mix_level: null
-boundary_vintage: geoBoundaries gbOpen GHA ADM1/ADM2 (current release, retrieved 2026-12-01); not the survey frame's boundaries
-sample_fraction: 0.000635
+boundary_vintage: geoBoundaries gbOpen GHA ADM1/ADM2 (current release, retrieved 2026-12-01; 260 districts, before the 2021 Guan split)
+sample_fraction: null
 category_basis:
-- residual
 - self_id
+- citizenship
+- residual
 known_problems:
-- 'Survey sample: 22,058 respondents (women 15-49 and men 15-59); regional shares carry sampling error, especially for small
-  groups and for units near the 50-respondent minimum.'
-- Only adults of reproductive age are interviewed; children and older people are assumed to share the composition of respondents
-  in the same unit.
-- GPS cluster points are displaced up to 2 km (urban) and 5 km (rural; 1% up to 10 km), so clusters near unit boundaries can
-  fall in the neighbouring unit.
-- Unit totals are the 2025 population grid, not the survey's weighted population, so national shares differ from the survey
-  report where the grid distributes people between regions differently from the survey frame (see NOTES.md).
-- Placement inside each unit is modelled from GREG homelands (D-020); 'other'/'don't know' answers are resolved to the unit's
-  stated composition (D-033).
-- Ethnicity is recorded as 8 major groupings; Mole-Dagbani, Ga-Dangme, Grusi, Gurma and Mande are split into leaves with approximate
-  census proportions, localised by GREG homelands or restricted to their regions (low confidence). Akan stays one leaf (waf.akan.unspecified),
-  as in GREG.
+- 'The census publishes eight major groupings (plus "other") by district: Akan, Ga-Dangme, Ewe, Guan, Gurma, Mole-Dagbani, Grusi,
+  Mande. Sub-groups (Asante, Fante, Dagomba, Konkomba ...) are split with the crosswalk shares (2000 census for Akan, approximate
+  census proportions for the others; low confidence), placed by GREG homelands or restricted to home regions ("within:").'
+- Ethnicity was asked of Ghanaians by birth and dual nationals; naturalised Ghanaians (53,000) go to unk.unspecified and are
+  resolved to the district's stated composition; "other" (1.6%) likewise (D-033).
+- 'Foreign nationals (294,000) by nationality: seven named ECOWAS countries take their origin mixes; other ECOWAS, other Africa,
+  America, Asia, Europe and Oceania take the UN DESA 2024 stock mix of those countries in Ghana (low confidence).'
+- 2021 census shares on the 2025 population grid per district.
+- Placement inside each district is modelled from GREG homelands (D-020).
 stale: false
 sources_used:
-- https://dhsprogram.com/data/dataset/Ghana_Standard-DHS_2022.cfm
+- https://statsbank.statsghana.gov.gh/api/v1/en/PHC%202021%20StatsBank/Population/ethnic_table.px
+- https://statsbank.statsghana.gov.gh/api/v1/en/PHC%202021%20StatsBank/Population/nationality_table.px
 - https://www.geoboundaries.org/api/current/gbOpen/GHA/
+fine_level: "district (261 census districts); was DHS 2022, 87 ADM2 units + 15 'rest of region' units"
+fine_source: "GSS PHC 2021 StatsBank ethnic_table.px and nationality_table.px (downloaded for the city-detail audit 2, data/raw/gha/fine/)"

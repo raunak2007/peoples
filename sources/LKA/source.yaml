@@ -1,0 +1,36 @@
+tier: 2a
+publisher: "Department of Census and Statistics (DCS), Sri Lanka"
+title: "Census of Population and Housing 2024, table A6: Population by ethnicity and district according to Divisional Secretary's Division, 2024"
+url: "https://www.statistics.gov.lk/Population/StaticalInformation/CPH2024/PopulationA/A6"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not stated (DCS government publication). Boundaries: geoBoundaries gbOpen LKA ADM3/ADM2 (OCHA ROAP, Survey Department of Sri Lanka 2020), CC BY 3.0 IGO"
+licence_risk: unknown
+licence_status: ok
+year: 2024
+retrieved: 2026-12-04
+sha256:
+  fine/CPH2024_A6_ethnicity_by_DS.xlsx: 1b27e53e0c37d760b2fab0f480b62259edf77661d56ad6314801d6a1ef81691c
+  fine/CPH2024_A7_religion_by_DS.xlsx: e0012c7c463f737ef4cd00a1d9e5ac130f52fe68dcc4326e6067b6d6248a270b
+  bound/geoBoundaries-LKA-ADM3.geojson (downloaded; stored simplified 0.0003 deg as .parquet): f5161b95c2aa94a683b505b6efc7f4e2fe19013fc52839c810893df985cbcf76
+  bound/geoBoundaries-LKA-ADM3.parquet: f711662d324bec70d3161b2164571bdc0ce7565560863fd221ea104737741253
+  bound/geoBoundaries-LKA-ADM2_simplified.geojson: 466c6a34f9998fcf83f3bf66d07c230b78a4b97cbe95aad68500222483efb724
+unit_level: "Divisional Secretary's division (340 in 2024; 330 polygons of 2020, the 10 newer divisions merged with the division they were carved from); rescale group = district (25)"
+mix_level: null
+boundary_vintage: "geoBoundaries LKA ADM3 (OCHA ROAP / Survey Department, 2020)"
+fine_level: "DS division (340 in the table, 330 units)"
+fine_source: "DCS CPH 2024 table A6"
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - "Ten DS divisions created after 2020 (Kalmunai North, Wanduramba, Madampagama, Rathgama, Kothmale West/East, Mathurata, Nildandahinna, Thalawakele, Norwood, Kalthota) have no polygon and are merged with their parent; Kalmunai North (Tamil) and Kalmunai (Moor) are therefore one unit."
+  - "Placement inside a DS division follows the 2025 population grid only (GN-division ethnicity tables were not found)."
+  - "'Other' (9,160) -> unk.no_response, spread to the unit's mix."
+  - "Religion (A7) is in hand but not used: the taxonomy has no religion-based leaves for Sri Lanka."
+stale: false
+sources_used:
+  - https://www.statistics.gov.lk/Population/StaticalInformation/CPH2024/PopulationA/A6
+  - https://www.statistics.gov.lk/Resource/en/Population/CPH_2024/CPH2024_Final_Eng.pdf (Table 6.1.8, national check)
+  - https://www.geoboundaries.org/api/current/gbOpen/LKA/ADM3/
+  - https://www.geoboundaries.org/api/current/gbOpen/LKA/ADM2/

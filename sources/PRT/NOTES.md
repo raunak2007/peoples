@@ -33,3 +33,28 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 ## Audit 5 (1 Dec 2026)
 
 `crosswalk.csv` regenerated with `write_crosswalk()` against the current origin-country builds and `taxonomy/diaspora_overrides.csv` plus the proposed `taxonomy/proposed/europe_overrides.csv` (audit 5). Rows without an origin-mix note were not changed. This removes stale origin mixes from before the audit 3-4 country fixes (Albania 8% Greek / 6.5% Aromanian, Venezuela 12.6% Afro-Venezuelan, Bolivia 31% Quechua, São Tomé 'Fang', old Guinea-Bissau, Turkey 4.6% 'Arab (Turkey)'), and gives Ukrainian citizens/refugees the Razumkov 2017 mix (Ukrainian 0.92, Russian 0.06) instead of the 2001 census (Russian 0.18). Confidence of the affected rows is unchanged (medium for named countries). Fang (São Tomé) and the old Guinea-Bissau mix are gone. Not done: Roma (overlay proposed; INE ICOT 2023); White Brazilians shown as Spanish is fixed by D-041 (owner) at the next build.
+
+## NUTS 3 regional mix (city detail, 4 Dec 2026)
+- `pipeline.nuts3mix`: each of the 25 NUTS 3 regions splits its grid EU-born and non-EU-born into
+  countries by its own foreign citizens (Eurostat census 2021 `cens_21ctz_r3`, in
+  `data/raw/eurostat_fine/`), by IPF to the region's grid totals and the national migr_pop1ctz 2021
+  counts (so national country totals are unchanged). Cells are assigned to NUTS 3 by centre (GISCO
+  NUTS 2021). Each country's ethnic mix comes from the new `crosswalk.csv` blocks `PT|C|<ISO3>`
+  (origin_mix, leaves >= 0.1% of the origin, renormalised per origin). The old class rows `PT|EU_OTH`
+  and `PT|OTH` are still written but no longer used.
+- Citizenship stays the proxy: `cens_21cob_r3` has country of birth per NUTS 3 too, but would give
+  157,000 Angola-born and 65,000 Mozambique-born (mostly retornados) the Angolan / Mozambican mix.
+- `crosswalk.csv` was regenerated (`python3 sources/PRT/adapter.py crosswalk`). The refresh of the
+  origin mixes alone (old class rows, old vs new) moves Han -86% (China's build splits Han), Spanish
+  -48% (Spain's build has Catalans, Andalusians ...), Germans +24%, Italians -9%, Ovimbundu -17%;
+  dropping the class-level tail cut (REST_MIN) lowers the other non-EU groups by ~4%.
+
+### Verification (build 4 Dec 2026)
+- Final totals vs the 3 Dec build: Portuguese +0.1%, Pardo Brazilians -0.3%, White Brazilians +0.1%,
+  Cape Verdeans -3.2%, English -1.0%, Ukrainians -1.4%, Romanians +1.1%, Hindi +2.2%, Bengali -1.1%;
+  Italians -11.5%, Spanish -47%, Han -86%, Germans +22% (mix refresh, above).
+- Regional distribution of dots vs the census citizenship table (index of dissimilarity across the
+  25 NUTS 3, before -> after): Cape Verdeans 0.36 -> 0.06 (Lisbon AML 47 -> 79% of them, census
+  81%), English 0.52 -> 0.21 (Algarve 7 -> 29%, census 49% of UK citizens), Ukrainians 0.23 -> 0.12,
+  South Asians 0.24 -> 0.14, Brazilians 0.08 -> 0.08.
+- Build 56 s (was 13 s), peak RSS 2.3 GB.

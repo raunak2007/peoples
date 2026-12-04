@@ -69,3 +69,18 @@ municipalities grew less than the national grid). still_unlabelled_pop = 8.
   (taxonomy/proposed/africa_renames.csv).
 - White share (Census 2011 8.9% vs Census 2022 7.3%), Chinese South Africans and a move to Census 2022 wards are
   code/data changes (taxonomy/proposed/africa_notes.md).
+
+## Census 2022 municipal totals (city detail audit 2, 4 Dec 2026)
+- Each local municipality's population group counts are now Census 2022 (Stats SA dissemination API,
+  `data/raw/zaf/fine/statssa_census2022_2011_popgroup_municipality.csv`; 213 municipalities, codes equal
+  to the 2016 ward parents). `refresh_2022` scales each group's 2011 ward x first-language IPF cells
+  inside its municipality to the 2022 total, so the 2011 ward and language pattern of each group is
+  kept and the municipal totals are 2022. Census 2022 publishes no ward or language table.
+- National shares: Black African 79.2 -> 81.5%, Coloured 8.9 -> 8.2%, Indian/Asian 2.5 -> 2.7%,
+  White 8.9 -> 7.3%, other 0.5 -> 0.4% (equal to Census 2022). Final totals: Afrikaner -20%, white
+  English -18%, Coloured -10.5%, Indian +11%, Xhosa / Tswana / Sotho / Ndebele +4 to +5%, Zulu +1%;
+  migrant groups added by resolve and overlays unchanged within 1-2% (except small groups).
+- Metros (white share 2011 -> 2022): Johannesburg 12.3 -> 7.0%, Tshwane 20.1 -> 13.4%, Cape Town
+  15.7 -> 16.2%, eThekwini 6.6 -> 6.0%; Cape Town Coloured 42.4 -> 35.1%, eThekwini Indian 16.5 ->
+  19.7%. Ward share correlation with 2011 inside each metro 0.995-1.000.
+- Build 68 s, peak 2.0 GB.

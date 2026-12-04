@@ -59,7 +59,22 @@ def _fill(cells: C.Cells, lab: np.ndarray, max_km: float) -> tuple[np.ndarray, d
     return lab, info
 
 
-def model_regions(iso3: str, units, counts: pd.DataFrame, max_km: float = 50.0, block_rows: int = 512) -> AdapterResult:
+def unit_labels(cells: C.Cells, units, max_km: float = 50.0, block_rows: int = 512) -> tuple[np.ndarray, dict]:
+    """Label i+1 for the i-th unit polygon on every populated cell (lean fill within max_km)."""
+    orig_rows = C.BLOCK_ROWS
+    C.BLOCK_ROWS = block_rows
+    try:
+        u = units.reset_index(drop=True)
+        ulab = C.rasterize_labels(cells, u.geometry, np.arange(1, len(u) + 1, dtype=np.uint32))
+    finally:
+        C.BLOCK_ROWS = orig_rows
+    return _fill(cells, ulab, max_km)
+
+
+def model_regions(iso3: str, units, counts: pd.DataFrame, max_km: float = 50.0, block_rows: int = 512,
+                  ulab: np.ndarray | None = None) -> AdapterResult:
+    """`ulab`: optional unit labels from `unit_labels(cells, units)` (label i+1 = i-th row of `units`),
+    for adapters that need the units' grid population before fitting their counts (CHN)."""
     iso3 = iso3.upper()
     orig_rows = C.BLOCK_ROWS
     C.BLOCK_ROWS = block_rows
@@ -68,8 +83,13 @@ def model_regions(iso3: str, units, counts: pd.DataFrame, max_km: float = 50.0, 
         u = units.reset_index(drop=True).copy()
         u["unit_id"] = u["unit_id"].astype(str)
         u["label"] = np.arange(1, len(u) + 1, dtype=np.uint32)
-        ulab = C.rasterize_labels(cells, u.geometry, u["label"].to_numpy())
-        ulab, uinfo = _fill(cells, ulab, max_km)
+        if ulab is None:
+            ulab = C.rasterize_labels(cells, u.geometry, u["label"].to_numpy())
+            ulab, uinfo = _fill(cells, ulab, max_km)
+        else:
+            if len(ulab) != len(cells.pop) or int(ulab.max(initial=0)) > len(u):
+                raise ValueError("ulab does not match the cells or the units")
+            uinfo = {}
         G = M.greg()
         bx, by = _xy(cells, np.array([0, len(cells.idx) - 1]))
         cols = cells.idx % cells.shape[1]

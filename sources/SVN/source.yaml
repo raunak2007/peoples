@@ -1,0 +1,26 @@
+tier: 3
+publisher: "Statistični urad Republike Slovenije (SURS); GISCO (municipal polygons and 2024 population)"
+title: "National targets (census 2002 ethnicity for citizens + 2025 foreign citizens; national_targets.csv) placed by municipality with SiStat 05E4030S, immigrants (first residence abroad) by origin group, 2021"
+url: "https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/05E4030S.px"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "SURS: free reuse with attribution (https://www.stat.si/StatWeb/en/StaticPages/Index/Terms-of-use); GISCO LAU: © EuroGeographics / European Union"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-04
+sha256:
+  fine/sistat_05E4030S_foreignborn_municipalities.csv: 01501ef7d541761d5fffa2dc68445fe6b3d2c2deccfde73ca197142a4be363e8
+  LAU_RG_01M_2024_4326.gpkg (stored in data/raw/nor): f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
+unit_level: "municipality (212)"
+mix_level: "national targets; municipal placement modelled (IPF seeded by immigrants by origin group)"
+boundary_vintage: "GISCO LAU 2024 (SI, 212)"
+sample_fraction: null
+category_basis: [modelled]
+known_problems:
+  - "Slovenia has not counted ethnicity since 2002: the municipal split of every group is modelled from where immigrants of the matching origin group (former Yugoslavia, EU, other Europe, other) live; the second generation is assumed to live where the first does."
+  - "Serbs, Bosniaks, Croats, Albanians, Macedonians, Muslims and Montenegrins share one pattern (immigrants from former Yugoslavia)."
+  - "Hungarians are placed in the five bilingual Prekmurje municipalities (2% weight elsewhere) and Italians in the four bilingual coastal municipalities plus wherever EU-born live; the seed is an assumption, the totals are the targets."
+  - "Inside a municipality dots follow the WorldPop grid."
+stale: false

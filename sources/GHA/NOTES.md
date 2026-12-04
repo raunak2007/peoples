@@ -1,4 +1,56 @@
-# GHA: DHS regional adapter
+# GHA: PHC 2021 census adapter (district level)
+
+**Source (since 4 Dec 2026):** Ghana Statistical Service, 2021 Population and Housing Census, StatsBank
+(PxWeb API): `Population/ethnic_table.px` (major ethnic group of Ghanaians by district) and
+`Population/nationality_table.px` (nationality by district), all ages, both sexes, education total
+(`data/raw/gha/fine/`, downloaded for the city-detail audit 2). It replaces the DHS 2022 adapter
+(described below for the record), whose units were 87 districts with enough respondents and 15
+"rest of region" units.
+
+## Method (`sources/GHA/adapter.py`)
+- Units: the 260 geoBoundaries ADM2 districts. The 261 census districts match by normalised name, 22
+  by a hand table (`NAMES`); Guan District (Oti, created 2021 out of Biakoye) has no polygon and is
+  counted with Biakoye. Sub-metro rows (AMA-, KMA-, TMA-, STMA-, CCMA-) are dropped: they sum to their
+  metropolis.
+- Codes per district: the eight major groupings + "Others" of Ghanaians (by birth or dual; the
+  population asked the question) use the DHS adapter's codes 1-8 and 96 and its crosswalk rows
+  unchanged (Akan sub-groups from the 2000 census, Mole-Dagbani / Gurma / Grusi / Mande / Ga-Dangme
+  splits, "within:" regions); naturalised Ghanaians (no ethnicity asked) -> code 99,
+  `unk.unspecified`; foreign nationals -> `F|<ISO3>` codes with the origin country's mix
+  (`origin_mix`), the residual nationality groups (other ECOWAS, other Africa, America, Asia,
+  Europe, Oceania) by the UN DESA 2024 migrant stock in Ghana. `python3 sources/GHA/adapter.py
+  crosswalk` regenerates the nationality rows and keeps the ethnic rows.
+- Each district's census mix x its 2025 grid population. Multi-leaf codes are split over districts
+  as in `sources/_dhs/dhs_regional.py` step 6 (homeland 90% / population 10%, IPF to the crosswalk
+  shares); `model_regions` places each district's totals inside it by GREG homelands (D-020).
+- The DHS raw files in `data/raw/dhs/gha/` are no longer read (they stay, uncommitted; DHS terms:
+  aggregated results only). The old adapter's code is in git history.
+
+## Check (build 2026-12-04)
+- National shares (all people): Akan 46.2% (census, of Ghanaians: 45.7%; DHS build 44.7%),
+  Mole-Dagbani 18.5 (18.5; 18.3), Ewe 12.9 (12.8; 12.9), Ga-Dangme 7.0 (7.1; 7.9), Gurma 6.4 (6.4;
+  6.6), Guan 3.3 (3.2; 3.3), Grusi 2.7 (2.7; 3.5), Mande 2.1 (2.0; 2.8), foreign nationals 0.9 (new:
+  Hausa 35k, Mossi 30k, Yoruba 23k, Fula, Igbo, Ewe of Togo, Kabye ...). Census "other" and
+  naturalised are resolved into the stated groups, so groups are about 1.8% above their census
+  share of Ghanaians.
+- District shares against the census (correlation over all districts, before -> after): Mande
+  0.25 -> 1.00, Ga-Dangme 0.68 -> 1.00, Guan 0.67 -> 1.00, Grusi 0.79 -> 1.00, Gurma 0.83 -> 1.00,
+  Akan 0.90 -> 1.00, Mole-Dagbani 0.90 -> 1.00, Ewe 0.94 -> 1.00. D across districts: Greater
+  Accra Ga-Dangme 0.33 (census) / 0.22 (DHS build) / 0.31 (now); Ashanti Mole-Dagbani 0.26 / 0.03 /
+  0.26 and Ewe 0.31 / 0.02 / 0.31 (Ashanti was mostly "rest of region" in DHS); Northern
+  Mole-Dagbani 0.62 / 0.50 / 0.60; Upper East Grusi 0.87 / 0.66 / 0.87.
+- Build 44 s, peak 1.9 GB.
+
+## Not done
+- Akan sub-groups by district: `phc2021_ghlang_literacy_district.csv` (literacy by Ghanaian language:
+  Asante Twi, Akuapem Twi, Fante, Nzema ...) could localise Asante / Fante / Akuapem / Nzema inside
+  regions; not used yet (literacy language is a proxy, many non-Asante Akan read Twi).
+- PHC 2021 Volume 3C region-level detailed ethnicity (`gh2021_vol3c.pdf`) would update the 2000-census
+  Akan sub-group shares.
+
+---
+
+# (Before 4 Dec 2026) GHA: DHS regional adapter
 
 **Source:** Ghana Demographic and Health Survey 2022 (GH2022DHS): women's (IR) and men's (MR) individual recodes, ethnicity v131/mv131; GPS cluster file GHGE8AFL. Downloaded with the DHS project 251087 account (D-030, D-036) into
 `data/raw/dhs/gha/` (never committed). Boundaries: geoBoundaries gbOpen ADM1/ADM2 in `data/raw/gha/`.

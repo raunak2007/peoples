@@ -14,10 +14,15 @@ sha256:
   pertenencia-etnica-anexos-junio-2021.xlsx: b9eaa504b04db4230def4f2da381b539d46e32242b8637394be58c15db98c93e
   visor-pueblos-indigenas-06-2021.xlsx: 0db193f898269690a86ab8ab9137383b73143bac13e02536265ee2eb3c2fe55d
   MGN2023_MPIO_POLITICO.zip: d2449dd6b74af7e11ac0f899185d18b0de1e647b00f1ed82580c1561eb96a6c7
+  CNPV 2018 microdata, 33 department zips (catalogue 643): see data/raw/col/fine/cnpv2018_anm/sha256_outer_zips.txt (zips deleted after aggregation)
+  MGN_ANM_MANZANA_(Geopackage).zip: see data/raw/col/fine/MGN_ANM_MANZANA_gpkg_zip.sha256 (deleted after reduction)
+  MGN_ANM_SECCION_RURAL_(Geopackage).zip: d378dce96a5ce7fad830788a29929cca2e6b3bb81c601102df855d26aa747893
 unit_level: Municipio and área no municipalizada (1,122 in the tables; 1,121 polygons in MGN 2023)
 mix_level: null
 boundary_vintage: MGN 2023 (DANE); Mapiripana (ANM 94663) merged into Barrancominas (94343)
 sample_fraction: null
+fine_level: "census sección: 28k urban secciones (MGN 2018 anonymised manzanas, first 20 digits of the code) and 46k rural secciones; municipal counts placed by pipeline.build.refine_fine after the overlays (CNPV 2018 full-count microdata aggregated to the anonymised unit: self-recognition, pueblo, born abroad)"
+fine_source: "https://microdatos.dane.gov.co/index.php/catalog/643/get-microdata (CNPV2018_5PER_A2_<dd>.CSV, CNPV2018_MGN_A2_<dd>.CSV); https://geoportal.dane.gov.co/descargas/mgn-integrado/MGN_ANM_MANZANA_(Geopackage).zip; https://geoportal.dane.gov.co/descargas/mgn-integrado/MGN_ANM_SECCION_RURAL_(Geopackage).zip"
 category_basis: [self_id, residual]
 known_problems:
   - Uses DANE's adjusted figures (2021), not the raw 2018 census; the raw census undercounted NMAA by about 30%.
@@ -25,9 +30,13 @@ known_problems:
   - '"Ningún grupo étnico" (86%) is one "Mestizo (Colombia)" leaf: white and mestizo Colombians are not distinguished.'
   - About 60 small pueblos have no leaf yet and are pooled in "Other Amazonian" or "Other Andean" Indigenous.
   - The visor workbook's sheet 3 repeats its rows with the pueblo code overwritten as 1; the repeat is dropped.
-  - Large Amazonian municipalities and áreas no municipalizadas are single units.
+  - Large Amazonian municipalities and áreas no municipalizadas are single counting units; inside them (and every municipality) groups are placed by sección from the raw 2018 microdata (shares only; the adjusted totals stay). Units DANE anonymised to clase level (0.26M persons) have no polygon and do not inform placement.
+  - The microdata are under DANE's no-redistribution term: only the aggregated table in data/raw/col/fine (not committed) and the derived dots are used.
+  - White Colombians (overlay) and Venezuelans (2026 stock, second-generation overlay) have no sección data; they follow the "ningún grupo" and 2018 born-abroad patterns.
 stale: true  # 2018 shares predate most of the ~2.8M Venezuelan arrivals (brief section 5 displacement list)
 sources_used:
   - https://www.dane.gov.co/files/investigaciones/experimentales/demografia-poblacion/pertenencia-etnica/pertenencia-etnica-anexos-junio-2021.xlsx
   - https://www.dane.gov.co/files/investigaciones/boletines/grupos-etnicos/visor-pueblos-indigenas-06-2021.xlsx
   - https://geoportal.dane.gov.co/descargas/mgn_2023/MGN2023_MPIO_POLITICO.zip
+  - https://microdatos.dane.gov.co/index.php/catalog/643 (CNPV 2018 microdata, aggregated)
+  - https://geoportal.dane.gov.co/descargas/mgn-integrado/ (MGN 2018 integrado con CNPV: MGN_ANM_MANZANA, MGN_ANM_SECCION_RURAL)

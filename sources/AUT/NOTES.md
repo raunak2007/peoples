@@ -55,3 +55,29 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
   Macedonian vs born in ex-Yugoslavia 0.97 (0.88). Favoriten 10.7% Turkish-origin dots (6.2% born
   in Turkey; the dots include Kurds and the second generation) vs Hietzing 3.7% (1.0%).
 - Not done: Graz districts; a C mix for the rest of Austria (municipal country-of-birth tables).
+
+## Rest of Austria by NUTS 3 (city detail, 4 Dec 2026)
+- Outside Vienna (cells whose centre is not in Vienna), `pipeline.nuts3mix` splits each NUTS 3
+  region's grid EU-born and non-EU-born into countries by its own census 2021 country-of-birth table
+  (Eurostat `cens_21cob_r3`, 34 regions), by IPF to the regions' grid totals and to the national
+  table minus Vienna (AT130). This replaces the rest-of-Austria bucket shares and national bucket mixes.
+- Vienna keeps the Zählbezirk bucket split; each bucket is now split into countries by Vienna's own
+  census table (AT130), not the national one. Needed for consistent totals: 64% of the Poland-born,
+  63% of the Serbia-born and 48% of the Syria-born live in Vienna, so the national bucket mixes in
+  Vienna plus the true regional mixes elsewhere had dropped Poles by 26%.
+- Country ethnic mixes: new `crosswalk.csv` blocks `AT|C|<ISO3>` (origin_mix, leaves >= 0.1% of the
+  origin). The bucket and class rows are still written but no longer used.
+
+### Verification (build 4 Dec 2026)
+- Stage counts vs the 3 Dec stage: Austrians +0.2%, Germans -1.6%, Serbs -4.0%, Turks -3.4%,
+  Romanians -0.4%, Bosniaks -1.3%, Poles -2.8%, Syrians +5.3% (the census table counts 62,400
+  Syria-born against 52,300 in migr_pop3ctb of 1 Jan 2021), Afghan groups -11% (Pashtun, Tajik).
+- Final totals vs the 3 Dec build (the second-generation overlay re-targets each origin): every group
+  of 30,000+ within ±2.4% except Ukrainians +5.1% and Macedonians -6.2%; Pashtuns +6.0%.
+- Regional distribution of dots vs the census country of birth (D across the 35 NUTS 3, before ->
+  after): Germans 0.16 -> 0.03 (Salzburg 4.6 -> 6.9%, census 7.0%), Turks 0.14 -> 0.04 (Rheintal-
+  Bodensee 4.2 -> 8.3%, census 8.9%), Slovaks 0.22 -> 0.06 (Nordburgenland 0.9 -> 8.0%, census 7.8%),
+  Hungarians 0.14 -> 0.05, Romanians 0.20 -> 0.05, Bosniaks 0.20 -> 0.05 (Vienna 39 -> 27%, census
+  27%), Chechens (Russia-born) 0.16 -> 0.10.
+- Build 51 s (was 14 s), peak RSS 1.7 GB.
+- Not done: Graz Bezirke (data.graz.gv.at redirects); municipal country-of-birth tables.

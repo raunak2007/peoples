@@ -34,3 +34,25 @@ The 'Other' citizenship block (23,569) is now split with the census racial-origi
 
 Source: NSO Malta, Census of Population and Housing 2021, volume 1, table 4.3 (https://nso.gov.mt/wp-content/uploads/Census-of-Population-2021-volume1.pdf#page=150),
 racial-origin counts as reported by the auditors (6,511 Hispanic or Latino; 8,178 African; 6,101 more than one). Confidence: medium.
+
+## Grid placement (city detail, 4 Dec 2026)
+
+`adapter.py` replaces the Tier 4 homeland model; the national totals are still `national_targets.csv`.
+- `data/raw/mlt/census_grid_2021_MT_birthplace.csv` is extracted from the Eurostat Census 2021 grid V3
+  (`CENSUS_GRID_N_MT_2021.csv` in data/raw/bel/grid; STAT T, NAT, EU_OTH, OTH; 408 cells, 519,562
+  people, 25.7% born abroad).
+- IPF cell x group: rows = cell population, columns = targets. Seeds: Maltese and 'more than one
+  racial origin' <- born in Malta + 15% of the foreign-born; Italians, Bulgarians and the 'Other EU'
+  block <- born in another EU state; every other group <- born outside the EU. Cells < 50 people use
+  their 10 km cell's birthplace shares.
+
+### Verification (build 4 Dec 2026)
+- Final totals now follow the targets: Maltese 76.5% (target 76.6%; model build 62.2%), British
+  2.0%, English 0 (model build 8.0%, plus Scottish 1.3%, Welsh 0.4%). The model build's extra
+  foreigners came from the second-generation overlay, which applies the UN DESA 2024 birthplace stock
+  as a floor only in countries without an adapter: it added 104,600 people (UK-, Australia-born ...:
+  the returnee problem audit 4 removed from the targets). With the adapter only Ukraine-born are
+  raised (900).
+- Share of Maltese among dots (model build -> now): Gozo 34 -> 76%, Sliema / St Julian's / Gżira /
+  Msida 78 -> 60%, St Paul's Bay / Buġibba 66 -> 49%, Żejtun / Marsaskala / Birżebbuġa 61 -> 82%.
+- Build 18 s (was 4 s), peak RSS 1.4 GB.

@@ -11,6 +11,11 @@ Power Pivot model (`xl/model/item.data`, XPress9-compressed VertiPaq); the sheet
 totals only. Installing a parser was not allowed here. The census table is a full count with the
 same unit level and covers 99.4% of foreign residents in named categories.
 Upgrade path: read the Power Pivot model on a machine with Excel, or use the e-Stat API (needs an appId).
+Re-checked 4 Dec 2026 (city detail, `docs/reports/city_detail/impl_h.md`): e-Stat lists 25-12-t2 only
+as this workbook (DB/API versions exist for 25-12-01-1 and 25-12-03-1, which are national), and
+installing `pbixray` + `xpress9` was refused again. The gain would be the municipal split of "その他"
+(257,041, 7.4% of foreign residents; Kawaguchi 12,219, mostly Turkish citizens of Kurdish origin;
+Ōta 11,588; Shibuya, Shinjuku, Amagasaki), which now takes the national mix.
 
 **Mapping.**
 - 日本人 → `eas.japanese` (residual). Ryukyuan and Ainu are not counted by any source (rule 8);

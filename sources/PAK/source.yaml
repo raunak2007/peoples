@@ -5,14 +5,14 @@ url: https://www.pbs.gov.pk/result-excel/
 mirror_url: null
 manual_fetch: false
 account_required: false
-licence: "Census tables: not found (site footer '(c) 2026. All Rights Reserved'). Boundaries: OCHA COD-AB Pakistan (HDX cod-ab-pak), CC BY-IGO (https://creativecommons.org/licenses/by/3.0/igo/)"
+licence: "Census tables: not found (site footer '(c) 2026. All Rights Reserved'). Boundaries: OCHA COD-AB Pakistan (HDX cod-ab-pak), CC BY-IGO (https://creativecommons.org/licenses/by/3.0/igo/); geoBoundaries PAK ADM3 (Pathways Data), ODbL 1.0"
 licence_risk: unknown
 licence_status: ok
 year: 2023
 retrieved: 2026-12-01
-unit_level: "tehsil / taluka / sub-division / sub-tehsil (591 in Table 11), drawn as 384 units: 328 matched tehsils, 7 district-remainder units, 49 whole districts where 2023 tehsils do not match the 2022 polygons"
+unit_level: "tehsil / taluka / sub-division / sub-tehsil (591 in Table 11), drawn as 438 units: matched tehsils, Karachi's 30 sub-divisions in 19 units and Hyderabad's 4 talukas in 2 (geoBoundaries 2017 polygons), district remainders, and 10 whole districts; 39.6M people in remainders or whole districts (79.0M before 4 Dec 2026)"
 mix_level: null
-boundary_vintage: "OCHA COD-AB Pakistan adm3, valid on 2022-09-09 (v01); predates some 2023 tehsil and district changes"
+boundary_vintage: "OCHA COD-AB Pakistan adm3, valid on 2022-09-09 (v01); geoBoundaries PAK ADM3 (Pathways Data 2017, ODbL 1.0) for Karachi and Hyderabad; both predate some 2023 tehsil and district changes"
 sample_fraction: null
 category_basis: [language]
 known_problems:
@@ -20,7 +20,7 @@ known_problems:
   - Only 14 named mother tongues; 'Others' (1.4%) hides Khowar (most of Chitral), Gujari, Pahari/Pothwari, Torwali, Gujarati/Memoni and others, mapped to sas.unspecified (unk.other_unspecified in Balochistan, where 'Others' is largely Hazaragi/Dari).
   - The Punjabi/Saraiki/Hindko boundary is politically contested and self-reported; the 2023 census results were themselves disputed.
   - Mother tongue is a proxy for ethnicity (rule 6): e.g. Urdu speakers (Muhajirs) are a language community; Pashto speakers in Karachi are Pashtun.
-  - 79M people (33%) are drawn at district level or in a district remainder (Lahore, Karachi, Hyderabad, Quetta, Peshawar, Gujranwala and others) because 2023 tehsils could not be matched to the 2022 polygons.
+  - 39.6M people (16%) are drawn at district level or in a district remainder (Lahore except Lahore City, Peshawar, Quetta, Gujranwala and others) because 2023 tehsils could not be matched to the 2022 polygons; Karachi's sub-divisions are grouped into 19 units on the 2017 towns (Civil Lines on Clifton Cantonment, whose grid population is 2.5x the census's).
 stale: false
 sources_used:
   - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_kp_districts.xlsx
@@ -30,7 +30,9 @@ sources_used:
   - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_islamabad.xlsx
   - https://www.pbs.gov.pk/wp-content/uploads/2020/07/table_11_national.xlsx (check only)
   - https://data.humdata.org/dataset/cod-ab-pak (pak_admin_boundaries.gdb.zip, pak_admin_boundaries.xlsx)
+  - https://www.geoboundaries.org/api/current/gbOpen/PAK/ADM3/ (Karachi towns and cantonments, Hyderabad talukas)
 sha256:
+  gb/geoBoundaries-PAK-ADM3.geojson: ec6ff1aeeea79b035a81277d728408936dbe9d4b8caca12cf866379f083a8b0e
   t11/table_11_balochistan_districts.xlsx: e9a857c12142edc36b73f22cb7d10e95c3166fd859ecd3bc5f8fd17898966f07
   t11/table_11_balochistan_province.xlsx: 6cc4d46ce911342cddd37b5d26c67a474781b5c74c1a1307e007f44ff05aeb30
   t11/table_11_islamabad.xlsx: 9f919411195c49a54797a5685a570b041227cb88a73509920250deb7a1807766

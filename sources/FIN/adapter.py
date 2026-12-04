@@ -122,6 +122,41 @@ def helsinki_fine() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
     return f, g[["fine_id", "parent_id", "name", "source_pop", "geometry"]].to_crs(4326)
 
 
+# Espoo and Vantaa (city detail audit 2, approach B as for Helsinki): Helsinki Region Infoshare Aluesarjat
+# 004p, population by mother tongue (Finnish+Sámi / Swedish / other) by area, 31 December 2025 (already in
+# data/raw/fin/city/hel_004p_2025.csv), with HSY's seutukartta 2021 area polygons (CC BY 4.0): Espoo by its
+# 88 pienalueet, Vantaa by its 61 tilastoalueet. Rows "Muut" (no area) are left out of the shares.
+# Kauniainen (10,000 people) has only its total in 004p and stays one unit.
+FINE = RAW / "fine"
+CAPITAL = {"049": ("Espoo", "pien"), "092": ("Vantaa", "tila")}
+LANG_FCAT = {"Yhteensä": "_T", "Suomi ja saame": "FI_SA", "Ruotsi": "SV", "Muu kieli": "OTHER"}
+
+
+def capital_fine() -> tuple[pd.DataFrame, "gpd.GeoDataFrame"]:
+    d = pd.read_csv(CITY / "hel_004p_2025.csv", dtype=str, encoding="latin-1")
+    m = json.loads((CITY / "hel_004p_metadata.json").read_text())["variables"][0]
+    d["code"] = d.Alue.map(dict(zip(m["valueTexts"], m["values"])))
+    d = d[d["Ikä"] == "Yhteensä"]
+    d["count"] = pd.to_numeric(d[d.columns[3]], errors="coerce").fillna(0)
+    d["fcat"] = d["Äidinkieli"].map(LANG_FCAT)
+    fs, gs = [], []
+    for kunta, (name, level) in CAPITAL.items():
+        g = gpd.read_file(FINE / f"hsy_seutukartta_{level}_2021.geojson")
+        g = g[g.kunta.astype(str) == kunta].copy()
+        g["kokotun"] = g.kokotun.astype(str)
+        x = d[d.code.isin(set(g.kokotun))]
+        f = x.assign(fine_id=kunta + "-" + x.code, parent_id=kunta)[["fine_id", "parent_id", "fcat", "count"]]
+        names = x.drop_duplicates("code").set_index("code").Alue.str.replace(r"^\d+ \d+ ", "", regex=True)
+        g["fine_id"] = kunta + "-" + g.kokotun
+        g["parent_id"] = kunta
+        g["name"] = name + ", " + g.kokotun.map(names).fillna(g.kokotun)
+        g["source_pop"] = g.fine_id.map(f[f.fcat == "_T"].set_index("fine_id")["count"]).fillna(0)
+        g = g.dissolve(by="fine_id", as_index=False, aggfunc="first")
+        fs.append(f)
+        gs.append(g[["fine_id", "parent_id", "name", "source_pop", "geometry"]].to_crs(4326))
+    return pd.concat(fs, ignore_index=True), gpd.GeoDataFrame(pd.concat(gs, ignore_index=True), geometry="geometry", crs=4326)
+
+
 def fine_cat(code: str) -> str:
     if code in ("FI|246|Finnish", "FI|246|Sami"):
         return "FI_SA"
@@ -174,13 +209,18 @@ def run():
     units["admin_level"] = 2
     units["source_pop"] = units.unit_id.map(pop).fillna(0)
     fine, geo = helsinki_fine()
+    fine2, geo2 = capital_fine()
+    fine = pd.concat([fine, fine2], ignore_index=True)
+    geo = gpd.GeoDataFrame(pd.concat([geo, geo2], ignore_index=True), geometry="geometry", crs=4326)
     out = FS.disaggregate(counts, fine)
     FS.check_invariant(counts, out, ["group_id"])
     counts = out
     units = FS.replace_units(units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], geo)
     meta = {"sources": ["Statistics Finland StatFin 11rv (2025)", "Statistics Finland StatFin 11rm (2025)", "GISCO LAU 2024",
-                        "Helsinki Region Infoshare Aluesarjat vr_2025 (Helsinki osa-alueet by mother tongue)"],
-            "unit_level": "kunta (mainland); Helsinki split into 147 osa-alueet", "units": int(len(pop)),
+                        "Helsinki Region Infoshare Aluesarjat vr_2025 (Helsinki osa-alueet by mother tongue)",
+                        "Helsinki Region Infoshare Aluesarjat 004p 2025 (Espoo, Vantaa areas by mother tongue)",
+                        "HSY seutukartta pienalueet / tilastoalueet 2021"],
+            "unit_level": "kunta (mainland); Helsinki split into 147 osa-alueet, Espoo into 88 pienalueet, Vantaa into 61 tilastoalueet", "units": int(len(pop)),
             "unmatched_units": sorted(set(pop.index) - set(units.unit_id)), "population": float(pop.sum()),
             "foreign_background": float(pop.sum() - fin.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],

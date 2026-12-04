@@ -17,6 +17,12 @@ sha256:
   cbs_85458NED_herkomstland.json: 811efd581e76398e644b69dbc30f472f97855da2a6975d91abb2edadd86301a8
   cbs_85640NED_2025.json: dcf2d97fae31f71fa823180e3638e27649d4e53aed443622ebcd1c993a97cd64
   cbs_85640NED_herkomstland.json: 3321d5befeaa6777f6ae55c70c2c3c0eb83848e43d3b1a8afb7ac2e50bc8f05a
+  city/kwb2026_page1.json: 101f445ce13df5394942d2b3fc675bb93e4faf58fd3b00e54e76f1d725b11cc3
+  city/kwb2026_page2.json: 79502f129a07be2813b40defec8d59f4789b88593654fbcdbff681e65ef28760
+  fine/ams_bbga_bevmig_2024_2026.csv.gz: e300005769fd7cf070f04f2defe747b3c9815255c6f47308c2bd0c072f18d905
+  fine/denhaag_herkomst_buurt.csv.gz: af885023fd4395af6a32d41de5c49a69d21cc1ac68c0178546fd4aebbea60616
+  fine/rotterdam_herkomst_buurt.csv.gz: 72031eec0c2eb6d349be6ecd3a0c6608d24e5c03b398cdc108ce85a7a135af32
+  fine/utrecht_herkomst_buurt.csv.gz: 596d8b79e92e1cd3692dd1a6089ab7f00f048d8bb4da55702b5cf30d80bd1335
 unit_level: PC4 postcode area (4,067 populated)
 mix_level: gemeente (342) for remainder categories and the Dutch Caribbean
 boundary_vintage: CBS PC4 2025 v1; PC4-gemeente lookup from CBS pc6hnr 2026
@@ -25,12 +31,16 @@ category_basis:
 - birthplace
 - residual
 known_problems:
+- Inside each PC4 the buurt weights use three CBS herkomst groups (four large cities: 7-12 groups); a named origin follows all people of its group in the buurt, not its own compatriots.
+- City tables are 1 January 2026, the PC4 counts 1 January 2025 and the KWB buurt table 1 January 2025 (KWB 2026 edition); suppressed city cells ('.', 'x') are read as 2.
 - Herkomstland covers the second generation (mother's, else father's, country of birth) but not the third.
 - 'Herkomst Indonesia is mostly Indo-Dutch and Moluccan: taxonomy/diaspora_overrides.csv NLD/IDN (low confidence shares).'
 - Former Yugoslavia, Soviet Union and Czechoslovakia are separate categories and go to unspecified Slavic/Eastern European
   leaves.
 - Remainders after the ~50 named municipal countries go to unspecified leaves (rule 7).
 - Frisians are not counted (rule 8).
+fine_level: "Dots placed inside each PC4 by CBS buurt (14,269 buurten, refine_fine after the overlays): herkomst Nederland / Europe / outside Europe (CBS grouping: Turkey, Caucasus and Central Asia are outside Europe); Amsterdam (BBGA: Moroccan, Turkish, Surinamese, other Africa, other Asia, other America+Oceania, Europe), Den Haag (12 groups), Rotterdam (12 groups incl. Cape Verde) and Utrecht (7 groups) by their own buurt tables"
+fine_source: "CBS Kerncijfers wijken en buurten 2026 (86358NED), https://opendata.cbs.nl/ODataApi/odata/86358NED ; PDOK CBS wijken en buurten 2026 (OGC API buurten) ; Amsterdam O&S Basisbestand Gebieden Amsterdam (BBGA, BEVMIG* 2026), https://onderzoek.amsterdam.nl/statistieken/api/data/bbga/bbga.csv ; Den Haag in cijfers (denhaag.incijfers.nl, Kubus aantal inwoners, herkomst twaalfdeling, 2026), Rotterdam Onderzoek010 (onderzoek010.nl, Bevolking per 1 januari x herkomst11, 2026), Utrecht in cijfers (utrecht.incijfers.nl, bevolking naar herkomst, 2026), fetched with sources/NLD/fetch_city.py"
 stale: false
 sources_used:
 - https://download.cbs.nl/postcode/2026-cbs_pc4_2025_v1.zip

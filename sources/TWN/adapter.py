@@ -22,6 +22,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import geopandas as gpd
+import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
@@ -84,11 +85,15 @@ def expand(xw: pd.DataFrame, dest: str) -> tuple[pd.DataFrame, dict]:
     return pd.DataFrame(rows, columns=["source_code", "group_id", "share", "basis", "confidence"]), how
 
 
-def registered() -> pd.DataFrame:
+def register_rows() -> pd.DataFrame:
     rows = []
     for p in sorted(RAW.glob("ris_odrp014_11510_p*.json")):
         rows += json.loads(p.read_text())["responseData"]
-    d = pd.DataFrame(rows)
+    return pd.DataFrame(rows)
+
+
+def registered() -> pd.DataFrame:
+    d = register_rows()
     d["town"] = d.district_code.str[:8]
     d["pop"] = d.people_total.astype(int)
     return d.groupby("town").agg(pop=("pop", "sum"), site=("site_id", "first")).reset_index()
@@ -123,6 +128,75 @@ def indigenous() -> pd.DataFrame:
     if (allp["尚未申報"] < 0).any():
         raise ValueError("Pingpu exceed 'not declared' in some township")
     return allp
+
+
+FINE = RAW / "fine"
+PINGPU = ["西拉雅族", "凱達格蘭族", "道卡斯族", "巴宰族", "拍瀑拉族", "巴布薩族", "洪雅族", "噶哈巫族", "大武壠族", "馬卡道族"]
+
+
+def villages() -> gpd.GeoDataFrame:
+    v = gpd.read_file(FINE / "taiwan-atlas-2021.9.20-villages-10t.json", layer="villages").set_crs(4326, allow_override=True)
+    v["geometry"] = v.geometry.make_valid()
+    return v[["VILLCODE", "TOWNCODE", "geometry"]].reset_index(drop=True)
+
+
+def village_table(reg_rows: pd.DataFrame) -> pd.DataFrame:
+    """Village (11-digit household-register code) x source_code people: the MOI indigenous table by
+    village (16 peoples, Pingpu peoples, not declared; Oct 2026) and the rest of the registered
+    population (ODRP014, same month)."""
+    d = pd.read_csv(FINE / "moi_village_indigenous_11510.csv.gz", dtype=str)
+    d = d.set_index("區域別代碼")
+    out = {}
+    for p in PEOPLES + PINGPU:
+        cols = [f"原住民_{p}_男_人數", f"原住民_{p}_女_人數"]
+        if cols[0] not in d.columns:
+            continue
+        code = "CIP|平埔原住民" if p in PINGPU else f"CIP|{p}"
+        out[code] = out.get(code, 0) + d[cols].astype(int).sum(axis=1)
+    t = pd.DataFrame(out)
+    ind = d["原住民_總計"].astype(int)
+    if (t.sum(axis=1) != ind).any():
+        raise ValueError("village table: peoples do not sum to the indigenous total")
+    pop = reg_rows.set_index("district_code").people_total.astype(int)
+    t["RIS|residual"] = (pop.reindex(t.index).fillna(0) - ind).clip(lower=0)
+    return t
+
+
+def village_fine(reg_rows: pd.DataFrame, xw: pd.DataFrame) -> tuple:
+    """Fine placement inside townships (pipeline.build.refine_fine): WorldPop cells labelled with
+    their village polygon (taiwan-atlas 2021.9.20, MOI/NLSC), weights = village counts by leaf.
+    Villages created since 2021 (106, 0.46 M people) are spread over their township's villages that
+    no longer exist in the register (same township), else over all its villages by population."""
+    from pipeline import cells as C
+    v = villages()
+    t = village_table(reg_rows)
+    poly = set(v.VILLCODE)
+    t["town"] = t.index.str[:8]
+    hit = t.index.isin(poly)
+    w = [t[hit].drop(columns="town").stack().rename("n").reset_index().set_axis(["VILLCODE", "source_code", "n"], axis=1)]
+    gone = v[~v.VILLCODE.isin(t.index)]
+    pop_v = t.drop(columns="town").sum(axis=1)
+    for town, grp in t[~hit].groupby("town"):
+        tgt = gone[gone.TOWNCODE == town].VILLCODE.tolist()
+        if tgt:
+            share = pd.Series(1.0 / len(tgt), index=tgt)
+        else:
+            own = pop_v[t.index.isin(poly) & (t.town == town)]
+            share = own / own.sum()
+        tot = grp.drop(columns="town").sum()
+        w.append(pd.DataFrame([(vc, sc, n * s) for vc, s in share.items() for sc, n in tot.items()], columns=["VILLCODE", "source_code", "n"]))
+    w = pd.concat(w, ignore_index=True)
+    w = w[w.n > 0].merge(xw, on="source_code")
+    w["count"] = w.n * w.share
+    sub = {c: i + 1 for i, c in enumerate(v.VILLCODE)}
+    fine_counts = w.assign(sub=w.VILLCODE.map(sub)).groupby(["sub", "group_id"], as_index=False)["count"].sum()
+    cells = C.load_cells(ISO3)
+    lab = C.rasterize_labels(cells, v.geometry, np.arange(1, len(v) + 1, dtype=np.uint32))
+    lab, info = C.fill_unlabelled(cells, lab, max_km=2.0)
+    info.update(villages=int(len(v)), villages_in_register=int(hit.sum()), register_villages=int(len(t)),
+                pop_in_new_villages=float(pop_v[~hit].sum()),
+                villages_without_cells=int((np.bincount(lab, minlength=len(v) + 1)[1:] == 0).sum()))
+    return lab, fine_counts, info
 
 
 def run():
@@ -174,8 +248,12 @@ def run():
     g["admin_level"] = 3
     g["source_pop"] = g.unit_id.map(src_pop).fillna(0)
     units = gpd.GeoDataFrame(g[["unit_id", "name", "admin_level", "source_pop", "geometry"]], crs=4326)
+    fine_labels, fine_counts, finfo = village_fine(register_rows(), xw)
     meta = {"sources": ["MOI household registration ODRP014 (2026-10)", "Council of Indigenous Peoples A53000000A-110049-001 (" + CIP_DATE + ")",
                         "Ministry of Labor migrant workers by county and nationality (end 2025)", "taiwan-atlas 2021.9.20 (MOI/NLSC towns)"],
             "unit_level": "township (368)", "mix_level": "county (migrant workers only)",
-            "origin_mix_source": how, "origins_without_build": sorted(k for k, v in how.items() if v != "build_or_override")}
-    return AdapterResult(counts=counts, units=units, meta=meta)
+            "origin_mix_source": how, "origins_without_build": sorted(k for k, v in how.items() if v != "build_or_override"),
+            "fine_level": "village (7,701 polygons, taiwan-atlas 2021.9.20); MOI indigenous peoples by village (2026-10)",
+            "fine": finfo}
+    meta["sources"].append("MOI indigenous population by village, sex and people (data.gov.tw 77052, 2026-10)")
+    return AdapterResult(counts=counts, units=units, meta=meta, fine_labels=fine_labels, fine_counts=fine_counts)

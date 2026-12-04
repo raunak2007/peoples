@@ -1,0 +1,27 @@
+source_code,source_label,group_id,share,basis,confidence,note
+кыргызы,Kyrgyz,tms.kyrgyz,1,self_id,high,
+узбеки,Uzbeks,tms.uzbek,1,self_id,high,
+русские,Russians,eeu.russian,1,self_id,high,
+дунгане,Dungans,eas.hui,1,self_id,high,Dungans = Hui
+уйгуры,Uyghurs,tms.uyghur,1,self_id,high,
+таджики,Tajiks,iac.tajik,1,self_id,high,
+турки,Turks,iac.meskhetian_turk,1,self_id,medium,Turks of Kyrgyzstan are Meskhetian deportees and their descendants
+казахи,Kazakhs,tms.kazakh,1,self_id,high,
+татары,Tatars,tms.tatar.unspecified,1,self_id,high,
+украинцы,Ukrainians,eeu.ukrainian,1,self_id,high,
+корейцы,Koreans,eas.korean_people,1,self_id,high,Koryo-saram
+азербайджанцы,Azerbaijanis,iac.azerbaijani,1,self_id,high,
+немцы,Germans,nwe.german_people,1,self_id,high,
+курды,Kurds,iac.kurd,1,self_id,high,
+чеченцы,Chechens,iac.chechen,1,self_id,high,
+карачаевцы,Karachays,iac.karachay,1,self_id,high,
+балкарцы,Balkars,iac.balkar,1,self_id,high,
+даргинцы,Dargins,iac.dargin,1,self_id,high,
+лезгины,Lezgins,iac.lezgin,1,self_id,high,
+аварцы,Avars,iac.avar,1,self_id,high,
+агулы,Aguls,iac.agul,1,self_id,high,
+туркмены,Turkmen,tms.turkmen,1,self_id,high,
+китайцы,Chinese,eas.han.unspecified,1,self_id,medium,'Chinese' answer
+народы индии и пакистана,Peoples of India and Pakistan,sas.hindi,0.667,citizenship,low,"origin:IND; mostly medical students (Bishkek, Osh); India/Pakistan split 2:1 is an assumption (the census groups them)"
+народы индии и пакистана,Peoples of India and Pakistan,sas.punjabi,0.333,citizenship,low,origin:PAK; see above
+другие,Other groups,unk.other_unspecified,1,residual,medium,"unit remainder; in rayons spread over the oblast's groups not listed for the rayon (adapter)"

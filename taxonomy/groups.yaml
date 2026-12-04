@@ -44441,3 +44441,63 @@
   notes: 'Proposal (gaps): Tier C: named by a reviewer; Biu-Mandara (Musgu group) people of Guelendeng on the Logone (Mayo-Kebbi
     Est); no population figure found outside Ethnologue/Joshua Project, so no placement row (see gaps.md) Source: Tourneux,
     Seignobos and Lafarge (1986) Les Mbara et leur langue (Tchad), SELAF, Paris (ethnography and grammar) (https://glottolog.org/resource/reference/id/122238)'
+- id: aun.negros_bukidnon
+  gid: 3611
+  name: Negros Bukidnon
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Bukidnon
+  alt_names:
+  - Magahat
+  - Magahats
+  - Karolano
+  - Karulano
+  - Ituman
+  - Bukidnon-Magahat
+  - Bukidnon-Ituman
+  - Negros Bukidnon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (phl): Highland people of central Negros counted by the census as Bukidnon (59,372 in Negros Occidental/Oriental),
+    Bukidnon-Magahat 7,938, Bukidnon-Ituman 4,548, Magahats 6,405 and Karulano 5,896: 84,177 in all, 96% in Negros. Not the
+    Mindanao Bukidnon (aun.bukidnon) nor the Panay Bukidnon (aun.panay_bukidnon). Adapter fallback until merged: aun.other_philippine_highland
+    Source: PSA 2020 Census of Population and Housing, Household Population by Ethnicity, Region, Province and Highly Urbanized
+    City (data/raw/phl/fine/psa2020_ethnicity.xlsx, sheet Table)'
+- id: aun.yogad
+  gid: 3612
+  name: Yogad
+  level: 3
+  parent: aun.philippine_highland
+  endonym: Yogad
+  alt_names:
+  - Yugad
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (phl): Census ethnicity of Echague and neighbouring towns of Isabela: 35,777 (Isabela 31,231, Quirino 2,272);
+    Gaddang-related language but a separate census group. Adapter fallback until merged: aun.gaddang Source: PSA 2020 Census
+    of Population and Housing, Household Population by Ethnicity, Region, Province and Highly Urbanized City (sheet Table)'
+- id: aun.kamigin
+  gid: 3613
+  name: Kamigin
+  level: 3
+  parent: aun.philippine_lowland
+  endonym: Kinamigin
+  alt_names:
+  - Kamiguin
+  - Kinamiguin
+  - Camiguingnon
+  tags: []
+  external:
+    wikidata: null
+    glottolog: null
+    epr: null
+  notes: 'Proposal (phl): People of Camiguin island counted as ''Kamiguin'': 23,649 (Camiguin 18,599 = 20.1% of the province;
+    Misamis Oriental and Cagayan de Oro 2,386). Their language (Kinamigin) is a Manobo language; the people are lowland Christians,
+    so the parent is the lowland node. Adapter fallback until merged: aun.other_philippine_highland Source: PSA 2020 Census
+    of Population and Housing, Household Population by Ethnicity, Region, Province and Highly Urbanized City (sheet Table)'

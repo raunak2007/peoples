@@ -45,3 +45,21 @@ rescaling). 168 townships differ from the grid by >15%.
   Vietnam 110,217, Indonesia 30,742, Philippines 10,270, Thailand 9,252, Cambodia 4,341, mainland China
   350,686) are given as shares of a ~23.2M residual (includes spouses not yet naturalised, who were
   otherwise not shown). Confidence: medium (Han split), low (spouses).
+
+
+## City detail (4 Dec 2026): village placement
+
+- Counts are unchanged (townships). After the overlays, each township's people are placed on its
+  villages (`fine_labels` / `fine_counts`, `pipeline.build.refine_fine`): indigenous peoples by the
+  MOI village table (16 peoples, Pingpu peoples -> `CIP|平埔原住民`, not declared; Oct 2026), the
+  Han and marriage-migrant residual by village population minus indigenous (ODRP014, same month),
+  split by the crosswalk's national shares. Migrant workers have no village weights and fill the
+  villages up to their share of the register.
+- Polygons: taiwan-atlas 2021.9.20 `villages-10t.json` (7,701 villages, MOI/NLSC), matched to the
+  register by the 11-digit village code (7,675 of 7,781). The 106 villages created since 2021
+  (0.46 M people: Linkou, Zuoying, Taoyuan, Zhongli ...) are spread over the township's 2021
+  villages that left the register, else over all its villages by population.
+- Check (dots by village, townships with 3,000+ indigenous people): in Hualien and Taitung
+  townships the indigenous share by village follows the table (correlation 0.90-0.97 in 13 of 15
+  such townships, e.g. Taitung City 0.93; Hualien City 0.54); in New Taipei and Taoyuan, where indigenous people are 1-3% of a township, a village
+  holds a few dots and the comparison is dot noise. Group totals are unchanged.

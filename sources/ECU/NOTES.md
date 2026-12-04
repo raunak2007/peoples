@@ -44,3 +44,22 @@ Confidence: medium.
 | mix.mulato_ecu | 1.27 | edn.blanco_ecu | 2.14 |
 | ind.kichwa.puruha | 0.93 | mix.mulato_ecu | 1.23 |
 | ind.kichwa.kayambi | 0.93 | ind.kichwa.kayambi | 0.90 |
+
+## City detail (impl F, 4 Dec 2026): census adapter by sector
+
+Ecuador now has an adapter (`adapter.py`); the Tier 4 model is no longer used. See
+`docs/reports/city_detail/impl_f.md`.
+
+- Units: INEC's 2022 anonymised census sectors (52,946, with 2022 population), parroquia as rescale group.
+- Composition: census 2010 person records aggregated by sector (P16 self-identification; P17
+  nationality/pueblo, codes from the INEC 2010 dictionary, IHSN catalog 4403). 2022 sectors without a
+  2010 namesake take their zona's unmatched 2010 sectors, else the zona, the parroquia's unmatched 2010
+  sectors, the parroquia, the canton (50+ people).
+- Totals: raked by parroquia to `national_targets.csv` (2022 census) with grid population as row total;
+  indigenous leaves now come from the 2010 pueblo table instead of the model's proportional split
+  (e.g. Kayambi -69%, Shuar +49%, Kichwa of the Amazon x3).
+- Code 14 (Kichwa) covers both Kichwa nationalities in the public file: Amazon provinces ->
+  `ind.kichwa.amazonian`, elsewhere `ind.kichwa.unspecified`. Épera -> `ind.embera`; Shiwiar, Zápara,
+  Andoa -> `ind.other_amazonian`; Manta and Huancavilca pueblos -> `ind.other_andean`; other -> `ind.other`.
+- Immigrants: Venezuelans by the second-generation overlay (UN DESA 2024); other origins (Colombia etc.)
+  placed like the 2010 foreign-born.

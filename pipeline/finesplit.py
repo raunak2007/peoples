@@ -211,3 +211,16 @@ def dissimilarity(m: pd.Series, total: pd.Series) -> float:
     if m.sum() <= 0 or r.sum() <= 0:
         return float("nan")
     return float(0.5 * (m / m.sum() - r / r.sum()).abs().sum())
+
+
+def polygon_fine_labels(iso3: str, geoms, max_km: float = 2.0):
+    """Fine labels for `pipeline.build.refine_fine` from sub-unit polygons (EPSG:4326 GeoSeries):
+    label i+1 for the i-th polygon on every populated WorldPop cell whose centre it contains;
+    unlabelled cells take the nearest labelled cell's label within `max_km` (else 0)."""
+    from . import cells as C
+    cells = C.load_cells(iso3)
+    g = geoms.reset_index(drop=True)
+    lab = C.rasterize_labels(cells, g, np.arange(1, len(g) + 1, dtype=np.uint32))
+    lab, info = C.fill_unlabelled(cells, lab, max_km=max_km)
+    info["fine_units_without_cells"] = int((np.bincount(lab, minlength=len(g) + 1)[1:] == 0).sum())
+    return lab, info

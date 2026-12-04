@@ -7,9 +7,8 @@
 - Check in the adapter: each province's groups sum to its printed total. National sum
   1,409,778,724 (the census headline 1,411,778,724 adds ~2 M active-duty military not
   assigned to provinces).
-- County data with 56 groups exist only in print provincial yearbooks (verification notes), so
-  units are provinces and placement inside each province is modelled with GREG homelands
-  (`model_regions`, D-020).
+- County data with 56 groups for 2020 exist only in print provincial yearbooks (verification notes).
+  Since 4 Dec 2026 the units are counties, shaped by the 2000 census (next section).
 - The yearbook also has urban/town/rural splits (A0104a/b/c). Not used: no matching boundaries.
 
 ## Boundaries
@@ -40,3 +39,48 @@ bookkeeping (float32 coordinates only for the cells a step needs, stride subsamp
 raster blocks). Checked on Vietnam against the pipeline version: identical group totals and
 class counts; 13 of 10.4 M cells take a different (equidistant) neighbour in the fill.
 Delete it once the pipeline version is lean enough.
+
+
+## County placement (city detail, 4 Dec 2026)
+
+- **Seed:** China Data Lab, *2000 Population Census Data Assembly*, table A0106 (分性别、民族的人口)
+  for the 31 provinces (Harvard Dataverse, CC0; `data/raw/chn/fine/J<pp>A0106.tab.gz`): 2,859
+  counties x 58 categories (Han, 55 minorities, undetermined, naturalised) in the A0104 order.
+  Parsing: a county is a 'Total' row and its township rows (latin-1 text; one township line in
+  Zhejiang is broken and dropped). County names are aligned (difflib) with the 6-digit GB codes
+  in the dataset descriptions; two garbled Hubei names are set by hand (`GARBLED`). Hainan's 14
+  counties without a 'Total' row have no data at all and are dropped.
+- **Polygons:** China Data Lab county map 2000-2010 (`county0010.gpkg`, CC0) with GB codes and the
+  2000 census population of each polygon. Matching (`match_counties`): GB code (2,442), then
+  Chinese or pinyin name within the province, then the polygon's remaining 2000 population =
+  the sum of some unmatched counties of its province (exact integer equality; county->district
+  renamings, merged districts such as Pudong + Nanhui, Binhai = Tanggu + Hangu + Dagang).
+  All 2,859 counties are placed. 32 polygons hold a whole city's districts; in 31 of them ("市辖区": Guangzhou,
+  Hangzhou, Ürümqi, Nanning, Yinchuan ...) the current districts (geoBoundaries ADM3,
+  OSM, clipped to the polygon, plus the uncovered rest) are units, seeded with the 2000 district of
+  the same name (aliases in `DISTRICT_ALIAS`; 89 of 116 seeded), else the city's 2000 mix.
+- **Fit (`fit`):** per province, IPF (`pipeline.model_tier4.ipf`, 200 rounds) of the seed rows
+  (counties, Hainan's rest, each split city as one row) to rows = the unit's 2025 grid
+  population and columns = the province's 2020 counts scaled to its grid population. Seeds get
+  1% of the province's 2020 mix (people of every group can appear in every county). Split cities
+  are then shared among their districts by a second IPF (seed: district mix x district grid
+  population; columns: the city's fitted counts). Province totals by nationality are as before.
+- **Placement inside units:** `pipeline.regions_lean.model_regions` (GREG + urban mix, D-020) with
+  the unit labels computed once in the adapter (`unit_labels`, passed as `ulab`).
+- **Rows under one person** (72% of the 511,000 rows: the seed blend spread over 9,333 classes x 58
+  groups, 32,000 people in all) become one person with probability equal to their count (seeded
+  random draw), so expected totals are kept. The first build with all rows was killed for memory
+  in the overlay/sampling phase (9.7 GB RSS while other jobs were running).
+- **Han sub-groups:** the convert overlays (`convert_asia_han.csv` by ADM2 name,
+  `convert_asia_han_migrants.csv` by province) select cells by geoBoundaries polygons, not by the
+  adapter's units, so they apply unchanged.
+
+## Checks (build 4 Dec 2026, details in docs/reports/city_detail/impl_g.md)
+- Minorities within ±0.5% of the previous build nationally; Han sub-groups -5.3% to +3.9% (the Han
+  convert rows now see the Han where the counties put them).
+- D across a province's units (2000 table | dots): Xinjiang Uyghur 0.72 | 0.70 (GREG build 0.50),
+  Guangxi Zhuang 0.72 | 0.66 (0.58), Sichuan Tibetan 0.95 | 0.92 (0.75), Jilin Korean 0.67 | 0.69 (0.87).
+- Shares: Kashgar city Uyghur 74.5% (2000: 77.4%; GREG build 54.5%), Yining 43.3% (45.5; 15.3),
+  Ürümqi 12.1% (13.1; 18.1) with Tianshan district 18.4% and Xinshi 9.8%; Yanji Korean 49.1% (53.5);
+  Linxia city Hui 45.4% (45.2; 29.0); Baise Zhuang 69.7% (71.8; 20.2); East Ujimqin Mongol 60.1% (57.8; 35.9).
+- Build 1,525 s, peak 10.7 GB (build tree).

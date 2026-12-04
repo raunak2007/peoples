@@ -1,0 +1,27 @@
+tier: 2a
+publisher: "Instituto Nacional de Estadística y Censos (INEC)"
+title: "Censo de Población y Vivienda 2010, base de datos a nivel de manzana (P16 autoidentificación, P17 nacionalidad o pueblo, lugar de nacimiento), on the 2022 anonymised census sectors; national totals from the Censo 2022"
+url: "https://www.ecuadorencifras.gob.ec/documentos/datos/Poblacion_y_Demografia/Censo_poblacion_y_vivienda_/bdd_nivel_manzana_censal/CSV/"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "CC BY 4.0 (ecuadorencifras.gob.ec site footer; not confirmed for the data files)"
+licence_risk: null
+licence_status: ok
+year: 2010
+retrieved: 2026-12-04
+sha256:
+  CapaSectores.zip: ee8b376471de507ba5576ec995834dd0ce4c51d2cf27f09d7c75acc7cf20a16d
+unit_level: "2022 census sector (52,946; median ~320 people), rescaled per parroquia (1,042)"
+mix_level: null
+boundary_vintage: "INEC 2022 anonymised census sectors (CapaSectores.zip), simplified to 5 m"
+sample_fraction: null
+category_basis: [self_id, birthplace]
+fine_level: "census sector"
+fine_source: "INEC CPV 2010 person records aggregated by sector; P17 codes from the INEC 2010 dictionary (IHSN catalog 4403)"
+known_problems:
+  - "Composition is 2010; national totals are the 2022 census shares (national_targets.csv). A third of 2022 people live in sectors with no 2010 namesake; they take their zona's or parroquia's unmatched 2010 sectors."
+  - "The 2010 manzana zips' checksums were not recorded by the audit (only the aggregated parquet files are kept)."
+  - "Venezuelans (UN DESA 2024, 488k) added by the second-generation overlay over urban cells; other immigrants (253k) placed like the 2010 foreign-born."
+  - "Census code 14 (Kichwa) is split Amazonian / unspecified by province: the public file does not separate Kichwa of the Sierra (15)."
+stale: false

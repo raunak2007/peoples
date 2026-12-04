@@ -12,6 +12,8 @@ licence_status: ok
 year: 2025
 retrieved: '2026-12-01'
 sha256:
+  fine/hsy_seutukartta_pien_2021.geojson: c3423208388bdf57075f1864ac8b8b619c919c1b70a278b85d6ce4d0b62a4550
+  fine/hsy_seutukartta_tila_2021.geojson: 4dcd22ae4af047b7e6bd338701f47a0cdf5d67f8bbd30ea4840f94158ff6b930
   LAU_RG_01M_2024_4326.gpkg: f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
   statfin_11rm_2025.csv: d10cf6d243675d30a85f9f6ad4334b5c6627e23420b08ad9c09566065c74856c
   statfin_11rm_meta.json: 8c3f0c210a81ac5f34ad0ef62d051bdbec78e8457988879b21f4eacbef067305
@@ -32,8 +34,8 @@ known_problems:
   languages only).
 - 'Former Soviet Union background (2% of the population: Russians, Estonians, Ingrian Finns) -> eeu.unspecified (rule 8).'
 - Åland is a separate WorldPop country (ALA) and is excluded.
-fine_level: "Helsinki: 147 osa-alueet; municipal counts split by mother tongue (Finnish+Sámi / Swedish / other) (pipeline.finesplit), Helsinki = rescale_group"
-fine_source: "Helsinki Region Infoshare, Helsingin seudun aluesarjat, WFS avoindata:Aluesarjat_vaestorakenne_vr_2025 (https://kartta.hel.fi/ws/geoserver/avoindata/wfs), 1 Jan 2025, CC BY 4.0"
+fine_level: "Helsinki: 147 osa-alueet; Espoo: 88 pienalueet; Vantaa: 61 tilastoalueet; municipal counts split by mother tongue (Finnish+Sámi / Swedish / other) (pipeline.finesplit), the kunta = rescale_group"
+fine_source: "Helsinki Region Infoshare, Helsingin seudun aluesarjat, WFS avoindata:Aluesarjat_vaestorakenne_vr_2025 (https://kartta.hel.fi/ws/geoserver/avoindata/wfs), 1 Jan 2025, CC BY 4.0; Espoo and Vantaa: Aluesarjat table 004p (31 Dec 2025, data/raw/fin/city/hel_004p_2025.csv) with HSY seutukartta pienalueet / tilastoalueet 2021 polygons (WFS kartta.hsy.fi taustakartat_ja_aluejaot:seutukartta_pien_2021 / seutukartta_tila_2021, CC BY 4.0)"
 stale: false
 sources_used:
 - https://gisco-services.ec.europa.eu/distribution/v2/lau/gpkg/LAU_RG_01M_2024_4326.gpkg

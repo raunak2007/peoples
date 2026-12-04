@@ -11,14 +11,17 @@ licence_status: ok
 year: 2011
 retrieved: 2026-12-01
 unit_level: Ward, 2016 boundaries (4,392 wards, about 12,000 people; Madibeng's 41 wards merged)
-mix_level: national P(first language | population group) seeds the ward IPF
+mix_level: national P(first language | population group) seeds the ward IPF; municipal population group totals from Census 2022
+fine_level: "ward (2011 pattern) inside local municipality (Census 2022 population group totals)"
+fine_source: "Stats SA Census 2022 dissemination app (https://census.statssa.gov.za/), API https://disseminationapi-a2f6fff8f7a3f3ff.z01.azurefd.net/api/DsPopulationGroups/getDsPopulationGroupsReport/1/3/<municipality>, population group by local municipality (213), Census 2022 and 2011"
 boundary_vintage: Municipal Demarcation Board wards 2016 (geoBoundaries "2020", OCHA ROSEA)
 sample_fraction: null
 category_basis: [race, language]
 known_problems:
   - DataFirst (Community Profiles SAL, 10% sample) needs a login; Stats SA and SuperWEB sit behind an Incapsula bot wall; web.archive.org is blocked by the egress policy. Ward marginals from Wazimap are the finest open copy found.
   - Population group and first language are separate ward marginals; the cross-tab is an IPF estimate (MILESTONE_0 R10) seeded by national distributions, not the municipal 10% sample cross-tab.
-  - 2011 counts (14.6% undercount adjusted); placed on the 2025 population grid per ward.
+  - Population group totals per local municipality are Census 2022 (Stats SA dissemination API); inside each municipality each group keeps its 2011 ward x first-language pattern (no 2022 ward or language table is published). Groups moved between wards since 2011 are not captured.
+  - Placed on the 2025 population grid per local municipality.
   - White English speakers go to edn.white_zaf (coordinator's choice); edn.english_south_african is available as an alternative.
 stale: false
 sha256:
@@ -27,3 +30,4 @@ sha256:
   wazimap_geographies.json: 779b472d7f3d77daf236620caf01f30e6a42e8fd7fdf98df69ba0640a0b32d3f
   geoBoundaries-ZAF-ADM4.geojson: 853cb43322758e2f9bf564ce5eafc6f7726e50fba05a90ea8ce2ad29b83dd496
   geoBoundaries-ZAF-ADM1.geojson: f616d51b9cdb38b464cf1fa6144ab68f58c321b515054bcda1940f1b62273685
+  fine/statssa_census2022_2011_popgroup_municipality.csv: 8cce98ddb6444ec3d8717c75164bdefe420600835fcff69ac54a39c64116c234

@@ -10,6 +10,14 @@ Portugal reports no country-of-birth detail to Eurostat, so the split uses forei
 (migr_pop1ctz, 1 Jan 2021) as the best available proxy for the foreign-born mix. Portuguese nationals
 born in Angola, Mozambique, France, Venezuela etc. (retornados, emigrants' children) are inside the
 foreign-born counts and receive the foreign mix: a known overstatement (NOTES.md).
+
+Regional mix (city detail, Dec 2026; pipeline.nuts3mix): each NUTS 3 region's born-in-another-EU and
+born-outside-the-EU are split into countries by that region's own foreign citizens (Eurostat census
+2021 cens_21ctz_r3; IPF to the national migr_pop1ctz counts and the region's grid totals), so
+Lisbon gets its Brazilians, Cape Verdeans and South Asians and the Algarve its British and Germans.
+Each country then takes its ethnic mix from crosswalk.csv blocks 'PT|C|<ISO3>'. Citizenship (not
+birth country, also available per NUTS 3) is kept as the proxy, as before: birth country would
+turn ~157,000 Angola-born and ~65,000 Mozambique-born retornados into Angolans and Mozambicans.
 """
 from __future__ import annotations
 
@@ -34,6 +42,7 @@ MAJORITY = "seu.portuguese"
 MIX_FILE = f"eurostat_migr_pop1ctz_{CC}_2021.json"
 MIX_DIM = "citizen"
 MIX_BASIS = "birthplace"
+NUTS_KIND = "ctz"          # regional split by foreign citizens (see the module docstring)
 SMALL = 50
 REST_MIN = 0.0005
 TINY = 0.1
@@ -89,7 +98,18 @@ def group_mix(eu: bool) -> tuple[dict[str, float], str]:
     return {g: v / t2 for g, v in out.items()}, f"Eurostat {MIX_FILE[:-5]} national split: " + ", ".join(f"{k} {v/tot:.2f}" for k, v in top)
 
 
+def national_iso3() -> pd.Series:
+    sys.path.insert(0, str(ROOT))
+    from pipeline.nuts3mix import iso3_of
+    n = pd.Series(national_counts())
+    n = n[[iso3_of(k) is not None and k != CC for k in n.index]]
+    n.index = [iso3_of(k) for k in n.index]
+    return n.groupby(level=0).sum()
+
+
 def write_crosswalk() -> None:
+    sys.path.insert(0, str(ROOT))
+    from pipeline.nuts3mix import origin_blocks, table, iso3_of
     rows = []
 
     def add(src, label, mix, basis, conf, note):
@@ -103,6 +123,8 @@ def write_crosswalk() -> None:
     add(f"{CC}|EU_OTH", "Born in another EU member state", m, "birthplace", "low", note)
     m, note = group_mix(False)
     add(f"{CC}|OTH", "Born outside the EU", m, "birthplace", "low", note)
+    isos = set(national_iso3().index) | {iso3_of(c) for c in table(CC, NUTS_KIND).columns}
+    rows += origin_blocks(CC, isos, mix_for)
     with (HERE / "crosswalk.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["source_code", "source_label", "group_id", "share", "basis", "confidence", "note"])
@@ -131,27 +153,32 @@ def run():
     sh = np.nan_to_num(sh)
     sh[sh.sum(axis=1) == 0, 0] = 1.0
     n = sh / sh.sum(axis=1, keepdims=True) * g["T"].to_numpy()[:, None]
-    long = pd.DataFrame(n, columns=[f"{CC}|{c}" for c in cats]).assign(cell=g.cell.to_numpy(), k10=g.k10.to_numpy()).melt(
-        id_vars=["cell", "k10"], var_name="source_code", value_name="n")
-    long = long[long.n > 0]
-    xw = crosswalk()[["source_code", "group_id", "share", "basis", "confidence"]]
-    m = long.merge(xw, on="source_code")
-    m["count"] = m.n * m.share
-    agg = dict(count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first"))
-    # Rows under TINY people are pooled per 10 km cell and group and given to its most populous 1 km cell.
-    tiny = m["count"] < TINY
+    from pipeline import nuts3mix as N
+    g["region"] = N.cell_regions(CC, g.x.to_numpy(), g.y.to_numpy())
+    rt = pd.DataFrame(n[:, 1:], columns=["EU_OTH", "OTH"]).groupby(g.region.to_numpy()).sum()
+    shares = N.split(CC, rt, kind=NUTS_KIND, national=national_iso3())
+    xwall = crosswalk()
+    mixes = N.leaf_mixes(shares, N.block_mix(xwall, CC))
     anchor = g.sort_values("T").groupby("k10").cell.last()
-    sm = m[tiny].groupby(["k10", "group_id"], as_index=False).agg(**agg)
-    sm["cell"] = sm.k10.map(anchor)
-    counts = pd.concat([m[~tiny][["cell", "group_id", "count", "basis", "confidence"]], sm.drop(columns="k10")], ignore_index=True)
-    counts = counts.groupby(["cell", "group_id"], as_index=False).agg(**agg).rename(columns={"cell": "unit_id"})
+    fb = pd.concat([pd.DataFrame({"cell": g.cell.to_numpy(), "k10": g.k10.to_numpy(), "region": g.region.to_numpy(),
+                                  "cls": c, "n": n[:, i + 1]}) for i, c in enumerate(["EU_OTH", "OTH"])], ignore_index=True)
+    fb = fb[fb.n > 0]
+    counts = N.expand_cells(fb, mixes, TINY, anchor)
+    counts["basis"] = "birthplace"
+    counts["confidence"] = "low"
+    nat = pd.DataFrame({"cell": g.cell.to_numpy(), "group_id": MAJORITY, "count": n[:, 0], "basis": "residual", "confidence": "medium"})
+    counts = pd.concat([nat[nat["count"] > 0], counts], ignore_index=True)
+    counts = counts.groupby(["cell", "group_id"], as_index=False).agg(
+        count=("count", "sum"), basis=("basis", "first"), confidence=("confidence", "first")).rename(columns={"cell": "unit_id"})
     counts["source_id"] = SOURCE_ID
     counts["year"] = YEAR
     geom = shapely.box(g.x.to_numpy(), g.y.to_numpy(), g.x.to_numpy() + 1000, g.y.to_numpy() + 1000)
     units = gpd.GeoDataFrame({"unit_id": g.cell.to_numpy(), "name": g.cell.to_numpy(), "admin_level": 9,
                               "source_pop": g["T"].to_numpy(), "rescale_group": g.k10.to_numpy()}, geometry=geom, crs=3035).to_crs(4326)
-    meta = {"sources": ["Eurostat Census 2021 1 km grid V3 (country file)", f"Eurostat {MIX_FILE[:-5]}"],
-            "unit_level": "1 km census grid cell", "mix_level": "national (country of birth within EU / non-EU)",
+    meta = {"sources": ["Eurostat Census 2021 1 km grid V3 (country file)", f"Eurostat {MIX_FILE[:-5]}",
+                        f"Eurostat cens_21{NUTS_KIND}_r3 (NUTS 3)"],
+            "unit_level": "1 km census grid cell", "mix_level": f"NUTS 3 ({NUTS_KIND}, IPF to the national {MIX_FILE[:-5]})",
+            "regions": int(g.region.nunique()),
             "units": int(len(g)), "population": float(g["T"].sum()),
             "born_abroad_share": float((n[:, 1:].sum()) / n.sum()), "cells_using_10km_mix": int(use10.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],

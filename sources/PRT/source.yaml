@@ -9,14 +9,17 @@ licence: 'Eurostat: © European Union, reuse authorised with acknowledgement (Co
 licence_risk: null
 licence_status: ok
 year: 2021
-retrieved: '2026-12-01'
+retrieved: '2026-12-04'
 sha256:
+  eurostat_fine/cens_21cob_r3_T_TOTAL.csv.gz (data/raw): 88352d2707c2847d8f6257469abf07aa17cfdaebfcb127fdb42e9b2b2838774e
+  eurostat_fine/cens_21ctz_r3_T_TOTAL.csv.gz (data/raw): 333b8cdb0580681b2cfe337c58215f909053b1b0444e156dfef6c559ff138ff7
+  eurostat_fine/NUTS_RG_01M_2021_4326_LEVL_3_EL_PT_AT_MT_BE.gpkg (data/raw; subset of GISCO NUTS_RG_01M_2021_4326_LEVL_3.geojson, sha256 554336d416056abcd1d6f3239e3d5893560ca180056971557403c6fd8ff66d2c): b60bcc0da73f5addd1320e60a4d0e04cfe985c8f5b163b272ef1c453d25c94ec
   census_grid_2021_PT_birthplace.csv: c4201a690a3f59404c7051df0445dd383eba869fb10b8a4a3f0e0ddc3865bd64
   eurostat_migr_pop1ctz_PT_2021.json: e457333cad395baf2a3fcf0ebb4ca509e5ba8f4f7e33e1926e3b10862ef52200
   eurostat_migr_pop3ctb_PT_2021.json: f8e6f77a08dc879f747bd54eaffe2c247d2149e5695433fd70db9518affd1232
   Eurostat_Census-GRID_2021_V3.zip (stored in data/raw/bel): 18a467e3d96b71dd89f0440cc184751bded45721cdff8ba778ece79d7a4f5843
 unit_level: 1 km census grid cell
-mix_level: national foreign CITIZENS by country (Eurostat migr_pop1ctz PT 2021) as proxy for the foreign-born mix
+mix_level: "NUTS 3 (25): each region's foreign citizens by country (Eurostat cens_21ctz_r3, census 2021), IPF to the national migr_pop1ctz 2021 counts, as proxy for the foreign-born mix"
 boundary_vintage: INSPIRE 1 km grid (EPSG:3035), constructed from cell ids
 sample_fraction: null
 category_basis:
@@ -24,7 +27,8 @@ category_basis:
 - citizenship
 - residual
 known_problems:
-- Portugal reports no country-of-birth detail to Eurostat; the foreign-born are split by the foreign-citizen mix.
+- The regional mix is by citizenship (as the national one was); census country of birth by NUTS 3 exists but would turn ~157,000 Angola-born and ~65,000 Mozambique-born retornados into Angolans and Mozambicans.
+- Portugal reports no country-of-birth detail to migr_pop3ctb; the foreign-born are split by the foreign-citizen mix (regional since Dec 2026).
 - 'Retornados and emigrants'' children (Portuguese born in Angola, Mozambique, France, Venezuela, Brazil...) are in the foreign-born
   count and get the foreign mix: Portuguese undercounted by up to ~3 points.'
 - Second generation invisible.

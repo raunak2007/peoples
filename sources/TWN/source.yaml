@@ -20,7 +20,11 @@ sha256:
   ris_odrp014_11510_p3.json: 791f48e06087635ddc282e9446e51b8910558b92971ebfba323740f37f2f621e
   ris_odrp014_11510_p4.json: 27dda4f1b9249c1f460097c3779d1acfa4145d850812fc14c940da5080ea07ec
   taiwan-atlas-2021.9.20-towns-10t.json: 250f63cdef76679b67d2a34633a69355c8f1180ae6b55407e6c87789940feab0
+  fine/moi_village_indigenous_11510.csv.gz: f93fd3451df0f2e2985a127d485815274b64c3d5c8bf188748ea025ac1e8150e
+  fine/taiwan-atlas-2021.9.20-villages-10t.json: 9d8aa6b9c4b98c50543d332c8b5426d4d45050f88676403a54e48571daefd4b5
 unit_level: township (368)
+fine_level: "village (7,701 polygons; dots placed by village after the overlays, pipeline.build.refine_fine)"
+fine_source: "MOI 現住原住民人口按性別、身分、原住民族別分 by village (data.gov.tw 77052, 2026-10) + ODRP014 village population; village polygons taiwan-atlas 2021.9.20 villages-10t (MOI/NLSC)"
 mix_level: county (migrant workers only)
 boundary_vintage: MOI township boundaries as packaged in taiwan-atlas 2021.9.20 (no township changes since 2014)
 sample_fraction: null
@@ -32,5 +36,7 @@ known_problems:
 - Han majority not split into Hoklo/Hakka/Mainlander (only national survey estimates exist)
 - migrant workers spread over a county's townships by registered population
 - about 0.15 M other foreign residents not counted separately
+- village polygons are of 2021; 106 villages created since (0.46 M people) are spread over their township's villages that left the register, else over all its villages
+- migrant workers have no village table: inside a township they fill villages up to the register's population share
 - Thao, Hla'alua, Kanakanavu and Pingpu share aun.other_formosan
 stale: false

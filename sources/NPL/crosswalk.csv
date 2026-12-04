@@ -1,0 +1,162 @@
+source_code,source_label,group_id,share,basis,confidence,note
+CASTE|Kshetri,Kshetri,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Brahman-Hill,Brahman-Hill,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Magar,Magar,tbu.magar,1.0,self_id,high,
+CASTE|Tharu,Tharu,dsa.tharu,1.0,self_id,high,
+CASTE|Tamang,Tamang,tbu.tamang,1.0,self_id,high,
+CASTE|Bishwokarma,Bishwokarma,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Musalman,Musalman,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Newa/Newar,Newa/Newar,tbu.newar,1.0,self_id,high,
+CASTE|Yadav,Yadav,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Rai,Rai,tbu.rai,1.0,self_id,high,
+CASTE|Pariyar,Pariyar,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Gurung,Gurung,tbu.gurung,1.0,self_id,high,
+CASTE|Thakuri,Thakuri,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Mijar,Mijar,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Teli,Teli,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Yakthung/Limbu,Yakthung/Limbu,tbu.limbu,1.0,self_id,high,
+CASTE|Chamar/Harijan/Ram,Chamar/Harijan/Ram,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Koiri/Kushwaha,Koiri/Kushwaha,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kurmi,Kurmi,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Musahar,Musahar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dhanuk,Dhanuk,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dusadh/Pasawan/Pasi,Dusadh/Pasawan/Pasi,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Brahman/Tarai,Brahman/Tarai,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Mallaha,Mallaha,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Sanyasi/Dasnami,Sanyasi/Dasnami,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Kewat,Kewat,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kanu,Kanu,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Hajam/Thakur,Hajam/Thakur,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kalwar,Kalwar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Rajbansi,Rajbansi,sas.rajbanshi,1.0,self_id,high,
+CASTE|Sherpa,Sherpa,tbu.sherpa,1.0,self_id,high,
+CASTE|Kumal,Kumal,dsa.kumal,1.0,self_id,high,
+CASTE|Tatma/Tatwa,Tatma/Tatwa,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Khatwe,Khatwe,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Gharti/Bhujel,Gharti/Bhujel,tbu.bhujel,1.0,self_id,high,
+CASTE|Majhi,Majhi,dsa.majhi,1.0,self_id,high,
+CASTE|Nuniya,Nuniya,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Sundi,Sundi,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dhobi,Dhobi,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Lohar,Lohar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Bin,Bin,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kumhar,Kumhar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Sonar,Sonar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Chepang/Praja,Chepang/Praja,tbu.chepang,1.0,self_id,high,
+CASTE|Ranatharu,Ranatharu,dsa.tharu,1.0,self_id,high,
+CASTE|Danuwar,Danuwar,dsa.danuwar,1.0,self_id,high,
+CASTE|Sunuwar,Sunuwar,tbu.sunuwar,1.0,self_id,high,
+CASTE|Haluwai,Haluwai,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Baraee,Baraee,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Bantar/Sardar,Bantar/Sardar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kahar,Kahar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Santhal,Santhal,dsa.santal,1.0,self_id,high,
+CASTE|Baniyan,Baniyan,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kathabaniyan,Kathabaniyan,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Badhaee/Badhee,Badhaee/Badhee,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Oraon/Kudukh,Oraon/Kudukh,dsa.oraon,1.0,self_id,high,
+CASTE|Rajput,Rajput,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Amat,Amat,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Gangai,Gangai,dsa.gangai,1.0,self_id,high,
+CASTE|Lodh,Lodh,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Gaderi/Bhediyar,Gaderi/Bhediyar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Ghale,Ghale,tbu.other_himalayan,1.0,self_id,high,
+CASTE|Marwadi,Marwadi,sas.marwari,1.0,self_id,high,
+CASTE|Kayastha,Kayastha,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kulung,Kulung,tbu.rai,1.0,self_id,high,
+CASTE|Thami,Thami,tbu.thami,1.0,self_id,high,
+CASTE|Bhumihar,Bhumihar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Rajbhar,Rajbhar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Rauniyar,Rauniyar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dhimal,Dhimal,tbu.dhimal,1.0,self_id,high,
+CASTE|Khawas,Khawas,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Tajpuriya,Tajpuriya,dsa.tajpuriya,1.0,self_id,high,
+CASTE|Kori,Kori,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dom,Dom,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Mali,Mali,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Darai,Darai,dsa.darai,1.0,self_id,high,
+CASTE|Yakkha,Yakkha,tbu.yakkha,1.0,self_id,high,
+CASTE|Bhote,Bhote,tbu.bhutia,1.0,self_id,high,
+CASTE|Bantawa,Bantawa,tbu.rai,1.0,self_id,high,
+CASTE|Rajdhob,Rajdhob,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dhunia,Dhunia,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Pahari,Pahari,tbu.newar,1.0,self_id,high,
+CASTE|Bangali,Bangali,sas.bengali,1.0,self_id,high,
+CASTE|Gondh_Gond,Gondh_Gond,dsa.gond,1.0,self_id,high,
+CASTE|Chamling,Chamling,tbu.rai,1.0,self_id,high,
+CASTE|Chhantyal/Chhantel,Chhantyal/Chhantel,tbu.chhantyal,1.0,self_id,high,
+CASTE|Thakali,Thakali,tbu.thakali,1.0,self_id,high,
+CASTE|Badi,Badi,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Bote,Bote,dsa.bote,1.0,self_id,high,
+CASTE|Pun,Pun,tbu.magar,1.0,self_id,high,
+CASTE|Hyolmo/Yholmopa,Hyolmo/Yholmopa,tbu.hyolmo,1.0,self_id,high,
+CASTE|Khatik,Khatik,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Yamphu,Yamphu,tbu.rai,1.0,self_id,high,
+CASTE|Kewarat,Kewarat,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Baram/Baramu,Baram/Baramu,tbu.baram,1.0,self_id,high,
+CASTE|Dev,Dev,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Nachhiring,Nachhiring,tbu.rai,1.0,self_id,high,
+CASTE|Gaine,Gaine,POOL_HILL,1.0,self_id,high,"hill caste: sas.nepali, or sas.doteli up to the local Doteli-cluster speakers"
+CASTE|Bahing,Bahing,tbu.rai,1.0,self_id,high,
+CASTE|Thulung,Thulung,tbu.rai,1.0,self_id,high,
+CASTE|Jirel,Jirel,tbu.jirel,1.0,self_id,high,
+CASTE|Khaling,Khaling,tbu.rai,1.0,self_id,high,
+CASTE|Aathpahariya,Aathpahariya,tbu.rai,1.0,self_id,high,
+CASTE|Dolpo,Dolpo,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Sarbaria,Sarbaria,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Mewahang,Mewahang,tbu.rai,1.0,self_id,high,
+CASTE|Byasi/Sauka,Byasi/Sauka,tbu.byasi,1.0,self_id,high,
+CASTE|Dura,Dura,tbu.dura,1.0,self_id,high,
+CASTE|Meche,Meche,tbu.bodo,1.0,self_id,high,
+CASTE|Raji,Raji,tbu.raji,1.0,self_id,high,
+CASTE|Sampang,Sampang,tbu.rai,1.0,self_id,high,
+CASTE|Chai/Khulaut,Chai/Khulaut,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Chumba/Nubri,Chumba/Nubri,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Dhankar/Dharikar,Dhankar/Dharikar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Munda,Munda,dsa.munda_people,1.0,self_id,high,
+CASTE|Lepcha,Lepcha,tbu.lepcha,1.0,self_id,high,
+CASTE|Patharkatt/Kushwadiya,Patharkatt/Kushwadiya,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Hayu,Hayu,tbu.other_himalayan,1.0,self_id,high,
+CASTE|Beldar,Beldar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Halkhor,Halkhor,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Natuwa,Natuwa,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Loharung,Loharung,tbu.rai,1.0,self_id,high,
+CASTE|Kamar,Kamar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Dhandi,Dhandi,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Done,Done,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Mugal/Mugum,Mugal/Mugum,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Punjabi/Sikh,Punjabi/Sikh,sas.punjabi,1.0,self_id,high,
+CASTE|Karmarong,Karmarong,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Chidimar,Chidimar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Kisan,Kisan,dsa.kisan,1.0,self_id,high,
+CASTE|Lhopa,Lhopa,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Kalar,Kalar,POOL_MADHESI,1.0,language,medium,Madhesi caste / Musalman / Tarai group without an ethnic leaf: split by the local level's Tarai mother tongues
+CASTE|Phree,Phree,tbu.newar,1.0,self_id,high,
+CASTE|Koche,Koche,tbu.koch,1.0,self_id,high,
+CASTE|Topkegola,Topkegola,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Raute,Raute,tbu.raji,1.0,self_id,high,
+CASTE|Walung,Walung,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Lhomi,Lhomi,tbu.other_tibetic,1.0,self_id,high,
+CASTE|Surel,Surel,tbu.sunuwar,1.0,self_id,high,
+CASTE|Kusunda,Kusunda,tbu.other_himalayan,1.0,self_id,high,
+CASTE|Bankariya,Bankariya,tbu.other_himalayan,1.0,self_id,high,
+CASTE|Nurang,Nurang,tbu.other_himalayan,1.0,self_id,high,
+CASTE|Foreigner,Foreigner,unk.foreign_unspecified,1.0,self_id,low,
+CASTE|Others,Others,unk.no_response,1.0,self_id,low,
+CASTE|NotStated,NotStated,unk.no_response,1.0,self_id,low,
+MT|Doteli,Doteli,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Baitadeli,Baitadeli,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Achhami,Achhami,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Bajhangi,Bajhangi,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Bajureli,Bajureli,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Darchuleli,Darchuleli,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Dadeldhuri,Dadeldhuri,sas.doteli,1.0,language,medium,DOTELI cluster (takes hill-caste people)
+MT|Maithili,Maithili,sas.maithili,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Bhojpuri,Bhojpuri,sas.bhojpuri,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Bajjika,Bajjika,sas.bajjika,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Avadhi,Avadhi,sas.awadhi,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Urdu,Urdu,sas.urdu,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Musalman,Musalman,sas.urdu,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Magahi,Magahi,sas.magahi,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Hindi,Hindi,sas.hindi,1.0,language,medium,TARAI language (splits the Madhesi pool)
+MT|Angika,Angika,sas.angika,1.0,language,medium,TARAI language (splits the Madhesi pool)

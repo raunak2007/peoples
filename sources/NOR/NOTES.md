@@ -51,3 +51,21 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
   shares by bydel with 13882: Somali vs Africa-background 0.97 (before 0.51), Polish vs new-EU
   0.97 (before -0.11), Norwegian vs residual 0.999 (before -0.26). Somali dots: Stovner 4.6%,
   Søndre Nordstrand 4.3%, Grorud 4.3% vs Vestre Aker 0.6%, Ullern 0.6%.
+
+## Bergen, Trondheim, Stavanger by bydel (city detail audit 2, 4 Dec 2026)
+- SSB 11366 (population by bydel and citizenship, 264 citizenships, 1 January 2026) splits the
+  kommune counts of Bergen (8 bydeler), Trondheim (4) and Stavanger (9) with
+  `pipeline.finesplit.disaggregate` (approach B, as Oslo): each background country follows its own
+  citizens in the kommune where the kommune has at least 50 of them (`C<code>`), else its SSB world
+  region's citizens, else all foreign citizens; the residual Norwegians follow Norwegian citizens.
+  People with an unknown bydel (code ..99, 224-432 per city) are left out of the shares.
+- Polygons: Kartverket grunnkretser 2026 for the three kommuner (`sources/NOR/fetch_city.py`; 363,
+  468, 247 grunnkretser, all in the KLASS bydel correspondence) dissolved by bydel. Grid population
+  per bydel within 3% of 11366 (Østbyen 0.97, Midtbyen 1.02).
+- Citizenship is a proxy: groups with few non-naturalised citizens (Somali, Eritrean, Vietnamese)
+  fall back to their world region (Africa, Asia).
+- Check (build 2026-12-04): stage totals by group within 0.02%; final totals within 1% for 50 of
+  51 groups of 5,000+ (Tagalog +3.8%, 300 people: dot noise). Bydel shares vs 11366 citizens:
+  Polish corr 0.999 in all three cities (Arna 6.4% vs 5.4% Polish citizens; Finnøy 6.3% vs 4.9%),
+  Lithuanian 0.999-1.000, Ukrainian 0.98-1.00; D across bydeler 0 -> 0.12 (Bergen Polish; source
+  0.13). Build 44 s, peak 1.6 GB.

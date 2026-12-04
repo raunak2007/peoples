@@ -13,13 +13,18 @@ retrieved: 2026-12-01
 sha256:
   kaz_ethnos_settlements_2021.xlsx: 3c1529bd9ad5ec7909ccd3ac783a7018cc1065a8ac49717fd02b06579234df92
   geoBoundaries-KAZ-ADM1.geojson: 7c319a9d6fed13b987b45d1511abe9de3b02381451783b34ea83e0b51c1ed16a
-unit_level: "region (14 oblasts + Nur-Sultan + Almaty; Shymkent merged into South Kazakhstan), placement inside regions modelled from GREG homelands (D-020). The source has district and settlement detail (not used, see known_problems)."
+  fine/geonames_KZ.zip (GeoNames dump of 2026-12-03, CC BY 4.0): f156c0367a8f09973c65c674ff8cececa1a3c2d6be54d16589f03c5b6a313ec4
+unit_level: "district / city administration (218 level-2 rows; Nur-Sultan, Almaty and Shymkent one unit each: 205 units), without polygons: every populated cell takes the nearest located settlement of its region (distance minus a radius growing with population) and that settlement's district; rescale group = region (D-014)"
+fine_level: "settlement (7,049 level-4 rows; 4,720 located with GeoNames, 88% of the population); dots placed by settlement counts after the overlays (pipeline.build.refine_fine)"
+fine_source: "same table 2.1 (level 4) + GeoNames KZ points"
 mix_level: null
-boundary_vintage: "geoBoundaries KAZ ADM1 (OpenStreetMap/Wambacher 2017, ODbL 1.0): pre-2018 regions; census-date (2021) regions map onto them exactly once Shymkent is merged"
+boundary_vintage: "geoBoundaries KAZ ADM1 (OpenStreetMap/Wambacher 2017, ODbL 1.0) for regions (census-date regions map onto them once Shymkent is merged); districts and settlements from GeoNames points (no polygons)"
 sample_fraction: null
 category_basis: [self_id, residual]
 known_problems:
-  - "District (raion) counts exist in the same table, but the only open district polygons (geoBoundaries ADM2, OSM 2017) predate the 2018-2021 district reforms and omit several city administrations; matching was not attempted. Districts average >100 km across, so region + GREG placement loses some detail (e.g. Uzbek-majority districts of Turkestan oblast)."
+  - "No district polygons: districts are the areas nearest to their located settlements. District areas hold the census population only roughly (grid / census per district: median 0.97, 5-95% about 0.75-1.35; Karaganda city 0.72 vs Bukhar-Zhyrau 2.7, Pavlodar district 2.1), so the region is the rescale group and dots of a city that 'lost' its suburbs are denser."
+  - "2,329 settlements (12% of the population) were not found in GeoNames (renamed villages, Kazakh vs Russian spellings); their people are placed with the located settlements of their district."
+  - "Nur-Sultan and Almaty are their ADM1 polygons and Shymkent one point: their city districts have no settlements and no polygons, so placement inside them follows the grid only."
   - "45 named ethnic groups; 'other nationalities' (62,604) and 'not stated' (24,806) are residual leaves."
   - "Turks -> Meskhetian Turks (historical deportees; medium confidence)."
 stale: false

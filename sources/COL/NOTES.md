@@ -84,3 +84,48 @@ See "Build result" below.
 All differences are under 1 percentage point. They come from rescaling each municipality to the 2025
 grid: growth since 2018, including about 2.8M Venezuelan arrivals, was largest in mestizo-majority
 cities. That is also why `stale: true` is set.
+
+## Placement inside municipalities (city detail, 4 Dec 2026)
+
+The municipal counts above are unchanged (national totals identical to the 1 Dec build). After resolve and
+overlays, `pipeline.build.refine_fine` places each group on the municipality's census **secciones**
+(docs/reports/city_detail/impl_e.md):
+
+- **Source.** DANE CNPV 2018 anonymised person microdata (catalogue 643, full count), joined to the
+  "marco de georreferenciación" file and aggregated to the anonymised MGN unit (22-digit code) × self-recognition
+  (`PA1_GRP_ETNIC`), pueblo (`PA11_COD_ETNIA`) and born abroad (`PA_LUG_NAC = 3`): 431,131 units, 44.16M persons
+  (`data/raw/col/fine/cnpv2018_anm/`, not committed). DANE's terms forbid redistributing the microdata: only this
+  aggregate (kept out of git) and the derived dots are used; neither the microdata nor the block tables are
+  published.
+- **Polygons.** MGN 2018 integrado con CNPV: anonymised manzanas (505k; urban sección = first 20 digits of the
+  code, 28k secciones) and rural secciones (46k, `MGN_ANM_SECCION_RURAL`, simplified to 30 m). 43.80M of the
+  44.16M persons fall in units with a polygon; units DANE anonymised to clase level (0.26M) and a few rural
+  codes without a polygon (0.10M) do not inform placement.
+- **Chains.** NMAA → `E5`; raizal `E3`; palenquero `E4`; Rrom `E2`; "ningún grupo" (mestizo, and the White
+  Colombians the overlay takes from it) `E6`; not stated `E9`; each pueblo its own code `P<code>`, else all
+  indigenous `E1`; the Venezuelan groups the second-generation overlay adds (2026 stock: moreno, blanco,
+  Afro-Venezuelan, Warao and the Venezuelan European origins) follow the 2018 born-abroad pattern. Small
+  (municipality, group) rows are placed in chunks of 25 people (`pipeline.polyfine`).
+- **Raw vs adjusted.** Only the within-municipality shares come from the raw census; NMAA were undercounted by
+  about 30% in the raw census, so Afro shares on the map are higher than the raw sección shares, as intended.
+
+Checks (map counts after overlays, from `refine_fine`; "before" = each municipality uniform):
+
+| City | Secciones | D Afro-Colombian (source / map / before) | D born abroad vs Venezuelan groups |
+|---|---:|---|---|
+| Cali | 945 | 0.37 / 0.37 / 0 | 0.21 / 0.21 / 0 |
+| Cartagena | 561 | 0.39 / 0.39 / 0 | 0.24 / 0.23 / 0 |
+| Barranquilla | 574 | 0.65 / 0.64 / 0 | 0.23 / 0.21 / 0 |
+| Bogotá | 2,780 | 0.24 / 0.24 / 0 | 0.27 / 0.26 / 0 |
+| Medellín | 1,021 | 0.38 / 0.38 / 0 | 0.25 / 0.24 / 0 |
+
+- Cali (city 19% Afro-Colombian on the map): Aguablanca comunas 13, 14, 15 and 21 are 24%, 39%, 41% and 43%;
+  comunas 1-3, 19 and 22 (west and south hills) 4-7%.
+- Areas (urban secciones by centroid; map | raw 2018 NARP): Cali's Aguablanca (east of 76.50°W, 3.38-3.45°N,
+  525k people) 35.7% | 28.2% against 10.6% | 7.8% in the south (Ciudad Jardín, Pance) and 5.9% | 4.2% in the
+  western hills; Cartagena's south-east (east of 75.50°W, south of 10.42°N, 600k) 22.3% | 18.5% against 13.4% | 10.7%
+  in the north (Crespo, Zona Norte) and 7.9% | 6.7% in Bocagrande and Castillogrande. Before, every sección had the
+  city share (Cali 19.2%, Cartagena urban 20.5%).
+- Cartagena (24% with the corregimientos): by `UA1_LOCALIDAD` unit, 14 and 15 are 27-29% and 6, 8 and 12 are 23-24%, against 10% in
+  1 and 2 (centre and north); the rural corregimientos and islands (codes 16, 21, 23, 99) 49-64%. The unit
+  numbers are DANE's `UA1_LOCALIDAD` codes; matching them to Cartagena's unidades comuneras by name was not done.

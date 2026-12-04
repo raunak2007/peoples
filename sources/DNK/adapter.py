@@ -162,14 +162,97 @@ def fine_cats() -> dict[str, str]:
     return out
 
 
+# ---------------------------------------------------------------- placement inside kommuner by parish (city detail)
+# Statistics Denmark KMSTA001 (1 January 2026): every parish (sogn) by herkomst: Danish origin, immigrants and
+# descendants from Western and from non-Western countries. Parish polygons: DAGI sogneinddeling (Datafordeler),
+# from GeoInfo's public ArcGIS mirror (data/raw/dnk/fine/dagi_sogne_2026.gpkg). The kommune counts (FOLK1C) are
+# kept; after the overlays, pipeline.build.refine_fine places each kommune's groups on its parishes: immigrants
+# from a country by the parish's immigrants from Western / non-Western countries, descendants likewise, persons
+# of Danish origin by Danish origin. Copenhagen keeps its 400 roder (finer than its parishes) and gets no parish
+# labels.
+FINE = RAW / "fine"
+KM_COL = {"Personer med dansk oprindelse": "DK", "Indvandrere fra vestlige lande": "IMM_W",
+          "Indvandrere fra ikke-vestlige lande": "IMM_NW", "Efterkommere fra vestlige lande": "DES_W",
+          "Efterkommere fra ikke-vestlige lande": "DES_NW"}
+
+
+def parish_table() -> pd.DataFrame:
+    k = pd.read_csv(CITY / "statbank_KMSTA001_2026.csv", sep=";")
+    k["sogn"] = k.SOGN.str[:4]
+    k = k[k.sogn.str.fullmatch(r"\d{4}") & ~k.sogn.isin(["0000", "9999"])]
+    t = k.assign(col=k.HERKOMST.map(KM_COL)).pivot_table(index="sogn", columns="col", values="INDHOLD", aggfunc="sum").fillna(0)
+    t["_T"] = t.sum(axis=1)
+    return t
+
+
+def fine_placement(d: pd.DataFrame, xw: pd.DataFrame, units: "gpd.GeoDataFrame"):
+    """fine_labels (parish per WorldPop cell, 0 in Copenhagen) and fine_counts (parish x leaf weights).
+
+    w[p, g] = sum over origin c and herkomst h of N_K[c, h] x(g|c) F[p, k(c, h)] / F[K, k(c, h)], K the parish's
+    kommune (representative point), F the parish table and N the FOLK1C kommune counts."""
+    import numpy as np
+    from pipeline import cells as C
+    info = {}
+    t = parish_table()
+    geo = gpd.read_file(FINE / "dagi_sogne_2026.gpkg").to_crs(4326)
+    geo["sogn"] = geo.sognekode.astype(str).str.zfill(4)
+    geo = geo[geo.sogn.isin(t.index)].reset_index(drop=True)
+    geo["geometry"] = geo.geometry.make_valid()
+    kom = units[["unit_id", "geometry"]].copy()
+    rp = gpd.GeoDataFrame(geo[["sogn"]], geometry=geo.geometry.representative_point(), crs=4326)
+    j = gpd.sjoin(rp, kom, how="left", predicate="within").drop_duplicates("sogn")
+    geo["kom"] = geo.sogn.map(j.set_index("sogn").unit_id)
+    if geo.kom.isna().any():                         # representative point in the sea (islands): nearest kommune
+        miss = geo.kom.isna()
+        nj = gpd.sjoin_nearest(rp[miss.to_numpy()].to_crs(25832), kom.to_crs(25832), how="left").drop_duplicates("sogn")
+        geo.loc[miss, "kom"] = geo.loc[miss, "sogn"].map(nj.set_index("sogn").unit_id)
+    geo = geo[geo.kom != COPENHAGEN].reset_index(drop=True)
+    info["parishes"] = int(len(geo))
+    F = t.loc[geo.sogn].assign(kom=geo.kom.to_numpy()).reset_index().melt(id_vars=["sogn", "kom"], var_name="col", value_name="F")
+    F = F[F.F > 0]
+    FK = F.groupby(["kom", "col"]).F.sum()
+    # kommune counts by origin and herkomst
+    h = d[d.HERKOMST.isin(["Immigrants", "Descendant"]) & (d.IELAND != "Total")]
+    h = h.assign(source_code="DK|" + h.IELAND)
+    cat = fine_cats()
+    h["col"] = [("_T" if cat.get(sc, "_T") == "_T" else ("IMM_" if hk == "Immigrants" else "DES_")
+                 + ("W" if cat[sc] == "WEST" else "NW")) for sc, hk in zip(h.source_code, h.HERKOMST)]
+    dk = d[(d.HERKOMST == "Total") & (d.IELAND == "Denmark")].assign(source_code="DK|Denmark", col="DK")
+    n = pd.concat([h, dk])[["unit", "source_code", "col", "INDHOLD"]].rename(columns={"unit": "kom", "INDHOLD": "n"})
+    n = n[(n.n > 0) & (n.kom != COPENHAGEN)]
+    has = np.array([FK.get(k, 0) > 0 for k in zip(n.kom, n.col)])
+    n.loc[~has, "col"] = "_T"
+    info["pop_placed_by_total"] = float(n.loc[n.col == "_T", "n"].sum())
+    m = n.merge(xw[["source_code", "group_id", "share"]], on="source_code")
+    m["v"] = m.n * m.share
+    sh = m.groupby(["kom", "col", "group_id"], as_index=False).v.sum()
+    sh["v"] = sh.v / sh.set_index(["kom", "col"]).index.map(FK).to_numpy()
+    w = F.merge(sh, on=["kom", "col"])
+    w["count"] = w.F * w.v
+    w = w.groupby(["sogn", "group_id"], as_index=False)["count"].sum()
+    geo["sub"] = np.arange(1, len(geo) + 1)
+    w["sub"] = w.sogn.map(dict(zip(geo.sogn, geo["sub"]))).astype(np.int64)
+    cells = C.load_cells(ISO3)
+    lab = C.rasterize_labels(cells, geo.geometry, geo["sub"].to_numpy())
+    cph = C.rasterize_labels(cells, kom[kom.unit_id == COPENHAGEN].geometry.reset_index(drop=True), np.array([1]))
+    lab[cph > 0] = 0
+    info["parishes_with_cells"] = int((np.bincount(lab, minlength=len(geo) + 1)[1:] > 0).sum())
+    info["pop_outside_parish_labels"] = float(cells.pop[lab == 0].sum())
+    info["fine_rows"] = int(len(w))
+    from pipeline.paths import interim
+    geo[["sub", "sogn", "navn", "kom"]].to_parquet(interim(ISO3) / "fine_subs.parquet", index=False)
+    return lab, w[["sub", "group_id", "count"]], info
+
+
 def run():
     from pipeline.build import AdapterResult
     from pipeline import finesplit as FS
     d = pd.read_csv(RAW / "statbank_FOLK1C_2025K1.csv", sep=";", encoding="utf-8-sig")
-    d = d[(d.HERKOMST == "Total")]
     area = {v["text"]: v["id"] for v in info()["OMRÅDE"]["values"]}
     d["unit"] = d["OMRÅDE"].map(area)
     d = d[d.unit.fillna("").str.fullmatch(r"\d{3}") & (d.unit >= "100")]   # municipalities, not regions 081-085
+    d0 = d
+    d = d[(d.HERKOMST == "Total")]
     pop = d[d.IELAND == "Total"].set_index("unit").INDHOLD
     long = d[d.IELAND != "Total"].assign(source_code=lambda x: "DK|" + x.IELAND, n=lambda x: x.INDHOLD)
     long = long[long.n > 0]
@@ -189,6 +272,7 @@ def run():
     units = units.rename(columns={"LAU_NAME": "name"})
     units["admin_level"] = 2
     units["source_pop"] = units.unit_id.map(pop).fillna(0)
+    lab, fc, finfo = fine_placement(d0, xw, units)
     fine, geo = copenhagen_fine()
     out = FS.disaggregate(counts, fine)
     FS.check_invariant(counts, out, ["group_id"])
@@ -197,10 +281,12 @@ def run():
     meta = {"sources": ["Statistics Denmark FOLK1C 2025Q1", "GISCO LAU 2024",
                         "Københavns Kommune statistikbank KKBEF3 2025K1 (roder x citizenship)", "kbhkort WFS k101:rode"],
             "unit_level": "kommune; Copenhagen split into 400 roder",
+            "fine_level": "parish (KMSTA001 2026 herkomst x DAGI sogne), all kommuner except Copenhagen", "fine_info": finfo,
             "units": int(len(pop)), "unmatched_units": sorted(set(pop.index) - set(units.unit_id)),
             "population": float(pop.sum())}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
-                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta)
+                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta,
+                         fine_labels=lab, fine_counts=fc)
 
 
 if __name__ == "__main__":

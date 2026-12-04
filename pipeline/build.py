@@ -109,7 +109,7 @@ def label_units(iso3: str, res: AdapterResult, cells: C.Cells) -> tuple[np.ndarr
     """Return per-cell labels, a unit table (label, unit_id, …) and diagnostics."""
     info: dict = {}
     if res.labels is not None:
-        lab = res.labels.astype(np.uint32)
+        lab = res.labels.astype(np.uint32, copy=False)
         ut = res.label_units.copy()
     else:
         u = res.units.reset_index(drop=True).copy()
@@ -179,8 +179,11 @@ def rescale(iso3: str, counts: pd.DataFrame, lab: np.ndarray, ut: pd.DataFrame, 
         info["grid_pop_total"] = float(gpop.sum())
         have_counts = set(c["label"])
         moved = 0.0
+        counted_rg = set(t_rg[t_rg > 0].index)
         for l in range(1, nlab):
-            if l not in have_counts:
+            # The rest unit, and units whose whole group has no counts, keep their grid people: they
+            # take the national mix below (before, they were dropped: 5.3M in Pakistan's AJK/GB).
+            if l not in have_counts and l != rest_label and grp.get(l) in counted_rg:
                 moved += gpop[l]
                 gpop[l] = 0.0  # their grid people are drawn in the counted units of the same group
         info["grid_pop_in_units_without_counts"] = moved
@@ -286,23 +289,33 @@ def refine_fine(c: pd.DataFrame, lab: np.ndarray, cells: C.Cells, fine_lab: np.n
     people in the fine table, so sub-unit totals follow the fine table (without fine people in the
     unit: the sub-units' grid population, as sampling would do anyway). Small rows go whole to one
     sub-unit drawn with these weights. Unit and national totals are unchanged; overlays work on the
-    coarse units exactly as without the fine table."""
+    coarse units exactly as without the fine table. A fine_counts row with group_id "*" only adds to
+    its sub-unit's people (the fill target), for no group: India's non-tribal population by village."""
     info: dict = {}
-    fl = fine_lab.astype(np.int64)
-    M = int(fl.max()) + 1
-    key = lab.astype(np.int64) * M + fl
-    uk, inv = np.unique(key, return_inverse=True)
-    new_lab = (inv + 1).astype(np.uint32)                       # one label per (unit, sub-unit)
+    M = int(fine_lab.max()) + 1
+    key = lab.astype(np.int64) * M + fine_lab
+    # (unit, sub-unit) combos numbered in key order; hash-based factorize instead of np.unique keeps
+    # the peak memory of India-sized grids (1e8+ cells) low, with the same numbering.
+    codes, uk = pd.factorize(key, sort=False)
+    del key
+    rank = np.empty(len(uk), dtype=np.uint32)
+    o = np.argsort(uk)
+    rank[o] = np.arange(1, len(uk) + 1, dtype=np.uint32)
+    uk = uk[o]
+    new_lab = rank[codes]                                       # one label per (unit, sub-unit)
+    del codes, rank, o
     combo = pd.DataFrame({"combo": np.arange(1, len(uk) + 1), "L": uk // M, "sub": uk % M})
-    pop = cells.pop.astype(np.float64)
-    combo["cpop"] = np.bincount(inv, weights=pop, minlength=len(uk))
-    spop = np.bincount(fl, weights=pop, minlength=M)
+    pop = cells.pop
+    combo["cpop"] = np.bincount(new_lab, weights=pop, minlength=len(uk) + 1)[1:]
+    spop = np.bincount(fine_lab, weights=pop, minlength=M)
     combo["frac"] = combo.cpop / np.where(spop[combo["sub"]] > 0, spop[combo["sub"]], 1)
     gid = leaves["gid"]
 
     def gids(col: pd.Series) -> np.ndarray:          # group_id -> gid without a string per row
         cat = col.astype("category")
-        m = gid.reindex(cat.cat.categories.astype(str)).to_numpy(dtype=np.float64)
+        names = cat.cat.categories.astype(str)
+        m = gid.reindex(names).to_numpy(dtype=np.float64, copy=True)
+        m[np.asarray(names == "*")] = -1             # "*": weight that only sets sub-unit totals
         codes = cat.cat.codes.to_numpy()
         return np.where(codes >= 0, m[codes], np.nan)
 

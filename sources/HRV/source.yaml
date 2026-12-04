@@ -1,0 +1,30 @@
+tier: 2a
+publisher: "Državni zavod za statistiku (DZS), Croatia; Grad Zagreb (district boundaries)"
+title: "Census of Population, Households and Dwellings 2021 - population by towns/municipalities, table 1 (ethnicity), incl. the City of Zagreb's 17 city districts"
+url: "https://dzs.gov.hr/u-fokusu/popis-2021/88"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "DZS: free use with source attribution ('Molimo korisnike da pri korištenju podataka navedu izvor'); Grad Zagreb open data: open licence (data.zagreb.hr)"
+licence_risk: null
+licence_status: ok
+year: 2021
+retrieved: 2026-12-04
+sha256:
+  fine/popis_2021-stanovnistvo_po_gradovima_opcinama.xlsx: c2b1cff240a19b5bfbf6dcb5e919a264284dfa444a326adae5517bf39b6d7d42
+  fine/zagreb_gc/rpj_gc.zip: 6d7bb86716184ca1860ca578d37de6d6cf1bcc176bec2b56095e2d5a893042b5
+  LAU_RG_01M_2024_4326.gpkg (stored in data/raw/nor): f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
+  # downloaded, not used: settlement totals (age and sex only)
+  fine/popis_2021-stanovnistvo_po_naseljima.xlsx: 5e04c67bf831197c18501a3843e194bd01a1d56a10d8f0972e6823789a37991c
+unit_level: "town / municipality (555) + City of Zagreb (GISCO LAU 2024)"
+fine_level: "Zagreb's 17 city districts (gradske četvrti), refine_fine after overlays"
+fine_source: "same table (district rows); polygons: data.zagreb.hr 'Gradske četvrti' RPJ_GC (2025)"
+mix_level: "town / municipality"
+boundary_vintage: "GISCO LAU 2024 (HR, 556); Zagreb districts 2025"
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - "No settlement-level ethnicity table (the settlement file has age and sex only): inside a municipality dots follow the WorldPop grid."
+  - "Other, regional affiliation, declared religion, not classified, not declared and unknown (2.2%) are spread to each municipality's mix by resolve."
+  - "Roma (17,980 in the census) are raised to the CoE estimate (35,000) by the minorities overlay; inside Zagreb the added Roma follow the census Roma districts."
+stale: false

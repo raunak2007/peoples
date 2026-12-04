@@ -1,0 +1,37 @@
+tier: 2a
+publisher: "National Statistics Office (NSO), Nepal"
+title: "National Population and Housing Census 2021: caste/ethnicity and mother tongue by local level (census results API, top 10 per palika) with the Nepal Statistical Year Book 2023, Tables 1.5 and 1.6 (by province)"
+url: "https://censusresults.nsonepal.gov.np/"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "not stated (NSO government publication). Boundaries: geoBoundaries gbOpen NPL ADM3 (Open Knowledge Nepal 2020), CC BY 4.0"
+licence_risk: unknown
+licence_status: ok
+year: 2021
+retrieved: 2026-12-04
+sha256:
+  fine/nphc2021_api_caste_mt_religion_local.jsonl.gz: 5e54937e13cd4e6892535d65f7c2efd763e2c0b662794b823a6a663badff4711
+  fine/nphc2021_locations.json: 5e9f5126b03919bbee9c13b820e323ec15bf8072c078ba5b112ae79c7e3593ec
+  yb/yb2023.pdf: b003060889e447af3377b8231e988cd201c72e73e33866265e60577eeccf76c4
+  bound/geoBoundaries-NPL-ADM3.geojson: 788cd3df3c1eabb0ef0aecb061d64ccea6e82e95e4f18b7aad576a1b5a651ade
+unit_level: "local level (palika): 753 in the census, 752 units (Saipal merged with Bungal); parks and reserves joined to the nearest palika; rescale group = district (77)"
+mix_level: "local level for the ten largest castes/ethnicities and mother tongues of each palika; the rest of each palika from its district's pool (district top 10, then the province table)"
+boundary_vintage: "geoBoundaries NPL ADM3 (Open Knowledge Nepal, 2020); 27 palikas renamed since are matched through ALIAS"
+fine_level: "local level (753)"
+fine_source: "NSO census results API (censusapi.cbs.gov.np/api/v1/population/caste and /mother-tongue)"
+sample_fraction: null
+category_basis: [self_id, language]
+known_problems:
+  - "The API gives only the ten largest castes and mother tongues per palika (87.6% of people nationally in the palikas' caste top 10); the rest is estimated from the district's and province's counts by IPF (national caste totals within 1% except 'Others')."
+  - "Local levels sum to 239,098 (0.8%) less than the districts: the institutional population (83% men: barracks, police, hostels, monasteries), counted at district level only. It is spread over each district's palikas by population."
+  - "Hill castes and hill Dalits -> sas.nepali, except as many as the palika's Doteli-cluster speakers -> sas.doteli."
+  - "60 Madhesi castes, Musalman and other Tarai groups without an ethnic leaf (7.75M) are split by the palika's own Tarai mother tongues; Musalman therefore follow the local language (mostly Maithili, Bhojpuri, Awadhi), Urdu only where Urdu is spoken."
+  - "Foreigner (137,407) -> unk.foreign_unspecified, resolved by the UN DESA stock mix (mostly India-born -> Madhesi languages); Tibetans (China-born) get only their share of that stock (4,400 people); the modelled build's UN DESA floor (16,800) no longer applies to an adapter country."
+stale: false
+sources_used:
+  - https://censusapi.cbs.gov.np/api/v1/population/caste?province=P&district=D&municipality=M
+  - https://censusapi.cbs.gov.np/api/v1/population/mother-tongue?province=P&district=D&municipality=M
+  - https://censusresults.nsonepal.gov.np/ (names of the 753 local levels, from the site's JS bundle)
+  - https://giwmscdnone.gov.np/media/pdf_upload/Nepal%20Statistical%20Year%20book%202023_e3ovoqz.pdf (Tables 1.5 and 1.6)
+  - https://www.geoboundaries.org/api/current/gbOpen/NPL/ADM3/

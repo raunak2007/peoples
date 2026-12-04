@@ -134,6 +134,221 @@ def pc4_gemeente() -> pd.Series:
     return c.groupby("pc4").Gemeente2026.last().map(lambda g: "GM" + g)
 
 
+# ---------------------------------------------------------------- placement inside PC4 by buurt (city detail)
+# CBS Kerncijfers wijken en buurten 2026 (86358NED): per buurt herkomst Nederland / Europa / buiten Europa.
+# In CBS's herkomstland classification Turkey, the Caucasus and Central Asia are Asia ("buiten Europa"),
+# unlike taxonomy/country_groups.csv, so each source category's fine column follows CBS's own grouping.
+# Amsterdam (BBGA), Den Haag, Rotterdam and Utrecht (Swing viewers, sources/NLD/fetch_city.py) publish more
+# herkomst groups by buurt; their buurten use the city's own columns.
+FINE = RAW / "fine"
+CITY = RAW / "city"
+CONT = {"H008800": "EUR", "H008860": "AFR", "H008861": "AMO", "H008862": "ASI", "H007119": "CAR"}
+DIRECT_CONT = {"IDN": "IDN", "MAR": "MAR", "SUR": "SUR", "TUR": "TUR", "BEL": "EUR", "DEU": "EUR", "POL": "EUR"}
+MOE = {"POL", "BGR", "HUN", "ROU", "CSK"}          # Den Haag "Europa: MOE-landen" (certain members only)
+GIPS = {"GRC", "ITA", "PRT", "ESP"}
+EU_OTHER = {"BEL", "DEU", "FRA", "GBR"}            # certainly "Europa: overig"; other European codes -> EUR (any)
+
+
+def code_info() -> pd.DataFrame:
+    """Every adapter source code with its origin (ISO3 or '') and CBS group (NL, EUR, MAR, TUR, SUR, IDN,
+    CAR, AFR, ASI, AMO, UNK)."""
+    rows = [("NL|1012600", "", "NL"), ("NL|2012659", "", "UNK")]
+    for code, iso in PC4_DIRECT.items():
+        if iso:
+            rows.append((f"NL|{code}", iso, DIRECT_CONT[iso]))
+    for rem, mem in MEMBERS.items():
+        for code, iso in mem.items():
+            rows.append((f"NL|{code}", iso, CONT[rem]))
+        rows.append((f"NL|{rem}|rest", "", CONT[rem]))
+    return pd.DataFrame(rows, columns=["source_code", "iso", "cont"])
+
+
+def fine_column(scheme: str, iso: str, cont: str) -> str:
+    """The fine-table column that places a source category in a gemeente using `scheme`."""
+    if cont == "UNK":
+        return {"rot": "UNK", "utr": "UNK"}.get(scheme, "_T")
+    if cont == "NL":
+        return "NL"
+    if scheme == "cbs":
+        return "EUR" if cont == "EUR" else "NONEUR"
+    if scheme == "ams":
+        return {"EUR": "EUR", "MAR": "MAR", "TUR": "TUR", "SUR": "SUR", "AFR": "AFR", "ASI": "ASI", "IDN": "ASI",
+                "AMO": "AMO", "CAR": "AMO"}[cont]
+    if scheme == "dh":
+        if cont == "EUR":
+            return "MOE" if iso in MOE else "GIPS" if iso in GIPS else "EUOV" if iso in EU_OTHER else "EUR"
+        return cont
+    if scheme == "rot":
+        if iso == "CPV":
+            return "CPV"
+        return cont
+    if scheme == "utr":
+        return {"EUR": "EUR", "MAR": "MAR", "TUR": "TUR", "SUR": "SURCAR", "CAR": "SURCAR"}.get(cont, "NONEURX")
+    raise ValueError(scheme)
+
+
+# city table columns -> (fine column, CBS three-way parent used where a buurt has no city row)
+CITY_COLS = {
+    "ams": {"BEVMIGGEEN": "NL", "BEVMIGEUROP": "EUR", "BEVMIGMAROK": "MAR", "BEVMIGTURK": "TUR", "BEVMIGSUR": "SUR",
+            "BEVMIGOVAFRIKA": "AFR", "BEVMIGOVAZIE": "ASI", "BEVMIGOVAMEROCE": "AMO"},
+    "dh": {"Nederland": "NL", "Europa: MOE-landen": "MOE", "Europa: GIPS-landen": "GIPS", "Europa: overig": "EUOV",
+           "Turkije": "TUR", "Marokko": "MAR", "Suriname": "SUR", "Nederlandse Cariben": "CAR", "Indonesië": "IDN",
+           "Afrika: overig": "AFR", "Azië: overig": "ASI", "Amerika en Oceanië": "AMO"},
+    "rot": {"Nederland": "NL", "Europa (excl NL, incl Rusland)": "EUR", "Buiten Europa: Turkije": "TUR",
+            "Buiten Europa: Marokko": "MAR", "Buiten Europa: Suriname": "SUR", "Buiten Europa: Nederlandse Cariben": "CAR",
+            "Buiten Europa: Kaapverdië": "CPV", "Buiten Europa: Indonesië": "IDN", "Overig: Afrika": "AFR",
+            "Overig: Azië": "ASI", "Overig: Amerika en Oceanië": "AMO", "Onbekend": "UNK"},
+    "utr": {"Nederland": "NL", "Marokko": "MAR", "Turkije": "TUR", "Suriname/Nederlandse Cariben": "SURCAR",
+            "Europa (excl. Nederland)": "EUR", "buiten Europa": "NONEURX", "onbekend": "UNK"},
+}
+PARENT3 = {"NL": "NL", "EUR": "EUR", "MOE": "EUR", "GIPS": "EUR", "EUOV": "EUR", "UNK": "_T"}
+CITY_GM = {"ams": "GM0363", "dh": "GM0518", "rot": "GM0599", "utr": "GM0344"}
+CITY_FILE = {"dh": "denhaag", "rot": "rotterdam", "utr": "utrecht"}
+# Den Haag buurt names that differ from CBS's spelling
+DH_NAMES = {"05 v Stolkpark/Schev Bosjes": "Van Stolkpark en Scheveningse Bosjes", "79 v Hoytemastraat eo": "Van Hoytemastraat e.o.",
+            "83 Eykenduynen": "Eykenduinen", "85 Kerketuinen/Zichtenburg": "Kerketuinen en Zichtenburg",
+            "87 Venen/Oorden/Raden": "Venen, Oorden en Raden", "92 Bohemen/Meer en Bos": "Bohemen en Meer en Bos",
+            "96 Zijden/Steden/Zichten": "Zijden, Steden en Zichten", "97 Kraayenstein & Vroondaal": "Kraayenstein en Vroondaal"}
+
+
+def _norm(s: str) -> str:
+    import re
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"^\d+\s+", "", s))
+
+
+def kwb_buurten() -> pd.DataFrame:
+    kw = pd.concat([pd.DataFrame(json.loads((CITY / f"kwb2026_page{i}.json").read_text())["value"]) for i in (1, 2)])
+    kw["code"] = kw.WijkenEnBuurten.str.strip()
+    kw = kw[kw.SoortRegio_2.str.strip() == "Buurt"]
+    kw = kw.rename(columns={"AantalInwoners_5": "_T", "Nederland_18": "NL", "EuropaExclusiefNederland_19": "EUR",
+                            "BuitenEuropa_20": "NONEUR"})
+    kw["gm"] = "GM" + kw.code.str[2:6]
+    return kw[["code", "gm", "_T", "NL", "EUR", "NONEUR"]].fillna(0).set_index("code")
+
+
+def _swing_number(v) -> float:
+    if v is None or (isinstance(v, float) and np.isnan(v)) or str(v).strip() == "":
+        return 0.0
+    v = str(v).strip()
+    if v in (".", "x"):
+        return 2.0                     # suppressed small value
+    return float(v.replace(".", "").replace(",", "."))
+
+
+def city_table(city: str, names: pd.Series) -> pd.DataFrame:
+    """A city's herkomst table by CBS buurt code (columns = fine columns)."""
+    if city == "ams":
+        d = pd.read_csv(FINE / "ams_bbga_bevmig_2024_2026.csv.gz")
+        d = d[d.jaar == 2026].pivot_table(index="gebiedsCode", columns="variabele", values="waarde")
+        d.index = "BU0363" + d.index.astype(str)
+        d = d[d.index.isin(names.index)]
+    else:
+        d = pd.read_csv(FINE / f"{CITY_FILE[city]}_herkomst_buurt.csv.gz", dtype=str)
+        d = d[d.buurt != "#title"]
+        if city == "utr":
+            d.index = "BU0344" + d.code.str.replace("buurt_", "", regex=False)
+        else:
+            nm = names[names.index.str.startswith(CITY_GM[city].replace("GM", "BU"))]
+            lookup = dict(zip(nm.map(_norm), nm.index))
+            key = d.buurt.map(lambda x: DH_NAMES.get(x, x) if city == "dh" else x).map(_norm)
+            d.index = key.map(lookup)
+        d = d[d.index.notna() & d.index.isin(names.index)]
+        d = d.drop(columns=["buurt", "code"]).map(_swing_number)
+    cols = CITY_COLS[city]
+    return d[[c for c in cols if c in d.columns]].rename(columns=cols).astype(float)
+
+
+def fine_table() -> tuple[pd.DataFrame, dict]:
+    """Long fine table (code = CBS buurt, gm, col, F) with each buurt's scheme, and diagnostics."""
+    kw = kwb_buurten()
+    import glob
+    import gzip
+    nm = {}
+    for f in sorted(glob.glob(str(CITY / "buurten2026" / "p*.json.gz"))):
+        for x in json.load(gzip.open(f))["features"]:
+            nm[x["properties"]["bu_code"]] = x["properties"]["bu_naam"]
+    names = pd.Series(nm).reindex(kw.index).fillna("")
+    kw["scheme"] = "cbs"
+    out, info = [], {}
+    base = kw[["gm", "_T", "NL", "EUR", "NONEUR"]].reset_index().melt(id_vars=["code", "gm"], var_name="col", value_name="F")
+    for city, gm in CITY_GM.items():
+        t = city_table(city, names)
+        inn = kw.gm == gm
+        kw.loc[inn, "scheme"] = city
+        ct = t.sum()
+        # buurten of the city without a city row: CBS three-way numbers split by the city's mix in each
+        miss = kw.index[inn & ~kw.index.isin(t.index) & (kw["_T"] > 0)]
+        if len(miss):
+            par = {c: PARENT3.get(c, "NONEUR") for c in t.columns}
+            ptot = {p: sum(ct[c] for c in t.columns if par[c] == p) for p in set(par.values())}
+            fill = pd.DataFrame({c: kw.loc[miss, par[c]] * (ct[c] / ptot[par[c]] if ptot[par[c]] > 0 else 0)
+                                 for c in t.columns if par[c] != "_T"}, index=miss)
+            t = pd.concat([t, fill]).fillna(0)
+        info[f"{city}_buurten_city_table"] = int(len(t) - len(miss))
+        info[f"{city}_buurten_filled_from_cbs"] = int(len(miss))
+        info[f"{city}_pop_city_table_vs_cbs"] = [round(float(ct.sum())), round(float(kw.loc[inn, "_T"].sum()))]
+        t["_T"] = kw.loc[t.index, "_T"]
+        lt = t.rename_axis("code").reset_index().melt(id_vars="code", var_name="col", value_name="F")
+        lt["gm"] = gm
+        base = base[base.gm != gm]
+        out.append(lt)
+    long = pd.concat([base] + out, ignore_index=True)
+    long = long[long.F > 0]
+    return long, kw["scheme"].to_dict(), info
+
+
+def fine_placement(long_counts: pd.DataFrame, gem_pc4: pd.Series, xw: pd.DataFrame):
+    """fine_labels (buurt per WorldPop cell) and fine_counts (buurt x leaf weights) for refine_fine.
+
+    w[b, g] = sum over source categories c of N_G[c] x(g|c) F[b, k(c)] / F[G, k(c)], where N_G[c] is the adapter's
+    count of category c in the buurt's gemeente G (PC4s by majority gemeente), x the crosswalk and k(c) the
+    fine column of c in G's scheme. refine_fine normalises per (PC4, leaf), so only relative weights matter."""
+    from pipeline import cells as C
+    F, scheme, info = fine_table()
+    ci = code_info()
+    n = long_counts.assign(gm=long_counts.unit.map(gem_pc4)).groupby(["gm", "source_code"], as_index=False).n.sum()
+    n = n.merge(ci, on="source_code")
+    gm_scheme = {gm: c for c, gm in CITY_GM.items()}
+    n["col"] = [fine_column(gm_scheme.get(g, "cbs"), i, k) for g, i, k in zip(n.gm, n.iso, n.cont)]
+    FG = F.groupby(["gm", "col"]).F.sum()
+    has = pd.Series(list(zip(n.gm, n.col))).map(lambda k: FG.get(k, 0) > 0).to_numpy()
+    n.loc[~has, "col"] = "_T"                                    # column empty in the gemeente: by population
+    info["pop_placed_by_total"] = float(n.loc[n.col == "_T", "n"].sum())
+    # leaf share per (gemeente, column), scaled to people per fine-table person
+    m = n.merge(xw[["source_code", "group_id", "share"]], on="source_code")
+    m["v"] = m.n * m.share
+    s = m.groupby(["gm", "col", "group_id"], as_index=False).v.sum()
+    s["v"] = s.v / s.set_index(["gm", "col"]).index.map(FG).to_numpy()
+    w = F.merge(s, on=["gm", "col"])
+    w["count"] = w.F * w.v
+    w = w.groupby(["code", "group_id"], as_index=False)["count"].sum()
+    # labels
+    feats = []
+    import glob
+    import gzip
+    for f in sorted(glob.glob(str(CITY / "buurten2026" / "p*.json.gz"))):
+        feats += json.load(gzip.open(f))["features"]
+    geo = gpd.GeoDataFrame.from_features(feats, crs=4326)
+    geo = geo[geo.bu_code.isin(set(w.code))].reset_index(drop=True)
+    geo["geometry"] = geo.geometry.force_2d().make_valid()
+    geo["sub"] = np.arange(1, len(geo) + 1)
+    cells = C.load_cells(ISO3)
+    lab = C.rasterize_labels(cells, geo.geometry, geo["sub"].to_numpy())
+    sub = dict(zip(geo.bu_code, geo["sub"]))
+    w["sub"] = w.code.map(sub)
+    w = w[w["sub"].notna() & (w["count"] > 0)]
+    w["sub"] = w["sub"].astype(np.int64)
+    info["fine_buurten"] = int(len(geo))
+    info["fine_buurten_with_cells"] = int((np.bincount(lab, minlength=len(geo) + 1)[1:] > 0).sum())
+    info["cells_without_buurt_pop"] = float(cells.pop[lab == 0].sum())
+    info["fine_rows"] = int(len(w))
+    from pipeline.paths import interim
+    geo[["sub", "bu_code", "bu_naam", "gm_code"]].to_parquet(interim(ISO3) / "fine_subs.parquet", index=False)
+    return lab, w[["sub", "group_id", "count"]].reset_index(drop=True), info
+
+
 def run():
     from pipeline.build import AdapterResult
     pc = _table("cbs_85640NED_2025.json", "Postcode")
@@ -185,8 +400,12 @@ def run():
             "unit_level": "PC4 postcode", "mix_level": "gemeente for remainder categories",
             "units": int(len(pc)), "unmatched_units": sorted(set(pc.index) - set(units.unit_id)),
             "population": float(pc["T001040"].sum())}
+    lab, fc, finfo = fine_placement(long, pc4_gemeente().reindex(pc.index), xw)
+    meta["fine_level"] = "CBS buurt 2026 (86358NED herkomst NL / Europe / outside Europe); Amsterdam BBGA, Den Haag, Rotterdam, Utrecht city herkomst tables by buurt"
+    meta["fine_info"] = finfo
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
-                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta)
+                         units=units[["unit_id", "name", "admin_level", "source_pop", "rescale_group", "geometry"]], meta=meta,
+                         fine_labels=lab, fine_counts=fc)
 
 
 if __name__ == "__main__":

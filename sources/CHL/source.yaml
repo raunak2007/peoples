@@ -1,0 +1,48 @@
+tier: "2a"
+publisher: Instituto Nacional de Estadísticas de Chile (INE)
+title: 'Censo de Población y Vivienda 2024: Redatam tables by comuna (pueblo originario, lugar de nacimiento, afrodescendencia); Base manzana-entidad; Cartografía censal 2024'
+url: https://censo2024.ine.gob.cl/
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: 'Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0), per INE "Términos de uso y licencia de datos abiertos" (https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos, section III); credit "Fuente: INE, Censo de Población y Vivienda 2024"'
+licence_risk: share_alike  # adapted material must be shared under BY-SA or a compatible licence; the project's non-commercial licence (D-027) is not compatible: owner decision needed before release
+licence_status: to_check
+year: 2024
+retrieved: 2026-12-04
+sha256:
+  Base_manzana_entidad_CPV24.zip: e21a0a0a13ee1108aa96da96fa608065a3abf2831e938422b5c9bc891d67b4d9
+  Base_zona_localidad_CPV24.zip: e98b67334189859d209d452fbb314f7c79a93e9531910e780354f674a95b670b
+  diccionario_variables_glosas_censo2024.xlsx: 4a73cf474a13b60078edf263808089a536212bb69ebc3858257f091c5f2d2080
+  carto2024 regional archives: see data/raw/chl/fine/carto2024/sha256_zips.txt (archives deleted after reduction)
+  redatam_comuna_P25_LUG_NACIMIENTO_REC.csv.gz: 518f0eb5a8a375ba4ac12bc7a5e91960ce2ca04438c0edbb998c222cbe9befcd
+  redatam_comuna_P27_NACIONALIDAD_ESP.csv.gz: cabb73e43dd8323b706005b0573d88aada8ca4fa8e92f7bf72d781beca4eb6be
+  redatam_comuna_P28_PUEBLO_PERT.csv.gz: f589bd6d601bfbd2397491331125de22d606acb6c3c9c46404bffdd40f065ae5
+  redatam_comuna_P29_AFRODESCENDENCIA_REC.csv.gz: edb4c34bbd1afd4221df6f7513e32a8c953bd6355d038c43fcca14b278a6b84b
+  redatam_p25esp.csv.gz: 83ce420fe5e471e9e62c085dcb512b2bc33f3134b7bd57f059f9418c1747ff43
+  redatam_x_p25esp_p28_nat.csv.gz: 20735986f217caf57a9948807b378844ca0a674ed0acada0d9f7e65db0ba486b
+  redatam_x_p28_p25rec_comuna.csv.gz: e11107457a8c694b6aa1c2f5c46dfc20ffb81b03c1229d5ae785d5e9ad72958e
+  redatam_x_p28_p29_nat.csv.gz: b947580593bbe881e9e418bfb8f7b85d16acc6f766a4fa0a5d32b19de59dbca1
+  redatam_x_p29_p25_nat.csv.gz: 40ef439a52f5c920c074ece97a6a28d2c4571d783bbdce47e89f9974fb88593a
+  redatam_x_p29_p28_chileborn_comuna.csv.gz: bb6468203d94058473491ec33484b98fc61c05e5c9293e1085981a54243af497
+unit_level: Comuna (346 in the tables; 345 polygons in the INE 2024 cartography, Antártica has none)
+mix_level: null
+boundary_vintage: INE Cartografía censal 2024 (Comunal layer)
+sample_fraction: null
+category_basis: [self_id, birthplace, residual]
+fine_level: "216k urban manzanas and 28k rural entidades (INE Censo 2024 base manzana-entidad: n_pueblos_orig, n_inmigrantes, n_afrodescendencia, n_per); comuna counts placed by pipeline.build.refine_fine after the overlays"
+fine_source: "https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Base_manzana_entidad_CPV24.zip; https://storage.googleapis.com/bktdescargascenso2024/Cartografia/GEOPARQUET/ (Cartografía_censo2024_R<nn>.zip)"
+known_problems:
+  - Country of birth gives 6 named countries (Venezuela, Peru, Colombia, Bolivia, Haiti, Argentina) and regional remainders; the remainders are split by the UN DESA 2024 stock in Chile. Each birth country takes its ethnic mix (pipeline.origin), so Chileans born abroad (e.g. in Argentina) take the foreign mix.
+  - Indigenous identity first; 83k foreign-born indigenous people (mostly Aymara and Quechua born in Bolivia and Peru) are taken out of their birth country's immigrants with national P25 x P28 rates, not comuna rates.
+  - Afro-Chileans are people born in Chile who self-identify as Afro-descendant and not as indigenous (61,685); the 45,732 who are both count as indigenous. Foreign-born Afro-descendants keep their origin's mix.
+  - The census has no white/mestizo question. Everyone born in Chile who is neither indigenous nor Afro is Chilean mestizo; the white overlay (LAPOP 2026, 47.5%) takes White Chileans from it with the same share in every comuna, and inside comunas they follow the mestizo pattern. Real white/mestizo segregation (e.g. Santiago's east) is not shown.
+  - Block values of 1-4 are published as '*' (20% of blocks for immigrants and indigenous): each comuna's remainder is shared over its '*' blocks, clipped to 1-4.
+  - Pueblo values suppressed in small comunas (21,470) are spread over the comuna's pueblos; "Ignorado" pueblo (2,395) and "Otro" go to ind.unspecified; Chango (10,388) has no leaf (ind.other_andean).
+stale: false
+sources_used:
+  - https://redatam.ine.gob.cl/redbin/RpWebStats.exe/ (base CENSO_2024; sources/CHL/fetch.py)
+  - https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Base_manzana_entidad_CPV24.zip
+  - https://storage.googleapis.com/bktdescargascenso2024/Cartografia/GEOPARQUET/
+  - https://brave-grass-0c5df3c0f.3.azurestaticapps.net/datos.json (download catalogue)
+  - UN DESA International Migrant Stock 2024 (regional remainders; data/raw/migrant_stock)

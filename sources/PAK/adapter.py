@@ -31,6 +31,7 @@ FILES = {"table_11_kp_districts.xlsx": "Khyber Pakhtunkhwa", "table_11_punjab_di
          "table_11_sindh_districts.xlsx": "Sindh", "table_11_balochistan_districts.xlsx": "Balochistan",
          "table_11_islamabad.xlsx": "Islamabad"}
 PROV_CODE = {"Khyber Pakhtunkhwa": "KP", "Punjab": "PB", "Sindh": "SD", "Balochistan": "BA", "Islamabad": "IS"}
+OVERFULL = 1.3
 PROVINCE_ROWS = {"KHYBER PAKHTUNKHWA", "PUNJAB", "SINDH", "BALOCHISTAN", "ISLAMABAD CAPITAL TERRITORY"}
 DISTRICT_HEADINGS = {"MALAKAND PROTECTED AREA"}   # a district-level block without the "DISTRICT" suffix
 # Census name (normalised; "DISTRICT:NAME" scopes it to one district) -> COD adm3 name (normalised),
@@ -44,6 +45,68 @@ ALIAS = {
     "JHANG:HAZARI": "ATHARAHAZARI", "KHUSHAB:NOWSHERA": "NAUSHERA", "MANGOCHAR": "KHALIQABAD", "KOHESULEMAN": "DGKHANTRIBALAREA",
     "DEEXCLUDEDAREARAJANPUR": "RAJANPURTRIBALAREA", "LAYYAH": "LEIAH",
 }
+
+
+# Karachi (7 census districts, 30 sub-divisions). Neither COD-AB nor geoBoundaries has the 2023
+# sub-divisions; geoBoundaries PAK ADM3 (Pathways Data 2017, ODbL) has the 18 former towns and 6
+# cantonments, which hold the sub-divisions as below (by name and location; grid/census ratios
+# 0.67-1.48 relative to Karachi's, except Civil Lines vs Clifton Cantonment, 2.5).
+KARACHI_DISTRICTS = {"KARACHI CENTRAL DISTRICT", "KARACHI EAST DISTRICT", "KARACHI SOUTH DISTRICT", "KARACHI WEST DISTRICT",
+                     "KEAMARI DISTRICT", "KORANGI DISTRICT", "MALIR DISTRICT"}
+KARACHI = [
+    (["GULBERG"], ["GULBERG TOWN"]), (["NORTH NAZIMABAD"], ["N.NAZIMABAD TOWN"]), (["NEW KARACHI"], ["NEW KARACHI TOWN"]),
+    (["LIAQUATABAD", "NAZIMABAD"], ["LIAQATABAD TOWN"]), (["GULSHAN-E-IQBAL"], ["GULSHAN E IQBAL TOWN"]),
+    (["FEROZABAD", "JAMSHED QUARTERS"], ["JAMSHED TOWN", "KARACHI CANTONMENT"]), (["AIRPORT"], ["FAISAL CANTONMENT", "MALIR CANTONMENT"]),
+    (["GULZAR-E-HIJRI", "GADAP", "MURAD MEMON", "SHAH MUREED"], ["GADAP TOWN"]), (["ORANGI", "MOMINABAD"], ["ORANGI TOWN"]),
+    (["SITE", "MANGHOPIR"], ["SITE TOWN"]), (["BALDIA"], ["BALDIA TOWN"]), (["KEAMARI", "MAURIPUR"], ["KIAMARI TOWN", "MANORA CANTONMENT"]),
+    (["LYARI", "GARDEN", "ARAM BAGH", "SADDAR"], ["LYARI TOWN", "SADDAR TOWN"]), (["CIVIL LINES"], ["CLIFTON CANTONMENT"]),
+    (["KORANGI"], ["KORANGI TOWN", "KORANGI CREEK CANTONMENT"]), (["LANDHI"], ["LANDHI TOWN"]), (["SHAH FAISAL"], ["SHAH FAISAL TOWN"]),
+    (["MODEL COLONY"], ["MALIR"]), (["IBRAHIM HYDRI", "BIN QASIM"], ["BIN QASIM TOWN"]),
+]
+
+
+# Hyderabad: COD-AB's Latifabad polygon holds 63k grid people for 801k census people; the 2017
+# talukas of geoBoundaries hold Hyderabad City + Hyderabad (1.29M census, 1.26M grid) and Latifabad +
+# Qasimabad (1.14M census, 1.30M grid).
+HYDERABAD = [(["HYDERABAD CITY", "HYDERABAD"], ["HYDERABAD"]), (["LATIFABAD", "QASIMABAD"], ["LATIFABAD", "QASIMABAD"])]
+GB_DISTRICTS = {"KARACHI": (KARACHI_DISTRICTS, KARACHI, " SUB-DIVISION"),
+                "HYDERABAD": ({"HYDERABAD DISTRICT"}, HYDERABAD, " TALUKA")}
+
+
+def gb_units(t: pd.DataFrame, name: str) -> tuple[gpd.GeoDataFrame, pd.DataFrame]:
+    """Census sub-divisions of Karachi (or Hyderabad's talukas) on geoBoundaries' 2017 polygons."""
+    dists, table, suffix = GB_DISTRICTS[name]
+    g = gpd.read_file(RAW / "gb" / "geoBoundaries-PAK-ADM3.geojson").to_crs(4326)
+    T = t[(t.kind == "T") & t.district.isin(dists)].copy()
+    T["subd"] = T.area.str.replace(suffix, "", regex=False).str.strip()
+    T["unit_id"] = None
+    rows = []
+    for subs, towns in table:
+        uid = f"SD-{name}-" + "+".join(norm(x) for x in subs)
+        hit = T.subd.isin(subs)
+        if hit.sum() != len(subs):
+            raise ValueError(f"{name}: census lacks {set(subs) - set(T.subd)}")
+        T.loc[hit, "unit_id"] = uid
+        poly = g[g.shapeName.isin(towns)]
+        if len(poly) != len(towns):
+            raise ValueError(f"{name}: geoBoundaries lacks {set(towns) - set(poly.shapeName)}")
+        rows += [(uid, geom) for geom in poly.geometry]
+    if T.unit_id.isna().any():
+        raise ValueError(f"{name}: sub-divisions without a unit: {T[T.unit_id.isna()].subd.tolist()}")
+    u = gpd.GeoDataFrame(pd.DataFrame(rows, columns=["unit_id", "geometry"]), geometry="geometry", crs=4326)
+    u["geometry"] = u.geometry.make_valid()
+    return u.dissolve(by="unit_id").reset_index()[["unit_id", "geometry"]], T.drop(columns="subd")
+
+
+def cod_grid(cod: gpd.GeoDataFrame) -> dict:
+    """Grid population (2025) inside each COD adm3 polygon (read-only use of the grid)."""
+    import numpy as np
+    from pipeline import cells as C
+    cells = C.load_cells("PAK")
+    c = cod.reset_index(drop=True)
+    lab = C.rasterize_labels(cells, c.geometry, np.arange(1, len(c) + 1, dtype=np.uint32))
+    grid = np.bincount(lab, weights=cells.pop.astype(float), minlength=len(c) + 1)[1:]
+    return dict(zip(c.adm3_pcode, grid))
 
 
 def crosswalk() -> pd.DataFrame:
@@ -97,7 +160,7 @@ def read_cod() -> gpd.GeoDataFrame:
     return g.to_crs(4326)
 
 
-def match_units(t: pd.DataFrame, cod: gpd.GeoDataFrame) -> tuple[gpd.GeoDataFrame, pd.DataFrame, dict]:
+def match_units(t: pd.DataFrame, cod: gpd.GeoDataFrame, grid: dict | None = None) -> tuple[gpd.GeoDataFrame, pd.DataFrame, dict]:
     """Census tehsils -> unit_id and polygons. Returns units, tehsil->unit table, diagnostics."""
     T = t[t.kind == "T"].copy()
     T["nd"] = T.district.map(norm)
@@ -177,9 +240,31 @@ def match_units(t: pd.DataFrame, cod: gpd.GeoDataFrame) -> tuple[gpd.GeoDataFram
             claimed.update(left.adm3_pcode)
             rest_units.append(d)
         else:
+            # No COD polygon left: the unmatched tehsils most likely lie in the district's matched
+            # polygons that hold far more grid people than their own census tehsils ("over-full",
+            # relative grid/census ratio > OVERFULL). They form one unit with those; only when no
+            # polygon is over-full does the whole census district become one unit.
+            sib = T[T.district == d]
+            over = []
+            if grid is not None:
+                mu = sib[sib.unit_id.notna()].groupby("unit_id").TOTAL.sum()
+                if len(mu) >= 2:   # a single matched unit is the whole district anyway
+                    gu = pd.Series({u: sum(grid.get(p, 0.0) for p in geoms[u]) for u in mu.index})
+                    r = gu.sum() / sib.TOTAL.sum()
+                    over = [u for u in mu.index if gu[u] / mu[u] / r > OVERFULL]
+                    if len(over) == len(mu):
+                        over = []
+            if over:
+                uid = f"{pfx}-{dn}-REST"
+                pcs = [p for u in over for p in geoms.pop(u)]
+                T.loc[g.index, "unit_id"] = uid
+                T.loc[sib.index[sib.unit_id.isin(over)], "unit_id"] = uid
+                geoms[uid] = pcs
+                rest_units.append(d)
+                info.setdefault("rest_units_from_overfull", []).append(d)
+                continue
             # Whole census district as one unit (its matched tehsils are merged into it).
             uid = f"{pfx}-{dn}-ALL"
-            sib = T[T.district == d]
             pcs = set(sib.pcode.dropna())
             for u in set(sib.unit_id.dropna()):
                 pcs.update(geoms.pop(u, []))
@@ -266,8 +351,17 @@ def run():
     from pipeline.build import AdapterResult
     xw = crosswalk()
     t = read_table11()
-    units, T, info = match_units(t, read_cod())
+    cod = read_cod()
+    gbu = [gb_units(t, n) for n in GB_DISTRICTS]
+    gb_d = set().union(*(d for d, _, _ in GB_DISTRICTS.values()))
+    rest_t = t[~t.district.isin(gb_d)]
+    cod_nk = cod[~cod.adm2_name.str.contains("Karachi") & (cod.adm2_name != "Hyderabad")]
+    units, T, info = match_units(rest_t, cod_nk, cod_grid(cod_nk))
     units, T = merge_mismatched(units, T, info)
+    units = pd.concat([units] + [u for u, _ in gbu], ignore_index=True)
+    T = pd.concat([T] + [x for _, x in gbu], ignore_index=True)
+    info["geoboundaries_units"] = {n: len(u) for n, (u, _) in zip(GB_DISTRICTS, gbu)}
+    info["pop_in_rest_or_district_units"] = int(T[T.unit_id.str.endswith(("-REST", "-ALL"))].TOTAL.sum())
     long = T[["unit_id", "prov"] + LANGS].melt(id_vars=["unit_id", "prov"], value_vars=LANGS, var_name="lang", value_name="n")
     long = long[long.n > 0]
     long["source_code"] = [f"MT|{PROV_CODE[p]}|{l}" if f"MT|{PROV_CODE[p]}|{l}" in set(xw.source_code) else f"MT|{l}"
@@ -285,7 +379,11 @@ def run():
     units["name"] = units.unit_id.map(names)
     units["admin_level"] = 3
     units["source_pop"] = units.unit_id.map(pop)
-    meta = {"sources": ["PBS Census 2023 Table 11 (tehsil)", "OCHA COD-AB Pakistan adm3 (2022)"],
+    # No rescale_group: with one, the pipeline drops the grid people of the unlabelled rest (AJK and
+    # Gilgit-Baltistan, 5.3M, which the Tier 4 model fills only without rescale groups). Each unit
+    # is therefore matched to the grid people inside its polygon, as before.
+    meta = {"sources": ["PBS Census 2023 Table 11 (tehsil)", "OCHA COD-AB Pakistan adm3 (2022)",
+                        "geoBoundaries PAK ADM3 (Pathways Data 2017; Karachi towns and cantonments, Hyderabad talukas)"],
             "excluded": "Azad Jammu & Kashmir, Gilgit-Baltistan (no Table 11)", **info}
     return AdapterResult(counts=counts[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]],
                          units=units[["unit_id", "name", "admin_level", "source_pop", "geometry"]], meta=meta)

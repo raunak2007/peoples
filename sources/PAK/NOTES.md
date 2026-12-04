@@ -71,6 +71,43 @@ relatively fewer people in Karachi than the 2023 census did, and the AJK/GB rest
 grid) takes the national mix. 88 units are more than 15% off the grid; 1st–99th percentile ratio
 0.62–1.54.
 
+## City detail (4 Dec 2026): Karachi, Hyderabad, district remainders
+
+Plan: `docs/reports/city_detail/audit_asia.md` rank 8; report `docs/reports/city_detail/impl_h.md`.
+People drawn at district level or in a district remainder: **79.0M → 39.6M**; 384 → 438 units.
+
+- **geoBoundaries PAK ADM3** (Pathways Data 2017, ODbL; `data/raw/pak/gb/`) does not have the 2023
+  sub-divisions either (the audit expected it to): it has Karachi's 18 former towns and 6 cantonments,
+  Lahore's two old tehsils and Hyderabad's 2017 talukas. Those polygons are used where they fit better
+  than COD-AB (`GB_DISTRICTS` in the adapter):
+  - **Karachi** (7 census districts, 30 sub-divisions): 19 units, each a set of sub-divisions on a set
+    of towns/cantonments (`KARACHI`), by name and location, e.g. Orangi + Mominabad → Orangi Town, SITE
+    + Manghopir → SITE Town, Gulzar-e-Hijri + Gadap + Murad Memon + Shah Mureed → Gadap Town, Ibrahim
+    Hydri + Bin Qasim → Bin Qasim Town, Lyari + Garden + Aram Bagh + Saddar → Lyari + Saddar Towns,
+    Civil Lines → Clifton Cantonment. Grid/census ratios relative to Karachi's: 0.67–1.48, except Civil
+    Lines (2.5: WorldPop puts far more people in Clifton/DHA than the census).
+  - **Hyderabad**: Hyderabad City + Hyderabad talukas → HYDERABAD (census 1.29M, grid 1.26M);
+    Latifabad + Qasimabad → LATIFABAD + QASIMABAD (1.14M, 1.30M). COD-AB's Latifabad polygon holds 63k
+    grid people for 801k census people, which had merged the whole district.
+- **Over-full polygons instead of whole districts.** Where a district's unmatched tehsils have no COD
+  polygon left, they now form one unit with the matched polygons whose grid/census ratio is more than
+  1.3× the district's (the polygons that evidently hold them); only if none is over-full does the whole
+  district become one unit. Lahore: Lahore City stays its own unit (census 4.12M, grid 4.95M); Cantt +
+  Model Town + Raiwind + Shalimar share the old Cantt polygon (8.85M, 8.37M). The same rule split 19
+  other districts (Bahawalpur, Gujranwala, Muzaffargarh, Quetta, Chakwal, Pishin, Zhob …) into matched
+  tehsils + one remainder; 10 districts remain whole (Chaman, Duki, Kalat, Kech, Sibi …).
+- Units are still rescaled one by one to the grid inside their polygon: with `rescale_group` the
+  pipeline drops the people of the unlabelled rest (AJK and GB, 5.28M) instead of filling them with
+  the Tier 4 model (found in a first build; reported in impl_h.md).
+
+Checks (build 4 Dec 2026): national shares within 0.15 pp; Urdu +1.4%, Baloch −2.3% (Lyari's Baloch
+are now in the Lyari–Saddar unit, which the grid makes smaller than the census), Mewati −1.7%,
+`sas.unspecified` −5.9%. Karachi units (share of the unit): Landhi 87% Urdu, New Karachi 84%, Gulberg
+82%; Keamari + Mauripur 35% Pashto, Baldia 30%, Orangi + Mominabad 30% (and 56% Urdu); Bin Qasim +
+Ibrahim Hydri 34% Sindhi, Gadap cluster 31%; Lyari cluster 14% Balochi. Dissimilarity over Karachi
+(census counts): Urdu 0.37 over the 7 districts → 0.40 over the 19 units (0.45 over the 30
+sub-divisions), Pashto 0.34 → 0.40 (0.43), Sindhi 0.37 → 0.44 (0.47), Balochi 0.43 → 0.43 (0.51).
+
 ## Not done / wanted
 
 - A per-territory source for AJK and GB (not searched beyond PBS).

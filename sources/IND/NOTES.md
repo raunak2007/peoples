@@ -97,6 +97,62 @@ fast-growing urban fringes (Bangalore South 10.7, Faridpur-Durgapur 6.9) and a f
 not fit the census unit (Vijayawada Urban 0.01, whose people are drawn in the surrounding rural unit's
 polygon with that unit's mix).
 
+## City detail (4 Dec 2026): rural and urban parts, tribal villages
+
+Plan: `docs/reports/city_detail/audit_asia.md` rank 2; report `docs/reports/city_detail/impl_h.md`.
+
+**Units are now the rural and the urban part of each sub-district** (labels instead of polygons;
+9,115 parts with people, rescale group = the sub-district, D-014):
+
+- *Counts.* C-16 gives every mother tongue by rural and urban population per sub-district, and the
+  PCA gives total and ST population by rural and urban; both are now read by part. Statutory towns
+  outside every sub-district without a polygon (`dt_99999`) are spread over the district's urban
+  parts. R16 runs per part: each tribe's district count is spread over the parts by their ST
+  population and taken from the part's own languages. National counts move by less than 1% except
+  Nagpuri −2.7%, Mewari −1.9%, Malvi −1.2% (tribes now taken from the rural languages they live among).
+- *Cells.* The sub-district polygon as before; inside it, the densest WorldPop cells holding the
+  2011 urban share of the sub-district's grid people form the urban part (towns have neither open
+  polygons nor points: the SHRUG town polygons are CC BY-NC-SA and not downloaded, the census
+  village points have no towns). 6.5M cells, 421.6M grid people (28.9%; census 2011 urban 31.1%).
+  2,805 parts own no cell (mostly the urban part of sub-districts without towns, which has no counts);
+  counts of a part without cells, if any, go to the other part. Lakshadweep's seven island polygons own no cell, as before.
+- *Effect.* Urban parts carry the urban mother tongues: Urdu 7.1% of urban vs 2.4% of rural people,
+  Sindhi 0.33 vs 0.03, Gujarati 5.1 vs 3.8, Gond 0.34 vs 1.55, Bhil 0.33 vs 1.92, Bhojpuri 1.5 vs 5.4.
+  Malegaon: urban part 71% Urdu, rural part 0.3%. Aurangabad (MH): urban 22% Urdu, rural 10%.
+
+**Tribal villages (refine_fine).** Inside each rural part, every WorldPop cell takes the nearest
+inhabited census 2011 village point (540,244 villages; `data/raw/ind/fine/census_villages_pc11_points.parquet`).
+Village ST population = village population × its SHRUG shrid's ST share (PCA 2011 by shrid, CC0;
+96.4% of villages joined by census village code; the rest take the nearest joined village's share
+and sub-district). Placement weights (`fine_counts`): each tribe leaf of the part by the village's ST
+population (split by the part's tribe mix), and the non-ST population as `"*"` (a weight that only
+sets each village's total, a small addition to `pipeline.build.refine_fine`). After the overlays,
+tribe leaves are drawn on tribal villages and everyone else fills the rest of each village. Urban
+parts have no sub-units.
+
+Checks (dots of the 4 Dec build, villages with 5+ dots; the old build had one ST share per
+sub-district by construction):
+
+| District | ST dots in villages >80% ST | in villages <20% ST | correlation of village ST share, dots vs census, within sub-districts |
+|---|---|---|---|
+| Gumla (JH) | 90% | 16% | 0.90 |
+| Ranchi (JH) | 67% | 22% | 0.81 |
+| Pashchimi Singhbhum (JH) | 88% | 23% | 0.81 |
+| Surguja (CG) | 75% | 13% | 0.88 |
+| Bastar (CG) | 97% | 47% | 0.63 |
+| Mayurbhanj (OD) | 86% | 19% | 0.90 |
+| Koraput (OD) | 69% | 17% | 0.82 |
+| Jhabua (MP) | 93% | 48% | 0.76 |
+| Nashik (MH) | 93% | 11% | 0.93 |
+
+National totals by group: within 1% of the previous build except the three languages above.
+Build 457 s (188 s before); peak memory 11.7 GB for the whole build (finish stage alone 9.7 GB, set by the overlays and sampling; see impl_h.md).
+
+**Not done: town-level C-16 (7,933 towns).** The NADA town tables exist (catalogs ~10227–10248) but
+towns have no open geometry here, so they could not be placed; the sub-district urban/rural split
+carries most of the town-versus-village difference. With town points (e.g. GeoNames matched by name
+within the district) the urban parts could be split into towns the same way.
+
 ## Better leaves wanted (not added; existing leaves used)
 
 - `tbu.naga.poumai` (Poumai Naga, 127k ST, 135k Paola speakers; now `tbu.naga.other`).

@@ -56,3 +56,29 @@ that `build_country` then reads. Pipeline fix: make `BLOCK_ROWS` depend on raste
 ## Audit 5 (1 Dec 2026)
 
 Census 'Turks' (115,654 incl. Crimea) now map 97.4% to Meskhetian Turk and 2.6% to Turkish: Rosstat 2021 vol. 5 table 1 by subject puts them in the Meskhetian (Ahiska) settlement areas (Rostov 40,450, Kabardino-Balkaria 16,860, Stavropol 12,724, Krasnodar 8,070, Volgograd 5,063, Kalmykia 3,949 …), with 3,034 in Moscow, Moscow Oblast and St Petersburg (kept as Turkish citizens). Rejected: separate leaves for Andi (16,758), Tsez (14,881) and Hill Mari (14,077), below the 50,000 / 0.5% bar (they stay inside Avar and Mari). Proposed: rename `tms.tatar.unspecified` to 'Volga-Ural Tatar'.
+
+## City detail (impl F, 4 Dec 2026): municipal and city-district units
+
+`run()` now builds Russia from municipal tables (`municipal.py`); the subject-level GREG model is kept as
+`run_subjects()`. See `docs/reports/city_detail/impl_f.md`.
+
+- Source: VPN-2020 volume 5 municipal tables, compiled by pop-stat.mashke.org from the regional Rosstat
+  sites (unreachable here). Re-fetched with each row's level kept from the HTML markup
+  (`data/raw/rus/fine/popstat_vpn2021_levels/`, SHA-256 of every page in `sha256_html.txt`).
+- Check against Rosstat: all 83 subject totals and "stated" totals equal table 1 of volume 5 exactly;
+  nationality columns are within 0.0-0.6% of table 1 (the compilation counts two-nationality answers
+  twice; each unit is scaled to its stated total). Independent city checks: Makhachkala (Dagestanstat via
+  Wikipedia) total 623,254 equal, Avars 148,466 vs 148,244; Kazan Tatars 609,921 vs 608.5k (Tatarstanstat).
+- Sub-groups (Kryashens, Siberian Tatars, Andi peoples, Cossacks ...) are not in the compilation: each
+  nationality is split with its subject's table 1 sub-group shares (`subject_mix`).
+- Units (2,798): municipal raions/okrugs (OSM admin_level 6 via Kontur Boundaries 2023-06-28; geoBoundaries
+  ADM2 2017 for 30 leftovers; 3 tiny unmatched okrugs pooled), Moscow's 146 districts and poseleniya and
+  St Petersburg's 109 of 111 municipal okrugs and towns (OSM admin_level 8; Kronstadt and okrug No. 75 stay in
+  the city's rest unit), 266 city districts of 58 cities (OSM admin_level 9); the rest of a city okrug that its districts do not cover keeps the remainder.
+- No GREG placement inside units any more: units are small enough that the census composition is used
+  as is. Rescale group = federal subject (D-014), so subject totals before resolve equal the subject build.
+- National totals after resolve move (Russians +0.7%, Komi -20%, Ukrainians -10%, Kazakhs -9%): the 16.4 M
+  non-responses are now spread by their own municipality's stated mix. They are concentrated in big
+  (Russian-majority) cities, so fewer of them become minority people than when they were spread by
+  subject-wide classes. Before resolve, every group is within 0.4% of the subject build (Ukrainians +1.3%,
+  Germans +1.8%: two-nationality answers).

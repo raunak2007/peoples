@@ -45,3 +45,24 @@ cor ou raça; Peru: INEI 2017; Ecuador: INEC 2022); tiny territories with no bui
 - Check (build 2026-12-03): stage counts by group identical. Share of non-Western-origin dots by
   bydel vs non-Western citizens: correlation 0.97 (before -0.38); Brønshøj-Husum 24.4%,
   Bispebjerg 17.9%, Amager Vest 18.4% vs Indre By 9.3%, Østerbro 9.8%. D across roder 0.26 -> 0.36.
+
+## All kommuner by parish (city detail audit 2, 4 Dec 2026)
+- Every kommune except Copenhagen now places its dots by parish (sogn), with `refine_fine`
+  (`fine_labels` / `fine_counts`, `pipeline/build.py`): the kommune counts, units, rescaling and
+  overlays are unchanged; after the overlays each kommune's people of a group are spread over the
+  kommune's parishes by Statistics Denmark KMSTA001 (1 January 2026, sogn x herkomst).
+- Weights: w[parish, leaf] = sum over origin country c and herkomst h (immigrant / descendant) of
+  N_K[c, h] x(leaf | c) F[parish, k] / F[K, k], with k = immigrants or descendants from Western or
+  non-Western countries (DST list, `country_groups.csv` dst_western) and persons of Danish origin
+  for the residual; N from FOLK1C 2025Q1 by herkomst. "Not stated" and stateless follow the parish
+  population.
+- Parish polygons: DAGI sogneinddeling 2026 (2,097, `data/raw/dnk/fine/dagi_sogne_2026.gpkg`, GeoInfo
+  ArcGIS mirror of Datafordeler; 2.5% invalid polygons, made valid). Each parish is assigned to the
+  kommune of its representative point; 2,040 parishes outside Copenhagen carry weights.
+- Copenhagen keeps its 400 roder (finer than its ~57 parishes); its cells get no parish label, so
+  its dots are placed as before.
+- Check (build 2026-12-04): stage counts and final totals identical to the previous build (all 44
+  groups of 5,000+). Parish shares of non-Western immigrants + descendants (leaves with 80%+ of their
+  people from non-Western origins) against KMSTA001, parishes of 500+: Aarhus D 0.371 (source 0.380,
+  before 0, corr 1.00), range 2.1-54.3% (source 1.9-56.9%), Gellerup 54%, Ravnsbjerg 44%; Odense D
+  0.302 (0.314); Aalborg 0.288 (0.293); Esbjerg 0.312 (0.320). Build 34 s, peak 1.9 GB.

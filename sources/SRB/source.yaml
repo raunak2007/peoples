@@ -1,0 +1,31 @@
+tier: 2a
+publisher: "Republički zavod za statistiku (RZS), Serbia"
+title: "Census of Population 2022, Excel table 1: population by ethnicity and sex, by municipalities and cities"
+url: "https://popis2022.stat.gov.rs/media/31324/1_stanovnistvo-prema-nacionalnoj-pripadnosti-i-polu.xlsx"
+mirror_url: null
+manual_fetch: false
+account_required: false
+licence: "RZS: free use with citation of the source (https://www.stat.gov.rs/)"
+licence_risk: null
+licence_status: ok
+year: 2022
+retrieved: 2026-12-04
+sha256:
+  fine/1_stanovnistvo-prema-nacionalnoj-pripadnosti-i-polu.xlsx: 2e64029b81abc966332069ab253f34c2036b0144a8049f0dfd6eb8a0436af434
+  LAU_RG_01M_2024_4326.gpkg (stored in data/raw/nor): f57cae600aaa984522c66ef9669f2ff4d6f17cf10306cecc132a9d413850a3f7
+  # downloaded, not used: mother tongue (table 7), settlement totals (table 0)
+  fine/7_stanovnistvo-prema-maternjem-jeziku.xls: 2cd1d60bfa9e060ee08d8ac179db6319da9f7f518e616b9cdba03154728832c8
+  fine/0_ukupan-broj-stanovnika-naselja.xlsx: 5b1498923b90ec9930485ac3115cf10ad8f5ccf988840807d87ae70a58f57dc2
+unit_level: "municipality (146) + City of Belgrade + City of Niš (148 units; GISCO LAU 2024)"
+fine_level: "Belgrade's 17 and Niš's 5 city municipalities, refine_fine after overlays"
+fine_source: "same table (city municipality rows)"
+mix_level: "municipality / city municipality"
+boundary_vintage: "GISCO LAU 2024 (RS, 168)"
+sample_fraction: null
+category_basis: [self_id]
+known_problems:
+  - "Kosovo is not covered by the census (as before)."
+  - "No settlement-level ethnicity table exists in the 2022 Excel set: inside a municipality dots follow the WorldPop grid (Vojvodina's mixed villages are not resolved)."
+  - "Other, regional affiliation, undeclared and unknown (7.4%, unknown mostly from administrative records) are spread to each municipality's mix by resolve."
+  - "Roma (131,936 in the census) are raised to the CoE estimate by the minorities overlay; inside Belgrade and Niš the added Roma follow the census Roma distribution over city municipalities, and the other groups' weights anticipate the conversion."
+stale: false

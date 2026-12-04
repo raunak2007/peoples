@@ -18,6 +18,17 @@ Rules (NOTES.md):
 - Children under 3 (not asked about self-ascription): Afro-Mexican if so reported, else the municipality's
   composition of non-Afro persons aged 3+.
 - Everyone else is Mexican mestizo (basis residual); self-ascription not specified -> unk.unspecified.
+
+Placement inside municipalities (city detail, Dec 2026; docs/reports/city_detail/impl_e.md): the municipal
+counts are kept; after resolve and overlays, pipeline.build.refine_fine places each group on the
+municipality's AGEBs (Marco Geoestadístico 2020, layer 00a: 64k urban and 17k rural AGEBs):
+- urban AGEBs: INEGI "Resultados sobre AGEB y manzana urbana" 2020 (full count): P3YM_HLI (speakers of an
+  indigenous language), PHOG_IND (people in indigenous households), POB_AFRO, POBTOT;
+- rural AGEBs: the ITER values of their rural localities (00lpr points give each locality's AGEB).
+Suppressed values ('*') take the municipality's remainder (ITER municipal value minus the shown values),
+shared by population. Speakers named by language follow P3YM_HLI; self-ascribed non-speakers named by the
+local language mix follow PHOG_IND; Afro-Mexicans follow POB_AFRO; mestizo (and the white overlay) follow
+POBTOT - PHOG_IND - POB_AFRO; "indigenous, no group specified" and "not specified" follow POBTOT.
 """
 from __future__ import annotations
 
@@ -33,6 +44,10 @@ RAW = HERE.parent.parent / "data" / "raw" / "mex"
 SOURCE_ID = "MEX"
 YEAR = 2020
 SPLIT_MIN_SPEAKER_SHARE = 0.10
+ISO3 = "MEX"
+FINE = RAW / "fine"
+QUANTUM = 25.0
+VARS = ["POBTOT", "P3YM_HLI", "PHOG_IND", "POB_AFRO"]
 
 
 def crosswalk() -> pd.DataFrame:
@@ -98,6 +113,88 @@ def sample_categories(xw: pd.DataFrame) -> pd.DataFrame:
     return out[out.w > 0]
 
 
+def fcat(code: str) -> str:
+    if code.startswith("LANG|"):
+        return "HLI|PHOG"
+    if code.startswith("SPLIT|"):
+        return "PHOG|HLI"
+    return {"IND|unspecified": "_T", "AFRO": "AFRO", "RESID": "REST", "NS": "_T"}[code]
+
+
+def _iter_localities() -> pd.DataFrame:
+    import io
+    p = subprocess.run(["unzip", "-p", str(RAW / "iter_00_cpv2020_csv.zip"),
+                        "iter_00_cpv2020/conjunto_de_datos/conjunto_de_datos_iter_00CSV20.csv"], capture_output=True, check=True)
+    d = pd.read_csv(io.BytesIO(p.stdout), usecols=["ENTIDAD", "MUN", "LOC", *VARS], dtype=str, encoding="utf-8-sig")
+    d = d[(d.ENTIDAD != "00") & (d.MUN != "000")].copy()
+    for v in VARS:
+        d[v] = pd.to_numeric(d[v], errors="coerce")       # '*' (suppressed) and 'N/D' -> NaN
+    d["mun"] = d.ENTIDAD + d.MUN
+    return d
+
+
+def fine_table() -> tuple[pd.DataFrame, dict]:
+    """AGEB x {HLI, PHOG, AFRO, REST, _T}: urban AGEBs from RESAGEBURB, rural AGEBs from ITER localities."""
+    import pyogrio
+    info = {}
+    r = pd.read_parquet(FINE / "resageburb2020_ethnic.parquet", columns=["ENTIDAD", "MUN", "LOC", "AGEB", "MZA", *VARS])
+    u = r[(r.MZA == "000") & (r.AGEB != "0000") & (r.LOC != "0000")].copy()
+    u["fid"] = u.ENTIDAD + u.MUN + u.LOC + u.AGEB
+    u["mun"] = u.ENTIDAD + u.MUN
+    urban_locs = set(u.ENTIDAD + u.MUN + u.LOC)
+    it = _iter_localities()
+    mun_tot = it[it.LOC == "0000"].set_index("mun")[VARS]
+    loc = it[~it.LOC.isin(["0000", "9998", "9999"])].copy()
+    loc["key"] = loc.mun + loc.LOC
+    loc = loc[~loc.key.isin(urban_locs)]
+    pts = pyogrio.read_dataframe(f"zip://{RAW / 'mg_2020_integrado.zip'}!conjunto_de_datos/00lpr.shp", read_geometry=False,
+                                 columns=["CVEGEO"])
+    ageb_of = pd.Series((pts.CVEGEO.str[:5] + pts.CVEGEO.str[9:13]).to_numpy(), index=pts.CVEGEO.str[:9].to_numpy())
+    ageb_of = ageb_of[~ageb_of.index.duplicated()]
+    loc["fid"] = loc.key.map(ageb_of)
+    small = it[it.LOC.isin(["9998", "9999"])]
+    info["rural_pop_without_ageb"] = float(loc.loc[loc.fid.isna(), "POBTOT"].sum())
+    rows = pd.concat([u[["fid", "mun", *VARS]], loc[["fid", "mun", *VARS]]], ignore_index=True)
+    # suppressed values: the municipality's remainder, shared by population
+    for v in VARS[1:]:
+        known = rows.groupby("mun")[v].sum(min_count=1).fillna(0).add(small.groupby("mun")[v].sum(), fill_value=0)
+        rem = (mun_tot[v] - known.reindex(mun_tot.index).fillna(0)).clip(lower=0)
+        sup = rows[v].isna() & (rows.POBTOT > 0)
+        sp = rows.POBTOT.where(sup, 0).groupby(rows.mun).transform("sum")
+        fill = rows.mun.map(rem).fillna(0) * rows.POBTOT / sp.where(sp > 0, 1)
+        rows.loc[sup, v] = np.minimum(fill[sup], rows.POBTOT[sup])
+        info[f"suppressed_{v}"] = int(sup.sum())
+        info[f"filled_{v}"] = float(rows.loc[sup, v].sum())
+    rows = rows[rows.fid.notna()]
+    a = rows.groupby(["fid", "mun"], as_index=False)[VARS].sum()
+    a["REST"] = (a.POBTOT - a.PHOG_IND - a.POB_AFRO).clip(lower=0)
+    a = a.rename(columns={"POBTOT": "_T", "P3YM_HLI": "HLI", "PHOG_IND": "PHOG", "POB_AFRO": "AFRO"})
+    long = a.melt(id_vars=["fid", "mun"], var_name="fcat", value_name="count").rename(columns={"fid": "fine_id", "mun": "parent_id"})
+    info["agebs_with_data"] = int(a.fid.nunique())
+    return long[long["count"] > 0], info
+
+
+def fine_placement(counts: pd.DataFrame, src: pd.Series):
+    from pipeline import cells as C, polyfine as PF
+    ft, info = fine_table()
+    g = gpd.read_file(f"zip://{RAW / 'mg_2020_integrado.zip'}!conjunto_de_datos/00a.shp").to_crs(4326)
+    g["geometry"] = g.geometry.simplify(0.0001)
+    g = g[g.geometry.notna() & ~g.geometry.is_empty].reset_index(drop=True)
+    info["agebs_without_polygon"] = int(len(set(ft.fine_id) - set(g.CVEGEO)))
+    info["pop_in_agebs_without_polygon"] = float(ft[(ft.fcat == "_T") & ~ft.fine_id.isin(set(g.CVEGEO))]["count"].sum())
+    ft = ft[ft.fine_id.isin(set(g.CVEGEO))]
+    sub_of = pd.Series(np.arange(1, len(g) + 1), index=g.CVEGEO.to_numpy())
+    cells = C.load_cells(ISO3)
+    lab, own, linfo = PF.cell_labels(cells, g.geometry, sub_of.to_numpy())
+    info.update(linfo)
+    del g
+    w = counts[["unit_id", "group_id", "count"]].assign(fcat=src.map(fcat).to_numpy())
+    fc, winfo = PF.weights(w, ft, own, sub_of, quantum=QUANTUM)
+    info.update(winfo)
+    fc = PF.copy_pattern(fc, "mix.mestizo_mex", ["seu.white_mex"])    # the white overlay takes from mestizo
+    return lab, fc, info
+
+
 def run():
     from pipeline.build import AdapterResult
     xw = crosswalk()
@@ -113,7 +210,9 @@ def run():
     m = m.rename(columns={"mun": "unit_id"})
     m["source_id"] = SOURCE_ID
     m["year"] = YEAR
-    counts = m[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]].dropna(subset=["count"])
+    m = m.dropna(subset=["count"]).reset_index(drop=True)
+    counts = m[["unit_id", "group_id", "count", "basis", "confidence", "source_id", "year"]]
+    flab, fcounts, finfo = fine_placement(counts, m["source_code"])
     g = gpd.read_file(f"zip://{RAW / 'mg_2020_integrado.zip'}!conjunto_de_datos/00mun.shp").to_crs(4326)
     g = g.rename(columns={"CVEGEO": "unit_id", "NOMGEO": "name"})
     g["admin_level"] = 2
@@ -124,5 +223,6 @@ def run():
             "units": int(len(units)), "source_pop": float(pop.sum()), "split_min_speaker_share": SPLIT_MIN_SPEAKER_SHARE,
             "sample_municipalities_without_iter": missing_pop,
             "counts_without_polygon": sorted(set(counts.unit_id) - set(units.unit_id)),
-            "polygons_without_counts": sorted(set(units.unit_id) - set(counts.unit_id))}
-    return AdapterResult(counts=counts, units=units, meta=meta)
+            "polygons_without_counts": sorted(set(units.unit_id) - set(counts.unit_id)),
+            "fine_level": "AGEB (urban: RESAGEBURB 2020; rural: ITER localities), refine_fine after overlays", "fine_info": finfo}
+    return AdapterResult(counts=counts, units=units, meta=meta, fine_labels=flab, fine_counts=fcounts)

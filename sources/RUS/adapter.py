@@ -24,6 +24,7 @@ import re
 from pathlib import Path
 
 import geopandas as gpd
+import numpy as np
 import openpyxl
 import pandas as pd
 
@@ -164,7 +165,139 @@ def subjects() -> gpd.GeoDataFrame:
 
 
 
+def subject_mix() -> dict[str, dict[str, dict[str, float]]]:
+    """subject -> top-level nationality -> {leaf: share}: each nationality split into its census
+    sub-groups (Kryashens in Tatars, Andi peoples in Avars ...) with the subject's own table 1 counts,
+    each sub-group through the crosswalk. '_RF' holds the national split (fallback)."""
+    wb = openpyxl.load_workbook(XLSX)
+    xw = crosswalk()
+    leaf = {c: list(zip(g.group_id, g.share)) for c, g in xw.groupby("source_code")}
+    out: dict[str, dict[str, dict[str, float]]] = {}
+    for sheet, code in list(SUBJECTS.items()) + [("Российская Федерация", "_RF")]:
+        ws = wb[sheet]
+        lc = 1 if str(ws.cell(7, 1).value).strip() == "Все население" else 2
+        par, comp = None, {}
+        for r in range(9, ws.max_row + 1):
+            a = ws.cell(r, lc).value
+            if a is None:
+                continue
+            c = norm(a)
+            if c.startswith("Лица, в переписных") or c.startswith("отказавшиеся"):
+                continue
+            v = _num(ws.cell(r, lc + 1).value)
+            if int(ws.cell(r, lc).alignment.indent or 0) == 2:
+                comp[par][c] = comp[par].get(c, 0) + v
+                comp[par][par] -= v
+            else:
+                par = c
+                comp[par] = {c: v}
+        mix = {}
+        for p, parts in comp.items():
+            tot = sum(max(v, 0) for v in parts.values())
+            m: dict[str, float] = {}
+            for c, v in parts.items():
+                for g, sh in leaf.get(c, []):
+                    m[g] = m.get(g, 0.0) + (max(v, 0) / tot if tot > 0 else (1.0 if c == p else 0.0)) * sh
+            if tot > 0:
+                mix[p] = m
+        out[code] = mix
+    return out
+
+
+OTHER_COLS = {"Другие": "Указавшие другие ответы о национальной принадлежности",
+              "Нет национальности": "Нет национальной принадлежности"}
+
+
+def municipal_counts(rows: pd.DataFrame) -> pd.DataFrame:
+    """rows (census_rows) -> long counts (row index, group_id, count). Nationality columns are scaled
+    to the row's 'stated' total (two-nationality answers are counted twice in the compilation);
+    not stated = total - stated."""
+    xw = crosswalk()
+    mixes = subject_mix()
+    nat = [c for c in rows.columns if c in set(xw.source_code)]
+    cols = nat + list(OTHER_COLS)
+    V = rows[cols].to_numpy(dtype=float).copy()
+    stated = rows["Указали национальность"].to_numpy(dtype=float)
+    s = V.sum(1)
+    V *= np.divide(stated, s, out=np.zeros_like(s), where=s > 0)[:, None]
+    ns = (rows["Всего"].to_numpy(dtype=float) - stated).clip(min=0)
+    leafmap = {c: list(zip(g.group_id, g.share)) for c, g in xw.groupby("source_code")}
+    out = []
+    for subj, idx in rows.groupby("subj").groups.items():
+        pos = rows.index.get_indexer(idx)
+        mx = mixes.get(subj, {})
+        for j, c in enumerate(cols):
+            v = V[pos, j]
+            if not (v > 0).any():
+                continue
+            code = OTHER_COLS.get(c, c)
+            m = mx.get(code) or mixes["_RF"].get(code) or dict(leafmap[code])
+            for g, sh in m.items():
+                out.append(pd.DataFrame({"row": idx, "group_id": g, "count": v * sh}))
+        out.append(pd.DataFrame({"row": idx, "group_id": "unk.no_response", "count": ns[pos]}))
+    d = pd.concat(out, ignore_index=True)
+    return d[d["count"] > 0]
+
+
 def run():
+    """Municipal and city-district units (city detail, Dec 2026): see municipal.py."""
+    import sys
+    if str(HERE) not in sys.path:
+        sys.path.insert(0, str(HERE))
+    from pipeline.build import AdapterResult
+    import municipal as MU
+    adm1 = subjects()
+    rows = MU.census_rows(dict(SUBJECTS))
+    U, Fn, info = MU.polygons(rows, adm1)
+    lc = municipal_counts(rows)
+    rc = lc.groupby(["row", "group_id"])["count"].sum()           # per census row and leaf
+    units, counts = [], []
+
+    def add(uid, name, level, geom, ser):
+        ser = ser[ser > 1e-9]
+        units.append(dict(unit_id=uid, name=name, admin_level=level, source_pop=float(ser.sum()), geometry=geom))
+        counts.append(pd.DataFrame({"unit_id": uid, "group_id": ser.index, "count": ser.to_numpy()}))
+
+    fine_by_parent = {p: g for p, g in Fn.groupby("parent")} if len(Fn) else {}
+    n_rest = 0
+    for u in U.itertuples(index=False):
+        tot = rc.loc[u.rows].groupby(level="group_id").sum()
+        ch = fine_by_parent.get(u.unit_id)
+        if ch is None or not len(ch):
+            add(u.unit_id, u.name, 2, u.geometry, tot)
+            continue
+        chs = [(c.unit_id, c.name, c.geometry, rc.loc[c.rows].groupby(level="group_id").sum()) for c in ch.itertuples(index=False)]
+        csum = pd.concat([x[3] for x in chs]).groupby(level=0).sum()
+        rest = (tot - csum.reindex(tot.index, fill_value=0.0)).clip(lower=0.0)
+        rgeom = u.geometry.difference(gpd.GeoSeries([x[2] for x in chs], crs=4326).union_all())
+        if rest.sum() > 0.005 * tot.sum() and not rgeom.is_empty and rgeom.area > 1e-6:
+            add(f"{u.unit_id}~rest", f"{u.name} (rest)", 2, rgeom, rest)
+            n_rest += 1
+        else:   # districts cover the unit: their counts take the small remainder in proportion
+            k = (tot / csum.reindex(tot.index).replace(0, np.nan)).fillna(1.0)
+            chs = [(a, b, g, s_ * k.reindex(s_.index, fill_value=1.0)) for a, b, g, s_ in chs]
+        for a, b, g, s_ in chs:
+            add(a, b, 3, g, s_)
+    units = gpd.GeoDataFrame(units, geometry="geometry", crs=4326)
+    # matched to the grid per federal subject (D-014): the census's own split between a subject's
+    # municipalities is kept, and national totals stay those of the subject-level build
+    units["rescale_group"] = units.unit_id.str.split(":").str[0].str.replace("~rest", "", regex=False)
+    counts = pd.concat(counts, ignore_index=True)
+    xw = crosswalk().drop_duplicates("group_id").set_index("group_id")
+    counts["basis"] = counts.group_id.map(xw.basis).fillna("self_id")
+    counts["confidence"] = counts.group_id.map(xw.confidence).fillna("medium")
+    counts["source_id"] = SOURCE_ID
+    counts["year"] = YEAR
+    meta = {"sources": ["Rosstat VPN-2020 vol. 5 municipal tables (compiled by pop-stat.mashke.org); subject totals = vol. 5 table 1",
+                        "Rosstat VPN-2020 vol. 5 table 1 (sub-group splits)"],
+            "unit_level": "municipal raion / okrug; Moscow and St Petersburg municipal districts; city districts of 60 cities",
+            "boundaries": "OSM via Kontur Boundaries 2023-06-28 (admin_level 6, 8, 9); geoBoundaries RUS ADM2 for leftovers",
+            "n_units": int(len(units)), "n_rest_units": n_rest, "pooled": info["pooled"],
+            "source_total": float(counts["count"].sum())}
+    return AdapterResult(counts=counts, units=units, meta=meta)
+
+
+def run_subjects():
     import sys
     if str(HERE) not in sys.path:
         sys.path.insert(0, str(HERE))

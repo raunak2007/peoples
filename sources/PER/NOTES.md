@@ -44,3 +44,27 @@ Confidence: high.
 | mix.moreno_ven | 1.85 | unk.no_response | 2.19 |
 | ind.other_amazonian | 0.62 | ind.aymara | 1.90 |
 | afd.afro_venezuelan | 0.56 | ind.other_amazonian | 0.78 |
+
+## City detail (impl F, 4 Dec 2026): census adapter by district
+
+Peru now has an adapter (`adapter.py`); the Tier 4 model is no longer used. See
+`docs/reports/city_detail/impl_f.md`.
+
+- Counts: INEI Censos Nacionales 2017, P25 ethnic self-identification (12+) by district (1,874), applied
+  to all ages. Amazonian natives and "other indigenous peoples" are split by the district's Amazonian
+  mother tongues (P11): Asháninka, Awajún, Shipibo-Konibo, Shawi, Matsigenka, Kichwa, Achuar, Kukama,
+  Tikuna, Wampis, Yine, Yanesha ...; districts without Amazonian speakers: Amazonian natives ->
+  `ind.other_amazonian`, other peoples -> `ind.other_andean`. Other / don't know -> `unk.no_response`.
+- Totals: the district table is raked (IPF) to `national_targets.csv` (2025 census) with each district's
+  grid population as row total, and to the 2025 census's departmental shares (indigenous: Puno 16.2%,
+  Lima 13.7%, Cusco 13.6%, Ayacucho 8.6%, Arequipa 6.3%; Afro-Peruvian: Piura 21.6%, La Libertad 15.3%,
+  Lima 13.3%, Cajamarca 12.1%, Lambayeque 10.4%; same PDF). The rake anticipates the Venezuelans the
+  second-generation overlay adds (`pipeline.rake.rake_to_final`).
+- Immigrants: Venezuelans (1.60 M) by the overlay (urban cells); other origins (UN DESA 2024, 208k)
+  placed like 2017 speakers of a foreign mother tongue.
+- Overlays: the four PER rows of `relocate_cities.csv` (Quechua and Aimara in Lima and Arequipa, 2017
+  department estimates) were removed: the district census supersedes them. The Afro-Peruvian rows of
+  `relocate_rest2.csv` (2025 departmental shares) stay; they now move only ~300 people because the rake
+  already meets them.
+- Boundaries: OCHA COD-AB ADM3 (IGN 2020), names matched to the census (Mazamari and Pangoa share one
+  polygon; Hualla = Huaya; San Pedro de Laraos = Laraos).
