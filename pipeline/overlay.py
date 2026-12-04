@@ -651,6 +651,124 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     return c
 
 
+def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
+    """Newcomers since the census (taxonomy/overlays/growth_since_census.csv; owner, Dec 2026):
+    census counts are scaled to the 2026 total uniformly, which spreads post-census immigration over
+    every group. Each origin's net newcomers (people, at `country_total` scale) are added instead,
+    split by the origin's ethnic mix, and the same number of people is taken from the other groups
+    of each unit, so unit totals are unchanged. Origins are spread over regions
+    (growth_regions.csv: newcomers per admin1) by iterative fitting, seeded by where each origin's
+    groups already live; within a region, 70% follow the groups' own distribution and 30% the urban
+    population. At most 50% of a unit's people are replaced."""
+    rows = [r for r in _rows("growth_since_census.csv") if r.get("iso3", "").upper() == iso3]
+    if not rows:
+        return c
+    from .origin import origin_mix
+    total_map = float(c["count"].sum())
+    ref = _f(rows[0].get("country_total")) or total_map
+    s = total_map / ref
+    lab_c = c["label"].to_numpy()
+    grp = c["group_id"].astype(str).to_numpy()
+    cnt = c["count"].to_numpy(dtype=float)
+    unit_pop = pd.Series(cnt).groupby(lab_c).sum()
+    by_g = pd.DataFrame({"l": lab_c, "g": grp, "n": cnt}).groupby(["g", "l"]).n.sum()
+    mixes, need = {}, {}
+    for r in rows:
+        o = (r.get("origin_iso3") or "").upper()
+        n = (_f(r.get("people")) or 0.0) * s
+        mix = origin_mix(o, destination=iso3) or {}
+        if n >= 50 and mix:
+            mixes[o], need[o] = mix, n
+    if not need:
+        return c
+    labels = unit_pop.index.to_numpy()
+    li = pd.Index(labels)
+    # label x region population shares
+    regs = [r for r in _rows("growth_regions.csv") if r.get("iso3", "").upper() == iso3]
+    nlab = int(lab.max()) + 1 if len(lab) else 1
+    R = {}
+    for r in regs:
+        sel = _region_cells(iso3, cells, frozenset([(r.get("region") or "").strip()]))
+        if len(sel):
+            v = np.bincount(lab[sel], weights=cells.pop[sel].astype(np.float64), minlength=nlab)
+            R[r["region"].strip()] = (v, (_f(r.get("people")) or 0.0) * s)
+    allpop = np.bincount(lab, weights=cells.pop.astype(np.float64), minlength=nlab)
+    urban = _urban_by_label(cells, lab).reindex(range(nlab), fill_value=0.0).to_numpy()
+    if R:
+        names = list(R)
+        frac = np.stack([np.divide(R[k][0], allpop, out=np.zeros(nlab), where=allpop > 0) for k in names], axis=1)
+        colt = np.array([R[k][1] for k in names])
+    else:
+        names, frac, colt = ["all"], np.ones((nlab, 1)), np.array([sum(need.values())])
+    origins = list(need)
+    E = np.zeros((len(origins), nlab))
+    for i, o in enumerate(origins):
+        for g, w in mixes[o].items():
+            if g in by_g.index.get_level_values(0):
+                x = by_g.loc[g]
+                E[i, x.index.to_numpy()] += w * x.to_numpy()
+    # origin x region seed: own presence + 20% of the region's newcomer share
+    S = E @ frac
+    S = S / np.maximum(S.sum(axis=1, keepdims=True), 1e-9)
+    S = 0.8 * S + 0.2 * (colt / colt.sum())[None, :]
+    rowt = np.array([need[o] for o in origins])
+    colt = colt * rowt.sum() / colt.sum()
+    A = S * rowt[:, None]
+    for _ in range(50):
+        A *= (colt / np.maximum(A.sum(axis=0), 1e-9))[None, :]
+        A *= (rowt / np.maximum(A.sum(axis=1), 1e-9))[:, None]
+    acc_g: dict[str, np.ndarray] = {}
+    urb_r = urban[:, None] * frac
+    for i, o in enumerate(origins):
+        per = np.zeros(nlab)
+        for j in range(len(names)):
+            if A[i, j] < 1:
+                continue
+            e = E[i] * frac[:, j]
+            u = urb_r[:, j]
+            w = (0.7 * e / e.sum() if e.sum() > 0 else 0) + (0.3 if e.sum() > 0 else 1.0) * (u / u.sum() if u.sum() > 0 else 0)
+            if np.sum(w) <= 0:
+                continue
+            per += A[i, j] * w / np.sum(w)
+        tot = sum(mixes[o].values())
+        for g, wg in mixes[o].items():
+            if wg / tot * per.sum() < 50:
+                continue
+            acc_g[g] = acc_g.get(g, 0.0) + per * (wg / tot)
+    # one row per (label, group); drop amounts under one person and rescale to keep each group's total
+    parts = []
+    add_lab = np.zeros(nlab)
+    for g, v in acc_g.items():
+        t = v.sum()
+        v = np.where(v >= 1.0, v, 0.0)
+        if v.sum() <= 0:
+            continue
+        v *= t / v.sum()
+        nz = np.flatnonzero(v)
+        parts.append(pd.DataFrame({"label": nz, "group_id": g, "count": v[nz]}))
+        add_lab += v
+    if not parts:
+        return c
+    add = pd.Series(add_lab)
+    add = add[add > 0]
+    room = (0.5 * unit_pop).reindex(add.index, fill_value=0.0)
+    capped = _cap(add, room)
+    scale = (capped / add).reindex(add.index).fillna(0.0)
+    new = pd.concat(parts, ignore_index=True)
+    new["count"] = new["count"] * new["label"].map(scale).fillna(0.0).to_numpy()
+    new = new[new["count"] > 1e-6]
+    got = new.groupby("label")["count"].sum()
+    # donors: every group except those this step grows by 5% or more of their current size
+    gain = new.groupby("group_id")["count"].sum()
+    have_g = pd.Series(cnt).groupby(grp).sum()
+    grown = set(gain[gain >= 0.05 * have_g.reindex(gain.index, fill_value=0.0)].index)
+    c, short = _take(c, got, ~_mask(c, lambda g: g in grown))
+    c = _add_rows(c, new, "overlay:growth")
+    info["overlay_growth"] = {"origins": len(origins), "added": round(float(got.sum())), "short": round(float(short.sum())),
+                              "regions": len(R)}
+    return c
+
+
 def region_split(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
     """Split a national 'unspecified' group by first-level region (taxonomy/overlays/region_split.csv):
     Belgians into Flemish/Walloon by region, Swiss into Swiss German/Romand/Italian/Romansh by canton.
@@ -1244,6 +1362,7 @@ def apply(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict):
     c = region_split(iso3, c, lab, cells, info)
     c, lab = camps(iso3, c, lab, cells, info)
     c = second_generation(iso3, c, lab, cells, info)
+    c = growth(iso3, c, lab, cells, info)
     c = white_latam(iso3, c, info)
     c = european_minority(iso3, c, lab, cells, info)
     c, lab = minorities(iso3, c, lab, cells, info)

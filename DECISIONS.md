@@ -588,3 +588,19 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   Tallinn and Kohtla-Järve districts, Czech city parts, Riga neighbourhoods, Oslo districts,
   Copenhagen roder, Helsinki areas, Vienna districts; Spain, Germany (100 m) and Switzerland in
   progress.
+
+## D-050 Canada: population group first, then ancestry; newcomers since the census (Dec 2026)
+
+- Owner report: a Halifax neighbourhood looked wrong. Cause: Canada used only ethnic origin, a
+  multi-answer ancestry question; many Black Nova Scotians report "Canadian", "Scottish" or
+  "English", so North and East Preston looked mostly white, and nationally visible minorities and
+  Indigenous people were under-counted (European 74 % vs about 70 % white in the census).
+- Each DA is now split first by visible minority and Indigenous identity (same 2021 Census
+  Profile, same DAs), then each bucket by the compatible origins reported there
+  (sources/CAN/popgroup.py).
+- New overlay `growth` (taxonomy/overlays/growth_since_census.csv, growth_regions.csv): net
+  newcomers since the census by citizenship (PR admissions + change in NPR stock, July 2021 to
+  July 2026, 3.52 M in the top 80 origins; docs/reports/canada_growth_2021_2026.md) are added by
+  origin mix, spread over provinces by iterative fitting to provincial newcomer totals, and placed
+  where the groups already live (70 %) or by urban population (30 %); the same number is taken from
+  the other groups of each unit. Generic: any country can get rows.

@@ -68,6 +68,32 @@ def extract() -> pd.DataFrame:
     return d
 
 
+def to_groups_popgroup(persons: pd.DataFrame, pop: pd.Series, xw: pd.DataFrame):
+    """Origin persons (DA x origin code) -> DA x group, then constrain DAs with population-group data
+    to their visible-minority / Indigenous-identity counts (popgroup.py). Returns the new table and an
+    identity crosswalk on group ids."""
+    from pipeline.taxonomy import macro_groups
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("can_popgroup", HERE / "popgroup.py")
+    PG = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(PG)
+    constrain = PG.constrain
+    M = xw.pivot_table(index="source_code", columns="group_id", values="share", aggfunc="sum").fillna(0.0)
+    M.index = M.index.astype(int)
+    M = M.reindex(index=persons.columns).fillna(0.0)
+    pg = persons.dot(M)
+    _, macro_of = macro_groups()
+    con, idx = constrain(pg, pop, macro_of)
+    pg = pg.reindex(columns=pg.columns.union(con.columns), fill_value=0.0)
+    pg.loc[idx] = con.reindex(columns=pg.columns, fill_value=0.0).to_numpy()
+    first = xw.drop_duplicates("group_id").set_index("group_id")
+    xw2 = pd.DataFrame({"source_code": pg.columns, "source_label": pg.columns, "group_id": pg.columns, "share": 1.0})
+    xw2["basis"] = xw2.group_id.map(first.basis).fillna("population group")
+    xw2["confidence"] = xw2.group_id.map(first.confidence).fillna("medium")
+    xw2["note"] = ""
+    return pg, xw2, len(idx)
+
+
 def da_counts(d: pd.DataFrame, origins: list[int]) -> tuple[pd.DataFrame, pd.Series, pd.Series]:
     da = d[d.level == "DA"]
     wide = da.pivot_table(index="geo", columns="cid", values="n", aggfunc="first")
@@ -94,6 +120,7 @@ def run():
     d = extract()
     persons, pop, csd = da_counts(d, origins)
     supp = persons.pop("suppressed")
+    persons, xw, n_pg = to_groups_popgroup(persons, pop, xw)
 
     g = gpd.read_file(RAW / "dissemination_areas_en.gdb.zip", columns=["DAUID", "CSDUID", "CDUID", "CSDNAME"])
     g = g.to_crs(4326)
@@ -151,7 +178,7 @@ def run():
     counts = counts[counts.unit_id.isin(units.unit_id)]
     meta = {"sources": ["Statistics Canada Census Profile 2021 98-401-X2021006 via Borealis", "DA 2016 boundaries via ftp.maps.canada.ca"],
             "source_pop_2021": float(pop.sum()), "das_2021": int(len(pop)), "das_suppressed_cd_mix": int((supp > 0).sum()),
-            "pop_suppressed": float(pop[supp[supp > 0].index].sum()),
+            "pop_suppressed": float(pop[supp[supp > 0].index].sum()), "das_popgroup_constrained": n_pg,
             "das_new_code": int((~matched).sum()), "pop_new_code": float(pop.reindex(persons.index[~matched]).sum()),
             "pop_spread_in_csd": float(orphan_rows.sum().sum()), "pop_unplaced": unplaced,
             "pop_no_count": float(pop[(pop > 0) & ~pop.index.isin(persons.index)].sum())}

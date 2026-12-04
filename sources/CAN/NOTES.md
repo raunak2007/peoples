@@ -18,6 +18,19 @@ cached as `profile_ethnic_2021.parquet`.
   `unk.religious_answer` except Sikh and Jatt → Punjabi; Mennonite → German (low; a Mennonite leaf
   would be better); Fijian → Indo-Fijian (low; Fijians in Canada are mostly Indo-Fijian).
 
+**Population-group constraint (Dec 2026, `popgroup.py`).** Ethnic origin alone under-counted
+racialised groups whose members often report long-settled origins (e.g. North Preston, NS: DA
+12090798 is 58 % Black in the population-group question but only 39 % of origin-based persons were
+Black; nationally the origin method gave European 74 %, South Asian 5.6 %, African 2.7 %, Indigenous
+2.9 % against census population groups of about 70 % white, 7.1 % South Asian, 4.2 % Black and 5.0 %
+Indigenous identity). Each DA's people are now first split by visible minority (chars 1685-1697) and
+Indigenous identity (1403-1409, scaled to the DA population), then each bucket is split by the
+compatible origins reported in that DA plus 5 persons' worth of the census division's mix for that
+bucket (province, then Canada as fallbacks); default leaves (e.g. Black -> Black Canadian) when no
+compatible origin is reported. 56,072 of 57,758 DAs have population-group data; the rest keep the
+origin method. Result: European 69.6 %, South Asian 7.4 %, East Asian 5.3 %, African 4.2 %,
+Southeast Asian 3.4 %, Indigenous American 3.4 % + Métis.
+
 **Boundaries (problem).** 2021 DA polygons could not be fetched: the geo.statcan.gc.ca query service
 answered 503/504 ("The website is currently unavailable") on 2026-12-01 and the boundary zips are on
 www12. The 2016 DA file on ftp.maps.canada.ca (56,590 polygons) is used:
