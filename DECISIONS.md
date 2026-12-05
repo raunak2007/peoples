@@ -845,3 +845,24 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   Pakistanis are more Pashtun in Abu Dhabi (36 %) and Riyadh (36 %) and more Punjabi in Dubai and Makkah.
 - Not done: Kuwait and Qatar (not in the SCI's GADM-level data), Bahrain (Asian nationals only),
   Bangladeshis and Nepalis (no region data). Confidence low. Needs ARE, SAU and OMN rebuilds.
+
+## D-065 India: post-2011 in-migrants by district, leaning to where each group lived (Dec 2026)
+
+- The IND build scales each sub-district's 2011 C-16 mix to the 2025 grid, so fast-growing cities kept their
+  2011 mix. pipeline/overlay.py `internal_migration` (run first among the overlays, on the census units)
+  now takes, per rescale group (sub-district), the growth beyond its state's: grid - census x (state's
+  grid/census ratio), at most `cap` (0.5) of the sub-district, placed in its urban part first. The state's
+  own growth stands in for natural increase, so in-state migrants into a state that itself gains migrants
+  are undercounted (conservative). No external rate is needed; the SRS rates in reach were behind a bot check.
+- Their mix, per geoBoundaries ADM2 district (taxonomy/overlays/internal_migration.csv, written by
+  scripts/make_ind_internal_migration.py): each state's 2011 C-16 mix weighted by state population x the
+  district's mean SCI to the state's districts (own district left out). Gurugram's newcomers come out 44 %
+  Hindi, 8 % Bengali, 8 % Bhojpuri; Mumbai's 33 % Hindi, 15 % Marathi; Bengaluru's 27 % Kannada, 13 % Hindi.
+  The in-state share is probably understated (large states' population outweighs distance in SCI).
+- Neighbourhoods: within a row's districts (Delhi's 11 are one row: one GADM 3.6 unit) each group's newcomers
+  lean to the sub-districts where it lived in 2011 (location quotient, alpha = 1), raked so the row's
+  newcomers have exactly its mix. Bengali newcomers to Delhi therefore go mostly to Kalkaji (South East),
+  where 2011 Bengali speakers were.
+- Untested on a real build here (no build data on this machine); checked on a synthetic country (unit totals
+  unchanged, the district mix kept, newcomers leaning to their group's sub-districts). Needs an IND build;
+  info["overlay_internal_migration"] reports the people moved.
