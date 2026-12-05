@@ -831,3 +831,17 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   (sources/CHE/diaspora_lka_national.json). Indians: 18 % Hindi, 15 % Tamil, 12 % Malayali (Zurich 18 %
   Malayali). Morocco uses D-061's Dutch factor; Swiss and Portuguese Moroccans still come out 6-7 % Riffian.
 - Confidence low. Needs PRT and CHE rebuilds.
+
+## D-064 Gulf: Indians and Pakistanis by emirate and region (Dec 2026)
+
+- The ARE, SAU and OMN overrides for IND and PAK are placeholders; taxonomy/overlays/convert_gulf_diaspora.csv
+  (scripts/make_gulf_diaspora_splits.py) gives each geoBoundaries ADM1 region the SCI mix of the Indian states
+  and Pakistani divisions it is tied to, raked so the national mix stays the cited one (kept in
+  sources/<ISO3>/diaspora_<origin>_national.json). Regions without a row get the cited mix.
+- No nationality-by-region table is in reach (GLMM refuses scripted requests), so the raking weights are
+  region population (citypopulation.de: UAE 2023 estimates, Saudi census 2022, Oman census 2020) x the
+  region's mean SCI to the origin. Facebook ties stand in for the origin's share of each region.
+- Results: Indians are 28 % Malayali in Sharjah, 13 % in Dubai (UAE 19 %); 20 % in Makkah, 9 % in Riyadh.
+  Pakistanis are more Pashtun in Abu Dhabi (36 %) and Riyadh (36 %) and more Punjabi in Dubai and Makkah.
+- Not done: Kuwait and Qatar (not in the SCI's GADM-level data), Bahrain (Asian nationals only),
+  Bangladeshis and Nepalis (no region data). Confidence low. Needs ARE, SAU and OMN rebuilds.
