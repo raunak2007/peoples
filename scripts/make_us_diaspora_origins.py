@@ -346,9 +346,9 @@ def born_by_county(path: Path, cols: list[str]) -> pd.DataFrame:
     return pd.DataFrame(rows).set_index("fips")
 
 
-def sci_regions(path: Path, code: str, u2f: dict, region_of) -> pd.DataFrame:
+def sci_regions(path: Path, code: str, u2f, region_of, friend: str = "US") -> pd.DataFrame:
     d = pd.read_csv(path, names=["uc", "fc", "ur", "fr", "sci"], dtype=str)
-    d = d[(d.uc == code) & (d.fc == "US")]
+    d = d[(d.uc == code) & (d.fc == friend)]
     d = pd.DataFrame({"fips": d.fr.map(u2f), "r": d.ur.map(region_of), "sci": d.sci.astype(float)}).dropna()
     return d.groupby(["fips", "r"], as_index=False).sci.mean()
 

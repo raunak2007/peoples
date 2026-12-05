@@ -658,3 +658,32 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - Result: Punjabi 48 %, Pashtun 15 %, Urdu 13 %, Saraiki 10 %, Sindhi 4 %; Houston, Chicago and
   DuPage lean Urdu (Karachi), Brooklyn Punjabi with Pahari-Pothwari, San Joaquin Pashtun.
   Confidence low.
+
+## D-057 Canada: the US origin and language splits by census subdivision (Dec 2026)
+
+- Canadian "Indian (India)", "Filipino", "Pakistani", "Nigerian", "Ghanaian", "Ethiopian" and
+  "Lebanese" answers took one national mix everywhere (Filipinos a US proxy), and "Mexican" and
+  "Guatemalan" all became Mestizo and Ladino. The CAN overrides now keep the first six as their
+  unspecified leaves, and convert rows (taxonomy/overlays/convert_can_diaspora.csv,
+  scripts/make_can_diaspora_splits.py; docs/reports/can_diaspora_2026_12.md) split them by census
+  subdivision with the 2021 Census Profile by CSD and the SCI between Canada's census divisions and
+  the origin countries, by the D-052 to D-055 methods:
+  - Indian: shares of Indian mother tongues per CSD (single responses), each less the speakers fitted
+    to people born in Pakistan, Sri Lanka and Bangladesh (non-negative least squares across CSDs),
+    smoothed with 300 speakers of Canada's netted mix; Indo-Fijians keep their national share.
+    Nationally Punjabi 72 %, Hindi 13 %, Gujarati 9 % of the netted speakers (the old row: 43 %,
+    13 %, 17 %, from raw mother tongue). Brampton 75 % Punjabi, Toronto 47 % Punjabi, 27 % Hindi,
+    17 % Gujarati, Ottawa with Telugu and Kannada. Speakers of Punjabi who answered
+    "Punjabi" or "Sikh" rather than "Indian" are counted in the language shares too, so Punjabi
+    runs high among the remaining "Indian" answers.
+  - Filipino: Canada's own mother tongues (Tagalog 87 %, Ilocano 6 %, Cebuano 4 %), by CSD.
+  - Nigerian, Ghanaian, Ethiopian, Pakistani, Lebanese, Mexican, Guatemalan: D-053 to D-055 with
+    Canadian weights (immigrants by birthplace, or origin counts where Canada publishes no birthplace:
+    Ghana, Guatemala). Calibration factors fitted to US data are reused (Nigeria's north; Pashtun and
+    Sindhi divisions). Pakistani Urdu tilt from Canada's Urdu mother tongue per Pakistan-born.
+    Guatemala: Indigenous share x 0.63, the born/origin ratio of Guatemalan Americans (JUDGEMENT).
+- Places are CSDs, a new `admin3` place type (geoBoundaries ADM3, names as stored there, accents
+  included as UTF-8 read as Latin-1, cut to 30 characters); CSDs sharing a name in a province are
+  summed into one row (Hamilton, Langley, North Vancouver). 4,940 of 5,161 CSDs match (183 k
+  people unmatched, rest-of-Canada rows).
+- Confidence: medium for the language splits, low for the SCI-based ones. Needs a CAN rebuild.
