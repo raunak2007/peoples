@@ -795,3 +795,21 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - Known gaps: Germany's "Lebanese" include Mhallami Kurds and Palestinians, not in the confession mix;
   Turkey, Syria, Iraq, Afghanistan, Suriname and the Dutch Caribbean have no regional data here.
   Confidence low (Australian Indians medium). Needs NLD, DEU, AUS and NZL rebuilds.
+
+## D-062 Italy and Spain: immigrants' origin regions by province (Dec 2026)
+
+- Same method as D-059 to D-061 (scripts/make_ita_esp_diaspora_splits.py writes
+  taxonomy/overlays/convert_ita_diaspora.csv and convert_esp_diaspora.csv, and the placeholder overrides
+  and crosswalk rows). Provinces are geoBoundaries units (Italy ADM3, 107; Spain ADM2, 52).
+- Italy: Morocco, India, Pakistan, Senegal, Nigeria, Ghana, Sri Lanka, Côte d'Ivoire, Cameroon, Mali,
+  Guinea, Ethiopia, Lebanon. Weights: ISTAT RCS foreign citizens by province, 1 Jan 2025.
+- Spain: the same less Sri Lanka (not listed by province). Weights: INE Censo anual 1 Jan 2026, table
+  68525, born in.
+- Morocco uses D-061's Dutch factor (Al Hoceima and Nador x 3.24); no Italian or Spanish target was found.
+  Italian Moroccans stay 4 % Riffian even so (their ties run to Béni Mellal and Casablanca); Spain is 25 %
+  (Girona 44 %, Barcelona 33 %, Murcia 13 %).
+- Other results: Indians in Italy 37 % Punjabi (Latina 57 %, Brescia 51 %; Rome 24 % Malayali), in Spain
+  29 % Punjabi; Pakistanis in Spain 71 % Punjabi; Sri Lankans in Italy 79 % Sinhalese, Palermo 42 % Tamil.
+- Not done: Latin American origins in Spain (their builds' department tables are not in reach here),
+  Romania, Albania, Ukraine, China, Bangladesh, the Philippines, Egypt, Tunisia, Algeria. Confidence low.
+  Needs ITA and ESP rebuilds.
