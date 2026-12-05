@@ -1,6 +1,6 @@
 # Regional sub-groups at home and abroad (D-051, December 2026)
 
-Rows: `taxonomy/overlays/convert_regional_subgroups.csv` (88) and six `USA,BGD` / `CAN,BGD` rows
+Rows: `taxonomy/overlays/convert_regional_subgroups.csv` (108) and six `USA,BGD` / `CAN,BGD` rows
 in `taxonomy/diaspora_overrides.csv`, all written by `scripts/make_regional_subgroups.py`
 (its docstring lists the inputs and how to fetch them).
 
@@ -13,7 +13,7 @@ in `taxonomy/diaspora_overrides.csv`, all written by `scripts/make_regional_subg
 | USA | Han unspecified 4.77 M, Cantonese 237k, Foochow 0; Bengali 448k, Sylheti 0 |
 | Canada | Han unspecified 1.59 M, Cantonese 31k; Bengali 185k, Sylheti 283 |
 | Australia / New Zealand | Han unspecified 1.20 M / 257k; Cantonese 101k / 12k |
-| Malaysia / Thailand | Han unspecified 7.52 M / 8.30 M |
+| Malaysia / Indonesia / Thailand | Han unspecified 7.52 M / 3.46 M / 8.30 M |
 
 ## Sylheti and Chittagonian abroad: Social Connectedness Index
 
@@ -129,13 +129,69 @@ directions.
 | Canada | 46% Cantonese | 2021 Census: Toronto MT Mandarin 4.5%, Cantonese 4.3%; Vancouver home language 21% vs 18% |
 | Australia | 30% Cantonese | ABS 2021: Mandarin 685,274, Cantonese 295,281 |
 | New Zealand | 36% Cantonese | Stats NZ 2018: Northern Chinese 95,253, Yue 52,767 |
-| Malaysia | Hokkien 34.2, Hakka 22.1, Cantonese 19.8, Teochew 12.4, Hainanese 4.7% | DOSM 1991 census (last with sub-groups) |
 | Thailand | Teochew 56, Hakka 16, Hainanese 12, Hokkien 7, Cantonese 7% | Commonly cited; primary source not traced (low confidence) |
+
+## Malaysia by state
+
+Source: Department of Statistics Malaysia, *Population of Chinese dialect groups, 2000*
+(unpublished), as tabulated in Voon (2024), "The Hakkas of Malaysia to 1970", *Malaysian Journal
+of Chinese Studies* 13(1): 37-59, Table 2. Its national totals (Hokkien 2.02 M, Hakka 1.09 M,
+Cantonese 1.07 M, Teochew 0.50 M, Foochow 0.25 M, Hainanese 0.14 M, Kwongsai 0.05 M) match the
+counts in Ember, Ember & Skoggard (2004), *Encyclopedia of Diasporas*, p. 698. Voon notes a 5.7%
+gap between this unpublished tabulation and the published Chinese total. The remainder (Henghua,
+Hockchia, others) stays unspecified. Labuan and Putrajaya are not in the table and take the
+national shares. These rows replace the national 1970 shares used earlier in this branch.
+
+| State | Hakka | Hokkien | Cantonese | Teochew | Hainanese | Foochow | Kwongsai |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Selangor | 17.6 | 43.5 | 24.9 | 5.0 | 2.3 | 0.8 | 0.4 |
+| Johor | 16.9 | 50.3 | 11.8 | 11.0 | 3.4 | 1.4 | 1.0 |
+| Penang | 7.2 | 54.2 | 11.7 | 22.3 | 2.0 | 0.6 | 0.1 |
+| Kuala Lumpur | 18.5 | 34.7 | 33.7 | 4.1 | 2.8 | 0.9 | 0.4 |
+| Perak | 21.6 | 24.9 | 32.6 | 9.7 | 1.6 | 4.6 | 1.9 |
+| Kedah | 10.6 | 45.1 | 11.0 | 27.4 | 1.6 | 0.6 | 0.3 |
+| Malacca | 19.0 | 47.7 | 10.0 | 6.5 | 6.5 | 0.5 | 0.3 |
+| Sarawak | 31.5 | 13.5 | 5.7 | 7.4 | 1.5 | 34.8 | 0.1 |
+| Negeri Sembilan | 30.1 | 30.8 | 26.7 | 2.1 | 3.8 | 2.6 | 1.1 |
+| Pahang | 18.1 | 28.5 | 29.9 | 5.2 | 3.6 | 1.5 | 9.5 |
+| Sabah | 58.0 | 13.3 | 12.3 | 4.5 | 2.6 | 2.0 | 0.2 |
+| Kelantan | 8.0 | 67.0 | 12.5 | 2.2 | 3.5 | 0.3 | 0.5 |
+| Terengganu | 9.1 | 47.6 | 17.0 | 4.2 | 13.0 | 0.6 | 0.6 |
+| Perlis | 21.0 | 48.0 | 9.5 | 14.7 | 2.3 | 0.3 | 1.7 |
+
+## Indonesia by province
+
+No census or survey gives dialect shares for Chinese Indonesians, and most on Java speak no
+Chinese variety. Sources only say which group dominates where (Wikipedia "Chinese Indonesians",
+"Pontianak Teochew", "Singkawang Hakka", "Chinese in the Bangka Belitung Islands", "Medan
+Hokkien"). The rule used: a group called the majority or dominant in an area gets 0.55, the least
+a majority claim supports, and the rest stays unspecified. Low confidence throughout.
+
+| Area | Group | Claim |
+|---|---|---|
+| Singkawang, Bengkayang, Sambas, Mempawah | Hakka | northern West Kalimantan is Hakka-majority |
+| Pontianak city, Kubu Raya, Ketapang, Kayong Utara | Teochew | central and southern West Kalimantan are Teochew-majority |
+| Bangka-Belitung | Hakka | dominated by Hakka (tin-mining migration) |
+| Aceh | Hakka | Hakka majority |
+| North Sumatra, Riau, Jambi, West Sumatra | Hokkien | predominantly Hokkien (Medan, Riau Hokkien; Padang) |
+| Central Java, East Java | Hokkien | Hokkien the dominant group |
+
+Not split: Jakarta, West Java and Banten (mixed), the Riau Islands (one source says Teochew, another
+Hokkien), Pematangsiantar's Hainanese (would overlap the North Sumatra row) and eastern Indonesia.
+
+Placement is a separate problem. The Tier 4 model puts Chinese Indonesians in GREG's homeland
+polygon, while the 2010 census puts 22.3% in Jakarta and 51.8% on Java, with 8.15% of West
+Kalimantan, 8.14% of Bangka-Belitung and 7.66% of the Riau Islands Chinese. A `relocate` attempt was
+tested on synthetic units and dropped: relocate only takes people from outside the listed places,
+so a surplus inside West Kalimantan or Bangka (likely GREG polygons) would stay. The fix needs
+province-level targets (an IPUMS-I 2010 adapter) or a relocate mode that drains places above their
+share.
 
 ## Left for later
 
-- Han, unspecified in Indonesia (3.46 M), Myanmar (1.67 M), South Africa (300k), the Philippines (88k).
-- Malaysian regional patterns (Penang Hokkien, Klang Valley and Ipoh Cantonese, Sabah Hakka, Sibu Foochow).
+- Where Chinese Indonesians are placed (see above).
+- Han, unspecified in Myanmar (1.67 M), South Africa (300k), the Philippines (88k).
+- Within-state patterns in Malaysia (Sibu and Sarikei Foochow inside Sarawak, Miri and Sandakan Cantonese).
 - Noakhailla, if a leaf is wanted (Brooklyn).
 - The UK's Chinese (556k unspecified) and Bangladeshis outside the Sylheti hubs.
 - A newer ACS language vintage when the Census API is reachable (PUMS LANP codes 1970/2000/2030/2050).

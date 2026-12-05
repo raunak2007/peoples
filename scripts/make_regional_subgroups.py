@@ -1,6 +1,7 @@
 """Regional sub-groups at home and abroad (D-051): Sylheti and Chittagonian in Bangladesh, Assam's
 Barak Valley and the North American diaspora; Cantonese and Foochow among Chinese Americans; Han
-dialect groups in Canada, Australia, New Zealand, Malaysia and Thailand.
+dialect groups in Canada, Australia, New Zealand, Malaysia (by state), Indonesia (by province) and
+Thailand.
 
 Writes
   taxonomy/overlays/convert_regional_subgroups.csv   (convert overlay rows)
@@ -119,6 +120,72 @@ NAMED = ("Cantonese", "Mandarin", "Wu", "Hakka", "Fuchow", "Kan, Hsiang")
 
 FIELDS = ["iso3", "place_type", "place_name", "lon", "lat", "radius_km", "from_group", "to_mix", "share_of_from",
           "source", "url", "year", "confidence", "note"]
+
+
+# Malaysia: Chinese dialect groups by state, 2000 (Department of Statistics, unpublished, as tabulated
+# in Voon 2024, Table 2; % of each state's Chinese). Columns: Hakka, Hokkien, Cantonese, Teochew,
+# Hainanese, Foochow, Kwongsai. National totals (10,000s) match Ember, Ember & Skoggard (2004): Hokkien
+# 2,020,914, Hakka 1,092,835, Cantonese 1,068,008. The remainder (Henghua, Hockchia, others) stays
+# Han, unspecified. Labuan and Putrajaya are not in the table and take the national shares.
+MYS_COLS = ("eas.han.hakka", "eas.han.hokkien", "eas.han.cantonese", "eas.han.teochew", "eas.han.hainanese",
+            "eas.han.foochow", "eas.han.kwongsai")
+MYS_2000 = {"Selangor": (17.6, 43.5, 24.9, 5.0, 2.3, 0.8, 0.4), "Johor": (16.9, 50.3, 11.8, 11.0, 3.4, 1.4, 1.0),
+            "Penang": (7.2, 54.2, 11.7, 22.3, 2.0, 0.6, 0.1), "Kuala Lumpur": (18.5, 34.7, 33.7, 4.1, 2.8, 0.9, 0.4),
+            "Perak": (21.6, 24.9, 32.6, 9.7, 1.6, 4.6, 1.9), "Kedah": (10.6, 45.1, 11.0, 27.4, 1.6, 0.6, 0.3),
+            "Malacca": (19.0, 47.7, 10.0, 6.5, 6.5, 0.5, 0.3), "Sarawak": (31.5, 13.5, 5.7, 7.4, 1.5, 34.8, 0.1),
+            "Negeri Sembilan": (30.1, 30.8, 26.7, 2.1, 3.8, 2.6, 1.1), "Pahang": (18.1, 28.5, 29.9, 5.2, 3.6, 1.5, 9.5),
+            "Sabah": (58.0, 13.3, 12.3, 4.5, 2.6, 2.0, 0.2), "Kelantan": (8.0, 67.0, 12.5, 2.2, 3.5, 0.3, 0.5),
+            "Terengganu": (9.1, 47.6, 17.0, 4.2, 13.0, 0.6, 0.6), "Perlis": (21.0, 48.0, 9.5, 14.7, 2.3, 0.3, 1.7)}
+MYS_TOTAL = (109.3, 202.1, 106.8, 49.7, 14.1, 25.2, 5.2)        # 10,000s, all states
+MYS_ALL = 536.6                                                  # Ember et al. total, 5,365,875
+MYS_CITE = ("Department of Statistics Malaysia, Population of Chinese dialect groups 2000 (unpublished), as tabulated "
+            "in Voon, P.K. (2024) 'The Hakkas of Malaysia to 1970', Malaysian Journal of Chinese Studies 13(1): 37-59, "
+            "Table 2 (seven dialect groups by state, % of the state's Chinese); national totals as in Ember, Ember & "
+            "Skoggard (2004) Encyclopedia of Diasporas p. 698. Other groups (Henghua, Hockchia, others) stay unspecified")
+MYS_URL = "https://doi.org/10.6993/MJCS.202406_13(1).0003"
+
+
+def malaysia_rows() -> list[dict]:
+    out = []
+    for st, pct in MYS_2000.items():
+        out.append(dict(iso3="MYS", place_type="admin1", place_name=st, from_group="eas.han.unspecified",
+                        to_mix="|".join(f"{g}:{v}" for g, v in zip(MYS_COLS, pct) if v > 0),
+                        share_of_from=f"{sum(pct) / 100:.3f}", source=MYS_CITE, url=MYS_URL, year="2000",
+                        confidence="medium", note=f"{TAG}: {st}"))
+    out.append(dict(iso3="MYS", place_type="*", place_name="*", from_group="eas.han.unspecified",
+                    to_mix="|".join(f"{g}:{v}" for g, v in zip(MYS_COLS, MYS_TOTAL)),
+                    share_of_from=f"{sum(MYS_TOTAL) / MYS_ALL:.3f}", source=MYS_CITE, url=MYS_URL, year="2000",
+                    confidence="medium", note=f"{TAG}: Labuan and Putrajaya (national shares)"))
+    return out
+
+
+# Indonesia. Dialects: no census or survey gives shares, only which group dominates where (Wikipedia 'Chinese
+# Indonesians', 'Pontianak Teochew', 'Singkawang Hakka', 'Chinese in the Bangka Belitung Islands', 'Medan
+# Hokkien'). Rule: a group called the majority or dominant in an area gets 0.55, the least a majority claim
+# supports; the rest stays Han, unspecified. Not split: Jakarta, West Java and Banten (mixed; most speak
+# no Chinese variety), Riau Islands (sources disagree: Teochew vs Hokkien), eastern Indonesia (mixed).
+IDN_DIALECT = [  # place_type, place_name, group, claim
+    ("admin2", "Kota Singkawang|Bengkayang|Sambas|Mempawah", "eas.han.hakka",
+     "northern West Kalimantan (Singkawang, Pemangkat, Mempawah): Hakka majority"),
+    ("admin2", "Kota Pontianak|Kubu Raya|Ketapang|Kayong Utara", "eas.han.teochew",
+     "central and southern West Kalimantan (Pontianak, Ketapang, Kendawangan): Teochew majority"),
+    ("admin1", "Bangka-Belitung Islands", "eas.han.hakka", "Bangka-Belitung: Hakka majority (tin-mining migration)"),
+    ("admin1", "Aceh", "eas.han.hakka", "Aceh: Hakka majority"),
+    ("admin1", "North Sumatra|Riau|Jambi|West Sumatra", "eas.han.hokkien",
+     "north-east and west Sumatra: predominantly Hokkien (Medan Hokkien, Riau Hokkien; Padang)"),
+    ("admin1", "Central Java|East Java", "eas.han.hokkien", "Central and East Java: Hokkien the dominant group"),
+]
+IDN_DIALECT_URL = "https://en.wikipedia.org/wiki/Chinese_Indonesians"
+
+
+def indonesia_convert_rows() -> list[dict]:
+    return [dict(iso3="IDN", place_type=pt, place_name=pn, from_group="eas.han.unspecified", to_mix=f"{g}:1",
+                 share_of_from="0.55",
+                 source="Dominant dialect group by area (Wikipedia 'Chinese Indonesians', 'Pontianak Teochew', "
+                        "'Singkawang Hakka', 'Chinese in the Bangka Belitung Islands', 'Medan Hokkien'); no census "
+                        "or survey gives shares, so a majority claim is given 0.55, the least it supports",
+                 url=IDN_DIALECT_URL, year="2024", confidence="low", note=f"{TAG}: {claim}")
+            for pt, pn, g, claim in IDN_DIALECT]
 
 
 def logit(p): return math.log(p / (1 - p))
@@ -326,16 +393,6 @@ def main():
                     "Communities language data; fyi.org.nz release of Stats NZ table)",
              url="https://www.ethniccommunities.govt.nz/resources/our-languages-o-tatou-reo/languages-in-nz/",
              year="2018", confidence="medium", note=f"{TAG}: Yue / (Yue + Northern Chinese)"),
-        dict(iso3="MYS", place_type="*", place_name="*", from_group="eas.han.unspecified",
-             to_mix="eas.han.hokkien:34.2|eas.han.hakka:22.1|eas.han.cantonese:19.8|eas.han.teochew:12.4|eas.han.hainanese:4.7",
-             share_of_from="0.932",
-             source="DOSM, Population and Housing Census 1991 (the last census to publish Chinese sub-groups), as given "
-                    "in DOSM 1995 and cited in The Cambridge History of the Overseas Chinese ch. 13: Hokkien 34.2%, "
-                    "Hakka 22.1%, Cantonese 19.8%, Teochew 12.4%, Hainanese 4.7%, others 6.8% (left unspecified)",
-             url="https://www.cambridge.org/core/product/identifier/9781107477186%23CN-BP-13/type/BOOK_PART",
-             year="1991", confidence="medium",
-             note=f"{TAG}: national only; regional patterns (Penang Hokkien, Klang Valley/Ipoh Cantonese, Sabah Hakka, "
-                  "Sibu Foochow) left for later"),
         dict(iso3="THA", place_type="*", place_name="*", from_group="eas.han.unspecified",
              to_mix="eas.han.teochew:56|eas.han.hakka:16|eas.han.hainanese:12|eas.han.hokkien:7|eas.han.cantonese:7",
              share_of_from="0.98",
@@ -345,6 +402,7 @@ def main():
              url="https://www.refworld.org/reference/countryrep/mrgi/2018/en/64945", year="2018", confidence="low",
              note=f"{TAG}: shares unverified against a primary source; ranking is well attested"),
     ]
+    rows += malaysia_rows() + indonesia_convert_rows()
     check_names(rows, a.usa_adm2)
     for r in rows:
         for f in FIELDS:

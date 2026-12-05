@@ -629,9 +629,20 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
     language table; Foochow in Brooklyn, Manhattan and Queens from published estimates (about
     100,000, the low end). The remainder stays Han, unspecified (mostly Mandarin speakers from many
     provinces, which the ACS cannot place). Canada, Australia, New Zealand: national Cantonese
-    share from each census. Malaysia: 1991 census dialect shares. Thailand: commonly cited shares,
-    low confidence.
-- Not done: Indonesia, Myanmar, the Philippines and South Africa still show Han, unspecified;
-  Malaysian regional dialect patterns; Noakhailla (no leaf; the SCI shows strong Brooklyn-Noakhali
+    share from each census. Thailand: commonly cited shares, low confidence.
+  - Malaysia: seven dialect groups by state, 2000 (Department of Statistics, unpublished, as
+    tabulated in Voon 2024, Malaysian Journal of Chinese Studies 13(1), Table 2): Sabah 58% Hakka,
+    Sarawak 35% Foochow, Penang 54% Hokkien, Kuala Lumpur 34% Cantonese and so on.
+  - Indonesia: no source gives dialect shares, only which group dominates where. A group called
+    the majority or dominant gets 0.55 (the least a majority claim supports), the rest stays
+    unspecified: Hakka in northern West Kalimantan, Bangka-Belitung and Aceh; Teochew in central
+    and southern West Kalimantan; Hokkien in north-east and west Sumatra and in Central and East
+    Java. Low confidence.
+- Not done: where the Tier 4 model places Chinese Indonesians. It uses GREG's homeland polygon, and
+  the 2010 census puts 22.3% in Jakarta and 51.8% on Java. `relocate` cannot fix this if the
+  surplus sits inside a listed province (it only moves people from outside the listed places), so
+  it needs province-level targets (an IPUMS-I 2010 adapter, as sources/IDN/NOTES.md says) or a
+  relocate mode that drains places above their share. Also not done: Myanmar, the Philippines and
+  South Africa (Han, unspecified); Noakhailla (no leaf; the SCI shows strong Brooklyn-Noakhali
   ties); Italy's Bangladeshis (mostly not Sylheti). Needs a rebuild of BGD, IND, USA, CAN, AUS, NZL,
-  MYS, THA and every country whose "Bangladeshi" answers resolve through the BGD mix.
+  MYS, IDN, THA and every country whose "Bangladeshi" answers resolve through the BGD mix.
