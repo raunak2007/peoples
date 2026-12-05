@@ -22,9 +22,13 @@ Method, per place:
                      (national share of g among them),
 renormalised so the languages read keep their combined national share. Place shares are smoothed
 toward the national ones with a prior of PRIOR speakers (small counties stay close to the national
-mix). Groups the tables cannot tell apart from Pakistanis, Bangladeshis or Nepalis (Bengali, Urdu,
-Marathi) or do not list (Odia, Konkani, Sindhi; Bisaya, Cebuano and the other Filipino languages)
-keep their national shares. Malayalam and Kannada share one B16001 line and move together.
+mix). B16001 lumps Marathi with Nepali and other Indic languages, so Marathi is estimated as that
+line less the Nepali speakers implied by each place's Nepalese and Bhutanese population and the
+Sinhala speakers implied by its Sri Lankans (B02015); where Nepalese and Bhutanese are over half of
+the line (Columbus, Pittsburgh, Tarrant) the remainder is noise and Marathi keeps the national share. Groups the tables cannot tell apart from
+Pakistanis or Bangladeshis (Bengali, Urdu) or do not list (Odia, Konkani, Sindhi; Bisaya, Cebuano
+and the other Filipino languages) keep their national shares. Malayalam and Kannada share one
+B16001 line and move together.
 
 Writes
   taxonomy/overlays/convert_us_languages.csv
@@ -33,6 +37,7 @@ Writes
 Inputs (downloaded by hand; not committed):
   --b16001      acsdt5y2023-b16001.dat, https://www2.census.gov/programs-surveys/acs/summary_file/2023/
                 table-based-SF/data/5YRData/
+  --b02015      acsdt5y2023-b02015.dat (Asian groups; Nepalese, Bhutanese, Sri Lankan), same folder
   --tract-puma  2020_Census_Tract_to_2020_PUMA.txt, https://www2.census.gov/geo/docs/maps-data/data/rel2020/
   --gazetteer   2020_Gaz_counties_national.txt, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/
   --acs-county, --acs-state   2009-2013-acs-lang-tables-{county,state}.xls,
@@ -53,6 +58,11 @@ DIASPORA = ROOT / "taxonomy" / "diaspora_overrides.csv"
 TAG = "D-052"
 ACS13_URL = "https://www.census.gov/data/tables/2013/demo/2009-2013-lang-tables.html"
 ACS23_URL = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/"
+NEPALI_PER_PERSON = 1.0   # Nepali speakers per Nepalese or Bhutanese person: in Nepali-heavy places (Tarrant TX,
+                          # Baltimore County) the lumped line about equals that population, so some Nepali
+                          # speakers chose another race answer; that offsets the under-5s
+NEPALI_MAJORITY = 0.5     # where Nepalese + Bhutanese exceed this share of the line, Marathi is not read
+SINHALA_PER_PERSON = 0.5  # Sinhala speakers per Sri Lankan (about half the community is Tamil or English-speaking)
 PRIOR = 300           # speakers of national-mix pseudo-counts added to each place
 MIN_SPEAKERS = 1000   # rows only where the languages read have at least this many speakers
 
@@ -67,14 +77,18 @@ SETS = {
                               "speakers, the rest split by ACS 2020 language counts",
                 # B16001 line -> groups that move with it
                 read={"045": ("sas.gujarati",), "048": ("sas.hindi",), "054": ("sas.punjabi",),
-                      "066": ("dsa.telugu",), "069": ("dsa.tamil",), "072": ("dsa.malayali", "dsa.kannadiga")},
+                      "066": ("dsa.telugu",), "069": ("dsa.tamil",), "072": ("dsa.malayali", "dsa.kannadiga"),
+                      "MAR": ("sas.marathi",)},
                 who="Indian Americans",
                 cite="US Census Bureau, ACS 2019-2023 5-year, table B16001 Language Spoken at Home (PUMAs, summed "
                      "to counties with the 2020 Census tract-to-PUMA file): speakers of Gujarati, Hindi, Punjabi, "
-                     "Telugu, Tamil and Malayalam/Kannada/other Dravidian",
+                     "Telugu, Tamil, Malayalam/Kannada/other Dravidian, and Marathi estimated as Nepali/Marathi/"
+                     "other Indic less (Nepalese + Bhutanese) less 0.5 x Sri Lankan (table B02015), not read where "
+                     "Nepalese and Bhutanese are over half of that line",
                 url=ACS23_URL, year="2023",
                 caveat="Hindi also counts Indo-Fijians and some Indo-Caribbeans; Punjabi also counts some "
-                       "Pakistanis; Bengali, Urdu and Marathi (lumped with Nepali) keep national shares"),
+                       "Pakistanis; the Marathi estimate still holds Sindhi, Konkani and Odia; Bengali and Urdu keep "
+                       "national shares"),
     "PHL": dict(from_group="aun.filipino_unspecified",
                 national={"aun.tagalog": 0.9202, "aun.ilocano": 0.0489, "aun.bisaya": 0.0170, "aun.cebuano": 0.0090,
                           "aun.kapampangan": 0.0032, "aun.pangasinan": 0.0013, "aun.bikol": 0.0004},
@@ -145,7 +159,7 @@ def gazetteer(path: Path) -> dict[str, str]:
     return out
 
 
-def puma_counties(b16001: Path, tract_puma: Path, gaz: dict, lines: set) -> tuple[list, dict]:
+def puma_counties(b16001: Path, b02015: Path, tract_puma: Path, gaz: dict, lines: set) -> tuple[list, dict]:
     """B16001 PUMA rows summed into groups of counties: a group is the smallest set of counties whose
     PUMAs cover exactly them. Returns [(place names, {line: speakers})] and the national counts."""
     with tract_puma.open(encoding="utf-8-sig") as f:
@@ -164,10 +178,17 @@ def puma_counties(b16001: Path, tract_puma: Path, gaz: dict, lines: set) -> tupl
             parent[find(c)] = find(cs[0])
     groups: dict[str, dict] = {}
     nat = {}
+    lines = (set(lines) - {"MAR"}) | {"060", "B023", "B024", "B027"}
+    rows = {}
+    with b02015.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="|"):
+            if r["GEO_ID"][:9] in ("0100000US", "795P200US"):
+                rows[r["GEO_ID"]] = {f"B{n}": float(r[f"B02015_E{n}"] or 0) for n in ("023", "024", "027")}
     with b16001.open(encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="|"):
             g = r["GEO_ID"]
-            vals = {l: float(r[f"B16001_E{l}"] or 0) for l in lines}
+            vals = {l: float(r[f"B16001_E{l}"] or 0) for l in lines if not l.startswith("B")}
+            vals.update(rows.get(g, {}))
             if g.startswith("0100000US"):
                 nat = vals
             elif g.startswith("795P200US"):
@@ -178,12 +199,18 @@ def puma_counties(b16001: Path, tract_puma: Path, gaz: dict, lines: set) -> tupl
     members: dict[str, list] = {}
     for c in {c for cs in pc.values() for c in cs}:
         members.setdefault(find(c), []).append(c)
+    def marathi(d, place=True):
+        d = dict(d)
+        lump, nep = d.pop("060"), NEPALI_PER_PERSON * (d.pop("B023") + d.pop("B024"))
+        rest = max(0.0, lump - nep - SINHALA_PER_PERSON * d.pop("B027"))
+        d["MAR"] = None if place and lump and nep > NEPALI_MAJORITY * lump else rest
+        return d
     out = []
     for key, d in groups.items():
         names = sorted(gaz[c] for c in members[key] if c in gaz)
         if names:
-            out.append(("|".join(names), d))
-    return out, nat
+            out.append(("|".join(names), marathi(d)))
+    return out, marathi(nat, place=False)
 
 
 def merge_shared_names(places: list) -> list:
@@ -253,6 +280,7 @@ def build(key: str, spec: dict, places: list, national_speakers: dict) -> tuple[
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--b16001", type=Path, required=True)
+    ap.add_argument("--b02015", type=Path, required=True)
     ap.add_argument("--tract-puma", type=Path, required=True)
     ap.add_argument("--gazetteer", type=Path, required=True)
     ap.add_argument("--acs-county", type=Path, required=True)
@@ -263,7 +291,7 @@ def main():
 
     # Indian Americans: B16001 2019-2023, PUMAs summed to counties
     ind = SETS["IND"]
-    groups, nat23 = puma_counties(a.b16001, a.tract_puma, gazetteer(a.gazetteer), set(ind["read"]))
+    groups, nat23 = puma_counties(a.b16001, a.b02015, a.tract_puma, gazetteer(a.gazetteer), set(ind["read"]))
     places = {"IND": [(p, ", ".join(dict.fromkeys(p.split("|"))), d) for p, d in groups]}
     national = {"IND": nat23}
     # Filipino Americans: 2009-2013 tables
