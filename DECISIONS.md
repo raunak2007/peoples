@@ -687,3 +687,29 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   summed into one row (Hamilton, Langley, North Vancouver). 4,940 of 5,161 CSDs match (183 k
   people unmatched, rest-of-Canada rows).
 - Confidence: medium for the language splits, low for the SCI-based ones. Needs a CAN rebuild.
+
+## D-058 United Kingdom: the same splits by local authority (Dec 2026)
+
+- In England and Wales, "Indian or British Indian" and "Pakistani or British Pakistani" took one
+  national mix everywhere, and "Nigerian", "Ghanaian" and "Ethiopian" took the whole origin
+  country's mix (Hausa and Fulani included). The GBR overrides now keep these five as their
+  unspecified leaves, and convert rows (taxonomy/overlays/convert_gbr_diaspora.csv,
+  scripts/make_gbr_diaspora_splits.py; docs/reports/gbr_diaspora_2026_12.md) split them by
+  upper-tier local authority (admin2, geoBoundaries GBR ADM2; North and West Northamptonshire are
+  one there) with the Census 2021 bulk tables TS024, TS012 and TS022 and the SCI:
+  - Indian: as D-057 with main language. Netted nationally: Gujarati 36 %, Punjabi 34 %, Malayali
+    9 %, Hindi 8 % (Tamil drops from 9 % to 2 % once Sri Lanka-born speakers are taken out).
+    Harrow 88 % and Leicester 75 % Gujarati, Sandwell and Wolverhampton about 90 % Punjabi.
+  - Pakistani: D-055 by SCI, then a tilt by "Pakistani Pahari (with Mirpuri and Potwari)" main
+    language per Pakistan-born person. Ties alone give 19 % Pahari-Pothwari because Pakistan's
+    census counts Pothwari around Jhelum and Rawalpindi as Punjabi, so the Azad Kashmir weight is
+    scaled (x 16.5) until England and Wales is 60 %, Ballard's figure in the row this replaces
+    (JUDGEMENT). Birmingham 94 %, Bradford 88 %, Luton 77 %, east London 24 %.
+  - Nigerian, Ghanaian, Ethiopian: D-054 by SCI (Yoruba 45 %, Igbo 26 %; Asante 24 %; Oromo 27 %,
+    Amhara 26 %, Tigrayan 18 %). The UK's SCI areas merge Greater London and the metropolitan
+    counties, so these vary little between neighbouring authorities.
+  - Mexican: D-053; 7.6 % Indigenous.
+- Scotland and Northern Ireland get the rest-of-UK rows. Filipinos keep the Philippines' own mix
+  (no province workbook in reach; the census has only Tagalog). Bangladeshis keep the GBR <- BGD
+  row (90 % Sylheti, Gardner 1995), not modelled here.
+- Confidence: medium for Indian, low for the rest. Needs a GBR rebuild.
