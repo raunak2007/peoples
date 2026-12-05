@@ -1,4 +1,4 @@
-# France: immigrants' origin regions by département (D-059)
+# France: immigrants' origin regions by département (D-059, Morocco D-060)
 
 Generated from `taxonomy/overlays/convert_fra_diaspora.csv` (scripts/make_fra_diaspora_splits.py). Six largest départements per origin, then the rest of France.
 
@@ -109,3 +109,15 @@ Generated from `taxonomy/overlays/convert_fra_diaspora.csv` (scripts/make_fra_di
 | Hauts-de-Seine | Hindi 21%, Tamil 14%, Bengali 9%, Telugu 9%, Malayali 8% |
 | Val-de-Marne | Tamil 19%, Hindi 18%, Telugu 12%, Malayali 9%, Bengali 7% |
 | Rest of France | Hindi 23%, Tamil 10%, Bengali 8%, Telugu 6%, Marathi 6% |
+
+## mena.moroccan_unspecified
+
+| Département | Largest groups |
+|---|---|
+| Seine-Saint-Denis | Moroccan Arab 72%, Shilha 16%, Riffian 6%, Central Atlas Amazigh 5%, Sahrawi 1% |
+| Hauts-de-Seine | Moroccan Arab 73%, Shilha 18%, Central Atlas Amazigh 4%, Riffian 3%, Sahrawi 1% |
+| Hérault | Moroccan Arab 67%, Central Atlas Amazigh 14%, Shilha 11%, Riffian 8% |
+| Paris | Moroccan Arab 75%, Shilha 15%, Central Atlas Amazigh 5%, Riffian 4%, Sahrawi 1% |
+| Nord | Moroccan Arab 68%, Shilha 16%, Riffian 8%, Central Atlas Amazigh 7%, Sahrawi 1% |
+| Yvelines | Moroccan Arab 69%, Shilha 19%, Central Atlas Amazigh 5%, Riffian 4%, Sahrawi 3% |
+| Rest of France | Moroccan Arab 66%, Central Atlas Amazigh 18%, Shilha 13%, Riffian 2%, Sahrawi 1% |

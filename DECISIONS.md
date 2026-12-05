@@ -729,6 +729,35 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   Pakistanis 56 % Punjabi, Malians 11 % Soninke (was 8 %). Population x SCI weighting understates
   concentrated chains (Tamil refugees, Soninke from Kayes); there is no cited target to calibrate
   against, so these are left uncalibrated and probably too low.
-- Not done: Algeria and Morocco (Tizi Ouzou is tied 7-10 times more strongly to Paris than other
-  wilayas, so Kabyles would gain most, but no wilaya language table was in reach), Mauritania (no
-  placeholder leaf), Congo and DR Congo (no Afrobarometer). Confidence low. Needs an FRA rebuild.
+- Not done: Algeria (Tizi Ouzou is tied 7-10 times more strongly to Paris than other wilayas, so
+  Kabyles would gain most, but no wilaya language table was in reach), Mauritania (no placeholder
+  leaf), Congo and DR Congo (no Afrobarometer). Morocco was added by D-060. Confidence low. Needs an
+  FRA rebuild.
+
+## D-060 Belgium and Sweden: immigrants' origin regions; Morocco by province (Dec 2026)
+
+- Same method as D-059, with the origin models moved to scripts/diaspora_origin_models.py (France's
+  rows are unchanged). scripts/make_bel_swe_diaspora_splits.py keeps the origins below as
+  placeholders in the BEL and SWE overrides and crosswalks, and writes
+  taxonomy/overlays/convert_bel_diaspora.csv and convert_swe_diaspora.csv.
+- Belgium (Morocco, Cameroon, Côte d'Ivoire, Ghana, Guinea, Nigeria, Senegal, India, Lebanon,
+  Pakistan), by province: the five Flemish provinces, Brussels, Walloon Brabant, and the other four
+  Walloon provinces as one area (SCI averaged), because birth nationality (National Register,
+  1 Jan 2026) is published for those areas only: Provincies in Cijfers for Flanders, IBSA table
+  1.3.2.4 for Brussels, Walloon Brabant and Wallonia.
+- Sweden (the same ten plus Mali, Ethiopia, Sri Lanka), by kommun: SCB FolkmRegFlandKCKM 2025,
+  population by country of birth.
+- Morocco is new (and added to France): HCP RGPH 2014 local languages by province (Tarifit ->
+  mena.riffian, Tachelhit -> mena.shilha, Tamazight -> mena.central_atlas_amazigh, Hassania ->
+  mena.sahrawi, the rest mena.moroccan_arab), folded into the 54 GADM 3.6 provinces the SCI uses
+  (provinces created since then go to the one they were cut from).
+- Results: Moroccans in Belgium 21 % Riffian (was 3 %; Antwerp 31 %, Brussels 23 %), in France 6 %,
+  in Sweden 5 %. Belgian Indians 12 % Malayali; Swedish Indians 14 % Malayali and 16 % Hindi (was
+  28 %). The Belgian Moroccan figure is probably still too low: Riffians are usually described as the
+  majority of Moroccans in Belgium, but I found no figure to calibrate against.
+- Known distortions: Swedish Ethiopians come out 19 % Somali (was 6 %), probably inflated because
+  Somalia-born Swedes are tied to Ethiopia's Somali Region too. Lebanon-born Swedes include many
+  Palestinians, whom the Lebanese confession mix does not cover. Antwerp's Gujarati diamond trade
+  community does not show up through population-weighted ties.
+- Not done: Turkey, DR Congo, Syria, Iraq, Iran, Afghanistan, Somalia, Eritrea (no regional ethnic
+  data in the repo or reachable without an account). Confidence low. Needs BEL, SWE and FRA rebuilds.

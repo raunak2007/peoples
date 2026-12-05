@@ -27,7 +27,8 @@ Source: INSEE Recensement de la population 2022 (rolling census 2020-2024), géo
 - Second generation invisible in the census (no parents' birthplace in census outputs); the
   second-generation overlay adds them by origin (taxonomy/overlays/second_generation.csv).
 - D-059: Senegal, Mali, Côte d'Ivoire, Cameroon, Guinea, Pakistan, Lebanon, Sri Lanka and India are placeholders
-  in the crosswalk (FRA overrides), split by département in taxonomy/overlays/convert_fra_diaspora.csv.
+  in the crosswalk (FRA overrides), split by département in taxonomy/overlays/convert_fra_diaspora.csv;
+  D-060 adds Morocco (RGPH 2014 languages by province).
 
 ## Crosswalk
 
