@@ -623,6 +623,14 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   Maya (by linguistic community), Xinka and Garifuna of the municipios its Guatemalan-born are
   tied to (INE Censo 2018 by municipio), divided by Guatemalan origin (B03001). Guatemalan-born only,
   so a lower bound: 498 k, 44 % of the Guatemalan-born, 27.5 % of Guatemalan origin.
+- Lebanese ancestry answers (mena.lebanese.unspecified): in each county the Lebanon-born share
+  (B05006 over B04006 Lebanese ancestry, 52 counties) takes the confessions of the cazas it is tied
+  to, weighted by the 2022 voter roll by caza and confession (voters register by family origin).
+  Wayne County, MI: 48 % Lebanon-born, 60 % of them Shia (Dearborn). The rest, mostly descendants
+  of earlier and largely Christian waves, keeps the Lebanon mix. Lebanon-born counts include
+  Lebanese Armenians who answer "Armenian", so Los Angeles's share (0.76) runs high.
+- Not done: Senegalese and Liberian Americans. Afrobarometer by region with the SCI gave every
+  county nearly the home-country mix (ties run mostly through Dakar and Monrovia), so no rows.
 - Confidence low. Facebook use is lower in northern Nigeria, rural Ethiopia and the Guatemalan
   highlands; the population weighting cannot correct that. The SCI signal separates counties
   clearly for Ethiopia (Hennepin: Oromo and Somali) and Guatemala (Alameda: Mam), only weakly for

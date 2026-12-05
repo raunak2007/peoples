@@ -245,6 +245,31 @@ def guatemala(path: Path, leaf: set) -> tuple[dict, dict]:
     return mix, pop
 
 
+LBN_SCI = {"LBN.1.1_1": "Akkar", "LBN.2.1_1": "Baalbek", "LBN.2.2_1": "Hermel", "LBN.3.1_1": "Beirut",
+           "LBN.4.1_1": "Rashaya", "LBN.4.2_1": "West Bekaa", "LBN.4.3_1": "Zahle", "LBN.5.1_1": "Aley",
+           "LBN.5.2_1": "Baabda", "LBN.5.4_1": "Chouf", "LBN.5.5_1": "Matn", "LBN.5.7_1": "Jbeil",
+           "LBN.5.8_1": "Kesrouan", "LBN.6.1_1": "Bint Jbeil", "LBN.6.2_1": "Hasbaya", "LBN.6.3_1": "Marjayoun",
+           "LBN.6.4_1": "Nabatieh", "LBN.7.1_1": "Batroun", "LBN.7.2_1": "Bsharri", "LBN.7.3_1": "Koura",
+           "LBN.7.4_1": "Minieh-Danniyeh", "LBN.7.5_1": "Tripoli", "LBN.7.6_1": "Zgharta", "LBN.8.1_1": "Jezzine",
+           "LBN.8.3_1": "Saida (incl. Zahrani villages)", "LBN.8.4_1": "Tyre (Sour)"}   # SCI GADM-2 id -> caza
+LBN_CONF = {"Sunni": "mena.lebanese.sunni", "Shia": "mena.lebanese.shia", "Alawite": "mena.lebanese.alawite",
+            "Maronite": "mena.lebanese.maronite", "Greek Orthodox": "mena.lebanese.greek_orthodox",
+            "Greek Catholic": "mena.lebanese.greek_catholic", "Druze": "mena.druze"}
+LBN_SKIP = {"TOTAL", "Israelite (Jewish)", "Mixed", "Non-religious"}   # other Christian confessions -> other_christian
+
+
+def lebanon(path: Path) -> tuple[dict, dict]:
+    mix, pop = collections.defaultdict(collections.Counter), collections.Counter()
+    with path.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            if r["confession"] == "TOTAL":
+                pop[r["caza"]] = float(r["voters"])
+            if r["confession"] in LBN_SKIP:
+                continue
+            mix[r["caza"]][LBN_CONF.get(r["confession"], "mena.lebanese.other_christian")] += float(r["voters"])
+    return {k: dict(v) for k, v in mix.items()}, dict(pop)
+
+
 def match_gtm(props: list[dict], keys) -> dict:
     """GADM GTM GID_2 -> (department, municipio) of the INE tables, by normalised names. GADM splits
     Guatemala City into zonas; municipios created after GADM's boundaries (Sipacate, Petatan, ...) stay
@@ -368,6 +393,8 @@ def main():
     for a in ("sci", "gadm-usa", "gadm-gtm", "gazetteer", "b05006", "b03001", "gha"):
         ap.add_argument(f"--{a}", type=Path, required=True)
     ap.add_argument("--afb", type=Path, nargs="+", required=True)
+    ap.add_argument("--sci-lb", type=Path, required=True, help="SCI rows for Lebanon (another shard)")
+    ap.add_argument("--b04006", type=Path, required=True, help="ACS 2019-2023 acsdt5y2023-b04006.dat (ancestry)")
     ap.add_argument("--usa-adm2", type=Path)
     ap.add_argument("--fetch-ghana", action="store_true", help="download the Ghana regions CSV to --gha first")
     ap.add_argument("--write", action="store_true")
@@ -379,7 +406,7 @@ def main():
     u2f = match_usa(gadm(a.gadm_usa), gaz)
     born = born_by_county(a.b05006, [s["born"] for s in COUNTRIES.values()])
     region_names = {}
-    for iso in COUNTRIES:
+    for iso in ("NGA", "GHA", "ETH"):
         with (DATA / f"gadm41_{iso}_1_names.tsv").open() as f:
             region_names[iso] = dict(csv.reader(f, delimiter="\t"))
     out, nat = [], {}
@@ -474,6 +501,36 @@ def main():
     if empty:
         print("empty mixes:", empty[:10])
         out = [r_ for r_ in out if r_["to_mix"]]
+    # Lebanon: the Lebanon-born share of each county's Lebanese-ancestry answers (no confession stated)
+    # takes the confessions of the cazas it is tied to; voters register by family origin, so the caza
+    # rolls are origin weights. The rest (earlier, mostly Christian waves) keeps the Lebanon mix.
+    mix, pop = lebanon(DATA / "lbn_cazas_voters_2022.csv")
+    if set(LBN_SCI.values()) != set(mix):
+        raise SystemExit(f"LBN cazas not matched: {set(LBN_SCI.values()) ^ set(mix)}")
+    sci = sci_regions(a.sci_lb, "LB", u2f, lambda x: LBN_SCI.get(x))
+    L = county_mixes(sci, mix, pop)
+    lb_born = born_by_county(a.b05006, ["B05006_E087"])["B05006_E087"].reindex(L.index).fillna(0)
+    anc = born_by_county(a.b04006, ["B04006_E010"])["B04006_E010"].reindex(L.index).fillna(0)
+    cite = ("Origins: Meta Social Connectedness Index (GADM-2 cazas) x registered voters by caza and confession, 2022 roll "
+            "(Ministry of Interior, as counted from L'Orient Today's republication; voters register by family origin). "
+            "Share: ACS 2019-2023 B05006 born in Lebanon over B04006 Lebanese ancestry (first generation only, a lower bound)")
+    fmt = lambda m: "|".join(f"{g}:{v / m[m >= 0.005].sum():.4f}" for g, v in m[m >= 0.005].sort_values(ascending=False).items())
+    big = [f for f in L.index if lb_born[f] >= MIN_BORN and anc[f] >= 1000 and f in gaz]
+    for f in sorted(big, key=lambda f: -lb_born[f]):
+        st, name = gaz[f]
+        out.append(dict(iso3="USA", place_type="admin2", place_name=f"{st}/{strip_suffix(name)}", from_group="mena.lebanese.unspecified",
+                        to_mix=fmt(L.loc[f]), share_of_from=f"{min(lb_born[f] / anc[f], 0.9):.4f}", source=cite, url=SCI_URL,
+                        year="2022", confidence="low",
+                        note=f"{TAG}: {name}, {st}; {lb_born[f]:,.0f} born in Lebanon, {anc[f]:,.0f} Lebanese ancestry"))
+    rb, ra = lb_born.drop(index=big), anc.drop(index=big)
+    out.append(dict(iso3="USA", place_type="*", place_name="*", from_group="mena.lebanese.unspecified",
+                    to_mix=fmt(L.drop(index=big).mul(rb, axis=0).sum()), share_of_from=f"{min(rb.sum() / ra.sum(), 0.9):.4f}",
+                    source=cite, url=SCI_URL, year="2022", confidence="low",
+                    note=f"{TAG}: counties with fewer than {MIN_BORN} born in Lebanon (born-weighted mix)"))
+    lbn = L.mul(lb_born, axis=0).sum()
+    print(f"LBN {len(big)} county rows; Lebanon-born {lb_born.sum():,.0f} of Lebanese ancestry {anc.sum():,.0f}")
+    print("LBN national (born):", ", ".join(f"{g.split('.')[-1]} {v:.3f}" for g, v in (lbn / lbn.sum()).sort_values(ascending=False).head(7).items()))
+
     bad = {g.split(":")[0] for r_ in out for g in r_["to_mix"].split("|")} - leaf
     if bad:
         raise SystemExit(f"not leaves: {bad}")

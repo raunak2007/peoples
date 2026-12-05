@@ -133,3 +133,31 @@ Generated from `taxonomy/overlays/convert_us_diaspora_origins.csv` (scripts/make
 | Massachusetts: Essex | 21.8% | Mam 46%, K'iche' 15%, Xinka 12%, Kaqchikel 10%, Q'eqchi' 8% |
 | Florida: Orange | 28.3% | Mam 35%, Q'eqchi' 22%, K'iche' 14%, Kaqchikel 6%, Q'anjob'al 4% |
 | Rest of US | 25.9% | K'iche' 22%, Mam 21%, Q'eqchi' 18%, Kaqchikel 8%, Q'anjob'al 5% |
+
+## Lebanon
+
+52 county rows plus a rest-of-country row. The share is the Lebanon-born part of Lebanese ancestry; the mix applies to that part.
+
+| County | Lebanon-born share | Confessions |
+|---|---|---|
+| Michigan: Wayne | 48% | Shia 60%, Sunni 16%, Maronite 10%, Greek Catholic 4%, Druze 3% |
+| California: Los Angeles | 76% | Sunni 26%, Maronite 24%, Shia 23%, Other Christian 9%, Greek Orthodox 8% |
+| California: Orange | 47% | Sunni 30%, Shia 22%, Maronite 22%, Greek Orthodox 8%, Other Christian 7% |
+| Texas: Harris | 38% | Sunni 32%, Maronite 23%, Shia 20%, Greek Orthodox 9%, Other Christian 6% |
+| Massachusetts: Middlesex | 43% | Maronite 31%, Sunni 25%, Shia 16%, Greek Orthodox 15%, Other Christian 6% |
+| New York: Kings | 36% | Sunni 28%, Shia 26%, Maronite 21%, Other Christian 8%, Greek Orthodox 8% |
+| Illinois: Cook | 30% | Sunni 28%, Shia 24%, Maronite 22%, Greek Orthodox 8%, Other Christian 7% |
+| Virginia: Fairfax | 39% | Sunni 26%, Maronite 25%, Shia 22%, Greek Orthodox 8%, Other Christian 7% |
+| Michigan: Oakland | 24% | Shia 31%, Sunni 26%, Maronite 21%, Greek Orthodox 7%, Other Christian 6% |
+| California: San Diego | 27% | Sunni 29%, Maronite 25%, Shia 20%, Greek Orthodox 8%, Other Christian 8% |
+| California: Riverside | 42% | Sunni 28%, Maronite 23%, Shia 23%, Greek Orthodox 8%, Druze 6% |
+| Michigan: Macomb | 26% | Shia 37%, Maronite 24%, Sunni 19%, Greek Orthodox 7%, Other Christian 6% |
+| California: San Bernardino | 51% | Sunni 28%, Maronite 26%, Shia 22%, Greek Orthodox 8%, Other Christian 6% |
+| California: Santa Clara | 44% | Sunni 32%, Maronite 24%, Shia 20%, Greek Orthodox 9%, Other Christian 7% |
+| Arizona: Maricopa | 18% | Sunni 26%, Shia 26%, Maronite 24%, Greek Orthodox 7%, Other Christian 7% |
+| Massachusetts: Norfolk | 24% | Maronite 40%, Sunni 19%, Greek Orthodox 16%, Shia 14%, Other Christian 5% |
+| Massachusetts: Essex | 30% | Maronite 36%, Sunni 23%, Shia 16%, Greek Orthodox 11%, Other Christian 7% |
+| Ohio: Cuyahoga | 20% | Maronite 34%, Sunni 22%, Shia 18%, Greek Orthodox 9%, Other Christian 6% |
+| Florida: Miami-Dade | 15% | Sunni 27%, Maronite 26%, Shia 20%, Greek Orthodox 9%, Other Christian 7% |
+| Florida: Palm Beach | 30% | Sunni 27%, Shia 25%, Maronite 24%, Greek Orthodox 8%, Other Christian 7% |
+| Rest of US | 13% | Sunni 27%, Maronite 25%, Shia 22%, Greek Orthodox 9%, Other Christian 7% |

@@ -9,3 +9,9 @@ Inputs for scripts/make_us_diaspora_origins.py (D-054).
   `total:maya` is the base of the `lang:` rows.
 - gadm41_*_1_names.tsv: GADM 4.1 first-level ids and names (spaces removed), used to read the SCI
   region ids.
+- lbn_cazas_voters_2022.csv: registered voters by caza and confession of the civil register, 2022
+  final voter lists (3,967,507), counted from L'Orient Today's republication of the Ministry of
+  Interior roll ("Registered Voters by District", R. Salame, May 2022,
+  https://today.lorientlejour.com/article/1297803/data-and-statistics.html). Caza totals match the
+  Directorate General of Civil Status (https://www.dgcs.gov.lb/arabic/statistics-map?y=2022).
+  Voters register by family origin, not residence.
