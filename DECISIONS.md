@@ -604,3 +604,34 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   origin mix, spread over provinces by iterative fitting to provincial newcomer totals, and placed
   where the groups already live (70 %) or by urban population (30 %); the same number is taken from
   the other groups of each unit. Generic: any country can get rows.
+
+## D-051 Regional sub-groups at home and abroad: Sylheti, Chittagonian, Cantonese, Foochow (proposed, Dec 2026)
+
+- Report: Sylheti and Chittagonian people did not appear in their own homelands (Bangladesh showed
+  700 Sylheti and 200 Chittagonians against 171 M Bengali), nor among North American Bangladeshis
+  (USA 448k Bengali, no Sylheti); Chinese Americans were 4.77 M "Han, unspecified" with only
+  237k Cantonese and no Foochow.
+- Cause: BGD's `national_targets.csv` has no regional Bengali groups, and nothing split them by
+  place afterwards; "Bangladeshi" abroad resolves to that national mix; "Chinese" answers in the
+  US, Canada, Australia and New Zealand stay `eas.han.unspecified` (no origin rule).
+- Fix, data only (`taxonomy/overlays/convert_regional_subgroups.csv`, written by
+  `scripts/make_regional_subgroups.py`; report `docs/reports/regional_subgroups_2026_12.md`):
+  - Bangladesh: 90% of Bengalis in Sylhet division shown as Sylheti; 85% in Chattogram and 90% in
+    Cox's Bazar districts as Chittagonian. India: 90% of Bengalis in the Barak Valley (Cachar,
+    Karimganj, Hailakandi) as Sylheti.
+  - Bangladeshi diaspora (USA, Canada): a low national background (`diaspora_overrides.csv`;
+    USA 10% Sylheti, 10% Chittagonian; Canada 20%, 10%) raised in 16 hub counties/cities to shares
+    estimated from Meta's Social Connectedness Index (ties between each county and Bangladesh's
+    districts), calibrated so the UK's Sylheti hubs give the documented 90%. Low confidence; the
+    first use of the SCI in this project.
+  - Chinese Americans: per county (62 counties with 5,000+ Chinese speakers, plus the rest of the
+    country), the Cantonese share of named Chinese languages in the ACS 2009-2013 detailed
+    language table; Foochow in Brooklyn, Manhattan and Queens from published estimates (about
+    100,000, the low end). The remainder stays Han, unspecified (mostly Mandarin speakers from many
+    provinces, which the ACS cannot place). Canada, Australia, New Zealand: national Cantonese
+    share from each census. Malaysia: 1991 census dialect shares. Thailand: commonly cited shares,
+    low confidence.
+- Not done: Indonesia, Myanmar, the Philippines and South Africa still show Han, unspecified;
+  Malaysian regional dialect patterns; Noakhailla (no leaf; the SCI shows strong Brooklyn-Noakhali
+  ties); Italy's Bangladeshis (mostly not Sylheti). Needs a rebuild of BGD, IND, USA, CAN, AUS, NZL,
+  MYS, THA and every country whose "Bangladeshi" answers resolve through the BGD mix.
