@@ -867,3 +867,21 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - Untested on a real build here (no build data on this machine); checked on a synthetic country (unit totals
   unchanged, the district mix kept, newcomers leaning to their group's sub-districts). Needs an IND build;
   info["overlay_internal_migration"] reports the people moved.
+
+## D-066 China: interprovincial Han migrants placed by growth since 2000 (Dec 2026)
+
+- convert_asia_han_migrants.csv gave each province's Han migrants (NBS 2020 census table 7-3, registered in
+  another province) their origin provinces' sub-group mix, but spread them evenly over the Han left
+  unspecified. Its 31 rows are now taxonomy/overlays/internal_migration_chn.csv
+  (scripts/make_chn_internal_migration.py; same mixes and totals, 109.7M Han migrants), applied by
+  pipeline/overlay.py internal_migration (D-065): each province's census total is placed in the counties and
+  city districts that grew faster than the province since the 2000 census (urban classes first, at most 70 %
+  of a unit's Han), replacing unspecified Han only. The old file is removed.
+- For that the CHN adapter passes each unit's 2000 population (`base_pop`), and pipeline/regions_lean.py
+  carries it, the unit (`growth_group`) and the urban flag down to the regional model's classes.
+- No SCI for China, so origins do not vary within a province, and Han sub-groups are not yet on the map when
+  the overlay runs (it runs first), so the chain-migration lean has nothing to lean on: variation inside
+  cities comes from growth by district (Shenzhen's Bao'an and Longgang against Futian, for example).
+- Untested on a real build; checked on a synthetic province (unit totals, minorities and the census total
+  kept). Needs a CHN build; info["overlay_internal_migration"]["short_of_totals"] reports any province whose
+  fast-growing units could not hold its census total.
