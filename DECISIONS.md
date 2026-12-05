@@ -806,7 +806,7 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - Spain: the same less Sri Lanka (not listed by province). Weights: INE Censo anual 1 Jan 2026, table
   68525, born in.
 - Morocco uses D-061's Dutch factor (Al Hoceima and Nador x 3.24); no Italian or Spanish target was found.
-  Italian Moroccans stay 4 % Riffian even so (their ties run to Béni Mellal and Casablanca); Spain is 25 %
+  Italian Moroccans stay 4 % Riffian even so (Italian ties to the Rif are weak); Spain is 25 %
   (Girona 44 %, Barcelona 33 %, Murcia 13 %).
 - Other results: Indians in Italy 37 % Punjabi (Latina 57 %, Brescia 51 %; Rome 24 % Malayali), in Spain
   29 % Punjabi; Pakistanis in Spain 71 % Punjabi; Sri Lankans in Italy 79 % Sinhalese, Palermo 42 % Tamil.
