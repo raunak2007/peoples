@@ -714,39 +714,17 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   row (90 % Sylheti, Gardner 1995), not modelled here.
 - Confidence: medium for Indian, low for the rest. Needs a GBR rebuild.
 
-## D-059 France: children of immigrants are no longer all French (Dec 2026)
-
-- The FRA adapter gives every non-immigrant to `nwe.french_people`, so the 8.0 million descendants
-  of immigrants (born in France with at least one immigrant parent; INSEE, enquête Emploi 2025)
-  were all counted as ethnically French. Convert rows (taxonomy/overlays/convert_fra_1_descendants.csv,
-  scripts/make_fra_descendants.py, one per département) now move part of each département's
-  `nwe.french_people` into the origin mixes of its descendants:
-  - Département totals: INSEE's share of descendants in the population (édition 2023, figure 30,
-    2020-21; Seine-Saint-Denis 31.6 %), scaled to the 2025 total; for the five départements INSEE
-    marks "ns" or "nd", the model below.
-  - Origins within a département: INSEE's 13 origin groups (2025). For six with distinctive
-    surnames (Maghreb, Portugal, Spain-Italy, Sahel, Turkey, Southeast Asia), INSEE's Fichier des
-    noms births 1971-2000 by surname and département; Sephardic and Maltese names (mostly French at
-    birth) are excluded, and Paris with the petite couronne is pooled because births are counted at
-    the maternity ward. The other groups follow their immigrants. Surname and immigrant geographies
-    correlate at 0.79 to 0.93 across départements.
-  - Mixes: the origin countries' crosswalk rows, weighted by the département's immigrants.
-  - A descendant with one immigrant parent counts half (JUDGEMENT): 5.8 million effective, 9.8 % of
-    non-immigrants. Seine-Saint-Denis 36.9 % of its non-immigrants, Val-d'Oise 25.7 %, Paris 14.6 %,
-    Bouches-du-Rhône and Rhône 13.6 %, Finistère 2.5 %.
-- Not covered: grandchildren (no source), harkis' and other French-at-birth families, and people
-  from the overseas departments and their children. Confidence low. Needs an FRA rebuild.
-
-## D-060 France: immigrants' origin regions by département (Dec 2026)
+## D-059 France: immigrants' origin regions by département (Dec 2026)
 
 - French immigrants from nine countries took the origin country's national mix (Sri Lankans 75 %
   Sinhalese, Indians 28 % Hindi). The FRA overrides (and the crosswalk rows they generate) now keep
   Senegal, Mali, Côte d'Ivoire, Cameroon, Guinea, Pakistan, Lebanon, Sri Lanka and India as their
-  unspecified leaves, and convert rows (taxonomy/overlays/convert_fra_2_diaspora.csv,
+  unspecified leaves, and convert rows (taxonomy/overlays/convert_fra_diaspora.csv,
   scripts/make_fra_diaspora_splits.py) split them by département with SCI-weighted region mixes, as
   D-054: Afrobarometer ethnic group by region (Senegal R9, the others R10), D-055 for Pakistan, D-054
-  for Lebanon, Sri Lanka's 2024 census by district, India's 2011 C-16 by state. The rows run after
-  D-059's, so they split immigrants' children too.
+  for Lebanon, Sri Lanka's 2024 census by district, India's 2011 C-16 by state. The
+  second-generation overlay, which runs first, adds immigrants' children with the same origin mixes,
+  so the rows split them too.
 - France-wide: Sri Lankans 54 % Sri Lankan Tamil (was 11 %), Indians 19 % Hindi and 17 % Tamil,
   Pakistanis 56 % Punjabi, Malians 11 % Soninke (was 8 %). Population x SCI weighting understates
   concentrated chains (Tamil refugees, Soninke from Kayes); there is no cited target to calibrate

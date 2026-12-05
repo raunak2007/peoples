@@ -1,12 +1,13 @@
-"""France: immigrants' origin regions by département (D-060).
+"""France: immigrants' origin regions by département (D-059).
 
 INSEE counts immigrants by country of birth, and the FRA crosswalk gives each country its own national
 mix, so French Sri Lankans were 75 % Sinhalese, French Indians 28 % Hindi and French Malians 8 %
 Soninke. As for the US, Canada and the UK (D-054, D-055, D-057, D-058), the FRA overrides now keep
-nine origins as placeholders and convert rows (taxonomy/overlays/convert_fra_2_diaspora.csv) give
+nine origins as placeholders and convert rows (taxonomy/overlays/convert_fra_diaspora.csv) give
 each département the mix of the origin regions its people are tied to: region mixes weighted by
 population x Meta's Social Connectedness Index (SCI) between the département (GADM-2) and the region.
-The rows run after convert_fra_1_descendants.csv, so they split immigrants' children too.
+The second-generation overlay (taxonomy/overlays/second_generation.csv, run before convert rows) adds
+immigrants' children by origin with the same origin mixes, so these rows split them too.
 
 Region mixes:
 - Senegal, Mali, Côte d'Ivoire, Cameroon, Guinea: Afrobarometer ethnic group by region (Senegal round 9,
@@ -24,7 +25,8 @@ Not done: Algeria and Morocco (strong regional signal, e.g. Tizi Ouzou is tied 7
 Paris than other wilayas are, but no wilaya language table in reach here; Morocco's commune data are
 owner uploads), Mauritania (no placeholder leaf), Congo and DR Congo (no Afrobarometer).
 
-Inputs (not committed): the make_fra_descendants inputs (--insee, --fra-adm2, --gadm-fra), --sci (SCI
+Inputs (not committed): --insee (folder with TD_IMG1A_2022.csv, TD_IMG1B_V1_2022.csv, TD_IMG1B_V2_2022.csv), --fra-adm2
+(geoBoundaries gbOpen FRA ADM2), --gadm-fra (gadm41_FRA_2.json.zip), --sci (SCI
 rows with friend country FR), --gadm1 (folder with gadm41_<ISO>_1.json.zip for SEN MLI CMR GIN IND LKA and
 gadm41_CIV_2.json.zip), --afb (folder: sen_r9.sav, mli_r10.sav, cdi_r10.sav, cam_r10.sav, gui_r10.sav),
 --lka (Table 6.1.11 as text, pdftotext -layout of CPH2024_Final_Eng.pdf), --c16 (state rows of C-16:
@@ -38,6 +40,7 @@ import csv
 import io
 import re
 import sys
+import unicodedata
 import zipfile
 from pathlib import Path
 
@@ -45,14 +48,13 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import make_can_diaspora_splits as C  # noqa: E402
-import make_fra_descendants as F  # noqa: E402
 import make_us_diaspora_origins as D  # noqa: E402
 import make_us_pakistani_origins as P  # noqa: E402
 
 ROOT = D.ROOT
-OUT = ROOT / "taxonomy" / "overlays" / "convert_fra_2_diaspora.csv"
+OUT = ROOT / "taxonomy" / "overlays" / "convert_fra_diaspora.csv"
 XW = ROOT / "sources" / "FRA" / "crosswalk.csv"
-TAG = "D-060"
+TAG = "D-059"
 MIN_BORN = 300
 AFB_URL = "https://www.afrobarometer.org/data/"
 # V2 code, ISO3, SCI code, placeholder
@@ -91,13 +93,74 @@ AFB = {
         "Toma": "waf.loma"}),
 }
 REGION_ALIAS = {"grandsponts": "grandponts", "menaka": "gao", "taoudenit": "timbuktu", "tombouctou": "timbuktu"}
+V1_OF = {"01": "02", "02": "03", "03": "04", "15": "07", "16": "08", "17": "09", "31": "11"}
+V1_OF.update({c: "05" for c in ("05", "06", "07", "08", "09", "10")})
+V1_OF.update({c: "06" for c in ("04", "11", "12", "13", "14")})
+V1_OF.update({c: "10" for c in ("18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30")})
+V1_OF.update({c: "12" for c in [f"{i}" for i in range(32, 48)]})
+
 LKA_COLS = ["sas.sinhalese", "dsa.sri_lankan_tamil", "dsa.malaiyaha_tamil", "dsa.sri_lankan_moor", "mix.burgher", "aun.malay"]
+
+
+def norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s.replace("\xa0", " ").strip()).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z]", "", s)
+
+
+def dep_of_com(code: str) -> str:
+    return code[:3] if code.startswith("97") else code[:2]
+
+
+def departements(insee: Path, adm2: Path, gadm_fra: Path):
+    """geoBoundaries name per département code, non-immigrants, immigrants by V2 country (V2 where the
+    département has it, else its région's V2 shares within V1, national for Corsica), région names."""
+    import geopandas as gpd
+    # départements: geoBoundaries name, région
+    g = gpd.read_file(adm2)
+    with zipfile.ZipFile(gadm_fra) as z:
+        ga = gpd.read_file(io.BytesIO(z.read(z.namelist()[0])))
+    gb = {norm(n): n for n in g.shapeName}
+    gb.setdefault(norm("Côtes-d'Armor"), gb.get(norm("Côtes d'Armor")))
+    name = {r.CC_2: gb[norm(r.NAME_2)] for r in ga.itertuples()}
+    if len(name) != 96 or None in name.values():
+        raise SystemExit("département names do not all match geoBoundaries FRA ADM2")
+
+    # non-immigrants and immigrants by département
+    i1a = pd.read_csv(insee / "TD_IMG1A_2022.csv", sep=";", dtype={"CODGEO": str})
+    i1a = i1a[i1a.NIVGEO == "COM"]
+    i1a["dep"] = i1a.CODGEO.map(dep_of_com)
+    nonimm = i1a[i1a.IMMI == 2].groupby("dep").NB.sum().reindex(list(name)).fillna(0)
+
+    def tab(f, var):
+        d = pd.read_csv(insee / f, sep=";", dtype={"CODGEO": str, var: str, "SEXE": str, "AGE4": str})
+        d = d[(d.SEXE == "ENS") & (d.AGE4 == "ENS") & (d[var] != "ENS")]
+        return d
+    v1 = tab("TD_IMG1B_V1_2022.csv", "PNAI12_A")
+    v2 = tab("TD_IMG1B_V2_2022.csv", "PNAI48_A")
+    V1 = v1[v1.NIVGEO == "DEP"].pivot_table(index="CODGEO", columns="PNAI12_A", values="NB", aggfunc="sum").reindex(list(name)).fillna(0)
+    V2d = v2[v2.NIVGEO == "DEP"].pivot_table(index="CODGEO", columns="PNAI48_A", values="NB", aggfunc="sum")
+    V2r = v2[v2.NIVGEO == "REG"].pivot_table(index="LIBGEO", columns="PNAI48_A", values="NB", aggfunc="sum")
+    regname = {r.CC_2: r.NAME_1 for r in ga.itertuples()}
+    rk = {norm(k): k for k in V2r.index}
+    imm = pd.DataFrame(0.0, index=list(name), columns=sorted(V1_OF))
+    for dep in name:
+        if dep in V2d.index:
+            imm.loc[dep] = V2d.loc[dep].reindex(imm.columns).fillna(0)
+            continue
+        key = rk.get(norm(regname[dep]))
+        reg = (V2r.loc[key] if key else V2r.sum()).reindex(imm.columns).fillna(0)     # Corsica: no V2, national shares
+        for code in imm.columns:
+            same = [c for c in imm.columns if V1_OF[c] == V1_OF[code]]
+            tot = reg[same].sum()
+            imm.loc[dep, code] = V1.loc[dep, V1_OF[code]] * (reg[code] / tot if tot else 0)
+
+    return name, nonimm, imm, regname
 
 
 def afb_mixes(path: Path, var: str, labels: dict, leaf: set) -> tuple[dict, dict]:
     import pyreadstat
     d, _ = pyreadstat.read_sav(path, apply_value_formats=True, usecols=[var, "REGION", "withinwt_hh"])
-    d["r"] = d.REGION.map(lambda x: REGION_ALIAS.get(F.norm(str(x)), F.norm(str(x))))
+    d["r"] = d.REGION.map(lambda x: REGION_ALIAS.get(norm(str(x)), norm(str(x))))
     pop = (d.groupby("r").withinwt_hh.sum() / d.withinwt_hh.sum()).to_dict()
     mix = {}
     for r, g in d.groupby("r"):
@@ -129,7 +192,7 @@ def lka_districts(path: Path) -> tuple[dict, dict]:
         if not m or m.group(1) == "Sri Lanka":
             continue
         v = [int(x.replace(",", "")) for x in m.group(2).split()]
-        k = F.norm(m.group(1))
+        k = norm(m.group(1))
         pop[k] = v[1]
         mix[k] = {g: v[3 + 2 * i] for i, g in enumerate(LKA_COLS)}
     if len(mix) != 25:
@@ -151,7 +214,7 @@ def ind_states(path: Path) -> tuple[dict, dict]:
             for leaf_, s in xw.get(mt, {}).items():
                 if not leaf_.startswith("unk."):
                     m[leaf_] += n * s
-        k = F.norm(st.replace("&", "and"))
+        k = norm(st.replace("&", "and"))
         mix[k], pop[k] = dict(m), sum(m.values())
     mix["telangana"] = mix["andhrapradesh"]
     pop["telangana"] = pop["andhrapradesh"] * 0.41          # Telangana's share of undivided AP, 2011
@@ -167,7 +230,7 @@ def main():
     ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
     leaf = D.leaves()
-    name, nonimm, imm, _ = F.departements(a.insee, a.fra_adm2, a.gadm_fra)
+    name, nonimm, imm, _ = departements(a.insee, a.fra_adm2, a.gadm_fra)
     g2d = _gadm_fra(a.gadm_fra)
     sciopt = "Ties: Meta Social Connectedness Index (GADM-2 départements)"
     out, nat = [], {}
@@ -197,7 +260,7 @@ def main():
             mix, pop = afb_mixes(a.afb / f, var, labels, leaf)
             lvl = 2 if iso == "CIV" else 1
             gn = gadm_names(a.gadm1 / f"gadm41_{iso}_{lvl}.json.zip", lvl)
-            reg = {gid: REGION_ALIAS.get(F.norm(n), F.norm(n)) for gid, n in gn.items()}
+            reg = {gid: REGION_ALIAS.get(norm(n), norm(n)) for gid, n in gn.items()}
             miss = sorted(set(mix) - set(reg.values()))
             if miss:
                 raise SystemExit(f"{iso}: Afrobarometer regions without GADM match: {miss}")
@@ -222,14 +285,14 @@ def main():
                      f"2022 voter roll by caza and confession (D-054). {sciopt}. Weights: RP 2022 born in Lebanon", "2022")
         elif iso == "LKA":
             mix, pop = lka_districts(a.lka)
-            gn = {k: F.norm(v) for k, v in gadm_names(a.gadm1 / "gadm41_LKA_1.json.zip", 1).items()}
+            gn = {k: norm(v) for k, v in gadm_names(a.gadm1 / "gadm41_LKA_1.json.zip", 1).items()}
             sci = D.sci_regions(a.sci, cc, g2d, lambda x: gn.get(".".join(x.split(".")[:2]) + "_1"), "FR")
             rows_for(code, D.county_mixes(sci, mix, pop),
                      "Department of Census and Statistics, Census of Population and Housing 2024, Table 6.1.11, ethnic "
                      f"group by district. {sciopt}. Weights: RP 2022 born in Sri Lanka", "2024")
         elif iso == "IND":
             mix, pop = ind_states(a.c16)
-            gn = {k: F.norm(v) for k, v in gadm_names(a.gadm1 / "gadm41_IND_1.json.zip", 1).items()}
+            gn = {k: norm(v) for k, v in gadm_names(a.gadm1 / "gadm41_IND_1.json.zip", 1).items()}
             alias = {"andamanandnicobar": "andamanandnicobarislands", "nctofdelhi": "nctofdelhi", "odisha": "odisha"}
             sci = D.sci_regions(a.sci, cc, g2d,
                                 lambda x: alias.get(gn.get(".".join(x.split(".")[:2]) + "_1"),
@@ -274,7 +337,7 @@ def write_placeholders():
     keep = [r for r in rd if not (r["destination_iso3"] == "FRA" and r["origin_iso3"] in isos)]
     for iso, ph in isos.items():
         keep.append(dict(destination_iso3="FRA", origin_iso3=iso, group_id=ph, share="1",
-                         source_citation=f"{TAG}: kept as {ph} and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv",
+                         source_citation=f"{TAG}: kept as {ph} and split by département in taxonomy/overlays/convert_fra_diaspora.csv",
                          note=f"{TAG}: placeholder; the convert rows give the mix"))
     buf = io.StringIO(newline="")
     w = csv.DictWriter(buf, fieldnames=rd.fieldnames, lineterminator=nl)
