@@ -813,3 +813,21 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - Not done: Latin American origins in Spain (their builds' department tables are not in reach here),
   Romania, Albania, Ukraine, China, Bangladesh, the Philippines, Egypt, Tunisia, Algeria. Confidence low.
   Needs ITA and ESP rebuilds.
+
+## D-063 Portugal and Switzerland: immigrants' origin regions by municipality and canton (Dec 2026)
+
+- Same method as D-059 to D-062 (scripts/make_prt_che_diaspora_splits.py writes
+  taxonomy/overlays/convert_prt_diaspora.csv and convert_che_diaspora.csv, and the placeholder overrides
+  and crosswalk rows).
+- Portugal (municipalities): India and Pakistan weighted by INE Censos 2021 nationals by municipality
+  (indicator 0014632). Morocco, Senegal, Guinea and Nigeria are not named there; their Eurostat
+  cens_21ctz_r3 national counts (510 to 1,779) are spread by the 'other African countries' column, and
+  none reaches 300 in a municipality, so they get one national row each. Other origins with region data
+  have fewer than 200 nationals. Indians: 38 % Punjabi (Odemira 46 %).
+- Switzerland (cantons): 12 origins weighted by BFS px101 2024 nationals by canton. The CHE crosswalk
+  pools nationalities into canton x group rows, so each origin's part of CH|<canton>|NON_EUR (its share
+  read from the committed rows through a group only it contributes, capped at 1.15 x the block's median
+  ratio to the px101 share) is moved to its placeholder. Sri Lankans are raked to the cited 92.5 % Tamil
+  (sources/CHE/diaspora_lka_national.json). Indians: 18 % Hindi, 15 % Tamil, 12 % Malayali (Zurich 18 %
+  Malayali). Morocco uses D-061's Dutch factor; Swiss and Portuguese Moroccans still come out 6-7 % Riffian.
+- Confidence low. Needs PRT and CHE rebuilds.
