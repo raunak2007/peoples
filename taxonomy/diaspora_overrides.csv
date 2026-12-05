@@ -1393,3 +1393,12 @@ GBR,PAK,sas.pakistani_unspecified,1,D-058: kept as sas.pakistani_unspecified and
 GBR,NGA,waf.nigerian_unspecified,1,D-058: kept as waf.nigerian_unspecified and split by local authority in taxonomy/overlays/convert_gbr_diaspora.csv,D-058: placeholder; the convert rows give the mix
 GBR,GHA,waf.ghanaian_unspecified,1,D-058: kept as waf.ghanaian_unspecified and split by local authority in taxonomy/overlays/convert_gbr_diaspora.csv,D-058: placeholder; the convert rows give the mix
 GBR,ETH,horn.ethiopian_unspecified,1,D-058: kept as horn.ethiopian_unspecified and split by local authority in taxonomy/overlays/convert_gbr_diaspora.csv,D-058: placeholder; the convert rows give the mix
+FRA,SEN,waf.senegalese_unspecified,1,D-060: kept as waf.senegalese_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,MLI,waf.malian_unspecified,1,D-060: kept as waf.malian_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,CIV,waf.ivorian_unspecified,1,D-060: kept as waf.ivorian_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,CMR,bnt.cameroonian_unspecified,1,D-060: kept as bnt.cameroonian_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,GIN,waf.guinean_unspecified,1,D-060: kept as waf.guinean_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,PAK,sas.pakistani_unspecified,1,D-060: kept as sas.pakistani_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,LBN,mena.lebanese.unspecified,1,D-060: kept as mena.lebanese.unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,LKA,sas.sri_lankan_unspecified,1,D-060: kept as sas.sri_lankan_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix
+FRA,IND,sas.indian_unspecified,1,D-060: kept as sas.indian_unspecified and split by département in taxonomy/overlays/convert_fra_2_diaspora.csv,D-060: placeholder; the convert rows give the mix

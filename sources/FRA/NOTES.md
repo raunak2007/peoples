@@ -24,7 +24,10 @@ Source: INSEE Recensement de la population 2022 (rolling census 2020-2024), géo
   R5 per-territory residual leaves are for their own adapters (not written).
 - Regional identities (Breton, Alsatian, Corsican, Basque, Catalan) are not counted: residual French (rule 8).
   The Tier 4 build had given 2% of France to Catalan/Corsican/Basque from EPR; this adapter removes that.
-- Second generation invisible (no parents' birthplace in census outputs).
+- Second generation invisible in the census (no parents' birthplace in census outputs); D-059 adds them
+  from INSEE's enquête Emploi totals by département and origin (taxonomy/overlays/convert_fra_1_descendants.csv).
+- D-060: Senegal, Mali, Côte d'Ivoire, Cameroon, Guinea, Pakistan, Lebanon, Sri Lanka and India are placeholders
+  in the crosswalk (FRA overrides), split by département in taxonomy/overlays/convert_fra_2_diaspora.csv.
 
 ## Crosswalk
 
