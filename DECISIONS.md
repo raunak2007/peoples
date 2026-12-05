@@ -761,3 +761,33 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   community does not show up through population-weighted ties.
 - Not done: Turkey, DR Congo, Syria, Iraq, Iran, Afghanistan, Somalia, Eritrea (no regional ethnic
   data in the repo or reachable without an account). Confidence low. Needs BEL, SWE and FRA rebuilds.
+
+## D-061 Germany, the Netherlands, Australia, New Zealand: immigrants' origin regions (Dec 2026)
+
+- Same method as D-059/D-060 (scripts/make_deu_nld_aus_nzl_diaspora_splits.py writes
+  taxonomy/overlays/convert_{nld,deu,aus,nzl}_diaspora.csv and the placeholder overrides). Areas are the
+  geoBoundaries units the overlay selects; the SCI's GADM units are matched to them by location, and
+  overlapping units (municipal mergers, Auckland's local boards) are merged into one area.
+- Netherlands, by municipality: Morocco, India, Pakistan, Ghana, Nigeria, Ethiopia (CBS 85458NED
+  herkomstland by gemeente, 2025). Morocco keeps the 44.8 % Riffian of the NLD <- MAR override it
+  replaces (Bovenkerk & Fokkema 2016): ties alone give 25 %, so Al Hoceima and Nador get a factor (3.24)
+  that brings the country back to 44.8 %; the rows now vary by city (The Hague and Utrecht 53-54 %,
+  Amsterdam 45 %).
+- Germany, by Land: India, Morocco, Lebanon, Pakistan, Nigeria, Ghana, Ethiopia, Sri Lanka, Cameroon.
+  No open table gives foreigners by nationality and Land, so all 16 get a row. In the DEU crosswalk
+  these citizens sit in "rest of the world" (Eurostat 2022 split); their share of that row (each
+  origin's Eurostat share, its national mix taken out) now goes to the placeholders, so the
+  second-generation overlay, which counts by leaf, adds to the same people instead of on top of them.
+  Results: Sri Lankans 29 % Tamil (North Rhine-Westphalia 46 %), Indians 22 % Malayali.
+- Australia, by LGA: Indian ancestry is not done with ties but with languages used at home (G13 per
+  G08 Indian ancestry, clipped to x1/3..x3), raked so the country keeps the AUS <- IND override's
+  national mix (kept in sources/AUS/diaspora_ind_national.json); Punjabi is 37 % in Brimbank, Gujarati
+  18 % in Blacktown. Lebanese and Sri Lankan ancestry and Pakistan-born use ties (Lebanese 41 % Sunni,
+  26 % Maronite).
+- New Zealand, by territorial authority: Indian ethnicity, ties restricted to the NZL <- IND override's
+  languages with Indo-Fijian at its national share, raked to that mix
+  (sources/NZL/diaspora_ind_national.json). Weights are Asian ethnicity by SA2: Indian ethnicity below
+  the national level needs a Stats NZ API key, so the variation is modest.
+- Known gaps: Germany's "Lebanese" include Mhallami Kurds and Palestinians, not in the confession mix;
+  Turkey, Syria, Iraq, Afghanistan, Suriname and the Dutch Caribbean have no regional data here.
+  Confidence low (Australian Indians medium). Needs NLD, DEU, AUS and NZL rebuilds.
