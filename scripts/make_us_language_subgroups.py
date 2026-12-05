@@ -23,11 +23,15 @@ Method, per place:
 renormalised so the languages read keep their combined national share. Place shares are smoothed
 toward the national ones with a prior of PRIOR speakers (small counties stay close to the national
 mix). B16001 lumps Marathi with Nepali and other Indic languages, so Marathi is estimated as that
-line less the Nepali speakers implied by each place's Nepalese and Bhutanese population and the
+line less the Nepali speakers implied by each place's Nepalese and Bhutanese population (the larger
+of the race count and those born in Nepal or Bhutan, since many give another race answer) and the
 Sinhala speakers implied by its Sri Lankans (B02015); where Nepalese and Bhutanese are over half of
-the line (Columbus, Pittsburgh, Tarrant) the remainder is noise and Marathi keeps the national share. Groups the tables cannot tell apart from
-Pakistanis or Bangladeshis (Bengali, Urdu) or do not list (Odia, Konkani, Sindhi; Bisaya, Cebuano
-and the other Filipino languages) keep their national shares. Malayalam and Kannada share one
+the line (Columbus, Pittsburgh, Tarrant) the remainder is noise and Marathi keeps the national
+share. Bengali is netted the same way: Bengali speakers less the Bangladeshi population (larger of race
+count and Bangladesh-born), not read
+where Bangladeshis are over half the speakers (Queens, Hamtramck, Paterson). Urdu cannot be netted
+(Pakistanis outnumber Urdu speakers nationally) and keeps its national share, as do groups the
+tables do not list (Odia, Konkani, Sindhi; Bisaya, Cebuano and the other Filipino languages). Malayalam and Kannada share one
 B16001 line and move together.
 
 Writes
@@ -38,6 +42,8 @@ Inputs (downloaded by hand; not committed):
   --b16001      acsdt5y2023-b16001.dat, https://www2.census.gov/programs-surveys/acs/summary_file/2023/
                 table-based-SF/data/5YRData/
   --b02015      acsdt5y2023-b02015.dat (Asian groups; Nepalese, Bhutanese, Sri Lankan), same folder
+  --b05006      B05006 (place of birth) columns GEO_ID, born_bgd, born_btn, born_npl for the nation and
+                PUMAs, cut from acsdt5y2023-b05006.dat (E058 Bangladesh, E059 Bhutan, E063 Nepal), same folder
   --tract-puma  2020_Census_Tract_to_2020_PUMA.txt, https://www2.census.gov/geo/docs/maps-data/data/rel2020/
   --gazetteer   2020_Gaz_counties_national.txt, https://www2.census.gov/geo/docs/maps-data/data/gazetteer/
   --acs-county, --acs-state   2009-2013-acs-lang-tables-{county,state}.xls,
@@ -61,7 +67,8 @@ ACS23_URL = "https://www2.census.gov/programs-surveys/acs/summary_file/2023/tabl
 NEPALI_PER_PERSON = 1.0   # Nepali speakers per Nepalese or Bhutanese person: in Nepali-heavy places (Tarrant TX,
                           # Baltimore County) the lumped line about equals that population, so some Nepali
                           # speakers chose another race answer; that offsets the under-5s
-NEPALI_MAJORITY = 0.5     # where Nepalese + Bhutanese exceed this share of the line, Marathi is not read
+NEPALI_MAJORITY = 0.5     # where Nepalese + Bhutanese exceed this share of the line, Marathi is not read; the
+                          # same for Bangladeshis and Bengali
 SINHALA_PER_PERSON = 0.5  # Sinhala speakers per Sri Lankan (about half the community is Tamil or English-speaking)
 PRIOR = 300           # speakers of national-mix pseudo-counts added to each place
 MIN_SPEAKERS = 1000   # rows only where the languages read have at least this many speakers
@@ -78,17 +85,18 @@ SETS = {
                 # B16001 line -> groups that move with it
                 read={"045": ("sas.gujarati",), "048": ("sas.hindi",), "054": ("sas.punjabi",),
                       "066": ("dsa.telugu",), "069": ("dsa.tamil",), "072": ("dsa.malayali", "dsa.kannadiga"),
-                      "MAR": ("sas.marathi",)},
+                      "MAR": ("sas.marathi",), "BEN": ("sas.bengali",)},
                 who="Indian Americans",
                 cite="US Census Bureau, ACS 2019-2023 5-year, table B16001 Language Spoken at Home (PUMAs, summed "
                      "to counties with the 2020 Census tract-to-PUMA file): speakers of Gujarati, Hindi, Punjabi, "
                      "Telugu, Tamil, Malayalam/Kannada/other Dravidian, and Marathi estimated as Nepali/Marathi/"
-                     "other Indic less (Nepalese + Bhutanese) less 0.5 x Sri Lankan (table B02015), not read where "
-                     "Nepalese and Bhutanese are over half of that line",
+                     "other Indic less Nepalis and Bhutanese less 0.5 x Sri Lankan, and Bengali less Bangladeshis "
+                     "(each group the larger of its B02015 race count and B05006 births there), each not read "
+                     "where the subtracted group is over half of the line",
                 url=ACS23_URL, year="2023",
                 caveat="Hindi also counts Indo-Fijians and some Indo-Caribbeans; Punjabi also counts some "
-                       "Pakistanis; the Marathi estimate still holds Sindhi, Konkani and Odia; Bengali and Urdu keep "
-                       "national shares"),
+                       "Pakistanis; the Marathi estimate still holds Sindhi, Konkani and Odia; Urdu keeps its national "
+                       "share (Pakistanis outnumber Urdu speakers, so it cannot be netted)"),
     "PHL": dict(from_group="aun.filipino_unspecified",
                 national={"aun.tagalog": 0.9202, "aun.ilocano": 0.0489, "aun.bisaya": 0.0170, "aun.cebuano": 0.0090,
                           "aun.kapampangan": 0.0032, "aun.pangasinan": 0.0013, "aun.bikol": 0.0004},
@@ -159,7 +167,7 @@ def gazetteer(path: Path) -> dict[str, str]:
     return out
 
 
-def puma_counties(b16001: Path, b02015: Path, tract_puma: Path, gaz: dict, lines: set) -> tuple[list, dict]:
+def puma_counties(b16001: Path, b02015: Path, b05006: Path, tract_puma: Path, gaz: dict, lines: set) -> tuple[list, dict]:
     """B16001 PUMA rows summed into groups of counties: a group is the smallest set of counties whose
     PUMAs cover exactly them. Returns [(place names, {line: speakers})] and the national counts."""
     with tract_puma.open(encoding="utf-8-sig") as f:
@@ -178,17 +186,27 @@ def puma_counties(b16001: Path, b02015: Path, tract_puma: Path, gaz: dict, lines
             parent[find(c)] = find(cs[0])
     groups: dict[str, dict] = {}
     nat = {}
-    lines = (set(lines) - {"MAR"}) | {"060", "B023", "B024", "B027"}
+    lines = (set(lines) - {"MAR", "BEN"}) | {"060", "057", "BGD", "NEP", "B027"}
     rows = {}
     with b02015.open(encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="|"):
             if r["GEO_ID"][:9] in ("0100000US", "795P200US"):
-                rows[r["GEO_ID"]] = {f"B{n}": float(r[f"B02015_E{n}"] or 0) for n in ("023", "024", "027")}
+                rows[r["GEO_ID"]] = {f"B{n}": float(r[f"B02015_E{n}"] or 0) for n in ("022", "023", "024", "027")}
+    # Many Bangladeshis and Nepalis give another race answer, so each PUMA takes the larger of the race
+    # count and the number born there (B05006: Bangladesh; Nepal + Bhutan).
+    with b05006.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            x = rows.setdefault(r["GEO_ID"], {"B022": 0.0, "B023": 0.0, "B024": 0.0, "B027": 0.0})
+            x["BGD"] = max(x.pop("B022"), float(r["born_bgd"] or 0))
+            x["NEP"] = max(x.pop("B023") + x.pop("B024"), float(r["born_btn"] or 0) + float(r["born_npl"] or 0))
+    for x in rows.values():          # PUMAs without birthplace counts keep the race counts
+        if "B022" in x:
+            x["BGD"], x["NEP"] = x.pop("B022"), x.pop("B023") + x.pop("B024")
     with b16001.open(encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="|"):
             g = r["GEO_ID"]
-            vals = {l: float(r[f"B16001_E{l}"] or 0) for l in lines if not l.startswith("B")}
-            vals.update(rows.get(g, {}))
+            vals = {l: float(r[f"B16001_E{l}"] or 0) for l in lines if l[0].isdigit()}
+            vals.update(rows.get(g, {"BGD": 0.0, "NEP": 0.0, "B027": 0.0}))
             if g.startswith("0100000US"):
                 nat = vals
             elif g.startswith("795P200US"):
@@ -201,16 +219,23 @@ def puma_counties(b16001: Path, b02015: Path, tract_puma: Path, gaz: dict, lines
         members.setdefault(find(c), []).append(c)
     def marathi(d, place=True):
         d = dict(d)
-        lump, nep = d.pop("060"), NEPALI_PER_PERSON * (d.pop("B023") + d.pop("B024"))
+        lump, nep = d.pop("060"), NEPALI_PER_PERSON * d.pop("NEP")
         rest = max(0.0, lump - nep - SINHALA_PER_PERSON * d.pop("B027"))
         d["MAR"] = None if place and lump and nep > NEPALI_MAJORITY * lump else rest
+        ben, bgd = d.pop("057"), d.pop("BGD")
+        d["BEN"] = None if place and ben and bgd > NEPALI_MAJORITY * ben else max(0.0, ben - bgd)
         return d
     out = []
     for key, d in groups.items():
         names = sorted(gaz[c] for c in members[key] if c in gaz)
         if names:
             out.append(("|".join(names), marathi(d)))
-    return out, marathi(nat, place=False)
+    # the national figures for the netted lines are the sums of the per-place figures (unclipped places
+    # included), so place shares and national shares are on the same footing
+    total = marathi(nat, place=False)
+    for k in ("MAR", "BEN"):
+        total[k] = sum(marathi(d, place=False)[k] for d in groups.values())
+    return out, total
 
 
 def merge_shared_names(places: list) -> list:
@@ -281,6 +306,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--b16001", type=Path, required=True)
     ap.add_argument("--b02015", type=Path, required=True)
+    ap.add_argument("--b05006", type=Path, required=True)
     ap.add_argument("--tract-puma", type=Path, required=True)
     ap.add_argument("--gazetteer", type=Path, required=True)
     ap.add_argument("--acs-county", type=Path, required=True)
@@ -291,7 +317,7 @@ def main():
 
     # Indian Americans: B16001 2019-2023, PUMAs summed to counties
     ind = SETS["IND"]
-    groups, nat23 = puma_counties(a.b16001, a.b02015, a.tract_puma, gazetteer(a.gazetteer), set(ind["read"]))
+    groups, nat23 = puma_counties(a.b16001, a.b02015, a.b05006, a.tract_puma, gazetteer(a.gazetteer), set(ind["read"]))
     places = {"IND": [(p, ", ".join(dict.fromkeys(p.split("|"))), d) for p, d in groups]}
     national = {"IND": nat23}
     # Filipino Americans: 2009-2013 tables

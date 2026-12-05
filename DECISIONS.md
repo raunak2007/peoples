@@ -615,12 +615,14 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   split them by the languages spoken at home in each county. The old national mix becomes the
   baseline: each language the tables read gets national share x (local share / national share)
   among those languages, smoothed toward national with 300 pseudo-speakers. Groups the tables cannot
-  separate from Pakistanis or Bangladeshis (Bengali, Urdu), or do not list, keep national shares. A rest-of-country row
+  separate from Pakistanis (Urdu), or do not list, keep national shares. A rest-of-country row
   keeps national totals where they were.
   - Indian Americans: ACS 2019-2023 B16001, published only for PUMAs, summed to counties with the
     2020 tract-to-PUMA file (271 rows, 93 % of speakers). Malayalam and Kannada share a line.
-    Marathi is the Nepali/Marathi/other Indic line less Nepalese + Bhutanese (B02015, 1 per person)
-    and half the Sri Lankans; where Nepalese and Bhutanese are over half the line it is not read.
+    Marathi is the Nepali/Marathi/other Indic line less Nepalis and half the Sri Lankans; Indian
+    Bengali is Bengali speakers less Bangladeshis. Each subtracted group is, per PUMA, the larger of
+    its race count (B02015) and the number born in its country (B05006), since many give another
+    race answer. Where it is over half the line, the group keeps its national share.
   - Filipino Americans: ACS 2009-2013 detailed language tables (Ilocano on its own; from 2016
     B16001 lumps it with Samoan and Hawaiian). County tables, then one row per state for the rest of
     it (state table less the counties listed), relying on convert applying rows in file order.
