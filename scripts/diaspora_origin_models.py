@@ -197,8 +197,9 @@ def morocco(path: Path, gadm2: Path) -> tuple[dict, dict, dict]:
     return {k: dict(v) for k, v in mix.items()}, dict(pop), gid
 
 
-def model(iso: str, inp, leaf: set, friend: str, u2f) -> tuple[pd.DataFrame, str, str]:
-    """Area x leaf mix for one origin, with the region-data citation and its year."""
+def model(iso: str, inp, leaf: set, friend: str, u2f, factor: dict | None = None) -> tuple[pd.DataFrame, str, str]:
+    """Area x leaf mix for one origin, with the region-data citation and its year. `factor` (Morocco only)
+    multiplies the weight of the named regions (normalised GADM names)."""
     cc = PLACEHOLDER[iso][0]
     a1 = lambda x: ".".join(x.split(".")[:2]) + "_1"     # GADM-2 id -> its GADM-1 id
     def sci(region_of):
@@ -259,7 +260,7 @@ def model(iso: str, inp, leaf: set, friend: str, u2f) -> tuple[pd.DataFrame, str
             "Census of India 2011 C-16 mother tongue by state, through sources/IND/crosswalk.csv (Telangana: undivided Andhra Pradesh)", "2011"
     if iso == "MAR":
         mix, pop, gid = morocco(inp.hcp, inp.gadm1 / "gadm41_MAR_2.json.zip")
-        return D.county_mixes(sci(lambda x: gid.get(x)), mix, pop), \
+        return D.county_mixes(sci(lambda x: gid.get(x)), mix, pop, factor), \
             "HCP RGPH 2014 Indicateurs communaux, local languages used by province (Tarifit, Tachelhit, Tamazight, Hassania; the rest Moroccan Arab)", "2014"
     raise KeyError(iso)
 

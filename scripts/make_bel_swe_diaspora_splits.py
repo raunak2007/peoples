@@ -63,6 +63,10 @@ FLANDERS = {"Antwerpen (Prov.)": "Antwerpen", "Limburg": "Limburg", "Oost-Vlaand
 BEL_GADM = {"bruxelles": "Brussels", "antwerpen": "Antwerpen", "limburg": "Limburg", "oostvlaanderen": "Oost-Vlaanderen",
             "vlaamsbrabant": "Vlaams-Brabant", "westvlaanderen": "West-Vlaanderen", "brabantwallon": "Waals-Brabant",
             "hainaut": WAL4, "liege": WAL4, "luxembourg": WAL4, "namur": WAL4}
+# D-061: the Dutch calibration (Al Hoceima and Nador x 3.24 keeps the Netherlands at the cited 44.8 % Riffian;
+# ties alone give 25 %) applied to Belgian Moroccans, whose migration came from the same provinces in the
+# same years; ties alone give Belgium 21 %.
+MAR_FACTOR = {"alhoceima": 3.24, "nador": 3.24}
 SWE_ALIAS = {"goteborg": "Gothenburg", "malung": "Malung-Sälen", "malungsalen": "Malung-Sälen"}
 SWE_SOURCE = "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101E/FolkmRegFlandKCKM"
 BEL_SOURCE = "https://provincies.incijfers.be/ ; https://ibsa.brussels/themes/population"
@@ -117,24 +121,34 @@ def main():
     for x in ("swing", "ibsa", "scb", "scb-meta", "gadm-bel", "gadm-swe", "swe-adm2", "sci", "gadm1", "afb", "lka",
               "c16", "t11", "gadm-pak", "gha", "hcp"):
         ap.add_argument(f"--{x}", type=Path, required=True)
+    ap.add_argument("--only", nargs="*", help="destinations to run (default both)")
+    ap.add_argument("--origins", nargs="*", help="origins to regenerate; the file's other rows are kept")
     ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
     import geopandas as gpd
     leaf = D.leaves()
     gb_swe = set(gpd.read_file(a.swe_adm2).shapeName)
-    W = {"BEL": bel_weights(a.swing, a.ibsa), "SWE": swe_weights(a.scb, a.scb_meta, gb_swe)}
+    W = {"BEL": bel_weights(a.swing, a.ibsa), "SWE": swe_weights(a.scb, a.scb_meta, gb_swe) if not a.only or "SWE" in a.only else None}
     U = {"BEL": {g: BEL_GADM[O.norm(n)] for g, n in O.gadm_names(a.gadm_bel, 2).items()},
          "SWE": {g: swe_name(n, gb_swe) for g, n in O.gadm_names(a.gadm_swe, 2).items()}}
     what = {"BEL": ("province", "GADM-2 provinces; the four southern Walloon provinces averaged as one area",
                     "birth nationality 2026 (Provincies in Cijfers; IBSA 1.3.2.4)"),
             "SWE": ("kommun", "GADM-2 kommuner", "SCB FolkmRegFlandKCKM 2025, born in")}
     for dest, isos in ORIGINS.items():
+        if a.only and dest not in a.only:
+            continue
+        all_isos = isos
+        isos = [i for i in isos if not a.origins or i in a.origins]
         unit, sciopt, wsrc = what[dest]
         sciopt = f"Ties: Meta Social Connectedness Index ({sciopt})"
         out, nat = [], {}
         for iso in isos:
             ph = O.PLACEHOLDER[iso][1]
-            M, cite, year = O.model(iso, a, leaf, {"BEL": "BE", "SWE": "SE"}[dest], U[dest].get)
+            fac = MAR_FACTOR if (dest, iso) == ("BEL", "MAR") else None
+            M, cite, year = O.model(iso, a, leaf, {"BEL": "BE", "SWE": "SE"}[dest], U[dest].get, fac)
+            if fac:
+                cite += ("; Al Hoceima and Nador x 3.24, the factor that keeps the Netherlands at 44.8 % Riffian "
+                         "(D-061; Bovenkerk & Fokkema 2016)")
             w = W[dest][iso].reindex(M.index).fillna(0)
             src = f"{cite}. {sciopt}. Weights: {wsrc} {iso}"
             used = []
@@ -159,6 +173,20 @@ def main():
         if not a.write:
             continue
         f = ROOT / "taxonomy" / "overlays" / f"convert_{dest.lower()}_diaspora.csv"
+        if a.origins:
+            redo = {O.PLACEHOLDER[i][1] for i in isos}
+            new = {g: [r for r in out if r["from_group"] == g] for g in redo}
+            merged, done = [], set()
+            for r in csv.DictReader(f.open(encoding="utf-8")):
+                g = r["from_group"]
+                if g in redo:
+                    if g not in done:
+                        merged += new[g]
+                        done.add(g)
+                    continue
+                merged.append(r)
+            out = merged
+            isos = all_isos
         with f.open("w", newline="", encoding="utf-8") as fh:
             wr = csv.DictWriter(fh, fieldnames=D.FIELDS)
             wr.writeheader()

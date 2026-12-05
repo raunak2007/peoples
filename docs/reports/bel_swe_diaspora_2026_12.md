@@ -8,15 +8,17 @@ Generated from `taxonomy/overlays/convert_bel_diaspora.csv` and `convert_swe_dia
 
 | Area | Born there | Largest groups |
 |---|---|---|
-| Brussels | 144,271 | Moroccan Arab 64%, Riffian 23%, Shilha 8%, Central Atlas Amazigh 5% |
-| Antwerpen | 68,690 | Moroccan Arab 57%, Riffian 31%, Shilha 8%, Central Atlas Amazigh 4% |
-| Henegouwen, Luik, Luxemburg, Namen | 63,952 | Moroccan Arab 70%, Shilha 13%, Riffian 11%, Central Atlas Amazigh 5%, Sahrawi 1% |
-| Vlaams-Brabant | 32,517 | Moroccan Arab 67%, Riffian 19%, Shilha 9%, Central Atlas Amazigh 5% |
-| Oost-Vlaanderen | 22,543 | Moroccan Arab 64%, Riffian 20%, Shilha 10%, Central Atlas Amazigh 5%, Sahrawi 1% |
-| Limburg | 11,921 | Moroccan Arab 63%, Shilha 16%, Riffian 15%, Central Atlas Amazigh 6%, Sahrawi 1% |
-| West-Vlaanderen | 9,939 | Moroccan Arab 63%, Shilha 15%, Riffian 13%, Central Atlas Amazigh 7%, Sahrawi 3% |
-| Waals-Brabant | 8,495 | Moroccan Arab 67%, Riffian 16%, Shilha 12%, Central Atlas Amazigh 5% |
-| Rest of Belgium |  | Moroccan Arab 64%, Riffian 21%, Shilha 10%, Central Atlas Amazigh 5%, Sahrawi 1% |
+| Brussels | 144,271 | Moroccan Arab 48%, Riffian 43%, Shilha 6%, Central Atlas Amazigh 3% |
+| Antwerpen | 68,690 | Riffian 51%, Moroccan Arab 40%, Shilha 5%, Central Atlas Amazigh 3% |
+| Henegouwen, Luik, Luxemburg, Namen | 63,952 | Moroccan Arab 60%, Riffian 24%, Shilha 11%, Central Atlas Amazigh 5% |
+| Vlaams-Brabant | 32,517 | Moroccan Arab 52%, Riffian 37%, Shilha 7%, Central Atlas Amazigh 4% |
+| Oost-Vlaanderen | 22,543 | Moroccan Arab 50%, Riffian 39%, Shilha 8%, Central Atlas Amazigh 4% |
+| Limburg | 11,921 | Moroccan Arab 51%, Riffian 32%, Shilha 12%, Central Atlas Amazigh 5%, Sahrawi 1% |
+| West-Vlaanderen | 9,939 | Moroccan Arab 54%, Riffian 26%, Shilha 13%, Central Atlas Amazigh 6%, Sahrawi 2% |
+| Waals-Brabant | 8,495 | Moroccan Arab 53%, Riffian 34%, Shilha 9%, Central Atlas Amazigh 4% |
+| Rest of Belgium |  | Moroccan Arab 49%, Riffian 39%, Shilha 7%, Central Atlas Amazigh 4%, Sahrawi 0% |
+
+Al Hoceima and Nador x 3.24 (D-061's Dutch calibration).
 
 ### bnt.cameroonian_unspecified
 

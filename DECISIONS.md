@@ -751,7 +751,7 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   mena.riffian, Tachelhit -> mena.shilha, Tamazight -> mena.central_atlas_amazigh, Hassania ->
   mena.sahrawi, the rest mena.moroccan_arab), folded into the 54 GADM 3.6 provinces the SCI uses
   (provinces created since then go to the one they were cut from).
-- Results: Moroccans in Belgium 21 % Riffian (was 3 %; Antwerp 31 %, Brussels 23 %), in France 6 %,
+- Results: Moroccans in Belgium 21 % Riffian (was 3 %; Antwerp 31 %, Brussels 23 %; 39 % after D-061), in France 6 %,
   in Sweden 5 %. Belgian Indians 12 % Malayali; Swedish Indians 14 % Malayali and 16 % Hindi (was
   28 %). The Belgian Moroccan figure is probably still too low: Riffians are usually described as the
   majority of Moroccans in Belgium, but I found no figure to calibrate against.
@@ -788,6 +788,10 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   languages with Indo-Fijian at its national share, raked to that mix
   (sources/NZL/diaspora_ind_national.json). Weights are Asian ethnicity by SA2: Indian ethnicity below
   the national level needs a Stats NZ API key, so the variation is modest.
+- Belgium (D-060) takes the Dutch factor too: ties alone gave Belgian Moroccans 21 % Riffian, close to
+  the Dutch 25 %, and Belgian and Dutch Moroccan migration came from the same provinces in the same
+  years. With Al Hoceima and Nador x 3.24 Belgium is 39 % Riffian (Antwerp 51 %, Brussels 43 %, southern
+  Wallonia 24 %). This borrows the Dutch target rather than a Belgian one; none was found.
 - Known gaps: Germany's "Lebanese" include Mhallami Kurds and Palestinians, not in the confession mix;
   Turkey, Syria, Iraq, Afghanistan, Suriname and the Dutch Caribbean have no regional data here.
   Confidence low (Australian Indians medium). Needs NLD, DEU, AUS and NZL rebuilds.

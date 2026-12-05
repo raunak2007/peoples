@@ -30,7 +30,8 @@ The downloads are in `data/raw/bel/city/` (36 MB). `sources/BEL/fetch_city.py` r
 - Second generation invisible in the counts; no Flemish/Walloon split of the residual (rule 8).
 - D-060: Morocco, Cameroon, Côte d'Ivoire, Ghana, Guinea, Nigeria, Senegal, India, Lebanon and Pakistan are
   placeholders in the crosswalk (BEL overrides), split by province in taxonomy/overlays/convert_bel_diaspora.csv
-  (SCI-weighted origin-region mixes; Moroccans 21 % Riffian instead of 3 %).
+  (SCI-weighted origin-region mixes; Moroccans 39 % Riffian instead of 3 %, with D-061's Dutch
+  calibration of Al Hoceima and Nador).
 
 ## Crosswalk
 
