@@ -861,8 +861,9 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   The in-state share is probably understated (large states' population outweighs distance in SCI).
 - Neighbourhoods: within a row's districts (Delhi's 11 are one row: one GADM 3.6 unit) each group's newcomers
   lean to the sub-districts where it lived in 2011 (location quotient, alpha = 1), raked so the row's
-  newcomers have exactly its mix. Bengali newcomers to Delhi therefore go mostly to Kalkaji (South East),
-  where 2011 Bengali speakers were.
+  newcomers have exactly its mix. Bengali newcomers to Delhi should therefore go mostly to the
+  sub-districts with the most 2011 Bengali speakers (expected: Kalkaji, South East, around CR Park; not
+  checked here, as the C-16 sub-district table is build data).
 - Untested on a real build here (no build data on this machine); checked on a synthetic country (unit totals
   unchanged, the district mix kept, newcomers leaning to their group's sub-districts). Needs an IND build;
   info["overlay_internal_migration"] reports the people moved.

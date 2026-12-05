@@ -7,7 +7,7 @@ populations) and gives them, per district, the mix written here: the 2011 C-16 m
 state, weighted by the state's population x the district's mean Meta Social Connectedness Index to the
 state's districts (the district's ties to itself left out), as for the diaspora splits (D-054 to D-064).
 Within a district the overlay leans each group towards the sub-districts where it already lived in 2011
-(alpha = 1), so Bengali newcomers to Delhi go mostly where Bengalis were (Kalkaji, South East Delhi).
+(alpha = 1), so Bengali newcomers to Delhi go mostly where Bengalis were in 2011.
 
 Districts are geoBoundaries gbOpen IND ADM2 units (names repeated across states qualified as 'ADM1/name'),
 matched to the SCI's GADM 3.6 districts by location (make_deu_nld_aus_nzl_diaspora_splits.areas).
