@@ -885,3 +885,20 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
 - Untested on a real build; checked on a synthetic province (unit totals, minorities and the census total
   kept). Needs a CHN build; info["overlay_internal_migration"]["short_of_totals"] reports any province whose
   fast-growing units could not hold its census total.
+
+## D-067 Canada: post-census newcomers by census division, leaning to local mixes (Dec 2026)
+
+- growth_regions.csv gave the growth overlay each province's newcomers (July 2021-June 2026); inside a
+  province they followed where each origin's groups lived in 2021, so Peel, Toronto and Halton were told
+  apart only by their 2021 mixes. scripts/make_can_growth_regions.py now splits each province total over its
+  census divisions by their own immigrants plus net non-permanent residents, July 2021-June 2025
+  (Statistics Canada 17-10-0153 via the Web Data Service, no key); 105 census divisions with at least 2,000
+  newcomers get rows (place_type unit_group = the CAN adapter's rescale_group, the CDUID), the rest stays
+  in the province row. Province and national totals are unchanged (3,675,954).
+- Each origin's newcomers took the origin's national mix in every unit (India: 43 % Punjabi in Brampton
+  and in Halifax). With `alpha` 1 they now lean towards the mix the origin's groups already have in each
+  unit (location quotient, as in D-065), raked so each origin's national mix is kept.
+- geoBoundaries' Canadian ADM2 are the 76 economic regions (Toronto's covers Toronto, Peel, York, Durham
+  and Halton), hence matching on the census units rather than polygons.
+- Checked on a synthetic province (census division totals, national mix and unit totals kept); not run on
+  a CAN build. The 17-10-0153 shares end in June 2025 while the totals run to June 2026.

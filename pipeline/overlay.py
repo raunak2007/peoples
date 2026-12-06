@@ -656,7 +656,7 @@ def second_generation(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: 
     return c
 
 
-def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
+def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict, units=None) -> pd.DataFrame:
     """Newcomers since the census (taxonomy/overlays/growth_since_census.csv; owner, Dec 2026):
     census counts are scaled to the 2026 total uniformly, which spreads post-census immigration over
     every group. Each origin's net newcomers (people, at `country_total` scale) are added instead,
@@ -665,7 +665,13 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
     (growth_regions.csv: newcomers per admin1) by iterative fitting, seeded by where each origin's
     groups already live; within a region, 70% follow the groups' own distribution and 30% the urban
     population (50/50 when a country has no regional totals). At most 50% (35%) of a unit's people
-    are replaced. Origins listed here get no post-census floors in second_generation."""
+    are replaced. Origins listed here get no post-census floors in second_generation.
+    growth_regions rows with place_type `unit_group` name a census unit group instead (the units'
+    `rescale_group`; Canada: the census division), and an admin1 row then holds what is left of its
+    region outside those groups (D-067). `alpha` (any row of the country) makes each origin's newcomers
+    lean towards the mix its groups already have in each unit (unit u gets group g in proportion to
+    g's share of the origin x (u's share of g / the country's)^alpha, raked to the origin's national
+    mix): India's newcomers to Brampton are mostly Punjabi, to Halifax nearer the national mix."""
     rows = [r for r in _rows("growth_since_census.csv") if r.get("iso3", "").upper() == iso3]
     if not rows:
         return c
@@ -693,12 +699,25 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
     regs = [r for r in _rows("growth_regions.csv") if r.get("iso3", "").upper() == iso3]
     nlab = int(lab.max()) + 1 if len(lab) else 1
     R = {}
+    allpop = np.bincount(lab, weights=cells.pop.astype(np.float64), minlength=nlab)
+    covered = np.zeros(nlab)
+    ug = [r for r in regs if (r.get("place_type") or "").strip() == "unit_group"]
+    if ug and units is not None and "rescale_group" in units.columns:
+        lg = pd.Series(units["rescale_group"].astype(str).to_numpy(), index=units["label"].to_numpy())
+        lg = lg[(lg.index >= 0) & (lg.index < nlab)]
+        for r in ug:
+            ls = lg.index[lg == (r.get("region") or "").strip()].to_numpy()
+            if len(ls):
+                v = np.zeros(nlab); v[ls] = allpop[ls]; covered[ls] = 1.0
+                R["unit_group:" + r["region"].strip()] = (v, (_f(r.get("people")) or 0.0) * s)
     for r in regs:
+        if (r.get("place_type") or "").strip() == "unit_group":
+            continue
         sel = _region_cells(iso3, cells, frozenset([(r.get("region") or "").strip()]))
         if len(sel):
-            v = np.bincount(lab[sel], weights=cells.pop[sel].astype(np.float64), minlength=nlab)
+            v = np.bincount(lab[sel], weights=cells.pop[sel].astype(np.float64), minlength=nlab) * (1 - covered)
             R[r["region"].strip()] = (v, (_f(r.get("people")) or 0.0) * s)
-    allpop = np.bincount(lab, weights=cells.pop.astype(np.float64), minlength=nlab)
+    alpha = next((_f(r.get("alpha") or "") for r in regs if (r.get("alpha") or "").strip()), None)
     urban = _urban_by_label(cells, lab).reindex(range(nlab), fill_value=0.0).to_numpy()
     if R:
         names = list(R)
@@ -740,6 +759,11 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
                 continue
             per += A[i, j] * w / np.sum(w)
         tot = sum(mixes[o].values())
+        if alpha is not None and per.sum() > 0:
+            gs = [g for g in mixes[o] if mixes[o][g] / tot * per.sum() >= 50]
+            for g, v in _lean(per, gs, np.array([mixes[o][g] / tot for g in gs]), by_g, unit_pop, nlab, alpha).items():
+                acc_g[g] = acc_g.get(g, 0.0) + v
+            continue
         for g, wg in mixes[o].items():
             if wg / tot * per.sum() < 50:
                 continue
@@ -774,8 +798,38 @@ def growth(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd
     c, short = _take(c, got, ~_mask(c, lambda g: g in grown))
     c = _add_rows(c, new, "overlay:growth")
     info["overlay_growth"] = {"origins": len(origins), "added": round(float(got.sum())), "short": round(float(short.sum())),
-                              "regions": len(R)}
+                              "regions": len(R), "unit_groups": sum(k.startswith("unit_group:") for k in R)}
     return c
+
+
+def _lean(per: np.ndarray, gs: list, w: np.ndarray, by_g, unit_pop, nlab: int, alpha: float) -> dict:
+    """Split an origin's newcomers per unit (`per`) over its groups `gs` (national mix `w`), leaning
+    towards each unit's own mix of those groups (location quotient ^ alpha, clipped 0.05-20) and raked
+    so the groups' totals keep the national mix (D-067)."""
+    if not gs:
+        return {}
+    w = w / w.sum()
+    up = unit_pop.reindex(range(nlab), fill_value=0.0).to_numpy()
+    on = np.flatnonzero(per > 0)
+    H = np.zeros((len(on), len(gs)))
+    for j, g in enumerate(gs):
+        if g in by_g.index.get_level_values(0):
+            x = by_g.loc[g].reindex(range(nlab), fill_value=0.0).to_numpy()
+            H[:, j] = x[on]
+            nat = x.sum() / max(up.sum(), 1e-9)
+            H[:, j] = np.divide(H[:, j], up[on], out=np.zeros(len(on)), where=up[on] > 0) / nat if nat > 0 else 1.0
+        else:
+            H[:, j] = 1.0
+    M = np.clip(H, 0.05, 20.0) ** alpha * w[None, :]
+    rows, cols = per[on], w * per[on].sum()
+    for _ in range(30):
+        M *= (rows / np.maximum(M.sum(axis=1), 1e-12))[:, None]
+        M *= (cols / np.maximum(M.sum(axis=0), 1e-12))[None, :]
+    M *= (rows / np.maximum(M.sum(axis=1), 1e-12))[:, None]
+    out = {}
+    for j, g in enumerate(gs):
+        v = np.zeros(nlab); v[on] = M[:, j]; out[g] = v
+    return out
 
 
 def region_split(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict) -> pd.DataFrame:
@@ -1522,7 +1576,7 @@ def apply(iso3: str, c: pd.DataFrame, lab: np.ndarray, cells, info: dict, units=
     c = region_split(iso3, c, lab, cells, info)
     c, lab = camps(iso3, c, lab, cells, info)
     c = second_generation(iso3, c, lab, cells, info)
-    c = growth(iso3, c, lab, cells, info)
+    c = growth(iso3, c, lab, cells, info, units)
     c = white_latam(iso3, c, info)
     c = european_minority(iso3, c, lab, cells, info)
     c, lab = minorities(iso3, c, lab, cells, info)

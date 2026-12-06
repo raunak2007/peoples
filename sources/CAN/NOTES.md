@@ -58,3 +58,7 @@ D-057: Indian, Filipino, Pakistani, Nigerian, Ghanaian, Ethiopian and Lebanese a
 through resolve and are split by census subdivision in taxonomy/overlays/convert_can_diaspora.csv,
 which also turns part of Mestizo Mexicans and Ladino Guatemalans Indigenous
 (scripts/make_can_diaspora_splits.py).
+
+- D-067: post-census newcomers (growth_since_census.csv) are placed by census division
+  (growth_regions.csv, scripts/make_can_growth_regions.py; the adapter's rescale_group is the CDUID) and lean
+  towards each unit's own mix of the origin's groups (alpha 1).
