@@ -79,10 +79,30 @@ help here.
 
 Foochow: the ACS "Fuchow" category is near zero (1,315 nationally) because speakers answer
 "Chinese" or Mandarin. Queens (58k) and Brooklyn (19k) have large unnamed "Chinese" remainders,
-consistent with that. Published estimates for New York City range from 70,000+ (older counts) to
-150,000-200,000 (community estimates), centred on Sunset Park and East Broadway. Shares of 25%
-(Brooklyn), 20% (Manhattan) and 10% (Queens) give about 100,000, the low end. OpenStreetMap has
-Fuzhou restaurants in Manhattan's Chinatown, Queens and Staten Island (only 5 tagged nationally).
+consistent with that. Published estimates are 70,000 to 200,000 for New York City and 150,000 to
+300,000 nationally.
+
+So the Foochow shares come from surnames (`scripts/foochow_surnames.py`). Zheng and Lin are common in
+Fuzhou and rare in most of China, Zhang and Wang the reverse. Counts of eight surnames are fitted as a
+mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
+
+- National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
+  perturbed). It has 43,117 Zheng and 122,053 Zhang.
+- By place, owner names in public property records: ten counties, plus Connecticut and North Carolina
+  pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
+  Cantonese keeps its ACS share. Fairfield and New Haven both use the Connecticut statewide counts.
+- Manhattan stays at 20% from published estimates. Its owners show few Fujianese surnames, but its
+  Fuzhounese around East Broadway mostly rent.
+
+Scaled to 4.77 M, the rows give about 458,000 Foochow nationally and 201,000 in New York City, the top
+of the published range for the city. The two national figures share the same profiles, so they are not
+fully independent.
+
+Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
+also has many Zhengs and could inflate Queens. Owners are not residents. Other listed counties,
+including all of California, Texas, Massachusetts and Nassau NY, have no owner data here and stay at 0,
+which is an undercount. Restaurant names only agree qualitatively: New York City inspection records
+list Fuzhou or Changle names in Sunset Park, East Broadway and Flushing.
 
 The data is from 2009-2013. Mainland (Mandarin-speaking) migration since then has lowered the
 Cantonese share among recent arrivals. English-only Chinese Americans, who are not in the
@@ -92,8 +112,8 @@ directions.
 | County | Chinese speakers (ACS 2009-13) | Cantonese | Foochow | Left unspecified |
 |---|---:|---:|---:|---:|
 | California/Los Angeles | 174,385 | 0.44 | 0.00 | 0.56 |
-| New York/Queens | 120,505 | 0.35 | 0.10 | 0.55 |
-| New York/Kings | 91,845 | 0.52 | 0.25 | 0.23 |
+| New York/Queens | 120,505 | 0.39 | 0.39 | 0.22 |
+| New York/Kings | 91,845 | 0.70 | 0.22 | 0.08 |
 | California/Santa Clara | 72,550 | 0.30 | 0.00 | 0.70 |
 | California/San Francisco | 72,135 | 0.84 | 0.00 | 0.16 |
 | California/Alameda | 69,165 | 0.64 | 0.00 | 0.36 |
@@ -107,7 +127,7 @@ directions.
 | California/San Mateo | 26,745 | 0.68 | 0.00 | 0.32 |
 | Maryland/Montgomery | 26,460 | 0.25 | 0.00 | 0.75 |
 | California/Sacramento | 19,540 | 0.80 | 0.00 | 0.20 |
-| Pennsylvania/Philadelphia | 18,725 | 0.55 | 0.00 | 0.45 |
+| Pennsylvania/Philadelphia | 18,725 | 0.55 | 0.35 | 0.10 |
 | California/Contra Costa | 17,545 | 0.55 | 0.00 | 0.45 |
 | Hawaii/Honolulu | 16,790 | 0.62 | 0.00 | 0.38 |
 | Virginia/Fairfax | 16,565 | 0.33 | 0.00 | 0.67 |
@@ -116,9 +136,9 @@ directions.
 | Nevada/Clark | 15,495 | 0.53 | 0.00 | 0.47 |
 | Massachusetts/Suffolk | 14,645 | 0.63 | 0.00 | 0.37 |
 | Texas/Fort Bend | 14,190 | 0.40 | 0.00 | 0.60 |
-| New York/Suffolk | 8,400 | 0.42 | 0.00 | 0.58 |
-| New York/Richmond | 8,270 | 0.89 | 0.00 | 0.11 |
-| Rest of the US | 518,625 | 0.34 | 0.00 | 0.66 |
+| New York/Suffolk | 8,400 | 0.42 | 0.18 | 0.39 |
+| New York/Richmond | 8,270 | 0.89 | 0.10 | 0.01 |
+| Rest of the US | 518,625 | 0.34 | 0.17 | 0.49 |
 
 ## Elsewhere
 

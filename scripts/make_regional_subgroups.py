@@ -41,6 +41,8 @@ import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from foochow_surnames import COUNTIES as SURNAME_COUNTIES, REST as SURNAME_REST, foochow_share
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "taxonomy" / "overlays" / "convert_regional_subgroups.csv"
 DIASPORA = ROOT / "taxonomy" / "diaspora_overrides.csv"
@@ -95,15 +97,16 @@ HUBS = {
 }
 ISO = {"USA": "USA", "CAN": "CAN"}
 
-# Fuzhounese (Foochow) in New York City: no census category ("Fuchow" is near zero in the ACS because
-# speakers answer "Chinese" or Mandarin). Shares of each borough's Chinese, set so the city total is
-# about 100,000, the low end of published estimates (70,000+ in older counts; 150,000-200,000 cited
-# by community estimates), with Sunset Park and Manhattan's East Broadway the main centres.
-FUZHOU = {"Kings County, NY": 0.25, "New York County, NY": 0.20, "Queens County, NY": 0.10}
-FUZHOU_CITE = ("Fuzhounese in NYC: no census category; estimates range from 70,000+ (older counts) to "
-               "150,000-200,000 (community estimates), centred on Sunset Park (Brooklyn) and East Broadway "
-               "(Manhattan); Guest, God in Chinatown (NYU Press 2003); Wikipedia 'Fuzhounese Americans' and "
-               "'Chinatowns in Brooklyn'. Shares here give about 100,000, the low end")
+# Fuzhounese (Foochow): no census category ("Fuchow" is near zero in the ACS because speakers answer
+# "Chinese" or Mandarin). Shares come from surnames in property records (foochow_surnames.py). Manhattan
+# keeps a published-estimate share, because its Fuzhounese (East Broadway) mostly rent.
+FUZHOU = {"New York County, NY": 0.20}
+FUZHOU_CITE = ("Fuzhounese in Manhattan: no census category; share set from published NYC estimates (70,000+ to "
+               "150,000-200,000), centred on East Broadway; Guest, God in Chinatown (NYU Press 2003); Wikipedia "
+               "'Fuzhounese Americans'")
+SURNAME_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Huang, Li) of property owners in public "
+                "parcel records, December 2026, fitted to origin profiles that are partly assumed; "
+                "scripts/foochow_surnames.py")
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
          "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia",
@@ -273,6 +276,42 @@ def check_names(rows, usa_adm2: Path | None):
         raise SystemExit(f"county names not in geoBoundaries USA ADM2: {bad}")
 
 
+def chinese_american_rows(acs_county: Path, acs_state: Path) -> list[dict]:
+    rows = []
+    co, stt = acs_tables(acs_county), acs_tables(acs_state)
+    def cant(d):
+        n = sum(d.get(x, 0) for x in NAMED)
+        return d.get("Cantonese", 0) / n if n else 0.0
+    listed = {n: d for n, d in co.items() if d.get("Chinese", 0) >= CHINESE_MIN}
+    for n, d in sorted(listed.items(), key=lambda x: -x[1]["Chinese"]):
+        cs = cant(d)
+        fz = foochow_share(SURNAME_COUNTIES[n], cs) if n in SURNAME_COUNTIES else FUZHOU.get(n, 0.0)
+        fz_cite = SURNAME_CITE if n in SURNAME_COUNTIES else FUZHOU_CITE
+        # the surname share is taken out of the non-Cantonese part, so Cantonese keeps its ACS share
+        c_final = cs if n in SURNAME_COUNTIES else cs * (1 - fz)
+        mix = "|".join(f"{g}:{w:.3f}" for g, w in (("eas.han.cantonese", c_final), ("eas.han.foochow", fz)) if w > 0)
+        rows.append(dict(iso3="USA", place_type="admin2", place_name=county_place(n), from_group="eas.han.unspecified",
+                         to_mix=mix, share_of_from=f"{c_final + fz:.3f}",
+                         source=ACS_CITE + ("; " + fz_cite if fz else ""), url=ACS_URL, year="2013",
+                         confidence="medium" if not fz else "low",
+                         note=f"{TAG}: {n}: {int(d['Chinese']):,} Chinese speakers, Cantonese {cs:.2f} of named"))
+    tot, lt = Counter(), Counter()
+    for d in stt.values():
+        tot.update(d)
+    for d in listed.values():
+        lt.update(d)
+    rest = {x: tot[x] - lt[x] for x in tot}
+    rs = cant(rest)
+    fz = foochow_share(SURNAME_REST, rs)
+    c_final = rs
+    rows.append(dict(iso3="USA", place_type="*", place_name="*", from_group="eas.han.unspecified",
+                     to_mix=f"eas.han.cantonese:{c_final:.3f}|eas.han.foochow:{fz:.3f}", share_of_from=f"{c_final + fz:.3f}",
+                     source=ACS_CITE + f"; all counties not listed (US total minus {len(listed)} counties); " + SURNAME_CITE,
+                     url=ACS_URL, year="2013", confidence="low", note=f"{TAG}: rest of the US"))
+    print(f"\nUS Cantonese share of named: national {cant(tot):.3f}, rest of country {rs:.3f}, {len(listed)} county rows")
+    return rows
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sci-bd", type=Path, required=True)
@@ -345,32 +384,7 @@ def main():
             print(f"  {', '.join(names[gid][::-1]):34s} syl {cal_syl(sh[gid]['syl']):.2f}  ctg {cal_ctg(sh[gid]['ctg']):.2f}")
 
     # 3. Chinese Americans by county.
-    co, stt = acs_tables(a.acs_county), acs_tables(a.acs_state)
-    def cant(d):
-        n = sum(d.get(x, 0) for x in NAMED)
-        return d.get("Cantonese", 0) / n if n else 0.0
-    listed = {n: d for n, d in co.items() if d.get("Chinese", 0) >= CHINESE_MIN}
-    for n, d in sorted(listed.items(), key=lambda x: -x[1]["Chinese"]):
-        cs, fz = cant(d), FUZHOU.get(n, 0.0)
-        c_final = cs * (1 - fz)
-        mix = "|".join(f"{g}:{w:.3f}" for g, w in (("eas.han.cantonese", c_final), ("eas.han.foochow", fz)) if w > 0)
-        rows.append(dict(iso3="USA", place_type="admin2", place_name=county_place(n), from_group="eas.han.unspecified",
-                         to_mix=mix, share_of_from=f"{c_final + fz:.3f}",
-                         source=ACS_CITE + ("; " + FUZHOU_CITE if fz else ""), url=ACS_URL, year="2013",
-                         confidence="medium" if not fz else "low",
-                         note=f"{TAG}: {n}: {int(d['Chinese']):,} Chinese speakers, Cantonese {cs:.2f} of named"))
-    tot, lt = Counter(), Counter()
-    for d in stt.values():
-        tot.update(d)
-    for d in listed.values():
-        lt.update(d)
-    rest = {x: tot[x] - lt[x] for x in tot}
-    rs = cant(rest)
-    rows.append(dict(iso3="USA", place_type="*", place_name="*", from_group="eas.han.unspecified",
-                     to_mix="eas.han.cantonese:1", share_of_from=f"{rs:.3f}",
-                     source=ACS_CITE + f"; all counties not listed (US total minus {len(listed)} counties)",
-                     url=ACS_URL, year="2013", confidence="medium", note=f"{TAG}: rest of the US"))
-    print(f"\nUS Cantonese share of named: national {cant(tot):.3f}, rest of country {rs:.3f}, {len(listed)} county rows")
+    rows += chinese_american_rows(a.acs_county, a.acs_state)
 
     # 4. National Han splits elsewhere.
     rows += [

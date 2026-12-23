@@ -1,0 +1,84 @@
+"""Fujianese (Fuzhounese) share of Chinese Americans, estimated from surnames (D-051).
+
+No census category works ("Fuchow" totals 1,315 in the ACS), but surnames differ: Zheng and Lin are
+common in Fuzhou and rare in most of China, Zhang and Wang the reverse. Counts of eight pinyin
+surnames are fitted as a mix of four origin profiles (Fuzhou, other mainland, Guangdong, Taiwan) by
+non-negative least squares. Each fit is repeated with the profiles perturbed (log-normal, sd 0.2).
+
+Counts
+  US            Census Bureau, 2020 Census last names (Names2020_LastNames_RaceHispanic.xlsx): people.
+  Counties      Property records whose owner name starts with the surname, read December 2026: NYC DOF
+                assessment roll 2026 (8y4t-faws), Philadelphia OPA, NYS Tax Parcels Public, Florida
+                Statewide Cadastral, Connecticut CAMA 2025, NC OneMap parcels. Homes, not people.
+Profiles (% of each origin's people) are approximate and partly ASSUMED. Reported for Fuzhou: Chen 13.4,
+Lin 12.9, Huang 4.7 (2020 census, city). Chen is set higher because Changle, a main sending
+area, is reported at 27%. The other Fuzhou values are set from rank order.
+
+Run directly to print the estimates.
+"""
+from __future__ import annotations
+
+import itertools
+
+import numpy as np
+
+SURNAMES = ("ZHENG", "ZHANG", "LIN", "CHEN", "WANG", "LIU", "HUANG", "LI")
+PROFILES = np.array([
+    [5.5, 3.8, 13.5, 15.0, 4.0, 3.0, 4.7, 3.4],   # Fuzhou
+    [0.8, 7.2, 0.7, 4.0, 7.6, 5.6, 1.6, 7.8],     # other mainland
+    [1.6, 5.0, 4.0, 9.5, 1.6, 4.0, 7.5, 7.0],     # Guangdong, pinyin spellings
+    [0.1, 0.3, 8.3, 11.1, 4.1, 3.2, 6.0, 0.6],    # Taiwan, spellings shared with pinyin
+]) / 100
+US_2020 = (43117, 122053, 116776, 233798, 169987, 127257, 98330, 165790)
+CT = (184, 442, 430, 837, 634, 405, 273, 545)
+NC = (479, 1301, 982, 1744, 1698, 1116, 656, 1417)
+COUNTIES = {
+    "Queens County, NY": (1915, 1756, 3982, 5661, 2417, 1822, 1740, 2597),
+    "Kings County, NY": (756, 740, 1662, 3145, 683, 919, 1158, 1781),
+    "Richmond County, NY": (441, 360, 922, 1687, 312, 411, 552, 813),
+    "Suffolk County, NY": (59, 103, 159, 291, 144, 123, 99, 208),
+    "Westchester County, NY": (63, 200, 120, 281, 281, 178, 101, 187),
+    "Philadelphia County, PA": (1485, 1078, 2346, 3519, 996, 1249, 1104, 1697),
+    "Broward County, FL": (69, 159, 194, 495, 240, 207, 190, 323),
+    "Wake County, NC": (166, 602, 316, 665, 754, 498, 271, 569),
+    "Fairfield County, CT": CT,      # statewide counts: the CT layer has towns, not counties
+    "New Haven County, CT": CT,
+}
+REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed
+
+
+def _nnls(a, y):
+    """Exact non-negative least squares for a few columns: best feasible subset."""
+    best, out = np.inf, np.zeros(a.shape[1])
+    for k in range(1, a.shape[1] + 1):
+        for sub in map(list, itertools.combinations(range(a.shape[1]), k)):
+            x = np.linalg.lstsq(a[:, sub], y, rcond=None)[0]
+            r = ((a[:, sub] @ x - y) ** 2).sum()
+            if (x >= 0).all() and r < best:
+                best, out = r, np.zeros(a.shape[1])
+                out[sub] = x
+    return out
+
+
+def fit(counts, draws=400, sd=0.2, seed=0):
+    """(5th, 50th, 95th percentile) of Fujianese people or homes, and of their non-Guangdong share."""
+    y = np.array(counts, float)
+    w = 1 / np.sqrt(np.maximum(y, 5) + (0.08 * y) ** 2)
+    rng, n, g = np.random.default_rng(seed), [], []
+    for _ in range(draws):
+        p = PROFILES * np.exp(rng.normal(0, sd, PROFILES.shape))
+        x = _nnls(p.T * w[:, None], y * w)
+        n.append(x[0])
+        g.append(x[0] / max(x[0] + x[1] + x[3], 1e-9))
+    return np.percentile(n, [5, 50, 95]), np.percentile(g, [5, 50, 95])
+
+
+def foochow_share(counts, cantonese):
+    """Fujianese share of a place's Chinese: their share of non-Cantonese owners x (1 - Cantonese)."""
+    return round(float(fit(counts)[1][1]) * (1 - cantonese), 3)
+
+
+if __name__ == "__main__":
+    print("US people, 5/50/95%:", fit(US_2020)[0].round(-3))
+    for k, v in {**COUNTIES, "Rest (CT+NC)": REST}.items():
+        print(f"{k:26s} share of non-Cantonese {fit(v)[1].round(2)}")
