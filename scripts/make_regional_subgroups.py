@@ -116,9 +116,11 @@ WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Hua
 # circles raise the others. A convert row only moves people who are still unspecified, so a circle's row
 # carries (area - base) / (1 - base). Circles must not overlap, or the overlap is converted twice.
 # (lon, lat, km) are fitted to the 2020-2024 ACS tract counts of people born in China and Hong Kong
-# (B05006). In Alameda each area's circles hold 93-98% of its immigrants. In Los Angeles the areas
-# interlock, so the circles hold 82%, 93% and 61%. The rest get the base share or a neighbour's.
-AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County"}
+# (B05006). They hold 93-98% of each area's immigrants in Alameda, 95% and 87% in San Mateo and 89%
+# and 83% in Santa Clara (these two with each tract spread over its area). In Los Angeles the areas
+# interlock, so they hold 82%, 93% and 61%. The rest get the base share or a neighbour's.
+AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
+             "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County"}
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -130,6 +132,12 @@ AREA_CIRCLES = {
               ("Monterey Park to West Covina", "Azusa", -117.897, 34.146, 2.7),
               ("Arcadia, San Gabriel, Pasadena", "Pasadena and San Marino", -118.163, 34.147, 4.8),
               ("Arcadia, San Gabriel, Pasadena", "Arcadia and Temple City", -118.058, 34.140, 4.3)],
+    "06081": [("Daly City to San Bruno", "Daly City, Pacifica and South San Francisco", -122.443, 37.657, 6.0),
+              ("Millbrae, Burlingame, north San Mateo", "Millbrae and Burlingame", -122.368, 37.574, 4.8)],
+    "06085": [("Milpitas, East San Jose, Evergreen", "Milpitas, Berryessa and East San Jose", -121.830, 37.419, 8.2),
+              ("Milpitas, East San Jose, Evergreen", "Evergreen", -121.766, 37.296, 5.9),
+              ("Sunnyvale, Santa Clara, central San Jose", "Sunnyvale and Santa Clara", -121.996, 37.369, 5.4),
+              ("Sunnyvale, Santa Clara, central San Jose", "Central San Jose", -121.892, 37.310, 4.6)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -287,8 +295,9 @@ def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
     a0 = AREA_BASE[fips]
     base = float(areas[a0]["share"])
     circles = AREA_CIRCLES[fips]
-    for i, (_, n1, x1, y1, r1) in enumerate(circles):
-        for _, n2, x2, y2, r2 in circles[:i]:
+    everywhere = [c for cs in AREA_CIRCLES.values() for c in cs]   # neighbouring counties' circles count too
+    for i, (_, n1, x1, y1, r1) in enumerate(everywhere):
+        for _, n2, x2, y2, r2 in everywhere[:i]:
             if math.hypot((x1 - x2) * 111.32 * math.cos(math.radians(y1)), (y1 - y2) * 110.57) <= r1 + r2:
                 raise SystemExit(f"circles overlap: {n1} / {n2}")
     say = lambda a: (f"{int(areas[a]['speakers']):,} Chinese speakers, Cantonese {float(areas[a]['share']):.2f} "

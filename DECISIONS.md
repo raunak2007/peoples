@@ -626,7 +626,8 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
     first use of the SCI in this project.
   - Chinese Americans: per county (62 counties with 5,000+ Chinese speakers, plus the rest of the
     country), the Cantonese share of Cantonese and Mandarin speakers in the ACS 2020-2024 PUMS
-    (Alameda and Los Angeles counties CA split into four areas each, 0.21 to 0.76 and 0.26 to 0.65);
+    (four California counties split into areas: Alameda 0.21 to 0.76, Los Angeles 0.26 to 0.65, San
+    Mateo 0.27 to 0.88, Santa Clara 0.18 to 0.47);
     Foochow from surnames of property owners in twelve counties and a pooled background, Nassau NY
     from surnames in professional registers, Manhattan from published estimates (about 442,000
     nationally, low confidence; the 2020 Census surname file gives about 434,000, range 290,000 to 620,000). The remainder stays Han, unspecified (mostly

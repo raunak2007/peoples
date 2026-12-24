@@ -79,8 +79,8 @@ An earlier version of these rows used the 2009-2013 table, where the national sh
 newer share is lower in 46 of the 62 counties, and in 30 of them by more than its margin of error.
 Queens, Brooklyn, Los Angeles and San Francisco moved by about 0.04 or less.
 
-Alameda and Los Angeles counties are split, because their parts differ too much for one share
-(`scripts/cantonese_pums_areas_2020_2024.csv`). Alameda:
+Alameda, Los Angeles, San Mateo and Santa Clara counties are split, because their parts differ too
+much for one share (`scripts/cantonese_pums_areas_2020_2024.csv`). Alameda:
 
 | Area | Chinese speakers | Cantonese (90% margin) | How it is placed |
 |---|---:|---:|---|
@@ -109,6 +109,24 @@ falls in a neighbour's circle, San Gabriel city among them, and gets 0.56. The c
 on the test grid against 0.41 in the survey. Weighted by those immigrants, a tract's share is on average
 0.03 from its area's survey share. With one share for the whole county it was 0.13. No circle reaches
 immigrants in Orange, San Bernardino or Ventura counties.
+
+San Mateo and Santa Clara:
+
+| Area | Chinese speakers | Cantonese (90% margin) | How it is placed | Average on map |
+|---|---:|---:|---|---:|
+| Daly City, Pacifica, South San Francisco, San Bruno | 28,501 | 0.88 (±0.03) | circle | 0.85 |
+| Millbrae, Burlingame, north San Mateo | 12,549 | 0.51 (±0.08) | circle | 0.49 |
+| Rest of San Mateo County, with Foster City, Redwood City and Menlo Park | 26,259 | 0.27 (±0.04) | county row | 0.27 |
+| Milpitas, Berryessa, East San Jose, Evergreen, with Morgan Hill and Gilroy | 44,192 | 0.47 (±0.05) | two circles | 0.44 |
+| Sunnyvale, Santa Clara, central and north San Jose | 54,431 | 0.27 (±0.04) | two circles | 0.26 |
+| Rest of Santa Clara County, with Cupertino, Palo Alto and Almaden | 86,054 | 0.18 (±0.03) | county row | 0.18 |
+
+The averages spread each tract's immigrants over a disc of the tract's area, because Daly City's tracts
+sit right on the county line. The circles hold 95% and 87% of the first two San Mateo areas' immigrants
+and 89% and 83% of the first two Santa Clara areas'. San Mateo averages 0.55 (0.57 if every tract had its
+area's share) and Santa Clara 0.26 (0.27). The Daly City circle crosses the San Francisco line by about
+350 m. That raises about 1,500 of San Francisco's 94,000 immigrants from 0.81 to 0.97. Gilroy and Morgan
+Hill are outside the circles and get 0.18.
 
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
@@ -156,14 +174,14 @@ low confidence.
 |---|---:|---:|---:|---:|---:|
 | California/Los Angeles (split, see above) | 370,495 | 0.41 (±0.02) | 0.26 to 0.65 | 0.00 | 0.35 to 0.74 |
 | New York/Queens | 213,990 | 0.40 (±0.03) | 0.40 | 0.38 | 0.22 |
-| California/Santa Clara | 184,677 | 0.28 (±0.02) | 0.28 | 0.00 | 0.72 |
+| California/Santa Clara (split, see above) | 184,677 | 0.28 (±0.02) | 0.18 to 0.47 | 0.00 | 0.53 to 0.82 |
 | New York/Kings | 165,721 | 0.73 (±0.03) | 0.73 | 0.20 | 0.07 |
 | California/Alameda (split, see above) | 145,395 | 0.55 (±0.02) | 0.21 to 0.76 | 0.00 | 0.24 to 0.79 |
 | California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
 | Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |
 | California/Orange | 91,026 | 0.24 (±0.03) | 0.24 | 0.00 | 0.76 |
 | New York/New York | 79,050 | 0.46 (±0.06) | 0.37 | 0.20 | 0.43 |
-| California/San Mateo | 67,309 | 0.60 (±0.04) | 0.60 | 0.00 | 0.40 |
+| California/San Mateo (split, see above) | 67,309 | 0.60 (±0.04) | 0.27 to 0.88 | 0.00 | 0.12 to 0.73 |
 | Illinois/Cook | 67,092 | 0.51 (±0.05) | 0.51 | 0.06 | 0.44 |
 | Massachusetts/Middlesex | 60,396 | 0.31 (±0.04) | 0.31 | 0.00 | 0.69 |
 | California/San Diego | 50,518 | 0.31 (±0.05) | 0.31 | 0.00 | 0.69 |
