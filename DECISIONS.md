@@ -636,9 +636,10 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
     Honolulu split into Waikiki to Manoa 0.35 and 0.05, the rest 0.63 and 0.08;
     Clark NV split on Cantonese only, Spring Valley 0.55, the rest 0.34;
     San Bernardino split on Cantonese only, Chino 0.18, the rest 0.32;
+    Riverside split on Cantonese only, Eastvale and Jurupa Valley 0.12, the rest 0.31;
     Fort Bend TX split into the Katy side 0.12 and the rest 0.31, both 0.05 Foochow);
-    Foochow from surnames of property owners in seventeen counties and a pooled background, Nassau NY
-    from surnames in professional registers, Manhattan from published estimates (about 478,000
+    Foochow from surnames of property owners in eighteen counties and a pooled background, Nassau NY
+    from surnames in professional registers, Manhattan from published estimates (about 479,000
     nationally, low confidence; the 2020 Census surname file gives about 434,000, range 290,000 to 620,000). The remainder stays Han, unspecified (mostly
     Mandarin speakers from many
     provinces, which the ACS cannot place). Canada, Australia, New Zealand: national Cantonese

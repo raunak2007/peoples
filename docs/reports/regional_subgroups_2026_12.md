@@ -243,6 +243,19 @@ counted only owners who get their mail at the property. Both ranges come close t
 stays at 0 because I only have names from licence lists there. The circles hold 87% of the immigrants from
 China and Hong Kong outside Chino in San Bernardino and 97% of those outside the Katy side in Fort Bend.
 
+Riverside County CA is split on Cantonese only, without the correction:
+
+| Area | Chinese speakers | Cantonese (90% margin) | Average on map |
+|---|---:|---:|---:|
+| Eastvale, Jurupa Valley | 8,342 | 0.12 (±0.10) | 0.12 |
+| Rest of Riverside County | 15,697 | 0.31 (±0.08) | 0.28 |
+
+Five circles hold 87% of the immigrants from China and Hong Kong outside Eastvale and Jurupa Valley.
+Real estate licensees and health providers there suggest 6% to 8% Foochow. I left it at 0 because licence
+lists disagree with owner names elsewhere. Snohomish County WA is not split but gets 4% Foochow from about
+1,800 owner names in the county's parcel layer (range 1% to 7%). I counted only owners who get their mail
+at the property.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -257,7 +270,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 
 - National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
-- By place, owner names in public property records: seventeen counties, plus Connecticut and North Carolina
+- By place, owner names in public property records: eighteen counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
   Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
   Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
@@ -269,7 +282,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 - Manhattan stays at 20% overall from published estimates, nearly all of it in community district 3. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 478,000 Foochow nationally and 208,000 in New York City, just
+Scaled to 4.77 M, the rows give about 479,000 Foochow nationally and 208,000 in New York City, just
 above the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
@@ -316,7 +329,7 @@ low confidence.
 | Texas/Collin | 27,892 | 0.24 (±0.07) | 0.24 | 0.00 | 0.76 |
 | Virginia/Fairfax | 27,700 | 0.26 (±0.06) | 0.26 | 0.00 | 0.74 |
 | Arizona/Maricopa | 27,284 | 0.30 (±0.08) | 0.30 | 0.04 | 0.66 |
-| California/Riverside | 24,039 | 0.25 (±0.07) | 0.25 | 0.00 | 0.75 |
+| California/Riverside (split, see above) | 24,039 | 0.25 (±0.07) | 0.12 to 0.31 | 0.00 | 0.69 to 0.88 |
 | New Jersey/Middlesex | 23,331 | 0.30 (±0.06) | 0.30 | 0.00 | 0.70 |
 | New Jersey/Hudson | 19,863 | 0.22 (±0.06) | 0.22 | 0.00 | 0.78 |
 | New Jersey/Bergen | 18,077 | 0.37 (±0.08) | 0.37 | 0.00 | 0.63 |
@@ -328,7 +341,7 @@ low confidence.
 | New York/Suffolk | 13,160 | 0.40 (±0.08) | 0.40 | 0.19 | 0.41 |
 | North Carolina/Wake | 12,506 | 0.20 (±0.08) | 0.20 | 0.13 | 0.66 |
 | New Jersey/Somerset | 12,027 | 0.20 (±0.08) | 0.20 | 0.00 | 0.80 |
-| Washington/Snohomish | 11,812 | 0.36 (±0.09) | 0.36 | 0.00 | 0.64 |
+| Washington/Snohomish | 11,812 | 0.36 (±0.09) | 0.36 | 0.04 | 0.61 |
 | Pennsylvania/Allegheny | 11,122 | 0.17 (±0.09) | 0.17 | 0.00 | 0.83 |
 | Ohio/Franklin | 11,099 | 0.25 (±0.12) | 0.25 | 0.00 | 0.75 |
 | Maryland/Howard | 10,940 | 0.46 (±0.13) | 0.46 | 0.00 | 0.54 |

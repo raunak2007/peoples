@@ -129,7 +129,8 @@ AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "25021": "Rest of Norfolk County", "25017": "Rest of Middlesex County",
              "53033": "Rest of King County",
              "15003": "Waikiki, Makiki, Manoa", "32003": "Rest of Clark County",
-             "06071": "Chino, Chino Hills", "48157": "Katy side, Cinco Ranch, Fulshear"}   # not listed: the lowest value of each group in any area
+             "06071": "Chino, Chino Hills", "48157": "Katy side, Cinco Ranch, Fulshear",
+             "06065": "Eastvale, Jurupa Valley"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -186,6 +187,11 @@ AREA_CIRCLES = {
               ("Rest of San Bernardino County", "San Bernardino, Loma Linda and Redlands", -117.242, 34.144, 14.98),
               ("Rest of San Bernardino County", "Victorville and Hesperia", -117.37, 34.457, 11.18)],
     "48157": [("Rest of Fort Bend County", "Sugar Land, Missouri City and Richmond", -95.637, 29.527, 14.98)],
+    "06065": [("Rest of Riverside County", "Riverside", -117.336, 33.937, 9.11),
+              ("Rest of Riverside County", "Corona and Lake Elsinore", -117.530, 33.801, 14.15),
+              ("Rest of Riverside County", "Temecula, Murrieta and Menifee", -117.164, 33.579, 14.99),
+              ("Rest of Riverside County", "Moreno Valley and San Jacinto", -117.086, 33.873, 14.96),
+              ("Rest of Riverside County", "Palm Springs and Palm Desert", -116.381, 33.774, 14.98)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

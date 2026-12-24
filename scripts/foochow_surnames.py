@@ -51,6 +51,7 @@ COUNTIES = {
     "Wake County, NC": (166, 602, 316, 665, 754, 498, 271, 569),
     "Suffolk County, MA": (62, 416, 213, 531, 504, 305, 250, 421),      # City of Boston only
     "Maricopa County, AZ": (61, 277, 332, 543, 495, 403, 268, 388),    # Assessor parcels, mail goes to the property
+    "Snohomish County, WA": (48, 254, 140, 295, 375, 249, 142, 284),    # same, county parcel layer
     "Cook County, IL": (293, 992, 704, 1760, 1262, 1040, 811, 1390),
     "Fairfield County, CT": CT,      # statewide counts: the CT layer has towns, not counties
     "New Haven County, CT": CT,
