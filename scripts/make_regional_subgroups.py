@@ -128,7 +128,8 @@ AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "36061": "Rest of Manhattan",
              "25021": "Rest of Norfolk County", "25017": "Rest of Middlesex County",
              "53033": "Rest of King County",
-             "15003": "Waikiki, Makiki, Manoa", "32003": "Rest of Clark County"}   # not listed: the lowest value of each group in any area
+             "15003": "Waikiki, Makiki, Manoa", "32003": "Rest of Clark County",
+             "06071": "Chino, Chino Hills", "48157": "Katy side, Cinco Ranch, Fulshear"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -180,6 +181,11 @@ AREA_CIRCLES = {
               ("Rest of Oahu", "Pearl City, Mililani and Ewa", -158.072, 21.399, 11.9),
               ("Rest of Oahu", "East Honolulu", -157.722, 21.256, 10.12)],
     "32003": [("Spring Valley", "Spring Valley", -115.312, 36.079, 7.01)],
+    "06071": [("Rest of San Bernardino County", "Rancho Cucamonga, Upland and Fontana", -117.557, 34.177, 13.76),
+              ("Rest of San Bernardino County", "Ontario", -117.613, 34.017, 4.6),
+              ("Rest of San Bernardino County", "San Bernardino, Loma Linda and Redlands", -117.242, 34.144, 14.98),
+              ("Rest of San Bernardino County", "Victorville and Hesperia", -117.37, 34.457, 11.18)],
+    "48157": [("Rest of Fort Bend County", "Sugar Land, Missouri City and Richmond", -95.637, 29.527, 14.98)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -365,7 +371,7 @@ def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
         s, left = cant[a], 1 - base - fbase
         raised = f"{base:.2f} to {s:.2f}" + (f", Foochow {fbase:.2f} to {fz[a]:.2f}" if has_fz else "")
         rows.append(dict(common, place_type="point", place_name=f"{county_place(county)}: {name}", lon=lon, lat=lat,
-                         radius_km=km, **mix((s - base) / left, (fz[a] - fbase) / left),
+                         radius_km=km, **mix((s - base) / left, max(0, fz[a] - fbase) / left),
                          confidence="low" if has_fz or float(areas[a]["moe"]) >= 0.10 else "medium",
                          note=f"{TAG}: {a}: {say(a)}. Raises the county row's {raised}"))
     return rows

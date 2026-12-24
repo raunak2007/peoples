@@ -228,6 +228,21 @@ against 7% here. Foochow stays at 0 in Clark County because owner names there gi
 that includes zero. Three circles hold 96% of the immigrants from China and Hong Kong on the rest of Oahu.
 One circle holds 84% of those in Spring Valley.
 
+San Bernardino County CA and Fort Bend County TX are split too, without the correction:
+
+| Area | Chinese speakers | Cantonese (90% margin) | Foochow | Average on map, Cantonese / Foochow |
+|---|---:|---:|---:|---:|
+| Chino, Chino Hills | 19,531 | 0.18 (±0.06) | 0 | 0.18 / 0 |
+| Rest of San Bernardino County | 24,863 | 0.32 (±0.08) | 0 | 0.31 / 0 |
+| Katy side of Fort Bend (Cinco Ranch, Fulshear) | 12,840 | 0.12 (±0.10) | 0.05 | 0.12 / 0.05 |
+| Rest of Fort Bend, with Sugar Land | 17,809 | 0.31 (±0.12) | 0.05 | 0.30 / 0.05 |
+
+Fort Bend's Foochow comes from about 4,500 owner names in the appraisal district's public data. Maricopa
+County AZ is not split but gets 4% Foochow from about 2,800 owner names in the assessor's parcel data. I
+counted only owners who get their mail at the property. Both ranges come close to zero. San Bernardino
+stays at 0 because I only have names from licence lists there. The circles hold 87% of the immigrants from
+China and Hong Kong outside Chino in San Bernardino and 97% of those outside the Katy side in Fort Bend.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -242,7 +257,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 
 - National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
-- By place, owner names in public property records: fifteen counties, plus Connecticut and North Carolina
+- By place, owner names in public property records: seventeen counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
   Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
   Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
@@ -254,13 +269,13 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 - Manhattan stays at 20% overall from published estimates, nearly all of it in community district 3. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 475,000 Foochow nationally and 208,000 in New York City, just
+Scaled to 4.77 M, the rows give about 478,000 Foochow nationally and 208,000 in New York City, just
 above the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
 Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
 also has many Zhengs and could inflate Queens. Owners are not residents. Other listed counties,
-including all of California and Texas, have no name data here and stay at 0,
+including all of California and most of Texas, have no name data here and stay at 0,
 which is an undercount. Restaurant names only agree qualitatively: New York City inspection records
 list Fuzhou or Changle names in Sunset Park, East Broadway and Flushing.
 
@@ -286,7 +301,7 @@ low confidence.
 | Massachusetts/Middlesex (split, see above) | 60,396 | 0.31 (±0.04) | 0.24 to 0.60 | 0.04 to 0.06 | 0.34 to 0.73 |
 | California/San Diego | 50,518 | 0.31 (±0.05) | 0.31 | 0.00 | 0.69 |
 | Texas/Harris | 46,129 | 0.35 (±0.05) | 0.35 | 0.00 | 0.65 |
-| California/San Bernardino | 44,394 | 0.25 (±0.05) | 0.25 | 0.00 | 0.75 |
+| California/San Bernardino (split, see above) | 44,394 | 0.25 (±0.05) | 0.18 to 0.32 | 0.00 | 0.68 to 0.82 |
 | Pennsylvania/Philadelphia | 38,354 | 0.46 (±0.07) | 0.46 | 0.42 | 0.12 |
 | New York/Nassau | 38,060 | 0.43 (±0.07) | 0.43 | 0.15 | 0.42 |
 | California/Contra Costa | 37,685 | 0.49 (±0.06) | 0.49 | 0.00 | 0.51 |
@@ -295,12 +310,12 @@ low confidence.
 | California/Sacramento | 34,365 | 0.68 (±0.06) | 0.68 | 0.00 | 0.32 |
 | Hawaii/Honolulu (split, see above) | 34,074 | 0.57 (±0.07) | 0.35 to 0.63 | 0.05 to 0.08 | 0.29 to 0.60 |
 | Nevada/Clark (split, see above) | 32,061 | 0.42 (±0.07) | 0.34 to 0.55 | 0.00 | 0.45 to 0.66 |
-| Texas/Fort Bend | 30,649 | 0.23 (±0.10) | 0.23 | 0.00 | 0.77 |
+| Texas/Fort Bend (split, see above) | 30,649 | 0.23 (±0.10) | 0.12 to 0.31 | 0.05 | 0.64 to 0.83 |
 | New York/Richmond | 30,469 | 0.71 (±0.07) | 0.71 | 0.26 | 0.03 |
 | Massachusetts/Suffolk | 28,382 | 0.56 (±0.06) | 0.56 | 0.01 | 0.43 |
 | Texas/Collin | 27,892 | 0.24 (±0.07) | 0.24 | 0.00 | 0.76 |
 | Virginia/Fairfax | 27,700 | 0.26 (±0.06) | 0.26 | 0.00 | 0.74 |
-| Arizona/Maricopa | 27,284 | 0.30 (±0.08) | 0.30 | 0.00 | 0.70 |
+| Arizona/Maricopa | 27,284 | 0.30 (±0.08) | 0.30 | 0.04 | 0.66 |
 | California/Riverside | 24,039 | 0.25 (±0.07) | 0.25 | 0.00 | 0.75 |
 | New Jersey/Middlesex | 23,331 | 0.30 (±0.06) | 0.30 | 0.00 | 0.70 |
 | New Jersey/Hudson | 19,863 | 0.22 (±0.06) | 0.22 | 0.00 | 0.78 |

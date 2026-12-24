@@ -50,6 +50,7 @@ COUNTIES = {
     "Broward County, FL": (69, 159, 194, 495, 240, 207, 190, 323),
     "Wake County, NC": (166, 602, 316, 665, 754, 498, 271, 569),
     "Suffolk County, MA": (62, 416, 213, 531, 504, 305, 250, 421),      # City of Boston only
+    "Maricopa County, AZ": (61, 277, 332, 543, 495, 403, 268, 388),    # Assessor parcels, mail goes to the property
     "Cook County, IL": (293, 992, 704, 1760, 1262, 1040, 811, 1390),
     "Fairfield County, CT": CT,      # statewide counts: the CT layer has towns, not counties
     "New Haven County, CT": CT,
@@ -77,6 +78,9 @@ AREAS = {   # New York City by community district: same DOF roll, blocks placed 
     # Honolulu: City and County OWNALL table, owners with a Hawaii mailing address, by tax map zone (2 = Waikiki to Manoa)
     "Waikiki, Makiki, Manoa": (34, 79, 151, 220, 174, 166, 133, 178),
     "Rest of Oahu": (49, 107, 219, 331, 169, 154, 110, 254),
+    # Fort Bend County TX: FBCAD public parcel data, owners whose mail goes to the property, by ZIP
+    "Katy side, Cinco Ranch, Fulshear": (51, 309, 128, 290, 391, 265, 130, 324),
+    "Rest of Fort Bend County": (69, 315, 223, 552, 512, 329, 217, 370),
 }
 WORKPLACE = {"Nassau County, NY"}
 REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed

@@ -76,6 +76,10 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Rest of Oahu": None},
     "32003": {"Spring Valley": (410, 411),
               "Rest of Clark County": None},
+    "06071": {"Chino, Chino Hills": (7119,),
+              "Rest of San Bernardino County": None},
+    "48157": {"Katy side, Cinco Ranch, Fulshear": (4904, 4906),
+              "Rest of Fort Bend County": None},
 }
 # Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
 # variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,
