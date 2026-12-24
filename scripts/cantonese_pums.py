@@ -48,6 +48,8 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
     "06085": {"Milpitas, East San Jose, Evergreen": (8505, 8506, 8518, 8520, 8521),   # with Gilroy, Morgan Hill
               "Sunnyvale, Santa Clara, central San Jose": (8510, 8516, 8517, 8519),
               "Rest of Santa Clara County": None},
+    "06059": {"Little Saigon": (5912, 5913, 5916),   # Westminster, Garden Grove, Stanton, west Santa Ana
+              "Rest of Orange County": None},
 }
 PUMS = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_p{}.zip"
 TRACTS = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt"

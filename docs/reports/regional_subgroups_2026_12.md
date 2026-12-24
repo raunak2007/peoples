@@ -79,8 +79,8 @@ An earlier version of these rows used the 2009-2013 table, where the national sh
 newer share is lower in 46 of the 62 counties, and in 30 of them by more than its margin of error.
 Queens, Brooklyn, Los Angeles and San Francisco moved by about 0.04 or less.
 
-Alameda, Los Angeles, San Mateo and Santa Clara counties are split, because their parts differ too
-much for one share (`scripts/cantonese_pums_areas_2020_2024.csv`). Alameda:
+Alameda, Los Angeles, San Mateo, Santa Clara and Orange counties are split, because their parts differ
+too much for one share (`scripts/cantonese_pums_areas_2020_2024.csv`). Alameda:
 
 | Area | Chinese speakers | Cantonese (90% margin) | How it is placed |
 |---|---:|---:|---|
@@ -127,6 +127,13 @@ and 89% and 83% of the first two Santa Clara areas'. San Mateo averages 0.55 (0.
 area's share) and Santa Clara 0.26 (0.27). The Daly City circle crosses the San Francisco line by about
 350 m. That raises about 1,500 of San Francisco's 94,000 immigrants from 0.81 to 0.97. Gilroy and Morgan
 Hill are outside the circles and get 0.18.
+
+Orange County gets one circle, for Little Saigon (Westminster, Garden Grove, Stanton, west Santa Ana).
+Its 5,183 Chinese speakers are 0.58 (±0.12) Cantonese against 0.22 (±0.03) in the rest of the county. The
+row is low confidence because only 129 sample records name a variety. About 43% of its Cantonese speakers
+were born in Vietnam, so their share says little about Hong Kong or Guangdong migration. The circle holds
+70% of the area's immigrants from China and Hong Kong and about 70 people from outside it. The other
+parts of the county are too close to each other for the survey to separate.
 
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
@@ -179,7 +186,7 @@ low confidence.
 | California/Alameda (split, see above) | 145,395 | 0.55 (±0.02) | 0.21 to 0.76 | 0.00 | 0.24 to 0.79 |
 | California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
 | Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |
-| California/Orange | 91,026 | 0.24 (±0.03) | 0.24 | 0.00 | 0.76 |
+| California/Orange (split, see above) | 91,026 | 0.24 (±0.03) | 0.22 to 0.58 | 0.00 | 0.42 to 0.78 |
 | New York/New York | 79,050 | 0.46 (±0.06) | 0.37 | 0.20 | 0.43 |
 | California/San Mateo (split, see above) | 67,309 | 0.60 (±0.04) | 0.27 to 0.88 | 0.00 | 0.12 to 0.73 |
 | Illinois/Cook | 67,092 | 0.51 (±0.05) | 0.51 | 0.06 | 0.44 |

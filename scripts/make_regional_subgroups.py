@@ -118,9 +118,11 @@ WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Hua
 # (lon, lat, km) are fitted to the 2020-2024 ACS tract counts of people born in China and Hong Kong
 # (B05006). They hold 93-98% of each area's immigrants in Alameda, 95% and 87% in San Mateo and 89%
 # and 83% in Santa Clara (these two with each tract spread over its area). In Los Angeles the areas
-# interlock, so they hold 82%, 93% and 61%. The rest get the base share or a neighbour's.
+# interlock, so they hold 82%, 93% and 61%. Little Saigon's circle holds 70%. The rest get the base
+# share or a neighbour's.
 AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
-             "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County"}
+             "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County",
+             "06059": "Rest of Orange County"}
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -138,6 +140,7 @@ AREA_CIRCLES = {
               ("Milpitas, East San Jose, Evergreen", "Evergreen", -121.766, 37.296, 5.9),
               ("Sunnyvale, Santa Clara, central San Jose", "Sunnyvale and Santa Clara", -121.996, 37.369, 5.4),
               ("Sunnyvale, Santa Clara, central San Jose", "Central San Jose", -121.892, 37.310, 4.6)],
+    "06059": [("Little Saigon", "Little Saigon", -117.960, 33.762, 5.0)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -311,7 +314,8 @@ def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
         add = (s - base) / (1 - base)
         rows.append(dict(common, place_type="point", place_name=f"{county_place(county)}: {name}", lon=lon, lat=lat,
                          radius_km=km, to_mix=f"eas.han.cantonese:{add:.3f}", share_of_from=f"{add:.3f}",
-                         confidence="medium", note=f"{TAG}: {a}: {say(a)}. Raises the county row's {base:.2f} to {s:.2f}"))
+                         confidence="low" if float(areas[a]["moe"]) >= 0.10 else "medium",
+                         note=f"{TAG}: {a}: {say(a)}. Raises the county row's {base:.2f} to {s:.2f}"))
     return rows
 
 
