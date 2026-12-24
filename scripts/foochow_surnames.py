@@ -7,9 +7,12 @@ non-negative least squares. Each fit is repeated with the profiles perturbed (lo
 
 Counts
   US            Census Bureau, 2020 Census last names (Names2020_LastNames_RaceHispanic.xlsx): people.
-  Counties      Property records whose owner name starts with the surname, read December 2026: NYC DOF
+  Counties      Property records whose owner has the surname (listed first, except in Cook County,
+                where it comes last), read December 2026: NYC DOF
                 assessment roll 2026 (8y4t-faws), Philadelphia OPA, NYS Tax Parcels Public, Florida
-                Statewide Cadastral, Connecticut CAMA 2025, NC OneMap parcels. Homes, not people.
+                Statewide Cadastral, Connecticut CAMA 2025, NC OneMap parcels, Boston
+                Property Assessment FY2026, Cook County Assessor parcel addresses 2025 (3723-97qp).
+                Homes, not people.
 Profiles (% of each origin's people) are approximate and partly ASSUMED. Reported for Fuzhou: Chen 13.4,
 Lin 12.9, Huang 4.7 (2020 census, city). Chen is set higher because Changle, a main sending
 area, is reported at 27%. The other Fuzhou values are set from rank order.
@@ -41,6 +44,8 @@ COUNTIES = {
     "Philadelphia County, PA": (1485, 1078, 2346, 3519, 996, 1249, 1104, 1697),
     "Broward County, FL": (69, 159, 194, 495, 240, 207, 190, 323),
     "Wake County, NC": (166, 602, 316, 665, 754, 498, 271, 569),
+    "Suffolk County, MA": (62, 416, 213, 531, 504, 305, 250, 421),      # City of Boston only
+    "Cook County, IL": (293, 992, 704, 1760, 1262, 1040, 811, 1390),
     "Fairfield County, CT": CT,      # statewide counts: the CT layer has towns, not counties
     "New Haven County, CT": CT,
 }

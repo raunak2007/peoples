@@ -88,19 +88,21 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 
 - National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
-- By place, owner names in public property records: ten counties, plus Connecticut and North Carolina
+- By place, owner names in public property records: twelve counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
   Cantonese keeps its ACS share. Fairfield and New Haven both use the Connecticut statewide counts.
+  Cook County IL gets 4% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
+  and its range (0 to 3%) includes zero.
 - Manhattan stays at 20% from published estimates. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 458,000 Foochow nationally and 201,000 in New York City, the top
+Scaled to 4.77 M, the rows give about 463,000 Foochow nationally and 201,000 in New York City, the top
 of the published range for the city. The two national figures share the same profiles, so they are not
 fully independent.
 
 Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
 also has many Zhengs and could inflate Queens. Owners are not residents. Other listed counties,
-including all of California, Texas, Massachusetts and Nassau NY, have no owner data here and stay at 0,
+including all of California and Texas, Nassau NY and Massachusetts outside Suffolk, have no owner data here and stay at 0,
 which is an undercount. Restaurant names only agree qualitatively: New York City inspection records
 list Fuzhou or Changle names in Sunset Park, East Broadway and Flushing.
 
@@ -118,7 +120,7 @@ directions.
 | California/San Francisco | 72,135 | 0.84 | 0.00 | 0.16 |
 | California/Alameda | 69,165 | 0.64 | 0.00 | 0.36 |
 | New York/New York | 54,690 | 0.46 | 0.20 | 0.34 |
-| Illinois/Cook | 39,185 | 0.66 | 0.00 | 0.34 |
+| Illinois/Cook | 39,185 | 0.66 | 0.04 | 0.31 |
 | California/Orange | 38,385 | 0.26 | 0.00 | 0.74 |
 | Washington/King | 38,030 | 0.48 | 0.00 | 0.52 |
 | Texas/Harris | 28,485 | 0.40 | 0.00 | 0.60 |
