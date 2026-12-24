@@ -199,6 +199,20 @@ and Middlesex ranges include zero. The circles hold 98% of
 Quincy's immigrants from China and Hong Kong, 84% in the Braintree to Sharon area and 82% in Malden and
 Medford. About 80 immigrants in Plymouth and Bristol counties fall inside a circle. None in Boston do.
 
+King County WA is split on Cantonese only, without the correction:
+
+| Area | Chinese speakers | Cantonese (90% margin) | Average on map |
+|---|---:|---:|---:|
+| Southeast and West Seattle | 9,939 | 0.77 (±0.09) | 0.75 |
+| Renton, Tukwila, Burien | 8,712 | 0.64 (±0.11) | 0.61 |
+| Kent, Auburn, Federal Way | 6,772 | 0.48 (±0.12) | 0.42 |
+| Rest of the county, with Bellevue, Redmond and the rest of Seattle | 83,239 | 0.24 (±0.03) | 0.24 |
+
+The rest includes Shoreline, Bothell and Woodinville, which have 0.40 (±0.10) on their own. They are too
+spread out for a circle. Foochow stays at 0 here. The latest buyer names in the county assessor's sales
+file (about 14,300 with one of the eight surnames) give 1% and every area's range includes zero. The circles hold 96%, 74% and 69%
+of the three areas' immigrants from China and Hong Kong. Another 18% of the Renton area falls in a neighbour's circle.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -249,7 +263,7 @@ low confidence.
 | New York/Kings (split, see above) | 165,721 | 0.73 (±0.03) | 0.25 to 0.87 | 0.06 to 0.67 | 0.02 to 0.68 |
 | California/Alameda (split, see above) | 145,395 | 0.55 (±0.02) | 0.21 to 0.76 | 0.00 | 0.24 to 0.79 |
 | California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
-| Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |
+| Washington/King (split, see above) | 108,662 | 0.35 (±0.03) | 0.24 to 0.77 | 0.00 | 0.23 to 0.76 |
 | California/Orange (split, see above) | 91,026 | 0.24 (±0.03) | 0.22 to 0.58 | 0.00 | 0.42 to 0.78 |
 | New York/New York (split, see above) | 79,050 | 0.46 (±0.06) | 0.33 to 0.41 | 0.02 to 0.50 | 0.09 to 0.65 |
 | California/San Mateo (split, see above) | 67,309 | 0.60 (±0.04) | 0.27 to 0.88 | 0.00 | 0.12 to 0.73 |

@@ -126,7 +126,8 @@ AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County",
              "06059": "Rest of Orange County",
              "36061": "Rest of Manhattan",
-             "25021": "Rest of Norfolk County", "25017": "Rest of Middlesex County"}   # not listed: the lowest value of each group in any area
+             "25021": "Rest of Norfolk County", "25017": "Rest of Middlesex County",
+             "53033": "Rest of King County"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -171,6 +172,9 @@ AREA_CIRCLES = {
               ("Braintree, Randolph, Norwood", "Braintree, Randolph and Weymouth", -70.994, 42.177, 5.95),
               ("Braintree, Randolph, Norwood", "Norwood, Canton and Sharon", -71.163, 42.133, 7.62)],
     "25017": [("Malden, Medford", "Malden and Medford", -71.081, 42.424, 2.9)],
+    "53033": [("Southeast and West Seattle", "Southeast and West Seattle", -122.359, 47.515, 9.34),
+              ("Renton, Tukwila, Burien", "Renton and Tukwila", -122.174, 47.473, 5.21),
+              ("Kent, Auburn, Federal Way", "Kent, Auburn and Federal Way", -122.268, 47.347, 10.32)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

@@ -68,6 +68,10 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Rest of Norfolk County": None},
     "25017": {"Malden, Medford": (609,),
               "Rest of Middlesex County": None},
+    "53033": {"Southeast and West Seattle": (23312, 23313),
+              "Renton, Tukwila, Burien": (23310, 23311),
+              "Kent, Auburn, Federal Way": (23306, 23307, 23308, 23309),
+              "Rest of King County": None},   # Bellevue, Redmond, Sammamish, Shoreline and the rest of Seattle
 }
 # Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
 # variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,
