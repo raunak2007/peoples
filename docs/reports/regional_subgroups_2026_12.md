@@ -67,17 +67,22 @@ language table: Queens 50k, Kings 17k, Bronx 13k, Wayne 8k, Passaic 4k Bengali s
 
 ## Cantonese and Foochow among Chinese Americans
 
-Source: US Census Bureau, *Detailed Languages Spoken at Home*, 2009-2013 ACS (county and state
-tables). The Cantonese share is Cantonese / (Cantonese + Mandarin + Wu + Hakka + Fuchow +
-Kan-Hsiang) speakers. Formosan (Taiwanese Hokkien) is left out because Taiwanese are their own leaf.
-Nationally the share is 0.483, and 0.342 outside the 62 counties with 5,000+ Chinese speakers. It is
-applied to "Chinese, except Taiwanese" (`eas.han.unspecified`). The rest stays unspecified: mostly
-Mandarin speakers from many provinces, which the ACS cannot place.
+Source: US Census Bureau, ACS 2020-2024 5-year PUMS (`scripts/cantonese_pums.py`; results in
+`scripts/cantonese_pums_2020_2024.csv`). The Cantonese share is Cantonese / (Cantonese + Mandarin)
+speakers. Min Nan is left out because most of it is Taiwanese and Taiwanese are their own leaf.
+Nationally the share is 0.409, and 0.274 outside the 62 listed counties. The counties are those with
+5,000+ Chinese speakers in the 2009-2013 ACS language table. The share is applied to "Chinese, except
+Taiwanese" (`eas.han.unspecified`). The rest stays unspecified: mostly Mandarin speakers from many
+provinces, which the ACS cannot place.
+
+An earlier version of these rows used the 2009-2013 table, where the national share was 0.483. The
+newer share is lower in 46 of the 62 counties, and in 30 of them by more than its margin of error.
+Queens, Brooklyn, Los Angeles and San Francisco moved by about 0.04 or less.
 
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
-Foochow: the ACS "Fuchow" category is near zero (1,315 nationally) because speakers answer
+Foochow: the 2009-2013 ACS "Fuchow" category is near zero (1,315 nationally) because speakers answer
 "Chinese" or Mandarin. Queens (58k) and Brooklyn (19k) have large unnamed "Chinese" remainders,
 consistent with that. Published estimates are 70,000 to 200,000 for New York City and 150,000 to
 300,000 nationally.
@@ -90,15 +95,15 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
 - By place, owner names in public property records: twelve counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
-  Cantonese keeps its ACS share. Fairfield and New Haven both use the Connecticut statewide counts.
-  Cook County IL gets 4% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
-  and its range (0 to 3%) includes zero.
+  Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
+  Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
+  and its range (0 to 4%) includes zero.
 - Manhattan stays at 20% from published estimates. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 463,000 Foochow nationally and 201,000 in New York City, the top
-of the published range for the city. The two national figures share the same profiles, so they are not
-fully independent.
+Scaled to 4.77 M, the rows give about 434,000 Foochow nationally and 189,000 in New York City, near the
+top of the published range for the city. Each row is weighted by its Chinese speakers. The two
+national figures share the same profiles, so they are not fully independent.
 
 Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
 also has many Zhengs and could inflate Queens. Owners are not residents. Other listed counties,
@@ -106,41 +111,77 @@ including all of California and Texas, Nassau NY and Massachusetts outside Suffo
 which is an undercount. Restaurant names only agree qualitatively: New York City inspection records
 list Fuzhou or Changle names in Sunset Park, East Broadway and Flushing.
 
-The data is from 2009-2013. Mainland (Mandarin-speaking) migration since then has lowered the
-Cantonese share among recent arrivals. English-only Chinese Americans, who are not in the
-language table, skew to the older Cantonese/Taishanese migration. The two effects pull in opposite
-directions.
+About 61% of Chinese speakers answer only "Chinese" and name no variety, so the shares describe the
+other 39%. English-only Chinese Americans are not counted, and they skew to the older
+Cantonese/Taishanese migration, so the shares may be low for all Chinese Americans. PUMAs cross county
+lines around Fairfield and New Haven CT and Fairfax VA. Rows with a margin of 0.10 or more are marked
+low confidence.
 
-| County | Chinese speakers (ACS 2009-13) | Cantonese | Foochow | Left unspecified |
-|---|---:|---:|---:|---:|
-| California/Los Angeles | 174,385 | 0.44 | 0.00 | 0.56 |
-| New York/Queens | 120,505 | 0.39 | 0.39 | 0.22 |
-| New York/Kings | 91,845 | 0.70 | 0.22 | 0.08 |
-| California/Santa Clara | 72,550 | 0.30 | 0.00 | 0.70 |
-| California/San Francisco | 72,135 | 0.84 | 0.00 | 0.16 |
-| California/Alameda | 69,165 | 0.64 | 0.00 | 0.36 |
-| New York/New York | 54,690 | 0.46 | 0.20 | 0.34 |
-| Illinois/Cook | 39,185 | 0.66 | 0.04 | 0.31 |
-| California/Orange | 38,385 | 0.26 | 0.00 | 0.74 |
-| Washington/King | 38,030 | 0.48 | 0.00 | 0.52 |
-| Texas/Harris | 28,485 | 0.40 | 0.00 | 0.60 |
-| California/San Diego | 27,495 | 0.38 | 0.00 | 0.62 |
-| Massachusetts/Middlesex | 27,100 | 0.46 | 0.00 | 0.54 |
-| California/San Mateo | 26,745 | 0.68 | 0.00 | 0.32 |
-| Maryland/Montgomery | 26,460 | 0.25 | 0.00 | 0.75 |
-| California/Sacramento | 19,540 | 0.80 | 0.00 | 0.20 |
-| Pennsylvania/Philadelphia | 18,725 | 0.55 | 0.35 | 0.10 |
-| California/Contra Costa | 17,545 | 0.55 | 0.00 | 0.45 |
-| Hawaii/Honolulu | 16,790 | 0.62 | 0.00 | 0.38 |
-| Virginia/Fairfax | 16,565 | 0.33 | 0.00 | 0.67 |
-| Massachusetts/Norfolk | 16,000 | 0.65 | 0.00 | 0.35 |
-| New Jersey/Middlesex | 15,725 | 0.37 | 0.00 | 0.63 |
-| Nevada/Clark | 15,495 | 0.53 | 0.00 | 0.47 |
-| Massachusetts/Suffolk | 14,645 | 0.63 | 0.00 | 0.37 |
-| Texas/Fort Bend | 14,190 | 0.40 | 0.00 | 0.60 |
-| New York/Suffolk | 8,400 | 0.42 | 0.18 | 0.39 |
-| New York/Richmond | 8,270 | 0.89 | 0.10 | 0.01 |
-| Rest of the US | 518,625 | 0.34 | 0.17 | 0.49 |
+| County | Chinese speakers (2020-24) | Cantonese, survey (90% margin) | Cantonese on map | Foochow | Left unspecified |
+|---|---:|---:|---:|---:|---:|
+| California/Los Angeles | 370,495 | 0.41 (±0.02) | 0.41 | 0.00 | 0.59 |
+| New York/Queens | 213,990 | 0.40 (±0.03) | 0.40 | 0.38 | 0.22 |
+| California/Santa Clara | 184,677 | 0.28 (±0.02) | 0.28 | 0.00 | 0.72 |
+| New York/Kings | 165,721 | 0.73 (±0.03) | 0.73 | 0.20 | 0.07 |
+| California/Alameda | 145,395 | 0.55 (±0.02) | 0.55 | 0.00 | 0.45 |
+| California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
+| Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |
+| California/Orange | 91,026 | 0.24 (±0.03) | 0.24 | 0.00 | 0.76 |
+| New York/New York | 79,050 | 0.46 (±0.06) | 0.37 | 0.20 | 0.43 |
+| California/San Mateo | 67,309 | 0.60 (±0.04) | 0.60 | 0.00 | 0.40 |
+| Illinois/Cook | 67,092 | 0.51 (±0.05) | 0.51 | 0.06 | 0.44 |
+| Massachusetts/Middlesex | 60,396 | 0.31 (±0.04) | 0.31 | 0.00 | 0.69 |
+| California/San Diego | 50,518 | 0.31 (±0.05) | 0.31 | 0.00 | 0.69 |
+| Texas/Harris | 46,129 | 0.35 (±0.05) | 0.35 | 0.00 | 0.65 |
+| California/San Bernardino | 44,394 | 0.25 (±0.05) | 0.25 | 0.00 | 0.75 |
+| Pennsylvania/Philadelphia | 38,354 | 0.46 (±0.07) | 0.46 | 0.42 | 0.12 |
+| New York/Nassau | 38,060 | 0.43 (±0.07) | 0.43 | 0.00 | 0.57 |
+| California/Contra Costa | 37,685 | 0.49 (±0.06) | 0.49 | 0.00 | 0.51 |
+| Massachusetts/Norfolk | 36,174 | 0.61 (±0.06) | 0.61 | 0.00 | 0.39 |
+| Maryland/Montgomery | 36,060 | 0.23 (±0.04) | 0.23 | 0.00 | 0.77 |
+| California/Sacramento | 34,365 | 0.68 (±0.06) | 0.68 | 0.00 | 0.32 |
+| Hawaii/Honolulu | 34,074 | 0.57 (±0.07) | 0.57 | 0.00 | 0.43 |
+| Nevada/Clark | 32,061 | 0.42 (±0.07) | 0.42 | 0.00 | 0.58 |
+| Texas/Fort Bend | 30,649 | 0.23 (±0.10) | 0.23 | 0.00 | 0.77 |
+| New York/Richmond | 30,469 | 0.71 (±0.07) | 0.71 | 0.26 | 0.03 |
+| Massachusetts/Suffolk | 28,382 | 0.56 (±0.06) | 0.56 | 0.01 | 0.43 |
+| Texas/Collin | 27,892 | 0.24 (±0.07) | 0.24 | 0.00 | 0.76 |
+| Virginia/Fairfax | 27,700 | 0.26 (±0.06) | 0.26 | 0.00 | 0.74 |
+| Arizona/Maricopa | 27,284 | 0.30 (±0.08) | 0.30 | 0.00 | 0.70 |
+| California/Riverside | 24,039 | 0.25 (±0.07) | 0.25 | 0.00 | 0.75 |
+| New Jersey/Middlesex | 23,331 | 0.30 (±0.06) | 0.30 | 0.00 | 0.70 |
+| New Jersey/Hudson | 19,863 | 0.22 (±0.06) | 0.22 | 0.00 | 0.78 |
+| New Jersey/Bergen | 18,077 | 0.37 (±0.08) | 0.37 | 0.00 | 0.63 |
+| Georgia/Gwinnett | 16,607 | 0.28 (±0.08) | 0.28 | 0.00 | 0.72 |
+| Michigan/Oakland | 15,567 | 0.46 (±0.12) | 0.46 | 0.00 | 0.54 |
+| Georgia/Fulton | 14,969 | 0.23 (±0.10) | 0.23 | 0.00 | 0.77 |
+| Texas/Travis | 14,490 | 0.29 (±0.07) | 0.29 | 0.00 | 0.71 |
+| Texas/Dallas | 13,246 | 0.28 (±0.10) | 0.28 | 0.00 | 0.72 |
+| New York/Suffolk | 13,160 | 0.40 (±0.08) | 0.40 | 0.19 | 0.41 |
+| North Carolina/Wake | 12,506 | 0.20 (±0.08) | 0.20 | 0.13 | 0.66 |
+| New Jersey/Somerset | 12,027 | 0.20 (±0.08) | 0.20 | 0.00 | 0.80 |
+| Washington/Snohomish | 11,812 | 0.36 (±0.09) | 0.36 | 0.00 | 0.64 |
+| Pennsylvania/Allegheny | 11,122 | 0.17 (±0.09) | 0.17 | 0.00 | 0.83 |
+| Ohio/Franklin | 11,099 | 0.25 (±0.12) | 0.25 | 0.00 | 0.75 |
+| Maryland/Howard | 10,940 | 0.46 (±0.13) | 0.46 | 0.00 | 0.54 |
+| Pennsylvania/Montgomery | 10,860 | 0.24 (±0.10) | 0.24 | 0.00 | 0.76 |
+| New York/Westchester | 10,679 | 0.23 (±0.08) | 0.23 | 0.14 | 0.64 |
+| Connecticut/Fairfield | 10,318 | 0.19 (±0.09) | 0.19 | 0.21 | 0.60 |
+| Illinois/DuPage | 10,083 | 0.24 (±0.08) | 0.24 | 0.00 | 0.76 |
+| Missouri/St. Louis | 10,032 | 0.24 (±0.10) | 0.24 | 0.00 | 0.76 |
+| Michigan/Washtenaw | 9,989 | 0.14 (±0.08) | 0.14 | 0.00 | 0.86 |
+| Oregon/Multnomah | 9,977 | 0.70 (±0.10) | 0.70 | 0.00 | 0.30 |
+| Minnesota/Hennepin | 9,643 | 0.24 (±0.11) | 0.24 | 0.00 | 0.76 |
+| Florida/Broward | 9,494 | 0.38 (±0.14) | 0.38 | 0.09 | 0.53 |
+| New Jersey/Essex | 9,209 | 0.20 (±0.08) | 0.20 | 0.00 | 0.80 |
+| New Jersey/Morris | 9,059 | 0.41 (±0.15) | 0.41 | 0.00 | 0.59 |
+| Ohio/Cuyahoga | 8,688 | 0.44 (±0.11) | 0.44 | 0.00 | 0.56 |
+| Florida/Miami-Dade | 8,534 | 0.24 (±0.08) | 0.24 | 0.00 | 0.76 |
+| Connecticut/New Haven | 7,902 | 0.26 (±0.12) | 0.26 | 0.20 | 0.55 |
+| New Jersey/Monmouth | 7,728 | 0.36 (±0.12) | 0.36 | 0.00 | 0.64 |
+| Illinois/Lake | 6,965 | 0.17 (±0.10) | 0.17 | 0.00 | 0.83 |
+| California/Ventura | 6,474 | 0.19 (±0.09) | 0.19 | 0.00 | 0.81 |
+| Rest of the US | 790,908 | 0.27 (±0.01) | 0.27 | 0.19 | 0.54 |
 
 ## Elsewhere
 
@@ -216,4 +257,3 @@ share.
 - Within-state patterns in Malaysia (Sibu and Sarikei Foochow inside Sarawak, Miri and Sandakan Cantonese).
 - Noakhailla, if a leaf is wanted (Brooklyn).
 - The UK's Chinese (556k unspecified) and Bangladeshis outside the Sylheti hubs.
-- A newer ACS language vintage when the Census API is reachable (PUMS LANP codes 1970/2000/2030/2050).

@@ -1,0 +1,90 @@
+"""Cantonese share of Chinese speakers by US county, 2020-2024 (D-051).
+
+Downloads the ACS 2020-2024 5-year PUMS person files (Census Bureau, public domain, about 3 GB in
+all, one state at a time, deleted after reading) and rewrites scripts/cantonese_pums_2020_2024.csv,
+which make_regional_subgroups.py reads.
+
+  share     Cantonese / (Cantonese + Mandarin), home language codes LANP 2050 and 2000. Speakers who
+            answer only "Chinese" (1970) name no variety and are left out. So is Min Nan (2030),
+            because most of it is Taiwanese and Taiwanese are their own leaf.
+  moe       90% margin of error from the 80 replicate weights.
+  speakers  Chinese, Mandarin and Cantonese speakers. people: sample records behind the share.
+
+PUMS places people by PUMA (2020). A PUMA counts for the county that holds most of its tracts.
+PUMAs cross county lines around Fairfield and New Haven CT and Fairfax VA.
+
+The county list is the CSV's own first column: the 62 counties with 5,000+ Chinese speakers in the
+2009-2013 ACS language table. Row "*" is everyone else. Needs numpy, pandas and curl.
+"""
+from __future__ import annotations
+
+import csv
+import subprocess
+import tempfile
+import zipfile
+from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+OUT = Path(__file__).with_name("cantonese_pums_2020_2024.csv")
+PUMS = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_p{}.zip"
+TRACTS = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt"
+STATES = ("al ak az ar ca co ct de dc fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny "
+          "nc nd oh ok or pa ri sc sd tn tx ut vt va wa wv wi wy").split()
+CHINESE, MANDARIN, CANTONESE = 1970, 2000, 2050
+REPS = [f"PWGTP{i}" for i in range(1, 81)]
+
+
+def fetch(url: str, to: Path) -> Path:
+    subprocess.run(["curl", "-sSf", "--retry", "2", "-m", "600", "-o", str(to), url], check=True)
+    return to
+
+
+def state_speakers(st: str) -> pd.DataFrame:
+    with tempfile.TemporaryDirectory() as tmp:
+        with zipfile.ZipFile(fetch(PUMS.format(st), Path(tmp) / "p.zip")) as z:
+            name = next(n for n in z.namelist() if n.endswith(".csv"))
+            parts = pd.read_csv(z.open(name), usecols=["STATE", "PUMA", "LANP", "PWGTP"] + REPS, chunksize=200_000)
+            return pd.concat([c[c.LANP.isin([CHINESE, MANDARIN, CANTONESE])] for c in parts])
+
+
+def puma_county() -> dict[int, str]:
+    n = defaultdict(Counter)
+    with tempfile.TemporaryDirectory() as tmp:
+        with fetch(TRACTS, Path(tmp) / "t.txt").open(encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                n[int(r["STATEFP"] + r["PUMA5CE"])][r["STATEFP"] + r["COUNTYFP"]] += 1
+    return {p: c.most_common(1)[0][0] for p, c in n.items()}
+
+
+def estimate(d: pd.DataFrame) -> dict:
+    named, cant = d[d.LANP != CHINESE], d[d.LANP == CANTONESE]
+    share = cant.PWGTP.sum() / named.PWGTP.sum()
+    reps = cant[REPS].sum().to_numpy() / named[REPS].sum().to_numpy()
+    moe = 1.645 * np.sqrt(4 / 80 * ((reps - share) ** 2).sum())
+    return dict(share=f"{share:.3f}", moe=f"{moe:.3f}", speakers=int(d.PWGTP.sum()), people=len(named))
+
+
+def main():
+    with OUT.open(encoding="utf-8", newline="") as f:
+        listed = [(r["county"], r["fips"]) for r in csv.DictReader(f) if r["county"] != "*"]
+    with ProcessPoolExecutor(4) as ex:
+        d = pd.concat(ex.map(state_speakers, STATES))
+    county = (d.STATE.astype(int) * 100_000 + d.PUMA.astype(int)).map(puma_county())
+    if county.isna().any():
+        raise SystemExit("PUMA missing from the tract file")
+    rows = [dict(county=n, fips=k, **estimate(d[county == k])) for n, k in listed]
+    rows.sort(key=lambda r: -r["speakers"])
+    rows.append(dict(county="*", fips="", **estimate(d[~county.isin([k for _, k in listed])])))
+    with OUT.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["county", "fips", "share", "moe", "speakers", "people"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    print("national", estimate(d), "rest", rows[-1])
+
+
+if __name__ == "__main__":
+    main()

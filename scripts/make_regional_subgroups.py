@@ -13,12 +13,10 @@ Inputs (downloaded by hand; none are committed):
                and friend_country US, CA or GB (about 230,000 rows; columns user_country,
                friend_country, user_region, friend_region, scaled_sci).
   --gadm       Directory with GADM 4.1 gadm41_{BGD,USA,CAN,GBR}_2.json.zip (names for GID_2 codes).
-  --acs-county, --acs-state
-               US Census Bureau, "Detailed Languages Spoken at Home and Ability to Speak English":
-               2009-2013 ACS, county and state workbooks (2009-2013-acs-lang-tables-{county,state}.xls).
   --usa-adm2   geoBoundaries gbOpen USA ADM2 GeoJSON, to check every county name the rows use.
 
-Needs xlrd (pip install xlrd) for the ACS workbooks.
+Cantonese shares for the US come from scripts/cantonese_pums_2020_2024.csv, which is committed and
+written by scripts/cantonese_pums.py.
 
 Method, Sylheti/Chittagonian abroad. The SCI gives, for a county c and a Bangladeshi district d, the
 relative probability that a Facebook user in c and one in d are friends. Weighting each district by
@@ -53,11 +51,12 @@ SCI_CITE = ("Meta, Social Connectedness Index (HDX 'Facebook Social Connectednes
             "BBS PHC 2022 district population and calibrated to the UK (Oldham, Bradford, Luton = 0.90 Sylheti; "
             "Gardner 1995); scripts/make_regional_subgroups.py")
 SCI_URL = "https://data.humdata.org/dataset/social-connectedness-index"
-ACS_CITE = ("US Census Bureau, Detailed Languages Spoken at Home and Ability to Speak English, 2009-2013 ACS "
-            "(county table): Cantonese / (Cantonese + Mandarin + Wu + Hakka + Fuchow + Kan-Hsiang) speakers; "
-            "Formosan left out (Taiwanese are their own leaf). Applied to 'Chinese, except Taiwanese'; the rest "
-            "stays Han, unspecified")
-ACS_URL = "https://www.census.gov/data/tables/2013/demo/2009-2013-lang-tables.html"
+PUMS = Path(__file__).with_name("cantonese_pums_2020_2024.csv")
+PUMS_CITE = ("US Census Bureau, ACS 2020-2024 5-year PUMS, language spoken at home: Cantonese / (Cantonese + "
+             "Mandarin) speakers; people who answer only 'Chinese' and Min Nan speakers left out (Taiwanese are "
+             "their own leaf); scripts/cantonese_pums.py. Applied to 'Chinese, except Taiwanese'; the rest stays "
+             "Han, unspecified")
+PUMS_URL = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/"
 
 # BBS Population and Housing Census 2022 (millions): divisions, and districts named in the buckets.
 DIV_POP = {"Barisal": 9.10, "Chittagong": 33.20, "Dhaka": 44.22, "Khulna": 17.42, "Mymensingh": 12.23,
@@ -118,8 +117,6 @@ STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA
          "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
          "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington",
          "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming"}
-CHINESE_MIN = 5000          # county rows for counties with at least this many Chinese speakers
-NAMED = ("Cantonese", "Mandarin", "Wu", "Hakka", "Fuchow", "Kan, Hsiang")
 
 FIELDS = ["iso3", "place_type", "place_name", "lon", "lat", "radius_km", "from_group", "to_mix", "share_of_from",
           "source", "url", "year", "confidence", "note"]
@@ -240,22 +237,6 @@ def calibrator(base: float, raw_hub: float):
     return lambda p: expit(logit(base) + k * (logit(min(max(p, 1e-4), 1 - 1e-4)) - logit(base))), k
 
 
-def acs_tables(path: Path) -> dict[str, dict[str, float]]:
-    import xlrd
-    b = xlrd.open_workbook(str(path))
-    out = {}
-    for n in b.sheet_names()[1:]:
-        s = b.sheet_by_name(n)
-        d = {}
-        for r in range(s.nrows):
-            lab = str(s.cell_value(r, 0)).strip(".").strip()
-            v = s.cell_value(r, 1)
-            if lab in ("Chinese", "Formosan", "Bengali") + NAMED and lab not in d:
-                d[lab] = v if isinstance(v, float) else 0.0
-        out[n] = d
-    return out
-
-
 def county_place(name: str) -> str:
     county, st = name.rsplit(", ", 1)
     county = county.replace("Prince George s", "Prince George's")
@@ -276,39 +257,29 @@ def check_names(rows, usa_adm2: Path | None):
         raise SystemExit(f"county names not in geoBoundaries USA ADM2: {bad}")
 
 
-def chinese_american_rows(acs_county: Path, acs_state: Path) -> list[dict]:
+def chinese_american_rows() -> list[dict]:
+    with PUMS.open(encoding="utf-8", newline="") as f:
+        shares = list(csv.DictReader(f))
     rows = []
-    co, stt = acs_tables(acs_county), acs_tables(acs_state)
-    def cant(d):
-        n = sum(d.get(x, 0) for x in NAMED)
-        return d.get("Cantonese", 0) / n if n else 0.0
-    listed = {n: d for n, d in co.items() if d.get("Chinese", 0) >= CHINESE_MIN}
-    for n, d in sorted(listed.items(), key=lambda x: -x[1]["Chinese"]):
-        cs = cant(d)
+    for d in shares:
+        n, cs, moe = d["county"], float(d["share"]), float(d["moe"])
+        speakers = f"{int(d['speakers']):,} Chinese speakers, Cantonese {cs:.2f} (+/- {moe:.2f}) of named"
+        if n == "*":
+            fz = foochow_share(SURNAME_REST, cs)
+            rows.append(dict(iso3="USA", place_type="*", place_name="*", from_group="eas.han.unspecified",
+                             to_mix=f"eas.han.cantonese:{cs:.3f}|eas.han.foochow:{fz:.3f}", share_of_from=f"{cs + fz:.3f}",
+                             source=PUMS_CITE + f"; all counties not listed (US minus {len(shares) - 1} counties); " + SURNAME_CITE,
+                             url=PUMS_URL, year="2024", confidence="low", note=f"{TAG}: rest of the US: {speakers}"))
+            continue
         fz = foochow_share(SURNAME_COUNTIES[n], cs) if n in SURNAME_COUNTIES else FUZHOU.get(n, 0.0)
         fz_cite = SURNAME_CITE if n in SURNAME_COUNTIES else FUZHOU_CITE
-        # the surname share is taken out of the non-Cantonese part, so Cantonese keeps its ACS share
+        # the surname share is taken out of the non-Cantonese part, so Cantonese keeps its survey share
         c_final = cs if n in SURNAME_COUNTIES else cs * (1 - fz)
         mix = "|".join(f"{g}:{w:.3f}" for g, w in (("eas.han.cantonese", c_final), ("eas.han.foochow", fz)) if w > 0)
         rows.append(dict(iso3="USA", place_type="admin2", place_name=county_place(n), from_group="eas.han.unspecified",
                          to_mix=mix, share_of_from=f"{c_final + fz:.3f}",
-                         source=ACS_CITE + ("; " + fz_cite if fz else ""), url=ACS_URL, year="2013",
-                         confidence="medium" if not fz else "low",
-                         note=f"{TAG}: {n}: {int(d['Chinese']):,} Chinese speakers, Cantonese {cs:.2f} of named"))
-    tot, lt = Counter(), Counter()
-    for d in stt.values():
-        tot.update(d)
-    for d in listed.values():
-        lt.update(d)
-    rest = {x: tot[x] - lt[x] for x in tot}
-    rs = cant(rest)
-    fz = foochow_share(SURNAME_REST, rs)
-    c_final = rs
-    rows.append(dict(iso3="USA", place_type="*", place_name="*", from_group="eas.han.unspecified",
-                     to_mix=f"eas.han.cantonese:{c_final:.3f}|eas.han.foochow:{fz:.3f}", share_of_from=f"{c_final + fz:.3f}",
-                     source=ACS_CITE + f"; all counties not listed (US total minus {len(listed)} counties); " + SURNAME_CITE,
-                     url=ACS_URL, year="2013", confidence="low", note=f"{TAG}: rest of the US"))
-    print(f"\nUS Cantonese share of named: national {cant(tot):.3f}, rest of country {rs:.3f}, {len(listed)} county rows")
+                         source=PUMS_CITE + ("; " + fz_cite if fz else ""), url=PUMS_URL, year="2024",
+                         confidence="low" if fz or moe >= 0.10 else "medium", note=f"{TAG}: {n}: {speakers}"))
     return rows
 
 
@@ -316,8 +287,6 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sci-bd", type=Path, required=True)
     ap.add_argument("--gadm", type=Path, required=True)
-    ap.add_argument("--acs-county", type=Path, required=True)
-    ap.add_argument("--acs-state", type=Path, required=True)
     ap.add_argument("--usa-adm2", type=Path)
     ap.add_argument("--write", action="store_true")
     a = ap.parse_args()
@@ -384,7 +353,7 @@ def main():
             print(f"  {', '.join(names[gid][::-1]):34s} syl {cal_syl(sh[gid]['syl']):.2f}  ctg {cal_ctg(sh[gid]['ctg']):.2f}")
 
     # 3. Chinese Americans by county.
-    rows += chinese_american_rows(a.acs_county, a.acs_state)
+    rows += chinese_american_rows()
 
     # 4. National Han splits elsewhere.
     rows += [

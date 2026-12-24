@@ -625,10 +625,11 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
     districts), calibrated so the UK's Sylheti hubs give the documented 90%. Low confidence; the
     first use of the SCI in this project.
   - Chinese Americans: per county (62 counties with 5,000+ Chinese speakers, plus the rest of the
-    country), the Cantonese share of named Chinese languages in the ACS 2009-2013 detailed
-    language table; Foochow from surnames of property owners in twelve counties and a pooled
-    background, Manhattan from published estimates (about 463,000 nationally, low confidence; the
-    2020 Census surname file gives about 434,000, range 290,000 to 620,000). The remainder stays Han, unspecified (mostly Mandarin speakers from many
+    country), the Cantonese share of Cantonese and Mandarin speakers in the ACS 2020-2024 PUMS;
+    Foochow from surnames of property owners in twelve counties and a pooled background, Manhattan
+    from published estimates (about 434,000 nationally, low confidence; the 2020 Census surname file
+    also gives about 434,000, range 290,000 to 620,000). The remainder stays Han, unspecified (mostly
+    Mandarin speakers from many
     provinces, which the ACS cannot place). Canada, Australia, New Zealand: national Cantonese
     share from each census. Thailand: commonly cited shares, low confidence.
   - Malaysia: seven dialect groups by state, 2000 (Department of Statistics, unpublished, as
