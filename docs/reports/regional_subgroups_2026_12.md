@@ -135,6 +135,38 @@ were born in Vietnam, so their share says little about Hong Kong or Guangdong mi
 70% of the area's immigrants from China and Hong Kong and about 70 people from outside it. The other
 parts of the county are too close to each other for the survey to separate.
 
+Queens and Brooklyn are split into eleven areas made of community districts, for Cantonese and Foochow:
+
+| Area | Chinese speakers | Cantonese, survey | Cantonese, corrected (90% margin) | Foochow | Average on map, Cantonese / Foochow |
+|---|---:|---:|---:|---:|---:|
+| Flushing, Murray Hill, Whitestone | 89,033 | 0.30 | 0.20 (±0.04) | 0.55 | 0.20 / 0.50 |
+| Elmhurst, Corona, Jackson Heights | 25,121 | 0.40 | 0.40 (±0.07) | 0.44 | 0.38 / 0.44 |
+| Bayside, Fresh Meadows | 45,588 | 0.41 | 0.36 (±0.06) | 0.36 | 0.35 / 0.35 |
+| Forest Hills, Woodside, Astoria | 29,869 | 0.41 | 0.35 (±0.06) | 0.19 | 0.33 / 0.20 |
+| Ridgewood, Maspeth, Middle Village | 8,707 | 0.41 | 0.28 (±0.10) | 0.54 | 0.27 / 0.51 |
+| Richmond Hill, Ozone Park, southeast Queens | 15,672 | 0.66 | 0.66 (±0.11) | 0.22 | 0.52 / 0.22 |
+| Sunset Park, Borough Park | 39,784 | 0.63 | 0.25 (±0.05) | 0.67 | 0.26 / 0.59 |
+| Bay Ridge, Dyker Heights | 19,568 | 0.59 | 0.59 (±0.08) | 0.37 | 0.53 / 0.30 |
+| Bensonhurst, Bath Beach | 53,168 | 0.88 | 0.87 (±0.05) | 0.10 | 0.85 / 0.10 |
+| Sheepshead Bay, Coney Island, Flatbush, Canarsie | 31,990 | 0.80 | 0.76 (±0.09) | 0.16 | 0.71 / 0.15 |
+| Downtown and north Brooklyn | 21,211 | 0.52 | 0.52 (±0.07) | 0.06 | 0.48 / 0.07 |
+
+Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so its survey share
+of 0.65 comes from the other 15% and overstates Cantonese. In Bensonhurst and Sheepshead Bay, where few
+owners have Fujianese surnames, 40% of speakers name a variety. The corrected share assumes Cantonese
+speakers name theirs at that rate everywhere in the two boroughs, and never exceeds the survey share.
+The correction does not use surnames, but it agrees better with them: across 17 neighbourhoods its
+correlation with the Fujianese share fitted from surnames alone is -0.73, against -0.59 for the survey
+share. It is not applied elsewhere. Philadelphia and Manhattan also have many "Chinese" answers and may
+be overstated for the same reason.
+
+Foochow is fitted to the same city property roll as before, with each block placed in its community
+district by PLUTO. The county rows carry the lowest Cantonese and the lowest Foochow share of any area
+and 19 circles raise them. Each area's circles hold 68 to 96% of its immigrants from China and Hong Kong.
+People they miss mostly stay unspecified, so Queens averages 0.30 Cantonese and 0.40 Foochow on the map
+(0.31 and 0.43 if none were missed) and Brooklyn 0.59 and 0.25 (0.62 and 0.28). An immigrant's place on
+the map has on average 3% of its mix wrong. With one mix per borough it was 16%.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -161,8 +193,8 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 - Manhattan stays at 20% from published estimates. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 442,000 Foochow nationally and 189,000 in New York City, near the
-top of the published range for the city. Each row is weighted by its Chinese speakers. The two
+Scaled to 4.77 M, the rows give about 461,000 Foochow nationally and 208,000 in New York City, just
+above the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
 Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
@@ -180,9 +212,9 @@ low confidence.
 | County | Chinese speakers (2020-24) | Cantonese, survey (90% margin) | Cantonese on map | Foochow | Left unspecified |
 |---|---:|---:|---:|---:|---:|
 | California/Los Angeles (split, see above) | 370,495 | 0.41 (±0.02) | 0.26 to 0.65 | 0.00 | 0.35 to 0.74 |
-| New York/Queens | 213,990 | 0.40 (±0.03) | 0.40 | 0.38 | 0.22 |
+| New York/Queens (split, see above) | 213,990 | 0.40 (±0.03) | 0.20 to 0.66 | 0.19 to 0.55 | 0.12 to 0.61 |
 | California/Santa Clara (split, see above) | 184,677 | 0.28 (±0.02) | 0.18 to 0.47 | 0.00 | 0.53 to 0.82 |
-| New York/Kings | 165,721 | 0.73 (±0.03) | 0.73 | 0.20 | 0.07 |
+| New York/Kings (split, see above) | 165,721 | 0.73 (±0.03) | 0.25 to 0.87 | 0.06 to 0.67 | 0.02 to 0.68 |
 | California/Alameda (split, see above) | 145,395 | 0.55 (±0.02) | 0.21 to 0.76 | 0.00 | 0.24 to 0.79 |
 | California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
 | Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |

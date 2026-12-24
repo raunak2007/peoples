@@ -15,7 +15,7 @@ PUMAs cross county lines around Fairfield and New Haven CT and Fairfax VA.
 
 The county list is the CSV's own first column: the 62 counties with 5,000+ Chinese speakers in the
 2009-2013 ACS language table. Row "*" is everyone else. AREAS splits a county by PUMA where the parts
-differ, into scripts/cantonese_pums_areas_2020_2024.csv. Needs numpy, pandas and curl.
+differ, into scripts/cantonese_pums_areas_2020_2024.csv (its "survey" column is the share before UNNAMED_FIX). Needs numpy, pandas and curl.
 """
 from __future__ import annotations
 
@@ -50,7 +50,24 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Rest of Santa Clara County": None},
     "06059": {"Little Saigon": (5912, 5913, 5916),   # Westminster, Garden Grove, Stanton, west Santa Ana
               "Rest of Orange County": None},
+    "36081": {"Flushing, Murray Hill, Whitestone": (4407,),
+              "Elmhurst, Corona, Jackson Heights": (4403, 4404),
+              "Bayside, Fresh Meadows": (4408, 4411),
+              "Forest Hills, Woodside, Astoria": (4401, 4402, 4406),
+              "Ridgewood, Maspeth, Middle Village": (4405,),
+              "Richmond Hill, Ozone Park, southeast Queens": (4409, 4410, 4412, 4413, 4414)},
+    "36047": {"Sunset Park, Borough Park": (4307, 4312),
+              "Bay Ridge, Dyker Heights": (4310,),
+              "Bensonhurst, Bath Beach": (4311,),
+              "Sheepshead Bay, Coney Island, Flatbush, Canarsie": (4313, 4314, 4315, 4317, 4318),
+              "Downtown and north Brooklyn": (4301, 4302, 4303, 4304, 4305, 4306, 4308, 4309, 4316)},
 }
+# Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
+# variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,
+# 40% name one. In UNNAMED_FIX counties the Cantonese share of all speakers is taken as Cantonese answers /
+# (that rate x speakers), never above the share of those who name a variety.
+UNNAMED_FIX = ("36081", "36047")
+NAMING_REFERENCE = (36, (4311, 4315))
 PUMS = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_p{}.zip"
 TRACTS = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt"
 STATES = ("al ak az ar ca co ct de dc fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny "
@@ -89,6 +106,16 @@ def estimate(d: pd.DataFrame) -> dict:
     return dict(share=f"{share:.3f}", moe=f"{moe:.3f}", speakers=int(d.PWGTP.sum()), people=len(named))
 
 
+def adjusted(d: pd.DataFrame, ref: pd.DataFrame) -> dict:
+    """estimate() with the share corrected for speakers who answer only "Chinese" (UNNAMED_FIX)."""
+    cols = ["PWGTP"] + REPS
+    rate = ref.loc[ref.LANP != CHINESE, cols].sum() / ref[cols].sum()
+    cant, named = d.loc[d.LANP == CANTONESE, cols].sum(), d.loc[d.LANP != CHINESE, cols].sum()
+    v = np.minimum(cant / named, cant / (rate * d[cols].sum())).to_numpy()
+    moe = 1.645 * np.sqrt(4 / 80 * ((v[1:] - v[0]) ** 2).sum())
+    return dict(estimate(d), share=f"{v[0]:.3f}", moe=f"{moe:.3f}")
+
+
 def main():
     with OUT.open(encoding="utf-8", newline="") as f:
         listed = [(r["county"], r["fips"]) for r in csv.DictReader(f) if r["county"] != "*"]
@@ -110,9 +137,14 @@ def main():
         in_state, puma = d.STATE.astype(int) == int(k[:2]), d.PUMA.astype(int)
         for a, ps in parts.items():
             pick = in_state & puma.isin(ps) if ps else (county == k) & ~puma.isin(named)
-            areas.append(dict(fips=k, area=a, **estimate(d[pick])))
+            e = estimate(d[pick])
+            if k in UNNAMED_FIX:
+                ref = d[(d.STATE.astype(int) == NAMING_REFERENCE[0]) & puma.isin(NAMING_REFERENCE[1])]
+                areas.append(dict(fips=k, area=a, **adjusted(d[pick], ref), survey=e["share"]))
+            else:
+                areas.append(dict(fips=k, area=a, **e, survey=e["share"]))
     with AREAS_OUT.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["fips", "area", "share", "moe", "speakers", "people"], lineterminator="\n")
+        w = csv.DictWriter(f, fieldnames=["fips", "area", "share", "moe", "speakers", "people", "survey"], lineterminator="\n")
         w.writeheader()
         w.writerows(areas)
     print("national", estimate(d), "rest", rows[-1])

@@ -627,9 +627,11 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
   - Chinese Americans: per county (62 counties with 5,000+ Chinese speakers, plus the rest of the
     country), the Cantonese share of Cantonese and Mandarin speakers in the ACS 2020-2024 PUMS
     (five California counties split into areas: Alameda 0.21 to 0.76, Los Angeles 0.26 to 0.65, San
-    Mateo 0.27 to 0.88, Santa Clara 0.18 to 0.47, Orange 0.22 and 0.58 in Little Saigon);
+    Mateo 0.27 to 0.88, Santa Clara 0.18 to 0.47, Orange 0.22 and 0.58 in Little Saigon;
+    Queens and Brooklyn split into eleven areas, corrected for Fujianese who answer only "Chinese":
+    Flushing 0.20 Cantonese and 0.55 Foochow, Sunset Park 0.25 and 0.67, Bensonhurst 0.87 and 0.10);
     Foochow from surnames of property owners in twelve counties and a pooled background, Nassau NY
-    from surnames in professional registers, Manhattan from published estimates (about 442,000
+    from surnames in professional registers, Manhattan from published estimates (about 461,000
     nationally, low confidence; the 2020 Census surname file gives about 434,000, range 290,000 to 620,000). The remainder stays Han, unspecified (mostly
     Mandarin speakers from many
     provinces, which the ACS cannot place). Canada, Australia, New Zealand: national Cantonese

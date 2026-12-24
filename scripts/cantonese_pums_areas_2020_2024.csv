@@ -1,17 +1,28 @@
-fips,area,share,moe,speakers,people
-06001,Oakland to Hayward,0.764,0.027,70324,1940
-06001,"Fremont, Newark, Union City",0.325,0.032,48924,1397
-06001,"Pleasanton, Dublin, Livermore",0.404,0.074,16198,429
-06001,"Berkeley, Albany",0.208,0.066,9949,277
-06037,"Chinatown, Downtown, Northeast LA",0.646,0.070,20756,573
-06037,Monterey Park to West Covina,0.559,0.030,123625,4125
-06037,"Arcadia, San Gabriel, Pasadena",0.379,0.042,68114,2038
-06037,Rest of Los Angeles County,0.257,0.019,158000,4455
-06081,Daly City to San Bruno,0.878,0.033,28501,806
-06081,"Millbrae, Burlingame, north San Mateo",0.514,0.075,12549,365
-06081,Rest of San Mateo County,0.266,0.043,26259,715
-06085,"Milpitas, East San Jose, Evergreen",0.470,0.050,44192,1237
-06085,"Sunnyvale, Santa Clara, central San Jose",0.272,0.035,54431,1068
-06085,Rest of Santa Clara County,0.180,0.026,86054,2104
-06059,Little Saigon,0.585,0.115,5183,129
-06059,Rest of Orange County,0.219,0.029,85843,1875
+fips,area,share,moe,speakers,people,survey
+06001,Oakland to Hayward,0.764,0.027,70324,1940,0.764
+06001,"Fremont, Newark, Union City",0.325,0.032,48924,1397,0.325
+06001,"Pleasanton, Dublin, Livermore",0.404,0.074,16198,429,0.404
+06001,"Berkeley, Albany",0.208,0.066,9949,277,0.208
+06037,"Chinatown, Downtown, Northeast LA",0.646,0.070,20756,573,0.646
+06037,Monterey Park to West Covina,0.559,0.030,123625,4125,0.559
+06037,"Arcadia, San Gabriel, Pasadena",0.379,0.042,68114,2038,0.379
+06037,Rest of Los Angeles County,0.257,0.019,158000,4455,0.257
+06081,Daly City to San Bruno,0.878,0.033,28501,806,0.878
+06081,"Millbrae, Burlingame, north San Mateo",0.514,0.075,12549,365,0.514
+06081,Rest of San Mateo County,0.266,0.043,26259,715,0.266
+06085,"Milpitas, East San Jose, Evergreen",0.470,0.050,44192,1237,0.470
+06085,"Sunnyvale, Santa Clara, central San Jose",0.272,0.035,54431,1068,0.272
+06085,Rest of Santa Clara County,0.180,0.026,86054,2104,0.180
+06059,Little Saigon,0.585,0.115,5183,129,0.585
+06059,Rest of Orange County,0.219,0.029,85843,1875,0.219
+36081,"Flushing, Murray Hill, Whitestone",0.201,0.043,89033,1028,0.301
+36081,"Elmhurst, Corona, Jackson Heights",0.397,0.070,25121,512,0.397
+36081,"Bayside, Fresh Meadows",0.363,0.055,45588,940,0.413
+36081,"Forest Hills, Woodside, Astoria",0.351,0.058,29869,573,0.410
+36081,"Ridgewood, Maspeth, Middle Village",0.277,0.099,8707,171,0.414
+36081,"Richmond Hill, Ozone Park, southeast Queens",0.663,0.110,15672,376,0.663
+36047,"Sunset Park, Borough Park",0.252,0.053,39784,486,0.633
+36047,"Bay Ridge, Dyker Heights",0.586,0.077,19568,510,0.586
+36047,"Bensonhurst, Bath Beach",0.872,0.046,53168,1311,0.876
+36047,"Sheepshead Bay, Coney Island, Flatbush, Canarsie",0.761,0.094,31990,789,0.797
+36047,Downtown and north Brooklyn,0.522,0.069,21211,463,0.522

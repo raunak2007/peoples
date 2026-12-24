@@ -55,6 +55,19 @@ COUNTIES = {
     "New Haven County, CT": CT,
     "Nassau County, NY": (28, 64, 76, 138, 90, 63, 49, 77),             # people, not homes
 }
+AREAS = {   # parts of Queens and Brooklyn (community districts), same DOF roll, blocks placed with PLUTO (64uk-42ks)
+    "Flushing, Murray Hill, Whitestone": (798, 666, 1623, 2057, 920, 625, 651, 885),
+    "Elmhurst, Corona, Jackson Heights": (345, 257, 674, 921, 304, 283, 217, 399),
+    "Bayside, Fresh Meadows": (381, 408, 839, 1265, 569, 406, 432, 602),
+    "Forest Hills, Woodside, Astoria": (140, 256, 304, 635, 373, 275, 219, 343),
+    "Ridgewood, Maspeth, Middle Village": (102, 76, 281, 384, 115, 89, 71, 161),
+    "Richmond Hill, Ozone Park, southeast Queens": (149, 93, 261, 399, 136, 144, 150, 207),
+    "Sunset Park, Borough Park": (248, 130, 405, 695, 140, 175, 166, 215),
+    "Bay Ridge, Dyker Heights": (155, 107, 314, 532, 107, 120, 147, 231),
+    "Bensonhurst, Bath Beach": (191, 210, 477, 977, 135, 260, 410, 633),
+    "Sheepshead Bay, Coney Island, Flatbush, Canarsie": (119, 143, 302, 632, 93, 188, 308, 540),
+    "Downtown and north Brooklyn": (43, 150, 164, 309, 208, 176, 127, 162),
+}
 WORKPLACE = {"Nassau County, NY"}
 REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed
 
@@ -92,5 +105,5 @@ def foochow_share(counts, cantonese):
 
 if __name__ == "__main__":
     print("US people, 5/50/95%:", fit(US_2020)[0].round(-3))
-    for k, v in {**COUNTIES, "Rest (CT+NC)": REST}.items():
-        print(f"{k:26s} share of non-Cantonese {fit(v)[1].round(2)}")
+    for k, v in {**COUNTIES, **AREAS, "Rest (CT+NC)": REST}.items():
+        print(f"{k:50s} share of non-Cantonese {fit(v)[1].round(2)}")

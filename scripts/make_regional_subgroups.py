@@ -39,7 +39,8 @@ import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from foochow_surnames import COUNTIES as SURNAME_COUNTIES, REST as SURNAME_REST, WORKPLACE, foochow_share
+from foochow_surnames import AREAS as SURNAME_AREAS, COUNTIES as SURNAME_COUNTIES, REST as SURNAME_REST, WORKPLACE, \
+    foochow_share
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "taxonomy" / "overlays" / "convert_regional_subgroups.csv"
@@ -114,15 +115,15 @@ WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Hua
 
 # Counties whose parts differ too much for one share. The county row takes the lowest area's share and
 # circles raise the others. A convert row only moves people who are still unspecified, so a circle's row
-# carries (area - base) / (1 - base). Circles must not overlap, or the overlap is converted twice.
+# carries (area - base) / (1 - all base shares). Circles must not overlap, or the overlap is converted twice.
 # (lon, lat, km) are fitted to the 2020-2024 ACS tract counts of people born in China and Hong Kong
 # (B05006). They hold 93-98% of each area's immigrants in Alameda, 95% and 87% in San Mateo and 89%
 # and 83% in Santa Clara (these two with each tract spread over its area). In Los Angeles the areas
 # interlock, so they hold 82%, 93% and 61%. Little Saigon's circle holds 70%. The rest get the base
-# share or a neighbour's.
+# share or a neighbour's. Queens and Brooklyn count people a circle misses at the base, mostly unspecified.
 AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County",
-             "06059": "Rest of Orange County"}
+             "06059": "Rest of Orange County"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -141,6 +142,25 @@ AREA_CIRCLES = {
               ("Sunnyvale, Santa Clara, central San Jose", "Sunnyvale and Santa Clara", -121.996, 37.369, 5.4),
               ("Sunnyvale, Santa Clara, central San Jose", "Central San Jose", -121.892, 37.310, 4.6)],
     "06059": [("Little Saigon", "Little Saigon", -117.960, 33.762, 5.0)],
+    "36081": [("Flushing, Murray Hill, Whitestone", "Flushing", -73.818, 40.751, 1.59),
+              ("Flushing, Murray Hill, Whitestone", "Whitestone and College Point", -73.829, 40.783, 2.05),
+              ("Elmhurst, Corona, Jackson Heights", "Elmhurst and Jackson Heights", -73.871, 40.753, 2.26),
+              ("Bayside, Fresh Meadows", "Bayside and Oakland Gardens", -73.758, 40.750, 3.42),
+              ("Bayside, Fresh Meadows", "Fresh Meadows", -73.808, 40.722, 1.71),
+              ("Forest Hills, Woodside, Astoria", "Woodside and Long Island City", -73.928, 40.748, 2.48),
+              ("Forest Hills, Woodside, Astoria", "Forest Hills", -73.847, 40.723, 1.58),
+              ("Ridgewood, Maspeth, Middle Village", "Ridgewood and Maspeth", -73.892, 40.715, 2.25),
+              ("Richmond Hill, Ozone Park, southeast Queens", "Rockaways", -73.765, 40.590, 2.6),
+              ("Richmond Hill, Ozone Park, southeast Queens", "Richmond Hill and Ozone Park", -73.829, 40.652, 6.04)],
+    "36047": [("Sunset Park, Borough Park", "Borough Park", -73.983, 40.641, 1.04),
+              ("Sunset Park, Borough Park", "Sunset Park", -74.009, 40.644, 1.18),
+              ("Bay Ridge, Dyker Heights", "Bay Ridge", -74.033, 40.624, 1.77),
+              ("Bay Ridge, Dyker Heights", "Dyker Heights", -74.005, 40.626, 0.51),
+              ("Bensonhurst, Bath Beach", "Bensonhurst", -73.996, 40.605, 1.9),
+              ("Sheepshead Bay, Coney Island, Flatbush, Canarsie", "Coney Island and Sheepshead Bay", -73.931, 40.542, 6.97),
+              ("Sheepshead Bay, Coney Island, Flatbush, Canarsie", "Flatbush and Midwood", -73.935, 40.633, 3.02),
+              ("Downtown and north Brooklyn", "Williamsburg and Bedford-Stuyvesant", -73.948, 40.689, 3.21),
+              ("Downtown and north Brooklyn", "Cypress Hills", -73.899, 40.685, 0.84)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -295,8 +315,12 @@ def check_names(rows, usa_adm2: Path | None):
 
 def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
     """The county row at the lowest area's share, then a circle row for each other area."""
-    a0 = AREA_BASE[fips]
-    base = float(areas[a0]["share"])
+    cant = {a: float(r["share"]) for a, r in areas.items()}
+    fz = {a: foochow_share(SURNAME_AREAS[a], c) if a in SURNAME_AREAS else 0.0 for a, c in cant.items()}
+    a0 = AREA_BASE.get(fips)
+    base = cant[a0] if a0 else min(cant.values())
+    fbase = fz[a0] if a0 else min(fz.values())
+    has_fz = any(fz.values())
     circles = AREA_CIRCLES[fips]
     everywhere = [c for cs in AREA_CIRCLES.values() for c in cs]   # neighbouring counties' circles count too
     for i, (_, n1, x1, y1, r1) in enumerate(everywhere):
@@ -304,18 +328,23 @@ def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
             if math.hypot((x1 - x2) * 111.32 * math.cos(math.radians(y1)), (y1 - y2) * 110.57) <= r1 + r2:
                 raise SystemExit(f"circles overlap: {n1} / {n2}")
     say = lambda a: (f"{int(areas[a]['speakers']):,} Chinese speakers, Cantonese {float(areas[a]['share']):.2f} "
-                     f"(+/- {float(areas[a]['moe']):.2f}) of named")
-    common = dict(iso3="USA", from_group="eas.han.unspecified", source=PUMS_CITE, url=PUMS_URL, year="2024")
-    rows = [dict(common, place_type="admin2", place_name=county_place(county), to_mix=f"eas.han.cantonese:{base:.3f}",
-                 share_of_from=f"{base:.3f}", confidence="medium",
-                 note=f"{TAG}: {county}: base share, from {a0}: {say(a0)}. Circle rows raise the rest of the county")]
+                     f"(+/- {float(areas[a]['moe']):.2f}) of " + ("named" if areas[a]["share"] == areas[a]["survey"] else
+                     f"all speakers, corrected for 'Chinese' answers ({float(areas[a]['survey']):.2f} of named)"))
+    mix = lambda c, f: dict(to_mix="|".join(f"{g}:{w:.3f}" for g, w in (("eas.han.cantonese", c), ("eas.han.foochow", f))
+                                            if round(w, 3) > 0), share_of_from=f"{c + f:.3f}")
+    common = dict(iso3="USA", from_group="eas.han.unspecified", url=PUMS_URL, year="2024",
+                  source=PUMS_CITE + ("; " + SURNAME_CITE if has_fz else ""))
+    origin = f"base share, from {a0}: {say(a0)}" if a0 else "lowest Cantonese and lowest Foochow share of any area"
+    rows = [dict(common, place_type="admin2", place_name=county_place(county), **mix(base, fbase),
+                 confidence="low" if has_fz else "medium",
+                 note=f"{TAG}: {county}: {origin}. Circle rows raise the rest of the county")]
     for a, name, lon, lat, km in circles:
-        s = float(areas[a]["share"])
-        add = (s - base) / (1 - base)
+        s, left = cant[a], 1 - base - fbase
+        raised = f"{base:.2f} to {s:.2f}" + (f", Foochow {fbase:.2f} to {fz[a]:.2f}" if has_fz else "")
         rows.append(dict(common, place_type="point", place_name=f"{county_place(county)}: {name}", lon=lon, lat=lat,
-                         radius_km=km, to_mix=f"eas.han.cantonese:{add:.3f}", share_of_from=f"{add:.3f}",
-                         confidence="low" if float(areas[a]["moe"]) >= 0.10 else "medium",
-                         note=f"{TAG}: {a}: {say(a)}. Raises the county row's {base:.2f} to {s:.2f}"))
+                         radius_km=km, **mix((s - base) / left, (fz[a] - fbase) / left),
+                         confidence="low" if has_fz or float(areas[a]["moe"]) >= 0.10 else "medium",
+                         note=f"{TAG}: {a}: {say(a)}. Raises the county row's {raised}"))
     return rows
 
 
