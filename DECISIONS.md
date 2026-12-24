@@ -630,9 +630,10 @@ same people together in the legend (e.g. all Tamils); more Russians and other ex
     Mateo 0.27 to 0.88, Santa Clara 0.18 to 0.47, Orange 0.22 and 0.58 in Little Saigon;
     Queens and Brooklyn split into eleven areas, corrected for Fujianese who answer only "Chinese":
     Flushing 0.20 Cantonese and 0.55 Foochow, Sunset Park 0.25 and 0.67, Bensonhurst 0.87 and 0.10;
-    Manhattan split into Chinatown/Lower East Side 0.41 and 0.50, the rest 0.33 and 0.02);
-    Foochow from surnames of property owners in twelve counties and a pooled background, Nassau NY
-    from surnames in professional registers, Manhattan from published estimates (about 461,000
+    Manhattan split into Chinatown/Lower East Side 0.41 and 0.50, the rest 0.33 and 0.02;
+    Norfolk MA split with Quincy at 0.69 and 0.24, Middlesex MA with Malden and Medford at 0.60 and 0.06);
+    Foochow from surnames of property owners in fourteen counties and a pooled background, Nassau NY
+    from surnames in professional registers, Manhattan from published estimates (about 471,000
     nationally, low confidence; the 2020 Census surname file gives about 434,000, range 290,000 to 620,000). The remainder stays Han, unspecified (mostly
     Mandarin speakers from many
     provinces, which the ACS cannot place). Canada, Australia, New Zealand: national Cantonese

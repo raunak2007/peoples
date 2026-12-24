@@ -121,11 +121,12 @@ WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Hua
 # and 83% in Santa Clara (these two with each tract spread over its area). In Los Angeles the areas
 # interlock, so they hold 82%, 93% and 61%. Little Saigon's circle holds 70%. The rest get the base
 # share or a neighbour's. Queens and Brooklyn count people a circle misses at the base, mostly unspecified.
-# Manhattan's circles hold 93%.
+# Manhattan's circles hold 93%, Quincy's 98%, and the other two Massachusetts areas' 84% and 82%.
 AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County",
              "06059": "Rest of Orange County",
-             "36061": "Rest of Manhattan"}   # not listed: the lowest value of each group in any area
+             "36061": "Rest of Manhattan",
+             "25021": "Rest of Norfolk County", "25017": "Rest of Middlesex County"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -166,6 +167,10 @@ AREA_CIRCLES = {
     "36061": [("Chinatown, Lower East Side", "Chinatown and Two Bridges", -73.990, 40.712, 1.01),
               ("Chinatown, Lower East Side", "Lower East Side", -73.972, 40.719, 0.6),
               ("Chinatown, Lower East Side", "East Village", -73.984, 40.728, 0.75)],
+    "25021": [("Quincy", "Quincy", -70.996, 42.274, 4.67),
+              ("Braintree, Randolph, Norwood", "Braintree, Randolph and Weymouth", -70.994, 42.177, 5.95),
+              ("Braintree, Randolph, Norwood", "Norwood, Canton and Sharon", -71.163, 42.133, 7.62)],
+    "25017": [("Malden, Medford", "Malden and Medford", -71.081, 42.424, 2.9)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

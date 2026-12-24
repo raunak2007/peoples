@@ -63,6 +63,11 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Downtown and north Brooklyn": (4301, 4302, 4303, 4304, 4305, 4306, 4308, 4309, 4316)},
     "36061": {"Chinatown, Lower East Side": (4103,),   # community district 3, with the East Village
               "Rest of Manhattan": None},
+    "25021": {"Quincy": (903,),
+              "Braintree, Randolph, Norwood": (904, 905),   # with Weymouth, Canton, Sharon, Stoughton
+              "Rest of Norfolk County": None},
+    "25017": {"Malden, Medford": (609,),
+              "Rest of Middlesex County": None},
 }
 # Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
 # variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,

@@ -184,6 +184,21 @@ owners' surnames give and district 3 gets what is left of the 20%. Owner surname
 same way but give only 24%, because its Fuzhounese mostly rent. Three circles hold 93% of the district's
 immigrants from China and Hong Kong.
 
+Norfolk and Middlesex counties MA are split too, without the correction:
+
+| Area | Chinese speakers | Cantonese (90% margin) | Foochow | Average on map, Cantonese / Foochow |
+|---|---:|---:|---:|---:|
+| Quincy | 15,439 | 0.69 (±0.11) | 0.24 | 0.68 / 0.23 |
+| Braintree, Randolph, Weymouth, Norwood, Canton, Sharon | 10,542 | 0.75 (±0.11) | 0.08 | 0.68 / 0.08 |
+| Rest of Norfolk County, with Brookline and Needham | 10,193 | 0.30 (±0.08) | 0.05 | 0.30 / 0.05 |
+| Malden, Medford | 11,073 | 0.60 (±0.12) | 0.06 | 0.53 / 0.06 |
+| Rest of Middlesex County, with Cambridge, Newton and Lexington | 49,323 | 0.24 (±0.04) | 0.04 | 0.24 / 0.04 |
+
+Foochow comes from owner names by town in the state's assessor records (MassGIS L3_ASSESS). The Malden
+and Middlesex ranges include zero. The circles hold 98% of
+Quincy's immigrants from China and Hong Kong, 84% in the Braintree to Sharon area and 82% in Malden and
+Medford. About 80 immigrants in Plymouth and Bristol counties fall inside a circle. None in Boston do.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -198,7 +213,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 
 - National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
-- By place, owner names in public property records: twelve counties, plus Connecticut and North Carolina
+- By place, owner names in public property records: fourteen counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
   Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
   Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
@@ -210,13 +225,13 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 - Manhattan stays at 20% overall from published estimates, nearly all of it in community district 3. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 461,000 Foochow nationally and 208,000 in New York City, just
+Scaled to 4.77 M, the rows give about 471,000 Foochow nationally and 208,000 in New York City, just
 above the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
 Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
 also has many Zhengs and could inflate Queens. Owners are not residents. Other listed counties,
-including all of California and Texas and Massachusetts outside Suffolk, have no name data here and stay at 0,
+including all of California and Texas, have no name data here and stay at 0,
 which is an undercount. Restaurant names only agree qualitatively: New York City inspection records
 list Fuzhou or Changle names in Sunset Park, East Broadway and Flushing.
 
@@ -239,14 +254,14 @@ low confidence.
 | New York/New York (split, see above) | 79,050 | 0.46 (±0.06) | 0.33 to 0.41 | 0.02 to 0.50 | 0.09 to 0.65 |
 | California/San Mateo (split, see above) | 67,309 | 0.60 (±0.04) | 0.27 to 0.88 | 0.00 | 0.12 to 0.73 |
 | Illinois/Cook | 67,092 | 0.51 (±0.05) | 0.51 | 0.06 | 0.44 |
-| Massachusetts/Middlesex | 60,396 | 0.31 (±0.04) | 0.31 | 0.00 | 0.69 |
+| Massachusetts/Middlesex (split, see above) | 60,396 | 0.31 (±0.04) | 0.24 to 0.60 | 0.04 to 0.06 | 0.34 to 0.73 |
 | California/San Diego | 50,518 | 0.31 (±0.05) | 0.31 | 0.00 | 0.69 |
 | Texas/Harris | 46,129 | 0.35 (±0.05) | 0.35 | 0.00 | 0.65 |
 | California/San Bernardino | 44,394 | 0.25 (±0.05) | 0.25 | 0.00 | 0.75 |
 | Pennsylvania/Philadelphia | 38,354 | 0.46 (±0.07) | 0.46 | 0.42 | 0.12 |
 | New York/Nassau | 38,060 | 0.43 (±0.07) | 0.43 | 0.15 | 0.42 |
 | California/Contra Costa | 37,685 | 0.49 (±0.06) | 0.49 | 0.00 | 0.51 |
-| Massachusetts/Norfolk | 36,174 | 0.61 (±0.06) | 0.61 | 0.00 | 0.39 |
+| Massachusetts/Norfolk (split, see above) | 36,174 | 0.61 (±0.06) | 0.30 to 0.75 | 0.05 to 0.24 | 0.07 to 0.65 |
 | Maryland/Montgomery | 36,060 | 0.23 (±0.04) | 0.23 | 0.00 | 0.77 |
 | California/Sacramento | 34,365 | 0.68 (±0.06) | 0.68 | 0.00 | 0.32 |
 | Hawaii/Honolulu | 34,074 | 0.57 (±0.07) | 0.57 | 0.00 | 0.43 |
