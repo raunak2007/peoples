@@ -256,6 +256,36 @@ lists disagree with owner names elsewhere. Snohomish County WA is not split but 
 1,800 owner names in the county's parcel layer (range 1% to 7%). I counted only owners who get their mail
 at the property.
 
+Multnomah County OR and St. Louis County MO are split, without the correction:
+
+| Area | Chinese speakers | Cantonese (90% margin) | Foochow | Average on map |
+|---|---:|---:|---:|---:|
+| Southeast and East Portland, Gresham | 6,180 | 0.81 (±0.08) | 0.00 | 0.78 / 0.00 |
+| Rest of Multnomah | 3,797 | 0.54 (±0.17) | 0.00 | 0.54 / 0.00 |
+| West and inner central St. Louis County | 5,293 | 0.11 (±0.09) | 0.03 | 0.12 / 0.04 |
+| Rest of St. Louis County | 4,739 | 0.38 (±0.15) | 0.15 | 0.34 / 0.13 |
+| City of St. Louis | 2,373 | 0.21 (±0.16) | no names | 0.21 / 0.03 |
+
+The city is separate from the county but geoBoundaries calls both "St. Louis" so the county row covers both.
+A circle gives the city its own survey share. That share rests on 31 sample records. The city has the
+county row's 3% Foochow because I have no names there. The range for the west of the county (0% to 9%
+of non-Cantonese speakers) includes zero.
+
+Five more counties get Foochow from owners who get their mail at the property, counted in each county's
+public parcel data:
+
+| County | Owner names | Foochow | Range |
+|---|---:|---:|---|
+| Montgomery PA | 1,336 | 0.23 | 0.16 to 0.31 |
+| Hennepin MN | 790 | 0.12 | 0.06 to 0.19 |
+| Miami-Dade FL | 884 | 0.12 | 0.04 to 0.20 |
+| Franklin OH | 520 | 0.11 | 0.07 to 0.18 |
+| Cuyahoga OH | 653 | 0.06 | 0.03 to 0.11 |
+
+Health provider lists give about 0% in Hennepin and St. Louis County and 2% in Miami-Dade. They also gave
+lower shares than owner names in Queens and Philadelphia. In Franklin only about 37% of the parcels with
+these surnames have an owner who gets mail there. Multnomah's owner names give 0%.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -270,7 +300,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 
 - National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
-- By place, owner names in public property records: eighteen counties, plus Connecticut and North Carolina
+- By place, owner names in public property records: twenty-four counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
   Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
   Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
@@ -282,7 +312,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 - Manhattan stays at 20% overall from published estimates, nearly all of it in community district 3. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 479,000 Foochow nationally and 208,000 in New York City, just
+Scaled to 4.77 M, the rows give about 489,000 Foochow nationally and 208,000 in New York City, just
 above the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
@@ -343,21 +373,21 @@ low confidence.
 | New Jersey/Somerset | 12,027 | 0.20 (±0.08) | 0.20 | 0.00 | 0.80 |
 | Washington/Snohomish | 11,812 | 0.36 (±0.09) | 0.36 | 0.04 | 0.61 |
 | Pennsylvania/Allegheny | 11,122 | 0.17 (±0.09) | 0.17 | 0.00 | 0.83 |
-| Ohio/Franklin | 11,099 | 0.25 (±0.12) | 0.25 | 0.00 | 0.75 |
+| Ohio/Franklin | 11,099 | 0.25 (±0.12) | 0.25 | 0.11 | 0.64 |
 | Maryland/Howard | 10,940 | 0.46 (±0.13) | 0.46 | 0.00 | 0.54 |
-| Pennsylvania/Montgomery | 10,860 | 0.24 (±0.10) | 0.24 | 0.00 | 0.76 |
+| Pennsylvania/Montgomery | 10,860 | 0.24 (±0.10) | 0.24 | 0.23 | 0.53 |
 | New York/Westchester | 10,679 | 0.23 (±0.08) | 0.23 | 0.14 | 0.64 |
 | Connecticut/Fairfield | 10,318 | 0.19 (±0.09) | 0.19 | 0.21 | 0.60 |
 | Illinois/DuPage | 10,083 | 0.24 (±0.08) | 0.24 | 0.00 | 0.76 |
-| Missouri/St. Louis | 10,032 | 0.24 (±0.10) | 0.24 | 0.00 | 0.76 |
+| Missouri/St. Louis (split, see above) | 10,032 | 0.24 (±0.10) | 0.11 to 0.38 | 0.03 to 0.15 | 0.47 to 0.86 |
 | Michigan/Washtenaw | 9,989 | 0.14 (±0.08) | 0.14 | 0.00 | 0.86 |
-| Oregon/Multnomah | 9,977 | 0.70 (±0.10) | 0.70 | 0.00 | 0.30 |
-| Minnesota/Hennepin | 9,643 | 0.24 (±0.11) | 0.24 | 0.00 | 0.76 |
+| Oregon/Multnomah (split, see above) | 9,977 | 0.70 (±0.10) | 0.54 to 0.81 | 0.00 | 0.19 to 0.46 |
+| Minnesota/Hennepin | 9,643 | 0.24 (±0.11) | 0.24 | 0.12 | 0.64 |
 | Florida/Broward | 9,494 | 0.38 (±0.14) | 0.38 | 0.09 | 0.53 |
 | New Jersey/Essex | 9,209 | 0.20 (±0.08) | 0.20 | 0.00 | 0.80 |
 | New Jersey/Morris | 9,059 | 0.41 (±0.15) | 0.41 | 0.00 | 0.59 |
-| Ohio/Cuyahoga | 8,688 | 0.44 (±0.11) | 0.44 | 0.00 | 0.56 |
-| Florida/Miami-Dade | 8,534 | 0.24 (±0.08) | 0.24 | 0.00 | 0.76 |
+| Ohio/Cuyahoga | 8,688 | 0.44 (±0.11) | 0.44 | 0.06 | 0.50 |
+| Florida/Miami-Dade | 8,534 | 0.24 (±0.08) | 0.24 | 0.12 | 0.64 |
 | Connecticut/New Haven | 7,902 | 0.26 (±0.12) | 0.26 | 0.20 | 0.55 |
 | New Jersey/Monmouth | 7,728 | 0.36 (±0.12) | 0.36 | 0.00 | 0.64 |
 | Illinois/Lake | 6,965 | 0.17 (±0.10) | 0.17 | 0.00 | 0.83 |

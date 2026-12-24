@@ -52,6 +52,11 @@ COUNTIES = {
     "Suffolk County, MA": (62, 416, 213, 531, 504, 305, 250, 421),      # City of Boston only
     "Maricopa County, AZ": (61, 277, 332, 543, 495, 403, 268, 388),    # Assessor parcels, mail goes to the property
     "Snohomish County, WA": (48, 254, 140, 295, 375, 249, 142, 284),    # same, county parcel layer
+    "Franklin County, OH": (18, 62, 63, 98, 96, 62, 43, 78),            # same, auditor's parcels
+    "Montgomery County, PA": (77, 162, 152, 251, 223, 138, 103, 230),   # same, county parcel layer
+    "Hennepin County, MN": (42, 88, 57, 131, 167, 115, 54, 136),        # same, county parcel layer
+    "Cuyahoga County, OH": (23, 77, 62, 121, 121, 75, 65, 109),         # same, county parcel layer
+    "Miami-Dade County, FL": (40, 95, 62, 191, 138, 122, 66, 170),      # same, property appraiser's layer
     "Cook County, IL": (293, 992, 704, 1760, 1262, 1040, 811, 1390),
     "Fairfield County, CT": CT,      # statewide counts: the CT layer has towns, not counties
     "New Haven County, CT": CT,
@@ -82,6 +87,9 @@ AREAS = {   # New York City by community district: same DOF roll, blocks placed 
     # Fort Bend County TX: FBCAD public parcel data, owners whose mail goes to the property, by ZIP
     "Katy side, Cinco Ranch, Fulshear": (51, 309, 128, 290, 391, 265, 130, 324),
     "Rest of Fort Bend County": (69, 315, 223, 552, 512, 329, 217, 370),
+    # St. Louis County MO: county parcel layer, owners whose mail goes to the property, parcels placed in PUMAs
+    "West and inner central St. Louis County": (13, 90, 44, 98, 114, 70, 50, 85),
+    "Rest of St. Louis County": (24, 63, 37, 72, 66, 49, 34, 58),
 }
 WORKPLACE = {"Nassau County, NY"}
 REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed

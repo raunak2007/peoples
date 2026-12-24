@@ -130,7 +130,8 @@ AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "53033": "Rest of King County",
              "15003": "Waikiki, Makiki, Manoa", "32003": "Rest of Clark County",
              "06071": "Chino, Chino Hills", "48157": "Katy side, Cinco Ranch, Fulshear",
-             "06065": "Eastvale, Jurupa Valley"}   # not listed: the lowest value of each group in any area
+             "06065": "Eastvale, Jurupa Valley", "41051": "Rest of Multnomah County",
+             "29189": "West and inner central St. Louis County"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -192,6 +193,12 @@ AREA_CIRCLES = {
               ("Rest of Riverside County", "Temecula, Murrieta and Menifee", -117.164, 33.579, 14.99),
               ("Rest of Riverside County", "Moreno Valley and San Jacinto", -117.086, 33.873, 14.96),
               ("Rest of Riverside County", "Palm Springs and Palm Desert", -116.381, 33.774, 14.98)],
+    "41051": [("Southeast and East Portland, Gresham", "East Portland and Gresham", -122.480, 45.516, 6.48),
+              ("Southeast and East Portland, Gresham", "Southeast Portland", -122.599, 45.480, 3.52)],
+    "29189": [("Rest of St. Louis County", "Maryland Heights, Bridgeton and Florissant", -90.425, 38.737, 7.41),
+              ("Rest of St. Louis County", "Ballwin, Manchester and Fenton", -90.574, 38.515, 10.57),
+              ("Rest of St. Louis County", "Webster Groves, Affton and Mehlville", -90.378, 38.545, 6.68),
+              ("City of St. Louis", "City of St. Louis", -90.222, 38.608, 8.25)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

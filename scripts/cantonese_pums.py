@@ -82,6 +82,11 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Rest of Fort Bend County": None},
     "06065": {"Eastvale, Jurupa Valley": (6514,),
               "Rest of Riverside County": None},
+    "41051": {"Southeast and East Portland, Gresham": (5102, 5103, 5116),
+              "Rest of Multnomah County": None},
+    "29189": {"West and inner central St. Louis County": (1904, 1905),
+              "City of St. Louis": (2001, 2002,),   # its own county, but the map gives both the row "Missouri/St. Louis"
+              "Rest of St. Louis County": None},
 }
 # Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
 # variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,
