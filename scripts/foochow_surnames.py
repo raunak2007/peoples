@@ -55,7 +55,7 @@ COUNTIES = {
     "New Haven County, CT": CT,
     "Nassau County, NY": (28, 64, 76, 138, 90, 63, 49, 77),             # people, not homes
 }
-AREAS = {   # parts of Queens and Brooklyn (community districts), same DOF roll, blocks placed with PLUTO (64uk-42ks)
+AREAS = {   # parts of New York City (community districts), same DOF roll, blocks placed with PLUTO (64uk-42ks)
     "Flushing, Murray Hill, Whitestone": (798, 666, 1623, 2057, 920, 625, 651, 885),
     "Elmhurst, Corona, Jackson Heights": (345, 257, 674, 921, 304, 283, 217, 399),
     "Bayside, Fresh Meadows": (381, 408, 839, 1265, 569, 406, 432, 602),
@@ -67,6 +67,7 @@ AREAS = {   # parts of Queens and Brooklyn (community districts), same DOF roll,
     "Bensonhurst, Bath Beach": (191, 210, 477, 977, 135, 260, 410, 633),
     "Sheepshead Bay, Coney Island, Flatbush, Canarsie": (119, 143, 302, 632, 93, 188, 308, 540),
     "Downtown and north Brooklyn": (43, 150, 164, 309, 208, 176, 127, 162),
+    "Rest of Manhattan": (65, 434, 289, 707, 705, 452, 266, 477),   # without community district 3
 }
 WORKPLACE = {"Nassau County, NY"}
 REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed

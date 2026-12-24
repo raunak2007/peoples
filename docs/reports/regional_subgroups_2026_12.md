@@ -157,17 +157,13 @@ owners have Fujianese surnames, 40% of speakers name a variety. The corrected sh
 speakers name theirs at that rate everywhere in the two boroughs, and never exceeds the survey share.
 The correction does not use surnames, but it agrees better with them: across 17 neighbourhoods its
 correlation with the Fujianese share fitted from surnames alone is -0.73, against -0.59 for the survey
-share. It is not applied elsewhere.
+share. It is also used for Manhattan (below), where 32% name a variety, and nowhere else.
 
-Two other places with many "Chinese" answers were checked and left alone:
-
-- Manhattan (32% name a variety): the correction gives 0.36 (±0.07). The map already has 0.37, because
-  its row scales Cantonese down to make room for the published Foochow share.
-- Philadelphia (30%): the Brooklyn rate would lower Cantonese from 0.46 to 0.34 (±0.08), but the local
-  evidence does not support that rate. In the four Pennsylvania suburban counties only 31% name a
-  variety, and that rate gives 0.44 (surnames there were not checked). Inside the city 18% name one
-  in the Northeast and 50% in South Philadelphia and Center City, yet both have mostly Fujianese surnames
-  among owners. So the low rate there is not a clear sign of Fujianese speakers.
+Philadelphia (30%) was checked and left alone. The Brooklyn rate would lower Cantonese from 0.46 to 0.34
+(±0.08), but the local evidence does not support that rate. In the four Pennsylvania suburban counties
+only 31% name a variety, and that rate gives 0.44 (surnames there were not checked). Inside the city 18%
+name one in the Northeast and 50% in South Philadelphia and Center City, yet both have mostly Fujianese
+surnames among owners. So the low rate there is not a clear sign of Fujianese speakers.
 
 Foochow is fitted to the same city property roll as before, with each block placed in its community
 district by PLUTO. The county rows carry the lowest Cantonese and the lowest Foochow share of any area
@@ -175,6 +171,18 @@ and 19 circles raise them. Each area's circles hold 68 to 96% of its immigrants 
 People they miss mostly stay unspecified, so Queens averages 0.30 Cantonese and 0.40 Foochow on the map
 (0.31 and 0.43 if none were missed) and Brooklyn 0.59 and 0.25 (0.62 and 0.28). An immigrant's place on
 the map has on average 3% of its mix wrong. With one mix per borough it was 16%.
+
+Manhattan is split in two, with the same correction:
+
+| Area | Chinese speakers | Cantonese, survey | Cantonese, corrected (90% margin) | Foochow |
+|---|---:|---:|---:|---:|
+| Chinatown, Lower East Side, East Village (community district 3) | 30,219 | 0.67 | 0.41 (±0.08) | 0.50 |
+| Rest of Manhattan | 48,831 | 0.37 | 0.33 (±0.09) | 0.02 |
+
+The borough still totals 20% Foochow, from published estimates. The rest of Manhattan gets the 2% its
+owners' surnames give and district 3 gets what is left of the 20%. Owner surnames in district 3 point the
+same way but give only 24%, because its Fuzhounese mostly rent. Three circles hold 93% of the district's
+immigrants from China and Hong Kong.
 
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
@@ -199,7 +207,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
   and real estate licensees (NY Department of State) who work there, 585 names in all. The two lists
   disagree: 9% from providers and 23% from licensees. NPPES also gives lower shares than owner names
   do in Queens and Philadelphia.
-- Manhattan stays at 20% from published estimates. Its owners show few Fujianese surnames, but its
+- Manhattan stays at 20% overall from published estimates, nearly all of it in community district 3. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
 Scaled to 4.77 M, the rows give about 461,000 Foochow nationally and 208,000 in New York City, just
@@ -228,7 +236,7 @@ low confidence.
 | California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
 | Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |
 | California/Orange (split, see above) | 91,026 | 0.24 (±0.03) | 0.22 to 0.58 | 0.00 | 0.42 to 0.78 |
-| New York/New York | 79,050 | 0.46 (±0.06) | 0.37 | 0.20 | 0.43 |
+| New York/New York (split, see above) | 79,050 | 0.46 (±0.06) | 0.33 to 0.41 | 0.02 to 0.50 | 0.09 to 0.65 |
 | California/San Mateo (split, see above) | 67,309 | 0.60 (±0.04) | 0.27 to 0.88 | 0.00 | 0.12 to 0.73 |
 | Illinois/Cook | 67,092 | 0.51 (±0.05) | 0.51 | 0.06 | 0.44 |
 | Massachusetts/Middlesex | 60,396 | 0.31 (±0.04) | 0.31 | 0.00 | 0.69 |

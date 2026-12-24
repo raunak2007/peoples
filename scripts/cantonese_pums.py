@@ -61,12 +61,14 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Bensonhurst, Bath Beach": (4311,),
               "Sheepshead Bay, Coney Island, Flatbush, Canarsie": (4313, 4314, 4315, 4317, 4318),
               "Downtown and north Brooklyn": (4301, 4302, 4303, 4304, 4305, 4306, 4308, 4309, 4316)},
+    "36061": {"Chinatown, Lower East Side": (4103,),   # community district 3, with the East Village
+              "Rest of Manhattan": None},
 }
 # Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
 # variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,
 # 40% name one. In UNNAMED_FIX counties the Cantonese share of all speakers is taken as Cantonese answers /
 # (that rate x speakers), never above the share of those who name a variety.
-UNNAMED_FIX = ("36081", "36047")
+UNNAMED_FIX = ("36081", "36047", "36061")
 NAMING_REFERENCE = (36, (4311, 4315))
 PUMS = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_p{}.zip"
 TRACTS = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt"

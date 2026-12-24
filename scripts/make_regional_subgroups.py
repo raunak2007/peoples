@@ -121,9 +121,11 @@ WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Hua
 # and 83% in Santa Clara (these two with each tract spread over its area). In Los Angeles the areas
 # interlock, so they hold 82%, 93% and 61%. Little Saigon's circle holds 70%. The rest get the base
 # share or a neighbour's. Queens and Brooklyn count people a circle misses at the base, mostly unspecified.
+# Manhattan's circles hold 93%.
 AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "06081": "Rest of San Mateo County", "06085": "Rest of Santa Clara County",
-             "06059": "Rest of Orange County"}   # not listed: the lowest value of each group in any area
+             "06059": "Rest of Orange County",
+             "36061": "Rest of Manhattan"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -161,6 +163,9 @@ AREA_CIRCLES = {
               ("Sheepshead Bay, Coney Island, Flatbush, Canarsie", "Flatbush and Midwood", -73.935, 40.633, 3.02),
               ("Downtown and north Brooklyn", "Williamsburg and Bedford-Stuyvesant", -73.948, 40.689, 3.21),
               ("Downtown and north Brooklyn", "Cypress Hills", -73.899, 40.685, 0.84)],
+    "36061": [("Chinatown, Lower East Side", "Chinatown and Two Bridges", -73.990, 40.712, 1.01),
+              ("Chinatown, Lower East Side", "Lower East Side", -73.972, 40.719, 0.6),
+              ("Chinatown, Lower East Side", "East Village", -73.984, 40.728, 0.75)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
@@ -317,6 +322,10 @@ def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
     """The county row at the lowest area's share, then a circle row for each other area."""
     cant = {a: float(r["share"]) for a, r in areas.items()}
     fz = {a: foochow_share(SURNAME_AREAS[a], c) if a in SURNAME_AREAS else 0.0 for a, c in cant.items()}
+    if county in FUZHOU:   # published borough total: the area with no surname fit gets what the others leave
+        n = {a: int(r["speakers"]) for a, r in areas.items()}
+        rest, = (a for a in areas if a not in SURNAME_AREAS)
+        fz[rest] = round((FUZHOU[county] * sum(n.values()) - sum(fz[a] * n[a] for a in n if a != rest)) / n[rest], 3)
     a0 = AREA_BASE.get(fips)
     base = cant[a0] if a0 else min(cant.values())
     fbase = fz[a0] if a0 else min(fz.values())
@@ -333,7 +342,7 @@ def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
     mix = lambda c, f: dict(to_mix="|".join(f"{g}:{w:.3f}" for g, w in (("eas.han.cantonese", c), ("eas.han.foochow", f))
                                             if round(w, 3) > 0), share_of_from=f"{c + f:.3f}")
     common = dict(iso3="USA", from_group="eas.han.unspecified", url=PUMS_URL, year="2024",
-                  source=PUMS_CITE + ("; " + SURNAME_CITE if has_fz else ""))
+                  source=PUMS_CITE + ("; " + SURNAME_CITE if has_fz else "") + ("; " + FUZHOU_CITE if county in FUZHOU else ""))
     origin = f"base share, from {a0}: {say(a0)}" if a0 else "lowest Cantonese and lowest Foochow share of any area"
     rows = [dict(common, place_type="admin2", place_name=county_place(county), **mix(base, fbase),
                  confidence="low" if has_fz else "medium",
