@@ -79,8 +79,8 @@ An earlier version of these rows used the 2009-2013 table, where the national sh
 newer share is lower in 46 of the 62 counties, and in 30 of them by more than its margin of error.
 Queens, Brooklyn, Los Angeles and San Francisco moved by about 0.04 or less.
 
-Alameda County CA is split, because its parts differ too much for one share
-(`scripts/cantonese_pums_areas_2020_2024.csv`):
+Alameda and Los Angeles counties are split, because their parts differ too much for one share
+(`scripts/cantonese_pums_areas_2020_2024.csv`). Alameda:
 
 | Area | Chinese speakers | Cantonese (90% margin) | How it is placed |
 |---|---:|---:|---|
@@ -93,6 +93,22 @@ The county row takes the lowest share and the circles raise it. The circles do n
 to 98% of each area's immigrants from China and Hong Kong (ACS 2020-2024 tracts, table B05006). People
 outside every circle get the Berkeley share, so the county averages 0.54 on a test grid against 0.55
 in the survey.
+
+Los Angeles:
+
+| Area | Chinese speakers | Cantonese (90% margin) | How it is placed | Average on a test grid |
+|---|---:|---:|---|---:|
+| Chinatown, Downtown, Northeast LA | 20,756 | 0.65 (±0.07) | circle | 0.58 |
+| Monterey Park to West Covina, with Alhambra and El Monte | 123,625 | 0.56 (±0.03) | three circles | 0.53 |
+| Arcadia, San Gabriel, Temple City, Pasadena | 68,114 | 0.38 (±0.04) | two circles | 0.39 |
+| Rest of the county, with Diamond Bar, Rowland Heights and the Westside | 158,000 | 0.26 (±0.02) | county row | 0.27 |
+
+These areas interlock, so the circles fit less well than in Alameda. They hold 82%, 93% and 61% of the
+first three areas' immigrants from China and Hong Kong. Another 21% of the Arcadia and Pasadena area
+falls in a neighbour's circle, San Gabriel city among them, and gets 0.56. The county averages 0.40
+on the test grid against 0.41 in the survey. Weighted by those immigrants, a tract's share is on average
+0.03 from its area's survey share. With one share for the whole county it was 0.13. No circle reaches
+immigrants in Orange, San Bernardino or Ventura counties.
 
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
@@ -138,7 +154,7 @@ low confidence.
 
 | County | Chinese speakers (2020-24) | Cantonese, survey (90% margin) | Cantonese on map | Foochow | Left unspecified |
 |---|---:|---:|---:|---:|---:|
-| California/Los Angeles | 370,495 | 0.41 (±0.02) | 0.41 | 0.00 | 0.59 |
+| California/Los Angeles (split, see above) | 370,495 | 0.41 (±0.02) | 0.26 to 0.65 | 0.00 | 0.35 to 0.74 |
 | New York/Queens | 213,990 | 0.40 (±0.03) | 0.40 | 0.38 | 0.22 |
 | California/Santa Clara | 184,677 | 0.28 (±0.02) | 0.28 | 0.00 | 0.72 |
 | New York/Kings | 165,721 | 0.73 (±0.03) | 0.73 | 0.20 | 0.07 |

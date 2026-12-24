@@ -116,13 +116,20 @@ WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Hua
 # circles raise the others. A convert row only moves people who are still unspecified, so a circle's row
 # carries (area - base) / (1 - base). Circles must not overlap, or the overlap is converted twice.
 # (lon, lat, km) are fitted to the 2020-2024 ACS tract counts of people born in China and Hong Kong
-# (B05006). Each area's circles hold 93-98% of its immigrants. The rest get the base share.
-AREA_BASE = {"06001": "Berkeley, Albany"}
+# (B05006). In Alameda each area's circles hold 93-98% of its immigrants. In Los Angeles the areas
+# interlock, so the circles hold 82%, 93% and 61%. The rest get the base share or a neighbour's.
+AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County"}
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
               ("Fremont, Newark, Union City", "Fremont, Newark and Union City", -122.007, 37.516, 10.3),
               ("Pleasanton, Dublin, Livermore", "Pleasanton, Dublin and Livermore", -121.818, 37.654, 11.5)],
+    "06037": [("Chinatown, Downtown, Northeast LA", "Chinatown and Northeast LA", -118.236, 34.078, 4.8),
+              ("Monterey Park to West Covina", "Monterey Park, Alhambra and San Gabriel", -118.112, 34.048, 6.5),
+              ("Monterey Park to West Covina", "El Monte, Baldwin Park and West Covina", -117.961, 34.069, 7.1),
+              ("Monterey Park to West Covina", "Azusa", -117.897, 34.146, 2.7),
+              ("Arcadia, San Gabriel, Pasadena", "Pasadena and San Marino", -118.163, 34.147, 4.8),
+              ("Arcadia, San Gabriel, Pasadena", "Arcadia and Temple City", -118.058, 34.140, 4.3)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

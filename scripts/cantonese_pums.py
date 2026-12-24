@@ -32,11 +32,16 @@ import pandas as pd
 
 OUT = Path(__file__).with_name("cantonese_pums_2020_2024.csv")
 AREAS_OUT = Path(__file__).with_name("cantonese_pums_areas_2020_2024.csv")
-AREAS = {   # county FIPS -> area -> 2020 PUMAs
+AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the county)
     "06001": {"Oakland to Hayward": (111, 112, 113, 114, 115, 116, 122, 123),   # with Alameda, San Leandro
               "Fremont, Newark, Union City": (117, 118, 121),
               "Pleasanton, Dublin, Livermore": (119, 120),
               "Berkeley, Albany": (101,)},
+    "06037": {"Chinatown, Downtown, Northeast LA": (3734, 3735, 3744),
+              # with Alhambra, Rosemead, El Monte, Montebello, Baldwin Park, La Puente
+              "Monterey Park to West Covina": (3710, 3715, 3716, 3736, 3737, 3738, 3740),
+              "Arcadia, San Gabriel, Pasadena": (3709, 3717, 3718),   # with Temple City
+              "Rest of Los Angeles County": None},
 }
 PUMS = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_p{}.zip"
 TRACTS = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt"
@@ -91,8 +96,13 @@ def main():
         w = csv.DictWriter(f, fieldnames=["county", "fips", "share", "moe", "speakers", "people"], lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
-    areas = [dict(fips=k, area=a, **estimate(d[(d.STATE.astype(int) == int(k[:2])) & d.PUMA.astype(int).isin(p)]))
-             for k, parts in AREAS.items() for a, p in parts.items()]
+    areas = []
+    for k, parts in AREAS.items():
+        named = [p for ps in parts.values() if ps for p in ps]
+        in_state, puma = d.STATE.astype(int) == int(k[:2]), d.PUMA.astype(int)
+        for a, ps in parts.items():
+            pick = in_state & puma.isin(ps) if ps else (county == k) & ~puma.isin(named)
+            areas.append(dict(fips=k, area=a, **estimate(d[pick])))
     with AREAS_OUT.open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["fips", "area", "share", "moe", "speakers", "people"], lineterminator="\n")
         w.writeheader()
