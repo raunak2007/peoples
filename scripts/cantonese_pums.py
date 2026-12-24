@@ -72,6 +72,10 @@ AREAS = {   # county FIPS -> area -> 2020 PUMAs (None: every other PUMA in the c
               "Renton, Tukwila, Burien": (23310, 23311),
               "Kent, Auburn, Federal Way": (23306, 23307, 23308, 23309),
               "Rest of King County": None},   # Bellevue, Redmond, Sammamish, Shoreline and the rest of Seattle
+    "15003": {"Waikiki, Makiki, Manoa": (304,),
+              "Rest of Oahu": None},
+    "32003": {"Spring Valley": (410, 411),
+              "Rest of Clark County": None},
 }
 # Fujianese speakers often answer only "Chinese". In Sunset Park 85% of speakers do, so the few who name a
 # variety overstate Cantonese. In Bensonhurst and Sheepshead Bay, where few owners have Fujianese names,

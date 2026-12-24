@@ -127,7 +127,8 @@ AREA_BASE = {"06001": "Berkeley, Albany", "06037": "Rest of Los Angeles County",
              "06059": "Rest of Orange County",
              "36061": "Rest of Manhattan",
              "25021": "Rest of Norfolk County", "25017": "Rest of Middlesex County",
-             "53033": "Rest of King County"}   # not listed: the lowest value of each group in any area
+             "53033": "Rest of King County",
+             "15003": "Waikiki, Makiki, Manoa", "32003": "Rest of Clark County"}   # not listed: the lowest value of each group in any area
 AREA_CIRCLES = {
     "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
               ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
@@ -175,6 +176,10 @@ AREA_CIRCLES = {
     "53033": [("Southeast and West Seattle", "Southeast and West Seattle", -122.359, 47.515, 9.34),
               ("Renton, Tukwila, Burien", "Renton and Tukwila", -122.174, 47.473, 5.21),
               ("Kent, Auburn, Federal Way", "Kent, Auburn and Federal Way", -122.268, 47.347, 10.32)],
+    "15003": [("Rest of Oahu", "Nuuanu, Kalihi and Kaneohe", -157.868, 21.389, 9.18),
+              ("Rest of Oahu", "Pearl City, Mililani and Ewa", -158.072, 21.399, 11.9),
+              ("Rest of Oahu", "East Honolulu", -157.722, 21.256, 10.12)],
+    "32003": [("Spring Valley", "Spring Valley", -115.312, 36.079, 7.01)],
 }
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",

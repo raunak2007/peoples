@@ -213,6 +213,21 @@ spread out for a circle. Foochow stays at 0 here. The latest buyer names in the 
 file (about 14,300 with one of the eight surnames) give 1% and every area's range includes zero. The circles hold 96%, 74% and 69%
 of the three areas' immigrants from China and Hong Kong. Another 18% of the Renton area falls in a neighbour's circle.
 
+Honolulu and Clark County NV are split too, without the correction:
+
+| Area | Chinese speakers | Cantonese (90% margin) | Foochow | Average on map, Cantonese / Foochow |
+|---|---:|---:|---:|---:|
+| Waikiki, Makiki, Manoa | 8,555 | 0.35 (±0.12) | 0.05 | 0.36 / 0.06 |
+| Rest of Oahu | 25,519 | 0.63 (±0.08) | 0.08 | 0.62 / 0.08 |
+| Spring Valley NV, with the Las Vegas Chinatown | 13,557 | 0.55 (±0.13) | 0 | 0.52 / 0 |
+| Rest of Clark County NV | 18,504 | 0.34 (±0.08) | 0 | 0.35 / 0 |
+
+Foochow in Honolulu comes from 2,300 owner names in the county's property tax records. I counted only
+owners with a Hawaii mailing address. A smaller list of health providers gives about 2% for the county
+against 7% here. Foochow stays at 0 in Clark County because owner names there give about 2% with a range
+that includes zero. Three circles hold 96% of the immigrants from China and Hong Kong on the rest of Oahu.
+One circle holds 84% of those in Spring Valley.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -227,7 +242,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 
 - National, 2020 Census surname file: about 434,000 people (290,000 to 620,000 when the profiles are
   perturbed). It has 43,117 Zheng and 122,053 Zhang.
-- By place, owner names in public property records: fourteen counties, plus Connecticut and North Carolina
+- By place, owner names in public property records: fifteen counties, plus Connecticut and North Carolina
   pooled as the background for unlisted counties. The share is taken from the non-Cantonese part, so
   Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
   Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
@@ -239,7 +254,7 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
 - Manhattan stays at 20% overall from published estimates, nearly all of it in community district 3. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 471,000 Foochow nationally and 208,000 in New York City, just
+Scaled to 4.77 M, the rows give about 475,000 Foochow nationally and 208,000 in New York City, just
 above the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
@@ -278,8 +293,8 @@ low confidence.
 | Massachusetts/Norfolk (split, see above) | 36,174 | 0.61 (±0.06) | 0.30 to 0.75 | 0.05 to 0.24 | 0.07 to 0.65 |
 | Maryland/Montgomery | 36,060 | 0.23 (±0.04) | 0.23 | 0.00 | 0.77 |
 | California/Sacramento | 34,365 | 0.68 (±0.06) | 0.68 | 0.00 | 0.32 |
-| Hawaii/Honolulu | 34,074 | 0.57 (±0.07) | 0.57 | 0.00 | 0.43 |
-| Nevada/Clark | 32,061 | 0.42 (±0.07) | 0.42 | 0.00 | 0.58 |
+| Hawaii/Honolulu (split, see above) | 34,074 | 0.57 (±0.07) | 0.35 to 0.63 | 0.05 to 0.08 | 0.29 to 0.60 |
+| Nevada/Clark (split, see above) | 32,061 | 0.42 (±0.07) | 0.34 to 0.55 | 0.00 | 0.45 to 0.66 |
 | Texas/Fort Bend | 30,649 | 0.23 (±0.10) | 0.23 | 0.00 | 0.77 |
 | New York/Richmond | 30,469 | 0.71 (±0.07) | 0.71 | 0.26 | 0.03 |
 | Massachusetts/Suffolk | 28,382 | 0.56 (±0.06) | 0.56 | 0.01 | 0.43 |

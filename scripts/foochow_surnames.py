@@ -74,6 +74,9 @@ AREAS = {   # New York City by community district: same DOF roll, blocks placed 
     "Rest of Norfolk County": (33, 178, 96, 229, 256, 153, 88, 198),   # Brookline, Milton, Dedham, Needham, Westwood, Wellesley
     "Malden, Medford": (41, 136, 85, 324, 123, 100, 123, 170),
     "Rest of Middlesex County": (158, 1030, 460, 1160, 1194, 782, 512, 1000),   # 27 towns, with Cambridge, Newton, Lexington
+    # Honolulu: City and County OWNALL table, owners with a Hawaii mailing address, by tax map zone (2 = Waikiki to Manoa)
+    "Waikiki, Makiki, Manoa": (34, 79, 151, 220, 174, 166, 133, 178),
+    "Rest of Oahu": (49, 107, 219, 331, 169, 154, 110, 254),
 }
 WORKPLACE = {"Nassau County, NY"}
 REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed
