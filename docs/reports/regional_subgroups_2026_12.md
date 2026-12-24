@@ -79,6 +79,21 @@ An earlier version of these rows used the 2009-2013 table, where the national sh
 newer share is lower in 46 of the 62 counties, and in 30 of them by more than its margin of error.
 Queens, Brooklyn, Los Angeles and San Francisco moved by about 0.04 or less.
 
+Alameda County CA is split, because its parts differ too much for one share
+(`scripts/cantonese_pums_areas_2020_2024.csv`):
+
+| Area | Chinese speakers | Cantonese (90% margin) | How it is placed |
+|---|---:|---:|---|
+| Oakland to Hayward, with Alameda and San Leandro | 70,324 | 0.76 (±0.03) | two circles |
+| Fremont, Newark, Union City | 48,924 | 0.33 (±0.03) | circle |
+| Pleasanton, Dublin, Livermore | 16,198 | 0.40 (±0.07) | circle |
+| Berkeley, Albany | 9,949 | 0.21 (±0.07) | county row |
+
+The county row takes the lowest share and the circles raise it. The circles do not overlap and hold 93
+to 98% of each area's immigrants from China and Hong Kong (ACS 2020-2024 tracts, table B05006). People
+outside every circle get the Berkeley share, so the county averages 0.54 on a test grid against 0.55
+in the survey.
+
 Facebook's SCI has no Hong Kong, Macau or mainland China rows in this release, so it could not
 help here.
 
@@ -127,7 +142,7 @@ low confidence.
 | New York/Queens | 213,990 | 0.40 (±0.03) | 0.40 | 0.38 | 0.22 |
 | California/Santa Clara | 184,677 | 0.28 (±0.02) | 0.28 | 0.00 | 0.72 |
 | New York/Kings | 165,721 | 0.73 (±0.03) | 0.73 | 0.20 | 0.07 |
-| California/Alameda | 145,395 | 0.55 (±0.02) | 0.55 | 0.00 | 0.45 |
+| California/Alameda (split, see above) | 145,395 | 0.55 (±0.02) | 0.21 to 0.76 | 0.00 | 0.24 to 0.79 |
 | California/San Francisco | 139,981 | 0.81 (±0.02) | 0.81 | 0.00 | 0.19 |
 | Washington/King | 108,662 | 0.35 (±0.03) | 0.35 | 0.00 | 0.65 |
 | California/Orange | 91,026 | 0.24 (±0.03) | 0.24 | 0.00 | 0.76 |

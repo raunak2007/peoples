@@ -52,6 +52,7 @@ SCI_CITE = ("Meta, Social Connectedness Index (HDX 'Facebook Social Connectednes
             "Gardner 1995); scripts/make_regional_subgroups.py")
 SCI_URL = "https://data.humdata.org/dataset/social-connectedness-index"
 PUMS = Path(__file__).with_name("cantonese_pums_2020_2024.csv")
+PUMS_AREAS = Path(__file__).with_name("cantonese_pums_areas_2020_2024.csv")
 PUMS_CITE = ("US Census Bureau, ACS 2020-2024 5-year PUMS, language spoken at home: Cantonese / (Cantonese + "
              "Mandarin) speakers; people who answer only 'Chinese' and Min Nan speakers left out (Taiwanese are "
              "their own leaf); scripts/cantonese_pums.py. Applied to 'Chinese, except Taiwanese'; the rest stays "
@@ -110,6 +111,19 @@ SURNAME_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Huang
 WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Huang, Li) of health providers (NPPES) and "
                   "real estate licensees (NY Department of State, data.ny.gov yg7h-zjbf) working in the county, "
                   "December 2026, fitted to origin profiles that are partly assumed; scripts/foochow_surnames.py")
+
+# Counties whose parts differ too much for one share. The county row takes the lowest area's share and
+# circles raise the others. A convert row only moves people who are still unspecified, so a circle's row
+# carries (area - base) / (1 - base). Circles must not overlap, or the overlap is converted twice.
+# (lon, lat, km) are fitted to the 2020-2024 ACS tract counts of people born in China and Hong Kong
+# (B05006). Each area's circles hold 93-98% of its immigrants. The rest get the base share.
+AREA_BASE = {"06001": "Berkeley, Albany"}
+AREA_CIRCLES = {
+    "06001": [("Oakland to Hayward", "Oakland and Alameda", -122.242, 37.787, 7.5),
+              ("Oakland to Hayward", "San Leandro, Castro Valley and Hayward", -122.079, 37.692, 9.6),
+              ("Fremont, Newark, Union City", "Fremont, Newark and Union City", -122.007, 37.516, 10.3),
+              ("Pleasanton, Dublin, Livermore", "Pleasanton, Dublin and Livermore", -121.818, 37.654, 11.5)],
+}
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
          "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia",
@@ -261,11 +275,42 @@ def check_names(rows, usa_adm2: Path | None):
         raise SystemExit(f"county names not in geoBoundaries USA ADM2: {bad}")
 
 
+def area_rows(fips: str, county: str, areas: dict) -> list[dict]:
+    """The county row at the lowest area's share, then a circle row for each other area."""
+    a0 = AREA_BASE[fips]
+    base = float(areas[a0]["share"])
+    circles = AREA_CIRCLES[fips]
+    for i, (_, n1, x1, y1, r1) in enumerate(circles):
+        for _, n2, x2, y2, r2 in circles[:i]:
+            if math.hypot((x1 - x2) * 111.32 * math.cos(math.radians(y1)), (y1 - y2) * 110.57) <= r1 + r2:
+                raise SystemExit(f"circles overlap: {n1} / {n2}")
+    say = lambda a: (f"{int(areas[a]['speakers']):,} Chinese speakers, Cantonese {float(areas[a]['share']):.2f} "
+                     f"(+/- {float(areas[a]['moe']):.2f}) of named")
+    common = dict(iso3="USA", from_group="eas.han.unspecified", source=PUMS_CITE, url=PUMS_URL, year="2024")
+    rows = [dict(common, place_type="admin2", place_name=county_place(county), to_mix=f"eas.han.cantonese:{base:.3f}",
+                 share_of_from=f"{base:.3f}", confidence="medium",
+                 note=f"{TAG}: {county}: base share, from {a0}: {say(a0)}. Circle rows raise the rest of the county")]
+    for a, name, lon, lat, km in circles:
+        s = float(areas[a]["share"])
+        add = (s - base) / (1 - base)
+        rows.append(dict(common, place_type="point", place_name=f"{county_place(county)}: {name}", lon=lon, lat=lat,
+                         radius_km=km, to_mix=f"eas.han.cantonese:{add:.3f}", share_of_from=f"{add:.3f}",
+                         confidence="medium", note=f"{TAG}: {a}: {say(a)}. Raises the county row's {base:.2f} to {s:.2f}"))
+    return rows
+
+
 def chinese_american_rows() -> list[dict]:
     with PUMS.open(encoding="utf-8", newline="") as f:
         shares = list(csv.DictReader(f))
+    areas = defaultdict(dict)
+    with PUMS_AREAS.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            areas[r["fips"]][r["area"]] = r
     rows = []
     for d in shares:
+        if d["fips"] in areas:
+            rows += area_rows(d["fips"], d["county"], areas[d["fips"]])
+            continue
         n, cs, moe = d["county"], float(d["share"]), float(d["moe"])
         speakers = f"{int(d['speakers']):,} Chinese speakers, Cantonese {cs:.2f} (+/- {moe:.2f}) of named"
         if n == "*":

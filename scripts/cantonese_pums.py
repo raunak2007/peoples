@@ -14,7 +14,8 @@ PUMS places people by PUMA (2020). A PUMA counts for the county that holds most 
 PUMAs cross county lines around Fairfield and New Haven CT and Fairfax VA.
 
 The county list is the CSV's own first column: the 62 counties with 5,000+ Chinese speakers in the
-2009-2013 ACS language table. Row "*" is everyone else. Needs numpy, pandas and curl.
+2009-2013 ACS language table. Row "*" is everyone else. AREAS splits a county by PUMA where the parts
+differ, into scripts/cantonese_pums_areas_2020_2024.csv. Needs numpy, pandas and curl.
 """
 from __future__ import annotations
 
@@ -30,6 +31,13 @@ import numpy as np
 import pandas as pd
 
 OUT = Path(__file__).with_name("cantonese_pums_2020_2024.csv")
+AREAS_OUT = Path(__file__).with_name("cantonese_pums_areas_2020_2024.csv")
+AREAS = {   # county FIPS -> area -> 2020 PUMAs
+    "06001": {"Oakland to Hayward": (111, 112, 113, 114, 115, 116, 122, 123),   # with Alameda, San Leandro
+              "Fremont, Newark, Union City": (117, 118, 121),
+              "Pleasanton, Dublin, Livermore": (119, 120),
+              "Berkeley, Albany": (101,)},
+}
 PUMS = "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_p{}.zip"
 TRACTS = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/2020_Census_Tract_to_2020_PUMA.txt"
 STATES = ("al ak az ar ca co ct de dc fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny "
@@ -83,6 +91,12 @@ def main():
         w = csv.DictWriter(f, fieldnames=["county", "fips", "share", "moe", "speakers", "people"], lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+    areas = [dict(fips=k, area=a, **estimate(d[(d.STATE.astype(int) == int(k[:2])) & d.PUMA.astype(int).isin(p)]))
+             for k, parts in AREAS.items() for a, p in parts.items()]
+    with AREAS_OUT.open("w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["fips", "area", "share", "moe", "speakers", "people"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(areas)
     print("national", estimate(d), "rest", rows[-1])
 
 
