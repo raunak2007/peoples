@@ -13,6 +13,11 @@ Counts
                 Statewide Cadastral, Connecticut CAMA 2025, NC OneMap parcels, Boston
                 Property Assessment FY2026, Cook County Assessor parcel addresses 2025 (3723-97qp).
                 Homes, not people.
+  Nassau NY     No public owner names, so two lists of people: health providers practising in the
+                county (NPPES registry) and active real estate licensees with a business address there
+                (NY Department of State, data.ny.gov yg7h-zjbf), read December 2026. They go by
+                workplace. NPPES gives lower Fujianese shares than owner names do in Queens and
+                Philadelphia.
 Profiles (% of each origin's people) are approximate and partly ASSUMED. Reported for Fuzhou: Chen 13.4,
 Lin 12.9, Huang 4.7 (2020 census, city). Chen is set higher because Changle, a main sending
 area, is reported at 27%. The other Fuzhou values are set from rank order.
@@ -48,7 +53,9 @@ COUNTIES = {
     "Cook County, IL": (293, 992, 704, 1760, 1262, 1040, 811, 1390),
     "Fairfield County, CT": CT,      # statewide counts: the CT layer has towns, not counties
     "New Haven County, CT": CT,
+    "Nassau County, NY": (28, 64, 76, 138, 90, 63, 49, 77),             # people, not homes
 }
+WORKPLACE = {"Nassau County, NY"}
 REST = tuple(a + b for a, b in zip(CT, NC))       # background for counties not listed
 
 
@@ -79,7 +86,7 @@ def fit(counts, draws=400, sd=0.2, seed=0):
 
 
 def foochow_share(counts, cantonese):
-    """Fujianese share of a place's Chinese: their share of non-Cantonese owners x (1 - Cantonese)."""
+    """Fujianese share of a place's Chinese: their share of non-Cantonese names x (1 - Cantonese)."""
     return round(float(fit(counts)[1][1]) * (1 - cantonese), 3)
 
 

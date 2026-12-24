@@ -98,16 +98,20 @@ mix of Fuzhou, other mainland, Guangdong and Taiwan profiles:
   Cantonese keeps its survey share. Fairfield and New Haven both use the Connecticut statewide counts.
   Cook County IL gets 6% and Suffolk County MA 1%. The Suffolk counts cover the City of Boston only,
   and its range (0 to 4%) includes zero.
+- Nassau County NY gets 15%. It has no public owner names, so its counts are health providers (NPPES)
+  and real estate licensees (NY Department of State) who work there, 585 names in all. The two lists
+  disagree: 9% from providers and 23% from licensees. NPPES also gives lower shares than owner names
+  do in Queens and Philadelphia.
 - Manhattan stays at 20% from published estimates. Its owners show few Fujianese surnames, but its
   Fuzhounese around East Broadway mostly rent.
 
-Scaled to 4.77 M, the rows give about 434,000 Foochow nationally and 189,000 in New York City, near the
+Scaled to 4.77 M, the rows give about 442,000 Foochow nationally and 189,000 in New York City, near the
 top of the published range for the city. Each row is weighted by its Chinese speakers. The two
 national figures share the same profiles, so they are not fully independent.
 
 Limits: the Fuzhou profile is partly assumed (only Chen, Lin and Huang have reported shares). Wenzhou
 also has many Zhengs and could inflate Queens. Owners are not residents. Other listed counties,
-including all of California and Texas, Nassau NY and Massachusetts outside Suffolk, have no owner data here and stay at 0,
+including all of California and Texas and Massachusetts outside Suffolk, have no name data here and stay at 0,
 which is an undercount. Restaurant names only agree qualitatively: New York City inspection records
 list Fuzhou or Changle names in Sunset Park, East Broadway and Flushing.
 
@@ -135,7 +139,7 @@ low confidence.
 | Texas/Harris | 46,129 | 0.35 (±0.05) | 0.35 | 0.00 | 0.65 |
 | California/San Bernardino | 44,394 | 0.25 (±0.05) | 0.25 | 0.00 | 0.75 |
 | Pennsylvania/Philadelphia | 38,354 | 0.46 (±0.07) | 0.46 | 0.42 | 0.12 |
-| New York/Nassau | 38,060 | 0.43 (±0.07) | 0.43 | 0.00 | 0.57 |
+| New York/Nassau | 38,060 | 0.43 (±0.07) | 0.43 | 0.15 | 0.42 |
 | California/Contra Costa | 37,685 | 0.49 (±0.06) | 0.49 | 0.00 | 0.51 |
 | Massachusetts/Norfolk | 36,174 | 0.61 (±0.06) | 0.61 | 0.00 | 0.39 |
 | Maryland/Montgomery | 36,060 | 0.23 (±0.04) | 0.23 | 0.00 | 0.77 |

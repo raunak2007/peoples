@@ -39,7 +39,7 @@ import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from foochow_surnames import COUNTIES as SURNAME_COUNTIES, REST as SURNAME_REST, foochow_share
+from foochow_surnames import COUNTIES as SURNAME_COUNTIES, REST as SURNAME_REST, WORKPLACE, foochow_share
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "taxonomy" / "overlays" / "convert_regional_subgroups.csv"
@@ -97,7 +97,8 @@ HUBS = {
 ISO = {"USA": "USA", "CAN": "CAN"}
 
 # Fuzhounese (Foochow): no census category ("Fuchow" is near zero in the ACS because speakers answer
-# "Chinese" or Mandarin). Shares come from surnames in property records (foochow_surnames.py). Manhattan
+# "Chinese" or Mandarin). Shares come from surnames in property records (foochow_surnames.py),
+# or in professional registers for Nassau NY, which has no public owner names. Manhattan
 # keeps a published-estimate share, because its Fuzhounese (East Broadway) mostly rent.
 FUZHOU = {"New York County, NY": 0.20}
 FUZHOU_CITE = ("Fuzhounese in Manhattan: no census category; share set from published NYC estimates (70,000+ to "
@@ -106,6 +107,9 @@ FUZHOU_CITE = ("Fuzhounese in Manhattan: no census category; share set from publ
 SURNAME_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Huang, Li) of property owners in public "
                 "parcel records, December 2026, fitted to origin profiles that are partly assumed; "
                 "scripts/foochow_surnames.py")
+WORKPLACE_CITE = ("Foochow: surname mix (Zheng, Zhang, Lin, Chen, Wang, Liu, Huang, Li) of health providers (NPPES) and "
+                  "real estate licensees (NY Department of State, data.ny.gov yg7h-zjbf) working in the county, "
+                  "December 2026, fitted to origin profiles that are partly assumed; scripts/foochow_surnames.py")
 
 STATE = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
          "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia",
@@ -272,7 +276,7 @@ def chinese_american_rows() -> list[dict]:
                              url=PUMS_URL, year="2024", confidence="low", note=f"{TAG}: rest of the US: {speakers}"))
             continue
         fz = foochow_share(SURNAME_COUNTIES[n], cs) if n in SURNAME_COUNTIES else FUZHOU.get(n, 0.0)
-        fz_cite = SURNAME_CITE if n in SURNAME_COUNTIES else FUZHOU_CITE
+        fz_cite = WORKPLACE_CITE if n in WORKPLACE else SURNAME_CITE if n in SURNAME_COUNTIES else FUZHOU_CITE
         # the surname share is taken out of the non-Cantonese part, so Cantonese keeps its survey share
         c_final = cs if n in SURNAME_COUNTIES else cs * (1 - fz)
         mix = "|".join(f"{g}:{w:.3f}" for g, w in (("eas.han.cantonese", c_final), ("eas.han.foochow", fz)) if w > 0)
