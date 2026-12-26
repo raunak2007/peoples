@@ -1,0 +1,21 @@
+{'Kannur': 'Malabar', 'Pathanamthitta': 'Pathanamthitta-Alappuzha', 'Alappuzha': 'Pathanamthitta-Alappuzha', 'Ernakulam': 'Ernakulam-Kottayam-Idukki', 'Kollam': 'Kollam-TVM', 'Kasaragod': 'Malabar', 'Idukki': 'Ernakulam-Kottayam-Idukki', 'Kozhikode': 'Malabar', 'Kottayam': 'Ernakulam-Kottayam-Idukki', 'Thrissur': 'Palakkad-Thrissur', 'Palakkad': 'Palakkad-Thrissur', 'Thiruvananthapuram': 'Kollam-TVM', 'Malappuram': 'Malabar', 'Wayanad': 'Malabar'}
+
+## KERALA UK ['Malabar', 'Pathanamthitta-Alappuzha', 'Ernakulam-Kottayam-Idukki', 'Kollam-TVM', 'Palakkad-Thrissur'] | recovery err [2.  1.9 2.1 1.7 2. ]
+Newham                       2322 [17  7 15 45 15] ± [11  6 11 30 24]
+Redbridge                    1507 [ 4 14 20 43 19] ± [ 4  7 16 30 26]
+Croydon                      1445 [ 8 15 36 30 12] ± [ 5  9 20 19 12]
+Hounslow                      573 [ 7 21 36 21 14] ± [ 6 11 26 17 16]
+Harrow                        927 [ 7 24 37 23  9] ± [ 6 14 23 16  8]
+Havering                      656 [10 23 37 20 10] ± [ 6 11 23 16 10]
+Leicester                    2083 [ 8 23 47 12 11] ± [ 6  9 26 10 11]
+Birmingham                    534 [ 7 20 51 11 10] ± [ 5 10 26 10 11]
+Coventry                     2283 [ 7 22 38 22 12] ± [ 6 12 23 15 11]
+Manchester                   1371 [10 20 50 11  9] ± [ 5  9 25  9  9]
+Liverpool                    1370 [ 5 24 43 18 10] ± [ 5 11 26 12  9]
+Stoke-on-Trent               1372 [ 7 15 52 15 11] ± [ 5  8 26 12 10]
+Bristol, City of              845 [ 8 23 51  9  9] ± [ 4 11 21  8  9]
+Cardiff                      1052 [11 19 51  7 11] ± [ 6  9 22  6 11]
+Belfast                      1284 [11 17 56  7  9] ± [ 5  9 21  7  9]
+Basildon -
+Southend-on-Sea               885 [ 9 19 49 12 11] ± [ 5 10 21  9 11]
+Watford -

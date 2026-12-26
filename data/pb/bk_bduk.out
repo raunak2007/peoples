@@ -1,0 +1,23 @@
+{'Chittagong': ['Bandarban', 'Chittagong', "Cox's Bazar", 'Khagrachhari', 'Rangamati'], 'Dhaka city area': ['Dhaka', 'Gazipur', 'Narayanganj'], 'Comilla': ['Brahamanbaria', 'Chandpur', 'Comilla'], 'Rest (north/west)': ['Bagerhat', 'Barguna', 'Barisal', 'Bhola', 'Bogra', 'Chuadanga', 'Dinajpur', 'Gaibandha', 'Jamalpur', 'Jessore', 'Jhalokati', 'Jhenaidah', 'Joypurhat', 'Khulna', 'Kishoreganj', 'Kurigram', 'Kushtia', 'Lalmonirhat', 'Magura', 'Meherpur', 'Mymensingh', 'Naogaon', 'Narail', 'Narsingdi', 'Natore', 'Nawabganj', 'Netrakona', 'Nilphamari', 'Pabna', 'Panchagarh', 'Patuakhali', 'Pirojpur', 'Rajshahi', 'Rangpur', 'Satkhira', 'Sherpur', 'Sirajganj', 'Tangail', 'Thakurgaon'], 'Sylhet': ['Habiganj', 'Maulvibazar', 'Sunamganj', 'Sylhet'], 'Noakhali-Feni': ['Feni', 'Lakshmipur', 'Noakhali'], 'S.Dhaka': ['Faridpur', 'Gopalganj', 'Madaripur', 'Manikganj', 'Munshiganj', 'Rajbari', 'Shariatpur']}
+
+## BANGLADESH UK ['Rest (north/west)', 'Chittagong', 'Comilla', 'Dhaka city area', 'S.Dhaka', 'Noakhali-Feni', 'Sylhet'] | recovery err [2.  2.  1.7 2.6 1.2 1.4 0.9]
+Tower Hamlets                2173 [13  4  9  3  8  8 55] ± [ 6  3  7  3  2  3 11]
+Newham                       1440 [20  5 13  4 11  9 39] ± [6 3 8 4 2 2 9]
+Camden                        397 [ 9  5  5  2  4  7 68] ± [ 6  4  4  2  2  4 13]
+Westminster                   244 [17  6 11  3  5  5 53] ± [ 6  4  5  3  2  2 14]
+Redbridge                     836 [19  5 10  7 11 11 37] ± [ 5  4  5  7  3  2 11]
+Enfield                       186 [15  5  7  3  5  8 56] ± [ 4  4  5  3  2  3 11]
+Luton                         702 [12  4  4  2  7  6 65] ± [ 5  3  4  2  2  2 10]
+Birmingham                    304 [10  5  5  2  6  7 65] ± [ 4  4  4  2  2  2 10]
+Sandwell                      152 [10  4  3  2  5  5 71] ± [ 6  3  3  2  2  3 13]
+Oldham                        578 [ 6  3  3  1  5  3 78] ± [ 3  2  3  1  2  2 12]
+Rochdale                      136 [ 5  3  2  1  6  5 77] ± [3 2 2 1 2 2 8]
+Tameside                      128 [10  5  3  2  4  5 71] ± [ 5  4  2  2  2  3 12]
+Bradford                      115 [13  7  9  6  5  7 54] ± [ 6  3  6  6  2  3 14]
+Burnley -
+Cardiff                       228 [23  5 10  5  9  5 44] ± [ 6  4  8  6  3  2 15]
+Portsmouth                    277 [24  7  7  2  4  6 49] ± [ 6  5  5  3  2  3 14]
+Newcastle upon Tyne           116 [12  5  4  2  3  5 70] ± [ 5  3  3  2  2  3 16]
+Bedford                       182 [ 9  2  4  1  3  3 78] ± [ 6  2  3  1  2  2 13]
+Northampton -
+Swindon                        60 [23  6 10  5  3  3 49] ± [ 8  5  6  7  1  2 15]

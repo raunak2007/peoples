@@ -1,0 +1,211 @@
+
+ pk ['Karachi/Sindh', 'AJK', 'KP/Hazara', 'Lahore', 'Potohar', 'South Punjab', 'Faisalabad-Sar', 'Gujrat-Sialkot']
+Cook County          Illinois      25108±2602    34  11  16   9   9  11  15  13  16 ±  4 21  3  5  6  5  4 10 | lam [20, 10] [10, 22]
+Harris County        Texas         23543±3018    45  16  15  10   9  10  14  10  17 ±  5 22  4  5  7  4  4 11 | lam [20, 10] [10, 23]
+Fort Bend County     Texas         23487±3528   116  21   8   9   9  10  18   9  17 ±  5 12  2  5  4  4  4 10 | lam [18, 10] [4, 15]
+Kings County         NewYork       22578±2160   111   4  15   6  10   9  13  10  32 ±  2 11  2  5  4  3  4 11 | lam [44, 26] [10, 23]
+Queens County        NewYork       20288±2348   109   8  17  11   9  10  14   8  23 ±  2 22  4  5  6  4  4 10 | lam [29, 16] [10, 23]
+Nassau County        NewYork       15295±2124    88   6  10   7  14  10  16   8  29 ±  2 13  3  7  3  3  3 12 | lam [41, 22] [5, 16]
+Fairfax County       Virginia      14897±2011   102   6  16  14   8  16  11   9  21 ±  2 21  4  5  7  4  4 10 | lam [27, 13] [9, 24]
+Los Angeles County   California    12950±1389    38   9  16  16  11   8  16  10  16 ±  2 21  4  5  6  4  4 10 | lam [19, 10] [11, 22]
+Middlesex County     NewJersey     12841±1844    98   7  12   5  12   9  15  13  28 ±  2  6  2  4  4  4  4 11 | lam [38, 20] [7, 16]
+DuPage County        Illinois      12199±1421    40  12  13   8  11  10  19  10  18 ±  4 13  3  5  6  6  3 10 | lam [21, 10] [8, 22]
+Collin County        Texas         11972±1975    51  12   8   9  11   9  21   9  21 ±  3 12  3  5  6  5  3 11 | lam [25, 14] [5, 15]
+Suffolk County       NewYork       10777±2150    60   5  13  16  12   8  12   8  27 ±  2 18  6  6  5  5  4 12 | lam [36, 16] [9, 22]
+Loudoun County       Virginia      10646±1744   104   8  17  12   8  12  17   6  19 ±  3 22  4  4  8  5  3 12 | lam [25, 10] [8, 25]
+Dallas County        Texas          9943±1938    35   8  17  11  10  11  15  12  16 ±  2 24  4  5  7  4  5 10 | lam [22, 11] [10, 23]
+Orange County        California     9518±1485    22  11  14  11  12  11  16   9  16 ±  3 20  4  5  7  4  4 11 | lam [22, 10] [8, 21]
+San Joaquin County   California     8753±1516   105   5  19  21  10  14  12   8  11 ±  2 26  7  6 13  4  4  9 | lam [11, 9] [9, 25]
+Prince William Count Virginia       7907±1338   138   4  10  12  15  12  11   9  26 ±  2 13  3  7  5  4  5 11 | lam [31, 17] [7, 17]
+Alameda County       California     7237±1057    47   8  17  20   8  13  12   9  14 ±  3 23  7  4  9  4  4 10 | lam [15, 9] [11, 24]
+Montgomery County    Maryland       6658±1377    43   6  15   9  10  16  13  10  20 ±  2 15  3  5  5  4  3 10 | lam [27, 10] [10, 24]
+Baltimore County     Maryland       6629±1266    76   5  11   9  12  11  10  12  30 ±  2 11  2  5  5  4  4 11 | lam [38, 20] [7, 18]
+Contra Costa County  California     6199±1382    35   7  13  15   8  13  16  10  17 ±  3 22  5  5 12  5  4 11 | lam [21, 9] [8, 23]
+Santa Clara County   California     6173±1450    25  10  16  12  10  15  17   7  13 ±  3 23  5  4 12  5  4 10 | lam [17, 9] [10, 22]
+Denton County        Texas          6126±1545    30  11  14   9  14   7  18  10  17 ±  3 22  4  5  4  6  3 12 | lam [22, 10] [11, 21]
+Sacramento County    California     6102±1098    68   4  12  13  12  13  25   8  12 ±  1 19  3  6  9  6  4  8 | lam [14, 9] [6, 20]
+Wayne County         Michigan       6071±1029    36   6  12   7  11  13  19  10  23 ±  1 17  2  5  8  5  4  8 | lam [26, 15] [6, 18]
+Tarrant County       Texas          6057±1191    28   8  15  11  11  13  14  11  18 ±  2 21  3  5  7  3  4 10 | lam [25, 10] [9, 22]
+Riverside County     California     5607±1292    22   6  13   9  10  12  18  10  21 ±  2 19  3  5  6  4  3  9 | lam [26, 16] [8, 18]
+Hudson County        NewJersey      5601±1146    65  10  15   7  10   9  15  10  23 ±  2 18  2  5  4  4  3 11 | lam [29, 15] [10, 22]
+King County          Washington     5593±1020    31   7  21  15   9  13  14   7  14 ±  3 29  6  5  9  5  4 11 | lam [19, 9] [14, 26]
+Travis County        Texas          5422±1294    25   9  17  13   9  13  16   9  14 ±  3 22  4  4 11  5  4 10 | lam [17, 8] [12, 25]
+Broward County       Florida        5048±1299    24   6  19   9  12  10  18  11  15 ±  2 24  4  5  6  5  5 11 | lam [22, 9] [11, 25]
+Oakland County       Michigan       4821±991     19  10   9   9  10  12  17  13  20 ±  3 14  3  4  5  5  4 10 | lam [27, 10] [5, 15]
+Philadelphia County  Pennsylvania   4808±1019    60   6  15  20  10   7  12  12  17 ±  2 20  6  5  4  3  6 12 | lam [19, 12] [8, 24]
+New York County      NewYork        4797±1156   100   8  16  14  11   8  15   8  20 ±  2 21  4  5  6  4  4 10 | lam [22, 15] [12, 22]
+Bergen County        NewJersey      4547±908     29   8  13   9  10  10  14  11  25 ±  2 18  3  4  7  4  4 12 | lam [36, 15] [8, 23]
+Gwinnett County      Georgia        4544±945     42   8  12  10  13  10  19   9  18 ±  3 19  3  6  6  5  4 11 | lam [23, 11] [8, 20]
+Richmond County      NewYork        4308±902    118   3  13   6   9  11  13   9  35 ±  2 12  3  5  5  4  4 12 | lam [43, 28] [9, 21]
+Middlesex County     Massachusett   4206±847     23   8  16  15  10  13  13   9  17 ±  3 21  5  4  8  5  4 12 | lam [23, 9] [10, 24]
+Howard County        Maryland       4083±1015    78  10   4   7  12   8  15  15  28 ±  3  3  2  7  4  4  5 13 | lam [30, 21] [3, 7]
+Will County          Illinois       3508±891     28   9  11   9   9  12  16  11  22 ±  3 18  4  4  7  5  4 10 | lam [28, 13] [8, 19]
+Bronx County         NewYork        3364±861     60   8  14   7   9  11  13  14  24 ±  2 18  2  5  6  3  6 10 | lam [34, 18] [7, 19]
+Maricopa County      Arizona        3202±719     19   9  16  12  11   9  17  10  16 ±  3 22  4  5  6  5  4 11 | lam [23, 9] [9, 22]
+San Bernardino Count California     3153±738     25   9  10  12  11  11  17  12  18 ±  3 15  3  4  6  3  3 10 | lam [24, 12] [5, 17]
+Williamson County    Texas          3010±884     23  12  15   8  12   7  18  11  17 ±  4 19  3  5  6  4  4 10 | lam [22, 10] [11, 26]
+Hartford County      Connecticut    2980±832     35   7   9  12  11   8  20   9  24 ±  2 13  4  5  4  6  4 10 | lam [31, 16] [4, 16]
+Guilford County      NorthCarolin   2955±750     74   6  15  16   7  12  13  11  21 ±  2 19  6  6  6  4  5 13 | lam [22, 13] [5, 26]
+San Diego County     California     2785±839     20   7  19  18   9   9  13   9  15 ±  2 26  5  5  7  4  4 11 | lam [20, 9] [13, 25]
+Clark County         Nevada         2760±977     28   6  15  13  10   9  19  11  16 ±  2 19  4  5  6  4  4 10 | lam [22, 11] [11, 21]
+Miami-Dade County    Florida        2706±627     25  10  14  12  11   8  16  14  16 ±  2 17  3  5  5  4  5  9 | lam [21, 11] [9, 20]
+Somerset County      NewJersey      2633±699     41   6   7   6   5   8  19  15  33 ±  2  6  2  4  5  5  7 19 | lam [40, 23] [4, 12]
+Westchester County   NewYork        2532±613     34   5  11   8   9  13  14  10  29 ±  2 17  3  6  6  5  4 13 | lam [40, 19] [6, 20]
+Kane County          Illinois       2501±684     20  11  11  11  10  12  18  11  16 ±  3 19  4  5  6  5  4 10 | lam [20, 9] [7, 18]
+Orange County        Florida        2378±933     22   8  19   9  12  10  18  11  14 ±  2 23  4  5  6  5  5 10 | lam [20, 8] [12, 25]
+Snohomish County     Washington     2210±688     22  10  13  11  11   9  15   8  22 ±  4 24  4  5  6  5  4 13 | lam [27, 14] [8, 22]
+Hillsborough County  Florida        2155±557     21   8  16  12  11   8  17  13  16 ±  2 21  4  5  5  4  5 11 | lam [22, 10] [9, 22]
+Erie County          NewYork        2129±688     36   6  17  12  10  12  14  11  18 ±  2 24  4  5  7  5  5 11 | lam [25, 11] [10, 24]
+Franklin County      Ohio           2101±678     38   6  17  11   9   9  13  10  25 ±  2 18  3  5  5  3  4 12 | lam [39, 17] [9, 23]
+Wake County          NorthCarolin   2092±723     21  10  11  11  10  11  19  12  17 ±  3 18  3  4  7  4  4 10 | lam [22, 10] [5, 18]
+Cobb County          Georgia        2090±802     20   7  14   9  15   7  19  11  18 ±  2 20  3  6  5  5  5 11 | lam [27, 10] [7, 21]
+Albany County        NewYork        2048±619     95   5   7  15  13   7  14  15  24 ±  2 12  4  7  4  3  5 12 | lam [29, 14] [4, 17]
+Morris County        NewJersey      2029±710     37   7   7  13   9   8  13  18  26 ±  2 10  5  6  5  4  7 15 | lam [31, 12] [3, 14]
+Prince George's Coun Maryland       2000±586     36   5  15   9  12   8  17  10  24 ±  2 22  4  6  5  5  4 10 | lam [30, 20] [8, 20]
+San Francisco County California     1945±566     35   8  16  15   8  12  18  10  13 ±  2 20  6  4  8  5  4 10 | lam [15, 8] [10, 22]
+Monmouth County      NewJersey      1910±684     23   7  16   6   9  14  17  10  21 ±  3  8  2  4  6  4  4 11 | lam [36, 10] [10, 22]
+Lake County          Illinois       1864±694     19  10  19   9   8  16  14  11  14 ±  3 18  3  4  9  4  4  9 | lam [17, 8] [13, 28]
+Yolo County          California     1862±596     77   4   7   8  17  13  26  10  15 ±  2 12  2  9  5  4  3 10 | lam [15, 10] [4, 14]
+Delaware County      Pennsylvania   1808±634     39   9  26  10   8   4  11  10  22 ±  3  9  3  4  2  3  3 10 | lam [26, 13] [19, 38]
+St. Louis County     Missouri       1808±572     22  10   9  13   9  10  20  12  17 ±  3 15  3  4  6  6  5  9 | lam [20, 13] [5, 16]
+New Castle County    Delaware       1796±691     40   5  15   9  10  15  16  11  19 ±  2 21  3  5  8  5  4  9 | lam [25, 11] [8, 21]
+Camden County        NewJersey      1772±517     40   4  18  13  10   7  16  11  21 ±  2 17  4  5  4  4  4 11 | lam [29, 10] [10, 27]
+Worcester County     Massachusett   1758±636     22   5  14  15  14  11  14   9  18 ±  2 20  5  5  8  4  4  9 | lam [23, 9] [8, 20]
+Arlington County     Virginia       1758±719     77   5  25  20   7  10   7   7  18 ±  2 21  6  5  5  3  3 11 | lam [21, 10] [16, 35]
+Montgomery County    Texas          1684±776     21   7  12  11  13   9  16  11  20 ±  2 20  4  6  6  4  3 12 | lam [28, 9] [7, 21]
+Macomb County        Michigan       1632±499     26   8  13  12  10  10  18  10  17 ±  3 19  4  5  5  4  4 10 | lam [23, 10] [8, 21]
+Fulton County        Georgia        1588±618     38   7  18  12  11   9  14  10  18 ±  2 25  4  6  7  4  5 11 | lam [23, 14] [11, 23]
+Essex County         NewJersey      1582±517     55   7  17  15  10   7  14  11  20 ±  2 20  4  5  6  3  4 10 | lam [23, 16] [11, 22]
+Burlington County    NewJersey      1576±639     29   6  13  11   9  10  18  14  20 ±  2 13  3  4  6  4  3 12 | lam [30, 9] [8, 24]
+Bexar County         Texas          1575±531     28   6  16  20  10   8  15   9  16 ±  2 22  5  5  6  4  4 10 | lam [20, 9] [10, 23]
+Salt Lake County     Utah           1562±561     26   9  15  16   9  12  13  10  15 ±  2 20  3  5  7  4  4  9 | lam [20, 9] [9, 22]
+Mecklenburg County   NorthCarolin   1546±595     23  11  14  10  10  14  15  10  16 ±  2 21  2  4  8  4  5 10 | lam [21, 11] [8, 20]
+Anne Arundel County  Maryland       1536±530     38   4  11   7  10   7  10  12  40 ±  1 10  3  6  3  2  4  9 | lam [37, 41] [8, 15]
+Palm Beach County    Florida        1534±645     17   7  15  12  11   8  17  14  15 ±  2 20  4  5  5  5  5 10 | lam [22, 10] [7, 22]
+Fairfield County     Connecticut    1493±864     21   8  13  10   9  13  17  10  21 ±  2 20  3  4 11  5  4 11 | lam [28, 12] [8, 21]
+Forsyth County       Georgia        1490±657     19  10   5  10  13   9  17  11  27 ±  4  4  3  4  4  4  5  9 | lam [26, 23] [3, 11]
+Norfolk County       Massachusett   1487±503     17   7  10  12  19   7  15  10  20 ±  3 16  4 10  4  4  3 10 | lam [27, 9] [5, 17]
+Jefferson Parish     Louisiana      1445±485     28   5   8   6   9   7  32  13  19 ±  1 12  2  4  4  7  4  9 | lam [22, 12] [4, 15]
+Mercer County        NewJersey      1428±411     45   7   6  12   8  15  15  12  25 ±  2 12  3  4  9  5  4 11 | lam [27, 16] [1, 11]
+Milwaukee County     Wisconsin      1407±698     27   7  15   8   9   9  13  13  25 ±  2 19  3  4  6  4  6 10 | lam [34, 16] [8, 20]
+weighted mean [ 8.65151592 13.8851709  10.8172718  10.30170219 10.57314759 15.42129212
+ 10.00802055 20.34187892]
+lam 0.03 corr by region [np.float64(0.99), np.float64(0.94), np.float64(0.97), np.float64(0.64), np.float64(0.81), np.float64(0.96), np.float64(0.84), np.float64(0.9)] mean abs diff [0.3 5.5 0.8 2.  1.6 1.9 2.  5.6]
+lam 0.3 corr by region [np.float64(0.99), np.float64(0.94), np.float64(0.96), np.float64(0.96), np.float64(0.81), np.float64(0.95), np.float64(0.81), np.float64(0.91)] mean abs diff [0.4 7.1 0.9 0.7 2.9 1.  3.  7.1]
+
+ bd ['Rest (north/we', 'Chittagong', 'Comilla', 'Noakhali-Feni', 'Dhaka city are', 'S.Dhaka', 'Sylhet']
+Queens County        NewYork       62126±4109   433  30   4  11  12  12  11  20 ±  5  4  4  5  5  2  6 | lam [20, 19] [31, 27]
+Kings County         NewYork       18634±2382   207  16   7  12  38   9   6  12 ±  6  6  6 16  7  2  6 | lam [10, 10] [14, 15]
+Bronx County         NewYork       13113±1638   295  30   2  11   9   5   8  34 ±  5  2  5  3  3  2  8 | lam [38, 32] [29, 28]
+Wayne County         Michigan       8629±1094    88  10   4   4   3   3   4  71 ±  4  3  2  2  3  2  8 | lam [71, 73] [9, 10]
+Los Angeles County   California     7359±1153    25  38  11   8   7  17  11   8 ±  8  7  3  3  6  2  4 | lam [7, 6] [40, 36]
+Erie County          NewYork        7064±1279   226  25   5  10  19   8   9  24 ±  6  4  3  8  5  1  8 | lam [28, 22] [23, 24]
+Macomb County        Michigan       5929±1181   226   7   4   4   2   1   3  79 ±  4  4  3  2  1  2  9 | lam [74, 82] [8, 6]
+Fairfax County       Virginia       4831±1381    56  37   7  12  19   9   8   8 ±  7  5  2  4  6  2  4 | lam [7, 7] [39, 33]
+Nassau County        NewYork        3751±885     74  41   5  10  12   6   9  17 ±  9  4  3  4  7  2  5 | lam [16, 17] [42, 39]
+Harris County        Texas          3714±1014    16  48  10   8   6  15   6   6 ±  8  5  3  2  7  1  3 | lam [6, 5] [49, 46]
+Passaic County       NewJersey      3240±781    155   9   4   8  10   3   4  63 ±  5  5  5  5  4  2 12 | lam [65, 62] [7, 9]
+Gwinnett County      Georgia        3215±889     48  39   4   9   9   8   8  23 ±  7  4  5  2  6  2  6 | lam [23, 24] [39, 36]
+Suffolk County       NewYork        2923±810     55  38   4  10  14   5   9  19 ±  7  4  5  4  4  1  4 | lam [18, 20] [40, 35]
+DeKalb County        Georgia        2782±1051    62  29  11   7  17   6   6  24 ±  7  8  4  8  5  2  7 | lam [22, 24] [29, 31]
+Collin County        Texas          2488±749     28  44  10   9   6  12  10   9 ±  9  5  4  2  5  2  4 | lam [9, 7] [45, 42]
+Palm Beach County    Florida        2449±863     30  45   6  12   5  10  10  12 ±  8  5  3  3  7  3  3 | lam [9, 11] [47, 41]
+Prince William Count Virginia       2424±685     66  41   6   9  21   4  10   9 ± 10  6  5  8  3  3  4 | lam [9, 7] [41, 43]
+Dallas County        Texas          2352±703     22  43  17   7   4  16   7   7 ±  8  8  2  2  8  2  4 | lam [7, 7] [42, 44]
+Maricopa County      Arizona        2290±629     13  46  12   9   4  16   8   5 ±  8  6  3  2  7  1  2 | lam [5, 4] [46, 47]
+Middlesex County     Massachusett   2104±580     25  44  16   5   9   7   8  11 ± 11 10  3  4  5  2  7 | lam [11, 10] [43, 42]
+Philadelphia County  Pennsylvania   2092±752     44  27   8   8  21   6   4  26 ±  6  5  3  9  5  2  6 | lam [29, 27] [25, 26]
+Orange County        California     2088±737      9  47   8   7   7  18   6   7 ±  7  6  2  3  8  2  3 | lam [7, 6] [46, 46]
+Montgomery County    Maryland       2071±580     38  33   6  12  17  14   7  11 ±  9  4  5 10  6  2  5 | lam [11, 10] [32, 31]
+New York County      NewYork        1891±662    111  29   5  11  18  11   8  19 ±  7  4  3  9  6  2  6 | lam [17, 19] [31, 27]
+Cook County          Illinois       1770±557     13  39  19   7   3  14   5  11 ±  9  9  3  2  7  2  5 | lam [9, 11] [40, 41]
+Santa Clara County   California     1725±546     17  55   8   9   4  12   7   5 ±  8  6  5  1  7  1  3 | lam [6, 4] [55, 57]
+Atlantic County      NewJersey      1718±523    105  38   7   9  19   3   3  21 ± 11  7  4  6  3  2  6 | lam [19, 17] [40, 36]
+Delaware County      Pennsylvania   1635±653     97  45   6   8  23   8   6   4 ± 11  6  3  9  8  2  3 | lam [4, 3] [44, 44]
+Middlesex County     NewJersey      1542±521     27  41   6   7  16  10   5  15 ± 10  5  3  7  8  1  5 | lam [14, 16] [43, 39]
+Broward County       Florida        1473±616     23  35   7  13  13  17   7   8 ±  8  5  4  4  7  2  4 | lam [6, 9] [38, 32]
+Wake County          NorthCarolin   1445±995     16  47  10   7   7  13   9   6 ± 10  5  4  3  9  2  3 | lam [6, 6] [47, 45]
+Montgomery County    Pennsylvania   1433±655     57  51   5  12  22   2   5   5 ±  8  5  5  8  2  1  3 | lam [5, 5] [53, 46]
+New Castle County    Delaware       1169±505     26  31   6  21  18  13   4   7 ±  6  4  9  4  7  2  3 | lam [7, 6] [33, 28]
+Tarrant County       Texas          1145±512     17  49   9   9   4  13   5  11 ± 10  6  4  1  6  2  6 | lam [9, 9] [49, 48]
+Fort Bend County     Texas          1133±819     20  52   7   7   6  13   6  10 ± 10  5  3  1  7  2  5 | lam [7, 9] [52, 49]
+Loudoun County       Virginia       1060±440     71  41   6   9  12  16   6  10 ±  8  4  3  4  7  2  5 | lam [10, 9] [42, 38]
+Baltimore County     Maryland       1049±432     27  31   8  11  27   9   7   7 ±  8  6  2 13  6  2  4 | lam [6, 5] [29, 29]
+Hartford County      Connecticut    1018±312     27  31   5   4  10   6  11  33 ±  7  5  3  5  5  3  8 | lam [33, 32] [30, 30]
+Marion County        Indiana         968±924     12  49  10   6   7  17   4   8 ±  6  6  2  3  6  1  3 | lam [7, 8] [52, 46]
+Orange County        Florida         966±444     17  43   7   6  13  12  11   9 ±  9  5  2  7  7  2  4 | lam [8, 8] [45, 41]
+Westchester County   NewYork         953±592     20  28   5  15  11  15   9  18 ±  6  4  2  6  6  2  6 | lam [19, 16] [32, 26]
+Monroe County        NewYork         901±439     17  39  12   7  17   9   7   9 ±  9 11  4 11  7  3  6 | lam [8, 7] [39, 40]
+weighted mean [30.32719296  6.03661607  9.67320248 13.74854516  9.92188253  8.42204115
+ 21.87051966]
+lam 0.03 corr by region [np.float64(0.99), np.float64(0.94), np.float64(0.97), np.float64(0.97), np.float64(0.93), np.float64(0.95), np.float64(1.0)] mean abs diff [1.3 1.3 0.8 1.2 2.7 1.5 1.2]
+lam 0.3 corr by region [np.float64(0.99), np.float64(0.93), np.float64(0.97), np.float64(0.98), np.float64(0.93), np.float64(0.98), np.float64(1.0)] mean abs diff [2.  1.4 1.  1.1 2.3 0.6 1.2]
+langs PK born [('1360', 252881), ('E', 37048), ('1420', 14924), ('1327', 10094), ('1350', 7462), ('1540', 7116), ('1450', 3179), ('1970', 1860), ('1960', 1857), ('1290', 1718), ('2920', 1221), ('1380', 1036)]
+
+county n born; urdu punjabi pashto english sindhi?
+Cook County Illinois 633 17275 {'1360': 79, '1420': 1, '1327': 1, 'E': 8}
+Harris County Texas 643 15420 {'1360': 76, '1420': 2, '1327': 0, 'E': 11}
+Fort Bend County Texas 542 18653 {'1360': 76, '1420': 2, '1327': 0, 'E': 10}
+Kings County NewYork 823 17037 {'1360': 77, '1420': 9, '1327': 0, 'E': 7}
+Queens County NewYork 630 14139 {'1360': 66, '1420': 7, '1327': 8, 'E': 6}
+Nassau County NewYork 453 9863 {'1360': 72, '1420': 10, '1327': 1, 'E': 9}
+Fairfax County Virginia 486 10322 {'1360': 76, '1420': 2, '1327': 4, 'E': 12}
+Los Angeles County California 343 7390 {'1360': 70, '1420': 7, '1327': 2, 'E': 11}
+Middlesex County NewJersey 461 8628 {'1360': 87, '1420': 1, '1327': 0, 'E': 6}
+DuPage County Illinois 340 7894 {'1360': 81, '1420': 1, '1327': 1, 'E': 9}
+Collin County Texas 328 6823 {'1360': 82, '1420': 1, '1327': 0, 'E': 7}
+Suffolk County NewYork 375 8845 {'1360': 68, '1420': 1, '1327': 8, 'E': 16}
+Loudoun County Virginia 257 6456 {'1360': 79, '1420': 5, '1327': 0, 'E': 7}
+Dallas County Texas 308 6989 {'1360': 72, '1420': 1, '1327': 1, 'E': 10}
+Orange County California 235 5110 {'1360': 71, '1420': 0, '1327': 5, 'E': 11}
+San Joaquin County California 281 6160 {'1360': 43, '1420': 25, '1327': 15, 'E': 8}
+Prince William County Virginia 240 5167 {'1360': 81, '1420': 2, '1327': 3, 'E': 7}
+Alameda County California 214 4053 {'1360': 69, '1420': 2, '1327': 4, 'E': 13}
+Montgomery County Maryland 175 5227 {'1360': 78, '1420': 2, '1327': 0, 'E': 11}
+Baltimore County Maryland 179 3930 {'1360': 67, '1420': 7, '1327': 1, 'E': 18}
+Contra Costa County California 194 4523 {'1360': 58, '1420': 8, '1327': 9, 'E': 15}
+Santa Clara County California 209 4294 {'1360': 71, '1420': 2, '1327': 3, 'E': 15}
+Denton County Texas 192 4072 {'1360': 81, '1420': 1, '1327': 3, 'E': 8}
+Sacramento County California 220 4621 {'1360': 49, '1420': 24, '1327': 1, 'E': 10}
+Wayne County Michigan 164 4215 {'1360': 70, '1420': 6, '1327': 2, 'E': 17}
+Tarrant County Texas 215 4712 {'1360': 80, '1420': 0, '1327': 0, 'E': 8}
+Riverside County California 166 3664 {'1360': 77, '1420': 3, '1327': 0, 'E': 12}
+Hudson County NewJersey 208 4536 {'1360': 76, '1420': 5, '1327': 1, 'E': 7}
+Travis County Texas 108 2727 {'1360': 72, '1420': 0, '1327': 1, 'E': 12}
+Broward County Florida 138 3966 {'1360': 66, '1420': 5, '1327': 0, 'E': 16}
+Oakland County Michigan 107 3309 {'1360': 92, '1420': 0, '1327': 2, 'E': 2}
+Philadelphia County Pennsylvania 106 3318 {'1360': 67, '1420': 2, '1327': 11, 'E': 13}
+New York County NewYork 61 2267 {'1360': 51, '1420': 3, '1327': 0, 'E': 35}
+Bergen County NewJersey 136 2879 {'1360': 81, '1420': 7, '1327': 0, 'E': 4}
+Gwinnett County Georgia 183 4400 {'1360': 68, '1420': 0, '1327': 2, 'E': 11}
+Richmond County NewYork 131 3185 {'1360': 77, '1420': 3, '1327': 0, 'E': 14}
+Howard County Maryland 126 3183 {'1360': 84, '1420': 0, '1327': 4, 'E': 10}
+Will County Illinois 115 2691 {'1360': 84, '1420': 2, '1327': 1, 'E': 8}
+Bronx County NewYork 119 2275 {'1360': 84, '1420': 1, '1327': 2, 'E': 6}
+San Bernardino County California 88 1563 {'1360': 72, '1420': 2, '1327': 3, 'E': 7}
+Williamson County Texas 78 1638 {'1360': 77, '1420': 0, '1327': 5, 'E': 13}
+San Diego County California 76 1949 {'1360': 65, '1420': 1, '1327': 3, 'E': 18}
+Miami-Dade County Florida 93 1764 {'1360': 71, '1420': 0, '1327': 0, 'E': 20}
+Somerset County NewJersey 67 1190 {'1360': 82, '1420': 1, '1327': 0, 'E': 3}
+Westchester County NewYork 84 1762 {'1360': 72, '1420': 3, '1327': 0, 'E': 5}
+Orange County Florida 96 2396 {'1360': 62, '1420': 1, '1327': 10, 'E': 24}
+Hillsborough County Florida 93 1638 {'1360': 63, '1420': 4, '1327': 7, 'E': 14}
+Erie County NewYork 69 1252 {'1360': 59, '1420': 0, '1327': 22, 'E': 7}
+Cobb County Georgia 66 1749 {'1360': 82, '1420': 2, '1327': 3, 'E': 11}
+Albany County NewYork 75 1497 {'1360': 84, '1420': 5, '1327': 1, 'E': 7}
+Prince George's County Maryland 100 1766 {'1360': 63, '1420': 5, '1327': 5, 'E': 10}
+Monmouth County NewJersey 77 1345 {'1360': 71, '1420': 1, '1327': 0, 'E': 14}
+Lake County Illinois 60 1108 {'1360': 78, '1420': 0, '1327': 3, 'E': 10}
+Camden County NewJersey 72 1160 {'1360': 51, '1420': 0, '1327': 31, 'E': 4}
+Palm Beach County Florida 60 1154 {'1360': 66, '1420': 2, '1327': 0, 'E': 17}
+Mercer County NewJersey 61 1034 {'1360': 70, '1420': 1, '1327': 5, 'E': 14}
+56
+Karachi/Sindh corr Punjabi -0.33 Pashto -0.25
+AJK corr Punjabi 0.07 Pashto 0.32
+KP/Hazara corr Punjabi 0.28 Pashto 0.40
+Lahore corr Punjabi 0.10 Pashto -0.04
+Potohar corr Punjabi 0.15 Pashto -0.08
+South Punjab corr Punjabi 0.12 Pashto -0.17
+Faisalabad-Sargodha corr Punjabi -0.34 Pashto -0.07
+Gujrat-Sialkot-Gujranwala corr Punjabi -0.08 Pashto -0.17
+all Punjab vs punjabi -0.09705130450812575

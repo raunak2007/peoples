@@ -1,0 +1,14 @@
+/private/tmp/claude-501/s/035247713938/scratchpad/inc/eco.py:11: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d['a']=d.k.map(ar); print(d.k.isin(P).mean())
+1.0
+mainland hh 28642 median 95317.326
+ecological: median income of mainland-born households weighted by area origin share
+{'GD': 83958, 'FJ': 71594, 'SH': 122788, 'North': 115442, 'Inland': 111719}
+regression implied {'GD': np.float64(54000.0), 'FJ': np.float64(-14000.0), 'SH': np.float64(362000.0), 'North': np.float64(142000.0), 'Inland': np.float64(169000.0)}
+90% [[ -18000. -209000.   61000.  -20000.   -2000.]
+ [  71000.  146000.  563000.  422000.  316000.]]
+Bay [('Oakland/San Leandro', 50354, 591), ('Hayward/Castro Valley', 104947, 261), ('Fremont/Newark/Union City', 213059, 666), ('Pleasanton/Dublin/Livermore', 201094, 212), ('San Ramon/Danville', 223438, 128), ('Walnut Creek/Concord', 145981, 145), ('Cupertino area', 305590, 268), ('Rest of Santa Clara County', 247674, 2147), ('San Mateo County', 178684, 921), ('SF SoMa/Mission', 79189, 145), ('SF rest', 73567, 1509)]
+NY [('Queens', 63680, 2839), ('Brooklyn', 62863, 2479), ('Manhattan', 40610, 892), ('Staten Island', 77309, 383), ('Suffolk NY', 140542, 200), ('Westchester', 183027, 184), ('Edison area', 129952, 281), ('North NJ', 142135, 930)]
+LA [('West SGV', 62406, 1079), ('Arcadia/San Gabriel', 83526, 593), ('Middle SGV', 73145, 358), ('Pasadena', 41894, 105), ('East SGV', 74851, 653), ('LA Westside', 80437, 137), ('Irvine/Tustin/Lake Forest', 100547, 508), ('N Orange County', 90135, 122), ('Coastal OC', 99392, 100), ('Chino/Chino Hills', 86247, 205), ('Rancho Cucamonga', 95433, 100), ('Eastvale', 98479, 75)]
+Bos [('Boston', 40610, 541), ('Quincy', 83037, 174), ('Braintree etc', 97761, 62), ('Needham/Wellesley', 298310, 82), ('Brookline', 98123, 84), ('Malden/Medford', 80214, 137), ('Newton/Waltham', 134733, 139), ('Lexington/Burlington', 256949, 135), ('Acton/Westford', 207742, 68), ('Arlington/Belmont', 205404, 104), ('Cambridge', 93072, 119), ('Framingham', 177668, 52), ('Somerville/Everett', 122187, 48)]
+Sea [('Bellevue', 251872, 401), ('Redmond/Kirkland', 243660, 193), ('Sammamish/Issaquah', 278109, 252), ('Seattle SE', 76639, 83), ('Seattle central', 141678, 140), ('Seattle north', 129533, 184), ('Shoreline', 212630, 96), ('Renton', 80389, 66), ('Bothell/Mill Creek', 251872, 63)]

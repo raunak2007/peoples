@@ -1,0 +1,12 @@
+reference naming rate 0.401
+[4103, 4104, 4107, 4108, 4109, 4110, 4111, 4112, 4121, 4165]
+MARICOPA owner-occ                      27284 n=1320 named 0.41 raw 0.30±0.08 corr 0.30±0.08 PRC/HK/TW (np.int64(24698), [70, 10, 20]) nonCant Fuj 0.05(0.01-0.10)
+                             n= 1624 names=  3232 |  30±8   4(4-4)  12(5-20)  28(11-46)  26(3-49)
+all owners                              27284 n=1320 named 0.41 raw 0.30±0.08 corr 0.30±0.08 PRC/HK/TW (np.int64(24698), [70, 10, 20]) nonCant Fuj 0.08(0.03-0.13)
+                             n= 1624 names=  6424 |  30±8   5(5-5)  15(8-22)  29(16-42)  21(3-39)
+Chandler, Gilbert, Sun Lakes             8681 n= 406 named 0.34 raw 0.29±0.14 corr 0.24±0.12 PRC/HK/TW (np.int64(6832), [81, 5, 14]) nonCant Fuj 0.03(0.00-0.09)
+                             n=  482 names=  1299 |  29±14   2(2-2)  15(7-25)  27(12-45)  27(2-47)
+Tempe, Mesa                              5313 n= 244 named 0.31 raw 0.22±0.11 corr 0.17±0.10 PRC/HK/TW (np.int64(5230), [81, 5, 13]) nonCant Fuj 0.00(0.00-0.00)
+                             n=  300 names=   373 |  22±11   0(0-0)  11(0-24)  51(20-68)  15(0-51)
+Phoenix, Scottsdale, west               13290 n= 670 named 0.50 raw 0.33±0.10 corr 0.33±0.10 PRC/HK/TW (np.int64(12636), [59, 15, 26]) nonCant Fuj 0.09(0.05-0.15)
+                             n=  842 names=  1560 |  33±10   6(6-6)   9(1-18)  25(5-46)  27(1-52)

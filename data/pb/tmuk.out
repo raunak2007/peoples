@@ -1,0 +1,23 @@
+65 orig 34 nuis {'Central TN': 11, 'North TN': 8, 'South TN': 9, 'Chennai': 3, 'West TN': 9, 'SL North': 5, 'Other SL': 18, 'SL East': 2} central: ['Karaikal', 'Ariyalur', 'Thanjavur', 'Virudhunagar', 'Thiruvarur', 'Tiruchirappalli', 'Perambalur', 'Pudukkottai', 'Nagapattinam', 'Chengalputtu', 'Mayiladuthurai']
+['Central TN', 'North TN', 'South TN', 'Chennai', 'West TN', 'SL North', 'Other SL', 'SL East'] err [0.8 0.8 0.8 2.6 0.7 0.8 1.2 1.1]
+Harrow                     2766 SLN 28 SLE 8 otherSL 39 | SLTamil/(SLT+IndT) 56 ±17 upper(all SL) 74 | Indian split {'Central TN': 20, 'North TN': 6, 'South TN': 10, 'Chennai': 50, 'West TN': 14}
+Brent                      1081 SLN 24 SLE 6 otherSL 28 | SLTamil/(SLT+IndT) 41 ±16 upper(all SL) 58 | Indian split {'Central TN': 23, 'North TN': 3, 'South TN': 11, 'Chennai': 43, 'West TN': 19}
+Ealing                      991 SLN 26 SLE 6 otherSL 31 | SLTamil/(SLT+IndT) 44 ±18 upper(all SL) 62 | Indian split {'Central TN': 21, 'North TN': 5, 'South TN': 8, 'Chennai': 51, 'West TN': 15}
+Redbridge                  1216 SLN 20 SLE 6 otherSL 22 | SLTamil/(SLT+IndT) 33 ±15 upper(all SL) 48 | Indian split {'Central TN': 24, 'North TN': 5, 'South TN': 12, 'Chennai': 44, 'West TN': 14}
+Newham                     1255 SLN 12 SLE 4 otherSL 15 | SLTamil/(SLT+IndT) 18 ±11 upper(all SL) 31 | Indian split {'Central TN': 52, 'North TN': 3, 'South TN': 13, 'Chennai': 21, 'West TN': 11}
+Croydon                    1471 SLN 15 SLE 4 otherSL 15 | SLTamil/(SLT+IndT) 22 ±11 upper(all SL) 34 | Indian split {'Central TN': 34, 'North TN': 3, 'South TN': 15, 'Chennai': 18, 'West TN': 31}
+Merton                     1378 SLN 27 SLE 10 otherSL 18 | SLTamil/(SLT+IndT) 43 ±18 upper(all SL) 55 | Indian split {'Central TN': 33, 'North TN': 3, 'South TN': 12, 'Chennai': 26, 'West TN': 26}
+Sutton                     1248 SLN 25 SLE 7 otherSL 26 | SLTamil/(SLT+IndT) 42 ±17 upper(all SL) 58 | Indian split {'Central TN': 24, 'North TN': 3, 'South TN': 9, 'Chennai': 44, 'West TN': 20}
+Kingston upon Thames       1460 SLN 31 SLE 7 otherSL 32 | SLTamil/(SLT+IndT) 54 ±17 upper(all SL) 70 | Indian split {'Central TN': 15, 'North TN': 6, 'South TN': 8, 'Chennai': 40, 'West TN': 30}
+Lewisham                   1388 SLN 35 SLE 4 otherSL 29 | SLTamil/(SLT+IndT) 52 ±20 upper(all SL) 67 | Indian split {'Central TN': 28, 'North TN': 4, 'South TN': 16, 'Chennai': 30, 'West TN': 21}
+Greenwich                   559 SLN 23 SLE 5 otherSL 33 | SLTamil/(SLT+IndT) 41 ±21 upper(all SL) 61 | Indian split {'Central TN': 21, 'North TN': 3, 'South TN': 8, 'Chennai': 51, 'West TN': 18}
+Barnet                      479 SLN 16 SLE 4 otherSL 48 | SLTamil/(SLT+IndT) 38 ±17 upper(all SL) 69 | Indian split {'Central TN': 22, 'North TN': 7, 'South TN': 13, 'Chennai': 38, 'West TN': 20}
+Hounslow                    607 SLN 10 SLE 3 otherSL 45 | SLTamil/(SLT+IndT) 24 ±12 upper(all SL) 58 | Indian split {'Central TN': 21, 'North TN': 7, 'South TN': 12, 'Chennai': 43, 'West TN': 16}
+Hillingdon                 1166 SLN 24 SLE 5 otherSL 31 | SLTamil/(SLT+IndT) 41 ±16 upper(all SL) 60 | Indian split {'Central TN': 15, 'North TN': 6, 'South TN': 12, 'Chennai': 44, 'West TN': 23}
+Waltham Forest              575 SLN 28 SLE 5 otherSL 26 | SLTamil/(SLT+IndT) 43 ±18 upper(all SL) 59 | Indian split {'Central TN': 25, 'North TN': 5, 'South TN': 9, 'Chennai': 51, 'West TN': 10}
+Milton Keynes               928 SLN 21 SLE 8 otherSL 26 | SLTamil/(SLT+IndT) 39 ±16 upper(all SL) 55 | Indian split {'Central TN': 14, 'North TN': 5, 'South TN': 7, 'Chennai': 49, 'West TN': 25}
+Leicester                   597 SLN 6 SLE 9 otherSL 44 | SLTamil/(SLT+IndT) 27 ±16 upper(all SL) 60 | Indian split {'Central TN': 16, 'North TN': 8, 'South TN': 19, 'Chennai': 35, 'West TN': 21}
+Coventry                   1150 SLN 21 SLE 4 otherSL 20 | SLTamil/(SLT+IndT) 30 ±14 upper(all SL) 45 | Indian split {'Central TN': 23, 'North TN': 8, 'South TN': 14, 'Chennai': 36, 'West TN': 19}
+Birmingham                  336 SLN 14 SLE 5 otherSL 38 | SLTamil/(SLT+IndT) 31 ±12 upper(all SL) 57 | Indian split {'Central TN': 28, 'North TN': 7, 'South TN': 13, 'Chennai': 30, 'West TN': 23}
+Reading                     309 SLN 5 SLE 4 otherSL 33 | SLTamil/(SLT+IndT) 13 ±9 upper(all SL) 42 | Indian split {'Central TN': 18, 'North TN': 13, 'South TN': 17, 'Chennai': 27, 'West TN': 26}
+Slough                      569 SLN 9 SLE 6 otherSL 40 | SLTamil/(SLT+IndT) 26 ±16 upper(all SL) 56 | Indian split {'Central TN': 19, 'North TN': 8, 'South TN': 15, 'Chennai': 33, 'West TN': 24}

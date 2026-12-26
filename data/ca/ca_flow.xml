@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v8.19.9.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF262</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-12-24T05:16:48.1496744+00:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DF_ADA" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021S051610010001</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Aggregate dissemination area</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Aire de diffusion aggrégée</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_ADA" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_CD" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021A00031001</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Census division</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Division de recensement</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_CD" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_CMACA" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021S0503001</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Census Metropolitan Area and Census Agglomeration</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Région métropolitaine de recensement et agglomération de recensement</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_CMACA" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_CSD" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021A00051001101</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Census subdivision</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Subdivision de recensement</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_CSD" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_CT" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021S05070010001_00</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Census tract</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Secteur de recensement</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_CT" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_DA" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021S051210010165</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Dissemination area</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Aire de diffusion</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_DA" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_DCSD" agencyID="STC_CP" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2016A00051101001</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Dissolved census subdivision</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Subdivision de recensement abolie</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_DCSD" version="1.0" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_DPL" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021A0006100100</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Designated place</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Localité désignée</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_DPL" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_ER" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021S05001010</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Economic region</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Région économique</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_ER" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_FED" agencyID="STC_CP" version="2.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2023A000410001</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Federal electoral district (2023 Representation Order)</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Circonscription électorale fédérale (Ordonnance de représentation de 2023)</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_FED" version="2.0" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_FSA" agencyID="STC_CP" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021A0011A1V</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Forward sortation area</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Région de tri d'acheminement</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_FSA" version="1.0" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_HR" agencyID="STC_CP" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2022A00074832</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Health region</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Région sociosanitaire</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_HR" version="1.0" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_POPCNTR" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021S05100001</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Census Profile - Population centre</common:Name>
+        <common:Name xml:lang="fr">Profil du recensement - Centre de population</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_POPCNTR" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+      <structure:Dataflow id="DF_PR" agencyID="STC_CP" version="1.3" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_ROW">
+            <common:AnnotationTitle>CHARACTERISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_COLUMN">
+            <common:AnnotationTitle>GENDER,STATISTIC</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="LAYOUT_FILTER">
+            <common:AnnotationTitle>REF_AREA,TIME_PERIOD,FREQ</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FILTER</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="DEFAULT">
+            <common:AnnotationTitle>REF_AREA=2021A000011124</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="fr">Profil du recensement - Pays, province et territoire</common:Name>
+        <common:Name xml:lang="en">Census Profile - Country, province and territory</common:Name>
+        <structure:Structure>
+          <Ref id="DSD_PR" version="1.3" agencyID="STC_CP" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

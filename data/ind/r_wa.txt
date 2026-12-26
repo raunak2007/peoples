@@ -1,0 +1,15 @@
+## wa hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+King County (Central)--Sammamish, Issaquah, Mercer Island & Newcastle Cities             hh 222   11971 5±2 1±1 22±6 14±4 4±2 9±4 5±2 4±3 36±6 0±1
+King County (Northeast)--Snoqualmie City, Cottage Lake, Union Hill & Novelty Hill        hh 114    5928 3±3 3±3 22±10 10±5 4±3 8±6 11±8 0±0 38±11 0±0
+King County (Northwest Central)--Greater Bellevue City                                   hh 277   15498 5±3 3±2 21±5 15±4 1±1 4±2 7±3 2±1 42±6 0±1
+King County (Northwest)--Redmond, Kirkland Cities, Ingelwood & Finn Hill                 hh 228   13227 6±3 0±1 20±5 13±5 6±3 8±4 3±2 2±2 40±7 2±1
+King County (Northwest)--Shoreline, Kenmore & Bothell (South) Cities                     hh  46    1979 6±8 10±8 19±14 37±18 6±5 5±5 1±2 0±0 12±7 4±5
+King County (Southwest Central)--Kent City                                               hh  69    5207 0±0 84±8 3±3 1±2 4±6 1±1 0±0 0±0 6±4 1±2
+Seattle City (Lake Union-Downtown)                                                       hh 129    7769 3±2 2±2 11±4 4±2 0±0 7±5 5±4 6±4 63±8 0±1
+Seattle City (Northeast)                                                                 hh  71    2020 8±7 22±20 11±6 14±7 1±2 4±3 8±8 2±2 26±12 3±4
+Snohomish County (South Central)--Bothell (North), Mill Creek Cities & Silver Firs       hh 225   12096 5±2 8±5 25±6 12±4 9±5 8±4 3±2 2±1 24±5 4±3
+~King                                                                                    hh1109   63134 5±1 14±3 18±3 12±2 5±1 5±1 5±1 2±1 34±3 1±1
+~Seattle City (Lake Union-Downtown)                                                      hh 129    7769 3±2 2±2 11±4 4±2 0±0 7±5 5±4 6±4 63±8 0±1
+~Seattle City (Northeast)                                                                hh  71    2020 8±7 22±20 11±6 14±7 1±2 4±3 8±8 2±2 26±12 3±4
+~Snohomish                                                                               hh 331   17912 3±2 13±4 26±5 10±3 6±3 6±3 3±2 2±1 27±4 4±2
+~~STATE                                                                                  hh2020  106127 5±1 15±2 18±2 10±1 4±1 5±1 4±1 3±1 35±2 1±1

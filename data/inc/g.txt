@@ -1,0 +1,6 @@
+0600000US3402119780|East Windsor township, Mercer County, New Jersey
+0600000US3402131620|Hightstown borough, Mercer County, New Jersey
+0600000US3402320230|Edison township, Middlesex County, New Jersey
+0600000US3402359280|Plainsboro township, Middlesex County, New Jersey
+0600000US3402368790|South Brunswick township, Middlesex County, New Jersey
+0600000US3402382000|Woodbridge township, Middlesex County, New Jersey

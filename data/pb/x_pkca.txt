@@ -1,0 +1,21 @@
+
+## PK CA ['AJK', 'KP/Hazara', 'Potohar', 'South Punjab', 'Faisalabad-Sargodha', 'Gujranwala div', 'Lahore', 'Karachi/Sindh'] | recovery err [0.9 0.9 1.9 1.4 1.8 1.4 1.9 0.9]
+Toronto                       137 [18  5 10  1  2 21 39  4] ± [25  3 13  2  3 18 16  2]
+Peel                          273 [16  2  6  3  5 19 43  5] ± [24  2 13  3  6 18 33  3]
+York/Ontario                   89 [17  3  7  3  6 12 45  6] ± [26  3 11  3  7 11 26  3]
+Durham                        145 [19  3  8  3  3 25 35  4] ± [28  4 17  3  5 24 33  3]
+Halton                        225 [14  2  6  5  5 16 43  8] ± [28  3 11  5  7 15 40  5]
+Hamilton                       88 [14  5 19  3  7 20 27  5] ± [23  6 23  3  8 19 28  3]
+Waterloo                       98 [21  8 10  3  4  7 42  6] ± [33  7 19  3  5  6 31  4]
+Ottawa                         63 [22  6 11  2  3 10 41  5] ± [33  5 15  2  4 10 22  3]
+Middlesex/Ontario              62 [16  3  7  3  4 13 49  6] ± [23  3 12  2  5 11 19  3]
+Essex                          67 [18  3  8  4  5 13 42  7] ± [24  3 13  3  6 10 18  3]
+Montréal -
+Montreal -
+GreaterVancouver               64 [20  5 11  3  3  8 44  5] ± [26  3 14  2  5  7 16  3]
+DivisionNo.6/Alberta           24 [15 16 19  6  5 20 13  6] ± [20 15 27  6  6 24 20  4]
+DivisionNo.11/Alberta          24 [15 16 19  6  5 20 13  6] ± [20 15 27  6  6 24 20  4]
+DivisionNo.11/Manitoba          6 [ 8 11 19  6 11 22 19  4] ± [14  8 18  5 11 21 18  3]
+DivisionNo.11/Saskatchewan      7 [ 7  8 23  7  7 21 22  5] ± [13  9 25  6  8 22 25  3]
+DivisionNo.6/Saskatchewan       7 [ 7  8 23  7  7 21 22  5] ± [13  9 25  6  8 22 25  3]
+Halifax                        33 [19  7  9  3  2 13 42  6] ± [27  5 13  2  3 12 22  3]

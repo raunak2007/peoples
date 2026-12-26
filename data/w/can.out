@@ -1,0 +1,4 @@
+CAN cells 34395 totals kept True min 0.0 cells touched by #1 star row 0 unconverted 0
+Toronto map 0.460 census 0.462 mean error 0.064 distinct [228.0, 292.0, 349.0, 386.0, 390.0, 549.0, 559.0, 643.0]
+CAN cells 30135 totals kept True min 5.0 cells touched by #1 star row 0 unconverted 0
+Vancouver map 0.472 census 0.467 mean error 0.067 distinct [299.0, 426.0, 490.0, 796.0]

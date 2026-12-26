@@ -1,0 +1,35 @@
+/private/tmp/claude-501/s/035247713938/scratchpad/inc/an.py:21: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d['rel']=d.inc/d.pmed; rel=d.rel.to_numpy()
+households total 129227577 national median ~ 80000.0
+group                                      median      ±      n       hh | vs local med | HH size, med age, %BA+, %65+, %<30, share CA/NY/NJ/WA/MA | median age25-64
+INDIAN all                                 163017   1651  68899  1602015 | 1.47±0.01 | 2.9 42 83 10 12 42 | 175399±1834
+CHINESE all (race)                         108368   1506  82619  1632625 | 1.04±0.01 | 2.5 48 65 21 14 64 | 131257±1087
+TAIWANESE (race)                           142135   3292   6157   117016 | 1.25±0.04 | 2.4 45 86 18 14 64 | 156315±6453
+Indian born India                          176600   2248  51634  1201130 | 1.54±0.01 | 3.0 42 88 10 9 41 | 184776±1841
+Indian born US                             140125   5914   7931   189388 | 1.34±0.03 | 2.4 35 82 2 30 40 | 161088±5689
+Indian born elsewhere (Guyana,Fiji..)      111719   3191   9334   211497 | 1.16±0.03 | 3.1 48 58 16 9 46 | 122202±2881
+Indian Hindi                               182745   2809  15398   363154 | 1.58±0.02 | 2.8 41 90 9 12 46 | 193812±3465
+Indian Urdu                                122904   5800   1787    41595 | 1.16±0.06 | 3.6 45 77 15 10 29 | 131245±6307
+Indian Bengali                             116092   4355   3198    71388 | 1.23±0.05 | 3.2 44 73 9 10 50 | 118784±4806
+Indian Punjabi                             125290   4505   3855    92701 | 1.25±0.05 | 3.6 44 51 13 12 68 | 131184±4787
+Indian Konkani                             178192  27549    283     5674 | 1.39±0.20 | 2.7 42 90 8 6 44 | 183303±14142
+Indian Marathi                             193101   8710   2267    53523 | 1.60±0.08 | 2.8 41 97 5 11 42 | 199994±8885
+Indian Gujarati                            149155   4882   7552   163385 | 1.39±0.03 | 3.1 46 76 18 9 38 | 165486±4430
+Indian Telugu                              195692   4453   7758   197951 | 1.63±0.02 | 3.0 40 97 3 12 31 | 200411±3867
+Indian Kannada                             202715   9677   1698    36876 | 1.66±0.07 | 2.8 42 95 8 12 45 | 207743±10543
+Indian Malayalam                           167076   4720   3552    76636 | 1.53±0.05 | 3.3 46 76 15 5 32 | 179421±5790
+Indian Tamil                               188905   4186   5589   129341 | 1.59±0.03 | 3.0 41 96 6 8 37 | 194301±5439
+Indian English only                        145235   3571  13857   317817 | 1.36±0.03 | 2.5 41 79 10 17 42 | 161306±4206
+Born mainland                               92388   1904  44636   926796 | 0.92±0.01 | 2.6 47 60 20 15 62 | 115442±1988
+Born HK                                    131376   4773   6651   116692 | 1.19±0.02 | 2.5 58 64 29 3 73 | 153570±3121
+Born Taiwan                                130659   3303  10075   180238 | 1.14±0.03 | 2.4 54 81 28 6 66 | 147864±3772
+Chinese/Tw born US                         137489   3266  19155   369818 | 1.30±0.02 | 2.3 39 80 14 22 64 | 158701±2940
+Chinese born Vietnam/SEA                   106560   4069   5394    98757 | 1.04±0.04 | 2.7 57 50 30 4 67 | 134911±3978
+Chinese spk Mandarin                       107537   3110  14096   292133 | 1.00±0.02 | 2.5 43 72 15 17 67 | 131122±3786
+  mainland-born Mandarin                    86296   3671   7048   159658 | 0.84±0.03 | 2.6 42 65 14 17 67 | 108515±5068
+Chinese spk Cantonese                       97196   2702  10832   202952 | 0.96±0.03 | 2.7 55 46 30 7 78 | 124646±4280
+  mainland-born Cantonese                   62049   3930   4218    84841 | 0.64±0.03 | 2.9 60 23 42 4 82 | 89240±4125
+Chinese spk MinNan                         115442   7804   1770    32043 | 1.06±0.06 | 2.3 60 77 43 4 64 | 139089±11188
+Chinese spk SaysChinese                    103871   1889  41047   808503 | 1.00±0.01 | 2.6 48 64 20 14 61 | 125550±2219
+  mainland-born SaysChinese                 98650   2311  29484   596880 | 0.97±0.01 | 2.7 47 63 18 14 60 | 120980±2308
+Chinese English only                       134622   2219  18909   370668 | 1.27±0.02 | 2.3 44 77 17 18 61 | 157364±2747

@@ -1,0 +1,5 @@
+error code: 522
+98100372 Period of immigration by first official language spoken, place of birth, admission category, and pre-admission experience: Canada, provinces and territories and census metropolitan areas with parts
+98100521 First official language spoken by languages used at work, immigrant status and place of birth: Canada, provinces and territories and census metropolitan areas with parts
+98100616 First official language spoken by knowledge of languages, place of birth (including provinces) and immigrant status and period of immigration: Canada, provinces and territories and census metropolitan areas with parts
+98100660 Immigrant status and place of birth of healthcare professionals, by occupation and first official language spoken: Canada, Quebec, New Brunswick, Canada outside Quebec and New Brunswick, provinces and territories, economic regions

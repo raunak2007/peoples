@@ -1,0 +1,19 @@
+## va hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Arlington County (North)                                                                 hh  54    1684 7±5 4±5 15±9 6±6 2±2 0±0 2±3 8±7 55±14 0±0
+Fairfax County (Central)--Fairfax City & Burke                                           hh  74    2896 16±10 9±8 18±13 6±5 6±5 1±2 6±6 7±6 27±10 4±3
+Fairfax County (North Central)--Vienna Town, Oakton & Fair Oaks (East)                   hh 108    5262 7±4 5±6 5±4 7±5 7±5 13±11 6±4 2±2 39±10 9±8
+Fairfax County (Northeast)--McLean & Idylwood                                            hh 125    5377 4±3 1±1 29±10 11±6 7±4 0±0 3±2 3±2 37±10 4±3
+Fairfax County (Northwest)--Reston (North) & Franklin Farm                               hh 286   13189 4±2 2±1 31±5 17±5 3±2 4±2 5±2 2±2 29±5 2±1
+Fairfax County (Southwest)--Centreville (Southeast) & Lorton                             hh  46    2042 2±2 19±13 11±8 8±8 2±2 4±5 3±4 0±0 49±20 1±2
+Fairfax County (West Central)--Centreville (North & West) & Chantilly (South & West)     hh 107    5313 15±9 5±4 27±10 7±5 3±2 6±4 6±4 2±2 25±9 4±4
+Henrico County (West)--Tuckahoe, Short Pump & Wyndham                                    hh 143    9277 4±2 1±1 33±8 16±5 6±4 4±3 4±3 2±3 25±7 4±3
+Loudoun County (East Central)--Ashburn (Southwest/Belmont Ridge) & Dulles Airport        hh 295   19479 3±1 5±5 40±6 13±5 2±1 3±2 5±3 2±1 26±5 1±1
+Loudoun County (Northeast)--Sterling & Ashburn (Northeast/Ashburn Village)               hh  79    3454 10±6 15±8 17±7 6±5 2±3 1±2 4±4 2±2 32±10 11±6
+Loudoun County (West & South)--Leesburg Town                                             hh  99    8932 2±1 10±6 43±10 5±3 1±1 1±2 9±6 2±3 25±9 2±1
+Prince William County (North & West)--Linton Hall & Gainesville                          hh  45    2421 4±4 22±13 10±12 8±6 16±12 2±4 3±3 3±5 22±11 10±10
+~Arlington                                                                               hh  91    2828 11±6 3±3 10±6 5±4 2±2 0±1 1±2 12±7 56±11 1±1
+~Fairfax                                                                                 hh 835   37472 7±2 5±2 22±3 11±2 4±1 4±2 5±1 3±1 34±4 5±1
+~Henrico                                                                                 hh 159   10109 7±3 1±1 32±7 15±4 7±4 4±2 4±3 3±2 25±7 4±3
+~Loudoun                                                                                 hh 473   31865 4±1 8±3 38±5 10±3 1±1 2±1 6±3 2±1 26±4 2±1
+~Prince William                                                                          hh  81    3825 8±5 29±11 8±8 9±6 10±8 2±3 2±2 5±4 19±8 9±7
+~~STATE                                                                                  hh2100  103321 8±1 6±1 26±2 11±1 4±1 3±1 4±1 3±1 30±2 4±1

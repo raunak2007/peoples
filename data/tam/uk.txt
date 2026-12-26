@@ -1,0 +1,9 @@
+country_of_birth_190a  190
+country_of_birth_60a  60
+english_proficiency 6
+main_language_23a 23
+main_language_detailed_26a 26
+welsh_skills_all 10
+{"limit":50,"offset":0,"count":0,"total_count":5,"items":[{"id":"country_of_birth_3a","label":"Country of birth (UK) (3 categories)","categories":[{"id":"-8","label":"Does not apply"},{"id":"1","label":"Born in the UK"},{"id":"2","label":"Born outside the UK"}],"quality_statement_text":"","default_categorisation":false},{"id":"country_of_birth_8a","label":"Country of birth (8 categories)","categories":[{"id":"-8","label":"Does not apply"},{"id":"1","label":"Europe: United Kingdom"},{"id":"2","label":"Europe: Ireland"},{"id":"3","label":"Europe: Other Europe"},{"id":"4","label":"Africa"},{"id":"5","label":"Middle East and Asia"},{"id":"6","label":"The Americas and the Caribbean"},{"id":"7","label":"Antarctica and Oceania (including Australasia) and Other"}],"quality_statement_text":"","default_categorisation":false},{"id":"country_of_birth_13a","label":"Country of birth (13 categories)","categories":[{"id":"-8","label":"Does not apply"},{"id":"1","label":"Europe: United Kingdom: England"},{"id":"2","label":"Europe: United Kingdom: Northern Ireland"},{"id":"3","label":"Europe: United Kingdom: Scotland"},{"id":"4","label":"Europe: United Kingdom: Wales"},{"id":"5","label":"Europe: United Kingdom: Great Britain not otherwise specified"},{"id":"6","label":"Europe: United Kingdom: United Kingdom not otherwise specified"},{"id":"7","label":"Europe: Ireland"},{"id":"8","label":"Europe: Other Europe"},{"id":"9","label":"Africa"},{"id":"10","label":"Middle East and Asia"},{"id":"11","l
+error code: 502
+

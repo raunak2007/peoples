@@ -1,0 +1,22 @@
+## nc hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Cabarrus County (West)--Concord, Kannapolis Cities & Harrisburg Town                     hh  69    5442 14±6 1±2 32±11 17±9 3±3 2±3 1±1 0±0 29±9 1±2
+Charlotte City (Northeast)                                                               hh  46    1845 5±5 0±0 37±17 23±17 0±0 5±6 0±0 7±5 23±13 0±0
+Charlotte City (South)                                                                   hh  84    4029 13±7 0±0 15±8 5±4 1±2 6±5 13±9 1±2 45±12 1±2
+Durham County (South)--Durham City (South)                                               hh  54    2316 13±9 10±7 22±16 3±3 6±5 0±0 3±4 3±3 34±12 6±5
+Mecklenburg County (South)--Matthews Town (South)                                        hh 106    6090 13±6 1±2 39±13 12±5 2±2 2±2 3±2 4±3 23±8 0±0
+Orange County--Chapel Hill Town                                                          hh  76    1741 18±12 4±3 20±11 16±13 3±4 0±0 2±3 7±7 29±12 1±1
+Raleigh City (South & Central)                                                           hh  49    1645 5±5 2±3 4±6 7±6 1±2 4±5 12±12 2±3 48±15 15±10
+Union County (West)--Indian Trail & Stallings Towns                                      hh  84    4282 25±9 1±2 42±9 6±4 1±1 0±0 4±4 0±0 20±8 0±0
+Wake County (Northwest)--Raleigh City (Northwest) & Morrisville Town                     hh 189   12703 14±5 3±3 35±8 10±4 5±2 2±2 8±5 2±2 21±6 1±1
+Wake County (Southwest)--Apex & Holly Springs Towns                                      hh 170   12511 11±4 9±9 29±8 9±3 4±3 5±4 5±3 3±2 23±6 1±1
+Wake County (West Central)--Cary Town                                                    hh 132    6294 13±6 4±3 9±4 19±8 1±1 4±3 16±9 1±1 32±9 1±1
+~Cabarrus                                                                                hh  69    5442 14±6 1±2 32±11 17±9 3±3 2±3 1±1 0±0 29±9 1±2
+~Charlotte City (Northeast)                                                              hh  46    1845 5±5 0±0 37±17 23±17 0±0 5±6 0±0 7±5 23±13 0±0
+~Charlotte City (South)                                                                  hh  84    4029 13±7 0±0 15±8 5±4 1±2 6±5 13±9 1±2 45±12 1±2
+~Durham                                                                                  hh  68    2729 16±9 9±7 24±15 5±4 5±4 0±0 2±3 3±3 31±11 5±4
+~Mecklenburg                                                                             hh 187   10531 16±5 1±1 34±8 12±4 2±1 3±3 1±1 2±2 25±7 2±3
+~Orange                                                                                  hh  76    1741 18±12 4±3 20±11 16±13 3±4 0±0 2±3 7±7 29±12 1±1
+~Raleigh City (South & Central)                                                          hh  49    1645 5±5 2±3 4±6 7±6 1±2 4±5 12±12 2±3 48±15 15±10
+~Union                                                                                   hh  84    4282 25±9 1±2 42±9 6±4 1±1 0±0 4±4 0±0 20±8 0±0
+~Wake                                                                                    hh 525   33411 13±2 5±4 26±5 12±3 4±1 4±2 8±3 3±2 23±3 2±1
+~~STATE                                                                                  hh1583   83874 16±2 4±1 26±2 12±2 3±1 3±1 5±1 2±1 26±2 2±1

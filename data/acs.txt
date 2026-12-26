@@ -1,0 +1,28 @@
+
+US {'Bengali': 257705.0, 'Chinese': 1868525.0, 'Cantonese': 458970.0, 'Mandarin': 487315.0, 'Formosan': 77615.0, 'Hakka': 1055.0, 'Wu': 2555.0, 'Fuchow': 1315.0, 'Kan, Hsiang': 0.0}
+Los Angeles County, CA {'Chinese': 174385, 'Hakka': 120, 'Cantonese': 71100, 'Mandarin': 89990, 'Fuchow': 0, 'Formosan': 14035, 'Wu': 265}
+Queens County, NY {'Chinese': 120505, 'Hakka': 40, 'Cantonese': 22505, 'Mandarin': 34860, 'Fuchow': 55, 'Formosan': 3940, 'Wu': 570}
+Kings County, NY {'Chinese': 91845, 'Hakka': 70, 'Cantonese': 49325, 'Mandarin': 21170, 'Fuchow': 245, 'Formosan': 1905, 'Wu': 70}
+Santa Clara County, CA {'Chinese': 72550, 'Hakka': 35, 'Cantonese': 15265, 'Mandarin': 35160, 'Fuchow': 90, 'Formosan': 4015, 'Wu': 85}
+San Francisco County, CA {'Chinese': 72135, 'Hakka': 0, 'Cantonese': 59515, 'Mandarin': 11240, 'Formosan': 805, 'Wu': 160}
+Alameda County, CA {'Chinese': 69165, 'Hakka': 45, 'Cantonese': 31050, 'Mandarin': 17450, 'Formosan': 1915, 'Wu': 135}
+New York County, NY {'Chinese': 54690, 'Hakka': 130, 'Cantonese': 13320, 'Mandarin': 9395, 'Fuchow': 130, 'Formosan': 1305, 'Wu': 195}
+Cook County, IL {'Chinese': 39185, 'Hakka': 0, 'Cantonese': 11355, 'Mandarin': 5970, 'Fuchow': 0, 'Formosan': 1010}
+Orange County, CA {'Chinese': 38385, 'Hakka': 0, 'Cantonese': 5580, 'Mandarin': 16185, 'Formosan': 5535, 'Wu': 130}
+King County, WA {'Chinese': 38030, 'Hakka': 0, 'Cantonese': 9845, 'Mandarin': 10505, 'Formosan': 1910, 'Wu': 0}
+Harris County, TX {'Chinese': 28485, 'Cantonese': 4010, 'Mandarin': 6055, 'Formosan': 1360, 'Wu': 0}
+San Diego County, CA {'Chinese': 27495, 'Hakka': 0, 'Cantonese': 4510, 'Mandarin': 7450, 'Formosan': 1650, 'Wu': 0}
+Middlesex County, MA {'Chinese': 27100, 'Hakka': 0, 'Cantonese': 6065, 'Mandarin': 7060, 'Fuchow': 45, 'Formosan': 990}
+San Mateo County, CA {'Chinese': 26745, 'Hakka': 0, 'Cantonese': 16040, 'Mandarin': 7720, 'Formosan': 1280, 'Wu': 0}
+Montgomery County, MD {'Chinese': 26460, 'Hakka': 0, 'Cantonese': 1790, 'Mandarin': 5405, 'Formosan': 1295, 'Wu': 0}
+Sacramento County, CA {'Chinese': 19540, 'Cantonese': 9320, 'Mandarin': 2320, 'Formosan': 325}
+Philadelphia County, PA {'Chinese': 18725, 'Cantonese': 4005, 'Mandarin': 3215, 'Fuchow': 125, 'Formosan': 280}
+Contra Costa County, CA {'Chinese': 17545, 'Hakka': 0, 'Cantonese': 7200, 'Mandarin': 5860, 'Formosan': 850}
+Honolulu County, HI {'Chinese': 16790, 'Cantonese': 7805, 'Mandarin': 4700, 'Fuchow': 0, 'Formosan': 620, 'Wu': 0}
+Fairfax County, VA {'Chinese': 16565, 'Cantonese': 1850, 'Mandarin': 3740, 'Fuchow': 65, 'Formosan': 790, 'Wu': 0}
+Norfolk County, MA {'Chinese': 16000, 'Cantonese': 6095, 'Mandarin': 3035, 'Fuchow': 165, 'Formosan': 400, 'Wu': 20}
+Middlesex County, NJ {'Chinese': 15725, 'Hakka': 0, 'Cantonese': 2520, 'Mandarin': 4285, 'Fuchow': 65, 'Formosan': 425}
+Clark County, NV {'Chinese': 15495, 'Cantonese': 4215, 'Mandarin': 3690, 'Formosan': 940}
+Suffolk County, MA {'Chinese': 14645, 'Hakka': 0, 'Cantonese': 4720, 'Mandarin': 2715, 'Formosan': 205, 'Wu': 40}
+Fort Bend County, TX {'Chinese': 14190, 'Cantonese': 1720, 'Mandarin': 2565, 'Formosan': 960}
+Collin County, TX {'Chinese': 13930, 'Hakka': 45, 'Cantonese': 920, 'Mandarin': 3400, 'Formosan': 725, 'Wu': 0}

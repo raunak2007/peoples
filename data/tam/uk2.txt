@@ -1,0 +1,12 @@
+== main_language_23a
+main_language_11a 11 []
+main_language_23a 23 [('15', 'South Asian languages')]
+== main_language_detailed_26a
+main_language_detailed_23a 23 [('13', 'South Asian language: Panjabi'), ('14', 'South Asian language: Urdu'), ('15', 'South Asian language: Bengali (with Sylheti and Chatgaya)'), ('16', 'South Asian language: Gujarati'), ('17', 'South Asian language: Tamil'), ('18', 'South Asian language: Any other South Asian languages')]
+main_language_detailed_26a 26 [('13', 'South Asian language: Panjabi'), ('14', 'South Asian language: Urdu'), ('15', 'South Asian language: Bengali (with Sylheti and Chatgaya)'), ('16', 'South Asian language: Gujarati'), ('17', 'South Asian language: Tamil'), ('18', 'South Asian language: Any other South Asian languages')]
+== country_of_birth_60a
+country_of_birth_3a 3 []
+country_of_birth_8a 8 []
+country_of_birth_13a 13 []
+country_of_birth_22a 22 []
+country_of_birth_60a 60 [('38', 'Middle East and Asia: Southern Asia: India'), ('41', 'Middle East and Asia: Southern Asia: Sri Lanka')]

@@ -1,0 +1,60 @@
+## ny hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Albany County (Outside Albany City)                                                      hh  71    3673 2±2 0±1 38±12 4±4 8±5 0±1 7±7 8±7 21±12 11±13
+Erie County (North Central)                                                              hh  64    2441 3±4 17±9 18±9 11±7 3±3 3±4 1±1 4±4 40±11 0±1
+Monroe County (South)                                                                    hh  73    2272 4±4 10±9 6±5 9±7 12±7 8±8 7±6 3±2 36±10 5±6
+NYC-Manhattan Community District 4--Chelsea & Hell's Kitchen                             hh  46    1725 16±14 1±2 13±9 1±2 0±0 1±2 3±3 6±6 54±16 4±5
+NYC-Manhattan Community District 8--Upper East Side & Roosevelt Island                   hh  64    3379 12±7 1±1 8±6 4±5 3±3 3±3 2±2 6±5 60±12 0±0
+NYC-Manhattan Community District 9--Morningside Heights & Hamilton Heights               hh  53     995 12±14 0±0 2±2 17±20 0±0 1±2 2±3 12±8 55±20 0±0
+NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flatiron               hh  93    3324 17±9 0±0 6±4 5±5 3±3 2±2 5±6 5±4 54±13 2±3
+NYC-Queens Community District 1--Astoria & Queensbridge                                  hh  67    2489 4±4 36±14 1±1 4±4 6±6 1±1 1±1 18±10 24±13 5±5
+NYC-Queens Community District 10--South Ozone Park & Howard Beach                        hh  82    4405 1±1 66±11 0±0 0±0 0±0 0±0 0±0 16±8 14±8 3±3
+NYC-Queens Community District 12--Jamaica, St. Albans, & Hollis                          hh  67    2449 2±2 35±17 0±0 1±1 0±1 0±0 0±0 31±13 20±12 11±13
+NYC-Queens Community District 13--Queens Village, Bellerose, & Rosedale                  hh 197   12867 22±9 30±9 1±1 1±1 20±7 0±1 1±1 10±5 14±7 1±1
+NYC-Queens Community District 2--Long Island City, Sunnyside, & Woodside                 hh  55    1907 11±8 0±0 6±6 0±0 0±0 2±3 4±5 16±10 49±14 12±9
+NYC-Queens Community District 3--Jackson Heights & East Elmhurst                         hh  60    3489 9±8 8±5 3±3 1±1 0±0 1±2 2±4 18±9 50±13 8±9
+NYC-Queens Community District 4--Elmhurst & Corona                                       hh  62    3240 4±5 20±13 0±0 0±0 1±2 0±0 0±0 42±14 24±10 9±8
+NYC-Queens Community District 6--Forest Hills & Rego Park                                hh  78    4219 9±5 7±6 3±5 6±6 0±1 1±1 0±0 3±3 70±9 0±1
+NYC-Queens Community District 7--Flushing, Murray Hill, & Whitestone                     hh  56    2456 9±9 12±9 8±6 9±6 3±5 2±3 0±1 3±4 47±19 7±6
+NYC-Queens Community District 8--Fresh Meadows, Hillcrest, & Briarwood                   hh  67    2427 7±5 17±12 1±2 2±3 7±7 0±0 0±0 31±12 26±12 8±8
+NYC-Queens Community District 9--Kew Gardens, Richmond Hill, & Woodhaven                 hh 158    9204 8±9 62±9 1±1 0±0 0±0 0±0 0±0 15±5 12±5 2±1
+NYC-Staten Island Community District 2--Mid-Island                                       hh  51    2304 9±8 12±13 6±5 9±8 45±16 3±4 0±0 1±1 17±13 0±0
+Nassau County (Central)--Hempstead Town (Northeast)                                      hh  48    2632 6±6 23±13 0±0 0±0 31±11 1±1 4±4 2±2 30±14 3±5
+Nassau County (East Central)--Oyster Bay Town (Central)                                  hh 146    8302 9±5 40±9 1±1 4±2 10±5 0±0 1±1 2±1 30±8 3±2
+Nassau County (Northeast)--Oyster Bay Town (North) & Glen Cove City                      hh  70    2475 17±13 33±13 4±4 3±4 5±5 0±0 0±0 6±7 30±16 3±2
+Nassau County (West Central)--Hempstead Town (Northwest)                                 hh  75    3895 9±5 17±9 3±3 1±2 50±14 0±0 0±0 2±2 12±10 7±6
+Nassau County (West Central)--North Hempstead Town (South)                               hh 184    8212 19±8 15±6 2±2 2±2 29±7 1±1 1±2 8±5 23±7 0±0
+Rockland County (North)--New City & Congers                                              hh  57    2447 8±7 10±8 4±4 9±10 55±14 0±0 0±0 0±0 11±6 2±4
+Rockland County (South)--Orangetown, Clarkstown (South) & Ramapo (Southeast) Towns       hh  48    2418 5±7 4±3 3±3 16±10 57±12 0±0 2±3 0±0 9±6 4±4
+Suffolk County (North Central)--Brookhaven Town (North)                                  hh 101    1490 16±8 10±8 8±5 5±4 6±5 5±5 4±5 12±7 29±7 4±7
+Suffolk County (Northwest)--Huntington Town (South)                                      hh  51    2221 19±12 23±12 1±2 8±7 7±5 5±5 2±4 2±3 29±13 4±4
+Tompkins County                                                                          hh  90    1342 17±12 6±8 11±7 16±8 8±8 0±1 0±0 12±9 30±13 0±0
+Westchester County (Central)                                                             hh  74    3360 9±7 1±1 4±4 8±5 16±7 1±1 10±8 1±1 48±11 3±3
+Westchester County (Southeast)--White Plains & Rye City                                  hh  46    1256 12±16 1±1 4±5 7±7 18±10 0±0 1±1 3±4 51±18 4±4
+Westchester County (Southwest)--Yonkers City                                             hh  73    3058 2±2 2±2 1±1 3±2 78±9 0±0 2±4 3±3 9±5 0±0
+~Albany                                                                                  hh 100    5123 3±3 1±2 36±10 4±3 11±6 0±0 5±5 12±7 18±9 8±10
+~Dutchess                                                                                hh  56    1439 20±11 17±13 12±10 3±5 5±5 0±0 2±2 7±9 28±12 6±5
+~Erie                                                                                    hh 149    5406 8±5 11±4 11±4 8±5 3±2 3±2 2±1 22±6 31±7 2±1
+~Monroe                                                                                  hh 115    3376 9±5 12±7 7±4 9±6 8±5 6±5 5±4 5±3 34±8 5±4
+~NYC-Manhattan Community District 4                                                      hh  46    1725 16±14 1±2 13±9 1±2 0±0 1±2 3±3 6±6 54±16 4±5
+~NYC-Manhattan Community District 8                                                      hh  64    3379 12±7 1±1 8±6 4±5 3±3 3±3 2±2 6±5 60±12 0±0
+~NYC-Manhattan Community District 9                                                      hh  53     995 12±14 0±0 2±2 17±20 0±0 1±2 2±3 12±8 55±20 0±0
+~NYC-Manhattan Community Districts 5 & 6                                                 hh  93    3324 17±9 0±0 6±4 5±5 3±3 2±2 5±6 5±4 54±13 2±3
+~NYC-Queens Community District 1                                                         hh  67    2489 4±4 36±14 1±1 4±4 6±6 1±1 1±1 18±10 24±13 5±5
+~NYC-Queens Community District 10                                                        hh  82    4405 1±1 66±11 0±0 0±0 0±0 0±0 0±0 16±8 14±8 3±3
+~NYC-Queens Community District 12                                                        hh  67    2449 2±2 35±17 0±0 1±1 0±1 0±0 0±0 31±13 20±12 11±13
+~NYC-Queens Community District 13                                                        hh 197   12867 22±9 30±9 1±1 1±1 20±7 0±1 1±1 10±5 14±7 1±1
+~NYC-Queens Community District 2                                                         hh  55    1907 11±8 0±0 6±6 0±0 0±0 2±3 4±5 16±10 49±14 12±9
+~NYC-Queens Community District 3                                                         hh  60    3489 9±8 8±5 3±3 1±1 0±0 1±2 2±4 18±9 50±13 8±9
+~NYC-Queens Community District 4                                                         hh  62    3240 4±5 20±13 0±0 0±0 1±2 0±0 0±0 42±14 24±10 9±8
+~NYC-Queens Community District 6                                                         hh  78    4219 9±5 7±6 3±5 6±6 0±1 1±1 0±0 3±3 70±9 0±1
+~NYC-Queens Community District 7                                                         hh  56    2456 9±9 12±9 8±6 9±6 3±5 2±3 0±1 3±4 47±19 7±6
+~NYC-Queens Community District 8                                                         hh  67    2427 7±5 17±12 1±2 2±3 7±7 0±0 0±0 31±12 26±12 8±8
+~NYC-Queens Community District 9                                                         hh 158    9204 8±9 62±9 1±1 0±0 0±0 0±0 0±0 15±5 12±5 2±1
+~NYC-Staten Island Community District 2                                                  hh  51    2304 9±8 12±13 6±5 9±8 45±16 3±4 0±0 1±1 17±13 0±0
+~Nassau                                                                                  hh 663   31826 12±3 26±4 2±1 2±1 21±3 0±0 1±1 4±2 28±4 3±1
+~Onondaga                                                                                hh  56    1618 21±13 7±6 3±4 4±4 8±6 1±2 2±4 3±3 42±12 8±9
+~Rockland                                                                                hh 124    5732 7±4 6±4 3±2 11±6 60±9 0±0 1±1 0±0 9±4 3±3
+~Suffolk                                                                                 hh 343   11384 23±5 11±3 11±4 6±2 11±3 2±1 2±2 5±2 24±5 6±3
+~Tompkins                                                                                hh  90    1342 17±12 6±8 11±7 16±8 8±8 0±1 0±0 12±9 30±13 0±0
+~Westchester                                                                             hh 306   11414 6±3 1±1 5±2 7±3 36±6 2±1 4±3 3±2 34±6 3±2
+~~STATE                                                                                  hh4259  173250 11±1 18±1 5±1 4±1 14±1 1±0 2±0 11±1 29±2 4±1

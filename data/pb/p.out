@@ -1,0 +1,6 @@
+{'KP/Hazara': ['Mansehra', 'Naushehro Feroze', 'Dera Ismail Khan', 'Mohmand', 'South Waziristan', 'North Waziristan', 'Kurram', 'Orakzai', 'Khyber', 'Bajaur', 'Tank', 'Bannu', 'Lakki Marwat', 'Hangu', 'Karak', 'Kohat', 'Peshawar', 'Charsadda', 'Nowshera', 'Chitral', 'Upper Dir', 'Lower Dir', 'Malakand', 'Swat', 'Kohistan', 'Mardan', 'Swabi', 'Buner', 'Haripur', 'Abbottabad', 'Battagram', 'Shangla'], 'Karachi/Sindh': ['Khairpur', 'Karachi', 'Thatta', 'Tharparkar', 'Umerkot', 'Jamshoro', 'Dadu', 'Tando Muhammad Khan', 'Hyderabad', 'Tando Allahyar', 'Badin', 'Mirpurkhas', 'Matiari', 'Nawabshah', 'Sanghar', 'Qambar Shahdadkot', 'Jacobabad', 'Shikarpur', 'Ghotki', 'Sukkur', 'Kashmore']}
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/pb/r_pk.py", line 12, in <module>
+    q=[k for k,v in PG.items() if v=='Azad Kashmir'][0]; print('AJK ties',[PG[f] for f,_ in sorted(((k[1],v.get(q,0)) for k,v in B.items() if k[0]=='PK' and k[1]!=q),key=lambda x:-x[1])[:4]])
+                                                                           ~~^^^
+KeyError: '60131773B12131197496886'

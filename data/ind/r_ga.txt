@@ -1,0 +1,24 @@
+## ga hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Atlanta Regional Commision (Northeast)--Forsyth County (South)--Cumming City             hh 313   19808 7±2 2±2 39±5 15±5 3±2 4±2 5±2 1±1 20±4 4±2
+Atlanta Regional Commission (Central)--Fulton County (Central)--Sandy Springs City       hh  62    3553 9±6 4±4 30±11 10±6 4±5 2±3 8±8 6±6 26±12 0±0
+Atlanta Regional Commission (Central)--Fulton County (East)--Atlanta City (South)        hh  70    1506 19±14 3±4 20±12 10±6 0±0 4±4 7±5 0±0 33±15 4±6
+Atlanta Regional Commission (Central)--Fulton County (Northwest)--Roswell & Milton       hh  82    4901 5±3 1±1 28±9 12±8 10±6 3±3 4±3 3±3 32±10 1±1
+Atlanta Regional Commission (Northeast)--Forsyth County (North)                          hh 148    5007 7±3 3±2 29±9 9±4 3±2 3±3 8±4 1±1 37±10 0±1
+Atlanta Regional Commission (Northeast)--Gwinnett County (North)--Sugar Hill City        hh  57    3509 33±14 2±3 5±4 9±8 11±11 3±5 2±3 4±4 26±12 5±4
+Atlanta Regional Commission (Northeast)--Gwinnett County (West Central)--Duluth City     hh  63    3130 25±15 4±5 18±8 11±7 0±0 4±6 2±3 1±1 29±13 7±4
+Atlanta Regional Commission (Northeast)--Gwinnett County (West Central)--Lilburn City    hh  77    3304 36±10 4±5 1±2 4±4 7±5 1±1 0±1 4±3 38±11 4±3
+Atlanta Regional Commission (Northwest)--Cobb County (Central)--Marietta City            hh  56    3986 11±8 2±2 14±9 20±15 4±6 1±1 2±3 1±2 41±16 4±6
+Atlanta Regional Commission (Northwest)--Cobb County (Northeast)                         hh 124    4400 24±7 3±3 11±5 15±7 9±4 1±1 5±4 3±3 25±8 3±2
+Atlanta Regional Commission (Northwest)--Cobb County (Southeast)--Smyrna City            hh  61    3254 19±9 0±0 12±7 18±9 4±6 2±3 4±5 0±0 37±14 3±4
+Atlanta Regional Commission--DeKalb County (North)--Brookhaven & Dunwoody Cities         hh 102    5931 10±5 1±2 20±8 17±7 0±0 4±3 1±1 6±5 39±9 2±2
+Atlanta Regional Commission--Fulton County (Central)--Atlanta City (North)               hh  82    3341 13±9 2±2 10±7 23±10 2±2 1±1 12±10 2±3 34±10 2±3
+Atlanta Regional Commission--Fulton County (Central)--Atlanta City (Southwest)           hh  74    1033 3±4 1±2 18±11 19±12 1±1 1±1 6±6 0±0 48±16 4±5
+Atlanta Regional Commission--Fulton County (Northeast)--Johns Creek & Alpharetta         hh 243   14035 9±3 1±1 28±7 20±5 3±2 3±2 7±4 2±2 26±5 1±1
+Northeast Georgia Regional Commission (Central)--Clarke County--Athens City              hh  49    1055 27±16 6±9 9±11 17±12 7±7 5±8 4±5 7±5 11±8 7±14
+~Atlanta Regional Commision (Northeast)                                                  hh 313   19808 7±2 2±2 39±5 15±5 3±2 4±2 5±2 1±1 20±4 4±2
+~Atlanta Regional Commission                                                             hh 534   26708 11±3 1±1 22±4 18±3 2±1 3±1 7±3 3±1 30±4 3±2
+~Atlanta Regional Commission (Central)                                                   hh 314   14082 14±4 2±1 23±5 9±4 5±2 2±2 4±2 3±2 34±6 2±2
+~Atlanta Regional Commission (Northeast)                                                 hh 482   22010 25±5 2±1 10±3 6±2 12±4 2±1 3±1 3±1 32±5 4±1
+~Atlanta Regional Commission (Northwest)                                                 hh 279   13571 23±5 2±1 12±4 16±5 6±3 2±1 4±2 2±1 31±6 3±2
+~Northeast Georgia Regional Commission (Central)                                         hh  49    1055 27±16 6±9 9±11 17±12 7±7 5±8 4±5 7±5 11±8 7±14
+~~STATE                                                                                  hh2339  115762 20±2 2±1 19±2 12±1 6±1 2±1 4±1 2±1 29±2 3±1

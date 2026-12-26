@@ -1,0 +1,42 @@
+## il hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Champaign County (Southwest)--Champaign & Urbana Cities                                  hh  76    3509 14±11 0±0 8±4 10±7 11±8 3±4 5±4 17±9 28±10 4±3
+Chicago City (Central)--Near North Side, Loop & Near South Side                          hh  77    6510 23±11 2±3 16±16 9±7 4±4 2±2 6±6 0±0 29±11 9±8
+Chicago City (North)--Lake View & Lincoln Park                                           hh  65    1956 7±5 3±4 7±6 12±9 5±5 5±5 4±3 3±4 48±12 7±7
+Chicago City (North)--Uptown, Edgewater & Rogers Park                                    hh  57    2258 12±9 1±2 7±6 12±10 1±1 1±2 9±10 6±6 36±14 14±9
+Chicago City (North)--West Ridge, Lincoln Square & North Center                          hh  57    4659 4±3 5±5 1±2 0±0 0±0 0±0 0±0 1±1 28±14 60±15
+Chicago City (Northwest)--Albany Park, Norwood Park, Forest Glen, North Park & O'Hare    hh  56    3472 49±19 0±1 4±4 2±3 9±7 1±1 1±2 1±3 15±12 17±13
+Chicago City (South)--Hyde Park, Grand Boulevard, Woodlawn, Douglas & Kenwood            hh  66    2813 12±10 1±2 27±15 2±2 5±6 1±1 11±9 5±4 37±13 0±0
+Chicago City (West)--West Town & Near West Side                                          hh  77    3093 21±10 11±10 6±4 5±4 3±3 3±3 7±6 4±3 36±9 4±4
+Cook County (North)--Maine & Niles (West) Townships                                      hh 124    9121 26±8 0±0 7±5 1±1 34±10 1±1 0±0 1±1 19±7 11±6
+Cook County (North)--Wheeling Township (North & East)                                    hh  99    5513 21±11 5±4 11±5 6±4 21±10 3±4 2±2 4±3 25±11 1±1
+Cook County (Northeast)--Evanston & Niles (East) Townships                               hh 114    5346 33±12 0±0 1±1 1±1 8±5 1±2 2±2 2±1 25±10 27±10
+Cook County (Northeast)--Northfield & New Trier Townships                                hh  50    2388 22±14 3±3 4±3 4±4 29±20 3±5 3±5 1±2 18±10 14±9
+Cook County (Northwest)--Elk Grove & Wheeling (Southwest) Townships                      hh  57    4937 60±14 0±0 3±3 6±8 11±6 2±2 0±0 1±1 17±11 1±1
+Cook County (Northwest)--Hanover & Schaumburg (Northwest) Townships                      hh 116    6272 44±10 2±1 2±2 6±4 1±1 0±0 1±1 0±0 27±10 16±7
+Cook County (Northwest)--Palatine & Barrington Townships                                 hh 100    6787 15±6 2±2 31±9 21±9 1±1 2±2 4±3 3±3 17±8 5±4
+Cook County (Northwest)--Schaumburg Township (South & East)                              hh 171   10518 54±7 2±2 12±5 5±3 2±2 0±1 2±2 2±2 16±4 6±3
+DuPage County (Central)--Milton Township                                                 hh  48    2603 31±16 0±0 8±7 4±4 0±0 0±0 1±1 0±1 21±11 35±15
+DuPage County (East Central)--York Township                                              hh  80    3576 7±4 3±3 1±1 8±6 14±10 1±2 5±6 0±0 21±8 39±12
+DuPage County (Northeast)--Addison & Bloomingdale (North) Townships                      hh  47    2391 37±14 0±0 0±0 2±4 20±10 1±1 3±4 0±0 27±13 10±7
+DuPage County (Northwest)--Wayne, Bloomingdale (South) & Winfield (North) Townships      hh 196   10314 56±8 3±2 1±1 4±3 4±2 0±0 1±1 0±0 16±7 14±6
+DuPage County (South Central)--Lisle Township                                            hh  89    4967 21±8 2±3 14±8 10±5 4±3 3±3 4±4 5±5 18±7 19±9
+DuPage County (Southeast)--Downers Grove Township                                        hh  95    4446 18±8 2±2 10±5 5±3 15±9 1±1 2±3 2±3 31±9 15±9
+DuPage County (Southwest)--Naperville & Winfield (South) Townships                       hh 230   11917 13±4 5±4 29±7 10±4 6±3 3±2 4±3 1±1 27±5 2±2
+Lake County (East Central)--Warren, Shields & Libertyville (North & West) Townships      hh  85    4556 21±10 1±1 10±6 12±7 9±6 0±0 2±1 5±4 32±10 8±8
+Lake County (Southeast)--Vernon, Moraine & West Deerfield Townships                      hh 170    8536 8±6 1±1 20±6 19±6 4±3 1±1 12±6 6±3 26±7 3±3
+Lake County (Southwest)--Ela, Fremont, Wauconda & Cuba Townships                         hh  49    3054 20±11 1±2 40±14 1±2 1±2 2±3 0±1 4±4 25±11 6±7
+McLean County--Bloomington City & Normal Town                                            hh  63    4315 18±9 6±5 28±8 18±9 2±3 4±4 5±5 1±1 19±8 0±0
+Will County (Northwest)--Wheatland & DuPage Townships                                    hh 182   10156 13±4 8±5 23±7 11±4 9±5 3±2 3±2 2±2 20±6 8±4
+~Champaign                                                                               hh  76    3509 14±11 0±0 8±4 10±7 11±8 3±4 5±4 17±9 28±10 4±3
+~Chicago City (Central)                                                                  hh  77    6510 23±11 2±3 16±16 9±7 4±4 2±2 6±6 0±0 29±11 9±8
+~Chicago City (North)                                                                    hh 179    8873 7±3 4±3 4±3 6±4 1±1 1±1 3±3 3±2 34±9 37±12
+~Chicago City (Northwest)                                                                hh 100    5318 41±15 1±2 5±3 3±2 8±5 0±1 1±1 1±2 19±9 21±12
+~Chicago City (South)                                                                    hh  79    2895 12±10 1±2 26±14 2±2 6±5 1±1 11±8 5±4 37±13 1±1
+~Chicago City (West)                                                                     hh  88    3598 30±13 9±8 5±3 4±4 3±3 3±3 6±5 3±2 33±10 4±3
+~Cook                                                                                    hh 939   56310 36±4 2±1 9±2 6±2 12±3 1±1 2±1 2±1 21±3 10±2
+~DuPage                                                                                  hh 785   40214 28±3 3±1 12±3 7±2 7±2 2±1 3±1 1±1 23±3 15±3
+~Kane                                                                                    hh  65    5093 47±13 17±12 11±8 5±4 4±5 0±0 0±0 0±0 12±6 4±2
+~Lake                                                                                    hh 328   17670 14±4 1±1 20±4 14±3 7±3 1±1 6±3 5±2 28±5 5±2
+~McLean                                                                                  hh  63    4315 18±9 6±5 28±8 18±9 2±3 4±4 5±5 1±1 19±8 0±0
+~Will                                                                                    hh 220   11660 15±4 8±4 21±6 10±3 10±4 3±2 3±2 2±2 21±5 8±3
+~~STATE                                                                                  hh3316  180462 27±2 3±1 13±1 8±1 8±1 2±0 3±1 2±0 23±2 11±1

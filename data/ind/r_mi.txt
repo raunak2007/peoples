@@ -1,0 +1,15 @@
+## mi hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Ingham County (South & East)                                                             hh  45    3478 2±2 2±2 30±16 3±3 0±0 1±2 12±9 13±12 35±17 3±5
+Oakland County (Central)--Birmingham & Bloomfield Area                                   hh  54    3093 17±9 3±4 4±3 18±13 5±8 3±4 1±1 1±1 43±17 6±6
+Oakland County (East Central)--Troy & Rochester Area                                     hh 217   13345 14±6 4±3 18±6 12±4 6±3 8±5 6±3 3±2 25±7 4±3
+Oakland County (South Central)--Farmington & Southfield Area                             hh 126    8818 7±4 3±3 25±9 11±4 8±5 3±2 6±5 8±8 23±10 4±3
+Oakland County (Southwest)                                                               hh  82    7510 11±6 2±2 38±8 6±5 3±2 10±8 4±3 4±3 22±9 0±0
+Washtenaw County (East Central)--Ann Arbor City Area                                     hh  79    2854 2±2 4±6 5±5 20±12 8±5 4±3 4±4 6±4 34±11 14±10
+Washtenaw County (East Central)--Outside Ann Arbor City                                  hh  59    2215 10±8 2±2 20±13 24±12 1±2 5±5 8±6 5±5 20±9 5±6
+Wayne County (Northwest)                                                                 hh 177   11127 23±7 13±6 15±5 11±4 2±1 5±4 4±3 1±1 22±7 4±2
+~Ingham                                                                                  hh  53    4092 1±1 4±4 32±15 2±3 3±4 1±2 10±8 11±11 33±15 3±4
+~Macomb                                                                                  hh 115    8160 23±7 13±6 5±4 4±3 8±4 3±4 3±2 20±9 15±6 5±4
+~Oakland                                                                                 hh 556   37121 12±3 3±1 24±4 11±2 7±2 7±3 5±2 4±2 24±4 3±1
+~Washtenaw                                                                               hh 147    5585 5±3 3±3 16±8 22±8 4±3 4±2 5±3 6±3 26±7 9±6
+~Wayne                                                                                   hh 258   15247 21±6 15±6 14±4 11±4 4±2 6±3 4±2 2±2 19±5 4±2
+~~STATE                                                                                  hh1377   83076 13±2 8±2 19±2 10±2 5±1 5±1 5±1 6±2 25±3 4±1

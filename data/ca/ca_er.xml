@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v8.19.9.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF276</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-12-24T05:26:52.1857135+00:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Codelists>
+      <structure:Codelist id="CL_GEO_ER" agencyID="STC_CP" version="1.0" isFinal="true">
+        <common:Annotations>
+          <common:Annotation id="CHANGED">
+            <common:AnnotationTitle>F69BEBFFD2FCA0192D960ECF744F91D1</common:AnnotationTitle>
+            <common:AnnotationType>CHANGED</common:AnnotationType>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Economic region</common:Name>
+        <common:Name xml:lang="fr">Région économique</common:Name>
+        <common:Description xml:lang="en">Geography - Economic region (ER)</common:Description>
+        <common:Description xml:lang="fr">Géographie - Région économique (RE)</common:Description>
+        <structure:Code id="2021S05001010">
+          <common:Name xml:lang="fr">Avalon Peninsula</common:Name>
+          <common:Name xml:lang="en">Avalon Peninsula</common:Name>
+          <common:Description xml:lang="fr">Avalon Peninsula [Région économique], Terre-Neuve-et-Labrador</common:Description>
+          <common:Description xml:lang="en">Avalon Peninsula [Economic region], Newfoundland and Labrador</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001020">
+          <common:Name xml:lang="fr">Côte-sud--Burin Peninsula</common:Name>
+          <common:Name xml:lang="en">South Coast--Burin Peninsula</common:Name>
+          <common:Description xml:lang="fr">Côte-sud--Burin Peninsula [Région économique], Terre-Neuve-et-Labrador</common:Description>
+          <common:Description xml:lang="en">South Coast--Burin Peninsula [Economic region], Newfoundland and Labrador</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001030">
+          <common:Name xml:lang="fr">Côte-ouest--Northern Peninsula--Labrador</common:Name>
+          <common:Name xml:lang="en">West Coast--Northern Peninsula--Labrador</common:Name>
+          <common:Description xml:lang="fr">Côte-ouest--Northern Peninsula--Labrador [Région économique], Terre-Neuve-et-Labrador</common:Description>
+          <common:Description xml:lang="en">West Coast--Northern Peninsula--Labrador [Economic region], Newfoundland and Labrador</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001040">
+          <common:Name xml:lang="fr">Notre Dame--Central Bonavista Bay</common:Name>
+          <common:Name xml:lang="en">Notre Dame--Central Bonavista Bay</common:Name>
+          <common:Description xml:lang="fr">Notre Dame--Central Bonavista Bay [Région économique], Terre-Neuve-et-Labrador</common:Description>
+          <common:Description xml:lang="en">Notre Dame--Central Bonavista Bay [Economic region], Newfoundland and Labrador</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001110">
+          <common:Name xml:lang="fr">Île-du-Prince-Édouard</common:Name>
+          <common:Name xml:lang="en">Prince Edward Island</common:Name>
+          <common:Description xml:lang="fr">Île-du-Prince-Édouard [Région économique], Île-du-Prince-Édouard</common:Description>
+          <common:Description xml:lang="en">Prince Edward Island [Economic region], Prince Edward Island</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001210">
+          <common:Name xml:lang="fr">Cape Breton</common:Name>
+          <common:Name xml:lang="en">Cape Breton</common:Name>
+          <common:Description xml:lang="fr">Cape Breton [Région économique], Nouvelle-Écosse</common:Description>
+          <common:Description xml:lang="en">Cape Breton [Economic region], Nova Scotia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001220">
+          <common:Name xml:lang="fr">Côte-nord</common:Name>
+          <common:Name xml:lang="en">North Shore</common:Name>
+          <common:Description xml:lang="fr">Côte-nord [Région économique], Nouvelle-Écosse</common:Description>
+          <common:Description xml:lang="en">North Shore [Economic region], Nova Scotia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001230">
+          <common:Name xml:lang="fr">Annapolis Valley</common:Name>
+          <common:Name xml:lang="en">Annapolis Valley</common:Name>
+          <common:Description xml:lang="fr">Annapolis Valley [Région économique], Nouvelle-Écosse</common:Description>
+          <common:Description xml:lang="en">Annapolis Valley [Economic region], Nova Scotia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001240">
+          <common:Name xml:lang="fr">Sud</common:Name>
+          <common:Name xml:lang="en">Southern</common:Name>
+          <common:Description xml:lang="fr">Sud [Région économique], Nouvelle-Écosse</common:Description>
+          <common:Description xml:lang="en">Southern [Economic region], Nova Scotia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001250">
+          <common:Name xml:lang="fr">Halifax</common:Name>
+          <common:Name xml:lang="en">Halifax</common:Name>
+          <common:Description xml:lang="fr">Halifax [Région économique], Nouvelle-Écosse</common:Description>
+          <common:Description xml:lang="en">Halifax [Economic region], Nova Scotia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001310">
+          <common:Name xml:lang="fr">Campbellton--Miramichi</common:Name>
+          <common:Name xml:lang="en">Campbellton--Miramichi</common:Name>
+          <common:Description xml:lang="fr">Campbellton--Miramichi [Région économique], Nouveau-Brunswick</common:Description>
+          <common:Description xml:lang="en">Campbellton--Miramichi [Economic region], New Brunswick</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001320">
+          <common:Name xml:lang="fr">Moncton--Richibucto</common:Name>
+          <common:Name xml:lang="en">Moncton--Richibucto</common:Name>
+          <common:Description xml:lang="fr">Moncton--Richibucto [Région économique], Nouveau-Brunswick</common:Description>
+          <common:Description xml:lang="en">Moncton--Richibucto [Economic region], New Brunswick</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001330">
+          <common:Name xml:lang="fr">Saint John--St. Stephen</common:Name>
+          <common:Name xml:lang="en">Saint John--St. Stephen</common:Name>
+          <common:Description xml:lang="fr">Saint John--St. Stephen [Région économique], Nouveau-Brunswick</common:Description>
+          <common:Description xml:lang="en">Saint John--St. Stephen [Economic region], New Brunswick</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001340">
+          <common:Name xml:lang="fr">Fredericton--Oromocto</common:Name>
+          <common:Name xml:lang="en">Fredericton--Oromocto</common:Name>
+          <common:Description xml:lang="fr">Fredericton--Oromocto [Région économique], Nouveau-Brunswick</common:Description>
+          <common:Description xml:lang="en">Fredericton--Oromocto [Economic region], New Brunswick</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05001350">
+          <common:Name xml:lang="fr">Edmundston--Woodstock</common:Name>
+          <common:Name xml:lang="en">Edmundston--Woodstock</common:Name>
+          <common:Description xml:lang="fr">Edmundston--Woodstock [Région économique], Nouveau-Brunswick</common:Description>
+          <common:Description xml:lang="en">Edmundston--Woodstock [Economic region], New Brunswick</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002410">
+          <common:Name xml:lang="fr">Gaspésie--Îles-de-la-Madeleine</common:Name>
+          <common:Name xml:lang="en">Gaspésie--Îles-de-la-Madeleine</common:Name>
+          <common:Description xml:lang="fr">Gaspésie--Îles-de-la-Madeleine [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Gaspésie--Îles-de-la-Madeleine [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002415">
+          <common:Name xml:lang="fr">Bas-Saint-Laurent</common:Name>
+          <common:Name xml:lang="en">Bas-Saint-Laurent</common:Name>
+          <common:Description xml:lang="fr">Bas-Saint-Laurent [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Bas-Saint-Laurent [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002420">
+          <common:Name xml:lang="fr">Capitale-Nationale</common:Name>
+          <common:Name xml:lang="en">Capitale-Nationale</common:Name>
+          <common:Description xml:lang="fr">Capitale-Nationale [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Capitale-Nationale [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002425">
+          <common:Name xml:lang="fr">Chaudière-Appalaches</common:Name>
+          <common:Name xml:lang="en">Chaudière-Appalaches</common:Name>
+          <common:Description xml:lang="fr">Chaudière-Appalaches [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Chaudière-Appalaches [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002430">
+          <common:Name xml:lang="fr">Estrie</common:Name>
+          <common:Name xml:lang="en">Estrie</common:Name>
+          <common:Description xml:lang="fr">Estrie [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Estrie [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002433">
+          <common:Name xml:lang="fr">Centre-du-Québec</common:Name>
+          <common:Name xml:lang="en">Centre-du-Québec</common:Name>
+          <common:Description xml:lang="fr">Centre-du-Québec [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Centre-du-Québec [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002435">
+          <common:Name xml:lang="fr">Montérégie</common:Name>
+          <common:Name xml:lang="en">Montérégie</common:Name>
+          <common:Description xml:lang="fr">Montérégie [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Montérégie [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002440">
+          <common:Name xml:lang="fr">Montréal</common:Name>
+          <common:Name xml:lang="en">Montréal</common:Name>
+          <common:Description xml:lang="fr">Montréal [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Montréal [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002445">
+          <common:Name xml:lang="fr">Laval</common:Name>
+          <common:Name xml:lang="en">Laval</common:Name>
+          <common:Description xml:lang="fr">Laval [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Laval [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002450">
+          <common:Name xml:lang="fr">Lanaudière</common:Name>
+          <common:Name xml:lang="en">Lanaudière</common:Name>
+          <common:Description xml:lang="fr">Lanaudière [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Lanaudière [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002455">
+          <common:Name xml:lang="fr">Laurentides</common:Name>
+          <common:Name xml:lang="en">Laurentides</common:Name>
+          <common:Description xml:lang="fr">Laurentides [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Laurentides [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002460">
+          <common:Name xml:lang="fr">Outaouais</common:Name>
+          <common:Name xml:lang="en">Outaouais</common:Name>
+          <common:Description xml:lang="fr">Outaouais [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Outaouais [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002465">
+          <common:Name xml:lang="fr">Abitibi-Témiscamingue</common:Name>
+          <common:Name xml:lang="en">Abitibi-Témiscamingue</common:Name>
+          <common:Description xml:lang="fr">Abitibi-Témiscamingue [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Abitibi-Témiscamingue [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002470">
+          <common:Name xml:lang="fr">Mauricie</common:Name>
+          <common:Name xml:lang="en">Mauricie</common:Name>
+          <common:Description xml:lang="fr">Mauricie [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Mauricie [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002475">
+          <common:Name xml:lang="fr">Saguenay--Lac-Saint-Jean</common:Name>
+          <common:Name xml:lang="en">Saguenay--Lac-Saint-Jean</common:Name>
+          <common:Description xml:lang="fr">Saguenay--Lac-Saint-Jean [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Saguenay--Lac-Saint-Jean [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002480">
+          <common:Name xml:lang="fr">Côte-Nord</common:Name>
+          <common:Name xml:lang="en">Côte-Nord</common:Name>
+          <common:Description xml:lang="fr">Côte-Nord [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Côte-Nord [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05002490">
+          <common:Name xml:lang="fr">Nord-du-Québec</common:Name>
+          <common:Name xml:lang="en">Nord-du-Québec</common:Name>
+          <common:Description xml:lang="fr">Nord-du-Québec [Région économique], Québec</common:Description>
+          <common:Description xml:lang="en">Nord-du-Québec [Economic region], Quebec</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003510">
+          <common:Name xml:lang="fr">Ottawa</common:Name>
+          <common:Name xml:lang="en">Ottawa</common:Name>
+          <common:Description xml:lang="fr">Ottawa [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Ottawa [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003515">
+          <common:Name xml:lang="fr">Kingston--Pembroke</common:Name>
+          <common:Name xml:lang="en">Kingston--Pembroke</common:Name>
+          <common:Description xml:lang="fr">Kingston--Pembroke [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Kingston--Pembroke [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003520">
+          <common:Name xml:lang="fr">Muskoka--Kawarthas</common:Name>
+          <common:Name xml:lang="en">Muskoka--Kawarthas</common:Name>
+          <common:Description xml:lang="fr">Muskoka--Kawarthas [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Muskoka--Kawarthas [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003530">
+          <common:Name xml:lang="fr">Toronto</common:Name>
+          <common:Name xml:lang="en">Toronto</common:Name>
+          <common:Description xml:lang="fr">Toronto [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Toronto [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003540">
+          <common:Name xml:lang="fr">Kitchener--Waterloo--Barrie</common:Name>
+          <common:Name xml:lang="en">Kitchener--Waterloo--Barrie</common:Name>
+          <common:Description xml:lang="fr">Kitchener--Waterloo--Barrie [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Kitchener--Waterloo--Barrie [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003550">
+          <common:Name xml:lang="fr">Hamilton--Niagara Peninsula</common:Name>
+          <common:Name xml:lang="en">Hamilton--Niagara Peninsula</common:Name>
+          <common:Description xml:lang="fr">Hamilton--Niagara Peninsula [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Hamilton--Niagara Peninsula [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003560">
+          <common:Name xml:lang="fr">London</common:Name>
+          <common:Name xml:lang="en">London</common:Name>
+          <common:Description xml:lang="fr">London [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">London [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003570">
+          <common:Name xml:lang="fr">Windsor--Sarnia</common:Name>
+          <common:Name xml:lang="en">Windsor--Sarnia</common:Name>
+          <common:Description xml:lang="fr">Windsor--Sarnia [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Windsor--Sarnia [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003580">
+          <common:Name xml:lang="fr">Stratford--Bruce Peninsula</common:Name>
+          <common:Name xml:lang="en">Stratford--Bruce Peninsula</common:Name>
+          <common:Description xml:lang="fr">Stratford--Bruce Peninsula [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Stratford--Bruce Peninsula [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003590">
+          <common:Name xml:lang="fr">Nord-est</common:Name>
+          <common:Name xml:lang="en">Northeast</common:Name>
+          <common:Description xml:lang="fr">Nord-est [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Northeast [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05003595">
+          <common:Name xml:lang="fr">Nord-ouest</common:Name>
+          <common:Name xml:lang="en">Northwest</common:Name>
+          <common:Description xml:lang="fr">Nord-ouest [Région économique], Ontario</common:Description>
+          <common:Description xml:lang="en">Northwest [Economic region], Ontario</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004610">
+          <common:Name xml:lang="fr">Sud-est</common:Name>
+          <common:Name xml:lang="en">Southeast</common:Name>
+          <common:Description xml:lang="fr">Sud-est [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">Southeast [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004620">
+          <common:Name xml:lang="fr">Centre sud</common:Name>
+          <common:Name xml:lang="en">South Central</common:Name>
+          <common:Description xml:lang="fr">Centre sud [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">South Central [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004630">
+          <common:Name xml:lang="fr">Sud-ouest</common:Name>
+          <common:Name xml:lang="en">Southwest</common:Name>
+          <common:Description xml:lang="fr">Sud-ouest [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">Southwest [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004640">
+          <common:Name xml:lang="fr">Centre nord</common:Name>
+          <common:Name xml:lang="en">North Central</common:Name>
+          <common:Description xml:lang="fr">Centre nord [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">North Central [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004650">
+          <common:Name xml:lang="fr">Winnipeg</common:Name>
+          <common:Name xml:lang="en">Winnipeg</common:Name>
+          <common:Description xml:lang="fr">Winnipeg [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">Winnipeg [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004660">
+          <common:Name xml:lang="fr">Interlake</common:Name>
+          <common:Name xml:lang="en">Interlake</common:Name>
+          <common:Description xml:lang="fr">Interlake [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">Interlake [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004670">
+          <common:Name xml:lang="fr">Parklands</common:Name>
+          <common:Name xml:lang="en">Parklands</common:Name>
+          <common:Description xml:lang="fr">Parklands [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">Parklands [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004680">
+          <common:Name xml:lang="fr">Nord</common:Name>
+          <common:Name xml:lang="en">North</common:Name>
+          <common:Description xml:lang="fr">Nord [Région économique], Manitoba</common:Description>
+          <common:Description xml:lang="en">North [Economic region], Manitoba</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004710">
+          <common:Name xml:lang="fr">Regina--Moose Mountain</common:Name>
+          <common:Name xml:lang="en">Regina--Moose Mountain</common:Name>
+          <common:Description xml:lang="fr">Regina--Moose Mountain [Région économique], Saskatchewan</common:Description>
+          <common:Description xml:lang="en">Regina--Moose Mountain [Economic region], Saskatchewan</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004720">
+          <common:Name xml:lang="fr">Swift Current--Moose Jaw</common:Name>
+          <common:Name xml:lang="en">Swift Current--Moose Jaw</common:Name>
+          <common:Description xml:lang="fr">Swift Current--Moose Jaw [Région économique], Saskatchewan</common:Description>
+          <common:Description xml:lang="en">Swift Current--Moose Jaw [Economic region], Saskatchewan</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004730">
+          <common:Name xml:lang="fr">Saskatoon--Biggar</common:Name>
+          <common:Name xml:lang="en">Saskatoon--Biggar</common:Name>
+          <common:Description xml:lang="fr">Saskatoon--Biggar [Région économique], Saskatchewan</common:Description>
+          <common:Description xml:lang="en">Saskatoon--Biggar [Economic region], Saskatchewan</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004740">
+          <common:Name xml:lang="fr">Yorkton--Melville</common:Name>
+          <common:Name xml:lang="en">Yorkton--Melville</common:Name>
+          <common:Description xml:lang="fr">Yorkton--Melville [Région économique], Saskatchewan</common:Description>
+          <common:Description xml:lang="en">Yorkton--Melville [Economic region], Saskatchewan</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004750">
+          <common:Name xml:lang="fr">Prince Albert</common:Name>
+          <common:Name xml:lang="en">Prince Albert</common:Name>
+          <common:Description xml:lang="fr">Prince Albert [Région économique], Saskatchewan</common:Description>
+          <common:Description xml:lang="en">Prince Albert [Economic region], Saskatchewan</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004760">
+          <common:Name xml:lang="fr">Nord</common:Name>
+          <common:Name xml:lang="en">Northern</common:Name>
+          <common:Description xml:lang="fr">Nord [Région économique], Saskatchewan</common:Description>
+          <common:Description xml:lang="en">Northern [Economic region], Saskatchewan</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004810">
+          <common:Name xml:lang="fr">Lethbridge--Medicine Hat</common:Name>
+          <common:Name xml:lang="en">Lethbridge--Medicine Hat</common:Name>
+          <common:Description xml:lang="fr">Lethbridge--Medicine Hat [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Lethbridge--Medicine Hat [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004820">
+          <common:Name xml:lang="fr">Camrose--Drumheller</common:Name>
+          <common:Name xml:lang="en">Camrose--Drumheller</common:Name>
+          <common:Description xml:lang="fr">Camrose--Drumheller [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Camrose--Drumheller [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004830">
+          <common:Name xml:lang="fr">Calgary</common:Name>
+          <common:Name xml:lang="en">Calgary</common:Name>
+          <common:Description xml:lang="fr">Calgary [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Calgary [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004840">
+          <common:Name xml:lang="fr">Banff--Jasper--Rocky Mountain House</common:Name>
+          <common:Name xml:lang="en">Banff--Jasper--Rocky Mountain House</common:Name>
+          <common:Description xml:lang="fr">Banff--Jasper--Rocky Mountain House [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Banff--Jasper--Rocky Mountain House [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004850">
+          <common:Name xml:lang="fr">Red Deer</common:Name>
+          <common:Name xml:lang="en">Red Deer</common:Name>
+          <common:Description xml:lang="fr">Red Deer [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Red Deer [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004860">
+          <common:Name xml:lang="fr">Edmonton</common:Name>
+          <common:Name xml:lang="en">Edmonton</common:Name>
+          <common:Description xml:lang="fr">Edmonton [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Edmonton [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004870">
+          <common:Name xml:lang="fr">Athabasca--Grande Prairie--Peace River</common:Name>
+          <common:Name xml:lang="en">Athabasca--Grande Prairie--Peace River</common:Name>
+          <common:Description xml:lang="fr">Athabasca--Grande Prairie--Peace River [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Athabasca--Grande Prairie--Peace River [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05004880">
+          <common:Name xml:lang="fr">Wood Buffalo--Cold Lake</common:Name>
+          <common:Name xml:lang="en">Wood Buffalo--Cold Lake</common:Name>
+          <common:Description xml:lang="fr">Wood Buffalo--Cold Lake [Région économique], Alberta</common:Description>
+          <common:Description xml:lang="en">Wood Buffalo--Cold Lake [Economic region], Alberta</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005910">
+          <common:Name xml:lang="fr">Île de Vancouver et la côte</common:Name>
+          <common:Name xml:lang="en">Vancouver Island and Coast</common:Name>
+          <common:Description xml:lang="fr">Île de Vancouver et la côte [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Vancouver Island and Coast [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005920">
+          <common:Name xml:lang="fr">Lower Mainland--Sud-ouest</common:Name>
+          <common:Name xml:lang="en">Lower Mainland--Southwest</common:Name>
+          <common:Description xml:lang="fr">Lower Mainland--Sud-ouest [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Lower Mainland--Southwest [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005930">
+          <common:Name xml:lang="fr">Thompson--Okanagan</common:Name>
+          <common:Name xml:lang="en">Thompson--Okanagan</common:Name>
+          <common:Description xml:lang="fr">Thompson--Okanagan [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Thompson--Okanagan [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005940">
+          <common:Name xml:lang="fr">Kootenay</common:Name>
+          <common:Name xml:lang="en">Kootenay</common:Name>
+          <common:Description xml:lang="fr">Kootenay [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Kootenay [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005950">
+          <common:Name xml:lang="fr">Cariboo</common:Name>
+          <common:Name xml:lang="en">Cariboo</common:Name>
+          <common:Description xml:lang="fr">Cariboo [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Cariboo [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005960">
+          <common:Name xml:lang="fr">Côte-nord</common:Name>
+          <common:Name xml:lang="en">North Coast</common:Name>
+          <common:Description xml:lang="fr">Côte-nord [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">North Coast [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005970">
+          <common:Name xml:lang="fr">Nechako</common:Name>
+          <common:Name xml:lang="en">Nechako</common:Name>
+          <common:Description xml:lang="fr">Nechako [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Nechako [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05005980">
+          <common:Name xml:lang="fr">Nord-est</common:Name>
+          <common:Name xml:lang="en">Northeast</common:Name>
+          <common:Description xml:lang="fr">Nord-est [Région économique], Colombie-Britannique</common:Description>
+          <common:Description xml:lang="en">Northeast [Economic region], British Columbia</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05006010">
+          <common:Name xml:lang="fr">Yukon</common:Name>
+          <common:Name xml:lang="en">Yukon</common:Name>
+          <common:Description xml:lang="fr">Yukon [Région économique], Yukon</common:Description>
+          <common:Description xml:lang="en">Yukon [Economic region], Yukon</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05006110">
+          <common:Name xml:lang="fr">Territoires du Nord-Ouest</common:Name>
+          <common:Name xml:lang="en">Northwest Territories</common:Name>
+          <common:Description xml:lang="fr">Territoires du Nord-Ouest [Région économique], Territoires du Nord-Ouest</common:Description>
+          <common:Description xml:lang="en">Northwest Territories [Economic region], Northwest Territories</common:Description>
+        </structure:Code>
+        <structure:Code id="2021S05006210">
+          <common:Name xml:lang="fr">Nunavut</common:Name>
+          <common:Name xml:lang="en">Nunavut</common:Name>
+          <common:Description xml:lang="fr">Nunavut [Région économique], Nunavut</common:Description>
+          <common:Description xml:lang="en">Nunavut [Economic region], Nunavut</common:Description>
+        </structure:Code>
+      </structure:Codelist>
+    </structure:Codelists>
+  </message:Structures>
+</message:Structure>

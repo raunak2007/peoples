@@ -1,0 +1,15 @@
+32:PUMA        Character   5
+576:            1730       .Telugu
+579:            1765       .Tamil
+1642:PUMA        Character   5
+2632:            690      .Sri Lankan
+2869:            690      .Sri Lankan
+4083:LANP        Character   4
+4142:            1730       .Telugu
+4145:            1765       .Tamil
+4291:            210      .India
+5195:POBP        Character   3
+5308:            210      .India
+5328:            238      .Sri Lanka
+5576:            55     .Sri Lankan alone
+5617:            4021       .Sri Lankan alone

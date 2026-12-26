@@ -1,0 +1,77 @@
+88 88 missing []
+split-half {'AJK': (1, None), 'Potohar': (5, np.float64(0.53)), 'Gujrat-Sialkot-Gujranwala': (6, np.float64(0.73)), 'Lahore': (4, np.float64(0.39)), 'Faisalabad-Sargodha': (7, np.float64(0.42)), 'South Punjab': (13, np.float64(0.59)), 'Karachi/Sindh': (21, np.float64(0.86)), 'KP': (31, np.float64(0.79))}
+56
+AJK                          Pashto -0.06/-0.29 Punjabi -0.11/-0.07
+Potohar                      Pashto -0.04/-0.18 Punjabi 0.19/0.07
+Gujrat-Sialkot-Gujranwala    Pashto -0.14/-0.26 Punjabi -0.00/0.18
+Lahore                       Pashto -0.21/-0.19 Punjabi -0.05/0.02
+Faisalabad-Sargodha          Pashto -0.14/-0.25 Punjabi -0.06/-0.03
+South Punjab                 Pashto -0.15/-0.22 Punjabi 0.25/0.04
+Karachi/Sindh                Pashto -0.31/-0.13 Punjabi -0.35/-0.41
+KP                           Pashto 0.44/0.47 Punjabi 0.23/0.17
+county ['AJK', 'Potohar', 'Gujrat-Sialkot-Gujranwala', 'Lahore', 'Faisalabad-Sargodha', 'South Punjab', 'Karachi/Sindh', 'KP']
+Cook County        Illinois   0.64 0.86 0.78 0.91 1.17 0.95 1.28 0.92 | Sargodha 1.9, Khushab 1.8, Matiari 1.7, Swat 1.7, Khairpur 1.7, Thatta 1.6
+Harris County      Texas      0.67 0.78 0.69 0.77 0.81 0.81 1.75 0.92 | Badin 2.7, Umerkot 2.3, Hyderabad 2.2, Tando Muhammad Khan 2.0, Dadu 2.0, Qambar Shahdadkot 1.9
+Fort Bend County   Texas      0.66 1.04 0.56 0.83 0.71 0.94 2.51 0.69 | Hyderabad 5.5, Karachi 5.0, Badin 4.3, Umerkot 3.8, Dadu 3.4, Tando Allahyar 3.1
+Kings County       NewYork    4.31 1.30 3.17 1.20 1.16 1.09 0.77 0.80 | Gujrat 6.0, Mandi Bahauddin 4.9, Azad Kashmir 4.3, Jhelum 3.8, Narowal 2.9, Sialkot 2.6
+Queens County      NewYork    1.02 0.80 1.23 0.85 0.86 0.99 1.01 1.05 | Rajanpur 2.0, Mandi Bahauddin 1.9, Jacobabad 1.5, Chitral 1.4, Dadu 1.4, Kurram 1.3
+Nassau County      NewYork    1.75 1.17 2.15 1.36 0.92 1.16 0.91 0.81 | Gujrat 3.7, Narowal 3.3, Mandi Bahauddin 2.4, Jhelum 2.1, Khanewal 1.8, Okara 1.8
+Fairfax County     Virginia   1.23 1.39 1.05 0.83 0.90 0.78 0.78 1.28 | South Waziristan 3.1, Matiari 3.1, Buner 2.2, Karak 2.1, Haripur 2.0, Mandi Bahauddin 1.9
+Los Angeles County California 0.60 0.57 0.67 0.83 0.86 1.00 1.05 1.24 | Bajaur 1.9, Kohistan 1.7, Matiari 1.7, Chitral 1.7, Bannu 1.6, South Waziristan 1.6
+Middlesex County   NewJersey  3.61 1.41 2.05 1.42 1.44 1.02 0.95 0.71 | Gujrat 3.8, Azad Kashmir 3.6, Khushab 2.9, Mandi Bahauddin 2.7, Hafizabad 2.7, Dadu 2.5
+DuPage County      Illinois   2.43 1.20 0.77 1.09 0.94 1.01 1.40 0.79 | Karachi 3.4, Tando Muhammad Khan 2.8, Azad Kashmir 2.4, Hyderabad 2.4, Sukkur 2.1, Khairpur 1.8
+Collin County      Texas      0.78 1.23 0.91 1.16 0.87 1.12 1.56 0.71 | Karachi 3.0, Umerkot 2.8, Hyderabad 2.4, Mirpurkhas 2.3, Thatta 2.1, Badin 2.0
+Suffolk County     NewYork    1.24 1.04 1.51 1.28 0.86 0.85 0.67 1.29 | Karak 7.7, Mandi Bahauddin 3.3, Lower Dir 2.8, Malakand 2.7, Gujrat 2.6, Swat 2.6
+Loudoun County     Virginia   1.15 1.11 0.87 0.88 0.80 1.00 0.98 1.09 | Kohistan 2.0, Kohat 2.0, South Waziristan 1.9, Muzaffargarh 1.6, North Waziristan 1.6, Rawalpindi 1.5
+Dallas County      Texas      0.54 0.82 0.85 0.94 1.05 1.01 1.02 1.07 | Tank 1.9, Bajaur 1.8, Muzaffargarh 1.7, Sargodha 1.4, Upper Dir 1.3, Layyah 1.3
+Orange County      California 0.44 0.75 0.80 1.02 0.98 0.99 1.25 0.97 | Sanghar 2.3, Mirpurkhas 2.2, Matiari 2.1, Nawabshah 1.8, Muzaffargarh 1.5, Toba Tek Singh 1.5
+San Joaquin County California 0.55 2.11 0.61 0.81 0.87 0.91 0.74 1.35 | Attock 27.6, Swabi 6.2, Haripur 5.7, Mirpurkhas 3.7, Mansehra 3.3, Nowshera 2.7
+Prince William Cou Virginia   1.59 1.74 1.39 1.31 0.96 0.88 0.63 1.19 | Mandi Bahauddin 4.1, Buner 3.7, Abbottabad 3.1, Kohat 2.5, Okara 2.0, Mansehra 2.0
+Alameda County     California 0.69 0.96 0.56 0.78 0.73 0.74 1.01 1.42 | Kurram 13.6, Tharparkar 2.7, Malakand 2.5, Mohmand 2.1, Haripur 2.0, Swabi 2.0
+Montgomery County  Maryland   3.26 1.68 1.00 1.02 1.00 0.89 0.84 1.04 | Shangla 4.8, Nawabshah 3.6, Azad Kashmir 3.3, Jhelum 2.9, Chakwal 2.3, Nowshera 1.8
+Baltimore County   Maryland   2.83 1.52 2.08 1.38 1.32 0.89 0.77 0.89 | Mandi Bahauddin 5.1, Kohistan 3.9, Khushab 3.9, Gujrat 3.2, Azad Kashmir 2.8, Hafizabad 2.2
+Contra Costa Count California 0.66 1.08 0.71 0.81 0.92 0.95 0.91 1.22 | Kurram 5.5, Swabi 3.2, Khanewal 2.6, Attock 2.5, Rahim Yar Khan 1.9, Swat 1.7
+Santa Clara County California 0.56 0.93 0.65 1.03 0.82 1.00 1.16 1.06 | Tharparkar 2.1, Muzaffargarh 1.8, Nawabshah 1.6, Dadu 1.5, North Waziristan 1.5, Tando Muhammad Khan 1.5
+Denton County      Texas      0.90 0.95 0.82 1.28 0.92 1.02 1.45 0.80 | Hyderabad 3.7, Karachi 3.7, Badin 3.6, Tando Allahyar 2.4, Sukkur 2.0, Thatta 1.8
+Sacramento County  California 0.63 0.92 0.65 1.03 1.03 1.55 0.65 1.23 | Pakpattan 4.7, Bahawalnagar 3.1, Rahim Yar Khan 2.9, Chitral 2.9, Toba Tek Singh 2.8, Sahiwal 2.5
+Wayne County       Michigan   0.65 0.90 1.21 1.04 1.22 1.34 0.90 0.90 | Hafizabad 6.5, Sargodha 3.8, Dera Ghazi Khan 2.4, Okara 1.6, Vihari 1.6, Pakpattan 1.6
+Tarrant County     Texas      0.94 0.95 0.86 0.95 0.99 0.95 1.02 1.06 | Tando Allahyar 5.9, South Waziristan 2.3, Chitral 2.1, Muzaffargarh 2.0, Battagram 2.0, Orakzai 1.5
+Riverside County   California 0.67 0.92 1.17 0.99 1.11 1.21 0.88 0.98 | Mandi Bahauddin 2.5, Pakpattan 2.3, Muzaffargarh 2.0, Narowal 1.7, Khyber 1.6, Vihari 1.6
+Hudson County      NewJersey  1.36 0.99 1.17 1.05 1.08 0.98 1.32 0.79 | Kashmore 5.2, Umerkot 4.1, Ghotki 4.1, Tharparkar 2.4, Narowal 2.2, Sahiwal 2.0
+King County        Washington 0.66 0.98 0.70 0.88 0.80 0.90 0.90 1.31 | Kurram 3.4, Chitral 1.6, Mohmand 1.6, Orakzai 1.5, Mansehra 1.5, Peshawar 1.5
+Travis County      Texas      1.17 0.86 0.58 0.91 0.85 0.96 1.06 1.16 | Khyber 2.3, Bhakkar 2.2, Qambar Shahdadkot 2.0, Muzaffargarh 1.7, North Waziristan 1.7, Battagram 1.7
+Broward County     Florida    0.85 0.87 0.85 1.09 1.16 1.16 0.91 1.02 | Sargodha 1.9, Muzaffargarh 1.6, Mansehra 1.5, Rahim Yar Khan 1.4, Hangu 1.4, Khanewal 1.3
+Oakland County     Michigan   0.58 1.14 0.89 1.04 1.13 1.04 1.28 0.82 | Kashmore 2.4, Tharparkar 2.1, Tando Allahyar 1.9, Mirpurkhas 1.8, Dera Ghazi Khan 1.6, Hyderabad 1.6
+Philadelphia Count Pennsylvan 0.92 0.76 0.75 0.83 0.93 0.79 0.71 1.61 | Kurram 19.4, Swat 19.1, Upper Dir 2.9, Shangla 2.7, Lower Dir 2.7, Mardan 2.6
+New York County    NewYork    0.75 0.60 0.88 0.86 0.84 1.01 0.99 1.20 | Kohistan 1.8, South Waziristan 1.7, Tank 1.6, Bannu 1.6, Rajanpur 1.5, Chitral 1.5
+Bergen County      NewJersey  1.39 1.19 1.43 1.12 1.00 0.93 1.00 0.91 | Shikarpur 3.1, Mansehra 2.8, Narowal 2.0, Rawalpindi 1.9, Jacobabad 1.8, Gujranwala 1.7
+Gwinnett County    Georgia    0.82 0.93 0.81 1.12 0.91 1.12 1.11 0.95 | Bahawalnagar 3.0, Karachi 2.4, Khanewal 2.4, Kurram 2.3, Hyderabad 2.2, Upper Dir 2.0
+Richmond County    NewYork    4.12 1.69 3.05 1.23 1.21 1.17 0.65 0.83 | Kurram 33.7, Gujrat 7.5, Mandi Bahauddin 5.8, Jhelum 4.8, Narowal 4.8, Azad Kashmir 4.1
+Middlesex County   Massachuse 1.05 1.00 0.71 0.97 0.81 0.81 0.98 1.24 | Swabi 6.0, Swat 5.1, Khairpur 2.0, Kohat 1.9, Karak 1.7, Peshawar 1.6
+Howard County      Maryland   1.52 1.50 1.39 1.35 1.40 0.95 1.28 0.67 | Tando Allahyar 5.7, Khushab 4.6, Tharparkar 4.4, Mandi Bahauddin 3.9, Umerkot 3.0, Chakwal 2.7
+Will County        Illinois   1.28 1.13 1.06 1.00 0.94 0.96 1.24 0.86 | Tando Muhammad Khan 4.9, Hyderabad 2.4, Thatta 2.2, Karachi 2.1, Hafizabad 2.0, Matiari 1.8
+Bronx County       NewYork    0.83 0.96 2.10 0.89 1.29 1.02 0.97 0.85 | Sialkot 6.0, Mianwali 2.2, Narowal 2.1, Karak 2.0, Jhelum 2.0, Kashmore 1.9
+Maricopa County    Arizona    0.58 0.70 0.80 0.94 0.97 1.13 1.01 1.08 | Kurram 1.9, Muzaffargarh 1.8, Tharparkar 1.7, Hangu 1.6, Lakki Marwat 1.5, Pakpattan 1.4
+San Bernardino Cou California 0.57 0.73 0.84 0.98 0.98 1.06 1.02 1.07 | Karak 3.5, Battagram 2.9, Muzaffargarh 2.5, Matiari 2.1, Sanghar 1.8, Shikarpur 1.5
+Williamson County  Texas      2.16 0.93 0.74 1.10 0.99 1.02 1.46 0.79 | Hyderabad 2.8, Karachi 2.4, Azad Kashmir 2.2, Thatta 2.0, Lakki Marwat 2.0, Vihari 1.9
+Hartford County    Connecticu 1.05 1.05 1.31 1.01 0.84 1.18 0.86 1.01 | Kurram 11.2, Bahawalpur 3.1, Swat 2.5, Swabi 2.5, Haripur 2.4, Gujrat 2.3
+Guilford County    NorthCarol 1.08 1.85 0.94 0.71 0.90 0.92 0.85 1.13 | Haripur 24.0, Attock 9.7, Bahawalnagar 4.7, Swabi 4.0, Mansehra 2.8, Nowshera 2.4
+San Diego County   California 0.66 0.69 0.71 0.79 0.85 0.88 0.84 1.46 | Chitral 3.8, Kurram 2.9, Khyber 2.3, Upper Dir 2.2, South Waziristan 2.1, Lower Dir 2.0
+Clark County       Nevada     0.65 0.68 0.86 0.92 0.99 1.20 0.84 1.17 | Bahawalnagar 4.3, Lakki Marwat 1.9, Upper Dir 1.8, Khyber 1.8, Kohistan 1.8, Battagram 1.6
+Somerset County    NewJersey  2.06 1.35 1.89 1.03 1.47 1.25 0.86 0.76 | Mandi Bahauddin 8.1, Gujrat 3.7, Pakpattan 3.4, Toba Tek Singh 3.1, Lodhran 2.7, Bhakkar 2.1
+Westchester County NewYork    1.61 1.46 2.15 1.09 1.04 0.99 0.84 0.88 | Mandi Bahauddin 6.0, Jhelum 3.1, Sialkot 2.9, Gujrat 2.9, Sahiwal 1.8, Battagram 1.8
+Franklin County    Ohio       1.66 0.92 1.86 0.92 0.99 0.98 0.79 1.06 | Gujrat 4.8, Hafizabad 2.1, Malakand 1.8, Nowshera 1.8, Mandi Bahauddin 1.7, Azad Kashmir 1.7
+Albany County      NewYork    0.66 0.98 1.10 1.13 1.51 0.88 0.72 1.18 | Chitral 8.2, Khyber 5.9, Mohmand 3.5, Jhang 3.3, Nowshera 2.8, Swat 2.5
+Morris County      NewJersey  0.81 1.11 1.16 1.02 1.88 0.89 0.84 0.98 | Mianwali 11.3, Bhakkar 9.7, Haripur 9.5, Malakand 6.1, Bahawalnagar 4.6, Buner 4.3
+Prince George's Co Maryland   0.58 0.85 1.65 1.15 1.11 1.21 0.79 0.99 | Rajanpur 3.3, Hafizabad 2.6, Sargodha 2.5, Lakki Marwat 2.3, Mandi Bahauddin 2.3, Bannu 2.3
+Monmouth County    NewJersey  3.78 1.46 1.44 1.03 1.06 1.09 1.03 0.78 | Chakwal 3.8, Azad Kashmir 3.8, Tando Muhammad Khan 2.9, Gujrat 2.5, Matiari 2.4, Sialkot 1.9
+Lake County        Illinois   2.56 1.28 0.66 0.91 0.94 0.92 1.25 0.92 | Azad Kashmir 2.6, Attock 2.1, Kashmore 2.1, Qambar Shahdadkot 1.9, Jamshoro 1.9, Hyderabad 1.5
+Yolo County        California 0.96 1.10 0.73 1.35 1.94 1.75 0.73 0.85 | Rahim Yar Khan 11.2, Toba Tek Singh 11.0, Faisalabad 5.6, Chitral 2.9, Lower Dir 2.5, Okara 2.3
+Delaware County    Pennsylvan 6.46 0.91 1.09 0.82 0.94 0.80 1.03 1.06 | Swat 9.9, Azad Kashmir 6.5, Kurram 4.1, Lower Dir 2.8, Shangla 1.7, Narowal 1.7
+Camden County      NewJersey  2.56 0.93 1.09 0.94 0.97 1.01 0.66 1.29 | Swat 15.5, Shangla 8.4, Lodhran 5.1, Azad Kashmir 2.6, Gujrat 2.5, Buner 2.5
+Arlington County   Virginia   3.33 1.24 0.77 0.75 0.77 0.60 0.68 1.72 | Buner 17.8, Khyber 4.7, Chitral 4.0, Kohat 3.5, Azad Kashmir 3.3, Ghotki 3.2
+Burlington County  NewJersey  2.60 1.04 1.10 0.95 1.23 1.11 0.79 1.02 | Swat 7.3, Azad Kashmir 2.6, Toba Tek Singh 2.5, Gujrat 2.5, Qambar Shahdadkot 2.4, Rahim Yar Khan 2.0
+Bexar County       Texas      0.87 0.58 0.64 0.80 0.78 0.92 0.80 1.56 | South Waziristan 4.6, North Waziristan 4.3, Kurram 3.9, Hangu 3.2, Chitral 2.5, Bannu 2.4
+Anne Arundel Count Maryland   3.83 1.52 2.94 1.37 1.50 0.97 0.69 0.83 | Mandi Bahauddin 5.9, Hafizabad 5.6, Narowal 4.4, Azad Kashmir 3.8, Sheikhpura 2.7, Toba Tek Singh 2.6
+Jefferson Parish   Louisiana  0.75 0.70 1.04 1.07 1.66 2.04 0.79 0.82 | Lodhran 10.6, Sahiwal 4.8, Sargodha 4.0, Vihari 3.8, Khushab 2.9, Multan 2.5
+Mercer County      NewJersey  0.64 1.84 1.10 0.90 0.95 0.95 0.81 1.10 | Shangla 7.3, South Waziristan 5.9, Attock 3.7, Rahim Yar Khan 3.4, Swat 2.6, Mandi Bahauddin 2.2

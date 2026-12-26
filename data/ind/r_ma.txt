@@ -1,0 +1,27 @@
+## ma hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Boston City--Allston, Brighton & Fenway                                                  hh 161    3030 13±6 3±2 5±3 10±4 2±2 2±2 5±4 4±3 54±11 1±1
+Boston City--Back Bay, Beacon Hill, Charlestown, East Boston, Central & South End        hh  63    1368 15±7 8±7 11±7 16±9 3±3 0±0 0±0 4±5 40±11 4±4
+Boston City--Mattapan & Roxbury                                                          hh  45    1582 16±14 0±0 9±8 8±8 3±5 3±4 2±3 4±5 53±17 1±2
+Hampshire County (South)--Northampton                                                    hh  62     852 12±11 15±15 7±6 8±6 2±3 0±0 9±7 15±10 32±12 0±0
+Middlesex County (East)--Cambridge                                                       hh 133    3012 11±7 2±2 7±5 12±5 1±1 1±1 8±4 5±3 49±11 4±4
+Middlesex County (East)--Malden & Medford                                                hh  56    2711 14±8 8±8 11±9 11±8 0±1 9±12 6±5 11±11 29±12 0±0
+Middlesex County (East)--Somerville & Everett                                            hh  64    2139 21±10 15±12 6±7 3±3 4±3 0±0 19±15 3±2 30±13 0±0
+Middlesex County (Northeast)--Billerica, Tewksbury & Dracut                              hh  52    2116 34±15 10±12 8±6 7±5 4±5 3±4 17±13 2±4 13±8 0±0
+Middlesex County (Northwest)--Outside Lowell                                             hh  85    5146 13±6 1±2 21±8 14±8 2±2 6±4 5±4 2±3 35±10 0±0
+Middlesex County (Southwest)                                                             hh  84    5797 8±6 1±1 23±10 16±10 6±4 0±0 19±13 3±2 23±9 1±2
+Middlesex County (West Central)                                                          hh  88    4373 8±5 12±12 12±8 15±6 3±3 2±2 7±5 5±5 33±11 3±5
+Middlesex County--Framingham & Marlborough                                               hh  45    2234 23±19 1±1 7±8 8±8 4±4 7±7 1±1 6±5 39±17 5±7
+Middlesex County--Lexington, Burlington & Wilmington                                     hh 137    6769 19±9 2±1 10±5 12±6 15±7 6±4 5±3 6±4 25±8 0±1
+Middlesex County--Newton & Waltham                                                       hh 101    3291 9±6 3±3 3±3 10±6 4±3 0±0 9±6 5±4 55±13 2±2
+Middlesex County--Watertown, Arlington & Belmont                                         hh  58    2950 11±9 23±19 3±3 8±7 3±2 8±8 8±7 2±2 33±13 2±2
+Norfolk County (Northwest)--Needham, Wellesley & Westwood                                hh  74    2155 15±11 0±0 11±8 10±8 4±4 1±2 5±5 2±3 52±12 1±1
+Norfolk County (Southwest)--Franklin, Walpole & Foxborough                               hh  58    1910 11±9 0±1 28±12 14±10 4±5 3±4 6±5 2±3 31±10 0±0
+Worcester County (East Central)--Outside Worcester City                                  hh 178    9933 8±5 2±2 25±7 13±5 4±2 9±6 2±2 8±6 28±7 1±1
+~Boston City                                                                             hh 323    7283 14±5 3±2 8±3 10±3 2±1 2±2 3±2 4±2 52±7 1±1
+~Bristol                                                                                 hh  59    2853 29±12 5±5 9±7 14±8 2±3 1±1 5±7 3±3 31±12 1±1
+~Essex                                                                                   hh  73    4279 10±5 12±8 9±5 16±11 1±2 1±2 1±1 9±5 25±10 14±12
+~Hampshire                                                                               hh  62     852 12±11 15±15 7±6 8±6 2±3 0±0 9±7 15±10 32±12 0±0
+~Middlesex                                                                               hh 975   44724 14±3 6±2 11±2 11±2 5±1 4±1 9±2 5±1 34±4 2±1
+~Norfolk                                                                                 hh 281   11510 7±3 2±1 25±6 13±4 3±2 3±2 5±2 7±3 34±7 0±0
+~Worcester                                                                               hh 235   12480 17±5 2±2 22±5 11±4 4±2 7±5 3±2 7±5 26±6 1±1
+~~STATE                                                                                  hh2161   88653 14±2 5±1 14±2 12±1 4±1 4±1 7±1 5±1 34±3 2±1

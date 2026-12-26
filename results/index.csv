@@ -1,0 +1,189 @@
+file,made_utc,title,columns,rows
+000-fujianese-in-the-us-before-and-after-the-surname-estimate.csv,2026-12-23 23:18,Fujianese in the US before and after the surname estimate,Fujianese in the US / Estimate,5
+001-foochow-share-by-place-before-and-after.csv,2026-12-23 23:18,Foochow share by place before and after,Place / Foochow before / Foochow now,4
+003-chinese-origin-by-enclave-county.csv,2026-12-23 23:25,Chinese origin by enclave county,Enclave / County / Guangdong/HK / Fujian / Other or unknown,13
+004-zheng-to-zhang-ratio-by-new-york-zip.csv,2026-12-23 23:25,Zheng to Zhang ratio by New York ZIP,Neighborhood (ZIP) / Zheng per Zhang,7
+005-chinese-origin-in-california-and-texas-from-licence-surnames.csv,2026-12-23 23:29,Chinese origin in California and Texas from licence surnames,Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,8
+006-chinese-origin-by-place-first-pass.csv,2026-12-23 23:56,"Chinese origin by place, first pass",Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,7
+007-fujian-share-from-homeowners-and-from-the-health-registry.csv,2026-12-23 23:56,Fujian share from homeowners and from the health registry,"Check / Fujian share, homeowners / Fujian share, health registry",2
+008-boston-and-chicago-cantonese-and-fujianese-shares.csv,2026-12-24 01:31,Boston and Chicago Cantonese and Fujianese shares,County / Cantonese / Fujianese (Foochow) / Unspecified,2
+009-fujian-share-of-non-cantonese-homeowners.csv,2026-12-24 01:36,Fujian share of non-Cantonese homeowners,Place / Fujian share / Zheng per 100 Zhang / Homes,8
+010-homeowner-surname-counts.csv,2026-12-24 01:36,Homeowner surname counts,Place / Zheng / Zhang / Lin / Chen / Wang / Liu / Huang / Li,4
+011-san-diego-and-pittsburgh-fujian-share.csv,2026-12-24 01:39,San Diego and Pittsburgh Fujian share,Place / Source / Names / Fujian share / Zheng per 100 Zhang,3
+012-taiwanese-surname-check.csv,2026-12-24 01:39,Taiwanese surname check,Place / Lins who are probably Taiwanese / Fujian share before / After,6
+013-san-diego-and-pittsburgh-chinese-origin.csv,2026-12-24 01:40,San Diego and Pittsburgh Chinese origin,Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,3
+014-san-diego-chinese-immigrants-by-birthplace.csv,2026-12-24 01:43,San Diego Chinese immigrants by birthplace,Area / Immigrants / Mainland / Hong Kong / Taiwan,6
+015-san-diego-cantonese-or-mandarin.csv,2026-12-24 01:43,San Diego Cantonese or Mandarin,Survey area / Cantonese / Mandarin,2
+016-carmel-valley-chinese-origin.csv,2026-12-24 01:43,Carmel Valley Chinese origin, / Shanghai area / North / Inland / Fujian,1
+017-national-cantonese-share-old-and-new-survey-years.csv,2026-12-24 01:46,"National Cantonese share, old and new survey years", / In the PR (2009–13) / New (2020–24),2
+018-largest-cantonese-share-drops-by-county.csv,2026-12-24 01:46,Largest Cantonese share drops by county,County / Old / New,8
+019-counties-with-little-cantonese-share-change.csv,2026-12-24 01:46,Counties with little Cantonese share change,County / Old / New,6
+020-chinese-origin-by-place-updated-cantonese-shares.csv,2026-12-24 01:51,"Chinese origin by place, updated Cantonese shares",Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,35
+021-chinese-origin-by-place-42-places.csv,2026-12-24 01:54,"Chinese origin by place, 42 places",Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,42
+022-syosset-and-nassau-county-chinese-origin.csv,2026-12-24 01:56,Syosset and Nassau County Chinese origin,Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,2
+023-syosset-and-nassau-county-birthplace.csv,2026-12-24 01:56,Syosset and Nassau County birthplace,Place / Chinese-born immigrants / Mainland / Hong Kong / Taiwan,3
+024-oakland-and-rest-of-alameda-county-birthplace.csv,2026-12-24 01:58,Oakland and rest of Alameda County birthplace,Area / Cantonese / Born in mainland / Hong Kong / Taiwan,6
+025-oakland-and-rest-of-alameda-county-chinese-origin.csv,2026-12-24 01:58,Oakland and rest of Alameda County Chinese origin,Area / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,4
+026-alameda-county-cantonese-share-by-area.csv,2026-12-24 02:03,Alameda County Cantonese share by area,Area / Before / Now,4
+027-la-county-cantonese-share-and-birthplace.csv,2026-12-24 02:04,LA County Cantonese share and birthplace,Area / Chinese speakers / Cantonese / Mainland-born / Hong Kong / Taiwan,11
+028-la-county-chinese-origin.csv,2026-12-24 02:04,LA County Chinese origin,Area / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,6
+029-la-county-cantonese-share-on-the-map.csv,2026-12-24 03:10,LA County Cantonese share on the map,Area / Cantonese share (survey) / Average on a test map,4
+030-san-mateo-county-chinese-origin.csv,2026-12-24 03:10,San Mateo County Chinese origin,Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,3
+031-santa-clara-county-chinese-origin.csv,2026-12-24 03:10,Santa Clara County Chinese origin,Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,6
+032-san-mateo-and-santa-clara-cantonese-share-on-the-map.csv,2026-12-24 03:18,San Mateo and Santa Clara Cantonese share on the map,Area / Cantonese share (survey) / Estimated average on the map,8
+033-orange-county-ca-cantonese-share-and-birthplace.csv,2026-12-24 03:23,Orange County CA Cantonese share and birthplace,Area / Chinese speakers / Cantonese / Mainland-born / Hong Kong / Taiwan,8
+034-orange-county-ca-chinese-origin.csv,2026-12-24 03:23,Orange County CA Chinese origin,Area / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,4
+035-little-saigon-cantonese-share.csv,2026-12-24 03:25,Little Saigon Cantonese share,Area / Chinese speakers / Cantonese share / Before,2
+036-places-without-a-full-breakdown-first-list.csv,2026-12-24 03:26,"Places without a full breakdown, first list",Place / Chinese speakers / Cantonese,19
+037-queens-chinese-origin.csv,2026-12-24 03:28,Queens Chinese origin,"Neighborhood / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Fujian, names only",10
+038-brooklyn-chinese-origin.csv,2026-12-24 03:28,Brooklyn Chinese origin,"Neighborhood / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Fujian, names only",8
+039-queens-and-brooklyn-cantonese-and-fujianese-shares.csv,2026-12-24 03:36,Queens and Brooklyn Cantonese and Fujianese shares,"Area / Chinese speakers / Cantonese, raw survey / Cantonese, corrected / Fujianese",13
+040-manhattan-and-philadelphia-checked-for-a-correction.csv,2026-12-24 03:46,Manhattan and Philadelphia checked for a correction, / Name a variety / Survey Cantonese / Corrected / On the map now,2
+041-manhattan-cantonese-and-fujianese-shares.csv,2026-12-24 03:49,Manhattan Cantonese and Fujianese shares,"Area / Chinese speakers / Cantonese, raw survey / Cantonese, corrected / Fujianese",3
+042-boston-suburbs-chinese-origin.csv,2026-12-24 04:05,Boston suburbs Chinese origin,Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,16
+043-manhattan-chinese-origin.csv,2026-12-24 04:05,Manhattan Chinese origin,Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,7
+044-norfolk-and-middlesex-ma-shares.csv,2026-12-24 04:22,Norfolk and Middlesex MA shares,Area / Before: Cantonese / Fujianese / Now: Cantonese / Fujianese,5
+045-places-without-a-full-breakdown-second-list.csv,2026-12-24 04:24,"Places without a full breakdown, second list",Place / Chinese speakers / Cantonese,22
+046-seattle-area-chinese-origin.csv,2026-12-24 04:27,Seattle area Chinese origin,Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,11
+047-san-francisco-chinese-origin.csv,2026-12-24 04:27,San Francisco Chinese origin,Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,8
+048-king-county-cantonese-share.csv,2026-12-24 04:36,King County Cantonese share,Area / Chinese speakers / Cantonese before / Cantonese now,4
+049-chinese-origin-by-area-batch-1.csv,2026-12-24 04:38,"Chinese origin by area, batch 1",Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,11
+050-sacramento-cantonese-share-by-area.csv,2026-12-24 04:38,Sacramento Cantonese share by area,Area / Chinese speakers / Cantonese,8
+051-honolulu-and-las-vegas-shares.csv,2026-12-24 04:42,Honolulu and Las Vegas shares,Area / Chinese speakers / Before: Cantonese / Fujianese / Now: Cantonese / Fujianese,4
+052-chinese-origin-by-area-batch-2.csv,2026-12-24 04:48,"Chinese origin by area, batch 2",Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,17
+053-fort-bend-san-bernardino-and-phoenix-shares.csv,2026-12-24 04:51,"Fort Bend, San Bernardino and Phoenix shares",Area / Chinese speakers / Before: Cantonese / Fujianese / Now: Cantonese / Fujianese,5
+054-chinese-origin-by-area-batch-3.csv,2026-12-24 04:54,"Chinese origin by area, batch 3",Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,18
+055-riverside-and-snohomish-shares.csv,2026-12-24 04:58,Riverside and Snohomish shares,Area / Chinese speakers / Before: Cantonese / Fujianese / Now: Cantonese / Fujianese,3
+056-chinese-origin-by-area-batch-4.csv,2026-12-24 05:02,"Chinese origin by area, batch 4",Area / Chinese speakers / Guangdong/HK / Fujian / Shanghai area / North / Inland/other / Names,22
+057-fujianese-share-candidates-by-county.csv,2026-12-24 05:02,Fujianese share candidates by county,County / Fujianese / Range,6
+058-fujianese-share-added-by-county.csv,2026-12-24 05:08,Fujianese share added by county,County / Fujianese / Range,5
+059-split-county-shares.csv,2026-12-24 05:08,Split county shares,Area / Before: Cantonese / Fujianese / Now: Cantonese / Fujianese,5
+063-canada-chinese-languages-2021.csv,2026-12-24 05:21,Canada Chinese languages 2021,"Place / Chinese speakers / Cantonese / Mandarin / Hokkien, Teochew, Taiwanese / Shanghainese / Hakka",18
+064-japan-chinese-residents-by-home-province-2011.csv,2026-12-24 05:21,Japan Chinese residents by home province 2011,Prefecture / Chinese residents / Guangdong/HK / Fujian / Shanghai area / Northeast (Dongbei) / Other north / Inland,8
+065-new-zealand-cantonese-share-2023.csv,2026-12-24 05:21,New Zealand Cantonese share 2023,Place / Cantonese share of Cantonese + Mandarin,6
+066-canada-chinese-origin.csv,2026-12-24 05:38,Canada Chinese origin,Place / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,24
+067-punjabi-origin-by-place.csv,2026-12-24 07:08,Punjabi origin by place,Place / Malwa / Doaba / Majha,35
+068-punjabi-origin-from-donor-clan-surnames.csv,2026-12-24 07:08,Punjabi origin from donor clan surnames,City / Malwa / Doaba / Majha / Donors,6
+069-punjabi-origin-by-neighborhood.csv,2026-12-24 07:17,Punjabi origin by neighborhood,Neighborhood / Malwa / Doaba / Majha / Names,26
+071-pakistani-origin-by-place.csv,2026-12-24 07:25,Pakistani origin by place,"Place / Azad Kashmir (Mirpur etc.) / Potohar / Gujrat, Sialkot, Gujranwala / Lahore area / Other Punjab / Karachi/Sindh / KP",15
+072-gujarati-origin-by-place.csv,2026-12-24 07:25,Gujarati origin by place,"Place / Charotar/central (Anand, Vadodara) / Ahmedabad + north / South (Surat, Bharuch) / Saurashtra / Kutch",13
+073-telugu-origin-by-place.csv,2026-12-24 07:25,Telugu origin by place,"Place / Telangana (incl. Hyderabad) / Krishna, Guntur, Nellore / Godavari/north coast / Rayalaseema",10
+074-san-diego-and-pittsburgh-telugu-origin.csv,2026-12-24 17:16,San Diego and Pittsburgh Telugu origin,"Place / Telangana (incl. Hyderabad) / Krishna, Guntur, Nellore / Godavari/north coast / Rayalaseema",3
+075-telangana-caste-survey-shares-of-us-migrants.csv,2026-12-24 17:16,Telangana caste survey shares of US migrants,Group / % of Telangana / % of its US migrants,5
+077-reddy-index-by-metro.csv,2026-12-24 17:58,Reddy index by metro,Metro / Index,16
+078-reddy-index-by-county.csv,2026-12-24 17:58,Reddy index by county,County / Index,18
+079-modelled-telugu-community-shares.csv,2026-12-24 21:38,Modelled Telugu community shares,"Place / Reddy (likely range) / Other forward castes* / Backward Classes, Dalits, Tribes",26
+080-west-bengal-district-ties-to-the-gulf-and-the-west.csv,2026-12-24 21:41,West Bengal district ties to the Gulf and the West,District / Gulf / Saudi Arabia / UAE / US/UK/Canada/Australia,9
+082-bangladeshi-origin-by-place.csv,2026-12-24 21:46,Bangladeshi origin by place,Place / Sylhet / Noakhali/Feni / Comilla area / South of Dhaka* / Elsewhere,21
+083-malayali-origin-by-place.csv,2026-12-24 21:46,Malayali origin by place,Place / Malabar (north) / Palakkad/Thrissur / Ernakulam/Kottayam/Idukki / Pathanamthitta/Alappuzha / Kollam/Trivandrum,13
+084-west-bengali-origin-in-the-us.csv,2026-12-24 21:46,West Bengali origin in the US,Place / Kolkata + suburbs / Southwest / Nadia/Murshidabad / Darjeeling / Rest of north,9
+085-san-diego-west-bengali-origin.csv,2026-12-24 21:49,San Diego West Bengali origin,Place / Kolkata + suburbs / Southwest / Nadia/Murshidabad / Darjeeling / Rest of north,4
+086-san-diego-bangladeshi-origin.csv,2026-12-24 21:49,San Diego Bangladeshi origin,Place / Sylhet / Noakhali/Feni / Comilla area / South of Dhaka / Dhaka city area / Chittagong / Rest (north/west),4
+087-san-diego-malayali-origin.csv,2026-12-24 21:49,San Diego Malayali origin,Place / Malabar (north) / Palakkad/Thrissur / Ernakulam/Kottayam/Idukki / Pathanamthitta/Alappuzha / Kollam/Trivandrum,4
+088-arambagh-and-memari-districts.csv,2026-12-24 21:51,Arambagh and Memari districts,Town / District / Category in my table,2
+089-west-bengali-origin-with-howrah-and-hooghly-split.csv,2026-12-24 21:52,West Bengali origin with Howrah and Hooghly split,Place / Howrah + Hooghly / Kolkata city / 24 Parganas (N + S) / Kolkata + 24 Parganas,13
+090-sri-lankan-and-indian-tamil-shares.csv,2026-12-24 21:55,Sri Lankan and Indian Tamil shares,Place / Sri Lankan Tamil % / Indian Tamil %,27
+091-indian-tamil-origin-by-region.csv,2026-12-24 21:55,Indian Tamil origin by region,"Place / Chennai area / West (Coimbatore, Salem) / South (Madurai, Tirunelveli) / Central (Trichy, Thanjavur) / North (Vellore, Puducherry)",7
+092-england-tamil-speakers-by-birthplace.csv,2026-12-24 22:01,England Tamil speakers by birthplace,Area / Born in Sri Lanka / Born in India / Sri Lankan % / My Facebook estimate,9
+093-us-tamil-speakers-by-birthplace.csv,2026-12-24 22:01,US Tamil speakers by birthplace,Area / Sri Lankan % / My Facebook estimate,12
+094-mexican-origin-by-place.csv,2026-12-24 22:17,Mexican origin by place,Place / Largest / Next / Also notable,23
+095-race-and-mexican-origin.csv,2026-12-24 22:24,Race and Mexican origin,"Counties, by share with northern Mexican roots* / White only / Any Native American / ""Some other race"" only",3
+096-filipino-origin-by-place.csv,2026-12-24 22:24,Filipino origin by place,Place / Ilocos/Cagayan / Metro Manila / Central Luzon / Calabarzon/Mimaropa / Visayas / Mindanao / Bicol,15
+097-ilocano-share-by-place.csv,2026-12-24 22:24,Ilocano share by place,Place / Ilocano,6
+098-san-diego-filipino-origin.csv,2026-12-24 22:33,San Diego Filipino origin,Area / Northern Luzon / Central Luzon / Southern Luzon / Visayas / Names used,6
+099-bay-area-filipino-origin.csv,2026-12-24 23:04,Bay Area Filipino origin,Area / Northern Luzon / Central Luzon / Southern Luzon / Visayas / Names used,9
+100-la-county-filipino-origin.csv,2026-12-24 23:04,LA County Filipino origin,Area / Northern Luzon / Central Luzon / Southern Luzon / Visayas / Names used,10
+101-bay-area-indian-languages.csv,2026-12-24 23:14,Bay Area Indian languages,Area / Gujarati / Punjabi / Telugu / Tamil / Marathi / Kannada / Malayalam / Hindi,12
+102-la-and-orange-county-indian-languages.csv,2026-12-24 23:14,LA and Orange County Indian languages,Area / Gujarati / Punjabi / Telugu / Tamil / Malayalam / Hindi,10
+103-peak-area-for-each-indian-language.csv,2026-12-24 23:18,Peak area for each Indian language,Language / Where it peaks,5
+104-new-jersey-indian-languages.csv,2026-12-24 23:18,New Jersey Indian languages,Area / Gujarati / Telugu / Tamil / Malayalam / Punjabi / Hindi,7
+105-dallas-and-houston-indian-languages.csv,2026-12-24 23:18,Dallas and Houston Indian languages,Area / Telugu / Tamil / Malayalam / Gujarati / Hindi,7
+106-san-diego-and-pittsburgh-indian-languages.csv,2026-12-24 23:18,San Diego and Pittsburgh Indian languages,Area / Telugu / Tamil / Gujarati / Kannada / Marathi / Hindi,8
+107-hindi-area-ties-by-region.csv,2026-12-24 23:22,Hindi area ties by region,County / Hindi speakers* / Delhi area / Uttar Pradesh / Bihar/Jharkhand,9
+108-canada-indian-languages.csv,2026-12-24 23:26,Canada Indian languages,Area / Punjabi / Gujarati / Hindi / Tamil* / Malayalam / Telugu,12
+109-england-and-wales-indian-languages.csv,2026-12-24 23:26,England and Wales Indian languages,Area / Punjabi* / Gujarati / Hindi / Tamil / Malayalam / Telugu,9
+110-uk-pakistani-origin.csv,2026-12-24 23:55,UK Pakistani origin,Area / Pakistanis (2021) / Azad Kashmir (Mirpur) / Gujrat–Sialkot–Gujranwala / Potohar* / Lahore / Faisalabad–Sargodha / South Punjab / KP/Pashtun / Sindh/Karachi,11
+111-uk-bangladeshi-origin.csv,2026-12-24 23:55,UK Bangladeshi origin,Area / Bangladeshis (2021) / Sylhet / North/west / Comilla / Noakhali–Feni / South of Dhaka / Chittagong / Dhaka,9
+112-canada-pakistani-origin.csv,2026-12-24 23:55,Canada Pakistani origin,Pakistanis / Gujrat–Sialkot–Gujranwala / Azad Kashmir / Lahore / South Punjab / Potohar / Faisalabad–Sargodha / KP/Pashtun / Sindh/Karachi,4
+113-canada-bangladeshi-origin.csv,2026-12-24 23:55,Canada Bangladeshi origin,Bangladeshis / Sylhet / North/west / Noakhali–Feni / Chittagong / Comilla / South of Dhaka / Dhaka,5
+114-us-bangladeshi-origin.csv,2026-12-25 04:04,US Bangladeshi origin,County / Bangladeshis / Sylhet / Noakhali–Feni / Comilla / Chittagong / Dhaka / South of Dhaka / North/west,14
+115-us-pakistani-origin.csv,2026-12-25 04:04,US Pakistani origin,County / Pakistanis / Kashmir + Gujrat–Sialkot / Lahore + Faisalabad / South Punjab / Potohar* / KP/Pashtun / Sindh/Karachi,14
+116-us-pakistani-home-districts.csv,2026-12-25 04:04,US Pakistani home districts,Area / Unusually strong ties,10
+117-us-vietnamese-origin.csv,2026-12-25 04:12,US Vietnamese origin,County / Vietnam-born / South / Central / North,10
+118-us-ethiopian-origin.csv,2026-12-25 04:12,US Ethiopian origin,County / Ethiopia-born / Amhara / Oromia / Tigray / South / Somali region/East / Speak Amharic / Oromo,7
+119-us-nigerian-languages.csv,2026-12-25 04:12,US Nigerian languages,County / Nigeria-born / Yoruba / Igbo,7
+120-us-salvadoran-origin.csv,2026-12-25 04:12,US Salvadoran origin,County / Salvador-born / East / West / San Salvador area / Chalatenango / Rest of center,5
+121-us-guatemalan-origin.csv,2026-12-25 04:12,US Guatemalan origin,Area / Stands out for,7
+122-us-brazilian-origin.csv,2026-12-25 04:12,US Brazilian origin,Area / Leans toward,7
+123-us-haitian-origin.csv,2026-12-25 04:12,US Haitian origin,County / Haiti-born / North / Artibonite/Centre / South / Port-au-Prince area,6
+124-vietnamese-origin-in-france-and-czechia.csv,2026-12-25 04:15,Vietnamese origin in France and Czechia, / South / Central / Nghệ An area / North / North + Nghệ An area,4
+125-czechia-vietnamese-origin-by-area.csv,2026-12-25 04:15,Czechia Vietnamese origin by area,Area / Vietnamese citizens / South / Central / Nghệ An area / North,9
+126-france-vietnamese-origin-by-area.csv,2026-12-25 04:15,France Vietnamese origin by area,Area / South / Central / Nghệ An area / North,10
+128-rif-share-check-against-dutch-birthplace-data.csv,2026-12-25 04:48,Rif share check against Dutch birthplace data,City / Rif: my estimate / Rif: actual,4
+129-moroccan-origin-in-europe.csv,2026-12-25 04:48,Moroccan origin in Europe,Place / Moroccans / Rif / Tangier/Tetouan / Oujda/east / Fes/Meknes / Khouribga–Beni Mellal / Casablanca/Rabat / Marrakech / Souss/south,14
+130-turkish-origin-in-europe.csv,2026-12-25 04:48,Turkish origin in Europe,Place / Turkish population / Central Anatolia / Black Sea / Afyon/Eskişehir / Kurdish-majority southeast / East mixed / Maraş/Antep/Adana / Aegean/Antalya / Istanbul/Marmara,13
+131-turkish-home-districts.csv,2026-12-25 04:48,Turkish home districts,Community / Stands out for,14
+132-france-algerian-origin.csv,2026-12-25 05:05,France Algerian origin,Place / Algerian-born / Kabylie / Algiers area / Oran/west / Tlemcen / Constantine/northeast / Sétif/M'Sila / Aurès/southeast / Inner centre,14
+133-algerian-origin-outside-france.csv,2026-12-25 05:05,Algerian origin outside France,Place / Kabylie / Algiers area / Oran/west / Constantine/northeast / Other regions,8
+134-algerian-home-towns.csv,2026-12-25 05:05,Algerian home towns,Community / Stands out for,10
+135-kabyle-check-in-canada.csv,2026-12-25 05:05,Kabyle check in Canada,Area / Kabyle speakers per 100 Algerian-born / My Kabylie share,5
+136-england-indian-bengali-speakers-by-religion.csv,2026-12-25 17:35,England Indian Bengali speakers by religion,Religion / Share,6
+137-england-indian-bengali-speakers-by-area.csv,2026-12-25 17:35,England Indian Bengali speakers by area,Area / Indian Bengali speakers / Estimated Hindu share,10
+138-canada-bengali-origin-by-religion.csv,2026-12-25 17:35,Canada Bengali origin by religion,Metro area / Bengali-origin immigrants / Hindu / Muslim,6
+139-punjabi-surnames-by-region.csv,2026-12-25 17:40,Punjabi surnames by region,Region / Surnames that lean that way,3
+140-canada-punjabi-origin-from-clan-surnames.csv,2026-12-25 17:45,Canada Punjabi origin from clan surnames,City / Names / Malwa / Doaba / Majha / Facebook estimate (Malwa / Doaba / Majha),4
+141-canada-punjabi-origin-other-places.csv,2026-12-25 17:45,"Canada Punjabi origin, other places",Place / Names / Malwa / Doaba / Majha,6
+142-punjab-surname-method-test.csv,2026-12-25 17:45,Punjab surname method test,Candidates from / Malwa / Doaba / Majha,3
+143-canada-punjabi-community-surnames.csv,2026-12-25 17:54,Canada Punjabi community surnames,Place / Sortable names / Jat / Chamar-linked / Ramgarhia / Khatri/Arora / Other*,9
+144-us-punjabi-community-surnames.csv,2026-12-25 17:54,US Punjabi community surnames,Place / Sortable names / Jat / Chamar-linked / Ramgarhia / Khatri/Arora / Other*,10
+145-reserved-seat-surname-test.csv,2026-12-25 17:54,Reserved seat surname test,Candidates' surnames / Dalit-reserved seats / Other seats,2
+146-chinese-and-other-groups-living-near-indians.csv,2026-12-25 18:03,Chinese and other groups living near Indians,Group / Average Indian share of their area / Living in areas at least 10% Indian,7
+147-chinese-origin-by-indian-share-of-area.csv,2026-12-25 18:03,Chinese origin by Indian share of area,Indian share of area / Guangdong/HK / Fujian / Shanghai area / North / Inland/other,4
+148-income-of-indian-language-groups.csv,2026-12-25 18:12,Income of Indian language groups,Householder / Median income / Ages 25–64 only / College degree,11
+149-income-of-chinese-and-taiwanese-households.csv,2026-12-25 18:12,Income of Chinese and Taiwanese households,Householder / Median income / Ages 25–64 only / College degree,8
+150-income-where-shanghai-northern-and-fujianese-groups-live.csv,2026-12-25 18:12,"Income where Shanghai, northern and Fujianese groups live",Group / Mainland-born median where they live,5
+151-income-of-west-bengali-households.csv,2026-12-25 18:19,Income of West Bengali households,Householder / Median income / Ages 25–64 only / College degree / Graduate degree / People per household,3
+152-income-of-west-bengali-households-by-area.csv,2026-12-25 18:19,Income of West Bengali households by area,Area / Median income / Households in sample,9
+153-income-of-san-diego-west-bengali-households.csv,2026-12-25 18:23,Income of San Diego West Bengali households,San Diego County households / Median income / Households in sample,7
+154-income-of-bangladeshi-households-by-area.csv,2026-12-25 18:24,Income of Bangladeshi households by area,Area / Median income / Households in sample / College degree,14
+155-income-of-bangladeshi-households-in-new-york-city.csv,2026-12-25 18:24,Income of Bangladeshi households in New York City,Area / Median income / Households in sample,11
+156-income-of-bangladeshi-and-west-bengali-households.csv,2026-12-25 18:24,Income of Bangladeshi and West Bengali households, / Bangladeshi / West Bengali,4
+157-highest-income-groups-by-county.csv,2026-12-25 18:30,Highest income groups by county,Group / County / Median income / 90% range / Sample,9
+158-highest-income-groups-outside-the-bay-area.csv,2026-12-25 18:30,Highest income groups outside the Bay Area,Group / County / Median income / Sample,6
+159-income-of-west-bengali-households-by-county.csv,2026-12-25 18:30,Income of West Bengali households by county,County / Median income / 90% range / Sample,6
+160-income-of-gujarati-households-by-area.csv,2026-12-25 18:36,Income of Gujarati households by area,Area / Median income / 90% range / Sample,12
+161-income-of-punjabi-households-by-area.csv,2026-12-25 18:36,Income of Punjabi households by area,Area / Median income / 90% range / Sample,13
+162-punjabi-origin-around-indianapolis.csv,2026-12-25 18:38,Punjabi origin around Indianapolis,County / Doaba / Malwa / Majha / Ties to Punjab (index),4
+163-punjabi-region-and-income-correlation.csv,2026-12-25 18:44,Punjabi region and income correlation,Region / Correlation with Punjabi income / After adjusting for local incomes,3
+164-income-by-indian-home-district.csv,2026-12-25 18:44,Income by Indian home district,Language / Highest larger district / Estimate / Range across the state or region,9
+165-income-of-israeli-born-households.csv,2026-12-25 18:46,Income of Israeli-born households,Israeli-born householder / Median income / 90% range / Sample,5
+166-income-of-israeli-born-households-by-county.csv,2026-12-25 18:46,Income of Israeli-born households by county,County / Median income / 90% range / Sample,10
+167-income-figures-near-jericho-ny.csv,2026-12-25 18:50,Income figures near Jericho NY,Group / Median income / Margin or range / Sample,7
+168-income-of-telugu-households-in-central-new-jersey.csv,2026-12-25 18:55,Income of Telugu households in central New Jersey,Telugu households / Median income / 90% range / Sample,8
+169-income-of-indian-groups-in-central-new-jersey.csv,2026-12-25 18:55,Income of Indian groups in central New Jersey, / Edison area / South Brunswick/Hightstown area,6
+170-town-incomes-in-central-new-jersey.csv,2026-12-25 18:55,Town incomes in central New Jersey,Town / All households / Asian households / Indian residents,5
+171-income-of-chinese-households-in-montgomery-county-md.csv,2026-12-25 18:56,Income of Chinese households in Montgomery County MD,Householder in Montgomery County / Median income / 90% range / Sample,8
+172-income-within-montgomery-county-md.csv,2026-12-25 18:56,Income within Montgomery County MD,Area / Median income / 90% range / Sample,5
+173-income-in-counties-near-montgomery-county-md.csv,2026-12-25 18:56,Income in counties near Montgomery County MD,County / Same group / 90% range / Sample,3
+174-income-of-gujarati-households-in-orlando.csv,2026-12-25 19:02,Income of Gujarati households in Orlando,Gujarati households / Median income / 90% range / Sample,8
+175-income-of-indian-groups-in-orlando.csv,2026-12-25 19:02,Income of Indian groups in Orlando,Group / Median income / Sample,6
+176-income-of-indian-households-near-lake-mary.csv,2026-12-25 19:09,Income of Indian households near Lake Mary,Lake Mary region / Median income / 90% range / Sample,6
+177-town-incomes-near-lake-mary.csv,2026-12-25 19:09,Town incomes near Lake Mary,Town / All households / Asian households / Indian residents,4
+178-chinese-origin-and-bengali-neighbors.csv,2026-12-26 06:38,Chinese origin and Bengali neighbors,"Origin / Average Bengali share where they live / Same, outside the New York area / Share living in areas at least 2% Bengali",5
+179-bengali-and-fujianese-shares-in-new-york-neighborhoods.csv,2026-12-26 06:38,Bengali and Fujianese shares in New York neighborhoods,Neighborhood / Bengali / Fujianese share of its Chinese residents,6
+180-origins-of-the-surname-hsu.csv,2026-12-26 06:45,Origins of the surname Hsu,Character / Where it's common / Likely roots of a Taiwanese family,2
+181-northern-chinese-in-the-us.csv,2026-12-26 06:46,Northern Chinese in the US,Area / Northern Chinese (est.) / Share of local Chinese,14
+182-northern-chinese-in-japan.csv,2026-12-26 06:46,Northern Chinese in Japan,Prefecture / Northern Chinese / Share,4
+183-inland-chinese-in-the-us.csv,2026-12-26 06:56,Inland Chinese in the US,Area / Inland (est.) / Share of local Chinese,10
+184-canada-northern-and-inland-chinese-from-donor-surnames.csv,2026-12-26 06:56,Canada northern and inland Chinese from donor surnames,Place / Donors / Northern / Inland,7
+185-san-diego-northern-chinese-by-area.csv,2026-12-26 07:06,San Diego northern Chinese by area,Area / Chinese residents / Northern (est.),6
+186-san-diego-top-zip-by-chinese-origin.csv,2026-12-26 07:09,San Diego top ZIP by Chinese origin,Group / Most people (est.) / Confidence / Closest rival,4
+187-us-top-zip-by-chinese-origin.csv,2026-12-26 07:11,US top ZIP by Chinese origin,Group / Top ZIP / Estimate / Share of its Chinese residents / Close behind,4
+188-us-top-zip-by-indian-language.csv,2026-12-26 07:22,US top ZIP by Indian language,Group / Top ZIP / Estimate / Share of its Indians / Close behind,10
+189-hong-kong-and-mainland-cantonese-by-area.csv,2026-12-26 07:22,Hong Kong and mainland Cantonese by area,More Hong Kong / HK share / More mainland / HK share,9
+190-chicago-urdu-speaker-district-ties.csv,2026-12-26 07:26,Chicago Urdu speaker district ties,District / Cook County / DuPage County,5
+191-fremont-hindi-speaker-region-ties.csv,2026-12-26 07:26,Fremont Hindi speaker region ties,Region / Lean,5
+192-edison-gujarati-district-ties.csv,2026-12-26 16:49,Edison Gujarati district ties,District / Lean / Rank of 50,10
+193-edison-gujarati-origin.csv,2026-12-26 16:49,Edison Gujarati origin,Region / Share,4
+194-frisco-telugu-district-ties.csv,2026-12-26 16:49,Frisco Telugu district ties,District / Collin / Denton,9
+195-alameda-county-haryana-district-ties.csv,2026-12-26 17:03,Alameda County Haryana district ties,District / Lean / After adjusting,8

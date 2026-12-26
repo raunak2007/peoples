@@ -1,0 +1,261 @@
+hh 6303838 129227577
+         med     lo     hi   n   hh kind         group               county
+32874 279298 132946 309462  29  502   WB  West Bengali  San Diego County 06
+min n 25 communities 33251 above SD WB median 93
+         med     lo     hi     n     hh         kind               group                   county
+23794 457979 111719 603676    25    664     ancestry             Swedish     Williamson County 47
+2356  447465 195943 799199    28    594         born              Israel      San Mateo County 06
+4148  436726 145235 558596    26    371         born           Singapore      San Mateo County 06
+17625 396753 157508 464366    49   1046     ancestry             Israeli    Santa Clara County 06
+6094  396753 297732 459198   111   2223     language              Hebrew    Santa Clara County 06
+16071 393770 115071 692884    36    809     ancestry               Greek          Marin County 06
+33142 385795 215977 414541    41    970  Indian lang        Indian Tamil      San Mateo County 06
+6504  377809 236553 513998    31    515     language             Konkani    Santa Clara County 06
+33061 377809 221796 513998    28    470  Indian lang      Indian Konkani    Santa Clara County 06
+100   361971 213853 502737    49   1207         born           Australia  San Francisco County 06
+8075  357972 215977 397595    48   1080     language               Tamil      San Mateo County 06
+33054 354385 335158 392582   188   3632  Indian lang      Indian Kannada    Santa Clara County 06
+2357  351767 278740 439926   108   2137         born              Israel    Santa Clara County 06
+33050 349497 285555 375642    88   1539  Indian lang      Indian Kannada        Alameda County 06
+32961 348275 310666 424533   129   2360  Indian lang        Indian Hindi      San Mateo County 06
+1340  346325 268844 385795   115   1937         born              France    Santa Clara County 06
+6471  342165 319517 390455   197   3933     language             Kannada    Santa Clara County 06
+6467  339094 255538 373917    94   1620     language             Kannada        Alameda County 06
+33136 336670 290840 362067   265   4726  Indian lang        Indian Tamil        Alameda County 06
+33002 335158 245782 415367    72   1484  Indian lang        Indian Hindi          Essex County 34
+4408  335158 141678 756515    51   1173         born              Turkey           King County 53
+6183  332437 253027 413531    82   1711     language               Hindi          Essex County 34
+8068  329945 286560 352006   285   5004     language               Tamil        Alameda County 06
+32872 324880 232682 421257    57    908           WB        West Bengali        Alameda County 06
+32883 324880 232682 421257    57    908  Indian lang      Indian Bengali        Alameda County 06
+33137 318788 244403 397946    54   1194  Indian lang        Indian Tamil   Contra Costa County 06
+2021  317402 279354 348275   373   6822         born               India      San Mateo County 06
+32962 316523 300525 335830   976  21645  Indian lang        Indian Hindi    Santa Clara County 06
+33182 316209 251380 355338    80   1685  Indian lang       Indian Telugu   Contra Costa County 06
+8123  316209 255843 348275    89   1913     language              Telugu   Contra Costa County 06
+3755  314904 150110 409376    27    457         born              Poland      San Mateo County 06
+6134  314728 298310 335158  1060  23043     language               Hindi    Santa Clara County 06
+7942  314728 188275 564761    32    554     language             Swedish           King County 53
+32896 313345 113965 498016    26    536  Indian lang     Indian Gujarati   Contra Costa County 06
+177   313345 111506 509581    31    872         born             Belgium       New York County 36
+33092 311859 250581 345381   112   2163  Indian lang      Indian Marathi        Alameda County 06
+6757  311859 250581 345381   119   2262     language             Marathi        Alameda County 06
+33177 311479 227393 377611    57   1360  Indian lang        Indian Tamil        Loudoun County 51
+33095 311250 255843 334107   211   4317  Indian lang      Indian Marathi    Santa Clara County 06
+25727 310768 266093 348275   486   9059         race  Asian Indian alone      San Mateo County 06
+6133  310666 262734 348275   181   3583     language               Hindi      San Mateo County 06
+10390 307228 266093 343892   423   7449     ancestry        Asian Indian      San Mateo County 06
+25979 307228 168532 388841    25    471         race   Bangladeshi alone    Santa Clara County 06
+24101 305504  88300 466810    31    726     ancestry             Turkish      San Mateo County 06
+6642  305504 226073 388094    63   1148     language           Malayalam        Alameda County 06
+min n 50 communities 21497 above SD WB median 57
+         med     lo     hi     n     hh         kind               group                  county
+6094  396753 297732 459198   111   2223     language              Hebrew   Santa Clara County 06
+33054 354385 335158 392582   188   3632  Indian lang      Indian Kannada   Santa Clara County 06
+2357  351767 278740 439926   108   2137         born              Israel   Santa Clara County 06
+33050 349497 285555 375642    88   1539  Indian lang      Indian Kannada       Alameda County 06
+32961 348275 310666 424533   129   2360  Indian lang        Indian Hindi     San Mateo County 06
+1340  346325 268844 385795   115   1937         born              France   Santa Clara County 06
+6471  342165 319517 390455   197   3933     language             Kannada   Santa Clara County 06
+6467  339094 255538 373917    94   1620     language             Kannada       Alameda County 06
+33136 336670 290840 362067   265   4726  Indian lang        Indian Tamil       Alameda County 06
+33002 335158 245782 415367    72   1484  Indian lang        Indian Hindi         Essex County 34
+4408  335158 141678 756515    51   1173         born              Turkey          King County 53
+6183  332437 253027 413531    82   1711     language               Hindi         Essex County 34
+8068  329945 286560 352006   285   5004     language               Tamil       Alameda County 06
+32872 324880 232682 421257    57    908           WB        West Bengali       Alameda County 06
+32883 324880 232682 421257    57    908  Indian lang      Indian Bengali       Alameda County 06
+33137 318788 244403 397946    54   1194  Indian lang        Indian Tamil  Contra Costa County 06
+2021  317402 279354 348275   373   6822         born               India     San Mateo County 06
+32962 316523 300525 335830   976  21645  Indian lang        Indian Hindi   Santa Clara County 06
+33182 316209 251380 355338    80   1685  Indian lang       Indian Telugu  Contra Costa County 06
+8123  316209 255843 348275    89   1913     language              Telugu  Contra Costa County 06
+6134  314728 298310 335158  1060  23043     language               Hindi   Santa Clara County 06
+33092 311859 250581 345381   112   2163  Indian lang      Indian Marathi       Alameda County 06
+6757  311859 250581 345381   119   2262     language             Marathi       Alameda County 06
+33177 311479 227393 377611    57   1360  Indian lang        Indian Tamil       Loudoun County 51
+33095 311250 255843 334107   211   4317  Indian lang      Indian Marathi   Santa Clara County 06
+25727 310768 266093 348275   486   9059         race  Asian Indian alone     San Mateo County 06
+6133  310666 262734 348275   181   3583     language               Hindi     San Mateo County 06
+10390 307228 266093 343892   423   7449     ancestry        Asian Indian     San Mateo County 06
+6642  305504 226073 388094    63   1148     language           Malayalam       Alameda County 06
+1209  305504 186806 411668    85   1427         born             England     Fairfield County 09
+33063 305504 226073 388094    60   1110  Indian lang    Indian Malayalam       Alameda County 06
+32875 304575 230883 382303    88   1521           WB        West Bengali   Santa Clara County 06
+32886 304575 230883 382303    88   1521  Indian lang      Indian Bengali   Santa Clara County 06
+10392 302424 290869 312814  2931  59874     ancestry        Asian Indian   Santa Clara County 06
+33181 301642 257120 329945   326   6549  Indian lang       Indian Telugu       Alameda County 06
+8130  301642 249879 325336   391   8042     language              Telugu   Santa Clara County 06
+6180  300738 246706 337301   127   2542     language               Hindi        Bergen County 34
+33000 300738 244972 337301   107   2259  Indian lang        Indian Hindi        Bergen County 34
+2023  299394 286378 306115  3132  64767         born               India   Santa Clara County 06
+33143 299394 267500 334107   433   8688  Indian lang        Indian Tamil   Santa Clara County 06
+6761  299099 251873 326220   226   4548     language             Marathi   Santa Clara County 06
+32903 297476 244403 357972   155   3028  Indian lang     Indian Gujarati   Santa Clara County 06
+25729 294422 280838 304575  3466  71500         race  Asian Indian alone   Santa Clara County 06
+8118  293407 198350 377611    61   1443     language               Tamil       Loudoun County 51
+5970  293284 245014 357502   188   3555     language            Gujarati   Santa Clara County 06
+min n 100 communities 13723 above SD WB median 38
+         med     lo     hi     n     hh         kind                          group                   county
+6094  396753 297732 459198   111   2223     language                         Hebrew    Santa Clara County 06
+33054 354385 335158 392582   188   3632  Indian lang                 Indian Kannada    Santa Clara County 06
+2357  351767 278740 439926   108   2137         born                         Israel    Santa Clara County 06
+32961 348275 310666 424533   129   2360  Indian lang                   Indian Hindi      San Mateo County 06
+1340  346325 268844 385795   115   1937         born                         France    Santa Clara County 06
+6471  342165 319517 390455   197   3933     language                        Kannada    Santa Clara County 06
+33136 336670 290840 362067   265   4726  Indian lang                   Indian Tamil        Alameda County 06
+8068  329945 286560 352006   285   5004     language                          Tamil        Alameda County 06
+2021  317402 279354 348275   373   6822         born                          India      San Mateo County 06
+32962 316523 300525 335830   976  21645  Indian lang                   Indian Hindi    Santa Clara County 06
+6134  314728 298310 335158  1060  23043     language                          Hindi    Santa Clara County 06
+33092 311859 250581 345381   112   2163  Indian lang                 Indian Marathi        Alameda County 06
+6757  311859 250581 345381   119   2262     language                        Marathi        Alameda County 06
+33095 311250 255843 334107   211   4317  Indian lang                 Indian Marathi    Santa Clara County 06
+25727 310768 266093 348275   486   9059         race             Asian Indian alone      San Mateo County 06
+6133  310666 262734 348275   181   3583     language                          Hindi      San Mateo County 06
+10390 307228 266093 343892   423   7449     ancestry                   Asian Indian      San Mateo County 06
+10392 302424 290869 312814  2931  59874     ancestry                   Asian Indian    Santa Clara County 06
+33181 301642 257120 329945   326   6549  Indian lang                  Indian Telugu        Alameda County 06
+8130  301642 249879 325336   391   8042     language                         Telugu    Santa Clara County 06
+6180  300738 246706 337301   127   2542     language                          Hindi         Bergen County 34
+33000 300738 244972 337301   107   2259  Indian lang                   Indian Hindi         Bergen County 34
+2023  299394 286378 306115  3132  64767         born                          India    Santa Clara County 06
+33143 299394 267500 334107   433   8688  Indian lang                   Indian Tamil    Santa Clara County 06
+6761  299099 251873 326220   226   4548     language                        Marathi    Santa Clara County 06
+32903 297476 244403 357972   155   3028  Indian lang                Indian Gujarati    Santa Clara County 06
+25729 294422 280838 304575  3466  71500         race             Asian Indian alone    Santa Clara County 06
+5970  293284 245014 357502   188   3555     language                       Gujarati    Santa Clara County 06
+32895 290470 213853 316209   135   2429  Indian lang                Indian Gujarati        Alameda County 06
+8122  289706 251774 322294   345   7010     language                         Telugu        Alameda County 06
+8184  288229 243365 309594   151   4833     language                         Telugu        Loudoun County 51
+32952 287722 231594 341078   161   2886  Indian lang                   Indian Hindi   Contra Costa County 06
+33189 287571 238293 314841   364   7443  Indian lang                  Indian Telugu    Santa Clara County 06
+5069  287321 226807 356462   127   2300     language                        Bengali    Santa Clara County 06
+2121  287174 245014 327926   216   4503         born                          India          Essex County 34
+8076  286378 262513 312859   459   9220     language                          Tamil    Santa Clara County 06
+33242 286086 243365 311614   148   4782  Indian lang                  Indian Telugu        Loudoun County 51
+28337 284879 188905 357502   114   2476         race                Taiwanese alone  San Francisco County 06
+24000 278110 201633 306606   161   3264     ancestry                      Taiwanese  San Francisco County 06
+28338 278110 202851 344341   103   1415         race                Taiwanese alone      San Mateo County 06
+2005  276148 263110 290470  2200  43180         born                          India        Alameda County 06
+5960  276148 213853 314914   173   3192     language                       Gujarati        Alameda County 06
+365   275209 220750 314841   132   2148         born                         Canada      San Mateo County 06
+10374 274565 260688 290470  2127  42235     ancestry                   Asian Indian        Alameda County 06
+12824 273064 237071 313822   276   5427     ancestry               Eastern European    Westchester County 36
+4521  272862 243721 325755   138   2958         born  United Kingdom, Not Specified  San Francisco County 06
+4524  272595 240853 302571   155   2577         born  United Kingdom, Not Specified    Santa Clara County 06
+25712 272510 251380 288604   691  13656         race             Asian Indian alone   Contra Costa County 06
+2006  272510 248194 289618   588  11635         born                          India   Contra Costa County 06
+32951 270066 254843 292392   663  13743  Indian lang                   Indian Hindi        Alameda County 06
+10375 269244 248910 292344   574  11500     ancestry                   Asian Indian   Contra Costa County 06
+12722 269020 193305 357376   100   1681     ancestry               Eastern European    Santa Clara County 06
+33047 268664 251391 293284   542  15252  Indian lang                   Indian Hindi           King County 53
+25888 268126 251873 306663   114   1984         race             Asian Indian alone          Union County 37
+25711 267615 253972 279298  2474  48849         race             Asian Indian alone        Alameda County 06
+2154  267405 251873 295973   102   1719         born                          India          Union County 37
+10592 267286 247302 292344   484  12211     ancestry                   Asian Indian        Loudoun County 51
+33240 265892 184337 304575   117   2359  Indian lang                  Indian Telugu        Fairfax County 51
+6232  265892 249536 289864   595  16606     language                          Hindi           King County 53
+6233  264661 227051 283357   105   2268     language                          Hindi      Snohomish County 53
+min n 200 communities 8476 above SD WB median 19
+         med     lo     hi     n     hh         kind               group                  county
+33136 336670 290840 362067   265   4726  Indian lang        Indian Tamil       Alameda County 06
+8068  329945 286560 352006   285   5004     language               Tamil       Alameda County 06
+2021  317402 279354 348275   373   6822         born               India     San Mateo County 06
+32962 316523 300525 335830   976  21645  Indian lang        Indian Hindi   Santa Clara County 06
+6134  314728 298310 335158  1060  23043     language               Hindi   Santa Clara County 06
+33095 311250 255843 334107   211   4317  Indian lang      Indian Marathi   Santa Clara County 06
+25727 310768 266093 348275   486   9059         race  Asian Indian alone     San Mateo County 06
+10390 307228 266093 343892   423   7449     ancestry        Asian Indian     San Mateo County 06
+10392 302424 290869 312814  2931  59874     ancestry        Asian Indian   Santa Clara County 06
+33181 301642 257120 329945   326   6549  Indian lang       Indian Telugu       Alameda County 06
+8130  301642 249879 325336   391   8042     language              Telugu   Santa Clara County 06
+2023  299394 286378 306115  3132  64767         born               India   Santa Clara County 06
+33143 299394 267500 334107   433   8688  Indian lang        Indian Tamil   Santa Clara County 06
+6761  299099 251873 326220   226   4548     language             Marathi   Santa Clara County 06
+25729 294422 280838 304575  3466  71500         race  Asian Indian alone   Santa Clara County 06
+8122  289706 251774 322294   345   7010     language              Telugu       Alameda County 06
+33189 287571 238293 314841   364   7443  Indian lang       Indian Telugu   Santa Clara County 06
+2121  287174 245014 327926   216   4503         born               India         Essex County 34
+8076  286378 262513 312859   459   9220     language               Tamil   Santa Clara County 06
+2005  276148 263110 290470  2200  43180         born               India       Alameda County 06
+10374 274565 260688 290470  2127  42235     ancestry        Asian Indian       Alameda County 06
+12824 273064 237071 313822   276   5427     ancestry    Eastern European   Westchester County 36
+25712 272510 251380 288604   691  13656         race  Asian Indian alone  Contra Costa County 06
+2006  272510 248194 289618   588  11635         born               India  Contra Costa County 06
+32951 270066 254843 292392   663  13743  Indian lang        Indian Hindi       Alameda County 06
+10375 269244 248910 292344   574  11500     ancestry        Asian Indian  Contra Costa County 06
+33047 268664 251391 293284   542  15252  Indian lang        Indian Hindi          King County 53
+25711 267615 253972 279298  2474  48849         race  Asian Indian alone       Alameda County 06
+10592 267286 247302 292344   484  12211     ancestry        Asian Indian       Loudoun County 51
+6232  265892 249536 289864   595  16606     language               Hindi          King County 53
+2218  264661 242228 279298   379   8801         born               India     Snohomish County 53
+10528 264371 238648 289353   324   5773     ancestry        Asian Indian   Westchester County 36
+10600 261524 233508 274961   333   8169     ancestry        Asian Indian     Snohomish County 53
+25956 259434 234242 274829   404   9570         race  Asian Indian alone     Snohomish County 53
+2212  256954 242428 280412   520  13196         born               India       Loudoun County 51
+25948 256624 242428 274118   572  14348         race  Asian Indian alone       Loudoun County 51
+6121  254182 238648 270066   806  16583     language               Hindi       Alameda County 06
+576   253812 239841 273670  2478  48127         born               China   Santa Clara County 06
+25850 251873 210051 299504   280   6158         race  Asian Indian alone         Essex County 34
+10499 251873 209894 306111   231   5135     ancestry        Asian Indian         Essex County 34
+2147  248017 211323 281064   280   4611         born               India   Westchester County 36
+5221  244403 235784 262734  2374  43769     language             Chinese   Santa Clara County 06
+10509 244403 222880 256954   484  10854     ancestry        Asian Indian      Somerset County 34
+2130  244403 224851 258889   507  11404         born               India      Somerset County 34
+6122  243477 205299 289854   206   3944     language               Hindi  Contra Costa County 06
+lower bound ranking
+         med     lo     hi     n     hh         kind               group                  county
+33054 354385 335158 392582   188   3632  Indian lang      Indian Kannada   Santa Clara County 06
+6471  342165 319517 390455   197   3933     language             Kannada   Santa Clara County 06
+32961 348275 310666 424533   129   2360  Indian lang        Indian Hindi     San Mateo County 06
+32962 316523 300525 335830   976  21645  Indian lang        Indian Hindi   Santa Clara County 06
+6134  314728 298310 335158  1060  23043     language               Hindi   Santa Clara County 06
+6094  396753 297732 459198   111   2223     language              Hebrew   Santa Clara County 06
+10392 302424 290869 312814  2931  59874     ancestry        Asian Indian   Santa Clara County 06
+33136 336670 290840 362067   265   4726  Indian lang        Indian Tamil       Alameda County 06
+8068  329945 286560 352006   285   5004     language               Tamil       Alameda County 06
+2023  299394 286378 306115  3132  64767         born               India   Santa Clara County 06
+33050 349497 285555 375642    88   1539  Indian lang      Indian Kannada       Alameda County 06
+25729 294422 280838 304575  3466  71500         race  Asian Indian alone   Santa Clara County 06
+2021  317402 279354 348275   373   6822         born               India     San Mateo County 06
+2357  351767 278740 439926   108   2137         born              Israel   Santa Clara County 06
+1340  346325 268844 385795   115   1937         born              France   Santa Clara County 06
+33143 299394 267500 334107   433   8688  Indian lang        Indian Tamil   Santa Clara County 06
+25727 310768 266093 348275   486   9059         race  Asian Indian alone     San Mateo County 06
+10390 307228 266093 343892   423   7449     ancestry        Asian Indian     San Mateo County 06
+10535 278620 263658 324880    92   1617     ancestry        Asian Indian         Union County 37
+2005  276148 263110 290470  2200  43180         born               India       Alameda County 06
+6133  310666 262734 348275   181   3583     language               Hindi     San Mateo County 06
+8076  286378 262513 312859   459   9220     language               Tamil   Santa Clara County 06
+10374 274565 260688 290470  2127  42235     ancestry        Asian Indian       Alameda County 06
+8165  268126 260306 295973    42    713     language              Telugu         Union County 37
+33223 268126 260306 315844    41    706  Indian lang       Indian Telugu         Union County 37
+33181 301642 257120 329945   326   6549  Indian lang       Indian Telugu       Alameda County 06
+33095 311250 255843 334107   211   4317  Indian lang      Indian Marathi   Santa Clara County 06
+8123  316209 255843 348275    89   1913     language              Telugu  Contra Costa County 06
+6467  339094 255538 373917    94   1620     language             Kannada       Alameda County 06
+32951 270066 254843 292392   663  13743  Indian lang        Indian Hindi       Alameda County 06
+25711 267615 253972 279298  2474  48849         race  Asian Indian alone       Alameda County 06
+6183  332437 253027 413531    82   1711     language               Hindi         Essex County 34
+25888 268126 251873 306663   114   1984         race  Asian Indian alone         Union County 37
+6761  299099 251873 326220   226   4548     language             Marathi   Santa Clara County 06
+2154  267405 251873 295973   102   1719         born               India         Union County 37
+8122  289706 251774 322294   345   7010     language              Telugu       Alameda County 06
+33047 268664 251391 293284   542  15252  Indian lang        Indian Hindi          King County 53
+25712 272510 251380 288604   691  13656         race  Asian Indian alone  Contra Costa County 06
+33182 316209 251380 355338    80   1685  Indian lang       Indian Telugu  Contra Costa County 06
+33092 311859 250581 345381   112   2163  Indian lang      Indian Marathi       Alameda County 06
+lo>SD WB med: 13
+         med     lo     hi   n    hh kind         group                 county
+32872 324880 232682 421257  57   908   WB  West Bengali      Alameda County 06
+32875 304575 230883 382303  88  1521   WB  West Bengali  Santa Clara County 06
+32874 279298 132946 309462  29   502   WB  West Bengali    San Diego County 06
+32882 227735 173608 352006  35   789   WB  West Bengali         King County 53
+32877 219339 152288 268844  33   713   WB  West Bengali    Middlesex County 25
+32880 218279 155290 295924  33   623   WB  West Bengali       Collin County 48
+32876 193079  67006 278620  28   441   WB  West Bengali   Montgomery County 24
+32873 174810 134063 231477  40   721   WB  West Bengali  Los Angeles County 06
+32878 156785 132688 217030  56   964   WB  West Bengali    Middlesex County 34
+32881 125936  65867 161875  28   527   WB  West Bengali       Harris County 48
+32879  99698  67032 157420  44   796   WB  West Bengali       Queens County 36

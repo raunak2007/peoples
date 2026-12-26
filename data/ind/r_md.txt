@@ -1,0 +1,24 @@
+## md hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Central Howard County--Columbia                                                          hh  88    2980 23±8 8±7 18±9 4±3 9±6 3±3 2±2 2±2 24±9 9±6
+Central Montgomery County--Gaithersburg & Rockville                                      hh 122    5509 5±4 7±5 33±11 16±7 6±4 2±3 2±2 5±3 21±7 2±2
+East Howard County--Ellicott City (Southeast), North Laurel & Elkridge                   hh  93    5191 13±8 9±6 29±8 12±6 5±4 1±1 7±5 0±1 22±8 2±2
+East Montgomery County--Fairland, Colesville & White Oak                                 hh  53    2362 13±8 18±15 2±3 7±7 20±14 1±2 0±1 2±2 27±13 10±11
+Inner Northwest Prince George's County--College Park City & Langley Park                 hh  86    2206 10±7 3±4 13±9 12±6 5±4 1±1 6±4 6±4 41±11 4±4
+North Central Montgomery County--Germantown, Clarksburg & Montgomery Village             hh 141    7976 12±6 8±4 19±6 4±2 10±6 1±1 2±2 3±2 34±8 7±4
+North Montgomery County--Olney, Damascus & Darnestown                                    hh  85    3159 13±7 4±3 15±8 14±7 16±10 2±2 13±12 2±2 18±9 3±3
+North Prince George's County--Laurel, Greenbelt & Beltsville                             hh  48    1806 10±8 8±9 6±5 18±12 17±7 0±0 0±0 5±6 32±14 4±4
+South Montgomery County--South Bethesda & Chevy Chase                                    hh  69    1682 9±4 3±3 15±7 7±5 5±3 3±3 6±5 8±7 39±12 5±4
+Southwest Montgomery County--North Bethesda & Potomac                                    hh  91    3379 6±4 9±9 7±4 17±11 7±4 10±8 2±2 5±4 36±11 1±1
+West Howard County--Ellicott City (North & West), Fulton & Highland                      hh 116    6564 10±5 8±4 27±7 7±5 10±7 1±1 5±4 4±3 23±8 4±4
+~Central Howard                                                                          hh  88    2980 23±8 8±7 18±9 4±3 9±6 3±3 2±2 2±2 24±9 9±6
+~Central Montgomery                                                                      hh 122    5509 5±4 7±5 33±11 16±7 6±4 2±3 2±2 5±3 21±7 2±2
+~East Howard                                                                             hh  93    5191 13±8 9±6 29±8 12±6 5±4 1±1 7±5 0±1 22±8 2±2
+~East Montgomery                                                                         hh  53    2362 13±8 18±15 2±3 7±7 20±14 1±2 0±1 2±2 27±13 10±11
+~Inner Northwest Prince George's                                                         hh  86    2206 10±7 3±4 13±9 12±6 5±4 1±1 6±4 6±4 41±11 4±4
+~North Central Montgomery                                                                hh 141    7976 12±6 8±4 19±6 4±2 10±6 1±1 2±2 3±2 34±8 7±4
+~North Montgomery                                                                        hh  85    3159 13±7 4±3 15±8 14±7 16±10 2±2 13±12 2±2 18±9 3±3
+~North Prince George's                                                                   hh  48    1806 10±8 8±9 6±5 18±12 17±7 0±0 0±0 5±6 32±14 4±4
+~South Montgomery                                                                        hh  69    1682 9±4 3±3 15±7 7±5 5±3 3±3 6±5 8±7 39±12 5±4
+~Southwest Montgomery                                                                    hh  91    3379 6±4 9±9 7±4 17±11 7±4 10±8 2±2 5±4 36±11 1±1
+~West Howard                                                                             hh 116    6564 10±5 8±4 27±7 7±5 10±7 1±1 5±4 4±3 23±8 4±4
+~~STATE                                                                                  hh1554   65717 14±2 8±2 16±2 10±1 8±2 2±1 4±1 4±1 29±3 5±1

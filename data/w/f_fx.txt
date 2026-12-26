@@ -1,0 +1,46 @@
+reference naming rate 0.401
+[4103, 4104, 4107, 4108, 4109, 4110, 4111, 4112, 4121, 4165]
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: '22003'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/w/fives.py", line 41, in <module>
+    r('FAIRFAX RE+NPI',co(f),b(al),False); r('RE',co(f),v(R,al),False); r('NPI',co(f),v(NP,al),False); r('cosmetologists',co(f),v(C,al),False)
+    ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/w/fives.py", line 9, in <lambda>
+    k=sys.argv[1]; r=lambda n,x,y,h=True:run(n,x,y,homes=h,corr=False)
+                                         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 7, in run
+  File "<string>", line 4, in ad
+  File "<string>", line 4, in <lambda>
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1335, in __getitem__
+    return self._getitem_tuple(key)
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1871, in _getitem_tuple
+    return self._getitem_lowerdim(tup)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1228, in _getitem_lowerdim
+    section = self._getitem_axis(key, axis=i)
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1966, in _getitem_axis
+    return self._get_label(key, axis=axis)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1884, in _get_label
+    return self.obj.xs(label, axis=axis)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/generic.py", line 4277, in xs
+    return self[key]
+           ~~~~^^^^^
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/private/tmp/claude-501/s/035247713938/scratchpad/venv/lib/python3.14/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: '22003'

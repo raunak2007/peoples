@@ -1,0 +1,16 @@
+reference naming rate 0.401
+[4103, 4104, 4107, 4108, 4109, 4110, 4111, 4112, 4121, 4165]
+LV owner-occ                            32061 n=1652 named 0.38 raw 0.42±0.07 corr 0.40±0.08 PRC/HK/TW (np.int64(28116), [71, 10, 19]) nonCant Fuj 0.04(0.00-0.09)
+                             n= 1953 names=  4194 |  42±7   2(2-2)   9(4-15)  24(13-37)  22(6-36)
+LV all owners                           32061 n=1652 named 0.38 raw 0.42±0.07 corr 0.40±0.08 PRC/HK/TW (np.int64(28116), [71, 10, 19]) nonCant Fuj 0.08(0.04-0.14)
+                             n= 1953 names= 11775 |  42±7   5(5-5)  13(8-19)  23(13-33)  18(3-31)
+LV NPI                                  32061 n=1652 named 0.38 raw 0.42±0.07 corr 0.40±0.08 PRC/HK/TW (np.int64(28116), [71, 10, 19]) nonCant Fuj 0.00(0.00-0.06)
+                             n= 1953 names=   522 |  42±7   0(0-0)  18(9-29)  15(2-31)  25(3-41)
+Spring Valley                           13557 n= 653 named 0.35 raw 0.55±0.12 corr 0.48±0.15 PRC/HK/TW (np.int64(10965), [82, 7, 11]) nonCant Fuj 0.01(0.00-0.08)
+                             n=  739 names=  1428 |  55±12   1(1-1)   6(2-11)  18(9-30)  21(4-32)
+Henderson                                5698 n= 270 named 0.36 raw 0.38±0.13 corr 0.34±0.14 PRC/HK/TW (np.int64(4841), [59, 13, 28]) nonCant Fuj 0.00(0.00-0.05)
+                             n=  336 names=   488 |  38±13   0(0-0)  17(7-27)  28(8-44)  18(0-43)
+Las Vegas city W/NW Summerlin            6302 n= 360 named 0.49 raw 0.31±0.13 corr 0.31±0.13 PRC/HK/TW (np.int64(6038), [67, 12, 20]) nonCant Fuj 0.00(0.00-0.03)
+                             n=  430 names=   834 |  31±13   0(0-0)  11(3-21)  26(10-46)  32(7-54)
+Enterprise, Paradise                     4914 n= 270 named 0.30 raw 0.34±0.15 corr 0.25±0.13 PRC/HK/TW (np.int64(4877), [68, 10, 21]) nonCant Fuj 0.11(0.06-0.19)
+                             n=  327 names=  1092 |  34±15   7(7-7)  10(3-17)  34(19-45)  15(1-34)

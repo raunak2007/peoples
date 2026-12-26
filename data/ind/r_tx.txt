@@ -1,0 +1,54 @@
+## tx hdr ['Gujar', 'Punja', 'Telug', 'Tamil', 'Malay', 'Kanna', 'Marat', 'Benga', 'Hindi', 'Urdu']
+Austin City (Central)                                                                    hh  62    1889 9±6 0±0 4±4 28±11 7±6 4±4 5±5 4±4 40±13 0±0
+Austin City (North)                                                                      hh  76    4400 4±4 0±0 31±11 23±10 2±3 7±9 2±2 0±1 30±11 1±1
+Austin City (Northwest)                                                                  hh 115    4627 8±4 0±1 16±6 12±5 7±5 5±5 6±6 3±2 41±11 2±2
+Brazos County--College Station & Bryan Cities (Central)                                  hh  60    2182 14±9 2±3 10±6 8±5 10±9 1±1 3±3 13±9 35±12 5±6
+Capital Area COG--Williamson County (Southeast), Round Rock City                         hh  79    4346 8±6 5±5 31±12 18±8 16±12 2±2 2±3 1±2 16±8 1±1
+Capital Area COG--Williamson County (West), Cedar Park & Leander Cities                  hh 112    6334 12±8 0±0 49±10 13±7 3±4 1±1 5±4 2±2 14±6 1±1
+Collin County (Central)--McKinney City                                                   hh  86    4696 8±5 2±2 32±13 5±3 0±1 3±3 3±4 2±2 39±13 7±4
+Collin County (Northwest)--Celina City & Prosper Town                                    hh 145    8909 7±3 0±0 36±7 15±7 5±3 3±2 1±1 3±3 29±8 1±1
+Collin County (Northwest)--Frisco City (East)                                            hh 253   13487 4±2 2±2 37±6 19±5 2±1 2±2 4±3 1±1 25±5 3±2
+Collin County (South Central)--Allen, Murphy, Plano (East) & Parker Cities               hh 134    8197 21±10 6±6 8±4 10±5 19±7 1±1 3±4 2±2 27±9 3±2
+Collin County (Southwest)--Dallas (North), Plano (South) & Richardson (North) Cities     hh 191    7117 14±5 3±2 22±8 10±3 5±3 5±3 5±3 4±3 28±8 4±3
+Collin County (Southwest)--Plano City (Central)                                          hh  87    4137 12±8 1±1 5±4 17±9 5±4 5±4 7±5 4±3 33±13 12±7
+Collin County (Southwest)--Plano City (West)                                             hh 382   19231 4±2 1±1 23±4 23±5 5±2 3±2 4±2 3±1 28±6 5±3
+Dallas County (Northwest)--Irving (Central) & Dallas (Northwest) Cities                  hh 177    8614 10±5 1±1 27±7 12±6 3±1 1±1 1±1 4±3 27±7 15±10
+Dallas County (Northwest)--Irving (North), Coppell & Carrollton (Southwest) Cities       hh 514   26536 8±2 1±1 35±5 17±4 5±2 2±1 4±2 3±1 24±4 2±1
+Denton County (East Central)--Frisco (West), The Colony & Little Elm Cities              hh 214   14360 7±5 4±4 30±9 20±6 16±8 2±1 3±2 1±1 15±5 3±2
+Denton County (Far Southeast)--Carrollton (North) & Dallas (North) Cities                hh 121    4934 7±4 0±0 20±8 8±6 35±11 3±3 1±1 3±4 18±7 6±6
+Denton County (South Central)--Flower Mound Town & Highland Village City                 hh 134    5497 7±4 3±3 26±9 13±5 8±4 3±2 8±6 2±2 30±9 1±2
+Fort Bend County (Central)--Rosenberg City, Pecan Grove & New Territory                  hh  85    6009 15±7 0±0 4±4 5±4 17±9 0±0 1±1 1±2 45±11 11±6
+Fort Bend County (East)--Missouri City                                                   hh 123    7662 7±4 2±3 2±2 4±3 67±9 0±1 1±1 0±0 15±7 2±2
+Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranch & Four Corners           hh 105   10575 22±8 0±0 7±4 5±4 5±5 3±4 2±2 2±2 33±11 21±9
+Fort Bend County (Northeast)--Sugar Land & Stafford Cities                               hh 238   13565 22±6 1±1 6±3 7±4 21±5 1±1 8±4 1±1 24±6 9±4
+Fort Bend County (Northwest)                                                             hh  81    8599 13±8 1±1 17±9 23±13 10±7 1±2 6±4 1±1 25±9 3±4
+Houston (West) & Hunters Creek Village Cities--Between Loop I-610 & Beltway TX-8         hh  81    4277 24±19 1±1 28±14 8±6 1±1 3±3 7±6 3±4 18±8 8±7
+Houston City (South Central)--South of US-59, West of I-45 & Inside Loop I-610           hh  94    2496 6±5 3±4 11±7 16±9 5±4 1±2 0±0 5±4 50±11 2±3
+Houston City (West Central)--South of I-10 & Inside Loop I-610                           hh  90    2677 10±5 4±3 8±5 15±9 13±9 3±3 4±5 1±1 40±10 1±2
+San Antonio City (Northwest)--Between Loop TX-1604 & Loop I-410                          hh  83    3959 1±1 6±7 27±9 33±11 2±2 2±2 0±0 9±8 13±6 7±8
+Tarrant County (East)--Arlington (East) & Grand Prairie (West Central) Cities            hh 100    1464 21±12 0±0 19±11 5±7 5±4 0±0 7±5 0±0 43±12 0±0
+Tarrant County (Northeast)--Grapevine, Southlake & Colleyville Cities                    hh  64    3138 12±7 2±2 27±10 5±4 3±3 3±4 1±2 6±6 36±13 5±7
+Travis County (West, South & Outside Austin City)                                        hh  69    3452 10±7 1±1 22±8 14±9 2±2 6±4 5±4 11±8 29±12 1±3
+Williamson County (South)--Austin City (Far North), Brushy Creek & Jollyville            hh 186   10539 4±2 0±0 34±7 17±5 3±2 5±2 8±4 3±2 24±6 1±1
+~Austin City (Central)                                                                   hh  62    1889 9±6 0±0 4±4 28±11 7±6 4±4 5±5 4±4 40±13 0±0
+~Austin City (North)                                                                     hh  76    4400 4±4 0±0 31±11 23±10 2±3 7±9 2±2 0±1 30±11 1±1
+~Austin City (Northwest)                                                                 hh 115    4627 8±4 0±1 16±6 12±5 7±5 5±5 6±6 3±2 41±11 2±2
+~Bexar                                                                                   hh  64    4305 28±11 1±2 25±13 10±6 5±4 0±0 0±1 0±0 29±10 2±2
+~Brazos                                                                                  hh  84    2812 16±8 1±2 13±8 6±4 11±8 1±1 3±2 10±7 34±10 6±4
+~Capital Area COG                                                                        hh 209   11472 11±5 2±2 41±8 15±6 8±5 1±1 3±2 1±1 15±5 1±1
+~Collin                                                                                  hh1324   68213 8±2 2±1 25±3 16±2 6±1 3±1 4±1 3±1 28±3 4±1
+~Dallas                                                                                  hh 890   44968 8±2 2±1 27±3 13±3 15±3 2±1 3±1 3±1 22±3 6±3
+~Denton                                                                                  hh 582   30858 8±3 2±2 25±5 16±4 19±5 2±1 3±2 2±1 19±4 3±1
+~Fort Bend                                                                               hh 669   48705 17±3 1±1 8±3 8±3 22±3 1±1 4±2 1±1 28±4 9±2
+~Galveston                                                                               hh  68    2422 19±9 2±2 15±12 5±3 31±11 2±2 2±3 0±0 17±9 8±6
+~Harris                                                                                  hh 246   19764 24±7 8±4 15±5 6±4 8±4 3±2 6±3 2±2 21±5 5±2
+~Houston (West) & Hunters Creek Village Cities                                           hh  81    4277 24±19 1±1 28±14 8±6 1±1 3±3 7±6 3±4 18±8 8±7
+~Houston City (South Central)                                                            hh  94    2496 6±5 3±4 11±7 16±9 5±4 1±2 0±0 5±4 50±11 2±3
+~Houston City (West Central)                                                             hh  90    2677 10±5 4±3 8±5 15±9 13±9 3±3 4±5 1±1 40±10 1±2
+~Houston City (West)                                                                     hh 144    7073 17±9 6±5 7±4 11±6 9±5 2±2 11±8 3±2 28±8 5±3
+~Houston-Galveston Area Council                                                          hh 152    8924 12±5 4±4 12±6 12±6 21±7 1±1 5±3 4±4 25±8 3±3
+~San Antonio City (Northwest)                                                            hh  85    4029 1±1 6±7 27±9 32±11 2±2 1±2 0±0 9±8 14±6 7±8
+~Tarrant                                                                                 hh 338   12558 16±4 8±6 16±4 6±3 10±4 2±1 2±1 5±2 29±7 6±3
+~Travis                                                                                  hh 105    5848 13±7 0±1 22±8 14±7 2±2 3±2 5±4 6±5 32±10 1±2
+~Williamson                                                                              hh 186   10539 4±2 0±0 34±7 17±5 3±2 5±2 8±4 3±2 24±6 1±1
+~~STATE                                                                                  hh6785  346573 12±1 3±0 20±1 13±1 12±1 2±0 4±0 3±0 26±1 5±1

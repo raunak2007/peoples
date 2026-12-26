@@ -1,0 +1,44 @@
+
+### GT units 22 unmatched 0
+['Verapaz+Peten', 'East', 'W Highlands', 'S Coast', 'Capital+Chimalt'] recovery [0.8 0.8 1.  1.  1.7]
+Los Angeles/California      178962  3307    4  20  39  16  20 ±  2  5 11  3 18 | lo 4 19 37 15 25 | hi 4 21 39 18 19 | Totonicapán 3.0, SantaRosa 1.6, Suchitepéquez 1.6, Sololá 1.4, Retalhuleu 1.4
+Harris/Texas                 42651  2590    9  12  48  15  17 ±  4  3  9  3 13 | lo 9 10 46 14 20 | hi 10 11 47 15 17 | Sololá 6.2, Totonicapán 4.4, AltaVerapaz 1.5, Suchitepéquez 1.5, Quiché 1.5
+Palm Beach/Florida           25033  2623    3   8  66   8  15 ±  2  4 21  6 13 | lo 2 6 75 5 13 | hi 4 9 61 9 18 | Huehuetenango 14.2, SanMarcos 2.7, Sololá 2.2, Quezaltenango 2.0, Quiché 1.5
+Miami-Dade/Florida           21107  1534    4  21  49   5  22 ±  3  9 19  4 18 | lo 4 16 53 4 23 | hi 5 19 52 5 19 | Huehuetenango 5.8, Quiché 2.4, Jutiapa 2.0, SanMarcos 1.5, Zacapa 1.4
+Prince George's/Maryland     19529  7603   12  40  31   7  10 ±  7  9 13  4  7 | lo 8 37 36 8 11 | hi 12 37 35 8 9 | Chiquimula 4.5, Quezaltenango 2.7, Petén 2.5, Jalapa 2.1, Zacapa 1.8
+Providence/RhodeIsland       16347  6265    6  34  19  15  26 ±  5 15 13 11 18 | lo 3 25 34 10 28 | hi 8 34 19 15 25 | Quiché 8.1, Zacapa 4.6, Suchitepéquez 1.9, ElProgreso 1.8, Jalapa 1.5
+Cook/Illinois                16123   737   11  21  35   9  24 ±  8 11 17  5 24 | lo 13 17 36 7 28 | hi 14 20 36 9 21 | AltaVerapaz 3.2, Zacapa 3.1, SanMarcos 1.6, Huehuetenango 1.6, Sacatepéquez 1.2
+Riverside/California         14957  1277    4  20  44  13  18 ±  2  7 18  5 20 | lo 5 18 44 13 20 | hi 5 21 40 16 17 | Huehuetenango 4.7, Totonicapán 2.3, SantaRosa 2.0, Escuintla 1.5, SanMarcos 1.3
+Alameda/California           14058  3509    4  16  44  15  21 ±  3  8 25 11 16 | lo 3 12 59 9 17 | hi 6 18 38 14 24 | Huehuetenango 19.7, Sololá 2.4, ElProgreso 2.3, Suchitepéquez 2.2, Chimaltenango 1.4
+Dallas/Texas                 13948  1617   14  22  21  18  26 ±  7  7  5  3 13 | lo 15 19 21 17 28 | hi 15 19 22 18 26 | AltaVerapaz 3.0, Chimaltenango 2.3, Jutiapa 1.5, Escuintla 1.5, Retalhuleu 1.4
+Orange/California            13553  1265    6  28  27  21  19 ±  3  9 14  7 20 | lo 6 25 29 18 23 | hi 6 27 28 21 18 | SantaRosa 2.1, Retalhuleu 2.1, Suchitepéquez 1.8, Sololá 1.7, SanMarcos 1.4
+San Bernardino/California    12654  1130    6  32  23  16  24 ±  3 12 12  5 24 | lo 7 28 23 16 27 | hi 6 31 25 18 20 | Zacapa 2.0, Huehuetenango 2.0, SantaRosa 2.0, Escuintla 1.7, ElProgreso 1.4
+Montgomery/Maryland          12619  3303   11  43  28   6  13 ±  6  9 12  4  8 | lo 8 39 32 7 15 | hi 11 39 31 7 12 | Chiquimula 4.2, Quezaltenango 2.4, Petén 2.3, Izabal 2.1, Jutiapa 1.7
+Mercer/NewJersey             12555 14517    7  52  22   6  13 ±  4  9 15  4 11 | lo 7 52 19 7 16 | hi 8 50 20 8 13 | Jalapa 7.2, SantaRosa 4.8, Chiquimula 3.2, Jutiapa 2.7, Petén 1.8
+Maricopa/Arizona             12230   660    4  14  52  15  15 ±  3  5 15  5 12 | lo 4 11 58 11 16 | hi 5 13 54 14 13 | Quezaltenango 2.4, SanMarcos 2.1, Quiché 2.0, Huehuetenango 1.9, Suchitepéquez 1.6
+Queens/NewYork               12138  2405    5  17  45   5  28 ±  2  4  6  2 11 | lo 5 15 45 4 31 | hi 5 15 46 4 30 | Sololá 7.5, Chimaltenango 3.4, Totonicapán 2.4, Quiché 1.8, Chiquimula 1.6
+Fairfax/Virginia             11236  2381    7  26  43   7  16 ±  4  9 13  4 11 | lo 6 22 50 6 16 | hi 8 22 47 8 16 | Quiché 3.1, Jutiapa 2.9, Quezaltenango 2.0, Jalapa 1.7, BajaVerapaz 1.4
+Clark/Nevada                 10957   924    9  43  14  13  21 ±  5 15  8  4 23 | lo 10 38 14 13 24 | hi 10 41 17 15 18 | Zacapa 4.4, SantaRosa 2.7, ElProgreso 2.2, Izabal 2.0, Escuintla 1.5
+Kings/NewYork                10209  2622    3  10  58   6  23 ±  2  4 10  3 11 | lo 3 9 56 5 27 | hi 4 10 56 5 26 | Sololá 12.2, Totonicapán 6.4, Chimaltenango 3.0, Quiché 1.7, Quezaltenango 1.6
+Westchester/NewYork           9777  4158    5  49  30   5  11 ±  3 16 17  3  7 | lo 3 46 38 3 10 | hi 9 44 27 7 14 | Chiquimula 14.8, SanMarcos 4.0, Izabal 2.1, Jalapa 1.8, Petén 1.7
+Broward/Florida               9762  1320    9  27  42   6  17 ±  5  8 19  4 15 | lo 7 23 48 5 18 | hi 9 25 44 7 15 | Huehuetenango 5.5, Jalapa 2.7, Jutiapa 1.7, Petén 1.4, Quiché 1.4
+Fairfield/Connecticut         9713  6021   15  49   5   6  26 ±  7 13  4  4 23 | lo 13 44 4 4 37 | hi 15 50 6 7 22 | Jalapa 7.0, Chiquimula 4.1, BajaVerapaz 3.9, ElProgreso 2.5, Jutiapa 2.1
+Lee/Florida                   9681  2610   13  11  53   6  17 ±  8  6 13  5 14 | lo 13 7 62 4 13 | hi 17 11 47 8 18 | Huehuetenango 8.2, Quiché 5.4, AltaVerapaz 4.0, Totonicapán 1.4, Sacatepéquez 1.2
+San Diego/California          9497   574    3  14  50  12  21 ±  2  6 20  8 22 | lo 2 10 62 8 19 | hi 4 15 45 15 22 | Huehuetenango 18.6, Totonicapán 2.3, Retalhuleu 1.5, Sacatepéquez 1.3, Sololá 1.3
+Essex/Massachusetts           9430  2637    5  23  34  13  25 ±  3  8 16  7 19 | lo 3 17 53 6 22 | hi 7 26 26 13 27 | SanMarcos 9.1, Jalapa 2.6, ElProgreso 1.7, Suchitepéquez 1.6, Chimaltenango 1.2
+Middlesex/Massachusetts       8730  2255   15  38   8  24  15 ± 14 10  6  8  9 | lo 10 38 10 22 20 | hi 15 36 9 27 13 | Petén 4.0, Jalapa 3.6, Retalhuleu 3.0, Jutiapa 2.8, Escuintla 2.3
+Union/NewJersey               8359  6146   28  21  27   6  17 ± 13 10 14  4 12 | lo 18 15 44 5 19 | hi 23 21 28 9 19 | BajaVerapaz 12.3, Quiché 8.3, ElProgreso 2.5, Zacapa 2.3, Petén 1.7
+Gwinnett/Georgia              8252  2521    7  21  44  13  14 ±  4  6 17  9 14 | lo 7 17 49 13 15 | hi 9 21 39 17 14 | SanMarcos 2.5, Escuintla 2.1, Quezaltenango 1.9, Jalapa 1.7, AltaVerapaz 1.4
+Suffolk/NewYork               8090  3015   19  33   8   6  34 ± 11 14  6  5 30 | lo 10 22 7 3 59 | hi 17 36 13 8 25 | BajaVerapaz 7.7, Guatemala 4.2, ElProgreso 3.6, Chiquimula 2.3, Izabal 1.9
+Suffolk/Massachusetts         7410  2711    5  50  13  18  13 ±  4  6  7  8 10 | lo 4 50 17 12 18 | hi 6 47 18 15 14 | Jalapa 6.9, Jutiapa 3.1, ElProgreso 2.9, Suchitepéquez 2.6, Chiquimula 1.6
+DeKalb/Georgia                7336  3629    4  16  63   7  10 ±  3  4 16  4  8 | lo 3 13 69 5 9 | hi 6 19 52 9 13 | Quezaltenango 4.8, SanMarcos 3.9, Jalapa 3.5, Huehuetenango 1.9, Totonicapán 1.1
+Orange/Florida                7281  1101   11  15  47   8  19 ±  5  9 22  6 20 | lo 10 10 57 6 17 | hi 14 14 45 9 18 | SanMarcos 4.5, Huehuetenango 4.1, AltaVerapaz 2.3, Quiché 1.3, Petén 1.3
+Davidson/Tennessee            6952  5269   41  11  27   5  16 ± 14  3 10  2 15 | lo 37 10 29 5 18 | hi 38 11 29 6 16 | BajaVerapaz 15.6, AltaVerapaz 4.2, Huehuetenango 2.7, Petén 2.5, Quiché 2.0
+Marin/California              6900  9963    2   4  58  21  15 ±  1  4 21 10 12 | lo 2 5 59 18 16 | hi 3 6 47 23 21 | Quezaltenango 11.7, Totonicapán 6.1, Retalhuleu 6.0, Sacatepéquez 2.5, Suchitepéquez 2.2
+San Mateo/California          6755  5186   10  18  25   8  39 ±  7 10 18  3 22 | lo 5 11 24 4 56 | hi 9 19 23 9 40 | BajaVerapaz 5.2, Chimaltenango 3.2, Guatemala 2.6, SanMarcos 2.3, Jutiapa 1.9
+Contra Costa/California       6501  1690   11  17  37  18  17 ±  4  6 15  7 16 | lo 11 15 38 15 20 | hi 12 17 38 17 15 | Huehuetenango 2.9, Retalhuleu 2.0, AltaVerapaz 2.0, BajaVerapaz 1.7, ElProgreso 1.4
+Rockland/NewYork              6374 15124    4  81   2   3  10 ±  4 11  2  1  6 | lo 4 83 2 2 9 | hi 6 73 3 4 14 | Jalapa 16.1, Jutiapa 9.8, Chiquimula 8.7, ElProgreso 2.0, Petén 2.0
+Nassau/NewYork                5798  1778   10  30  26   6  28 ±  7 11 14  5 28 | lo 8 27 25 3 37 | hi 10 32 28 8 21 | Chiquimula 3.2, Petén 2.0, Guatemala 1.7, Izabal 1.6, Jalapa 1.5
+Hudson/NewJersey              5783  3099    7  12  28   5  48 ±  3  4  8  2 12 | lo 4 9 33 3 50 | hi 5 10 28 4 52 | Chimaltenango 10.3, Quiché 3.4, BajaVerapaz 3.2, Sololá 2.8, Sacatepéquez 1.7
+Oklahoma/Oklahoma             5769  2052    5  12  59  11  13 ±  4  5 16  5 10 | lo 4 11 64 8 13 | hi 8 15 45 13 19 | Quezaltenango 8.1, Totonicapán 2.2, SanMarcos 2.2, Suchitepéquez 1.8, Retalhuleu 1.6
+mean [ 7. 23. 38. 12. 20.]
