@@ -187,3 +187,142 @@ file,made_utc,title,columns,rows
 193-edison-gujarati-origin.csv,2026-12-26 16:49,Edison Gujarati origin,Region / Share,4
 194-frisco-telugu-district-ties.csv,2026-12-26 16:49,Frisco Telugu district ties,District / Collin / Denton,9
 195-alameda-county-haryana-district-ties.csv,2026-12-26 17:03,Alameda County Haryana district ties,District / Lean / After adjusting,8
+197-chinese-restaurant-work-highest-neighborhoods.csv,2026-12-26 19:00,"Chinese restaurant work, highest neighborhoods",Area / Share in restaurants,7
+198-chinese-restaurant-work-in-large-communities.csv,2026-12-26 19:00,Chinese restaurant work in large communities,Area / Share,15
+199-chinese-restaurant-work-by-state.csv,2026-12-26 19:00,Chinese restaurant work by state,State / Share,9
+200-chinese-restaurant-work-by-worker-type.csv,2026-12-26 19:00,Chinese restaurant work by worker type,Group / Share,4
+201-indian-jobs-by-area.csv,2026-12-26 19:05,Indian jobs by area,Area / Tech / Medical / Truck drivers / Gas stations / Other,15
+202-indian-jobs-by-home-language.csv,2026-12-26 19:05,Indian jobs by home language,Speakers / Tech / Medical / Truck drivers / Gas stations / Motels/hotels,6
+203-indian-jobs-what-other-includes.csv,2026-12-26 19:05,"Indian jobs, what other includes",Type of work / Share of all workers,9
+204-mexican-origin-jobs-compared-with-all-workers.csv,2026-12-26 19:08,Mexican origin jobs compared with all workers,Work / All US workers / All Mexican origin / Born in Mexico / Born in the US,10
+205-mexican-origin-jobs-by-area.csv,2026-12-26 19:08,Mexican origin jobs by area,Area / Construction / Factories / Restaurants / Farming / Cleaning/landscaping,14
+206-jobs-by-group-nationally.csv,2026-12-26 19:08,Jobs by group nationally,Group / Construction / Restaurants / Factories / Cleaning/landscaping / Medical / Tech,12
+207-ados-jobs-compared-with-other-workers.csv,2026-12-26 19:15,ADOS jobs compared with other workers,Work / ADOS / All US workers / Born in Africa / Born in the Caribbean,11
+208-ados-job-peaks-by-area.csv,2026-12-26 19:15,ADOS job peaks by area,Work / Where it peaks,6
+209-job-peaks-by-group.csv,2026-12-26 19:15,Job peaks by group,Group / Construction / Restaurants / Factories / Medical / Tech,12
+210-guangdong-origin-test-by-city.csv,2026-12-26 19:26,Guangdong origin test by city,City / Health workers (same source everywhere) / Local records,3
+211-guangdong-origin-by-new-york-borough.csv,2026-12-26 19:26,Guangdong origin by New York borough,"Borough / Per 100 Liangs, property owners",3
+212-ados-median-income-compared-with-other-groups.csv,2026-12-26 19:29,ADOS median income compared with other groups,Head of household / Median income,7
+213-ados-median-income-highest-areas.csv,2026-12-26 19:29,"ADOS median income, highest areas",Area / ADOS median,7
+214-ados-median-income-lowest-areas.csv,2026-12-26 19:29,"ADOS median income, lowest areas",Area / ADOS median,7
+215-ados-median-income-in-large-communities.csv,2026-12-26 19:29,ADOS median income in large communities,Place / ADOS / White / ADOS as % of white,15
+216-ados-median-income-by-move-status.csv,2026-12-26 19:29,ADOS median income by move status,Group / Median income,4
+217-ados-degrees-by-move-status.csv,2026-12-26 19:43,ADOS degrees by move status,Group / Moved / Still there,4
+218-ados-degrees-by-birthplace-and-metro.csv,2026-12-26 19:43,ADOS degrees by birthplace and metro,"Metro / Born elsewhere, share of ADOS adults / Local, degree / Born elsewhere, degree",14
+219-ados-degrees-and-income-in-metro-atlanta.csv,2026-12-26 19:43,ADOS degrees and income in metro Atlanta,"Area / Local, degree / Born elsewhere, degree / Local, income / Born elsewhere, income",7
+220-ados-adults-in-metro-atlanta-by-birth-region.csv,2026-12-26 19:43,ADOS adults in metro Atlanta by birth region,Born in / Share of metro ADOS adults / Degree / Income,5
+221-san-diego-and-pittsburgh-degrees-by-birthplace.csv,2026-12-26 20:07,San Diego and Pittsburgh degrees by birthplace,Row / San Diego County / Pittsburgh metro,7
+222-san-diego-degrees-by-area-and-birthplace.csv,2026-12-26 20:07,San Diego degrees by area and birthplace,Area / Local / Other state / Born abroad,7
+223-pittsburgh-degrees-by-area-and-birthplace.csv,2026-12-26 20:07,Pittsburgh degrees by area and birthplace,Area / Local / Other state / Born abroad,6
+224-degrees-by-birthplace-and-metro.csv,2026-12-26 20:07,Degrees by birthplace and metro,"Metro / Other state, share of adults / Local, degree / Other state, degree / Gap (points)",22
+225-san-diego-zip-codes-with-the-highest-midwest-born-share.csv,2026-12-26 20:12,San Diego ZIP codes with the highest Midwest-born share,ZIP / Area / Born in Midwest / German ancestry,11
+226-san-diego-zip-codes-with-the-most-midwest-born-residents.csv,2026-12-26 20:12,San Diego ZIP codes with the most Midwest-born residents,ZIP / Area / Midwest-born,8
+227-san-diego-ancestry-and-midwest-birth.csv,2026-12-26 20:12,San Diego ancestry and Midwest birth,Ancestry / Born in Midwest / Born in California,6
+228-san-diego-midwest-born-share-since-1980.csv,2026-12-26 20:17,San Diego Midwest-born share since 1980,Row / 1980 / 1990 / 2000 / 2020–24,3
+229-san-diego-midwest-born-areas-in-1990.csv,2026-12-26 20:17,San Diego Midwest-born areas in 1990,"Area / 1990 / 2000 / 2020–24 / German ancestry, 1990",8
+230-san-diego-midwest-born-areas-change-since-1990.csv,2026-12-26 20:17,"San Diego Midwest-born areas, change since 1990",Area / 1990 / 2020–24,8
+231-san-diego-birth-region-since-1990.csv,2026-12-26 20:23,San Diego birth region since 1990,Born in / 1990 / 2000 / 2020–24,6
+232-san-diego-northeast-born-share-by-area.csv,2026-12-26 20:23,San Diego Northeast-born share by area,Area / 1990 / 2000 / 2020–24,7
+233-san-diego-south-born-share-by-area.csv,2026-12-26 20:23,San Diego South-born share by area,Area / 1990 / 2000 / 2020–24,7
+234-san-diego-other-west-born-share-by-area.csv,2026-12-26 20:23,San Diego other West-born share by area,Area / 1990 / 2000 / 2020–24,5
+235-san-diego-new-arrivals-by-region.csv,2026-12-26 20:23,San Diego new arrivals by region,From / 1975–80 / 1985–90 / 1995–2000,4
+236-little-italy-san-diego-ancestry.csv,2026-12-26 20:26,Little Italy San Diego ancestry,Row / 2000 / 2020–24,2
+237-san-diego-italian-american-adults-by-birthplace-and-area.csv,2026-12-26 20:26,San Diego Italian American adults by birthplace and area,Area / California / Northeast / Midwest / Italy,12
+238-san-diego-italian-american-birthplace-since-2000.csv,2026-12-26 20:26,San Diego Italian American birthplace since 2000,Italian American adults (25+) / 2000 / 2020–24,4
+239-point-loma-portuguese-american-birthplace.csv,2026-12-26 20:29,Point Loma Portuguese American birthplace,"Born in / Point Loma zone, 2000 / Point Loma zone, 2020–24 / Rest of county, 2020–24",5
+240-point-loma-portuguese-concentration-since-1980.csv,2026-12-26 20:29,Point Loma Portuguese concentration since 1980,Portuguese ancestry / 1980* / 1990 / 2000 / 2020–24,3
+241-san-diego-portuguese-and-italian-american-adults.csv,2026-12-26 20:29,San Diego Portuguese and Italian American adults,"Adults (25+), whole county / Portuguese / Italian",3
+242-san-diego-mexican-american-birthplace.csv,2026-12-26 20:33,San Diego Mexican American birthplace,"Born in / All ages, 2020–24 / Adults 25+, 2000 / Adults 25+, 2020–24",3
+243-san-diego-mexican-americans-born-in-mexico-by-age.csv,2026-12-26 20:33,San Diego Mexican Americans born in Mexico by age,Age / Born in Mexico,4
+244-san-diego-mexican-immigrants-by-arrival-period.csv,2026-12-26 20:33,San Diego Mexican immigrants by arrival period,Arrived / Share / Now U.S. citizens / Bachelor's degree (25+),6
+245-san-diego-mexican-americans-by-area.csv,2026-12-26 20:33,San Diego Mexican Americans by area,Area / Mexican share of residents / Adults born in Mexico / Median arrival year / Arrived 2010+ / Adults with a degree,15
+246-san-diego-mexican-american-children-by-parents-birthplace.csv,2026-12-26 20:33,San Diego Mexican American children by parents birthplace,Mexican American children / Share,3
+247-san-diego-mexican-share-since-1980.csv,2026-12-26 20:33,San Diego Mexican share since 1980,Mexican share of residents / 1980 / 1990 / 2020–24,5
+248-southern-california-mexican-americans-by-county.csv,2026-12-26 20:45,Southern California Mexican Americans by county,"County / Mexican Americans / Share of residents / Adults born in Mexico, 2000 / Adults born in Mexico, now / Immigrants arrived 2010+ / Immigrants who are citizens",7
+249-southern-california-mexican-immigrants-by-arrival-period.csv,2026-12-26 20:45,Southern California Mexican immigrants by arrival period,Arrived / SoCal outside San Diego / San Diego,7
+250-la-county-mexican-americans-by-area.csv,2026-12-26 20:45,LA County Mexican Americans by area,Area / Mexican share / Adults born in Mexico / Median arrival year / Degree / Children whose parents are all U.S.-born,15
+251-southern-california-mexican-americans-outside-la.csv,2026-12-26 20:45,Southern California Mexican Americans outside LA,Area / Mexican share / Adults born in Mexico / Median arrival year / Degree,9
+252-southern-california-mexican-share-since-1980.csv,2026-12-26 20:45,Southern California Mexican share since 1980,Mexican share of residents / 1980 / 1990 / 2020–24,6
+253-mexican-american-children-by-parents-birthplace-san-diego-an.csv,2026-12-26 20:48,"Mexican American children by parents birthplace, San Diego and rest of SoCal",Parents in the home / What it usually means / San Diego / Rest of SoCal,3
+254-mexican-american-children-by-parents-birthplace-california-r.csv,2026-12-26 20:50,"Mexican American children by parents birthplace, California regions","Region / All parents U.S.-born / One U.S.-born, one immigrant / All immigrants / Adults born in Mexico / Median arrival year",4
+255-inland-empire-mexican-american-children-by-area.csv,2026-12-26 20:50,Inland Empire Mexican American children by area,Area / All parents U.S.-born / All immigrants,10
+256-bay-area-mexican-american-children-by-area.csv,2026-12-26 20:50,Bay Area Mexican American children by area,Area / All parents U.S.-born / All immigrants,11
+257-central-valley-mexican-american-children-by-area.csv,2026-12-26 20:50,Central Valley Mexican American children by area,Area / All parents U.S.-born / All immigrants,10
+258-texas-and-chicago-mexican-american-children-by-area.csv,2026-12-26 20:55,Texas and Chicago Mexican American children by area,Area / All parents U.S.-born / All immigrants / Adults born in Mexico,13
+259-texas-and-chicago-mexican-americans-most-and-least-settled.csv,2026-12-26 20:55,"Texas and Chicago Mexican Americans, most and least settled",Metro / Most settled / Least settled,5
+260-asian-american-children-with-us-born-parents-by-group.csv,2026-12-26 20:55,Asian American children with US-born parents by group,Group / All parents U.S.-born / Including mixed-ancestry children,12
+261-asian-american-groups-most-settled-areas.csv,2026-12-26 20:55,"Asian American groups, most settled areas",Group / Standout areas,8
+262-texas-and-chicago-mexican-immigrants-by-arrival-period.csv,2026-12-26 20:58,Texas and Chicago Mexican immigrants by arrival period,Area / Mexico-born / Median arrival / Before 1980 / 1980s / 1990s / 2000s / 2010+,12
+263-asian-immigrants-by-arrival-period-and-group.csv,2026-12-26 21:03,Asian immigrants by arrival period and group,Group / Median arrival / Before 1980 / 1980s / 1990s / 2000s / 2010+ / All immigrants,12
+264-asian-groups-by-area-arrival-year-and-parents.csv,2026-12-26 21:03,"Asian groups by area, arrival year and parents",Area / Chinese / Indian / Filipino / Vietnamese / Korean / Pakistani,19
+265-smaller-asian-groups-by-area-arrival-year.csv,2026-12-26 21:03,"Smaller Asian groups by area, arrival year",Group / Earlier arrivals / Later arrivals,6
+266-indian-immigrants-by-home-language-and-arrival-period.csv,2026-12-26 21:03,Indian immigrants by home language and arrival period,Language / Median arrival / 2010+ / All immigrants / Earliest areas / Latest areas,11
+267-california-chinese-areas-by-arrival-period-and-origin.csv,2026-12-26 21:10,California Chinese areas by arrival period and origin,Area / Median arrival / Arrived 2010+ / All-immigrant parents / Cantonese / Next-largest origin (estimate),18
+268-california-chinese-origin-and-arrival-correlation.csv,2026-12-26 21:10,California Chinese origin and arrival correlation,Origin share / Later arrival / More all-immigrant parents,5
+269-california-chinese-immigrants-by-birthplace-and-language.csv,2026-12-26 21:10,California Chinese immigrants by birthplace and language,California immigrants / Median arrival / Arrived 2010+ / Bachelor's degree (25+),5
+270-new-york-chinese-areas-by-arrival-period-and-origin.csv,2026-12-26 21:14,New York Chinese areas by arrival period and origin,Area / Median arrival / Arrived 2010+ / All-immigrant parents / Guangdong/HK (est.) / Fujian (est.),17
+271-new-york-and-california-chinese-origin-correlation.csv,2026-12-26 21:14,New York and California Chinese origin correlation,Origin share / Later arrival: NYC / California / All-immigrant parents: NYC / California,4
+272-new-york-and-california-chinese-immigrants-by-birthplace.csv,2026-12-26 21:14,New York and California Chinese immigrants by birthplace,Birthplace and language / Median arrival: NYC / California / Bachelor's degree (25+): NYC / California,4
+273-asian-american-out-of-state-movers-by-group.csv,2026-12-26 21:18,Asian American out-of-state movers by group,Group / Born out of state / Degree: out of state / Degree: local / Professional job: out of state / Local,13
+274-asian-american-out-of-state-movers-by-group-and-metro.csv,2026-12-26 21:18,Asian American out-of-state movers by group and metro,Group and metro / Out of state / Degree: out of state vs local / Median earnings: out of state vs local,10
+275-asian-american-professional-areas-and-enclaves-first-list.csv,2026-12-26 21:18,"Asian American professional areas and enclaves, first list",Professional areas / Share / Enclaves / Share,5
+276-asian-american-professional-areas-and-older-areas-second-lis.csv,2026-12-26 21:18,"Asian American professional areas and older areas, second list",Professional areas / Share / Older or working-class areas / Share,5
+277-us-born-far-movers-compared-with-locals.csv,2026-12-26 21:22,US-born far movers compared with locals,Row / Far movers / Locals born in state,2
+278-working-class-areas-with-many-far-movers.csv,2026-12-26 21:22,Working-class areas with many far movers,Area / Far movers / Working-class jobs / Degree / Median earnings / Top birthplaces,12
+279-working-class-areas-with-fewer-far-movers.csv,2026-12-26 21:22,Working-class areas with fewer far movers,Area / Far movers / Working-class jobs / Degree / Top birthplaces,10
+280-professional-areas-with-many-far-movers.csv,2026-12-26 21:25,Professional areas with many far movers,Area / Far movers / Professional jobs / Degree / Median earnings / Top birth states,13
+281-asian-american-movers-by-area-and-birth-state-list-1.csv,2026-12-26 21:25,"Asian American movers by area and birth state, list 1",Area / Out of state / Professional jobs / Top birth states,10
+282-asian-american-movers-by-area-and-birth-state-list-2.csv,2026-12-26 21:25,"Asian American movers by area and birth state, list 2",Area / Out of state / Professional jobs / Top birth states,8
+283-asian-american-movers-by-area-and-birth-state-list-3.csv,2026-12-26 21:25,"Asian American movers by area and birth state, list 3",Area / Out of state / Professional jobs / Top birth states,5
+284-asian-american-movers-by-group-and-area.csv,2026-12-26 21:25,Asian American movers by group and area,Group and area / Professional jobs / Top birth states,10
+285-nevada-filipino-adults-by-group.csv,2026-12-26 21:30,Nevada Filipino adults by group,Group / Share of Filipino adults / Degree / Professional jobs / Working-class jobs / Median earnings,4
+286-nevada-us-born-filipinos-by-birthplace.csv,2026-12-26 21:30,Nevada US-born Filipinos by birthplace,Born in / Degree / Professional jobs / Working-class jobs / Compared with those who stayed,4
+287-nevada-filipinos-by-area.csv,2026-12-26 21:30,Nevada Filipinos by area,Area / Filipino share of all residents (adults only) / Degree / Professional jobs / Working-class jobs,13
+288-uc-campuses-asian-groups-from-official-counts.csv,2026-12-26 21:36,"UC campuses, Asian groups from official counts",Campus / Chinese / Indian / Vietnamese / Filipino / Korean / Taiwanese / Japanese,9
+289-colleges-asian-groups-from-census-estimates.csv,2026-12-26 21:36,"Colleges, Asian groups from census estimates",College / Asian total / Chinese / Indian / Korean / Vietnamese / Filipino,18
+290-cmu-and-pitt-asian-share-by-fall.csv,2026-12-26 21:40,CMU and Pitt Asian share by fall,Row / Fall 2023 / Fall 2025 / Fall 2026,4
+291-cmu-and-pitt-by-asian-group.csv,2026-12-26 21:40,CMU and Pitt by Asian group,Group / CMU (2026 total) / Pitt (2025 total),7
+292-first-years-fall-2026-asian-groups-by-college.csv,2026-12-26 21:44,"First-years fall 2026, Asian groups by college",College / Asian (2025 → 2026) / Chinese / Indian / Korean / Vietnamese / Filipino,14
+293-first-years-fall-2026-colleges-counted-differently.csv,2026-12-26 21:44,"First-years fall 2026, colleges counted differently","College / Asian, fall 2026 / Chinese / Indian / Korean / Note",6
+294-first-years-fall-2025-asian-groups-by-college.csv,2026-12-26 21:44,"First-years fall 2025, Asian groups by college",College / Asian / Chinese / Indian / Korean / Vietnamese / Filipino,20
+295-first-years-broadest-asian-count-by-college.csv,2026-12-26 21:49,First-years broadest Asian count by college,College / Fall / Total Asian / International part / Chinese / Indian / Korean / Vietnamese / Filipino,42
+296-high-schools-top-50-by-indian-share.csv,2026-12-26 21:58,High schools top 50 by Indian share,# / School / Location / Asian (official) / Indian (est.),50
+297-hths-and-hightstown-indian-share.csv,2026-12-26 22:02,HTHS and Hightstown Indian share,"School / Students / Asian (official, 2024–25) / Indian (est.) / Roughly",2
+298-high-schools-top-50-by-chinese-share.csv,2026-12-26 22:04,High schools top 50 by Chinese share,# / School / Location / Asian (official) / Chinese (est.),50
+299-del-norte-and-canyon-crest-chinese-and-indian-share.csv,2026-12-26 22:04,"Del Norte and Canyon Crest, Chinese and Indian share",School / Chinese (est.) / Indian (est.),2
+300-jericho-and-pobjfk-chinese-and-indian-share.csv,2026-12-26 22:06,"Jericho and POBJFK, Chinese and Indian share","School / Students / Asian (official, 2024–25) / Chinese (est.) / Indian (est.)",2
+301-high-schools-top-50-by-korean-share.csv,2026-12-26 22:09,High schools top 50 by Korean share,# / School / Location / Asian (official) / Korean (est.),50
+302-westview-high-by-asian-group.csv,2026-12-26 22:12,Westview High by Asian group,Group / Westview (est.) / Students / From homes speaking that group's languages* / Rough national rank / Del Norte (est.),3
+303-gunn-high-by-asian-group.csv,2026-12-26 22:13,Gunn High by Asian group,Group / Gunn (est.) / Students / From homes speaking that group's languages* / Palo Alto High (est.),3
+304-river-hill-high-by-asian-group.csv,2026-12-26 22:14,River Hill High by Asian group,Group / River Hill (est.) / Plausible range / Students / Rough national rank / Marriotts Ridge (est.) / Centennial (est.),3
+305-evergreen-valley-high-by-asian-group.csv,2026-12-26 22:16,Evergreen Valley High by Asian group,Group / Evergreen Valley (est.) / Students / From homes speaking that group's languages* / Rough national rank,5
+306-south-bay-high-schools-by-asian-group.csv,2026-12-26 22:18,South Bay high schools by Asian group,School / Students / Asian (official) / Indian (est.) / Chinese (est.) / Korean (est.),5
+307-south-bay-high-schools-by-home-language.csv,2026-12-26 22:18,South Bay high schools by home language,School / Indian languages / Chinese / Korean,5
+308-foxborough-regional-charter-asian-enrollment.csv,2026-12-26 22:20,Foxborough Regional Charter Asian enrollment,Row / Students / Asian (official),3
+309-foxborough-regional-charter-by-asian-group.csv,2026-12-26 22:20,Foxborough Regional Charter by Asian group,Group / High school grades (rough guess),3
+310-union-county-ait-by-asian-group.csv,2026-12-26 22:22,Union County AIT by Asian group,Group / Best guess / Plausible range / Students / Main home language (2023–24),3
+311-union-county-magnet-schools-indian-share.csv,2026-12-26 22:22,Union County magnet schools Indian share,School / Students / Asian (official) / Indian (range),2
+312-north-attleboro-high-by-asian-group.csv,2026-12-26 22:24,North Attleboro High by Asian group,Group / Best guess / Plausible range / Students,4
+313-eastlake-high-by-asian-group.csv,2026-12-26 22:25,Eastlake High by Asian group,Group / Best guess / Plausible range / Students / Top 50?,3
+314-eastside-seattle-high-schools-by-asian-group.csv,2026-12-26 22:25,Eastside Seattle high schools by Asian group,School / Asian (official) / Indian (est.) / Chinese (est.),5
+315-interlake-high-by-asian-group.csv,2026-12-26 22:26,Interlake High by Asian group,Group / Best guess / Plausible range / Students / Rough national rank* / Top 50 cutoff,3
+316-bellevue-high-schools-by-asian-group.csv,2026-12-26 22:26,Bellevue high schools by Asian group,School / Asian (official) / Indian (est.) / Chinese (est.) / Korean (est.),4
+317-algonquin-regional-high-by-asian-group.csv,2026-12-26 22:32,Algonquin Regional High by Asian group,Group / Best guess / Students / Share of Asian residents in the two towns,3
+318-boston-west-suburb-high-schools-by-asian-group.csv,2026-12-26 22:32,Boston west suburb high schools by Asian group,School / Asian (official) / Indian (est.) / Chinese (est.),4
+319-west-springfield-high-schools-by-asian-group.csv,2026-12-26 22:33,West Springfield high schools by Asian group,"Row / West Springfield, VA / West Springfield, MA",8
+320-downingtown-stem-and-unionville-by-asian-group.csv,2026-12-26 22:34,Downingtown STEM and Unionville by Asian group,Row / Downingtown STEM / Unionville,5
+321-chester-county-high-schools-by-asian-group.csv,2026-12-26 22:34,Chester County high schools by Asian group,School / Asian (official) / Indian (est.) / Chinese (est.),4
+322-brooklyn-tech-bangladeshi-share-scenarios.csv,2026-12-26 22:36,Brooklyn Tech Bangladeshi share scenarios,If BTHS's Asian students match… / Bangladeshi share of Asian teens / Bangladeshi % of BTHS,3
+323-high-schools-top-50-by-telugu-share.csv,2026-12-26 22:39,High schools top 50 by Telugu share,# / School / Location / Indian (est.) / Telugu (est.),50
+324-lone-star-and-atkins-by-asian-group.csv,2026-12-26 22:43,Lone Star and Atkins by Asian group,Group (est. % of school) / Lone Star / Students / Atkins / Students,8
+325-tompkins-high-by-asian-group.csv,2026-12-26 22:45,Tompkins High by Asian group,Group / Best guess / Plausible range / Students,6
+326-ravenwood-and-dublin-coffman-by-asian-group.csv,2026-12-26 22:46,Ravenwood and Dublin Coffman by Asian group,Group (est. % of school) / Ravenwood / Students / Dublin Coffman / Students,8
+327-mcnair-academic-jersey-city-by-asian-group.csv,2026-12-26 22:47,McNair Academic Jersey City by Asian group,Group / Best guess / Plausible range / Students,5
+328-mcnair-high-stockton-by-asian-group.csv,2026-12-26 22:47,McNair High Stockton by Asian group,Group / Best guess / Students / From homes speaking that group's languages,8
+329-lexington-high-by-asian-group.csv,2026-12-27 00:13,Lexington High by Asian group,Group / Best guess / Students / Standing,5
+330-lindbergh-high-schools-by-asian-group.csv,2026-12-27 00:13,Lindbergh high schools by Asian group,"Group (est. % of school) / St. Louis, MO / Students / Renton, WA / Students",6
+331-blue-valley-west-high-by-asian-group.csv,2026-12-27 00:14,Blue Valley West High by Asian group,Group / Best guess / Plausible range / Students,6
+332-blue-valley-district-high-schools-by-asian-group.csv,2026-12-27 00:14,Blue Valley district high schools by Asian group,School / Asian (official) / Indian (est.) / Chinese (est.),5
+333-del-norte-high-by-indian-home-language.csv,2026-12-27 00:15,Del Norte High by Indian home language,Home language / Students,6
+334-northern-san-diego-high-schools-telugu-share.csv,2026-12-27 00:15,Northern San Diego high schools Telugu share,School / Telugu (est.) / Students from Telugu-speaking homes,3
+335-green-level-and-del-norte-telugu-students.csv,2026-12-27 00:16,Green Level and Del Norte Telugu students,Row / Green Level / Del Norte,5

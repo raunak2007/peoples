@@ -1,0 +1,444 @@
+cols pre80/80s/90s/00s/10+
+
+## Chinese med 2002 (2002-2002) 10/14/19/22/35 2843k n148890 | imm 79±1 (allUS 11) n27467
+   Hawaii med 1996 (1994-1998) 19/18/19/18/26 29k n1507 | imm 68±8 (allUS 19) n270
+   NYC suburbs med 1998 (1997-2000) 12/18/23/20/27 48k n3285 | imm 75±4 (allUS 13) n1094
+   Bay med 1999 (1999-2000) 14/17/19/19/31 457k n24700 | imm 72±2 (allUS 15) n4766
+   DC med 1999 (1999-2000) 11/15/24/21/29 82k n4688 | imm 76±4 (allUS 10) n967
+   Central Val med 2000 (1997-2002) 13/16/20/19/31 15k n836 | imm 75±11 (allUS 6) n158
+   LA/OC med 2000 (2000-2000) 13/18/17/18/33 360k n20705 | imm 75±2 (allUS 12) n3124
+   Las Vegas med 2000 (1999-2002) 14/16/18/21/31 27k n1428 | imm 86±8 (allUS 6) n175
+   Miami/S.FL med 2000 (1998-2001) 15/16/18/23/28 23k n1183 | imm 83±10 (allUS 8) n157
+   NYC med 2000 (2000-2001) 10/16/22/25/27 404k n20755 | imm 82±2 (allUS 9) n3782
+   Sacramento med 2000 (1998-2002) 15/18/16/21/31 35k n2133 | imm 71±6 (allUS 15) n478
+   N/C Jersey med 2001 (2000-2002) 11/16/20/17/36 95k n5343 | imm 78±4 (allUS 10) n1052
+   Portland med 2002 (2000-2004) 11/14/20/23/32 23k n1132 | imm 83±9 (allUS 10) n197
+   San Diego med 2002 (2000-2004) 11/13/21/20/36 40k n2007 | imm 77±6 (allUS 15) n385
+   Chicago med 2003 (2001-2005) 11/13/18/22/36 73k n3246 | imm 76±5 (allUS 12) n668
+   Dallas med 2003 (2001-2005) 7/13/21/22/37 46k n2507 | imm 75±6 (allUS 10) n557
+   Philly med 2003 (2002-2005) 7/12/20/31/30 59k n2213 | imm 88±5 (allUS 7) n529
+   Detroit med 2004 (2002-2007) 8/11/20/22/39 28k n1138 | imm 92±6 (allUS 4) n175
+   Houston med 2004 (2003-2005) 9/12/17/24/38 69k n3454 | imm 85±4 (allUS 8) n665
+   Minneapolis med 2004 (2000-2005) 5/8/29/25/32 18k n518 | imm 89±10 (allUS 7) n85
+   Orlando/Tampa med 2004 (2001-2007) 9/13/19/22/37 19k n911 | imm 68±14 (allUS 6) n163
+   Atlanta med 2005 (2003-2007) 5/13/19/23/39 39k n1994 | imm 91±5 (allUS 6) n410
+   Austin med 2005 (2004-2008) 8/10/17/25/41 16k n829 | imm 71±12 (allUS 14) n191
+   Boston med 2006 (2005-2007) 7/12/17/23/41 112k n5776 | imm 83±4 (allUS 9) n1040
+   Inland Emp med 2006 (2005-2007) 8/12/18/19/42 53k n2799 | imm 84±5 (allUS 7) n572
+   Phoenix med 2006 (2005-2009) 11/14/12/19/44 23k n1102 | imm 74±9 (allUS 15) n189
+   rest med 2006 (2006-2007) 7/9/18/24/42 543k n27365 | imm 81±2 (allUS 12) n4602
+   Seattle med 2009 (2009-2010) 7/10/16/19/49 107k n5336 | imm 85±3 (allUS 8) n1016
+
+## Taiwanese med 1996 (1996-1997) 15/23/18/18/27 170k n9682 | imm 70±3 (allUS 13) n1814
+   N/C Jersey med 1990 (1987-1992) 21/28/16/15/19 6k n376 | imm 70±13 (allUS 10) n83
+   LA/OC med 1991 (1990-1992) 16/29/20/17/18 36k n2127 | imm 66±7 (allUS 16) n397
+   Chicago med 1992 (1986-2000) 14/30/16/12/28 4k n180 | imm -
+   DC med 1993 (1990-2000) 20/21/16/24/19 6k n343 | imm 83±15 (allUS 12) n61
+   Houston med 1993 (1989-2000) 20/24/14/21/21 5k n299 | imm -
+   NYC med 1996 (1990-2003) 16/24/14/21/25 9k n448 | imm 57±21 (allUS 10) n71
+   San Diego med 1996 (1990-2002) 17/23/14/21/25 3k n208 | imm -
+   Inland Emp med 1997 (1992-1999) 10/24/24/16/25 5k n298 | imm 88±13 (allUS 1) n65
+   Bay med 1999 (1997-2001) 11/20/19/18/31 25k n1541 | imm 70±7 (allUS 18) n359
+   Dallas med 2000 (1997-2004) 10/18/21/19/32 5k n292 | imm -
+   rest med 2000 (1998-2002) 15/17/17/19/32 30k n1698 | imm 65±10 (allUS 18) n203
+   Seattle med 2002 (1999-2006) 8/16/20/19/36 7k n392 | imm 83±10 (allUS 4) n105
+   Boston med 2007 (2002-2010) 7/17/10/23/43 4k n251 | imm 83±12 (allUS 10) n79
+
+## Indian med 2008 (2008-2008) 6/9/16/24/46 3210k n143354 | imm 85±1 (allUS 6) n37347
+   NYC suburbs med 2000 (1999-2000) 10/19/21/25/25 60k n3400 | imm 76±4 (allUS 8) n978
+   Miami/S.FL med 2001 (2000-2002) 10/15/22/25/29 37k n1743 | imm 81±7 (allUS 6) n359
+   NYC med 2001 (2001-2002) 8/15/22/23/32 137k n6935 | imm 79±3 (allUS 10) n1211
+   Inland Emp med 2002 (2000-2004) 9/16/20/22/33 24k n1203 | imm 77±8 (allUS 4) n271
+   LA/OC med 2003 (2002-2004) 11/14/16/24/35 107k n5122 | imm 79±4 (allUS 8) n1159
+   DC med 2004 (2003-2004) 8/10/20/29/33 137k n6767 | imm 84±3 (allUS 5) n2043
+   Las Vegas med 2005 (1999-2008) 14/11/17/20/38 10k n390 | imm 85±14 (allUS 7) n81
+   Chicago med 2006 (2005-2007) 8/11/18/21/41 160k n6732 | imm 78±3 (allUS 9) n1825
+   Houston med 2006 (2005-2007) 8/9/16/26/41 116k n4464 | imm 78±5 (allUS 7) n1092
+   Orlando/Tampa med 2006 (2004-2007) 9/11/18/21/41 48k n2204 | imm 75±6 (allUS 12) n528
+   Sacramento med 2006 (2005-2008) 5/11/18/24/42 40k n1899 | imm 84±5 (allUS 5) n525
+   N/C Jersey med 2007 (2006-2007) 5/9/16/27/43 275k n13573 | imm 89±2 (allUS 5) n3672
+   Philly med 2007 (2006-2008) 6/8/17/26/43 82k n3089 | imm 89±3 (allUS 4) n843
+   Atlanta med 2008 (2008-2009) 4/7/17/25/47 104k n4684 | imm 86±3 (allUS 5) n1403
+   Detroit med 2008 (2007-2009) 5/8/18/22/47 75k n2608 | imm 87±4 (allUS 2) n696
+   Bay med 2009 (2009-2010) 4/7/16/24/49 315k n15703 | imm 89±1 (allUS 5) n4592
+   Central Val med 2009 (2007-2010) 6/9/17/20/48 68k n2649 | imm 82±4 (allUS 9) n750
+   Portland med 2009 (2007-2011) 4/6/17/25/48 21k n832 | imm 90±7 (allUS 4) n214
+   San Diego med 2009 (2007-2010) 7/6/14/25/48 31k n1392 | imm 84±6 (allUS 8) n434
+   rest med 2009 (2009-2009) 6/8/13/23/49 851k n35434 | imm 85±1 (allUS 6) n8258
+   Boston med 2010 (2009-2011) 3/6/15/24/51 85k n4130 | imm 88±3 (allUS 5) n1074
+   Minneapolis med 2010 (2007-2012) 4/7/20/18/51 27k n630 | imm 87±8 (allUS 6) n162
+   Austin med 2011 (2010-2012) 3/6/14/24/53 50k n2178 | imm 89±4 (allUS 4) n752
+   Dallas med 2011 (2011-2012) 4/5/13/24/54 189k n8885 | imm 88±2 (allUS 5) n2669
+   Phoenix med 2011 (2009-2012) 5/7/13/21/53 44k n1912 | imm 89±5 (allUS 2) n496
+   Seattle med 2013 (2013-2014) 2/3/9/21/65 113k n4694 | imm 94±2 (allUS 1) n1253
+
+## Filipino med 1999 (1999-2000) 15/17/19/23/26 1915k n99765 | imm 60±1 (allUS 22) n14810
+   San Diego med 1993 (1992-1994) 21/20/20/21/18 85k n4631 | imm 53±5 (allUS 30) n813
+   Inland Emp med 1995 (1994-1996) 16/21/21/23/19 65k n3479 | imm 64±6 (allUS 17) n609
+   Bay med 1996 (1995-1997) 17/20/20/22/21 203k n10772 | imm 57±4 (allUS 24) n1586
+   LA/OC med 1996 (1995-1996) 15/22/19/25/19 271k n15474 | imm 63±3 (allUS 19) n2234
+   Chicago med 1997 (1996-1998) 17/16/21/23/23 81k n3704 | imm 69±6 (allUS 17) n599
+   Hawaii med 1997 (1996-1999) 22/14/17/22/25 107k n5163 | imm 51±5 (allUS 33) n1027
+   Las Vegas med 1997 (1996-1999) 17/18/19/23/24 79k n3912 | imm 64±6 (allUS 23) n586
+   N/C Jersey med 1997 (1995-1998) 13/19/25/24/20 68k n3604 | imm 69±6 (allUS 13) n561
+   Portland med 1997 (1993-2000) 14/19/21/18/27 11k n517 | imm 38±19 (allUS 43) n71
+   Sacramento med 1997 (1996-1999) 17/17/20/26/20 38k n2086 | imm 61±7 (allUS 20) n436
+   Central Val med 1999 (1997-2000) 14/18/19/23/26 51k n2701 | imm 55±7 (allUS 20) n518
+   Seattle med 1999 (1998-2000) 13/17/20/23/27 51k n2634 | imm 58±7 (allUS 20) n446
+   DC med 2000 (1998-2001) 14/16/20/24/26 43k n2372 | imm 65±9 (allUS 18) n325
+   NYC med 2000 (1998-2001) 10/19/21/25/26 52k n2885 | imm 80±7 (allUS 12) n271
+   NYC suburbs med 2000 (1998-2001) 11/17/20/30/21 17k n1075 | imm 73±9 (allUS 8) n204
+   Philly med 2000 (1998-2003) 12/16/20/24/28 16k n729 | imm 68±16 (allUS 19) n97
+   Detroit med 2001 (1997-2002) 17/12/18/23/30 13k n516 | imm 68±15 (allUS 23) n78
+   Miami/S.FL med 2001 (1996-2003) 12/16/21/21/31 14k n724 | imm 78±13 (allUS 12) n80
+   Orlando/Tampa med 2001 (1999-2003) 13/12/22/23/29 19k n981 | imm 67±13 (allUS 21) n110
+   Phoenix med 2002 (2000-2004) 12/15/18/23/32 21k n1040 | imm 46±11 (allUS 27) n173
+   rest med 2003 (2003-2004) 13/14/16/23/35 517k n26380 | imm 58±3 (allUS 22) n3383
+   Boston med 2004 (2001-2005) 12/13/15/32/27 7k n405 | imm -
+   Houston med 2004 (2002-2005) 9/13/16/31/31 41k n1765 | imm 69±11 (allUS 15) n240
+   Dallas med 2005 (2003-2006) 7/13/17/31/32 25k n1312 | imm 65±11 (allUS 19) n210
+   Atlanta med 2006 (2002-2010) 9/12/13/22/44 8k n439 | imm -
+   Austin med 2006 (2000-2008) 9/14/18/23/36 6k n264 | imm -
+   Minneapolis med 2006 (2004-2009) 7/8/17/29/39 7k n201 | imm -
+
+## Japanese med 2001 (2001-2002) 19/11/16/16/38 307k n16050 | imm 46±4 (allUS 38) n1911
+   Inland Emp med 1987 (1981-1992) 38/16/11/18/16 3k n191 | imm -
+   Sacramento med 1992 (1984-1997) 33/14/19/12/23 3k n209 | imm -
+   LA/OC med 1995 (1994-1997) 25/15/17/17/25 45k n2461 | imm 53±8 (allUS 31) n376
+   Las Vegas med 1996 (1987-2002) 22/18/14/23/22 4k n201 | imm -
+   Hawaii med 1997 (1995-2000) 25/12/18/18/28 25k n1210 | imm 15±5 (allUS 71) n456
+   San Diego med 1999 (1995-2004) 22/12/15/19/31 10k n470 | imm -
+   Seattle med 1999 (1997-2003) 20/11/20/17/33 12k n640 | imm -
+   Portland med 2000 (1996-2005) 14/8/27/17/34 5k n234 | imm -
+   Phoenix med 2001 (1997-2006) 21/7/17/27/28 4k n175 | imm -
+   Bay med 2002 (2000-2004) 18/11/17/16/38 25k n1426 | imm 52±12 (allUS 32) n153
+   rest med 2003 (2001-2004) 20/9/16/14/41 83k n4325 | imm 44±8 (allUS 39) n364
+   N/C Jersey med 2004 (2000-2008) 11/11/20/16/42 9k n495 | imm -
+   DC med 2005 (2002-2010) 15/8/13/20/44 9k n455 | imm -
+   NYC med 2006 (2003-2008) 9/10/16/24/41 17k n760 | imm 81±16 (allUS 3) n63
+   Boston med 2009 (2005-2014) 8/8/19/15/50 6k n343 | imm -
+   Dallas med 2009 (2002-2012) 12/8/14/16/50 6k n327 | imm -
+   Chicago med 2011 (2006-2015) 10/11/15/12/52 8k n395 | imm -
+   Atlanta med 2013 (2007-2015) 7/4/14/19/56 4k n217 | imm -
+   NYC suburbs med 2013 (2004-2016) 15/10/13/8/54 6k n382 | imm -
+   Houston med 2015 (2010-2018) 6/4/17/9/64 5k n245 | imm -
+   Detroit med 2018 (2017-2019) 4/4/7/14/72 7k n302 | imm -
+
+## Korean med 1995 (1995-1996) 18/22/19/21/21 1019k n50841 | imm 68±2 (allUS 13) n7756
+   Hawaii med 1987 (1985-1989) 31/26/18/12/13 14k n708 | imm -
+   Minneapolis med 1988 (1985-1993) 24/32/11/13/20 9k n258 | imm -
+   Las Vegas med 1990 (1985-1993) 30/19/15/20/16 11k n555 | imm -
+   Orlando/Tampa med 1990 (1987-1994) 25/23/23/16/13 5k n261 | imm -
+   Sacramento med 1990 (1986-1996) 29/20/18/19/15 7k n381 | imm -
+   Central Val med 1992 (1987-1994) 22/25/28/13/13 5k n222 | imm -
+   Inland Emp med 1992 (1989-1995) 22/24/18/22/14 18k n898 | imm 73±11 (allUS 12) n135
+   Miami/S.FL med 1992 (1986-1998) 25/20/25/11/20 4k n204 | imm -
+   NYC suburbs med 1992 (1989-1994) 19/27/22/19/13 16k n1015 | imm 71±8 (allUS 9) n270
+   Philly med 1992 (1990-1995) 19/24/20/21/16 20k n832 | imm 64±12 (allUS 8) n140
+   Portland med 1992 (1988-1995) 20/26/22/14/18 9k n450 | imm 74±15 (allUS 15) n71
+   Chicago med 1993 (1991-1995) 21/22/19/21/17 32k n1502 | imm 62±9 (allUS 7) n260
+   LA/OC med 1993 (1992-1994) 19/24/20/21/16 203k n10311 | imm 68±3 (allUS 11) n1621
+   DC med 1994 (1993-1996) 19/23/20/24/14 65k n3360 | imm 72±5 (allUS 11) n694
+   rest med 1995 (1994-1996) 20/22/16/19/23 248k n12310 | imm 59±4 (allUS 22) n1400
+   N/C Jersey med 1996 (1995-1997) 13/20/24/23/19 64k n3201 | imm 74±5 (allUS 8) n650
+   NYC med 1996 (1995-1998) 13/24/21/22/20 54k n2646 | imm 76±8 (allUS 13) n265
+   Phoenix med 1996 (1990-2000) 24/19/14/17/26 10k n475 | imm 51±18 (allUS 31) n79
+   Seattle med 1997 (1994-1998) 17/22/18/22/21 42k n1999 | imm 67±8 (allUS 17) n325
+   Atlanta med 1998 (1997-1999) 15/18/20/24/22 33k n1655 | imm 75±8 (allUS 8) n265
+   Bay med 1999 (1998-2000) 17/18/15/23/26 57k n3049 | imm 74±6 (allUS 9) n549
+   San Diego med 1999 (1996-2002) 19/15/18/21/27 14k n701 | imm 77±13 (allUS 10) n96
+   Houston med 2000 (1997-2003) 15/14/19/20/31 13k n618 | imm 79±13 (allUS 7) n116
+   Dallas med 2001 (2000-2003) 12/15/19/27/28 29k n1355 | imm 83±7 (allUS 6) n277
+   Detroit med 2001 (1999-2004) 13/18/14/25/31 13k n523 | imm 77±16 (allUS 1) n66
+   Austin med 2004 (2001-2008) 13/14/12/23/38 8k n384 | imm -
+   Boston med 2005 (2002-2007) 12/15/12/22/39 16k n968 | imm 59±12 (allUS 13) n141
+
+## Vietnamese med 1995 (1995-1996) 13/18/25/18/25 1249k n61057 | imm 80±1 (allUS 10) n11644
+   San Diego med 1992 (1991-1993) 17/23/24/15/20 32k n1628 | imm 83±6 (allUS 9) n288
+   Bay med 1993 (1992-1993) 13/23/27/17/19 129k n7417 | imm 83±3 (allUS 11) n1270
+   DC med 1993 (1992-1994) 18/18/29/17/19 44k n2410 | imm 84±6 (allUS 10) n424
+   Hawaii med 1993 (1991-1997) 15/24/25/20/16 8k n367 | imm -
+   LA/OC med 1993 (1993-1993) 14/22/26/16/21 218k n11986 | imm 81±3 (allUS 9) n1955
+   Inland Emp med 1994 (1992-1997) 13/23/21/15/27 22k n1164 | imm 78±8 (allUS 15) n243
+   Las Vegas med 1994 (1991-1999) 22/16/21/16/25 9k n422 | imm 83±12 (allUS 14) n77
+   Minneapolis med 1994 (1993-1996) 10/21/34/20/16 12k n364 | imm 79±12 (allUS 11) n91
+   N/C Jersey med 1994 (1992-2000) 17/19/21/20/24 9k n436 | imm 88±10 (allUS 4) n80
+   Sacramento med 1994 (1992-1995) 9/26/24/16/24 23k n1320 | imm 82±7 (allUS 6) n278
+   NYC med 1995 (1992-1998) 12/23/24/17/23 10k n536 | imm 96±7 (allUS 2) n72
+   Portland med 1995 (1994-1998) 13/17/27/18/25 20k n970 | imm 81±9 (allUS 8) n179
+   Central Val med 1996 (1992-2000) 11/25/20/23/21 12k n574 | imm 86±9 (allUS 5) n140
+   Orlando/Tampa med 1996 (1994-1998) 12/17/27/16/27 24k n1146 | imm 80±8 (allUS 14) n252
+   Phoenix med 1996 (1995-2000) 10/21/23/22/23 16k n784 | imm 75±10 (allUS 15) n169
+   Dallas med 1997 (1995-1998) 14/17/24/18/27 60k n2927 | imm 79±5 (allUS 9) n744
+   Seattle med 1997 (1995-1999) 11/17/27/19/27 48k n2255 | imm 85±5 (allUS 8) n444
+   Austin med 1998 (1993-2001) 13/17/24/16/30 11k n487 | imm 73±13 (allUS 14) n86
+   Chicago med 1998 (1996-2001) 12/20/20/22/26 16k n712 | imm 92±8 (allUS 6) n97
+   Houston med 1998 (1996-2000) 16/14/22/19/29 93k n3958 | imm 77±5 (allUS 10) n795
+   Philly med 1998 (1996-2000) 8/18/28/22/23 24k n945 | imm 91±6 (allUS 4) n206
+   Boston med 1999 (1997-2001) 6/17/27/18/32 31k n1292 | imm 86±7 (allUS 9) n242
+   rest med 1999 (1998-1999) 12/15/25/20/29 331k n14806 | imm 77±2 (allUS 13) n3040
+   Atlanta med 2000 (1999-2003) 5/11/29/20/34 27k n1307 | imm 85±8 (allUS 3) n247
+   Miami/S.FL med 2001 (1997-2004) 14/14/19/24/30 12k n506 | imm 91±9 (allUS 5) n87
+   Detroit med 2002 (1998-2009) 8/13/22/19/38 6k n220 | imm -
+
+## Pakistani med 2004 (2004-2005) 6/12/21/24/38 369k n16155 | imm 77±2 (allUS 7) n5231
+   Miami/S.FL med 1998 (1993-2001) 9/19/27/26/18 6k n210 | imm 85±12 (allUS 2) n65
+   LA/OC med 1999 (1995-2001) 10/19/21/21/28 12k n553 | imm 73±12 (allUS 14) n159
+   Atlanta med 2001 (1998-2007) 4/17/24/20/35 7k n347 | imm 66±12 (allUS 7) n132
+   Dallas med 2002 (2001-2006) 5/14/24/21/37 22k n994 | imm 81±7 (allUS 2) n311
+   Inland Emp med 2002 (2000-2008) 7/9/20/30/35 5k n228 | imm 72±14 (allUS 14) n81
+   Chicago med 2003 (2001-2006) 7/13/21/23/36 26k n1059 | imm 78±7 (allUS 6) n329
+   DC med 2003 (2001-2006) 7/13/21/26/34 30k n1318 | imm 70±7 (allUS 13) n488
+   Houston med 2003 (2001-2005) 6/12/22/23/37 34k n1200 | imm 73±8 (allUS 10) n312
+   N/C Jersey med 2003 (2001-2005) 4/11/23/25/37 20k n1046 | imm 75±6 (allUS 6) n383
+   Austin med 2004 (2001-2007) 4/10/19/31/36 4k n200 | imm 70±17 (allUS 9) n63
+   Bay med 2004 (2001-2007) 6/14/21/24/36 12k n607 | imm 75±9 (allUS 4) n213
+   NYC suburbs med 2004 (2000-2007) 5/12/24/26/34 16k n766 | imm 80±7 (allUS 6) n249
+   Seattle med 2004 (2000-2009) 6/14/17/28/36 4k n197 | imm 73±15 (allUS 7) n76
+   Boston med 2005 (2002-2009) 3/9/23/25/40 6k n258 | imm 87±11 (allUS 0) n73
+   Detroit med 2005 (2000-2008) 6/11/21/25/37 8k n279 | imm 80±11 (allUS 6) n103
+   NYC med 2005 (2002-2008) 4/11/21/24/39 32k n1481 | imm 83±5 (allUS 6) n456
+   Orlando/Tampa med 2005 (2000-2007) 7/10/21/33/29 4k n188 | imm -
+   Sacramento med 2007 (2003-2010) 6/10/16/27/42 6k n280 | imm 78±12 (allUS 10) n103
+   rest med 2007 (2005-2008) 5/10/19/23/43 93k n4043 | imm 79±3 (allUS 7) n1222
+   Central Val med 2008 (2004-2012) 9/9/15/20/47 7k n334 | imm 78±9 (allUS 1) n163
+   Philly med 2008 (2004-2011) 4/11/13/24/48 7k n249 | imm 78±14 (allUS 0) n102
+
+## Bangladeshi med 2010 (2009-2010) 2/6/17/23/51 190k n8481 | imm 89±2 (allUS 4) n2123
+   LA/OC med 2006 (2004-2009) 4/9/22/22/42 7k n355 | imm -
+   NYC suburbs med 2006 (2002-2007) 2/13/17/35/32 5k n303 | imm 90±9 (allUS 5) n81
+   Atlanta med 2008 (2006-2010) 2/12/17/23/46 4k n219 | imm -
+   Dallas med 2009 (2007-2012) 4/5/21/22/49 5k n270 | imm 88±11 (allUS 0) n76
+   Detroit med 2009 (2008-2012) 2/4/20/24/49 12k n380 | imm 86±10 (allUS 4) n101
+   N/C Jersey med 2009 (2006-2010) 2/8/18/28/43 5k n254 | imm 78±13 (allUS 2) n79
+   NYC med 2009 (2008-2010) 2/6/18/25/49 70k n3165 | imm 93±3 (allUS 2) n856
+   Philly med 2009 (2005-2012) 3/3/16/32/47 5k n176 | imm -
+   DC med 2011 (2008-2013) 4/7/16/20/54 11k n491 | imm 93±7 (allUS 2) n134
+   rest med 2013 (2012-2014) 2/5/14/19/61 42k n1863 | imm 87±5 (allUS 7) n388
+
+## Hmong med 1991 (1990-1991) 13/33/26/16/11 101k n4006 | imm 47±3 (allUS 40) n3796
+   Sacramento med 1989 (1988-1991) 14/37/29/8/12 10k n490 | imm 43±7 (allUS 44) n510
+   Central Val med 1990 (1989-1992) 11/34/31/12/11 14k n794 | imm 40±5 (allUS 44) n836
+   rest med 1991 (1990-1992) 13/32/26/19/9 40k n1605 | imm 44±4 (allUS 41) n1501
+   Minneapolis med 1992 (1991-1994) 11/31/26/19/14 30k n741 | imm 57±6 (allUS 33) n691
+
+## Cambodian med 1989 (1988-1990) 8/43/12/17/20 152k n7014 | imm 63±4 (allUS 27) n1685
+   San Diego med 1984 (1983-1990) 10/51/5/18/17 3k n163 | imm -
+   Central Val med 1985 (1985-1986) 11/53/9/13/13 10k n497 | imm 42±11 (allUS 51) n219
+   LA/OC med 1986 (1985-1988) 10/47/10/15/17 23k n1233 | imm 81±8 (allUS 9) n262
+   Seattle med 1986 (1984-1990) 9/47/14/12/19 11k n483 | imm 67±15 (allUS 8) n106
+   Bay med 1987 (1985-1990) 10/45/11/12/22 8k n405 | imm 81±14 (allUS 11) n64
+   DC med 1987 (1984-1994) 10/45/17/13/16 4k n201 | imm -
+   Philly med 1988 (1984-1998) 4/46/15/19/15 7k n191 | imm 82±14 (allUS 18) n66
+   Dallas med 1989 (1985-1996) 8/46/15/17/13 3k n156 | imm -
+   Inland Emp med 1989 (1984-1996) 11/40/14/24/11 3k n174 | imm -
+   Boston med 1992 (1989-1997) 3/44/12/18/24 15k n621 | imm 68±10 (allUS 23) n176
+   rest med 1992 (1989-1995) 8/39/11/19/23 43k n1902 | imm 55±7 (allUS 29) n418
+
+## Laotian med 1984 (1984-1985) 17/51/14/11/7 100k n4341 | imm 66±5 (allUS 24) n810
+   Bay med 1984 (1981-1988) 15/49/14/18/5 4k n197 | imm -
+   Dallas med 1984 (1981-1987) 21/43/15/11/9 5k n218 | imm -
+   rest med 1984 (1983-1986) 17/49/14/11/8 47k n2026 | imm 67±7 (allUS 25) n401
+   Central Val med 1985 (1982-1987) 16/55/15/7/6 5k n263 | imm -
+   LA/OC med 1985 (1982-1987) 17/48/21/10/4 4k n179 | imm -
+   San Diego med 1986 (1981-1987) 19/55/11/10/6 4k n180 | imm -
+   Seattle med 1986 (1982-1989) 10/59/13/11/7 3k n150 | imm -
+
+INDIAN BY LANG
+Hindi med 2010 (2010-2011) 5/7/13/23/52 746k n32861 | hh imm 91±1 (allUS 3) n8243
+Urdu med 2004 (2003-2005) 8/11/18/25/37 91k n4028 | hh imm 78±3 (allUS 5) n1515
+Bengali med 2008 (2007-2009) 4/8/18/25/45 155k n7299 | hh imm 89±2 (allUS 3) n1877
+Punjabi med 2004 (2003-2005) 6/11/21/24/37 225k n9669 | hh imm 84±2 (allUS 5) n2440
+Marathi med 2011 (2010-2011) 4/4/14/25/54 107k n4768 | hh imm 93±2 (allUS 3) n1351
+Gujarati med 2002 (2001-2002) 10/15/19/25/31 357k n16900 | hh imm 77±2 (allUS 10) n3841
+Telugu med 2012 (2011-2012) 2/3/12/27/57 415k n16785 | hh imm 95±1 (allUS 1) n5645
+Kannada med 2012 (2011-2013) 4/5/14/21/57 75k n3528 | hh imm 94±3 (allUS 2) n982
+Malayalam med 2006 (2005-2006) 6/10/17/27/39 168k n8035 | hh imm 89±2 (allUS 4) n2321
+Tamil med 2011 (2011-2011) 3/5/14/24/55 270k n12136 | hh imm 93±1 (allUS 3) n3617
+English-only med 2002 (2001-2002) 10/14/19/22/34 460k n21354 | hh imm 57±2 (allUS 22) n4152 kid share 11 nohl 230
+
+- Hindi
+   NYC suburbs med 2000 (1999-2002) 12/16/19/27/26 14k n737 | imm 82±9 (allUS 9) n162
+   DC med 2004 (2003-2006) 8/12/17/29/35 34k n1733 | imm 89±4 (allUS 2) n502
+   Miami/S.FL med 2004 (2002-2007) 7/10/16/35/32 7k n313 | imm 82±14 (allUS 2) n71
+   LA/OC med 2005 (2004-2007) 11/12/15/22/41 30k n1405 | imm 87±6 (allUS 2) n258
+   Sacramento med 2005 (2002-2009) 6/11/15/27/41 7k n340 | imm 91±9 (allUS 3) n97
+   Inland Emp med 2006 (2002-2009) 6/9/19/28/38 6k n272 | imm -
+   NYC med 2006 (2003-2008) 7/11/17/25/40 21k n932 | imm 80±11 (allUS 10) n137
+   Orlando/Tampa med 2007 (2005-2011) 9/7/13/25/46 9k n383 | imm 79±12 (allUS 0) n93
+   Houston med 2008 (2006-2009) 6/9/13/27/45 25k n1018 | imm 79±11 (allUS 5) n246
+   Philly med 2008 (2006-2010) 6/6/16/27/46 16k n593 | imm 93±6 (allUS 3) n177
+   Central Val med 2009 (2002-2012) 6/7/19/18/50 6k n258 | imm 69±16 (allUS 20) n65
+   Chicago med 2009 (2008-2011) 8/9/14/21/48 34k n1401 | imm 90±5 (allUS 5) n328
+   Detroit med 2009 (2006-2013) 6/8/18/18/50 13k n455 | imm 98±4 (allUS 0) n119
+   Minneapolis med 2010 (2003-2013) 1/7/23/17/52 6k n148 | imm -
+   N/C Jersey med 2010 (2009-2011) 4/6/13/25/52 74k n3427 | imm 93±2 (allUS 2) n1021
+   Phoenix med 2010 (2008-2014) 2/7/13/25/53 11k n464 | imm 96±7 (allUS 1) n114
+   Atlanta med 2011 (2010-2012) 3/6/13/22/56 25k n1040 | imm 94±6 (allUS 3) n243
+   Bay med 2011 (2011-2012) 4/5/13/23/55 99k n4680 | imm 95±2 (allUS 3) n1307
+   Boston med 2011 (2010-2013) 3/4/14/24/55 27k n1286 | imm 97±3 (allUS 1) n296
+   Portland med 2011 (2009-2014) 3/5/13/24/56 5k n195 | imm -
+   San Diego med 2011 (2008-2013) 5/4/7/28/55 8k n364 | imm 89±11 (allUS 7) n123
+   Austin med 2013 (2011-2014) 1/3/13/23/60 11k n453 | imm 92±8 (allUS 3) n155
+   Dallas med 2014 (2013-2015) 2/4/11/21/62 40k n1864 | imm 93±3 (allUS 0) n542
+   Seattle med 2015 (2015-2016) 1/2/5/19/73 34k n1395 | imm 96±3 (allUS 2) n366
+
+- Urdu
+   LA/OC med 1996 (1989-2006) 19/17/21/24/18 3k n149 | imm -
+   Chicago med 2002 (2000-2005) 11/13/19/24/34 17k n603 | imm 62±10 (allUS 11) n226
+   Houston med 2003 (2000-2008) 6/10/23/24/37 6k n265 | imm 44±23 (allUS 5) n67
+   NYC med 2003 (1999-2008) 4/13/23/26/34 3k n172 | imm -
+   NYC suburbs med 2003 (1998-2008) 7/14/22/25/32 3k n155 | imm -
+   DC med 2004 (2001-2007) 10/13/12/28/37 6k n240 | imm 77±11 (allUS 7) n112
+   N/C Jersey med 2005 (2002-2009) 4/9/19/27/41 6k n293 | imm 84±11 (allUS 3) n97
+   Dallas med 2008 (2005-2011) 8/7/17/24/45 7k n327 | imm 86±9 (allUS 5) n145
+   Atlanta med 2009 (1997-2013) 6/20/12/13/49 3k n128 | imm 74±17 (allUS 2) n62
+   Bay med 2009 (2005-2014) 6/5/16/23/50 4k n214 | imm 87±10 (allUS 0) n80
+
+- Bengali
+   NYC suburbs med 2001 (1998-2003) 8/11/24/31/26 3k n173 | imm 71±16 (allUS 0) n63
+   Houston med 2002 (1996-2007) 16/12/16/22/34 3k n115 | imm -
+   Chicago med 2005 (2000-2011) 3/14/21/19/44 3k n137 | imm -
+   DC med 2005 (2001-2007) 5/9/23/28/34 8k n380 | imm 93±7 (allUS 1) n108
+   NYC med 2005 (2003-2006) 4/10/23/25/38 32k n1712 | imm 83±5 (allUS 7) n432
+   Bay med 2007 (2005-2010) 3/5/22/25/45 8k n454 | imm 90±7 (allUS 7) n136
+   LA/OC med 2007 (2002-2010) 6/13/18/21/42 5k n266 | imm -
+   Atlanta med 2008 (2003-2009) 4/9/13/41/34 4k n192 | imm -
+   Detroit med 2008 (2004-2012) 4/8/18/22/48 8k n275 | imm 89±9 (allUS 0) n99
+   N/C Jersey med 2008 (2006-2010) 5/7/16/27/46 12k n586 | imm 98±3 (allUS 1) n135
+   Philly med 2009 (2005-2010) 3/7/16/35/40 7k n216 | imm -
+   Dallas med 2010 (2007-2013) 2/7/15/25/50 6k n326 | imm 95±8 (allUS 3) n73
+   Seattle med 2012 (2010-2015) 2/3/7/25/64 3k n115 | imm -
+   Boston med 2013 (2007-2015) 2/7/12/22/58 4k n198 | imm -
+
+- Punjabi
+   DC med 1996 (1994-1998) 9/18/34/19/20 8k n377 | imm 72±13 (allUS 10) n110
+   Houston med 1998 (1995-2006) 9/15/28/17/31 3k n106 | imm -
+   Inland Emp med 2000 (1997-2006) 6/15/28/19/31 5k n206 | imm -
+   LA/OC med 2001 (1999-2003) 8/17/20/27/28 8k n403 | imm 76±14 (allUS 12) n94
+   Chicago med 2002 (1998-2008) 9/13/22/20/35 4k n191 | imm -
+   N/C Jersey med 2002 (2000-2006) 6/11/24/29/29 10k n439 | imm 88±9 (allUS 4) n110
+   Bay med 2003 (2001-2005) 7/12/21/27/32 26k n1267 | imm 83±6 (allUS 8) n318
+   Dallas med 2003 (1999-2008) 6/7/29/28/31 4k n167 | imm -
+   NYC med 2003 (1999-2006) 5/14/24/21/35 14k n696 | imm 87±11 (allUS 9) n101
+   Detroit med 2004 (2000-2008) 8/9/21/27/36 5k n169 | imm -
+   NYC suburbs med 2004 (2001-2008) 4/13/19/29/35 5k n308 | imm 81±11 (allUS 10) n101
+   Sacramento med 2005 (2003-2009) 4/13/20/21/42 16k n669 | imm 78±8 (allUS 6) n205
+   Central Val med 2007 (2005-2009) 6/10/18/21/45 44k n1651 | imm 89±4 (allUS 4) n469
+   Philly med 2007 (1999-2014) 7/3/26/24/40 3k n125 | imm -
+   Seattle med 2007 (2004-2011) 5/4/21/23/47 11k n467 | imm 94±8 (allUS 0) n105
+
+- Marathi
+   DC med 2003 (2001-2008) 4/4/21/34/37 5k n228 | imm 90±10 (allUS 6) n81
+   LA/OC med 2005 (2003-2011) 13/7/12/26/42 3k n151 | imm -
+   N/C Jersey med 2007 (2006-2009) 4/6/17/29/44 10k n559 | imm 94±5 (allUS 4) n162
+   Atlanta med 2009 (2006-2015) 3/1/19/28/50 4k n187 | imm -
+   Bay med 2009 (2007-2010) 2/3/19/27/49 15k n785 | imm 95±4 (allUS 3) n261
+   Houston med 2009 (2003-2013) 3/8/6/35/47 4k n154 | imm -
+   Boston med 2012 (2009-2015) 1/2/9/29/59 5k n229 | imm -
+   Chicago med 2012 (2011-2014) 2/4/11/20/63 4k n177 | imm -
+   Dallas med 2013 (2010-2015) 0/0/14/19/67 5k n232 | imm 86±11 (allUS 7) n76
+   Detroit med 2014 (2011-2017) 0/1/14/17/68 3k n120 | imm -
+   Phoenix med 2014 (2011-2018) 2/2/6/18/71 3k n105 | imm -
+   Seattle med 2014 (2012-2016) 3/0/8/20/69 4k n167 | imm -
+
+- Gujarati
+   NYC suburbs med 1992 (1989-1997) 11/31/25/19/15 5k n304 | imm 72±15 (allUS 3) n72
+   Inland Emp med 1993 (1989-1997) 11/32/22/16/19 4k n230 | imm -
+   LA/OC med 1995 (1992-1998) 18/23/17/24/19 14k n710 | imm 75±12 (allUS 12) n127
+   Orlando/Tampa med 1996 (1994-2003) 15/18/22/23/23 7k n345 | imm 54±17 (allUS 31) n102
+   Miami/S.FL med 1997 (1993-2003) 11/18/27/21/23 3k n159 | imm -
+   Atlanta med 1999 (1998-2001) 9/13/28/22/28 13k n685 | imm 64±10 (allUS 18) n177
+   NYC med 1999 (1996-2005) 10/17/25/17/31 7k n283 | imm -
+   Chicago med 2000 (1998-2002) 11/17/20/22/29 36k n1530 | imm 79±7 (allUS 11) n339
+   DC med 2000 (1997-2002) 14/14/20/24/28 9k n499 | imm 73±13 (allUS 13) n114
+   Phoenix med 2000 (1995-2005) 17/15/17/21/30 3k n141 | imm -
+   Sacramento med 2000 (1991-2004) 13/17/18/26/25 2k n108 | imm -
+   Detroit med 2001 (1998-2006) 7/14/22/26/29 8k n284 | imm 71±18 (allUS 4) n60
+   Houston med 2001 (1998-2003) 12/13/22/23/30 15k n530 | imm 78±12 (allUS 6) n110
+   San Diego med 2001 (1997-2004) 10/7/26/41/16 3k n124 | imm -
+   N/C Jersey med 2002 (2001-2003) 7/15/19/29/30 60k n3089 | imm 82±5 (allUS 10) n649
+   Philly med 2002 (1999-2004) 9/14/22/27/29 13k n586 | imm 76±11 (allUS 3) n134
+   Austin med 2004 (2001-2008) 10/13/13/27/37 3k n186 | imm -
+   Bay med 2004 (2002-2006) 11/13/15/23/37 18k n951 | imm 76±7 (allUS 8) n302
+   Dallas med 2005 (2001-2006) 10/12/19/24/34 13k n707 | imm 73±9 (allUS 7) n190
+   Boston med 2008 (2006-2011) 6/8/15/23/47 8k n427 | imm 75±12 (allUS 11) n113
+   Seattle med 2011 (2007-2013) 3/5/10/27/56 4k n208 | imm 93±12 (allUS 0) n63
+
+- Telugu
+   DC med 2006 (2005-2007) 2/3/16/44/36 23k n933 | imm 97±3 (allUS 1) n371
+   NYC suburbs med 2007 (2002-2011) 9/4/16/30/41 2k n120 | imm -
+   N/C Jersey med 2009 (2007-2010) 2/4/14/31/49 32k n1553 | imm 94±3 (allUS 1) n507
+   LA/OC med 2010 (2006-2014) 6/9/10/25/51 8k n344 | imm 96±5 (allUS 1) n117
+   Sacramento med 2010 (2006-2015) 2/5/13/27/53 3k n176 | imm -
+   Atlanta med 2011 (2008-2013) 2/1/15/29/53 19k n765 | imm 95±4 (allUS 2) n311
+   Bay med 2011 (2010-2012) 1/3/16/25/54 37k n1862 | imm 93±3 (allUS 2) n660
+   Chicago med 2011 (2008-2013) 3/6/15/24/52 16k n613 | imm 94±5 (allUS 0) n192
+   Minneapolis med 2011 (2006-2015) 2/2/14/25/57 5k n103 | imm -
+   Philly med 2011 (2008-2013) 2/3/12/29/54 10k n326 | imm 97±4 (allUS 1) n118
+   Portland med 2011 (2007-2014) 2/1/11/29/57 3k n117 | imm -
+   Austin med 2012 (2010-2013) 1/4/13/24/59 13k n517 | imm 97±4 (allUS 2) n202
+   Boston med 2012 (2010-2013) 1/3/14/23/59 10k n439 | imm 93±6 (allUS 0) n147
+   Orlando/Tampa med 2012 (2009-2015) 1/3/15/21/60 6k n240 | imm 94±11 (allUS 2) n72
+   San Diego med 2012 (2010-2014) 2/3/9/20/66 4k n183 | imm 94±9 (allUS 0) n68
+   Central Val med 2013 (2010-2015) 3/5/9/22/62 5k n186 | imm 96±8 (allUS 1) n61
+   Detroit med 2013 (2009-2014) 1/6/15/20/58 11k n358 | imm 97±5 (allUS 1) n99
+   Houston med 2013 (2012-2014) 2/2/10/23/62 12k n408 | imm 91±8 (allUS 1) n118
+   Phoenix med 2013 (2012-2015) 2/4/9/22/63 8k n305 | imm 94±9 (allUS 0) n98
+   Dallas med 2014 (2013-2015) 1/2/10/26/61 42k n1784 | imm 96±3 (allUS 1) n663
+   Seattle med 2014 (2013-2015) 0/1/6/21/71 18k n660 | imm 97±3 (allUS 1) n213
+   Miami/S.FL med 2015 (2008-2017) 5/2/14/19/61 3k n120 | imm -
+
+- Kannada
+   Chicago med 2003 (1999-2007) 4/8/27/27/34 2k n108 | imm -
+   DC med 2004 (1999-2014) 4/7/25/21/43 2k n125 | imm -
+   LA/OC med 2006 (2003-2011) 8/10/5/30/46 2k n109 | imm -
+   N/C Jersey med 2010 (2006-2013) 5/5/17/23/51 5k n244 | imm 100±3 (allUS 0) n67
+   Bay med 2011 (2010-2013) 2/5/15/23/56 14k n729 | imm 98±3 (allUS 0) n225
+   Boston med 2013 (2010-2017) 0/3/11/15/69 3k n117 | imm -
+   Atlanta med 2014 (2008-2014) 3/3/14/20/60 3k n131 | imm -
+   Dallas med 2014 (2012-2016) 0/2/15/21/62 4k n230 | imm 98±6 (allUS 1) n61
+   Detroit med 2014 (2005-2018) 2/2/16/26/54 3k n110 | imm -
+   Seattle med 2015 (2013-2015) 1/4/6/16/74 5k n203 | imm -
+
+- Malayalam
+   NYC suburbs med 1998 (1995-2000) 9/25/21/22/23 10k n583 | imm 81±8 (allUS 9) n182
+   NYC med 2000 (1994-2004) 8/23/15/26/28 5k n259 | imm -
+   Miami/S.FL med 2003 (2002-2004) 9/9/14/44/24 3k n147 | imm -
+   Chicago med 2004 (2001-2006) 7/10/24/23/36 12k n519 | imm 85±9 (allUS 3) n138
+   N/C Jersey med 2004 (2001-2006) 6/11/18/33/33 10k n542 | imm 89±7 (allUS 2) n171
+   Orlando/Tampa med 2004 (1999-2006) 10/12/17/29/31 3k n175 | imm -
+   Atlanta med 2005 (2005-2010) 4/7/21/28/40 5k n238 | imm 97±7 (allUS 1) n91
+   DC med 2005 (2001-2006) 8/11/20/26/35 5k n289 | imm 83±12 (allUS 7) n86
+   Dallas med 2005 (2003-2006) 6/9/20/31/34 17k n899 | imm 93±5 (allUS 5) n250
+   Houston med 2005 (2004-2006) 11/11/15/32/31 17k n677 | imm 83±8 (allUS 14) n181
+   Philly med 2005 (2002-2008) 5/15/13/28/39 9k n334 | imm 90±9 (allUS 3) n100
+   Boston med 2006 (2004-2011) 4/8/16/29/43 3k n170 | imm -
+   Austin med 2007 (2006-2013) 1/1/20/30/48 2k n106 | imm -
+   LA/OC med 2008 (2004-2012) 6/15/8/23/48 3k n157 | imm -
+   Bay med 2010 (2009-2012) 2/6/10/26/56 9k n445 | imm 96±5 (allUS 0) n153
+   Detroit med 2010 (2004-2014) 4/10/24/11/52 4k n142 | imm -
+   Seattle med 2010 (2008-2013) 3/3/9/35/51 4k n188 | imm 98±5 (allUS 0) n80
+
+- Tamil
+   NYC med 2003 (1998-2011) 5/14/19/22/39 2k n122 | imm -
+   DC med 2004 (2001-2006) 5/8/22/31/33 12k n600 | imm 89±8 (allUS 4) n182
+   NYC suburbs med 2005 (2002-2008) 6/11/16/33/35 2k n136 | imm -
+   Houston med 2006 (2004-2009) 5/5/14/37/39 8k n307 | imm 93±9 (allUS 2) n96
+   Detroit med 2008 (2003-2009) 4/9/17/32/38 6k n236 | imm -
+   LA/OC med 2008 (2006-2010) 4/5/16/32/43 8k n375 | imm 94±7 (allUS 2) n112
+   Sacramento med 2008 (2003-2012) 3/8/21/27/41 2k n102 | imm -
+   Chicago med 2009 (2006-2011) 7/7/19/19/49 10k n462 | imm 96±5 (allUS 2) n122
+   Miami/S.FL med 2009 (1998-2013) 10/6/22/14/48 2k n110 | imm -
+   Bay med 2010 (2008-2011) 2/6/16/26/50 36k n1881 | imm 94±3 (allUS 3) n616
+   Portland med 2010 (2004-2011) 0/2/26/22/50 2k n113 | imm -
+   San Diego med 2010 (2008-2013) 5/5/9/29/52 3k n140 | imm -
+   Atlanta med 2011 (2010-2013) 3/4/14/22/57 11k n501 | imm 90±8 (allUS 2) n173
+   Austin med 2011 (2007-2013) 3/8/11/25/53 8k n325 | imm 99±3 (allUS 0) n112
+   Boston med 2011 (2007-2014) 1/5/16/24/54 7k n368 | imm 95±6 (allUS 0) n130
+   N/C Jersey med 2011 (2009-2012) 1/4/17/23/55 20k n999 | imm 92±5 (allUS 6) n341
+   Philly med 2011 (2007-2015) 2/5/12/26/56 5k n213 | imm -
+   Dallas med 2012 (2011-2013) 1/2/11/26/59 22k n971 | imm 93±5 (allUS 4) n312
+   Phoenix med 2012 (2010-2013) 1/4/14/21/60 6k n248 | imm 90±11 (allUS 0) n84
+   Seattle med 2012 (2011-2014) 1/4/8/24/64 10k n441 | imm 97±5 (allUS 1) n143
+   Orlando/Tampa med 2013 (2012-2015) 3/2/11/17/67 3k n148 | imm -

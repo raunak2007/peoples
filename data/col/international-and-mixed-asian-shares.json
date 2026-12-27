@@ -1,0 +1,344 @@
+{
+ "CMU": {
+  "A": 0.5899,
+  "Chinese": 0.3433,
+  "Taiw": 0.0307,
+  "Indian": 0.1068,
+  "Korean": 0.0345,
+  "Viet": 0.0107,
+  "mixed_part_asian": 0.4844
+ },
+ "JHU": {
+  "A": 0.6424,
+  "Chinese": 0.2618,
+  "Taiw": 0.035,
+  "Indian": 0.087,
+  "Korean": 0.0404,
+  "Viet": 0.0404,
+  "mixed_part_asian": 0.5046
+ },
+ "Stony Brook": {
+  "A": 0.6626,
+  "Chinese": 0.3326,
+  "Taiw": 0.0312,
+  "Indian": 0.0871,
+  "Korean": 0.1407,
+  "Viet": 0.0094,
+  "mixed_part_asian": 0.636
+ },
+ "Rice": {
+  "A": 0.5741,
+  "Chinese": 0.3914,
+  "Taiw": 0.0383,
+  "Indian": 0.0465,
+  "Korean": 0.0312,
+  "Viet": 0.0135,
+  "mixed_part_asian": 0.4505
+ },
+ "Harvard/MIT": {
+  "A": 0.4264,
+  "Chinese": 0.1217,
+  "Taiw": 0.0019,
+  "Indian": 0.0482,
+  "Korean": 0.0094,
+  "Viet": 0.038,
+  "mixed_part_asian": 0.5313
+ },
+ "Cornell": {
+  "A": 0.66,
+  "Chinese": 0.3894,
+  "Taiw": 0.0015,
+  "Indian": 0.1462,
+  "Korean": 0.1423,
+  "Viet": 0.0037,
+  "mixed_part_asian": 0.6265
+ },
+ "Yale": {
+  "A": 0.3416,
+  "Chinese": 0.1208,
+  "Taiw": 0.0485,
+  "Indian": 0.0399,
+  "Korean": 0.0185,
+  "Viet": 0.0205,
+  "mixed_part_asian": 0.3631
+ },
+ "UIUC": {
+  "A": 0.7679,
+  "Chinese": 0.4551,
+  "Taiw": 0.0537,
+  "Indian": 0.0755,
+  "Korean": 0.0936,
+  "Viet": 0.0077,
+  "mixed_part_asian": 0.5787
+ },
+ "USC": {
+  "A": 0.7344,
+  "Chinese": 0.385,
+  "Taiw": 0.0041,
+  "Indian": 0.1056,
+  "Korean": 0.0342,
+  "Viet": 0.017,
+  "mixed_part_asian": 0.67
+ },
+ "Princeton": {
+  "A": 0.4178,
+  "Chinese": 0.1333,
+  "Taiw": 0.0034,
+  "Indian": 0.017,
+  "Korean": 0.0079,
+  "Viet": 0.0087,
+  "mixed_part_asian": 0.6146
+ },
+ "UVA": {
+  "A": 0.5352,
+  "Chinese": 0.2278,
+  "Taiw": 0.021,
+  "Indian": 0.0963,
+  "Korean": 0.019,
+  "Viet": 0.0394,
+  "mixed_part_asian": 0.3947
+ },
+ "Michigan": {
+  "A": 0.7177,
+  "Chinese": 0.3578,
+  "Taiw": 0.0034,
+  "Indian": 0.0699,
+  "Korean": 0.1253,
+  "Viet": 0.0273,
+  "mixed_part_asian": 0.424
+ },
+ "Brown": {
+  "A": 0.5585,
+  "Chinese": 0.1444,
+  "Taiw": 0.0358,
+  "Indian": 0.0475,
+  "Korean": 0.0385,
+  "Viet": 0.0086,
+  "mixed_part_asian": 0.4641
+ },
+ "Stanford": {
+  "A": 0.4267,
+  "Chinese": 0.2206,
+  "Taiw": 0.0054,
+  "Indian": 0.0271,
+  "Korean": 0.0188,
+  "Viet": 0.0782,
+  "mixed_part_asian": 0.6471
+ },
+ "Columbia": {
+  "A": 0.6543,
+  "Chinese": 0.3444,
+  "Taiw": 0.002,
+  "Indian": 0.0886,
+  "Korean": 0.0631,
+  "Viet": 0.0051,
+  "mixed_part_asian": 0.3936
+ },
+ "UNC": {
+  "A": 0.448,
+  "Chinese": 0.2508,
+  "Taiw": 0.0063,
+  "Indian": 0.0965,
+  "Korean": 0.0145,
+  "Viet": 0.0161,
+  "mixed_part_asian": 0.3871
+ },
+ "Duke": {
+  "A": 0.5298,
+  "Chinese": 0.3198,
+  "Taiw": 0.0063,
+  "Indian": 0.1002,
+  "Korean": 0.0145,
+  "Viet": 0.0161,
+  "mixed_part_asian": 0.4905
+ },
+ "Emory": {
+  "A": 0.582,
+  "Chinese": 0.4094,
+  "Taiw": 0.0082,
+  "Indian": 0.041,
+  "Korean": 0.019,
+  "Viet": 0.0211,
+  "mixed_part_asian": 0.3479
+ },
+ "Berkeley": {
+  "A": 0.7389,
+  "Chinese": 0.428,
+  "Taiw": 0.0271,
+  "Indian": 0.0609,
+  "Korean": 0.0274,
+  "Viet": 0.0211,
+  "mixed_part_asian": 0.6437
+ },
+ "SJSU": {
+  "A": 0.6186,
+  "Chinese": 0.2118,
+  "Taiw": 0.0764,
+  "Indian": 0.1036,
+  "Korean": 0.0279,
+  "Viet": 0.0371,
+  "mixed_part_asian": 0.4163
+ },
+ "GT": {
+  "A": 0.5595,
+  "Chinese": 0.2528,
+  "Taiw": 0.0531,
+  "Indian": 0.1404,
+  "Korean": 0.0095,
+  "Viet": 0.0105,
+  "mixed_part_asian": 0.5329
+ },
+ "UCSD": {
+  "A": 0.7181,
+  "Chinese": 0.3661,
+  "Taiw": 0.0493,
+  "Indian": 0.0444,
+  "Korean": 0.0822,
+  "Viet": 0.0364,
+  "mixed_part_asian": 0.7058
+ },
+ "UCR": {
+  "A": 0.6484,
+  "Chinese": 0.3228,
+  "Taiw": 0.0198,
+  "Indian": 0.1132,
+  "Korean": 0.0732,
+  "Viet": 0.0409,
+  "mixed_part_asian": 0.5911
+ },
+ "UCLA": {
+  "A": 0.6419,
+  "Chinese": 0.2945,
+  "Taiw": 0.024,
+  "Indian": 0.0545,
+  "Korean": 0.0894,
+  "Viet": 0.0059,
+  "mixed_part_asian": 0.6203
+ },
+ "Penn": {
+  "A": 0.4238,
+  "Chinese": 0.2458,
+  "Taiw": 0.0047,
+  "Indian": 0.0753,
+  "Korean": 0.0211,
+  "Viet": 0.0186,
+  "mixed_part_asian": 0.4749
+ },
+ "UCD": {
+  "A": 0.7978,
+  "Chinese": 0.5087,
+  "Taiw": 0.0297,
+  "Indian": 0.0883,
+  "Korean": 0.02,
+  "Viet": 0.0405,
+  "mixed_part_asian": 0.6166
+ },
+ "NYU": {
+  "A": 0.5301,
+  "Chinese": 0.3083,
+  "Taiw": 0.0051,
+  "Indian": 0.0993,
+  "Korean": 0.0376,
+  "Viet": 0.013,
+  "mixed_part_asian": 0.5726
+ },
+ "UT": {
+  "A": 0.6315,
+  "Chinese": 0.1912,
+  "Taiw": 0.0526,
+  "Indian": 0.0912,
+  "Korean": 0.1106,
+  "Viet": 0.0123,
+  "mixed_part_asian": 0.6607
+ },
+ "UW": {
+  "A": 0.8399,
+  "Chinese": 0.4684,
+  "Taiw": 0.0629,
+  "Indian": 0.0378,
+  "Korean": 0.0519,
+  "Viet": 0.0195,
+  "mixed_part_asian": 0.7756
+ },
+ "Northwestern": {
+  "A": 0.6204,
+  "Chinese": 0.3207,
+  "Taiw": 0.0197,
+  "Indian": 0.0453,
+  "Korean": 0.0525,
+  "Viet": 0.0087,
+  "mixed_part_asian": 0.4979
+ },
+ "Houston": {
+  "A": 0.5355,
+  "Chinese": 0.2,
+  "Taiw": 0.004,
+  "Indian": 0.1016,
+  "Korean": 0.0092,
+  "Viet": 0.122,
+  "mixed_part_asian": 0.3893
+ },
+ "UMD": {
+  "A": 0.6262,
+  "Chinese": 0.2762,
+  "Taiw": 0.0377,
+  "Indian": 0.0335,
+  "Korean": 0.1028,
+  "Viet": 0.0112,
+  "mixed_part_asian": 0.6079
+ },
+ "Binghamton": {
+  "A": 0.6002,
+  "Chinese": 0.2779,
+  "Taiw": 0.0092,
+  "Indian": 0.0712,
+  "Korean": 0.0527,
+  "Viet": 0.0235,
+  "mixed_part_asian": 0.3654
+ },
+ "Buffalo": {
+  "A": 0.7352,
+  "Chinese": 0.3215,
+  "Taiw": 0.0051,
+  "Indian": 0.0413,
+  "Korean": 0.0756,
+  "Viet": 0.0875,
+  "mixed_part_asian": 0.5116
+ },
+ "Pitt": {
+  "A": 0.5676,
+  "Chinese": 0.3912,
+  "Taiw": 0.0057,
+  "Indian": 0.0575,
+  "Korean": 0.0132,
+  "Viet": 0.0191,
+  "mixed_part_asian": 0.5954
+ },
+ "Case": {
+  "A": 0.6962,
+  "Chinese": 0.4473,
+  "Taiw": 0.03,
+  "Indian": 0.0224,
+  "Korean": 0.0144,
+  "Viet": 0.1189,
+  "mixed_part_asian": 0.5088
+ },
+ "Caltech": {
+  "A": 0.6531,
+  "Chinese": 0.4343,
+  "Taiw": 0.0062,
+  "Indian": 0.0359,
+  "Korean": 0.0656,
+  "Viet": 0.0158,
+  "mixed_part_asian": 0.4165
+ },
+ "NEU/BU": {
+  "A": 0.6154,
+  "Chinese": 0.3397,
+  "Taiw": 0.0273,
+  "Indian": 0.1204,
+  "Korean": 0.0249,
+  "Viet": 0.0521,
+  "mixed_part_asian": 0.6778
+ }
+}

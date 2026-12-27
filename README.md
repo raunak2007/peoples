@@ -1,10 +1,10 @@
-# Diaspora origin research data
+# Diaspora research data
 
-This branch holds the data, scripts and result tables from my work on where immigrant communities come from. It covers Chinese, Indian, Pakistani, Bangladeshi, Filipino, Mexican, Vietnamese and other groups in the US, Canada and Europe. It shares no history with `main` and none of it feeds the map.
+This branch holds the data, scripts and result tables from my work on where immigrant communities come from. It covers Chinese, Indian, Pakistani, Bangladeshi, Filipino, Mexican, Vietnamese and other groups in the US, Canada and Europe. It also has tables on jobs, income, migration, colleges and high schools. It shares no history with `main` and none of it feeds the map.
 
 ## Where to start
 
-Open `results/index.csv`. It lists 188 tables with the date and columns of each one.
+Open `results/index.csv`. It lists 327 tables with the date and columns of each one.
 
 - `results/` has one CSV per table. When two tables cover the same place, use the later one because I corrected several estimates along the way.
 - `data/` has the source extracts and intermediate files. I compressed the larger files with gzip.
@@ -18,12 +18,23 @@ The community and caste tables are the weakest. They rest on surnames or on my o
 
 ZIP code figures apply the mix of a larger census area to each ZIP code. Neighboring ZIP codes can share the same percentages for that reason.
 
+## School and college tables
+
+Tables 288 to 295 cover colleges. Tables 296 to 335 cover high schools. `data/hs/school-estimates.csv` covers 2,518 public high schools that are at least 7% Asian. It includes the magnet and charter schools that the top 50 tables skip. Indian, Chinese and Telugu estimates are there only for schools that are at least 18% Asian.
+
+Schools report one Asian total. I split it by group using the mix of Asian residents near each school, so the group shares are estimates and not school records. In California I averaged that mix with the home languages the state reports. The estimates at the top California schools missed those language counts by about 6 points for Indian and Chinese students and 3 points for Korean students.
+
+The Telugu shares are the roughest. The census splits Indian languages only for areas of 100,000 people or more. I scaled those shares up by 1.4 because they came out too low against school records in California and New Jersey. I assumed the same gap in other states.
+
+The attendance zones date from 2015-16. Selective schools may not match the area around them. When a school has only a few Asian students the group counts are close to guesses.
+
 ## What I left out
 
 - Files that list people by name such as political donors, licence holders and election candidates. I also left out the hashed versions and the full surname lists by ZIP code.
 - Surname counts from 1 to 4 in the remaining surname tables.
 - GADM boundary files because their licence doesn't allow redistribution. You can download them from https://gadm.org.
 - PDFs, scans and saved web pages.
+- Raw census microdata, attendance zone maps and the national school file. They are large and free to download from the links below.
 
 Some scripts need those files, so they won't run from this branch alone. The scripts also expect uncompressed inputs in the original working folder. I haven't tested a full rerun from this copy.
 
@@ -33,3 +44,7 @@ Some scripts need those files, so they won't run from this branch alone. The scr
 - [Facebook Social Connectedness Index](https://data.humdata.org/dataset/social-connectedness-index) from Meta
 - [Statistics Canada](https://www150.statcan.gc.ca/) and the [UK Office for National Statistics](https://www.ons.gov.uk/) census tables
 - [Elections Canada](https://www.elections.ca/) donor records and the US [health provider registry](https://npiregistry.cms.hhs.gov/), used only for surname counts
+- [National Center for Education Statistics](https://nces.ed.gov/ccd/files.asp) enrollment by school for 2024-25 and [attendance zones](https://nces.ed.gov/programs/edge/data/SABS_1516_SchoolLevels.zip) for 2015-16
+- [California Department of Education](https://www.cde.ca.gov/ds/ad/fileselsch.asp) home language counts and [New Jersey school reports](https://www.nj.gov/education/sprreports/)
+- [University of California](https://visualizedata.ucop.edu/t/Public/views/Disaggregateddata/Enrollment) undergraduate counts by ethnic group
+- [Quadfile](https://www.quadfile.org/) copies of college Common Data Sets, used under CC BY 4.0

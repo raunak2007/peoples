@@ -1,0 +1,240 @@
+
+##### Honduran areas Counter({'C': 35, 'S': 24, 'P': 9})
+construct nat 28 P 3703105 Charlotte City (Southwest) 43±11 n140 | 1208613 Miami-Dade County (Northeast Central)--Miami City (Downtown) P 37±10 n194
+construct nat 28 C 13135 13135 Atlanta Regional Commission (Northeast)--Gwinnett County 52±11 n175 | 37119 37119 Charlotte City (Central) 47±7 n374
+construct nat 28 S 47  44±7 n446
+restaur nat 8 P 1208613 Miami-Dade County (Northeast Central)--Miami City (Downtown) P 11±6 n194 | 4804614 Houston City (West)--Westpark Tollway, Between Loop I-610 & Be 10±7 n139
+restaur nat 8 C 51059 51059 Fairfax County (Southeast)--Woodlawn, Rose Hill & Mount  19±7 n211 | 24031 24031 North Montgomery County--Olney, Damascus & Darnestown 17±7 n243
+restaur nat 8 S 24  15±4 n673
+factory nat 8 P 3603310 Suffolk County (Central)--Islip Town (Northwest) 19±10 n101 | 4804626 Harris County (North)--Houston City (North)-I-45, Between Belt 8±7 n113
+factory nat 8 C 36103 36103 Suffolk County (Northwest)--Huntington Town (North) 12±6 n258 | 48113 48113 Dallas (Northeast) & Mesquite (North) Cities--North of I 10±4 n445
+factory nat 8 S 18  23±9 n176
+clean/lan nat 10 P 4804626 Harris County (North)--Houston City (North)-I-45, Between Belt 22±10 n113 | 1208613 Miami-Dade County (Northeast Central)--Miami City (Downtown) P 19±8 n194
+clean/lan nat 10 C 24031 24031 North Montgomery County--Olney, Damascus & Darnestown 21±7 n243 | 12011 12011 Broward County (NE)--Deerfield Beach, Pompano Beach (Nor 19±6 n342
+clean/lan nat 10 S 24  15±4 n673
+medical nat 5 P 2202301 ? 7±6 n163 | 1208606 Miami-Dade County (Northeast)--Opa-Locka City, West Little Riv 6±6 n118
+medical nat 5 C 36005 36005 NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven 23±9 n228 | 36047 36047 NYC-Brooklyn Community District 2--Downtown Brooklyn & F 15±7 n171
+medical nat 5 S 36  12±3 n1369
+tech nat 1 P 1208606 Miami-Dade County (Northeast)--Opa-Locka City, West Little Riv 0±0 n118 | 2202303 ? 0±0 n126
+tech nat 1 C 32003 32003 Las Vegas City (South Central) PUMA 6±6 n123 | 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  1±1 n1190
+tech nat 1 S 51  3±2 n815
+
+##### Guatemalan areas Counter({'C': 59, 'P': 41, 'S': 38})
+construct nat 21 P 2401101 Inner Northwest Prince George's County--College Park City & La 59±8 n253 | 1207104 Lee County (Central)--Greater Fort Myers City PUMA 45±12 n116
+construct nat 21 C 24033 24033 North Prince George's County--Laurel, Greenbelt & Beltsv 47±6 n514 | 47037 47037 ? 46±11 n166
+construct nat 21 S 24  36±4 n1237
+restaur nat 11 P 4804614 Houston City (West)--Westpark Tollway, Between Loop I-610 & Be 26±7 n314 | 603733 Los Angeles County (Central)--LA City (Central/Koreatown) PUMA 18±8 n176
+restaur nat 11 C 48201 48201 Houston City (East Central)--East of I-45 & Inside Loop  21±4 n1046 | 48453 48453 Austin City (Central) PUMA 25±12 n102
+restaur nat 11 S 48  16±2 n2347
+factory nat 10 P 3401903 Union County (Southwest)--Plainfield & Westfield 20±8 n174 | 603742 Los Angeles County (Central)--Huntington Park City, Florence-G 17±9 n111
+factory nat 10 C 34039 34039 Union County (Northeast)--Elizabeth 17±7 n234 | 17031 17031 Chicago City (North)--Uptown, Edgewater & Rogers Park PU 14±4 n524
+factory nat 10 S 31  38±10 n222
+clean/lan nat 12 P 1209905 Palm Beach County (East Central)--Lake Worth City, Lantana Tow 35±8 n258 | 1207104 Lee County (Central)--Greater Fort Myers City PUMA 35±11 n116
+clean/lan nat 12 C 12099 12099 Palm Beach County (Northeast) PUMA 24±5 n628 | 06041 06041 Marin County (North & West)--Novato & San Rafael (North) 28±10 n159
+clean/lan nat 12 S 12  19±2 n2759
+medical nat 5 P 603704 Los Angeles County (North Central)--Palmdale City PUMA 16±10 n116 | 603725 Los Angeles County--LA City (Northwest/Canoga Park, Winnetka & 11±7 n150
+medical nat 5 C 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  7±1 n6559 | 06111 06111 Ventura County (North)--Santa Paula, Fillmore & Ojai Cit 12±8 n132
+medical nat 5 S 6  6±1 n10595
+tech nat 1 P 600113 Alameda County (West)--Oakland City (Elmhurst/Central/East Oak 0±0 n120 | 600123 Alameda County (Northwest)--Oakland City (San Antonio/Fruitval 0±0 n106
+tech nat 1 C 17031 17031 Chicago City (North)--Uptown, Edgewater & Rogers Park PU 5±3 n524 | 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  1±0 n6559
+tech nat 1 S 17  4±2 n896
+
+##### Salvadoran areas Counter({'P': 89, 'C': 69, 'S': 32})
+construct nat 16 P 2401101 Inner Northwest Prince George's County--College Park City & La 41±6 n474 | 2401103 Inner Northeast Prince George's County--New Carrollton & Hyatt 34±6 n449
+construct nat 16 C 13067 13067 Atlanta Regional Commission--Cobb County (Northwest)--Ke 46±12 n129 | 24033 24033 North Prince George's County--Laurel, Greenbelt & Beltsv 33±3 n1623
+construct nat 16 S 24  27±2 n3750
+restaur nat 10 P 2500802 Boston City--Back Bay, Beacon Hill, Charlestown, East Boston,  22±9 n156 | 2401002 North Central Montgomery County--Germantown, Clarksburg & Mont 16±7 n256
+restaur nat 10 C 34003 34003 Bergen County (Northwest)--Ramsey, Oakland & Franklin La 24±9 n170 | 25025 25025 Boston City--Allston, Brighton & Fenway 19±5 n456
+restaur nat 10 S 25  15±3 n1222
+factory nat 8 P 3603310 Suffolk County (Central)--Islip Town (Northwest) 15±4 n642 | 3401905 Union County (Northeast)--Elizabeth 16±7 n209
+factory nat 8 C 13139 13139 Georgia Mountains Regional Commission--Hall County (East 34±13 n101 | 05007 05007 ? 26±11 n153
+factory nat 8 S 31  35±11 n167
+clean/lan nat 9 P 4804614 Houston City (West)--Westpark Tollway, Between Loop I-610 & Be 24±8 n197 | 1100102 ? 27±14 n128
+clean/lan nat 9 C 11001 11001 ? 22±8 n282 | 24031 24031 North Montgomery County--Olney, Damascus & Darnestown 14±3 n1303
+clean/lan nat 9 S 11  22±8 n282
+medical nat 6 P 603706 Los Angeles County (North)--LA City (North Central/Granada Hil 17±7 n191 | 603721 Los Angeles County (North)--LA City (Northeast/North Hollywood 14±6 n272
+medical nat 6 C 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  9±1 n10348 | 06071 06071 San Bernardino County (Southwest)--Chino & Chino Hills C 9±3 n855
+medical nat 6 S 6  9±1 n17114
+tech nat 1 P 603739 Los Angeles County (Southeast)--Whittier City & Hacienda Heigh 8±7 n104 | 603722 Los Angeles County (Northwest)--LA City (North Central/Van Nuy 3±2 n397
+tech nat 1 C 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  1±0 n10348 | 06067 06067 Sacramento County (West)--Sacramento City (Central/Downt 4±3 n256
+tech nat 1 S 8  5±3 n383
+
+##### Cuban areas Counter({'P': 64, 'C': 55, 'S': 31})
+construct nat 9 P 1207103 Lee County (Northeast)--Lehigh Acres & North Fort Myers PUMA 19±5 n491 | 1202103 Collier County (East) PUMA 22±11 n191
+construct nat 9 C 12071 12071 Lee County (Central)--Greater Fort Myers City PUMA 15±3 n1067 | 12115 12115 Sarasota County (North) PUMA 19±8 n205
+construct nat 9 S 12  10±1 n33879
+restaur nat 5 P 1208615 Miami-Dade County (East Central)--Miami City (West) PUMA 7±2 n1126 | 1208625 Miami-Dade (South/Outside Urban Development Boundary) & Monroe 11±6 n360
+restaur nat 5 C 12103 12103 Pinellas County (South Central)--St. Petersburg City (We 10±5 n379 | 17031 17031 Chicago City (North)--Uptown, Edgewater & Rogers Park PU 9±5 n327
+restaur nat 5 S 42  10±4 n466
+factory nat 7 P 2101706 ? 26±12 n117 | 1208602 Miami-Dade County (North Central)--Miami Gardens City PUMA 12±4 n660
+factory nat 7 C 13135 13135 Atlanta Regional Commission (Northeast)--Gwinnett County 21±10 n135 | 21111 21111 ? 16±6 n401
+factory nat 7 S 31  49±13 n125
+clean/lan nat 3 P 1208622 Miami-Dade County (Southwest)--South Miami Heights PUMA 6±2 n961 | 1209904 Palm Beach County (East)--Greenacres City (North) & Palm Sprin 7±3 n446
+clean/lan nat 3 C 12103 12103 Pinellas County (South Central)--St. Petersburg City (We 11±6 n379 | 12071 12071 Lee County (Central)--Greater Fort Myers City PUMA 6±2 n1067
+clean/lan nat 3 S 12  4±0 n33879
+medical nat 11 P 1208618 Miami-Dade County (North Central)--Tamiami Trail Region (South 16±3 n1533 | 1208608 Miami-Dade County (North Central)--Sweetwater City & Fontaineb 15±3 n1183
+medical nat 11 C 12086 12086 Miami-Dade County (NE)--Aventura, Sunny Isles Beach, Nor 13±1 n21076 | 12057 12057 Hillsborough County (Central)--Tampa City (Central) PUMA 12±2 n2199
+medical nat 11 S 12  12±1 n33879
+tech nat 3 P 1208618 Miami-Dade County (North Central)--Tamiami Trail Region (South 3±1 n1533 | 1208619 Miami-Dade County (Central)--Kendale Lakes (Southwest) & Kenda 3±2 n1180
+tech nat 3 C 53033 53033 Seattle City (North) PUMA 16±9 n108 | 34003 34003 Bergen County (Northwest)--Ramsey, Oakland & Franklin La 6±4 n332
+tech nat 3 S 53  10±5 n262
+
+##### Puerto Rican areas Counter({'P': 228, 'C': 157, 'S': 46})
+construct nat 5 P 1205702 Hillsborough County (Southwest)--Tampa City (South Central) PU 14±8 n164 | 1209703 Osceola County (West)--Kissimmee PUMA 8±3 n680
+construct nat 5 C 37119 37119 Charlotte City (Central) 11±5 n361 | 34025 34025 Monmouth County (Northeast)--Red Bank, Northeast Middlet 10±4 n432
+construct nat 5 S 15  11±3 n851
+restaur nat 6 P 3901003 Mahoning County (Northeast)--Youngstown City, Boardman & Austi 18±9 n161 | 3600904 Monroe County (Central)--Greece & Gates Towns 16±9 n123
+restaur nat 6 C 39099 39099 Mahoning County (Northeast)--Youngstown City, Boardman & 18±9 n161 | 42029 42029 Chester County (West)--Phoenixville Borough PUMA 18±9 n150
+restaur nat 6 S 37  9±2 n2300
+factory nat 8 P 3900601 Lorain County (North)--Lorain & Elyria Cities PUMA 23±8 n250 | 4202702 Berks County (Southwest)--Reading City PUMA 21±6 n340
+factory nat 8 C 42011 42011 Berks County (Southwest)--Reading City PUMA 21±5 n538 | 39093 39093 Lorain County (South)--North Ridgeville, Avon Lake & Avo 22±7 n331
+factory nat 8 S 55  22±4 n799
+clean/lan nat 2 P 1210103 Pasco County (Gulf Coast) PUMA 9±6 n172 | 2500502 Worcester County (Northeast)--Fitchburg, Leominster & Lunenbur 11±8 n155
+clean/lan nat 2 C 10003 10003 ? 6±4 n338 | 12101 12101 Pasco County (Gulf Coast) PUMA 4±2 n736
+clean/lan nat 2 S 12  3±0 n20250
+medical nat 10 P 2500402 Hampden County (Central)--Springfield 19±4 n677 | 3604263 NYC-Bronx Community Districts 3 & 6--Morrisania, Tremont, Belm 20±6 n295
+medical nat 10 C 25013 25013 Hampden County (Central)--Springfield 17±3 n1170 | 36005 36005 NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven 15±2 n2512
+medical nat 10 S 25  14±1 n4581
+tech nat 3 P 1205703 Hillsborough County (Northwest) PUMA 7±5 n251 | 1209507 Orange County (North Central)--Orlando (North), Winter Park &  11±9 n183
+tech nat 3 C 51059 51059 Fairfax County (Southeast)--Woodlawn, Rose Hill & Mount  10±6 n296 | 12103 12103 Pinellas County (South Central)--St. Petersburg City (We 6±3 n616
+tech nat 3 S 51  6±2 n2131
+
+##### Dominican areas Counter({'P': 72, 'C': 55, 'S': 22})
+construct nat 5 P 3400601 Hudson County (Central)--Jersey City (North) 11±7 n132 | 2500702 Essex County (West)--Lawrence & Andover 6±2 n659
+construct nat 5 C 12086 12086 Miami-Dade County (NE)--Aventura, Sunny Isles Beach, Nor 7±2 n1442 | 12099 12099 Palm Beach County (Northeast) PUMA 10±5 n356
+construct nat 5 S 22  19±11 n130
+restaur nat 6 P 3603313 Suffolk County (West Central)--Babylon Town (Northwest) 14±8 n139 | 3604305 NYC-Brooklyn Community District 5--East New York & Cypress Hil 8±4 n356
+restaur nat 6 C 36047 36047 NYC-Brooklyn Community District 2--Downtown Brooklyn & F 8±2 n1390 | 25009 25009 Essex County--Lynn & Nahant 7±2 n1383
+restaur nat 6 S 39  13±6 n245
+factory nat 8 P 4202702 Berks County (Southwest)--Reading City PUMA 26±7 n299 | 2500702 Essex County (West)--Lawrence & Andover 20±4 n659
+factory nat 8 C 42011 42011 Berks County (Southwest)--Reading City PUMA 23±6 n394 | 25009 25009 Essex County--Lynn & Nahant 17±3 n1383
+factory nat 8 S 26  26±12 n122
+clean/lan nat 3 P 2500804 Boston City--Mattapan & Roxbury 12±5 n295 | 3400503 Passaic County--Paterson 5±2 n768
+clean/lan nat 3 C 25025 25025 Boston City--Allston, Brighton & Fenway 8±3 n662 | 36081 36081 NYC-Queens Community District 2--Long Island City, Sunny 4±1 n1947
+clean/lan nat 3 S 25  5±1 n2939
+medical nat 12 P 3604207 NYC-Bronx Community District 7--Fordham, Bedford Park, & Norwo 22±4 n639 | 3604205 NYC-Bronx Community District 5--Morris Heights & Mount Hope 22±5 n541
+medical nat 12 C 36005 36005 NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven 20±2 n4026 | 36061 36061 NYC-Manhattan Community Districts 1 & 2--Financial Distr 19±3 n1432
+medical nat 12 S 36  18±1 n12197
+tech nat 2 P 3604208 NYC-Bronx Community District 8--Riverdale, Kingsbridge, & Marb 4±3 n331 | 3400301 Bergen County (South Central)--Hackensack & Teaneck 4±4 n217
+tech nat 2 C 12086 12086 Miami-Dade County (NE)--Aventura, Sunny Isles Beach, Nor 3±1 n1442 | 36081 36081 NYC-Queens Community District 2--Long Island City, Sunny 3±1 n1947
+tech nat 2 S 12  3±1 n5382
+
+##### Filipino areas Counter({'P': 207, 'C': 111, 'S': 42})
+construct nat 2 P 1500307 Honolulu County--Central Oahu PUMA 7±2 n1232 | 1500308 Honolulu County--Ewa PUMA 8±3 n815
+construct nat 2 C 15003 15003 Honolulu County--East Honolulu to Kapahulu PUMA 6±1 n4157 | 53061 53061 Snohomish County (Central)--Everett City & Eastmont PUMA 5±3 n439
+construct nat 2 S 15  6±1 n5528
+restaur nat 5 P 3200408 Clark County (Central)--Whitney, Sunrise Manor (South) & Parad 14±6 n274 | 1500305 Honolulu County--Nuuanu to Kalihi PUMA 11±3 n889
+restaur nat 5 C 15003 15003 Honolulu County--East Honolulu to Kapahulu PUMA 9±1 n4157 | 12033 12033 Escambia County (Southeast) PUMA 16±9 n109
+restaur nat 5 S 15  9±1 n5528
+factory nat 8 P 200400 ? 41±12 n271 | 608521 Santa Clara County (North)--San Jose City (North Valley/East S 25±5 n475
+factory nat 8 C 06085 06085 Santa Clara County (Central)--San Jose City (North) PUMA 18±2 n2732 | 06001 06001 Alameda County (Northwest)--Oakland City (Oakland Hills) 14±2 n2674
+factory nat 8 S 19  30±12 n146
+clean/lan nat 1 P 1500305 Honolulu County--Nuuanu to Kalihi PUMA 4±2 n889 | 1500307 Honolulu County--Central Oahu PUMA 3±1 n1232
+clean/lan nat 1 C 24031 24031 North Montgomery County--Olney, Damascus & Darnestown 5±3 n468 | 15003 15003 Honolulu County--East Honolulu to Kapahulu PUMA 2±1 n4157
+clean/lan nat 1 S 15  2±1 n5528
+medical nat 27 P 3603112 Westchester County (Southwest)--Yonkers City 55±14 n109 | 3604404 NYC-Queens Community District 4--Elmhurst & Corona 47±10 n223
+medical nat 27 C 48215 48215 Hidalgo County (Southwest)--Mission City PUMA 62±15 n100 | 36005 36005 NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven 54±12 n167
+medical nat 27 S 26  40±6 n710
+tech nat 5 P 1709703 Lake County (East Central)--Warren, Shields & Libertyville (No 25±17 n105 | 601305 Contra Costa County (South)--San Ramon City & Danville Town PU 17±10 n108
+tech nat 5 C 51059 51059 Fairfax County (Southeast)--Woodlawn, Rose Hill & Mount  12±4 n509 | 17097 17097 Lake County (Northeast)--Waukegan, Zion, Benton & Newpor 13±6 n322
+tech nat 5 S 51  8±2 n2257
+
+##### Vietnamese areas Counter({'P': 75, 'C': 72, 'S': 38})
+construct nat 2 P 605912 Orange County (Northwest)--Westminster, Stanton & Garden Grove 3±1 n1222 | 608521 Santa Clara County (North)--San Jose City (North Valley/East S 4±2 n631
+construct nat 2 C 13135 13135 Atlanta Regional Commission (Northeast)--Gwinnett County 4±2 n686 | 41067 41067 Washington County (Northeast)--Beaverton City (East & Ce 6±4 n239
+construct nat 2 S 41  4±2 n783
+restaur nat 6 P 605916 Orange County (Central)--Santa Ana City (West) PUMA 9±3 n661 | 608520 Santa Clara County (Central)--San Jose City (Southeast/Evergre 9±3 n743
+restaur nat 6 C 15003 15003 Honolulu County--East Honolulu to Kapahulu PUMA 19±7 n239 | 12095 12095 Orange County (Central)--Orlando City (East Downtown) &  12±5 n380
+restaur nat 6 S 15  16±7 n264
+factory nat 15 P 608518 Santa Clara County (Northwest)--San Jose (Berryessa) & Milpita 33±7 n480 | 608505 Santa Clara County (North Central)--San Jose City (East Centra 30±5 n608
+factory nat 15 C 20173 20173 ? 48±15 n113 | 06085 06085 Santa Clara County (Central)--San Jose City (North) PUMA 26±2 n4090
+factory nat 15 S 20  37±9 n303
+clean/lan nat 1 P 5323310 King County (Central)--Renton City, Fairwood, Bryn Mawr & Skyw 4±4 n241 | 608520 Santa Clara County (Central)--San Jose City (Southeast/Evergre 1±1 n743
+clean/lan nat 1 C 53033 53033 Seattle City (North) PUMA 3±1 n1310 | 06067 06067 Sacramento County (West)--Sacramento City (Central/Downt 2±1 n937
+clean/lan nat 1 S 53  2±1 n2234
+medical nat 12 P 605908 Orange County (Northwest)--Buena Park, Cypress & Seal Beach Ci 25±10 n127 | 608511 Santa Clara County (Central)--San Jose City (South Central/Bra 23±9 n180
+medical nat 12 C 06019 06019 Fresno County (Central)--Fresno City (Southwest) PUMA 28±13 n107 | 06059 06059 Orange County (North)--Yorba Linda, La Habra & Brea Citi 15±1 n5686
+medical nat 12 S 6  14±1 n18708
+tech nat 6 P 605921 Orange County (Northeast)--Lake Forest, Irvine (North) Cities  21±12 n106 | 5160001 Fairfax County (Central)--Fairfax City & Burke PUMA 16±7 n175
+tech nat 6 C 51107 51107 Loudoun County (West & South)--Leesburg Town PUMA 25±8 n193 | 51059 51059 Fairfax County (Southeast)--Woodlawn, Rose Hill & Mount  14±3 n1015
+tech nat 6 S 51  14±2 n1796
+
+##### Korean areas Counter({'C': 60, 'P': 50, 'S': 33})
+construct nat 2 P 605907 Orange County (North Central)--Fullerton & Placentia Cities PU 5±3 n471 | 5160001 Fairfax County (Central)--Fairfax City & Burke PUMA 6±5 n209
+construct nat 2 C 15003 15003 Honolulu County--East Honolulu to Kapahulu PUMA 6±3 n451 | 13135 13135 Atlanta Regional Commission (Northeast)--Gwinnett County 5±2 n706
+construct nat 2 S 15  6±3 n494
+restaur nat 6 P 1301602 Atlanta Regional Commission (Northeast)--Gwinnett County (Nort 17±7 n232 | 603733 Los Angeles County (Central)--LA City (Central/Koreatown) PUMA 12±4 n539
+restaur nat 6 C 48113 48113 Dallas (Northeast) & Mesquite (North) Cities--North of I 16±7 n272 | 13135 13135 Atlanta Regional Commission (Northeast)--Gwinnett County 13±4 n706
+restaur nat 6 S 13  10±2 n1582
+factory nat 8 P 608516 Santa Clara County (Northwest)--Sunnyvale City PUMA 21±10 n125 | 605913 Orange County (Northwest)--Garden Grove City (East) PUMA 18±10 n106
+factory nat 8 C 26125 26125 Oakland County (Northeast) PUMA 33±10 n181 | 48491 48491 Capital Area COG--Williamson County (North), Georgetown  30±11 n130
+factory nat 8 S 1  38±9 n297
+clean/lan nat 1 P 603709 Los Angeles County (Central)--San Gabriel Valley Region (North 0±0 n193 | 603767 Los Angeles County (South)--LA City (South/San Pedro) PUMA 0±0 n129
+clean/lan nat 1 C 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  1±0 n5389 | 13135 13135 Atlanta Regional Commission (Northeast)--Gwinnett County 2±2 n706
+clean/lan nat 1 S 48  1±1 n2253
+medical nat 13 P 3603201 Nassau County (Northwest)--North Hempstead Town (North) 25±12 n151 | 603734 Los Angeles County--LA City (East Central/Silver Lake, Echo Pa 20±7 n243
+medical nat 13 C 06071 06071 San Bernardino County (Southwest)--Chino & Chino Hills C 23±7 n350 | 36059 36059 Nassau County (Northwest)--North Hempstead Town (North) 21±6 n445
+medical nat 13 S 6  14±1 n12398
+tech nat 7 P 608517 Santa Clara County (Northwest)--Santa Clara City PUMA 25±12 n109 | 608516 Santa Clara County (Northwest)--Sunnyvale City PUMA 19±10 n125
+tech nat 7 C 06085 06085 Santa Clara County (Central)--San Jose City (North) PUMA 16±3 n1030 | 06081 06081 San Mateo County (North Central)--South San Francisco, S 19±7 n263
+tech nat 7 S 51  10±2 n2112
+
+##### Pakistani areas Counter({'C': 29, 'S': 16, 'P': 2})
+construct nat 2 P 4804904 Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranc 0±0 n110 | 4804902 Fort Bend County (Northeast)--Sugar Land & Stafford Cities PUM 1±3 n123
+construct nat 2 C 36047 36047 NYC-Brooklyn Community District 2--Downtown Brooklyn & F 4±4 n426 | 51059 51059 Fairfax County (Southeast)--Woodlawn, Rose Hill & Mount  2±2 n379
+construct nat 2 S 36  3±1 n1932
+restaur nat 4 P 4804904 Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranc 9±8 n110 | 4804902 Fort Bend County (Northeast)--Sugar Land & Stafford Cities PUM 1±3 n123
+restaur nat 4 C 34023 34023 Middlesex County (Northwest)--North Piscataway & South P 8±5 n321 | 36047 36047 NYC-Brooklyn Community District 2--Downtown Brooklyn & F 8±5 n426
+restaur nat 4 S 13  10±6 n364
+factory nat 7 P 4804902 Fort Bend County (Northeast)--Sugar Land & Stafford Cities PUM 4±5 n123 | 4804904 Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranc 2±4 n110
+factory nat 7 C 06059 06059 Orange County (North)--Yorba Linda, La Habra & Brea Citi 15±8 n178 | 06001 06001 Alameda County (Northwest)--Oakland City (Oakland Hills) 14±8 n169
+factory nat 7 S 25  14±6 n260
+clean/lan nat 0 P 4804902 Fort Bend County (Northeast)--Sugar Land & Stafford Cities PUM 0±0 n123 | 4804904 Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranc 0±0 n110
+clean/lan nat 0 C 06013 06013 Contra Costa County (East)--Brentwood & Oakley Cities PU 0±0 n101 | 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  0±0 n262
+clean/lan nat 0 S 12  0±0 n436
+medical nat 16 P 4804904 Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranc 13±10 n110 | 4804902 Fort Bend County (Northeast)--Sugar Land & Stafford Cities PUM 8±7 n123
+medical nat 16 C 06067 06067 Sacramento County (West)--Sacramento City (Central/Downt 24±11 n129 | 36059 36059 Nassau County (Northwest)--North Hempstead Town (North) 19±6 n342
+medical nat 16 S 42  29±8 n250
+tech nat 11 P 4804902 Fort Bend County (Northeast)--Sugar Land & Stafford Cities PUM 16±10 n123 | 4804904 Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranc 4±6 n110
+tech nat 11 C 51107 51107 Loudoun County (West & South)--Leesburg Town PUMA 23±9 n202 | 53033 53033 Seattle City (North) PUMA 25±11 n120
+tech nat 11 S 51  18±4 n976
+
+##### Bangladeshi areas Counter({'S': 11, 'C': 9, 'P': 6})
+construct nat 2 P 3604312 NYC-Brooklyn Community District 12--Borough Park & Kensington 15±10 n105 | 3604412 NYC-Queens Community District 12--Jamaica, St. Albans, & Holli 4±3 n402
+construct nat 2 C 36047 36047 NYC-Brooklyn Community District 2--Downtown Brooklyn & F 7±4 n379 | 36081 36081 NYC-Queens Community District 2--Long Island City, Sunny 2±1 n1284
+construct nat 2 S 36  3±1 n2378
+restaur nat 9 P 3604412 NYC-Queens Community District 12--Jamaica, St. Albans, & Holli 13±5 n402 | 3604209 NYC-Bronx Community District 9--Soundview & Parkchester 19±12 n116
+restaur nat 9 C 36081 36081 NYC-Queens Community District 2--Long Island City, Sunny 16±3 n1284 | 36005 36005 NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven 16±7 n234
+restaur nat 9 S 36  13±2 n2378
+factory nat 8 P 3604412 NYC-Queens Community District 12--Jamaica, St. Albans, & Holli 6±4 n402 | 3604413 NYC-Queens Community District 13--Queens Village, Bellerose, & 6±5 n138
+factory nat 8 C 26163 26163 Detroit City (Northeast) PUMA 41±13 n107 | 26099 26099 Macomb County (North) PUMA 29±12 n106
+factory nat 8 S 26  35±8 n252
+clean/lan nat 1 P 3604312 NYC-Brooklyn Community District 12--Borough Park & Kensington 0±0 n105 | 3604412 NYC-Queens Community District 12--Jamaica, St. Albans, & Holli 0±1 n402
+clean/lan nat 1 C 06037 06037 Los Angeles County (North)--LA City (Northeast/Sunland,  0±0 n205 | 26099 26099 Macomb County (North) PUMA 0±0 n106
+clean/lan nat 1 S 36  0±0 n2378
+medical nat 11 P 3604412 NYC-Queens Community District 12--Jamaica, St. Albans, & Holli 14±5 n402 | 3604408 NYC-Queens Community District 8--Fresh Meadows, Hillcrest, & B 14±7 n196
+medical nat 11 C 36059 36059 Nassau County (Northwest)--North Hempstead Town (North) 28±12 n116 | 26099 26099 Macomb County (North) PUMA 20±11 n106
+medical nat 11 S 36  14±2 n2378
+tech nat 8 P 3604413 NYC-Queens Community District 13--Queens Village, Bellerose, & 10±7 n138 | 3604412 NYC-Queens Community District 12--Jamaica, St. Albans, & Holli 3±3 n402
+tech nat 8 C 51059 51059 Fairfax County (Southeast)--Woodlawn, Rose Hill & Mount  16±9 n109 | 26099 26099 Macomb County (North) PUMA 12±9 n106
+tech nat 8 S 51  17±7 n265
+
+##### Hmong areas Counter({'C': 10, 'P': 9, 'S': 9})
+construct nat 2 P 2701505 Ramsey County--St. Paul City (East) PUMA 2±3 n243 | 601905 Fresno County (Central)--Fresno City (Southeast) PUMA 2±2 n239
+construct nat 2 C 06067 06067 Sacramento County (West)--Sacramento City (Central/Downt 2±1 n771 | 06019 06019 Fresno County (Central)--Fresno City (Southwest) PUMA 2±1 n728
+construct nat 2 S 6  2±1 n2346
+restaur nat 6 P 601903 Fresno County (Central)--Fresno City (East Central) PUMA 16±7 n180 | 601904 Fresno County (Central)--Fresno City (Southwest) PUMA 15±9 n149
+restaur nat 6 C 06019 06019 Fresno County (Central)--Fresno City (Southwest) PUMA 12±3 n728 | 06067 06067 Sacramento County (West)--Sacramento City (Central/Downt 6±2 n771
+restaur nat 6 S 6  8±2 n2346
+factory nat 24 P 2701505 Ramsey County--St. Paul City (East) PUMA 34±8 n243 | 606706 Sacramento County (North)--Sacramento City (North), Antelope & 21±10 n115
+factory nat 24 C 55079 55079 ? 36±10 n182 | 27123 27123 Ramsey County--St. Paul City (Northwest) PUMA 30±6 n510
+factory nat 24 S 55  38±5 n809
+clean/lan nat 1 P 600700 Butte County--Chico City PUMA 0±0 n112 | 601904 Fresno County (Central)--Fresno City (Southwest) PUMA 0±0 n149
+clean/lan nat 1 C 06007 06007 Butte County--Chico City PUMA 0±0 n112 | 06047 06047 Merced County (West & South)--Los Banos & Livingston Cit 0±0 n104
+clean/lan nat 1 S 6  0±0 n2346
+medical nat 11 P 601903 Fresno County (Central)--Fresno City (East Central) PUMA 19±8 n180 | 601905 Fresno County (Central)--Fresno City (Southeast) PUMA 16±6 n239
+medical nat 11 C 06019 06019 Fresno County (Central)--Fresno City (Southwest) PUMA 17±4 n728 | 27123 27123 Ramsey County--St. Paul City (Northwest) PUMA 12±4 n510
+medical nat 11 S 6  13±2 n2346
+tech nat 5 P 2701505 Ramsey County--St. Paul City (East) PUMA 4±4 n243 | 601905 Fresno County (Central)--Fresno City (Southeast) PUMA 3±3 n239
+tech nat 5 C 27123 27123 Ramsey County--St. Paul City (Northwest) PUMA 6±3 n510 | 27053 27053 Hennepin County--Minneapolis (North) & St. Anthony Citie 6±4 n290
+tech nat 5 S 13  15±11 n103

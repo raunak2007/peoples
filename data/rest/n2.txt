@@ -1,0 +1,134 @@
+TEXAS Mex 9665k 32% n93175 | allUS 55±1 mix 15 imm 30 two 28 | adMX 39 med 1999 10+ 22 BA 17
+San Antonio Mex 1243k 46% n11126 | allUS 74±1 mix 10 imm 16 two 38 | adMX 22 med 1998 10+ 24 BA 20
+Houston Mex 1864k 26% n16181 | allUS 46±1 mix 16 imm 38 two 23 | adMX 48 med 1998 10+ 21 BA 15
+Dallas-FW Mex 1761k 23% n17037 | allUS 43±1 mix 16 imm 40 two 22 | adMX 51 med 1999 10+ 22 BA 16
+Austin Mex 528k 23% n3969 | allUS 62±3 mix 12 imm 26 two 37 | adMX 30 med 1999 10+ 21 BA 30
+El Paso Mex 674k 77% n5753 | allUS 61±2 mix 17 imm 23 two 28 | adMX 40 med 1994 10+ 21 BA 22
+RGV (Hidalgo,Cameron) Mex 1136k 86% n11647 | allUS 52±1 mix 18 imm 30 two 23 | adMX 43 med 1998 10+ 23 BA 18
+Laredo Mex 242k 90% n2401 | allUS 55±3 mix 19 imm 26 two 24 | adMX 42 med 2000 10+ 26 BA 20
+Corpus Mex 196k 56% n1776 | allUS 82±3 mix 8 imm 10 two 39 | adMX 12 med 1999 10+ 28 BA 15
+Lubbock Mex 96k 30% n1110 | allUS 86±3 mix 7 imm 7 two 38 | adMX 11 med 1998 10+ 26 BA 15
+Midland-Odessa Mex 163k 48% n1282 | allUS 66±4 mix 17 imm 17 two 35 | adMX 33 med 1999 10+ 31 BA 14
+Chicago metro IL Mex 1611k 19% n13512 | allUS 41±1 mix 16 imm 43 two 18 | adMX 58 med 1996 10+ 14 BA 16
+Cook Mex 1045k 20% n7908 | allUS 40±2 mix 16 imm 44 two 16 | adMX 58 med 1995 10+ 14 BA 16
+Lake IN Mex 81k 16% n925 | allUS 68±4 mix 12 imm 20 two 35 | adMX 33 med 1998 10+ 20 BA 17
+
+-- San Antonio
+Bexar County (South)--San Antonio City (Far South) Mex 97k 57% n850 | allUS 71±5 mix 14 imm 15 two 37 | adMX 21 med 1999 10+ 21 BA 14
+San Antonio City (Southwest)--Inside Loop I-410 Mex 91k 76% n846 | allUS 65±5 mix 10 imm 24 two 23 | adMX 32 med 1998 10+ 24 BA 9
+Bexar County (Northwest)--San Antonio (Far Northwest) & Helotes Cities Mex 75k 37% n676 | allUS 82±5 mix 11 imm 7 two 61 | adMX 16 med 1995 10+ 21 BA 41
+San Antonio City (West)--Inside Loop I-410 Mex 82k 72% n786 | allUS 69±5 mix 11 imm 20 two 21 | adMX 25 med 1999 10+ 23 BA 9
+San Antonio City (Southeast)--Inside Loop I-410 Mex 82k 69% n763 | allUS 71±5 mix 10 imm 19 two 27 | adMX 24 med 1996 10+ 20 BA 10
+San Antonio City (Central) Mex 78k 72% n794 | allUS 72±4 mix 10 imm 17 two 13 | adMX 28 med 1995 10+ 21 BA 10
+San Antonio City (West)--Between Loop TX-1604 & Loop I-410 Mex 69k 56% n543 | allUS 86±5 mix 10 imm 4 two 47 | adMX 12 med 1994 10+ 14 BA 23
+Alamo Area COG (Southwest) Mex 70k 49% n591 | allUS 79±5 mix 8 imm 13 two 45 | adMX 15 med 2002 10+ 31 BA 12
+San Antonio (Northeast), Kirby & Windcrest Cities Mex 60k 43% n518 | allUS 68±7 mix 11 imm 21 two 33 | adMX 30 med 2000 10+ 26 BA 17
+Alamo Area COG (Northeast)--Guadalupe County Mex 59k 32% n612 | allUS 79±5 mix 7 imm 14 two 49 | adMX 19 med 1998 10+ 15 BA 18
+San Antonio City (Northwest)--Inside Loop I-410 Mex 72k 69% n634 | allUS 64±6 mix 10 imm 26 two 26 | adMX 28 med 1997 10+ 20 BA 14
+Golden Crescent Regional Planning Commission (North) & Wilson & Karnes Counties Mex 51k 34% n589 | allUS 80±5 mix 8 imm 12 two 47 | adMX 18 med 1998 10+ 23 BA 12
+San Antonio (Northwest) & Leon Valley Cities Mex 53k 47% n472 | allUS 78±6 mix 10 imm 12 two 53 | adMX 17 med 1993 10+ 18 BA 26
+Bexar County (North)--San Antonio City (Far North) & Timberwood Park Mex 44k 29% n407 | allUS 65±8 mix 17 imm 18 two 43 | adMX 28 med 2006 10+ 40 BA 52
+
+-- Houston
+Harris County (Southeast)--Pasadena City (North & Central)-Inside Beltway TX-8 Mex 75k 65% n665 | allUS 46±6 mix 13 imm 41 two 16 | adMX 54 med 1997 10+ 19 BA 7
+Houston (East), Galena Park, Jacinto Cities & Cloverleaf Mex 67k 59% n843 | allUS 34±5 mix 15 imm 52 two 14 | adMX 59 med 1997 10+ 16 BA 8
+Harris County (East)--Deer Park, La Porte (North) Cities & Channelview Mex 56k 48% n476 | allUS 54±7 mix 10 imm 35 two 30 | adMX 49 med 1997 10+ 17 BA 11
+Houston City (North) & Aldine--Between Loop I-610 & Beltway TX-8 Mex 65k 64% n591 | allUS 36±5 mix 12 imm 52 two 10 | adMX 64 med 1997 10+ 20 BA 5
+Houston City (Northeast)--Between Loop I-610 & Beltway TX-8 Mex 53k 40% n566 | allUS 29±5 mix 18 imm 53 two 11 | adMX 59 med 2000 10+ 20 BA 7
+Harris County (East)--Baytown City Mex 56k 46% n450 | allUS 48±8 mix 18 imm 34 two 21 | adMX 49 med 1999 10+ 19 BA 8
+Houston (Southeast) & South Houston Cities--Inside Beltway TX-8 Mex 60k 57% n475 | allUS 43±7 mix 16 imm 41 two 13 | adMX 55 med 1998 10+ 21 BA 9
+Houston-Galveston Area Council--Montgomery County (Northeast), Conroe City (East) Mex 50k 26% n498 | allUS 37±8 mix 24 imm 40 two 22 | adMX 60 med 2000 10+ 23 BA 12
+Harris County (North)--Houston (North), Humble Cities & Atascocita Mex 46k 30% n348 | allUS 50±8 mix 18 imm 31 two 32 | adMX 37 med 1998 10+ 20 BA 16
+Houston City (Southeast)--West of Pasadena City & Outside Loop I-610 Mex 55k 45% n479 | allUS 35±7 mix 16 imm 49 two 12 | adMX 60 med 1995 10+ 15 BA 8
+Houston City (North)--West of Aldine & Inside Beltway TX-8 Mex 48k 41% n405 | allUS 29±6 mix 14 imm 57 two 9 | adMX 61 med 1996 10+ 16 BA 7
+Houston City (North)--South of Aldine & Inside Beltway TX-8 Mex 58k 44% n435 | allUS 43±7 mix 9 imm 48 two 11 | adMX 53 med 1998 10+ 18 BA 11
+Houston-Galveston Area Council--Montgomery County (Southeast) Mex 43k 25% n411 | allUS 45±8 mix 14 imm 41 two 25 | adMX 52 med 2001 10+ 18 BA 12
+Houston City (Northwest)--Between Loop I-610 & Beltway TX-8 Mex 50k 44% n359 | allUS 27±7 mix 15 imm 58 two 12 | adMX 61 med 2000 10+ 21 BA 11
+Harris County (North)--Houston City (North)-I-45, Between Beltway TX-8 & FM-1960 Mex 42k 30% n325 | allUS 33±7 mix 14 imm 54 two 9 | adMX 57 med 1998 10+ 22 BA 8
+Houston City (East Central)--East of I-45 & Inside Loop I-610 Mex 59k 56% n414 | allUS 51±7 mix 14 imm 34 two 18 | adMX 42 med 1991 10+ 15 BA 11
+Houston-Galveston Area Council--Brazoria County (Central), Alvin City Mex 43k 29% n328 | allUS 58±9 mix 13 imm 29 two 31 | adMX 38 med 2000 10+ 22 BA 15
+Harris County (Far Northwest)--Katy City (Northeast) Mex 31k 23% n166 | allUS 57±12 mix 26 imm 17 two 23 | adMX 34 med 1995 10+ 16 BA 19
+Harris County (Far North)--Spring Mex 35k 23% n309 | allUS 51±10 mix 24 imm 25 two 36 | adMX 39 med 1998 10+ 17 BA 17
+Houston City (South)--Between Loop I-610 & Beltway TX-8 Mex 32k 27% n218 | allUS 36±10 mix 16 imm 48 two 14 | adMX 49 med 2000 10+ 20 BA 11
+
+-- Dallas-FW
+Dallas (East) & Mesquite (West) Cities--South of I-30 & West of I-635 Mex 80k 60% n684 | allUS 30±5 mix 17 imm 54 two 14 | adMX 67 med 2000 10+ 19 BA 6
+Dallas City (East Central)--South of I-30 & East of I-35E Mex 64k 51% n528 | allUS 33±6 mix 16 imm 51 two 10 | adMX 67 med 1998 10+ 24 BA 8
+Dallas County (Southeast)--Dallas City (Southeast) Mex 55k 43% n519 | allUS 27±6 mix 16 imm 58 two 8 | adMX 65 med 2001 10+ 25 BA 6
+Fort Worth City (East Central)-South of I-30, East of I-35W & Inside Loop I-820 Mex 59k 49% n663 | allUS 26±5 mix 12 imm 61 two 8 | adMX 68 med 2001 10+ 27 BA 5
+Dallas City (West Central)--East of Loop TX-12 & West of I-35E Mex 64k 57% n519 | allUS 40±6 mix 21 imm 39 two 13 | adMX 55 med 1996 10+ 19 BA 10
+Dallas County (West)--Irving (South) & Grand Prairie (North) Cities Mex 56k 48% n525 | allUS 31±6 mix 13 imm 57 two 16 | adMX 65 med 2000 10+ 23 BA 9
+Ellis County Mex 52k 24% n645 | allUS 46±6 mix 18 imm 36 two 27 | adMX 44 med 1998 10+ 15 BA 12
+Dallas County (West)--Grand Prairie (Central) & Dallas (Southwest) Cities Mex 51k 43% n495 | allUS 43±7 mix 11 imm 46 two 18 | adMX 53 med 1999 10+ 21 BA 13
+Fort Worth City (South Central) & Edgecliff Village Town Mex 51k 38% n555 | allUS 46±8 mix 18 imm 35 two 26 | adMX 52 med 1998 10+ 23 BA 13
+Fort Worth City (North Central) & Haltom City (North)--Inside Loop I-820 Mex 56k 51% n551 | allUS 39±7 mix 14 imm 47 two 12 | adMX 53 med 1999 10+ 19 BA 6
+Tarrant County (East)--Arlington (East) & Grand Prairie (West Central) Cities Mex 50k 38% n510 | allUS 36±6 mix 16 imm 48 two 14 | adMX 59 med 2001 10+ 30 BA 8
+Dallas City (South Central)--North of I-20 & West of I-35E Mex 50k 47% n394 | allUS 44±7 mix 17 imm 40 two 14 | adMX 55 med 1997 10+ 21 BA 9
+Dallas (Northeast) & Mesquite (North) Cities--North of I-30 & West of I-635 Mex 46k 36% n414 | allUS 34±7 mix 14 imm 52 two 11 | adMX 59 med 2000 10+ 21 BA 13
+Johnson County Mex 43k 22% n480 | allUS 63±7 mix 17 imm 19 two 46 | adMX 31 med 1998 10+ 16 BA 15
+Kaufman County Mex 40k 23% n457 | allUS 51±7 mix 22 imm 26 two 34 | adMX 42 med 1999 10+ 14 BA 12
+Dallas County (Northeast)--Garland City (South) Mex 44k 42% n417 | allUS 39±8 mix 15 imm 46 two 12 | adMX 65 med 2000 10+ 25 BA 7
+Tarrant County (South Central)--Fort Worth City (Southeast)-South of I-20 Mex 36k 25% n322 | allUS 50±8 mix 20 imm 30 two 33 | adMX 45 med 1998 10+ 23 BA 13
+Tarrant County (Northwest)--Fort Worth (Northwest) & Saginaw Cities Mex 38k 18% n372 | allUS 74±7 mix 14 imm 12 two 43 | adMX 26 med 1997 10+ 21 BA 17
+Denton County (North & West)--Denton City (Outer) Mex 36k 16% n391 | allUS 64±9 mix 9 imm 27 two 42 | adMX 43 med 2001 10+ 26 BA 19
+Collin County (East) Mex 34k 15% n385 | allUS 47±8 mix 20 imm 33 two 35 | adMX 45 med 1998 10+ 20 BA 17
+
+-- Austin
+Travis County (Northeast)--Pflugerville, Manor Cities & Wells Branch Mex 61k 30% n381 | allUS 58±10 mix 17 imm 25 two 37 | adMX 37 med 1997 10+ 16 BA 25
+Austin City (Northeast) Mex 52k 31% n322 | allUS 54±8 mix 12 imm 34 two 22 | adMX 36 med 2000 10+ 28 BA 29
+Capital Area COG (Southwest)--Hays County (East) Mex 63k 42% n400 | allUS 66±8 mix 11 imm 23 two 35 | adMX 21 med 1999 10+ 22 BA 19
+Austin City (Southeast) Mex 54k 40% n244 | allUS 54±10 mix 7 imm 38 two 22 | adMX 36 med 2000 10+ 21 BA 27
+Capital Area COG--Williamson County (North), Georgetown (East) & Taylor Cities Mex 40k 22% n503 | allUS 67±7 mix 13 imm 20 two 46 | adMX 34 med 1999 10+ 19 BA 18
+Travis County (West, South & Outside Austin City) Mex 43k 23% n366 | allUS 54±8 mix 14 imm 32 two 33 | adMX 36 med 1998 10+ 14 BA 27
+Capital Area COG--Williamson County (West), Cedar Park & Leander Cities Mex 35k 16% n399 | allUS 71±7 mix 15 imm 14 two 49 | adMX 28 med 2002 10+ 19 BA 33
+Capital Area COG--Williamson County (Southeast), Round Rock City Mex 28k 19% n296 | allUS 76±8 mix 13 imm 11 two 50 | adMX 22 med 1997 10+ 17 BA 29
+Capital Area COG (Southwest)--Hays County (West) Mex 22k 19% n261 | allUS 73±9 mix 7 imm 20 two 57 | adMX 25 med 2001 10+ 28 BA 30
+Austin City (North) Mex 27k 24% n150 | allUS 48±12 mix 7 imm 45 two 26 | adMX 34 med 2002 10+ 31 BA 34
+Williamson County (South)--Austin City (Far North), Brushy Creek & Jollyville Mex 22k 16% n200 | allUS 73±12 mix 5 imm 22 two 54 | adMX 22 med 1999 10+ 15 BA 42
+Austin City (South) Mex 29k 23% n136 | allUS 69±12 mix 9 imm 22 two 35 | adMX 26 med 1999 10+ 20 BA 33
+Austin City (Southwest), Lost Creek & Barton Creek Mex 19k 16% n154 | allUS 77±10 mix 11 imm 12 two 44 | adMX 15 med 1999 10+ 26 BA 49
+Austin City (Central) Mex 22k 14% n73 | allUS 40±20 mix 25 imm 35 two 35 | adMX 25 med 1995 10+ 27 BA 56
+
+-- El Paso
+El Paso City (East) Mex 146k 80% n1169 | allUS 66±4 mix 13 imm 21 two 31 | adMX 36 med 1994 10+ 19 BA 24
+El Paso County (Outside El Paso City)--Horizon City Mex 114k 79% n917 | allUS 58±5 mix 19 imm 24 two 31 | adMX 42 med 1997 10+ 22 BA 21
+El Paso City (Southeast)--Socorro City Mex 110k 90% n920 | allUS 56±5 mix 21 imm 22 two 24 | adMX 44 med 1992 10+ 21 BA 15
+El Paso City (Northwest) Mex 102k 69% n1002 | allUS 58±5 mix 19 imm 23 two 27 | adMX 40 med 1998 10+ 28 BA 38
+El Paso City (Central) Mex 113k 81% n927 | allUS 58±5 mix 12 imm 30 two 22 | adMX 42 med 1994 10+ 23 BA 19
+El Paso City (North) Mex 90k 66% n818 | allUS 67±5 mix 15 imm 17 two 32 | adMX 39 med 1989 10+ 13 BA 17
+
+-- RGV (Hidalgo,Cameron)
+Hidalgo County (South Central)--Pharr, San Juan & Hidalgo Cities Mex 126k 92% n1332 | allUS 45±4 mix 19 imm 36 two 15 | adMX 49 med 2000 10+ 28 BA 17
+Hidalgo County (North Central)--Edinburg City Mex 123k 85% n1029 | allUS 60±5 mix 13 imm 27 two 32 | adMX 36 med 1997 10+ 21 BA 20
+Hidalgo County (North & West) Mex 111k 91% n1258 | allUS 37±4 mix 23 imm 40 two 16 | adMX 57 med 1998 10+ 18 BA 11
+Hidalgo County (East)--Alamo & Donna Cities Mex 108k 91% n1060 | allUS 48±4 mix 17 imm 35 two 18 | adMX 46 med 1999 10+ 19 BA 12
+Cameron County (West)--Harlingen & San Benito Cities Mex 120k 79% n1236 | allUS 70±4 mix 9 imm 21 two 30 | adMX 28 med 1993 10+ 20 BA 15
+Cameron County (South)--Brownsville City (Central) Mex 131k 88% n1278 | allUS 51±4 mix 19 imm 31 two 20 | adMX 45 med 1996 10+ 25 BA 21
+Cameron County (East)--Brownsville City (North) Mex 106k 84% n1159 | allUS 54±4 mix 19 imm 27 two 31 | adMX 44 med 1995 10+ 21 BA 19
+Hidalgo County (Central)--McAllen City Mex 114k 81% n1173 | allUS 53±5 mix 19 imm 29 two 25 | adMX 41 med 2002 10+ 35 BA 29
+Hidalgo County (Southeast)--Weslaco & Mercedes Cities Mex 99k 87% n1089 | allUS 54±4 mix 16 imm 30 two 23 | adMX 39 med 1994 10+ 18 BA 13
+Hidalgo County (Southwest)--Mission City Mex 98k 84% n1033 | allUS 49±5 mix 23 imm 28 two 23 | adMX 44 med 1999 10+ 24 BA 22
+
+-- Chicago metro IL
+Chicago City (Southwest)--Ashburn, Garfield Ridge, West Lawn, Clearing & West Elsdon Mex 100k 60% n690 | allUS 46±6 mix 18 imm 36 two 19 | adMX 56 med 1993 10+ 13 BA 15
+Chicago City (Southwest)--South Lawndale, Brighton Park & Gage Park Mex 108k 74% n458 | allUS 37±6 mix 17 imm 46 two 11 | adMX 64 med 1992 10+ 11 BA 12
+Cook County (Central)--Cicero & Berwyn Townships Mex 92k 67% n495 | allUS 31±6 mix 17 imm 51 two 9 | adMX 66 med 1993 10+ 11 BA 10
+Kane County (Southeast)--Aurora Township Mex 65k 51% n625 | allUS 39±6 mix 12 imm 49 two 11 | adMX 65 med 1997 10+ 13 BA 11
+Chicago City (West)--Belmont Cragin, Humboldt Park, Hermosa & Montclare Mex 72k 43% n411 | allUS 35±7 mix 11 imm 54 two 15 | adMX 65 med 1996 10+ 15 BA 12
+Lake County (Northeast)--Waukegan, Zion, Benton & Newport Townships Mex 60k 43% n436 | allUS 37±7 mix 16 imm 47 two 11 | adMX 64 med 1996 10+ 14 BA 8
+Kane County (Northeast)--Dundee & Elgin (North & Central) Townships Mex 55k 40% n499 | allUS 26±6 mix 22 imm 52 two 7 | adMX 67 med 1997 10+ 13 BA 10
+Chicago City (Southwest)--New City, Lower West Side, Bridgeport & McKinley Park Mex 60k 44% n339 | allUS 36±8 mix 19 imm 45 two 14 | adMX 56 med 1993 10+ 12 BA 18
+Cook County (West)--Lyons & Stickney Townships Mex 44k 29% n470 | allUS 42±7 mix 17 imm 41 two 18 | adMX 57 med 1993 10+ 12 BA 13
+Will County (West Central)--Joliet & Troy Townships Mex 43k 32% n505 | allUS 35±6 mix 17 imm 48 two 15 | adMX 61 med 1998 10+ 16 BA 9
+Cook County (West)--Proviso Township (North & West) Mex 39k 35% n329 | allUS 31±7 mix 17 imm 52 two 9 | adMX 65 med 1997 10+ 12 BA 8
+Chicago City (South)--Chicago Lawn, Greater Grand Crossing & West Englewood/Englewoo Mex 41k 30% n265 | allUS 43±9 mix 11 imm 47 two 7 | adMX 68 med 1998 10+ 21 BA 7
+Lake County (Northwest)--Avon, Lake Villa, Grant & Antioch Townships Mex 33k 21% n350 | allUS 43±8 mix 14 imm 43 two 18 | adMX 62 med 1996 10+ 15 BA 13
+Cook County (South Central)--Worth & Calumet Townships Mex 36k 22% n401 | allUS 50±7 mix 21 imm 29 two 32 | adMX 46 med 1993 10+ 10 BA 15
+Cook County (Northwest)--Hanover & Schaumburg (Northwest) Townships Mex 35k 29% n338 | allUS 27±8 mix 13 imm 60 two 11 | adMX 68 med 1997 10+ 14 BA 10
+Cook County (West)--Leyden & Norwood Park Townships Mex 31k 26% n270 | allUS 40±9 mix 17 imm 44 two 15 | adMX 60 med 1996 10+ 15 BA 14
+DuPage County (Northwest)--Wayne, Bloomingdale (South) & Winfield (North) Townships Mex 32k 19% n339 | allUS 41±8 mix 14 imm 45 two 20 | adMX 60 med 1999 10+ 17 BA 13
+Chicago City (Northwest)--Logan Square, Irving Park & Avondale Mex 36k 23% n262 | allUS 44±9 mix 11 imm 45 two 12 | adMX 53 med 1993 10+ 11 BA 20
+Chicago City (South)--South Shore, South Chicago, East Side & South Deering Mex 30k 25% n229 | allUS 52±10 mix 12 imm 36 two 29 | adMX 49 med 1996 10+ 11 BA 12
+Will County (Northwest)--Wheatland & DuPage Townships Mex 27k 15% n294 | allUS 45±8 mix 18 imm 37 two 30 | adMX 50 med 1998 10+ 18 BA 22
+Will County (Northwest)--Plainfield & Lockport Townships Mex 27k 19% n274 | allUS 58±10 mix 17 imm 24 two 34 | adMX 43 med 1995 10+ 15 BA 17
+Kendall County Mex 25k 18% n234 | allUS 51±12 mix 10 imm 39 two 25 | adMX 44 med 1997 10+ 20 BA 15

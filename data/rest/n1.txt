@@ -1,0 +1,283 @@
+Chinese ALONE 14±1 two 11 mix 9 imm 77 kids 649.7k n32878 | US-born kids 11±1 two 9 mix 10 imm 79 kids 543.0k n27467 | incl mixed USborn 24±1 two 19 mix 17 imm 59 kids 839.5k n42788
+Taiwanese ALONE 15±2 two 13 mix 15 imm 70 kids 38.5k n2041 | US-born kids 13±2 two 12 mix 17 imm 70 kids 34.2k n1814 | incl mixed USborn 26±2 two 22 mix 27 imm 48 kids 83.7k n4307
+Indian ALONE 5±0 two 4 mix 7 imm 88 kids 1041.8k n46250 | US-born kids 6±0 two 5 mix 9 imm 85 kids 832.0k n37347 | incl mixed USborn 10±0 two 8 mix 12 imm 77 kids 963.6k n43450
+Filipino ALONE 18±1 two 12 mix 17 imm 65 kids 389.0k n18014 | US-born kids 22±1 two 14 mix 18 imm 60 kids 321.7k n14810 | incl mixed USborn 42±1 two 28 mix 25 imm 34 kids 719.7k n32787
+Japanese ALONE 26±3 two 19 mix 12 imm 63 kids 62.0k n2958 | US-born kids 38±4 two 29 mix 16 imm 46 kids 40.7k n1911 | incl mixed USborn 62±1 two 46 mix 22 imm 16 kids 229.0k n11270
+Korean ALONE 14±1 two 12 mix 16 imm 70 kids 196.7k n9610 | US-born kids 13±1 two 10 mix 19 imm 68 kids 159.8k n7756 | incl mixed USborn 33±1 two 24 mix 27 imm 40 kids 341.1k n16466
+Vietnamese ALONE 10±1 two 6 mix 8 imm 82 kids 307.0k n13429 | US-born kids 10±1 two 6 mix 9 imm 80 kids 264.7k n11644 | incl mixed USborn 21±1 two 14 mix 16 imm 63 kids 388.2k n17506
+Pakistani ALONE 6±1 two 4 mix 13 imm 81 kids 148.5k n6301 | US-born kids 7±1 two 4 mix 16 imm 77 kids 121.4k n5231 | incl mixed USborn 11±1 two 7 mix 18 imm 71 kids 156.1k n6611
+Bangladeshi ALONE 3±1 two 2 mix 6 imm 92 kids 66.8k n2745 | US-born kids 4±1 two 2 mix 7 imm 89 kids 51.7k n2123 | incl mixed USborn 4±1 two 3 mix 8 imm 87 kids 64.9k n2658
+Hmong ALONE 39±3 two 15 mix 13 imm 49 kids 108.4k n3913 | US-born kids 40±3 two 16 mix 13 imm 47 kids 104.6k n3796 | incl mixed USborn 42±3 two 17 mix 15 imm 44 kids 118.2k n4377
+Cambodian ALONE 24±3 two 7 mix 10 imm 66 kids 47.1k n1846 | US-born kids 27±3 two 8 mix 11 imm 63 kids 42.5k n1685 | incl mixed USborn 38±3 two 15 mix 17 imm 44 kids 83.4k n3365
+Laotian ALONE 24±5 two 8 mix 9 imm 67 kids 21.9k n850 | US-born kids 24±5 two 8 mix 9 imm 66 kids 21.1k n810 | incl mixed USborn 43±4 two 18 mix 17 imm 41 kids 55.3k n2136
+
+## Chinese
+   Hawaii 19±7 two 12 mix 13 imm 68 kids 5.2k n270
+   Sacramento 15±5 two 10 mix 14 imm 71 kids 8.8k n478
+   Phoenix 15±7 two 11 mix 11 imm 74 kids 3.3k n189
+   San Diego 15±5 two 10 mix 8 imm 77 kids 7.2k n385
+   Bay 15±2 two 12 mix 13 imm 72 kids 86.0k n4766
+   Austin 14±9 two 14 mix 14 imm 71 kids 3.2k n191
+   NYC suburbs 13±3 two 9 mix 12 imm 75 kids 16.5k n1094
+   LA/OC 12±2 two 10 mix 13 imm 75 kids 64.0k n3124
+   Chicago 12±4 two 10 mix 12 imm 76 kids 14.3k n668
+   N/C Jersey 10±3 two 9 mix 12 imm 78 kids 17.1k n1052
+   Portland 10±7 two 7 mix 7 imm 83 kids 4.0k n197
+   DC 10±3 two 9 mix 14 imm 76 kids 15.8k n967
+   Dallas 10±4 two 8 mix 15 imm 75 kids 9.8k n557
+   NYC 9±1 two 7 mix 9 imm 82 kids 79.0k n3782
+   Boston 9±3 two 5 mix 9 imm 83 kids 20.1k n1040
+   Houston 8±3 two 7 mix 7 imm 85 kids 14.2k n665
+   Seattle 8±2 two 5 mix 8 imm 85 kids 16.6k n1016
+   Miami/S.FL 8±7 two 6 mix 9 imm 83 kids 3.6k n157
+   Philly 7±4 two 6 mix 5 imm 88 kids 14.7k n529
+   Inland Emp 7±3 two 5 mix 9 imm 84 kids 13.4k n572
+   Minneapolis 7±8 two 7 mix 4 imm 89 kids 3.1k n85
+   Las Vegas 6±5 two 4 mix 8 imm 86 kids 4.2k n175
+   Central Val 6±6 two 3 mix 19 imm 75 kids 3.8k n158
+   Atlanta 6±4 two 5 mix 3 imm 91 kids 7.8k n410
+   Orlando/Tampa 6±7 two 5 mix 26 imm 68 kids 4.6k n163
+   Detroit 4±5 two 3 mix 4 imm 92 kids 3.7k n175
+   rest of US 12±1 two 9 mix 8 imm 81 kids 98.7k n4602
+  PUMA top of 130
+     Alameda County (Northwest)--Oakland City (Oakland Hills) 45±22 two 44 mix 33 imm 22 kids 1.1k n49
+     San Francisco County (Northwest)--Richmond, Western Addition & Presidio 34±16 two 24 mix 22 imm 45 kids 1.6k n74
+     San Francisco County (Southwest)--Outer Sunset & Inner Sunset 30±10 two 26 mix 18 imm 52 kids 2.9k n148
+     San Mateo County (North Central)--Daly City, Pacifica Cities & Colma Town 29±12 two 26 mix 24 imm 48 kids 3.2k n138
+     Nassau County (Central)--Hempstead Town (Northeast) 27±20 two 2 mix 6 imm 67 kids 1.0k n45
+     Orange County (North Central)--Fullerton & Placentia Cities 27±17 two 27 mix 15 imm 59 kids 0.8k n49
+     San Diego County (Central)--San Diego (Northeast/Rancho Bernardo) & Poway Cities 25±17 two 25 mix 4 imm 71 kids 0.9k n57
+
+## Taiwanese
+   Bay 18±6 two 17 mix 13 imm 70 kids 5.9k n359
+   LA/OC 16±6 two 14 mix 18 imm 66 kids 8.5k n397
+   DC 12±13 two 11 mix 5 imm 83 kids 1.0k n61
+   N/C Jersey 10±9 two 9 mix 19 imm 70 kids 1.2k n83
+   Boston 10±9 two 9 mix 7 imm 83 kids 1.2k n79
+   NYC 10±13 two 8 mix 32 imm 57 kids 1.8k n71
+   Seattle 4±5 two 4 mix 13 imm 83 kids 1.7k n105
+   Inland Emp 1±5 two 1 mix 11 imm 88 kids 1.4k n65
+   rest of US 18±8 two 14 mix 17 imm 65 kids 4.2k n203
+  PUMA top of 1
+     Los Angeles County (East Central)--Arcadia, San Gabriel & Temple City Cities 20±14 two 20 mix 16 imm 64 kids 1.1k n62
+
+## Indian
+   Orlando/Tampa 12±5 two 9 mix 12 imm 75 kids 11.7k n528
+   NYC 10±3 two 6 mix 10 imm 79 kids 27.7k n1211
+   Chicago 9±2 two 9 mix 13 imm 78 kids 40.9k n1825
+   Central Val 9±3 two 6 mix 9 imm 82 kids 21.2k n750
+   NYC suburbs 8±3 two 7 mix 16 imm 76 kids 17.4k n978
+   LA/OC 8±2 two 6 mix 13 imm 79 kids 27.6k n1159
+   San Diego 8±5 two 7 mix 8 imm 84 kids 9.5k n434
+   Las Vegas 7±10 two 4 mix 8 imm 85 kids 2.6k n81
+   Houston 7±3 two 5 mix 15 imm 78 kids 30.2k n1092
+   Minneapolis 6±6 two 6 mix 6 imm 87 kids 5.9k n162
+   Miami/S.FL 6±4 two 4 mix 12 imm 81 kids 8.1k n359
+   DC 5±2 two 4 mix 11 imm 84 kids 40.2k n2043
+   Sacramento 5±3 two 3 mix 10 imm 84 kids 11.5k n525
+   Atlanta 5±2 two 4 mix 8 imm 86 kids 27.4k n1403
+   N/C Jersey 5±1 two 5 mix 6 imm 89 kids 75.4k n3672
+   Dallas 5±1 two 3 mix 7 imm 88 kids 54.8k n2669
+   Bay 5±1 two 4 mix 6 imm 89 kids 89.2k n4592
+   Boston 5±2 two 4 mix 7 imm 88 kids 22.0k n1074
+   Inland Emp 4±4 two 2 mix 19 imm 77 kids 6.5k n271
+   Portland 4±4 two 4 mix 6 imm 90 kids 5.0k n214
+   Austin 4±2 two 4 mix 7 imm 89 kids 14.1k n752
+   Philly 4±2 two 3 mix 7 imm 89 kids 21.4k n843
+   Detroit 2±2 two 1 mix 11 imm 87 kids 19.2k n696
+   Phoenix 2±2 two 2 mix 9 imm 89 kids 10.9k n496
+   Seattle 1±1 two 1 mix 5 imm 94 kids 26.9k n1253
+   rest of US 6±1 two 4 mix 9 imm 85 kids 204.3k n8258
+  PUMA top of 198
+     Austin City (Southwest), Lost Creek & Barton Creek 27±17 two 27 mix 10 imm 64 kids 0.6k n46
+     DuPage County (East Central)--York Township 26±14 two 22 mix 22 imm 51 kids 1.2k n64
+     Cuyahoga County (East)--Shaker Heights, Solon, Mayfield Heights & Lyndhurst Cities 25±18 two 25 mix 3 imm 72 kids 0.9k n50
+     Morris County (South)--Morristown, Madison & Florham Park 23±16 two 16 mix 12 imm 65 kids 0.9k n51
+     Fort Bend County (East)--Missouri City 23±14 two 19 mix 2 imm 75 kids 1.8k n67
+     Fairfax County (North Central)--Vienna Town, Oakton & Fair Oaks (East) 22±13 two 12 mix 19 imm 59 kids 1.4k n80
+     Orange County (Southwest)--Disney-International Drive Region 22±23 two 22 mix 11 imm 67 kids 1.5k n53
+
+## Filipino
+   Portland 43±20 two 36 mix 19 imm 38 kids 1.9k n71
+   Hawaii 33±5 two 18 mix 15 imm 51 kids 23.8k n1027
+   San Diego 30±5 two 21 mix 17 imm 53 kids 16.3k n813
+   Phoenix 27±10 two 15 mix 27 imm 46 kids 3.6k n173
+   Bay 24±3 two 16 mix 19 imm 57 kids 31.3k n1586
+   Detroit 23±13 two 11 mix 9 imm 68 kids 2.0k n78
+   Las Vegas 23±5 two 8 mix 13 imm 64 kids 14.8k n586
+   Orlando/Tampa 21±11 two 11 mix 12 imm 67 kids 2.1k n110
+   Sacramento 20±6 two 15 mix 18 imm 61 kids 8.4k n436
+   Seattle 20±6 two 14 mix 21 imm 58 kids 8.9k n446
+   Central Val 20±5 two 9 mix 25 imm 55 kids 12.1k n518
+   Dallas 19±9 two 10 mix 16 imm 65 kids 3.9k n210
+   Philly 19±14 two 17 mix 13 imm 68 kids 2.5k n97
+   LA/OC 19±2 two 13 mix 18 imm 63 kids 48.8k n2234
+   DC 18±7 two 17 mix 18 imm 65 kids 6.0k n325
+   Inland Emp 17±5 two 11 mix 19 imm 64 kids 13.6k n609
+   Chicago 17±5 two 8 mix 14 imm 69 kids 13.2k n599
+   Houston 15±8 two 14 mix 16 imm 69 kids 7.0k n240
+   N/C Jersey 13±4 two 6 mix 18 imm 69 kids 10.7k n561
+   Miami/S.FL 12±10 two 3 mix 9 imm 78 kids 1.5k n80
+   NYC 12±6 two 5 mix 8 imm 80 kids 5.7k n271
+   NYC suburbs 8±5 two 6 mix 19 imm 73 kids 3.2k n204
+   rest of US 22±2 two 15 mix 20 imm 58 kids 77.1k n3383
+  PUMA top of 56
+     Honolulu County--Ewa 46±11 two 33 mix 16 imm 38 kids 5.1k n199
+     Honolulu County--Central Oahu 39±9 two 15 mix 14 imm 47 kids 5.0k n257
+     Contra Costa County (Far Northwest)--Richmond (North), Hercules & El Cerrito Cities 37±15 two 24 mix 14 imm 48 kids 1.3k n86
+     San Diego County (Southwest)--Sweetwater Region--Chula Vista City (East) 35±12 two 25 mix 21 imm 44 kids 4.2k n166
+     Los Angeles County--Baldwin Park, Azusa, Duarte & Irwindale Cities 35±19 two 33 mix 27 imm 39 kids 1.0k n52
+     San Joaquin County (West)--Tracy City 34±20 two 27 mix 28 imm 38 kids 0.8k n46
+     Los Angeles County--LA City (Mount Washington, Highland Park & Glassell Park) 32±19 two 30 mix 13 imm 56 kids 0.9k n56
+
+## Japanese
+   Hawaii 71±7 two 51 mix 14 imm 15 kids 9.2k n456
+   Bay 32±11 two 26 mix 16 imm 52 kids 2.8k n153
+   LA/OC 31±7 two 28 mix 16 imm 53 kids 8.3k n376
+   NYC 3±6 two 1 mix 16 imm 81 kids 1.4k n63
+   rest of US 39±8 two 26 mix 17 imm 44 kids 7.4k n364
+  PUMA top of 6
+     Honolulu County--Central Oahu 96±9 two 69 mix 2 imm 2 kids 1.5k n73
+     Honolulu County--Koolaupoko 95±10 two 74 mix 0 imm 5 kids 0.9k n45
+     Honolulu County--Moanalua to Pearl City 76±15 two 57 mix 19 imm 5 kids 1.4k n76
+     Honolulu County--East Honolulu to Kapahulu 65±12 two 53 mix 21 imm 14 kids 1.9k n118
+     Honolulu County--Tantalus to Waikiki 41±21 two 19 mix 21 imm 38 kids 1.4k n54
+     Los Angeles County (South Central)--Torrance City 26±17 two 26 mix 22 imm 53 kids 0.9k n46
+
+## Korean
+   Phoenix 31±16 two 31 mix 18 imm 51 kids 1.7k n79
+   Seattle 17±7 two 16 mix 16 imm 67 kids 6.3k n325
+   Portland 15±12 two 14 mix 12 imm 74 kids 1.4k n71
+   NYC 13±6 two 10 mix 11 imm 76 kids 5.7k n265
+   Boston 13±8 two 11 mix 29 imm 59 kids 2.3k n141
+   Inland Emp 12±8 two 12 mix 15 imm 73 kids 3.2k n135
+   LA/OC 11±2 two 9 mix 21 imm 68 kids 36.5k n1621
+   DC 11±4 two 9 mix 17 imm 72 kids 12.1k n694
+   San Diego 10±10 two 10 mix 13 imm 77 kids 1.9k n96
+   NYC suburbs 9±5 two 8 mix 20 imm 71 kids 4.2k n270
+   Bay 9±4 two 7 mix 18 imm 74 kids 10.3k n549
+   Philly 8±7 two 7 mix 27 imm 64 kids 3.2k n140
+   N/C Jersey 8±3 two 7 mix 18 imm 74 kids 11.8k n650
+   Atlanta 8±5 two 6 mix 17 imm 75 kids 5.2k n265
+   Chicago 7±5 two 6 mix 31 imm 62 kids 5.5k n260
+   Houston 7±8 two 6 mix 14 imm 79 kids 3.1k n116
+   Dallas 6±5 two 5 mix 11 imm 83 kids 6.1k n277
+   Detroit 1±4 two 0 mix 22 imm 77 kids 1.4k n66
+   rest of US 22±4 two 15 mix 19 imm 59 kids 30.7k n1400
+  PUMA top of 26
+     Los Angeles County (Southwest)--Palos Verdes Peninsula 22±16 two 17 mix 16 imm 62 kids 0.7k n45
+     Los Angeles County (North)--LA City (Northwest/Chatsworth & Porter Ranch) 15±15 two 13 mix 21 imm 63 kids 1.0k n45
+     King County (Northwest Central)--Greater Bellevue City 15±14 two 15 mix 4 imm 80 kids 0.7k n53
+     Orange County (Northwest)--Buena Park, Cypress & Seal Beach Cities 14±8 two 8 mix 19 imm 67 kids 3.0k n138
+     Atlanta Regional Commission (Northeast)--Gwinnett County (West Central)--Duluth City 12±13 two 7 mix 22 imm 66 kids 1.3k n52
+     Orange County (North Central)--Fullerton & Placentia Cities 9±7 two 9 mix 20 imm 71 kids 3.4k n153
+     Orange County (Central)--Irvine City (Central) 9±10 two 6 mix 32 imm 59 kids 1.7k n69
+
+## Vietnamese
+   Inland Emp 15±7 two 7 mix 7 imm 78 kids 5.3k n243
+   Phoenix 15±8 two 4 mix 10 imm 75 kids 3.5k n169
+   Las Vegas 14±12 two 7 mix 3 imm 83 kids 2.1k n77
+   Orlando/Tampa 14±7 two 5 mix 5 imm 80 kids 5.2k n252
+   Austin 14±10 two 14 mix 13 imm 73 kids 1.6k n86
+   Minneapolis 11±9 two 4 mix 10 imm 79 kids 3.9k n91
+   Bay 11±3 two 7 mix 6 imm 83 kids 24.4k n1270
+   DC 10±5 two 9 mix 6 imm 84 kids 9.3k n424
+   Houston 10±4 two 7 mix 13 imm 77 kids 21.9k n795
+   LA/OC 9±2 two 5 mix 10 imm 81 kids 43.3k n1955
+   Dallas 9±3 two 6 mix 12 imm 79 kids 15.5k n744
+   Boston 9±6 two 6 mix 5 imm 86 kids 6.8k n242
+   San Diego 9±5 two 4 mix 9 imm 83 kids 5.9k n288
+   Seattle 8±4 two 4 mix 7 imm 85 kids 9.3k n444
+   Portland 8±6 two 5 mix 11 imm 81 kids 3.8k n179
+   Chicago 6±8 two 5 mix 2 imm 92 kids 2.4k n97
+   Sacramento 6±4 two 1 mix 12 imm 82 kids 4.9k n278
+   Central Val 5±6 two 4 mix 8 imm 86 kids 3.4k n140
+   Miami/S.FL 5±7 two 2 mix 4 imm 91 kids 2.2k n87
+   Philly 4±4 two 3 mix 5 imm 91 kids 5.0k n206
+   N/C Jersey 4±6 two 3 mix 8 imm 88 kids 1.3k n80
+   Atlanta 3±4 two 3 mix 12 imm 85 kids 5.3k n247
+   NYC 2±4 two 2 mix 3 imm 96 kids 1.4k n72
+   rest of US 13±2 two 7 mix 11 imm 77 kids 73.6k n3040
+  PUMA top of 33
+     Regional Planning Commission 5--Jefferson Parish (West Bank) 23±22 two 19 mix 28 imm 49 kids 1.2k n45
+     Orange County (Northwest)--Huntington Beach City 19±14 two 14 mix 3 imm 78 kids 1.6k n71
+     Tarrant County (Southeast)--Mansfield (North) & Arlington (Southwest) Cities 18±17 two 2 mix 2 imm 80 kids 1.1k n48
+     Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranch & Four Corners 17±21 two 9 mix 8 imm 75 kids 2.4k n63
+     Orange County (Central)--Costa Mesa & Fountain Valley Cities 17±10 two 14 mix 19 imm 65 kids 2.4k n114
+     King County (West Central)--Burien, SeaTac, Tukwila Cities & White Center 16±14 two 2 mix 4 imm 80 kids 1.3k n56
+     Collin County (South Central)--Allen, Murphy, Plano (East) & Parker Cities 16±15 two 16 mix 6 imm 78 kids 0.9k n58
+
+## Pakistani
+   Inland Emp 14±11 two 0 mix 14 imm 72 kids 2.3k n81
+   LA/OC 14±9 two 9 mix 13 imm 73 kids 4.2k n159
+   DC 13±5 two 8 mix 17 imm 70 kids 10.7k n488
+   Sacramento 10±9 two 8 mix 12 imm 78 kids 2.2k n103
+   Houston 10±5 two 8 mix 17 imm 73 kids 8.2k n312
+   Austin 9±10 two 8 mix 21 imm 70 kids 1.4k n63
+   Seattle 7±9 two 5 mix 20 imm 73 kids 1.6k n76
+   Atlanta 7±6 two 6 mix 28 imm 66 kids 2.5k n132
+   NYC 6±4 two 4 mix 10 imm 83 kids 11.2k n456
+   Chicago 6±4 two 4 mix 16 imm 78 kids 8.3k n329
+   N/C Jersey 6±4 two 4 mix 19 imm 75 kids 7.9k n383
+   Detroit 6±7 two 6 mix 14 imm 80 kids 2.2k n103
+   NYC suburbs 6±4 two 5 mix 14 imm 80 kids 5.4k n249
+   Bay 4±4 two 1 mix 20 imm 75 kids 4.3k n213
+   Dallas 2±3 two 2 mix 17 imm 81 kids 6.8k n311
+   Miami/S.FL 2±5 two 2 mix 13 imm 85 kids 1.6k n65
+   Central Val 1±3 two 0 mix 21 imm 78 kids 3.4k n163
+   Philly 0±4 two 0 mix 21 imm 78 kids 3.0k n102
+   Boston 0±3 two 0 mix 13 imm 87 kids 1.7k n73
+   rest of US 7±2 two 4 mix 14 imm 79 kids 29.0k n1222
+  PUMA top of 4
+     NYC-Brooklyn Community District 14--Flatbush & Midwood 6±9 two 6 mix 5 imm 88 kids 1.1k n54
+     NYC-Brooklyn Community District 13--Coney Island & Brighton Beach 5±9 two 0 mix 0 imm 95 kids 1.1k n46
+     Fort Bend County (North)--Mission Bend (Southwest), Cinco Ranch & Four Corners 1±5 two 0 mix 16 imm 83 kids 1.5k n49
+     San Joaquin County (East)--Lodi, Ripon & Escalon Cities 0±3 two 0 mix 17 imm 83 kids 1.3k n68
+
+## Bangladeshi
+   NYC suburbs 5±7 two 3 mix 5 imm 90 kids 1.6k n81
+   Detroit 4±5 two 4 mix 10 imm 86 kids 3.5k n101
+   N/C Jersey 2±5 two 2 mix 19 imm 78 kids 1.4k n79
+   DC 2±4 two 2 mix 5 imm 93 kids 2.8k n134
+   NYC 2±1 two 1 mix 6 imm 93 kids 20.8k n856
+   Dallas 0±4 two 0 mix 12 imm 88 kids 1.4k n76
+   rest of US 7±4 two 5 mix 6 imm 87 kids 9.5k n388
+  PUMA top of 7
+     Erie County (West Central)--Buffalo City (East) 26±17 two 24 mix 6 imm 67 kids 1.6k n50
+     NYC-Brooklyn Community District 12--Borough Park & Kensington 8±11 two 7 mix 1 imm 91 kids 1.1k n50
+     NYC-Queens Community District 8--Fresh Meadows, Hillcrest, & Briarwood 2±5 two 2 mix 0 imm 98 kids 1.3k n68
+     NYC-Bronx Community District 9--Soundview & Parkchester 2±5 two 2 mix 4 imm 94 kids 1.8k n77
+     NYC-Brooklyn Community District 5--East New York & Cypress Hills 0±4 two 0 mix 7 imm 92 kids 1.7k n57
+     NYC-Queens Community District 2--Long Island City, Sunnyside, & Woodside 0±6 two 0 mix 25 imm 75 kids 1.7k n51
+     NYC-Queens Community District 12--Jamaica, St. Albans, & Hollis 0±1 two 0 mix 4 imm 96 kids 3.9k n179
+
+## Hmong
+   Detroit 53±17 two 11 mix 11 imm 36 kids 1.6k n68
+   Sacramento 44±7 two 22 mix 13 imm 43 kids 9.7k n510
+   Central Val 44±5 two 14 mix 16 imm 40 kids 18.0k n836
+   Minneapolis 33±6 two 10 mix 10 imm 57 kids 31.3k n691
+   rest of US 41±4 two 19 mix 15 imm 44 kids 39.8k n1501
+  PUMA top of 19
+     Sutter & Yuba Counties--Yuba City & Marysville Cities 69±17 two 31 mix 11 imm 20 kids 1.5k n59
+     Catawba County--Hickory City 64±20 two 30 mix 8 imm 28 kids 1.7k n63
+     Sacramento County (Central)--Elk Grove City (East) 64±21 two 18 mix 13 imm 23 kids 0.8k n50
+     Merced County (Northeast)--Merced & Atwater Cities 55±16 two 33 mix 10 imm 36 kids 2.1k n80
+     Sacramento County--Sacramento City (Southeast/Fruitridge, Avondale & Depot Park) 53±15 two 32 mix 8 imm 39 kids 2.5k n122
+     Hennepin County--Brooklyn Park, Maple Grove (East) & Osseo Cities 48±17 two 11 mix 11 imm 41 kids 4.5k n78
+     Fresno County (Central)--Fresno City (East Central) 47±10 two 11 mix 21 imm 32 kids 3.8k n186
+
+## Cambodian
+   Central Val 51±11 two 16 mix 7 imm 42 kids 6.1k n219
+   Boston 23±9 two 1 mix 9 imm 68 kids 4.7k n176
+   Philly 18±14 two 7 mix 0 imm 82 kids 2.6k n66
+   Bay 11±11 two 1 mix 8 imm 81 kids 1.2k n64
+   LA/OC 9±6 two 2 mix 10 imm 81 kids 6.1k n262
+   Seattle 8±8 two 5 mix 26 imm 67 kids 2.3k n106
+   rest of US 29±7 two 8 mix 16 imm 55 kids 10.6k n418
+  PUMA top of 2
+     San Joaquin County (Central)--Stockton City (North) 48±14 two 15 mix 5 imm 47 kids 2.7k n108
+     Middlesex County--Lowell 30±12 two 2 mix 8 imm 62 kids 3.1k n107
+
+## Laotian
+   rest of US 25±7 two 7 mix 9 imm 67 kids 11.2k n401
+  PUMA top of 0

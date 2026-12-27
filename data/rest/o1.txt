@@ -1,0 +1,419 @@
+ALL US-born 25+ 38 BA 43/31
+Chinese oos 31±1 | BA oos 84±1 loc 74±1 | prof 80±1 / 70±1 | earn 100/80 | n 9926/22786 598k
+Taiwanese oos 51±3 | BA oos 94±2 loc 88±3 | prof 87±3 / 79±4 | earn 110/90 | n 1195/1242 49k
+Indian oos 45±1 | BA oos 84±1 loc 78±1 | prof 82±1 / 75±1 | earn 99/80 | n 6982/8810 344k
+Filipino oos 32±1 | BA oos 55±2 loc 51±1 | prof 60±2 / 56±1 | earn 60/60 | n 7325/16310 471k
+Japanese oos 28±1 | BA oos 62±2 loc 54±1 | prof 67±3 / 58±2 | earn 74/65 | n 5255/13755 330k
+Korean oos 45±1 | BA oos 76±2 loc 73±2 | prof 75±2 / 69±2 | earn 80/73 | n 4424/5660 202k
+Vietnamese oos 31±1 | BA oos 62±2 loc 59±2 | prof 65±3 / 62±2 | earn 66/60 | n 3239/7898 237k
+Pakistani oos 38±3 | BA oos 79±4 loc 66±3 | prof 79±4 / 68±4 | earn 75/65 | n 869/1489 53k
+Bangladeshi oos 33±6 | BA oos 73±9 loc 60±7 | prof 78±10 / 59±8 | earn 65/55 | n 140/362 11k
+Hmong oos 36±2 | BA oos 33±4 loc 29±3 | prof 42±5 / 37±3 | earn 43/42 | n 1166/2183 89k
+Cambodian oos 29±3 | BA oos 35±6 loc 27±3 | prof 40±7 / 39±4 | earn 45/45 | n 643/1601 52k
+Laotian oos 36±3 | BA oos 28±5 loc 24±4 | prof 43±6 / 36±5 | earn 43/41 | n 525/977 35k
+
+BENCH
+Atlanta 62 BA 56/42
+Austin 49 BA 61/49
+Bay 36 BA 68/49
+Boston 29 BA 74/47
+Central Val 19 BA 29/22
+Chicago 24 BA 61/41
+DC 53 BA 73/46
+Dallas 45 BA 49/37
+Detroit 20 BA 44/33
+Hawaii 37 BA 48/32
+Houston 38 BA 47/33
+Inland Emp 25 BA 34/23
+LA/OC 30 BA 57/38
+Las Vegas 85 BA 30/23
+Miami/S.FL 59 BA 47/36
+Minneapolis 30 BA 57/46
+N/C Jersey 12 BA 61/49
+NYC 23 BA 73/45
+NYC suburbs 10 BA 62/50
+Orlando/Tampa 67 BA 42/35
+Philly 20 BA 58/40
+Phoenix 71 BA 42/30
+Portland 53 BA 51/37
+Sacramento 28 BA 44/36
+San Diego 42 BA 54/41
+Seattle 54 BA 53/38
+rest 39 BA 39/27
+
+## Chinese
+  Las Vegas oos 79±6 | BA oos 68±8 loc 52±17 | prof 57±11 / 44±20 | earn 65/56 | n 231/54 5k | all 85
+  Atlanta oos 73±7 | BA oos 91±6 loc 60±13 | prof 87±8 / 64±15 | earn 87/70 | n 193/81 5k | all 62
+  Orlando/Tampa oos 72±11 | BA oos 78±14 loc 82±13 | prof 51±19 / 73±17 | earn 71/72 | n 99/46 3k | all 67
+  Portland oos 62±7 | BA oos 85±7 loc 71±10 | prof 75±10 / 73±11 | earn 82/70 | n 189/138 6k | all 53
+  Seattle oos 59±4 | BA oos 90±4 loc 75±5 | prof 89±4 / 66±7 | earn 121/80 | n 520/398 17k | all 54
+  Austin oos 56±10 | BA oos 85±9 loc 89±10 | prof 80±11 / 75±12 | earn 75/100 | n 127/91 5k | all 49
+  Miami/S.FL oos 56±10 | BA oos 80±11 loc 71±12 | prof 72±16 / 55±14 | earn 90/52 | n 119/97 4k | all 59
+  rest oos 56±2 | BA oos 76±2 loc 68±3 | prof 75±3 / 69±4 | earn 75/64 | n 2569/1932 87k | all 39
+  Phoenix oos 53±9 | BA oos 76±8 loc 67±15 | prof 73±11 / 54±15 | earn 85/51 | n 170/113 5k | all 71
+  Dallas oos 50±8 | BA oos 85±8 loc 66±10 | prof 83±10 / 61±11 | earn 100/70 | n 216/191 8k | all 45
+  DC oos 48±4 | BA oos 93±3 loc 79±6 | prof 90±4 / 77±7 | earn 116/96 | n 495/487 16k | all 53
+  Philly oos 45±7 | BA oos 84±7 loc 68±9 | prof 83±8 / 67±10 | earn 80/75 | n 171/201 9k | all 20
+  Minneapolis oos 41±13 | BA oos 73±18 loc 84±13 | prof 73±20 / 84±14 | earn 100/83 | n 34/40 3k | all 30
+  Detroit oos 38±10 | BA oos 85±10 loc 71±13 | prof 93±8 / 72±15 | earn 80/58 | n 79/124 5k | all 20
+  Houston oos 34±6 | BA oos 88±7 loc 79±7 | prof 90±7 / 74±8 | earn 90/75 | n 206/340 11k | all 38
+  Boston oos 34±4 | BA oos 93±3 loc 76±4 | prof 86±4 / 70±5 | earn 100/80 | n 435/715 21k | all 29
+  Chicago oos 33±5 | BA oos 90±6 loc 76±6 | prof 80±8 / 76±7 | earn 105/75 | n 215/476 16k | all 24
+  San Diego oos 32±5 | BA oos 88±6 loc 82±6 | prof 82±8 / 71±7 | earn 109/100 | n 180/347 10k | all 42
+  LA/OC oos 22±2 | BA oos 82±3 loc 79±2 | prof 77±4 / 71±2 | earn 100/78 | n 1027/3774 83k | all 30
+  Bay oos 20±1 | BA oos 88±2 loc 75±1 | prof 85±3 / 72±2 | earn 150/96 | n 1481/5800 130k | all 36
+  NYC oos 16±2 | BA oos 91±4 loc 72±2 | prof 82±5 / 67±3 | earn 104/74 | n 535/3418 74k | all 23
+  Inland Emp oos 16±5 | BA oos 77±13 loc 65±7 | prof 69±17 / 67±8 | earn 80/70 | n 70/342 7k | all 25
+  Sacramento oos 15±3 | BA oos 84±9 loc 69±5 | prof 87±10 / 68±6 | earn 96/75 | n 123/713 13k | all 28
+  N/C Jersey oos 15±3 | BA oos 93±5 loc 85±3 | prof 78±8 / 75±4 | earn 120/94 | n 170/880 17k | all 12
+  Hawaii oos 13±2 | BA oos 75±8 loc 58±4 | prof 65±11 / 53±6 | earn 60/62 | n 154/1080 21k | all 37
+  Central Val oos 12±5 | BA oos 83±14 loc 50±9 | prof 90±14 / 61±12 | earn 0/65 | n 41/272 5k | all 19
+  NYC suburbs oos 10±4 | BA oos 88±10 loc 80±5 | prof 85±13 / 68±7 | earn 95/82 | n 77/636 11k | all 10
+
+## Taiwanese
+  Seattle oos 73±12 | BA oos 96±6 loc 93±15 | prof 98±4 / 87±22 | earn 148/0 | n 65/24 2k | all 54
+  Boston oos 69±14 | BA oos 97±6 loc 98±13 | prof 85±11 / 98±15 | earn 146/0 | n 60/18 1k | all 29
+  rest oos 69±7 | BA oos 91±5 loc 77±14 | prof 83±7 / 68±17 | earn 82/70 | n 248/115 8k | all 39
+  DC oos 54±12 | BA oos 98±5 loc 76±17 | prof 99±4 / 89±13 | earn 140/115 | n 64/42 2k | all 53
+  Bay oos 48±6 | BA oos 98±2 loc 89±5 | prof 86±7 / 81±7 | earn 160/120 | n 200/232 8k | all 36
+  San Diego oos 46±16 | BA oos 97±7 loc 96±10 | prof 88±14 / 88±17 | earn 120/0 | n 38/33 2k | all 42
+  NYC oos 42±13 | BA oos 98±4 loc 97±7 | prof 94±8 / 86±16 | earn 116/119 | n 73/97 4k | all 23
+  LA/OC oos 35±6 | BA oos 96±4 loc 86±5 | prof 85±8 / 76±7 | earn 92/80 | n 169/370 10k | all 30
+  N/C Jersey oos 17±10 | BA oos 93±13 loc 92±8 | prof 87±18 / 72±15 | earn 0/90 | n 22/79 2k | all 12
+
+## Indian
+  Orlando/Tampa oos 75±9 | BA oos 66±12 loc 54±16 | prof 68±14 / 67±16 | earn 85/65 | n 198/93 8k | all 67
+  Atlanta oos 70±6 | BA oos 82±6 loc 82±10 | prof 85±6 / 72±13 | earn 100/71 | n 319/125 9k | all 62
+  Miami/S.FL oos 66±12 | BA oos 85±13 loc 74±13 | prof 84±15 / 71±15 | earn 90/68 | n 130/79 5k | all 59
+  Austin oos 65±9 | BA oos 89±8 loc 76±14 | prof 83±10 / 78±14 | earn 120/62 | n 141/69 5k | all 49
+  Portland oos 65±14 | BA oos 71±17 loc 56±24 | prof 87±15 / 58±27 | earn 95/0 | n 65/26 2k | all 53
+  Seattle oos 64±8 | BA oos 89±6 loc 77±12 | prof 92±5 / 70±14 | earn 112/73 | n 177/106 7k | all 54
+  Phoenix oos 62±13 | BA oos 82±11 loc 84±21 | prof 76±14 / 85±23 | earn 76/60 | n 99/39 3k | all 71
+  Boston oos 61±6 | BA oos 94±4 loc 70±9 | prof 90±5 / 72±10 | earn 111/78 | n 269/167 8k | all 29
+  rest oos 60±2 | BA oos 80±2 loc 74±3 | prof 80±3 / 73±4 | earn 77/66 | n 2206/1422 84k | all 39
+  DC oos 58±4 | BA oos 92±3 loc 82±5 | prof 89±4 / 81±6 | earn 120/100 | n 580/410 18k | all 53
+  San Diego oos 57±9 | BA oos 92±7 loc 87±8 | prof 86±9 / 76±12 | earn 100/84 | n 110/98 4k | all 42
+  Dallas oos 49±5 | BA oos 85±5 loc 85±5 | prof 85±6 / 81±6 | earn 90/80 | n 321/326 13k | all 45
+  Detroit oos 45±9 | BA oos 83±11 loc 79±9 | prof 84±12 / 81±10 | earn 67/86 | n 89/137 6k | all 20
+  Houston oos 42±7 | BA oos 87±8 loc 79±6 | prof 78±11 / 76±8 | earn 100/72 | n 206/294 13k | all 38
+  Philly oos 41±7 | BA oos 81±9 loc 82±7 | prof 84±8 / 84±8 | earn 80/80 | n 136/196 9k | all 20
+  LA/OC oos 37±4 | BA oos 88±5 loc 79±4 | prof 88±5 / 76±5 | earn 100/75 | n 336/585 18k | all 30
+  Bay oos 36±3 | BA oos 93±3 loc 81±4 | prof 90±3 / 78±4 | earn 160/100 | n 564/959 31k | all 36
+  Chicago oos 31±4 | BA oos 91±5 loc 84±4 | prof 86±7 / 79±5 | earn 120/85 | n 273/691 23k | all 24
+  NYC oos 29±4 | BA oos 89±6 loc 75±5 | prof 84±7 / 69±6 | earn 114/74 | n 294/869 26k | all 23
+  Sacramento oos 23±7 | BA oos 54±19 loc 66±9 | prof 50±21 / 64±10 | earn 58/70 | n 53/208 5k | all 28
+  Inland Emp oos 22±8 | BA oos 79±16 loc 73±10 | prof 83±16 / 64±12 | earn 65/60 | n 40/133 4k | all 25
+  N/C Jersey oos 17±3 | BA oos 91±6 loc 87±3 | prof 75±9 / 80±4 | earn 100/100 | n 184/958 21k | all 12
+  Central Val oos 14±5 | BA oos 43±23 loc 52±8 | prof 37±29 / 54±10 | earn 0/55 | n 34/262 6k | all 19
+  NYC suburbs oos 12±4 | BA oos 94±10 loc 82±5 | prof 79±19 / 77±6 | earn 120/80 | n 69/512 11k | all 10
+
+## Filipino
+  Las Vegas oos 85±3 | BA oos 39±5 loc 33±11 | prof 41±5 / 29±12 | earn 45/40 | n 716/121 19k | all 85
+  Phoenix oos 81±6 | BA oos 51±8 loc 53±23 | prof 57±10 / 48±24 | earn 52/47 | n 218/39 5k | all 71
+  Atlanta oos 75±14 | BA oos 73±17 loc 71±25 | prof 71±18 / 55±30 | earn 73/0 | n 75/28 2k | all 62
+  Orlando/Tampa oos 75±8 | BA oos 66±11 loc 60±17 | prof 58±13 / 65±18 | earn 60/55 | n 133/55 4k | all 67
+  Portland oos 72±8 | BA oos 53±11 loc 44±18 | prof 63±12 / 41±20 | earn 60/55 | n 142/62 4k | all 53
+  Miami/S.FL oos 65±13 | BA oos 59±18 loc 67±17 | prof 72±19 / 39±19 | earn 50/41 | n 64/58 2k | all 59
+  Austin oos 64±15 | BA oos 71±16 loc 57±27 | prof 63±19 / 76±25 | earn 50/0 | n 64/25 2k | all 49
+  Dallas oos 61±9 | BA oos 60±11 loc 61±14 | prof 71±12 / 72±14 | earn 65/66 | n 131/78 4k | all 45
+  Boston oos 58±11 | BA oos 82±12 loc 59±16 | prof 84±12 / 56±19 | earn 80/62 | n 77/55 3k | all 29
+  rest oos 55±2 | BA oos 51±3 loc 47±3 | prof 59±3 / 55±3 | earn 55/54 | n 2524/2260 96k | all 39
+  Seattle oos 54±5 | BA oos 51±7 loc 41±7 | prof 59±8 / 49±8 | earn 70/60 | n 376/326 15k | all 54
+  DC oos 47±6 | BA oos 76±7 loc 66±8 | prof 81±7 / 71±8 | earn 90/75 | n 225/253 8k | all 53
+  Houston oos 40±10 | BA oos 65±12 loc 61±14 | prof 74±13 / 60±16 | earn 60/60 | n 103/139 6k | all 38
+  Detroit oos 34±13 | BA oos 75±24 loc 69±14 | prof 60±34 / 80±14 | earn 0/60 | n 31/66 2k | all 20
+  Philly oos 29±9 | BA oos 79±14 loc 66±12 | prof 79±15 / 71±13 | earn 70/75 | n 56/120 4k | all 20
+  NYC oos 28±6 | BA oos 80±9 loc 63±8 | prof 76±10 / 65±9 | earn 80/56 | n 137/378 10k | all 23
+  San Diego oos 27±3 | BA oos 52±6 loc 55±4 | prof 59±7 / 58±4 | earn 70/58 | n 379/1061 28k | all 42
+  Sacramento oos 21±4 | BA oos 56±12 loc 42±6 | prof 66±14 / 56±7 | earn 70/58 | n 121/473 12k | all 28
+  LA/OC oos 18±2 | BA oos 59±5 loc 61±2 | prof 62±6 / 64±3 | earn 72/62 | n 647/2952 67k | all 30
+  Chicago oos 17±4 | BA oos 75±10 loc 72±6 | prof 65±12 / 68±6 | earn 75/71 | n 145/633 18k | all 24
+  Inland Emp oos 17±4 | BA oos 54±12 loc 48±6 | prof 71±13 / 62±7 | earn 75/60 | n 135/638 16k | all 25
+  Central Val oos 15±4 | BA oos 39±16 loc 38±6 | prof 57±20 / 50±7 | earn 60/48 | n 87/549 13k | all 19
+  NYC suburbs oos 13±7 | BA oos 77±21 loc 74±11 | prof 60±26 / 66±13 | earn 0/74 | n 29/194 4k | all 10
+  Bay oos 12±2 | BA oos 69±6 loc 53±2 | prof 69±6 / 58±3 | earn 95/69 | n 423/2666 60k | all 36
+  N/C Jersey oos 12±3 | BA oos 65±13 loc 73±5 | prof 70±13 / 70±5 | earn 80/75 | n 87/625 13k | all 12
+  Hawaii oos 8±1 | BA oos 41±9 loc 24±2 | prof 46±10 / 32±3 | earn 48/45 | n 190/2448 52k | all 37
+
+## Japanese
+  Las Vegas oos 98±2 | BA oos 47±8 loc 35±34 | prof 48±11 / 62±44 | earn 60/0 | n 297/8 5k | all 85
+  Phoenix oos 92±7 | BA oos 65±12 loc 52±35 | prof 70±17 / 43±38 | earn 45/0 | n 113/11 3k | all 71
+  DC oos 88±7 | BA oos 80±10 loc 74±22 | prof 81±13 / 63±32 | earn 90/0 | n 117/19 2k | all 53
+  Dallas oos 85±9 | BA oos 62±14 loc 66±36 | prof 67±15 / 31±37 | earn 78/0 | n 85/11 1k | all 45
+  Portland oos 67±9 | BA oos 73±11 loc 62±15 | prof 68±17 / 60±22 | earn 75/53 | n 155/77 4k | all 53
+  Boston oos 59±14 | BA oos 85±12 loc 64±23 | prof 88±13 / 49±27 | earn 120/0 | n 49/25 1k | all 29
+  rest oos 59±3 | BA oos 57±3 loc 52±4 | prof 61±5 / 59±6 | earn 60/59 | n 1565/1111 47k | all 39
+  Seattle oos 52±5 | BA oos 70±6 loc 57±8 | prof 72±8 / 60±11 | earn 99/70 | n 368/304 13k | all 54
+  NYC oos 49±12 | BA oos 84±12 loc 73±16 | prof 67±17 / 71±19 | earn 85/70 | n 73/80 3k | all 23
+  N/C Jersey oos 42±13 | BA oos 79±18 loc 65±16 | prof 75±24 / 70±17 | earn 0/65 | n 29/51 1k | all 12
+  San Diego oos 41±8 | BA oos 73±13 loc 62±9 | prof 83±13 / 63±12 | earn 72/80 | n 116/185 5k | all 42
+  Chicago oos 40±10 | BA oos 57±18 loc 71±10 | prof 59±21 / 63±13 | earn 80/68 | n 76/130 4k | all 24
+  Bay oos 31±3 | BA oos 74±6 loc 69±4 | prof 80±8 / 68±5 | earn 100/85 | n 495/1164 28k | all 36
+  LA/OC oos 26±2 | BA oos 55±5 loc 64±2 | prof 71±8 / 65±3 | earn 84/75 | n 900/2659 58k | all 30
+  Inland Emp oos 24±7 | BA oos 58±15 loc 50±9 | prof 75±25 / 52±12 | earn 0/56 | n 65/186 4k | all 25
+  Central Val oos 16±5 | BA oos 51±17 loc 53±8 | prof 69±36 / 62±11 | earn 0/70 | n 53/277 5k | all 19
+  Sacramento oos 14±4 | BA oos 60±13 loc 59±6 | prof 56±23 / 70±10 | earn 0/80 | n 80/419 8k | all 28
+  Hawaii oos 5±1 | BA oos 61±7 loc 47±2 | prof 57±8 / 51±2 | earn 65/60 | n 365/6930 129k | all 37
+
+## Korean
+  Las Vegas oos 89±8 | BA oos 61±14 loc 55±38 | prof 60±17 / 86±38 | earn 42/0 | n 78/9 2k | all 85
+  Phoenix oos 78±12 | BA oos 76±14 loc 71±31 | prof 75±16 / 68±32 | earn 90/0 | n 66/16 2k | all 71
+  Boston oos 76±7 | BA oos 92±5 loc 74±16 | prof 90±6 / 69±17 | earn 120/76 | n 161/46 3k | all 29
+  Austin oos 75±12 | BA oos 75±14 loc 88±18 | prof 78±15 / 90±18 | earn 78/0 | n 54/22 2k | all 49
+  Portland oos 68±11 | BA oos 80±12 loc 61±21 | prof 87±11 / 52±23 | earn 72/51 | n 70/32 2k | all 53
+  Atlanta oos 67±9 | BA oos 76±10 loc 62±14 | prof 73±12 / 63±15 | earn 56/52 | n 181/89 6k | all 62
+  rest oos 66±3 | BA oos 63±4 loc 59±5 | prof 68±4 / 61±6 | earn 60/59 | n 1317/733 42k | all 39
+  Dallas oos 61±9 | BA oos 74±11 loc 69±13 | prof 66±13 / 69±15 | earn 70/59 | n 117/91 4k | all 45
+  Seattle oos 61±6 | BA oos 77±7 loc 67±9 | prof 76±7 / 70±10 | earn 90/80 | n 238/163 9k | all 54
+  DC oos 48±5 | BA oos 80±6 loc 76±6 | prof 83±7 / 72±6 | earn 100/75 | n 303/369 12k | all 53
+  Houston oos 44±14 | BA oos 78±18 loc 84±14 | prof 83±18 / 79±17 | earn 80/70 | n 35/48 2k | all 38
+  NYC oos 41±5 | BA oos 92±5 loc 81±6 | prof 90±5 / 65±7 | earn 110/77 | n 234/398 13k | all 23
+  Bay oos 39±5 | BA oos 90±4 loc 79±5 | prof 77±7 / 73±6 | earn 130/110 | n 310/447 15k | all 36
+  San Diego oos 38±10 | BA oos 84±11 loc 57±14 | prof 72±15 / 64±16 | earn 78/54 | n 62/99 4k | all 42
+  Chicago oos 35±7 | BA oos 90±7 loc 78±7 | prof 79±11 / 75±9 | earn 98/75 | n 136/229 8k | all 24
+  Philly oos 34±10 | BA oos 80±11 loc 77±11 | prof 75±14 / 68±14 | earn 60/60 | n 68/96 4k | all 20
+  Sacramento oos 33±13 | BA oos 66±26 loc 71±14 | prof 55±30 / 74±14 | earn 0/80 | n 25/64 2k | all 28
+  Hawaii oos 31±8 | BA oos 68±15 loc 47±11 | prof 64±18 / 56±16 | earn 63/60 | n 64/164 4k | all 37
+  NYC suburbs oos 31±10 | BA oos 95±10 loc 72±10 | prof 69±24 / 67±11 | earn 125/90 | n 43/144 3k | all 10
+  N/C Jersey oos 26±5 | BA oos 89±7 loc 85±5 | prof 86±8 / 75±6 | earn 115/80 | n 140/397 10k | all 12
+  LA/OC oos 25±2 | BA oos 79±5 loc 75±3 | prof 77±6 / 70±3 | earn 95/72 | n 553/1755 45k | all 30
+  Inland Emp oos 19±7 | BA oos 83±14 loc 73±10 | prof 65±22 / 74±12 | earn 80/60 | n 43/148 4k | all 25
+
+## Vietnamese
+  Las Vegas oos 81±12 | BA oos 67±17 loc 31±25 | prof 71±19 / 46±34 | earn 70/0 | n 63/18 2k | all 85
+  Phoenix oos 74±10 | BA oos 58±13 loc 47±21 | prof 61±15 / 71±21 | earn 60/50 | n 100/39 3k | all 71
+  NYC oos 57±9 | BA oos 91±7 loc 69±13 | prof 82±10 / 64±16 | earn 104/55 | n 95/82 3k | all 23
+  Orlando/Tampa oos 51±10 | BA oos 48±15 loc 46±13 | prof 55±17 / 60±14 | earn 45/41 | n 98/108 5k | all 67
+  Atlanta oos 48±10 | BA oos 77±13 loc 45±13 | prof 67±16 / 42±14 | earn 50/56 | n 65/91 3k | all 62
+  Austin oos 45±11 | BA oos 72±14 loc 83±12 | prof 77±14 / 81±13 | earn 82/60 | n 55/62 3k | all 49
+  Hawaii oos 44±14 | BA oos 49±19 loc 47±20 | prof 40±20 / 35±19 | earn 60/48 | n 40/51 2k | all 37
+  rest oos 44±3 | BA oos 54±4 loc 46±4 | prof 57±5 / 54±4 | earn 50/48 | n 1137/1466 60k | all 39
+  Dallas oos 39±6 | BA oos 64±9 loc 65±7 | prof 73±8 / 70±8 | earn 71/60 | n 217/370 13k | all 45
+  Chicago oos 38±11 | BA oos 85±13 loc 59±15 | prof 78±16 / 67±13 | earn 80/68 | n 51/93 3k | all 24
+  Boston oos 36±10 | BA oos 70±17 loc 61±11 | prof 73±15 / 64±12 | earn 78/72 | n 72/169 6k | all 29
+  Seattle oos 35±6 | BA oos 73±10 loc 54±8 | prof 72±11 / 59±10 | earn 90/67 | n 121/240 7k | all 54
+  Portland oos 34±10 | BA oos 71±16 loc 55±13 | prof 70±18 / 63±13 | earn 66/60 | n 57/103 4k | all 53
+  Houston oos 32±5 | BA oos 57±10 loc 62±6 | prof 57±11 / 68±6 | earn 66/57 | n 221/505 18k | all 38
+  N/C Jersey oos 29±14 | BA oos 89±18 loc 69±16 | prof 83±24 / 66±18 | earn 0/80 | n 22/48 1k | all 12
+  DC oos 26±6 | BA oos 85±9 loc 69±8 | prof 91±8 / 69±7 | earn 93/70 | n 112/281 7k | all 53
+  San Diego oos 22±5 | BA oos 58±14 loc 68±7 | prof 66±16 / 66±7 | earn 85/68 | n 71/282 7k | all 42
+  Sacramento oos 17±6 | BA oos 45±23 loc 58±8 | prof 58±25 / 53±9 | earn 70/54 | n 39/224 5k | all 28
+  Philly oos 16±8 | BA oos 64±21 loc 54±12 | prof 76±20 / 54±13 | earn 0/55 | n 26/119 4k | all 20
+  LA/OC oos 15±2 | BA oos 68±8 loc 67±3 | prof 70±8 / 63±3 | earn 80/64 | n 289/1868 41k | all 30
+  Bay oos 12±2 | BA oos 80±8 loc 65±4 | prof 84±8 / 67±4 | earn 115/75 | n 171/1270 27k | all 36
+  Central Val oos 10±7 | BA oos 41±31 loc 42±13 | prof 79±28 / 61±17 | earn 0/60 | n 13/96 2k | all 19
+  Inland Emp oos 9±5 | BA oos 12±16 loc 49±9 | prof 13±19 / 61±10 | earn 0/50 | n 24/205 4k | all 25
+
+## Pakistani
+  rest oos 56±6 | BA oos 73±7 loc 70±8 | prof 78±8 / 70±9 | earn 65/54 | n 272/252 12k | all 39
+  Dallas oos 51±12 | BA oos 88±11 loc 65±17 | prof 73±16 / 66±19 | earn 50/60 | n 69/65 3k | all 45
+  Houston oos 40±11 | BA oos 71±17 loc 63±14 | prof 67±20 / 73±12 | earn 52/70 | n 60/111 4k | all 38
+  Bay oos 36±12 | BA oos 95±9 loc 74±14 | prof 93±12 / 75±17 | earn 149/88 | n 39/68 2k | all 36
+  Chicago oos 35±10 | BA oos 87±14 loc 78±10 | prof 88±15 / 72±12 | earn 115/70 | n 55/112 5k | all 24
+  DC oos 31±8 | BA oos 78±11 loc 59±11 | prof 87±10 / 70±12 | earn 125/80 | n 92/175 6k | all 53
+  N/C Jersey oos 20±9 | BA oos 95±14 loc 78±10 | prof 84±25 / 87±10 | earn 0/74 | n 25/115 3k | all 12
+  NYC oos 19±8 | BA oos 77±21 loc 65±10 | prof 67±28 / 62±12 | earn 0/55 | n 27/151 4k | all 23
+  LA/OC oos 12±8 | BA oos 69±24 loc 68±12 | prof 53±29 / 68±14 | earn 0/60 | n 18/99 3k | all 30
+  NYC suburbs oos 5±6 | BA oos 86±30 loc 53±15 | prof 86±30 / 54±18 | earn 0/70 | n 7/114 3k | all 10
+
+>> Chinese ['NYC'] n=29
+   NYC-Brooklyn Community District 1--Williamsburg & Greenpoint oos 58±15 | BA oos 98±7 loc 90±12 | prof 78±19 / 66±20 | earn 160/90 | n 34/33 1k | all 42
+   NYC-Manhattan Community District 4--Chelsea & Hell's Kitchen oos 55±17 | BA oos 98±6 loc 100±8 | prof 87±15 / 84±20 | earn 171/0 | n 32/22 2k | all 48
+   NYC-Manhattan Community District 8--Upper East Side & Roosevelt Island oos 46±16 | BA oos 96±10 loc 83±16 | prof 96±11 / 80±18 | earn 0/100 | n 24/30 1k | all 35
+   NYC-Manhattan Community District 7--Upper West Side oos 42±18 | BA oos 97±9 loc 92±14 | prof 76±22 / 75±24 | earn 0/0 | n 25/27 2k | all 38
+   NYC-Manhattan Community Districts 1 & 2--Financial District & Greenwic oos 35±15 | BA oos 95±9 loc 82±16 | prof 91±14 / 77±21 | earn 101/125 | n 38/54 3k | all 45
+   NYC-Brooklyn Community District 2--Downtown Brooklyn & Fort Greene oos 31±13 | BA oos 95±11 loc 89±10 | prof 83±22 / 86±12 | earn 0/134 | n 25/55 1k | all 45
+   NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flat oos 29±15 | BA oos 99±6 loc 77±18 | prof 94±12 / 82±13 | earn 185/120 | n 38/63 3k | all 34
+   NYC-Brooklyn Community District 6--Park Slope & Carroll Gardens oos 28±16 | BA oos 100±7 loc 93±12 | prof 92±15 / 94±12 | earn 120/100 | n 36/70 2k | all 45
+   NYC-Queens Community District 2--Long Island City, Sunnyside, & Woodsi oos 17±11 | BA oos 98±9 loc 81±13 | prof 95±13 / 76±17 | earn 0/75 | n 17/92 2k | all 28
+   NYC-Manhattan Community District 3--Lower East Side & Chinatown oos 17±10 | BA oos 95±26 loc 73±12 | prof 100±38 / 69±14 | earn 0/60 | n 21/153 5k | all 34
+   NYC-Queens Community District 3--Jackson Heights & East Elmhurst oos 14±15 | BA oos 67±32 loc 58±24 | prof 80±31 / 55±28 | earn 0/60 | n 10/45 1k | all 19
+   NYC-Brooklyn Community District 7--Sunset Park & Windsor Terrace oos 13±11 | BA oos 92±16 loc 72±16 | prof 89±22 / 62±19 | earn 0/55 | n 15/83 1k | all 32
+   NYC-Queens Community District 5--Ridgewood, Maspeth, & Middle Village oos 13±9 | BA oos 55±50 loc 60±14 | prof 25±44 / 58±16 | earn 0/80 | n 6/69 1k | all 14
+   NYC-Brooklyn Community District 12--Borough Park & Kensington oos 11±10 | BA oos 66±33 loc 71±16 | prof 72±41 / 73±18 | earn 0/82 | n 12/99 2k | all 13
+   NYC-Queens Community District 1--Astoria & Queensbridge oos 11±10 | BA oos 91±18 loc 69±16 | prof 68±30 / 66±18 | earn 0/79 | n 14/84 2k | all 29
+   NYC-Queens Community District 4--Elmhurst & Corona oos 9±7 | BA oos 51±42 loc 57±12 | prof 53±49 / 50±14 | earn 0/55 | n 7/100 2k | all 12
+   NYC-Brooklyn Community District 18--Canarsie & Flatlands oos 9±9 | BA oos 100±48 loc 70±15 | prof 100±69 / 58±18 | earn 0/50 | n 5/60 1k | all 9
+   NYC-Staten Island Community District 1--North Shore oos 8±9 | BA oos 38±56 loc 63±16 | prof 11±100 / 48±17 | earn 0/62 | n 4/56 1k | all 8
+   NYC-Queens Community District 8--Fresh Meadows, Hillcrest, & Briarwood oos 8±6 | BA oos 64±50 loc 54±12 | prof 13±40 / 53±15 | earn 0/70 | n 7/130 2k | all 10
+   NYC-Queens Community District 6--Forest Hills & Rego Park oos 7±6 | BA oos 88±21 loc 80±10 | prof 68±31 / 82±12 | earn 0/86 | n 12/159 3k | all 14
+   NYC-Queens Community District 9--Kew Gardens, Richmond Hill, & Woodhav oos 5±9 | BA oos 0±123 loc 80±17 | prof 0±123 / 52±22 | earn 0/50 | n 1/57 1k | all 11
+   NYC-Queens Community District 11--Auburndale, Bayside, & Douglaston oos 4±3 | BA oos 82±30 loc 72±8 | prof 86±37 / 66±9 | earn 0/80 | n 10/250 3k | all 7
+   NYC-Staten Island Community District 3--South Shore oos 4±7 | BA oos 100±64 loc 74±15 | prof 100±64 / 70±20 | earn 0/80 | n 2/48 1k | all 4
+   NYC-Queens Community District 7--Flushing, Murray Hill, & Whitestone oos 4±3 | BA oos 81±26 loc 57±7 | prof 44±40 / 61±8 | earn 0/67 | n 12/300 6k | all 7
+   NYC-Brooklyn Community District 15--Sheepshead Bay & Gravesend (East) oos 4±4 | BA oos 28±48 loc 75±9 | prof 28±48 / 73±12 | earn 0/75 | n 6/198 3k | all 9
+   NYC-Brooklyn Community District 10--Bay Ridge & Dyker Heights oos 3±3 | BA oos 100±20 loc 70±9 | prof 53±46 / 68±10 | earn 0/75 | n 7/202 3k | all 15
+   NYC-Brooklyn Community District 11--Bensonhurst & Bath Beach oos 2±2 | BA oos 78±26 loc 74±6 | prof 59±32 / 58±8 | earn 0/65 | n 14/474 7k | all 9
+   NYC-Brooklyn Community District 13--Coney Island & Brighton Beach oos 1±5 | BA oos 100±123 loc 60±21 | prof 100±123 / 38±23 | earn 0/50 | n 1/55 1k | all 12
+   NYC-Staten Island Community District 2--Mid-Island oos 0±2 | BA oos 100±123 loc 68±12 | prof 100±123 / 55±15 | earn 0/68 | n 1/93 2k | all 5
+
+>> All Asian ['NYC'] n=31
+   NYC-Brooklyn Community District 1--Williamsburg & Greenpoint oos 61±10 | BA oos 93±7 loc 91±9 | prof 79±11 / 67±15 | earn 140/90 | n 94/64 4k | all 42
+   NYC-Brooklyn Community District 3--Bedford-Stuyvesant oos 58±13 | BA oos 88±10 loc 89±15 | prof 84±12 / 90±16 | earn 75/60 | n 64/43 2k | all 33
+   NYC-Manhattan Community District 4--Chelsea & Hell's Kitchen oos 56±11 | BA oos 94±7 loc 86±12 | prof 77±13 / 80±15 | earn 130/100 | n 79/48 4k | all 48
+   NYC-Brooklyn Community District 2--Downtown Brooklyn & Fort Greene oos 51±9 | BA oos 94±6 loc 88±8 | prof 89±9 / 83±10 | earn 135/120 | n 100/104 4k | all 45
+   NYC-Brooklyn Community District 6--Park Slope & Carroll Gardens oos 47±11 | BA oos 95±6 loc 88±11 | prof 95±6 / 88±12 | earn 110/100 | n 101/111 3k | all 45
+   NYC-Manhattan Community District 8--Upper East Side & Roosevelt Island oos 46±11 | BA oos 87±11 loc 95±7 | prof 92±9 / 84±12 | earn 130/105 | n 71/75 5k | all 35
+   NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flat oos 45±9 | BA oos 95±5 loc 86±10 | prof 89±8 / 80±10 | earn 130/128 | n 125/129 7k | all 34
+   NYC-Manhattan Community Districts 1 & 2--Financial District & Greenwic oos 45±13 | BA oos 94±9 loc 88±13 | prof 89±13 / 83±16 | earn 150/175 | n 86/86 7k | all 45
+   NYC-Manhattan Community District 7--Upper West Side oos 44±12 | BA oos 93±9 loc 95±7 | prof 80±13 / 80±14 | earn 140/114 | n 61/64 5k | all 38
+   NYC-Brooklyn Community District 14--Flatbush & Midwood oos 31±12 | BA oos 77±23 loc 62±14 | prof 71±29 / 68±15 | earn 0/50 | n 25/87 2k | all 24
+   ...
+   NYC-Queens Community District 4--Elmhurst & Corona oos 7±5 | BA oos 57±32 loc 55±10 | prof 66±37 / 51±12 | earn 0/46 | n 13/168 4k | all 12
+   NYC-Queens Community District 7--Flushing, Murray Hill, & Whitestone oos 7±3 | BA oos 66±22 loc 60±6 | prof 50±25 / 60±7 | earn 0/70 | n 26/424 9k | all 7
+   NYC-Queens Community District 13--Queens Village, Bellerose, & Rosedal oos 6±6 | BA oos 93±22 loc 71±12 | prof 85±41 / 64±14 | earn 0/60 | n 9/173 3k | all 11
+   NYC-Staten Island Community District 1--North Shore oos 5±5 | BA oos 44±48 loc 61±12 | prof 43±68 / 54±14 | earn 0/59 | n 6/102 2k | all 8
+   NYC-Queens Community District 11--Auburndale, Bayside, & Douglaston oos 5±3 | BA oos 77±23 loc 74±6 | prof 88±23 / 68±7 | earn 0/78 | n 19/374 5k | all 7
+   NYC-Brooklyn Community District 10--Bay Ridge & Dyker Heights oos 5±4 | BA oos 100±12 loc 73±9 | prof 78±31 / 71±10 | earn 0/74 | n 12/236 3k | all 15
+   NYC-Queens Community District 10--South Ozone Park & Howard Beach oos 4±5 | BA oos 68±71 loc 51±11 | prof 0±123 / 45±13 | earn 0/57 | n 2/129 3k | all 8
+   NYC-Brooklyn Community District 15--Sheepshead Bay & Gravesend (East) oos 4±4 | BA oos 27±40 loc 74±9 | prof 29±44 / 72±11 | earn 0/75 | n 9/220 3k | all 9
+   NYC-Brooklyn Community District 11--Bensonhurst & Bath Beach oos 3±2 | BA oos 76±25 loc 73±6 | prof 59±30 / 58±7 | earn 0/62 | n 16/502 7k | all 9
+   NYC-Staten Island Community District 2--Mid-Island oos 2±3 | BA oos 30±42 loc 67±12 | prof 100±32 / 61±15 | earn 0/62 | n 5/170 3k | all 5
+
+>> Chinese ['Bay', 'LA/OC', 'San Diego'] n=45
+   Santa Clara County (Northwest)--Palo Alto City & Los Altos Hills Town oos 42±14 | BA oos 94±11 loc 95±9 | prof 100±9 / 91±12 | earn 180/150 | n 46/65 2k | all 58
+   San Francisco County (Southeast)--South of Market & Mission oos 42±11 | BA oos 99±4 loc 93±8 | prof 88±11 / 88±11 | earn 180/135 | n 63/91 4k | all 52
+   San Francisco County (Southwest)--Central & Bernal Heights oos 40±10 | BA oos 97±6 loc 80±10 | prof 96±7 / 80±12 | earn 205/130 | n 65/102 3k | all 56
+   Santa Clara County (Northwest)--Mountain View & Los Altos Cities oos 38±9 | BA oos 92±8 loc 96±5 | prof 94±8 / 85±10 | earn 180/150 | n 53/91 2k | all 47
+   Orange County (Central)--Irvine City (Central) oos 38±12 | BA oos 96±9 loc 86±9 | prof 82±22 / 77±12 | earn 150/80 | n 39/82 3k | all 40
+   San Mateo County (East Central)--Redwood City, San Carlos & Belmont Ci oos 35±10 | BA oos 97±6 loc 92±7 | prof 93±10 / 89±9 | earn 180/140 | n 48/105 3k | all 38
+   San Francisco County (Northwest)--Western Addition & Marina oos 34±11 | BA oos 89±13 loc 74±12 | prof 76±19 / 64±16 | earn 137/88 | n 40/88 3k | all 52
+   Santa Clara County (Southwest)--Cupertino, Saratoga Cities & Los Gatos oos 34±9 | BA oos 96±7 loc 94±5 | prof 96±9 / 75±12 | earn 200/100 | n 63/149 4k | all 43
+   Santa Clara County (Central)--San Jose (West Central) & Campbell Citie oos 29±10 | BA oos 88±12 loc 88±8 | prof 86±16 / 76±12 | earn 150/115 | n 43/100 3k | all 32
+   Los Angeles County (South Central)--Torrance City oos 28±10 | BA oos 78±16 loc 78±11 | prof 75±20 / 68±14 | earn 0/89 | n 30/79 2k | all 31
+   Alameda County (Northwest)--Oakland City (Downtown/West Oakland/North  oos 27±11 | BA oos 92±12 loc 74±12 | prof 84±18 / 73±13 | earn 0/90 | n 30/81 2k | all 46
+   Alameda County (North)--Berkeley & Albany Cities oos 27±12 | BA oos 94±7 loc 79±14 | prof 98±5 / 78±17 | earn 116/85 | n 55/101 3k | all 51
+   ...
+   San Francisco County (Southwest)--Outer Sunset & Inner Sunset oos 13±4 | BA oos 83±13 loc 69±6 | prof 91±13 / 66±8 | earn 140/84 | n 53/374 8k | all 39
+   Alameda County (West)--San Leandro, Alameda, Emeryville & Piedmont Cit oos 13±4 | BA oos 80±13 loc 74±6 | prof 83±15 / 70±8 | earn 120/80 | n 50/294 6k | all 36
+   San Francisco County (Southwest)--Ingleside & South Central oos 12±5 | BA oos 76±18 loc 73±7 | prof 57±25 / 64±8 | earn 108/80 | n 40/308 6k | all 33
+   Los Angeles County (Central)--Monterey Park & Rosemead Cities oos 11±4 | BA oos 64±25 loc 72±6 | prof 63±31 / 65±8 | earn 0/60 | n 35/304 5k | all 13
+   San Mateo County (North Central)--South San Francisco, San Bruno & Bri oos 10±5 | BA oos 81±17 loc 64±8 | prof 73±22 / 67±9 | earn 0/95 | n 30/252 5k | all 19
+   Alameda County (Central)--Pleasanton & Dublin (West) Cities oos 10±8 | BA oos 100±12 loc 90±8 | prof 87±23 / 80±12 | earn 0/105 | n 15/83 2k | all 32
+   Contra Costa County (Far Northwest)--Richmond (North), Hercules & El C oos 10±7 | BA oos 86±23 loc 81±9 | prof 74±36 / 71±13 | earn 0/100 | n 14/114 2k | all 31
+   Los Angeles County (Central)--Alhambra & South Pasadena Cities oos 9±4 | BA oos 77±17 loc 77±7 | prof 75±17 / 72±8 | earn 85/70 | n 36/254 5k | all 26
+   Los Angeles County (Central)--El Monte & South El Monte Cities oos 8±7 | BA oos 90±19 loc 56±13 | prof 70±31 / 57±15 | earn 0/54 | n 11/87 1k | all 9
+   Alameda County (Northwest)--Castro Valley & Ashland oos 7±6 | BA oos 74±27 loc 83±9 | prof 67±36 / 69±13 | earn 0/78 | n 14/110 2k | all 23
+   San Mateo County (North Central)--Daly City, Pacifica Cities & Colma T oos 6±4 | BA oos 79±17 loc 62±8 | prof 88±18 / 52±9 | earn 0/80 | n 27/264 6k | all 23
+   San Francisco County (South Central)--Bayview & Hunters Point oos 5±3 | BA oos 75±23 loc 52±8 | prof 61±29 / 58±9 | earn 0/60 | n 18/274 5k | all 24
+
+>> All Asian ['Bay', 'LA/OC', 'San Diego'] n=66
+   San Francisco County (Southwest)--Central & Bernal Heights oos 48±7 | BA oos 97±3 loc 78±7 | prof 88±7 / 81±8 | earn 173/122 | n 168/203 7k | all 56
+   Santa Clara County (Northwest)--Palo Alto City & Los Altos Hills Town oos 42±9 | BA oos 93±7 loc 84±9 | prof 95±6 / 85±10 | earn 180/130 | n 114/140 4k | all 58
+   San Francisco County (Southeast)--South of Market & Mission oos 41±8 | BA oos 98±4 loc 83±8 | prof 90±7 / 83±9 | earn 180/130 | n 126/178 8k | all 52
+   Santa Clara County (Northwest)--Mountain View & Los Altos Cities oos 38±6 | BA oos 92±5 loc 86±6 | prof 92±6 / 87±6 | earn 160/140 | n 145/224 7k | all 47
+   San Francisco County (Northwest)--Western Addition & Marina oos 38±8 | BA oos 92±7 loc 77±9 | prof 84±10 / 69±11 | earn 168/100 | n 101/169 6k | all 52
+   Los Angeles County--Redondo Beach, Manhattan Beach & Hermosa Beach Cit oos 38±8 | BA oos 85±10 loc 83±7 | prof 82±13 / 83±9 | earn 120/110 | n 97/169 6k | all 48
+   San Mateo County (East Central)--Redwood City, San Carlos & Belmont Ci oos 38±7 | BA oos 88±7 loc 89±6 | prof 88±8 / 83±8 | earn 140/120 | n 116/200 5k | all 38
+   Los Angeles County--LA (Southwest/Marina del Rey & Westchester) & Culv oos 37±7 | BA oos 86±9 loc 78±7 | prof 76±12 / 73±8 | earn 120/99 | n 120/233 7k | all 50
+   San Diego County (West Central)--San Diego City (Northwest/Del Mar Mes oos 37±7 | BA oos 87±10 loc 81±7 | prof 79±11 / 81±8 | earn 116/90 | n 102/184 6k | all 52
+   Los Angeles County (Southwest)--Palos Verdes Peninsula oos 35±7 | BA oos 82±11 loc 75±7 | prof 67±19 / 73±9 | earn 179/90 | n 95/216 5k | all 43
+   ...
+   Los Angeles County (Southeast)--Whittier City & Hacienda Heights oos 13±6 | BA oos 47±17 loc 71±8 | prof 52±26 / 60±10 | earn 0/60 | n 42/225 4k | all 14
+   Santa Clara County (North)--San Jose City (North Valley/East San Jose) oos 12±4 | BA oos 86±15 loc 58±7 | prof 81±19 / 63±8 | earn 125/61 | n 35/315 6k | all 18
+   Los Angeles County (Central)--Monterey Park & Rosemead Cities oos 12±4 | BA oos 63±16 loc 65±6 | prof 68±24 / 58±7 | earn 60/57 | n 73/514 9k | all 13
+   San Mateo County (North Central)--South San Francisco, San Bruno & Bri oos 11±3 | BA oos 75±13 loc 67±5 | prof 77±14 / 65±6 | earn 85/80 | n 69/497 11k | all 19
+   Orange County (North)--Yorba Linda, La Habra & Brea Cities oos 11±4 | BA oos 86±13 loc 84±5 | prof 69±23 / 69±8 | earn 100/80 | n 47/290 7k | all 25
+   Santa Clara County (Central)--San Jose City (Southeast/Evergreen) oos 11±4 | BA oos 72±15 loc 66±7 | prof 51±20 / 68±8 | earn 105/77 | n 46/354 6k | all 24
+   San Mateo County (North Central)--Daly City, Pacifica Cities & Colma T oos 9±3 | BA oos 59±14 loc 54±6 | prof 76±15 / 50±6 | earn 100/68 | n 70/556 13k | all 23
+   Santa Clara County (North Central)--San Jose City (East Central) & Alu oos 9±4 | BA oos 54±20 loc 56±7 | prof 51±25 / 58±8 | earn 0/75 | n 34/329 6k | all 20
+   Orange County (Northwest)--Garden Grove City (East) oos 8±4 | BA oos 62±27 loc 54±7 | prof 76±33 / 52±8 | earn 0/50 | n 26/325 6k | all 19
+   San Francisco County (South Central)--Bayview & Hunters Point oos 8±3 | BA oos 75±15 loc 49±6 | prof 71±17 / 54±7 | earn 120/60 | n 43/410 8k | all 24
+
+>> All Asian ['Sacramento', 'Inland Emp', 'Central Val', 'Hawaii', 'NYC suburbs', 'N/C Jersey', 'Boston', 'Philly', 'DC', 'Chicago', 'Detroit', 'Minneapolis', 'Atlanta', 'Houston', 'Dallas', 'Austin', 'Seattle', 'Portland', 'Las Vegas', 'Phoenix', 'Miami/S.FL', 'Orlando/Tampa'] n=136
+   Clark County (Central)--Henderson City (West) oos 96±5 | BA oos 63±12 loc 81±35 | prof 72±14 / 78±46 | earn 76/0 | n 119/6 3k | all 91
+   Clark County (North)--Las Vegas (Northeast) & North Las Vegas (Outer)  oos 93±6 | BA oos 27±12 loc 61±34 | prof 46±16 / 46±40 | earn 60/0 | n 95/10 2k | all 84
+   Clark County (South)--Henderson (East) & Boulder Cities oos 92±5 | BA oos 54±9 loc 30±24 | prof 44±10 / 46±39 | earn 55/0 | n 186/18 5k | all 86
+   Clark County (Northwest Central)--Northwest Las Vegas Valley oos 90±8 | BA oos 53±14 loc 43±50 | prof 52±16 / 7±41 | earn 55/0 | n 100/8 2k | all 85
+   Clark County (Central)--Paradise (South) & Enterprise oos 89±6 | BA oos 42±10 loc 49±23 | prof 49±11 / 38±28 | earn 45/0 | n 178/26 5k | all 86
+   Clark County (West)--Las Vegas City (Southwest) oos 88±7 | BA oos 58±10 loc 55±31 | prof 53±15 / 30±31 | earn 60/0 | n 165/14 3k | all 88
+   Atlanta Regional Commission--Fulton County (Central)--Atlanta City (No oos 86±9 | BA oos 84±11 loc 100±10 | prof 93±8 / 87±21 | earn 80/0 | n 88/21 3k | all 67
+   Clark County (Central)--Greater North Las Vegas City oos 84±10 | BA oos 43±15 loc 25±26 | prof 39±15 / 37±39 | earn 45/0 | n 95/16 2k | all 81
+   Multnomah County--Portland City (Northwest & Southwest) oos 78±11 | BA oos 83±12 loc 62±24 | prof 83±14 / 72±26 | earn 85/0 | n 94/24 3k | all 63
+   Seattle City (Central) oos 77±8 | BA oos 91±6 loc 51±19 | prof 92±7 / 55±23 | earn 105/80 | n 113/39 4k | all 69
+   Seattle City (Northwest) oos 77±11 | BA oos 87±11 loc 84±12 | prof 94±9 / 80±15 | earn 157/100 | n 100/42 3k | all 67
+   Clark County (Central)--Spring Valley (East) oos 77±9 | BA oos 52±13 loc 34±21 | prof 51±15 / 33±24 | earn 55/0 | n 109/29 3k | all 85
+   Seattle City (Lake Union-Downtown) oos 75±9 | BA oos 92±6 loc 76±20 | prof 89±8 / 67±24 | earn 134/0 | n 89/26 4k | all 68
+   Clark County (Central)--Spring Valley (West) oos 75±9 | BA oos 51±11 loc 44±21 | prof 48±13 / 40±25 | earn 50/0 | n 129/38 4k | all 87
+   District of Columbia (Central) oos 73±11 | BA oos 100±3 loc 98±7 | prof 93±8 / 84±18 | earn 92/0 | n 77/27 2k | all 73
+   ...
+   Fresno County (Central)--Fresno City (East Central) oos 10±5 | BA oos 44±23 loc 22±7 | prof 60±26 / 30±10 | earn 0/35 | n 23/181 4k | all 15
+   DuPage County (Northwest)--Wayne, Bloomingdale (South) & Winfield (Nor oos 10±7 | BA oos 90±16 loc 64±12 | prof 83±23 / 57±13 | earn 0/60 | n 16/135 3k | all 18
+   Bergen County (North Central)--Bergenfield, Paramus, Dumont & New Milf oos 9±7 | BA oos 97±10 loc 78±10 | prof 73±27 / 73±12 | earn 0/70 | n 20/151 3k | all 8
+   Honolulu County--East Honolulu to Kapahulu oos 9±2 | BA oos 61±10 loc 54±3 | prof 62±12 / 54±5 | earn 61/64 | n 141/1552 27k | all 32
+   Honolulu County--Koolaupoko oos 8±2 | BA oos 63±14 loc 43±4 | prof 51±17 / 50±6 | earn 60/60 | n 80/928 18k | all 35
+   Morris County (East)--Lincoln Park Borough oos 8±6 | BA oos 95±11 loc 83±9 | prof 94±15 / 79±11 | earn 0/83 | n 17/121 3k | all 9
+   Fresno County (North Central)--Fresno City (North) oos 8±5 | BA oos 54±35 loc 49±10 | prof 33±40 / 55±12 | earn 0/50 | n 14/182 4k | all 20
+   Maui, Kalawao & Kauai Counties oos 8±2 | BA oos 56±14 loc 30±4 | prof 41±17 / 36±6 | earn 60/50 | n 85/1012 24k | all 46
+   Nassau County (East Central)--Oyster Bay Town (Central) oos 8±8 | BA oos 72±30 loc 81±13 | prof 69±36 / 63±18 | earn 0/85 | n 16/107 3k | all 6
+   Honolulu County--Nuuanu to Kalihi oos 7±2 | BA oos 66±14 loc 43±4 | prof 66±17 / 43±6 | earn 47/50 | n 81/1053 19k | all 24
+   Hawaii County oos 6±2 | BA oos 71±19 loc 34±4 | prof 38±18 / 41±7 | earn 58/45 | n 58/908 21k | all 43
+   Honolulu County--Moanalua to Pearl City oos 6±1 | BA oos 48±13 loc 47±3 | prof 49±15 / 49±5 | earn 55/60 | n 88/1595 28k | all 34
+   Merced County (Northeast)--Merced & Atwater Cities oos 5±6 | BA oos 60±39 loc 36±13 | prof 64±37 / 43±15 | earn 0/38 | n 10/93 2k | all 18
+   Honolulu County--Central Oahu oos 4±1 | BA oos 44±14 loc 40±3 | prof 40±16 / 44±4 | earn 55/58 | n 79/1750 31k | all 21
+   Nassau County (West Central)--North Hempstead Town (South) oos 4±4 | BA oos 92±16 loc 81±9 | prof 92±17 / 68±13 | earn 0/75 | n 15/229 4k | all 6
+
+>> Indian ['Bay', 'LA/OC', 'San Diego', 'Sacramento', 'Inland Emp', 'Central Val', 'Hawaii', 'NYC', 'NYC suburbs', 'N/C Jersey', 'Boston', 'Philly', 'DC', 'Chicago', 'Detroit', 'Minneapolis', 'Atlanta', 'Houston', 'Dallas', 'Austin', 'Seattle', 'Portland', 'Las Vegas', 'Phoenix', 'Miami/S.FL', 'Orlando/Tampa', 'rest'] n=37
+   Atlanta Regional Commission--Fulton County (Central)--Atlanta City (No oos 75±15 | BA oos 94±10 loc 100±18 | prof 98±6 / 100±21 | earn 100/0 | n 37/11 1k | all 67
+   Houston City (West Central)--South of I-10 & Inside Loop I-610 oos 66±17 | BA oos 96±9 loc 97±11 | prof 78±20 / 97±11 | earn 90/0 | n 37/20 1k | all 51
+   San Francisco County (Southwest)--Central & Bernal Heights oos 65±13 | BA oos 100±4 loc 91±13 | prof 91±11 / 94±12 | earn 150/150 | n 51/30 1k | all 56
+   South Montgomery County--South Bethesda & Chevy Chase oos 64±17 | BA oos 100±5 loc 94±14 | prof 89±14 / 92±20 | earn 204/0 | n 32/15 1k | all 67
+   San Francisco County (Northwest)--Western Addition & Marina oos 60±17 | BA oos 93±12 loc 94±12 | prof 97±8 / 91±15 | earn 0/0 | n 28/20 1k | all 52
+   NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flat oos 58±16 | BA oos 100±7 loc 92±11 | prof 95±10 / 75±18 | earn 100/150 | n 33/30 2k | all 34
+   Philadelphia City (Central) oos 57±17 | BA oos 87±14 loc 93±14 | prof 93±11 / 91±16 | earn 70/0 | n 33/21 2k | all 39
+   San Francisco County (Southeast)--South of Market & Mission oos 57±18 | BA oos 96±9 loc 93±15 | prof 99±6 / 100±13 | earn 225/0 | n 32/21 1k | all 52
+   Fairfax County (North Central)--Vienna Town, Oakton & Fair Oaks (East) oos 55±18 | BA oos 95±9 loc 85±22 | prof 93±12 / 78±27 | earn 157/0 | n 32/17 1k | all 65
+   Chicago City (West)--West Town & Near West Side oos 55±17 | BA oos 100±6 loc 100±8 | prof 91±14 / 94±12 | earn 160/0 | n 33/27 2k | all 43
+   Chicago City (Central)--Near North Side, Loop & Near South Side oos 54±20 | BA oos 88±17 loc 100±12 | prof 100±9 / 98±13 | earn 90/0 | n 29/26 3k | all 48
+   Arlington County (North) oos 54±18 | BA oos 95±11 loc 95±11 | prof 96±11 / 69±24 | earn 110/0 | n 28/22 1k | all 71
+   ...
+   Alameda County (South)--Fremont (Northeast) & Union City (East) Cities oos 12±13 | BA oos 100±21 loc 89±14 | prof 100±24 / 89±15 | earn 0/100 | n 7/38 1k | all 26
+   Middlesex County (Southwest) oos 12±11 | BA oos 100±30 loc 97±6 | prof 100±45 / 83±16 | earn 0/85 | n 7/48 1k | all 13
+   San Joaquin County (West)--Tracy City oos 11±12 | BA oos 71±35 loc 63±20 | prof 80±38 / 38±23 | earn 0/55 | n 8/37 1k | all 19
+   NYC-Queens Community District 9--Kew Gardens, Richmond Hill, & Woodhav oos 10±12 | BA oos 65±39 loc 68±20 | prof 61±48 / 55±25 | earn 0/60 | n 8/72 2k | all 11
+   Middlesex County (Northwest)--North Piscataway & South Plainfield oos 8±7 | BA oos 100±23 loc 88±9 | prof 79±51 / 71±15 | earn 0/78 | n 6/63 1k | all 9
+   Nassau County (East Central)--Oyster Bay Town (Central) oos 7±11 | BA oos 87±40 loc 74±20 | prof 100±67 / 70±26 | earn 0/80 | n 6/44 1k | all 6
+   DuPage County (Northwest)--Wayne, Bloomingdale (South) & Winfield (Nor oos 6±8 | BA oos 72±39 loc 71±16 | prof 84±39 / 57±20 | earn 0/60 | n 6/70 2k | all 18
+   Morris County (East)--Lincoln Park Borough oos 6±8 | BA oos 100±26 loc 89±12 | prof 100±33 / 86±14 | earn 0/108 | n 5/47 1k | all 9
+   NYC-Queens Community District 13--Queens Village, Bellerose, & Rosedal oos 5±8 | BA oos 100±53 loc 76±16 | prof 77±79 / 69±21 | earn 0/60 | n 4/91 2k | all 11
+   Nassau County (West Central)--North Hempstead Town (South) oos 4±6 | BA oos 82±31 loc 88±9 | prof 79±36 / 74±14 | earn 0/76 | n 8/84 2k | all 6
+   Middlesex County (Northeast)--Carteret & North Woodbridge oos 3±5 | BA oos 52±71 loc 53±16 | prof 100±123 / 66±17 | earn 0/60 | n 2/49 1k | all 8
+   NYC-Queens Community District 10--South Ozone Park & Howard Beach oos 2±4 | BA oos 0±123 loc 54±13 | prof 0±123 / 38±14 | earn 0/54 | n 1/90 2k | all 8
+
+>> Korean ['Bay', 'LA/OC', 'San Diego', 'Sacramento', 'Inland Emp', 'Central Val', 'Hawaii', 'NYC', 'NYC suburbs', 'N/C Jersey', 'Boston', 'Philly', 'DC', 'Chicago', 'Detroit', 'Minneapolis', 'Atlanta', 'Houston', 'Dallas', 'Austin', 'Seattle', 'Portland', 'Las Vegas', 'Phoenix', 'Miami/S.FL', 'Orlando/Tampa'] n=22
+   Atlanta Regional Commission (Northeast)--Gwinnett County (West Central oos 58±18 | BA oos 78±19 loc 44±30 | prof 65±22 / 59±30 | earn 65/0 | n 33/19 1k | all 66
+   Honolulu County--East Honolulu to Kapahulu oos 40±18 | BA oos 63±30 loc 59±21 | prof 79±28 / 42±33 | earn 0/0 | n 15/33 1k | all 32
+   Fairfax County (West Central)--Centreville (North & West) & Chantilly  oos 38±15 | BA oos 94±14 loc 77±15 | prof 88±22 / 75±16 | earn 0/70 | n 15/37 1k | all 56
+   Honolulu County--Tantalus to Waikiki oos 34±17 | BA oos 63±28 loc 63±22 | prof 71±30 / 68±27 | earn 0/0 | n 21/42 1k | all 42
+   Los Angeles County--LA City (East Central/Silver Lake, Echo Park & Wes oos 32±14 | BA oos 90±14 loc 70±17 | prof 88±16 / 70±20 | earn 0/57 | n 24/53 2k | all 44
+   Los Angeles County (Southwest)--Palos Verdes Peninsula oos 32±16 | BA oos 93±19 loc 80±15 | prof 69±43 / 66±22 | earn 0/0 | n 15/36 1k | all 43
+   Los Angeles County (Central)--LA City (East Central & Hollywood) oos 30±15 | BA oos 79±26 loc 65±19 | prof 79±25 / 83±19 | earn 0/0 | n 17/38 1k | all 54
+   Orange County (Central)--Irvine City (Central) oos 30±16 | BA oos 100±17 loc 85±14 | prof 80±32 / 60±23 | earn 0/0 | n 11/36 1k | all 40
+   ...
+   Los Angeles County (South)--Lakewood, Cerritos, Artesia & Hawaiian Gar oos 14±12 | BA oos 54±43 loc 71±18 | prof 63±48 / 41±20 | earn 0/52 | n 7/41 1k | all 21
+   Los Angeles County (Central)--San Gabriel Valley Region (North) oos 14±12 | BA oos 100±14 loc 77±16 | prof 100±22 / 69±22 | earn 0/112 | n 9/41 1k | all 36
+   Los Angeles County (North)--LA City (Northwest/Chatsworth & Porter Ran oos 13±11 | BA oos 9±34 loc 69±15 | prof 21±48 / 76±16 | earn 0/55 | n 5/55 1k | all 32
+   Los Angeles County (South)--LA City (South/San Pedro) oos 11±11 | BA oos 43±50 loc 80±15 | prof 100±63 / 76±18 | earn 0/75 | n 5/42 1k | all 21
+   Los Angeles County (South Central)--Torrance City oos 11±11 | BA oos 71±37 loc 78±17 | prof 87±42 / 71±21 | earn 0/80 | n 8/54 1k | all 31
+   NYC-Queens Community District 7--Flushing, Murray Hill, & Whitestone oos 6±8 | BA oos 83±36 loc 77±14 | prof 73±48 / 59±19 | earn 0/73 | n 5/60 1k | all 7
+   NYC-Queens Community District 11--Auburndale, Bayside, & Douglaston oos 6±8 | BA oos 74±49 loc 75±15 | prof 100±54 / 68±17 | earn 0/70 | n 4/66 1k | all 7
+   Orange County (North)--Yorba Linda, La Habra & Brea Cities oos 6±7 | BA oos 81±38 loc 79±13 | prof 100±35 / 64±17 | earn 0/68 | n 5/55 1k | all 25
+
+>> Filipino ['Bay', 'LA/OC', 'San Diego', 'Sacramento', 'Inland Emp', 'Central Val', 'Hawaii', 'NYC', 'NYC suburbs', 'N/C Jersey', 'Boston', 'Philly', 'DC', 'Chicago', 'Detroit', 'Minneapolis', 'Atlanta', 'Houston', 'Dallas', 'Austin', 'Seattle', 'Portland', 'Las Vegas', 'Phoenix', 'Miami/S.FL', 'Orlando/Tampa'] n=29
+   Clark County (Central)--Paradise (South) & Enterprise oos 92±6 | BA oos 37±12 loc 57±40 | prof 49±14 / 32±43 | earn 45/0 | n 115/10 3k | all 86
+   Clark County (South)--Henderson (East) & Boulder Cities oos 91±6 | BA oos 49±12 loc 20±24 | prof 36±13 / 50±41 | earn 50/0 | n 98/13 3k | all 86
+   San Diego County (South)--San Diego City (Southeast/Encanto & Skyline) oos 30±9 | BA oos 39±18 loc 36±11 | prof 50±23 / 47±13 | earn 45/52 | n 43/141 3k | all 27
+   San Diego County (West Central)--San Diego City (Northwest/Del Mar Mes oos 27±11 | BA oos 67±21 loc 62±14 | prof 63±23 / 71±14 | earn 0/65 | n 27/66 2k | all 52
+   Los Angeles County--LA City (Mount Washington, Highland Park & Glassel oos 22±12 | BA oos 45±34 loc 50±16 | prof 59±39 / 62±17 | earn 0/80 | n 22/73 2k | all 32
+   San Diego County (Southwest)--Chula Vista (West) & National City Citie oos 20±10 | BA oos 51±34 loc 30±12 | prof 66±41 / 48±15 | earn 0/36 | n 17/77 2k | all 24
+   San Diego County (Southwest)--Sweetwater Region--Chula Vista City (Eas oos 19±7 | BA oos 58±19 loc 68±9 | prof 72±20 / 62±10 | earn 81/60 | n 44/176 5k | all 33
+   Alameda County (Central)--Hayward City (East) oos 19±11 | BA oos 55±30 loc 64±15 | prof 58±32 / 74±14 | earn 0/75 | n 14/79 2k | all 22
+   ...
+   Santa Clara County (North Central)--San Jose City (East Central) & Alu oos 7±6 | BA oos 6±29 loc 36±12 | prof 7±43 / 53±14 | earn 0/65 | n 7/89 1k | all 20
+   San Mateo County (North Central)--Daly City, Pacifica Cities & Colma T oos 7±4 | BA oos 37±28 loc 39±8 | prof 60±29 / 46±8 | earn 0/50 | n 21/250 6k | all 23
+   San Francisco County (South Central)--Bayview & Hunters Point oos 7±6 | BA oos 34±31 loc 37±12 | prof 49±39 / 43±15 | earn 0/50 | n 10/104 2k | all 24
+   Honolulu County--Nuuanu to Kalihi oos 5±4 | BA oos 63±35 loc 35±8 | prof 76±34 / 30±10 | earn 0/40 | n 14/264 5k | all 24
+   San Mateo County (North Central)--South San Francisco, San Bruno & Bri oos 5±4 | BA oos 72±32 loc 71±8 | prof 63±39 / 63±9 | earn 0/65 | n 14/188 4k | all 19
+   Honolulu County--Central Oahu oos 4±2 | BA oos 22±18 loc 23±4 | prof 35±26 / 34±6 | earn 0/46 | n 28/627 11k | all 21
+   Hawaii County oos 3±4 | BA oos 73±34 loc 16±8 | prof 26±37 / 21±12 | earn 0/43 | n 10/204 5k | all 43
+   Santa Clara County (North)--San Jose City (North Valley/East San Jose) oos 3±4 | BA oos 72±42 loc 45±12 | prof 81±40 / 54±13 | earn 0/55 | n 5/109 2k | all 18
