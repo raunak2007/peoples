@@ -1,0 +1,61 @@
+Region,Rank,County,State,Share of US ties (%),Lean vs average,Times what Punjab and Hindi belt ties predict
+North,1,Fresno,California,11.9,10.4,2.6
+North,2,Queens,New York,6.4,4.9,2.0
+North,3,Sacramento,California,5.6,5.6,1.5
+North,4,San Bernardino,California,5.1,7.1,3.0
+North,5,Santa Clara,California,3.3,0.9,1.4
+North,6,San Joaquin,California,3.1,2.8,0.6
+North,7,Alameda,California,3.0,1.2,1.2
+North,8,Los Angeles,California,2.8,1.3,1.1
+North,9,Nassau,New York,2.7,3.5,1.5
+North,10,King,Washington,2.0,0.8,0.8
+North,11,Kern,California,1.7,3.8,0.7
+North,12,Johnson,Indiana,1.7,8.2,2.1
+North,13,Marion,Indiana,1.6,4.3,1.8
+North,14,Riverside,California,1.6,3.4,1.7
+North,15,Maricopa,Arizona,1.1,0.8,1.3
+West,1,Fresno,California,7.9,6.8,2.5
+West,2,Los Angeles,California,3.9,1.7,1.1
+West,3,Queens,New York,3.8,2.9,1.2
+West,4,Santa Clara,California,3.6,1.0,1.2
+West,5,San Bernardino,California,3.5,4.9,2.2
+West,6,San Joaquin,California,3.4,3.0,1.0
+West,7,Sacramento,California,3.3,3.3,1.2
+West,8,King,Washington,2.7,1.0,0.9
+West,9,Alameda,California,2.6,1.1,0.9
+West,10,Nassau,New York,2.0,2.6,1.3
+West,11,Riverside,California,1.8,3.8,1.8
+West,12,Maricopa,Arizona,1.5,1.2,1.4
+West,13,Kern,California,1.4,3.1,0.8
+West,14,Middlesex,New Jersey,1.3,0.6,1.0
+West,15,Orange,California,1.1,1.3,1.2
+Central,1,Fresno,California,13.4,12.6,6.1
+Central,2,San Bernardino,California,7.9,12.0,6.5
+Central,3,Los Angeles,California,5.6,2.7,1.8
+Central,4,Sacramento,California,3.7,4.0,1.8
+Central,5,Santa Clara,California,3.5,1.1,1.3
+Central,6,Queens,New York,2.6,2.1,1.0
+Central,7,Alameda,California,2.4,1.0,1.0
+Central,8,Riverside,California,2.0,4.7,2.5
+Central,9,King,Washington,1.7,0.7,0.7
+Central,10,San Joaquin,California,1.6,1.5,0.7
+Central,11,Maricopa,Arizona,1.3,1.1,1.3
+Central,12,Nassau,New York,1.1,1.5,0.9
+Central,13,Orange,California,1.0,1.3,1.3
+Central,14,Solano,California,1.0,7.6,3.0
+Central,15,Kern,California,0.9,2.3,0.8
+South,1,Santa Clara,California,6.2,1.5,1.6
+South,2,King,Washington,5.3,1.7,1.7
+South,3,Alameda,California,3.7,1.3,1.5
+South,4,Los Angeles,California,2.8,1.1,0.9
+South,5,Hudson,New Jersey,2.2,1.4,1.6
+South,6,Cook,Illinois,2.1,0.9,1.0
+South,7,Collin,Texas,2.0,0.8,1.0
+South,8,Middlesex,New Jersey,2.0,0.8,1.1
+South,9,New York,New York,1.7,1.8,1.4
+South,10,Middlesex,Massachusetts,1.6,1.3,1.4
+South,11,Maricopa,Arizona,1.5,1.0,1.1
+South,12,San Francisco,California,1.4,2.1,2.2
+South,13,Harris,Texas,1.3,0.8,0.9
+South,14,Dallas,Texas,1.3,0.7,0.9
+South,15,Queens,New York,1.2,0.8,0.9

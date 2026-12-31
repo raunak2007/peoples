@@ -4,7 +4,7 @@ This branch holds the data, scripts and result tables from my work on where immi
 
 ## Where to start
 
-Open `results/index.csv`. It lists 333 tables with the date and columns of each one.
+Open `results/index.csv`. It lists 336 tables with the date and columns of each one.
 
 - `results/` has one CSV per table. When two tables cover the same place, use the later one because I corrected several estimates along the way.
 - `data/` has the source extracts and intermediate files. I compressed the larger files with gzip.
@@ -35,6 +35,8 @@ Tables 336 to 338 rank US counties by Facebook ties to Uttar Pradesh, Madhya Pra
 These tables count friendship ties and not people. I weighted each Indian district by an estimate of its Facebook users. I then multiplied by county population to get each county's share of US ties. The census has no count of people from each Indian state to compare against.
 
 Ties to Haryana follow ties to Punjab closely (r = 0.78 across counties). Read table 338 as Haryana origin and not as Haryanvi speakers.
+
+Tables 342 to 344 split Haryana by region. US ties to its northern and western districts match Punjab's (r = 0.89 and 0.88 across 159 counties). Central Haryana is at 0.78. The south is at -0.21 because Gurgaon and Faridabad hold nearly all of its ties. The match could come from Punjabis living in Haryana or shared migration routes or friendships across the state border. These tables can't tell which.
 
 Connecticut has no Indian resident counts here because the census now reports planning regions there. I included its three largest counties without that screen.
 
