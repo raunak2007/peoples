@@ -4,7 +4,7 @@ This branch holds the data, scripts and result tables from my work on where immi
 
 ## Where to start
 
-Open `results/index.csv`. It lists 340 tables with the date and columns of each one.
+Open `results/index.csv`. It lists 343 tables with the date and columns of each one.
 
 - `results/` has one CSV per table. When two tables cover the same place, use the later one because I corrected several estimates along the way.
 - `data/` has the source extracts and intermediate files. I compressed the larger files with gzip.
@@ -53,6 +53,12 @@ Tables 346 to 348 look at which nonstop flights could work from Kolkata. Jeddah 
 Table 347 multiplies ties per resident by each country's rounded population. It misses tourists and pilgrims and business travelers. It comes out too low where few people use Facebook, so I left out Hong Kong and mainland China.
 
 The passenger counts come from a [public copy](https://github.com/shashikiran797/aviation-statistics) of the Indian aviation regulator's data. They run through September 2026 and have no figures for January to March 2026. The yearly figures in table 346 add the four latest quarters available. I didn't check flight rights or airport slots or fares.
+
+## Dhaka flight tables
+
+Tables 349 to 351 do the same for Dhaka. Milan or Venice looks like the strongest new route because northern Italy has 49% of Italy's estimated ties to Bangladesh and only Rome has a nonstop. New York has strong ties too but Bangladeshi airlines can't fly to the US until the FAA raises the country's safety rating.
+
+I found no passenger counts by route for Dhaka. Table 350 uses weekly departures from a [route map](https://www.gcpromap.com/airports/dac/) dated October 12 2026 instead. It counts nonstop flights only, so London looks low because most of its flights stop on the way. Ties to Indonesia look too high to trust. The US is 100 in both the Kolkata and Dhaka tables, so don't compare scores between the two cities.
 
 ## What I left out
 
