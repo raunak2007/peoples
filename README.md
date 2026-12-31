@@ -4,7 +4,7 @@ This branch holds the data, scripts and result tables from my work on where immi
 
 ## Where to start
 
-Open `results/index.csv`. It lists 337 tables with the date and columns of each one.
+Open `results/index.csv`. It lists 340 tables with the date and columns of each one.
 
 - `results/` has one CSV per table. When two tables cover the same place, use the later one because I corrected several estimates along the way.
 - `data/` has the source extracts and intermediate files. I compressed the larger files with gzip.
@@ -45,6 +45,14 @@ At least 1% of people were Sikh in 11 of the 14 listed districts with 2011 censu
 Connecticut has no Indian resident counts here because the census now reports planning regions there. I included its three largest counties without that screen.
 
 Table 341 found no reliable link between Hindi belt ties and 11 traits of Hindi speakers across 27 states.
+
+## Kolkata flight tables
+
+Tables 346 to 348 look at which nonstop flights could work from Kolkata. Jeddah or Riyadh and Muscat look strongest. London is possible but risky because earlier airlines left over weak business class demand.
+
+Table 347 multiplies ties per resident by each country's rounded population. It misses tourists and pilgrims and business travelers. It comes out too low where few people use Facebook, so I left out Hong Kong and mainland China.
+
+The passenger counts come from a [public copy](https://github.com/shashikiran797/aviation-statistics) of the Indian aviation regulator's data. They run through September 2026 and have no figures for January to March 2026. The yearly figures in table 346 add the four latest quarters available. I didn't check flight rights or airport slots or fares.
 
 ## What I left out
 
