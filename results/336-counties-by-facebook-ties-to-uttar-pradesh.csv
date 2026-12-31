@@ -1,0 +1,51 @@
+Rank,County,State,Indian residents,Share of US ties (%),Ties per resident (index),Share of county ties to India (%),Lean vs average
+1,Santa Clara,California,208719,4.3,95,6.4,1.06
+2,Los Angeles,California,112845,3.6,16,8.6,1.43
+3,King,Washington,121551,3.5,65,7.1,1.18
+4,Alameda,California,160849,2.8,72,6.1,1.01
+5,Cook,Illinois,131183,1.9,16,5.1,0.85
+6,Collin,Texas,119401,1.9,68,4.5,0.74
+7,Middlesex,New Jersey,150707,1.8,87,4.7,0.78
+8,Queens,New York,132937,1.6,29,6.6,1.08
+9,Maricopa,Arizona,66426,1.5,14,6.3,1.04
+10,Harris,Texas,80452,1.5,13,5.8,0.96
+11,New York,New York,42532,1.4,38,9.4,1.56
+12,Hudson,New Jersey,56007,1.4,80,5.5,0.92
+13,Dallas,Texas,80683,1.3,21,4.8,0.8
+14,Middlesex,Massachusetts,71482,1.2,30,5.8,0.96
+15,San Diego,California,53248,1.0,13,7.2,1.2
+16,Orange,California,67241,1.0,13,6.4,1.06
+17,Sacramento,California,46350,0.9,23,4.7,0.78
+18,Snohomish,Washington,30502,0.9,44,7.2,1.19
+19,Contra Costa,California,48735,0.9,31,6.8,1.13
+20,Wake,North Carolina,57693,0.9,31,4.8,0.79
+21,Travis,Texas,40438,0.8,26,5.8,0.96
+22,San Joaquin,California,40358,0.8,43,3.9,0.64
+23,Fairfax,Virginia,57099,0.8,30,6.2,1.03
+24,Kings,New York,35091,0.8,13,8.4,1.38
+25,Fresno,California,25310,0.8,32,3.6,0.6
+26,Denton,Texas,51715,0.7,32,3.6,0.59
+27,San Francisco,California,29237,0.7,37,7.2,1.2
+28,Nassau,New York,60226,0.7,22,5.0,0.82
+29,Williamson,Texas,36095,0.7,45,4.4,0.73
+30,San Bernardino,California,18651,0.7,14,5.3,0.88
+31,Fulton,Georgia,43972,0.7,27,6.1,1.01
+32,Montgomery,Maryland,45901,0.7,27,8.1,1.34
+33,Miami-Dade,Florida,14398,0.7,11,9.1,1.49
+34,Fort Bend,Texas,73247,0.7,32,4.7,0.78
+35,Forsyth,Georgia,38084,0.7,106,4.8,0.79
+36,Loudoun,Virginia,48986,0.7,64,5.7,0.94
+37,Oakland,Michigan,56764,0.6,21,3.9,0.64
+38,Dupage,Illinois,59739,0.6,29,4.8,0.79
+39,Mecklenburg,North Carolina,31453,0.6,23,5.5,0.9
+40,San Mateo,California,27366,0.6,33,7.0,1.16
+41,Riverside,California,21942,0.6,10,6.6,1.09
+42,Somerset,New Jersey,40409,0.6,69,6.3,1.05
+43,Broward,Florida,36140,0.6,12,7.8,1.29
+44,Tarrant,Texas,30378,0.5,10,5.6,0.93
+45,Clark,Nevada,16115,0.5,9,9.2,1.52
+46,Mercer,New Jersey,29036,0.5,55,6.7,1.11
+47,Allegheny,Pennsylvania,22298,0.5,17,6.3,1.03
+48,Hennepin,Minnesota,25709,0.5,16,6.9,1.14
+49,Philadelphia,Pennsylvania,25854,0.5,13,6.2,1.02
+50,Hartford,Connecticut,,0.5,23,5.8,0.95

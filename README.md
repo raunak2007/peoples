@@ -4,7 +4,7 @@ This branch holds the data, scripts and result tables from my work on where immi
 
 ## Where to start
 
-Open `results/index.csv`. It lists 327 tables with the date and columns of each one.
+Open `results/index.csv`. It lists 333 tables with the date and columns of each one.
 
 - `results/` has one CSV per table. When two tables cover the same place, use the later one because I corrected several estimates along the way.
 - `data/` has the source extracts and intermediate files. I compressed the larger files with gzip.
@@ -27,6 +27,18 @@ Schools report one Asian total. I split it by group using the mix of Asian resid
 The Telugu shares are the roughest. The census splits Indian languages only for areas of 100,000 people or more. I scaled those shares up by 1.4 because they came out too low against school records in California and New Jersey. I assumed the same gap in other states.
 
 The attendance zones date from 2015-16. Selective schools may not match the area around them. When a school has only a few Asian students the group counts are close to guesses.
+
+## Hindi belt tables
+
+Tables 336 to 338 rank US counties by Facebook ties to Uttar Pradesh, Madhya Pradesh and Haryana. They cover counties with at least 5,000 Indian residents. `data/hin/us-county-ties.csv` has 3,106 counties. The scripts are in `scripts/belt`.
+
+These tables count friendship ties and not people. I weighted each Indian district by an estimate of its Facebook users. I then multiplied by county population to get each county's share of US ties. The census has no count of people from each Indian state to compare against.
+
+Ties to Haryana follow ties to Punjab closely (r = 0.78 across counties). Read table 338 as Haryana origin and not as Haryanvi speakers.
+
+Connecticut has no Indian resident counts here because the census now reports planning regions there. I included its three largest counties without that screen.
+
+Table 341 found no reliable link between Hindi belt ties and 11 traits of Hindi speakers across 27 states.
 
 ## What I left out
 
